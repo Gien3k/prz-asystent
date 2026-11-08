@@ -25,6 +25,7 @@ from ..llm import LLMClient, LLMError
 from ..retrieval.encoders import Reranker
 from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
+from . import hints
 from .checks import PERIOD_TAG, Checked, Metadata, check, warnings
 from .prompt import (ComparisonDraft, Draft, Source, answer_messages, card_titles, covered, partial_string,
                      people_heading, sources)
@@ -160,6 +161,9 @@ class Assistant:
             notes.append(f"Pytanie rozumiane jako: „{asked}”.")
         clock.lap("analiza")
         day, cohort = info.day or selected, cohort or info.cohort
+        if not info.periods and self.decompose and (pair := concept_pair(asked)):
+            info.subquestions = []  # zamiast podziału z analizy: każde z porównywanych pojęć osobno
+            info.notes.append(f"Porównanie pojęć: „{pair[0]}” i „{pair[1]}” — każde wyszukuję osobno.")
         steps: list[Step] = []
 
         def step(stage: str, title: str, details: list[str], text: str | None = None) -> None:
@@ -177,8 +181,12 @@ class Assistant:
                 "Przepisy różnią się zależnie od cyklu kształcenia, a pytanie go nie podaje — potrzebny rocznik."])
             response.kind, response.text, response.seconds = "dopytanie", COHORT_QUESTION, clock.laps
             return response
+        self._add_income_table(asked, result, day)
         listed = sources(result, self.searcher.catalog.titles)
         response.sources = listed
+        groups = getattr(self.searcher, "groups", None)  # grupy osób dzieł (corpus/grupy.yaml)
+        targeted = (hints.targeted(asked, listed, result, groups.of_work if groups else {}) if not info.periods
+                    else [])
         leads = _period_leads(info.periods, by_period, listed)
         if self.verifier is not None and result.hits:
             passages = [self.searcher.passage(hit.entry) for hit in result.hits[:VERIFIED_HITS]]
@@ -203,8 +211,10 @@ class Assistant:
             f"{period.label} {polish_date(period.start)} {polish_date(period.end - timedelta(days=1))}"
             for period in info.periods)])
         try:
-            draft, checked = self._draft(answer_messages(asked, day, cohort, listed, info.periods, leads), listed,
-                                         context, progress, ComparisonDraft if info.periods else Draft, step, leads)
+            messages = answer_messages(asked, day, cohort, listed, info.periods, leads,
+                                       [hint.text for hint in targeted])
+            draft, checked = self._draft(messages, listed, context, progress,
+                                         ComparisonDraft if info.periods else Draft, step, leads, targeted)
         except LLMError as error:
             response.kind, response.text, response.seconds = "blad", FAILURE, clock.laps
             response.problems.append(f"odpowiedź modelu nie powiodła się: {error}")
@@ -236,7 +246,8 @@ class Assistant:
     def _draft(self, messages: list[dict[str, str]], listed: list[Source], context: str,
                progress: Progress | None = None, schema: type[Draft] = Draft,
                step: Callable[..., None] | None = None,
-               leads: list[tuple[Period, list[Source]]] | None = None) -> tuple[Draft, Checked]:
+               leads: list[tuple[Period, list[Source]]] | None = None,
+               targeted: list[hints.Hint] | None = None) -> tuple[Draft, Checked]:
         """Odpowiedź modelu po kontrolach; przy problemach jedna prośba o poprawkę (zostaje lepsza wersja).
         Z `progress` pierwsza wersja płynie na bieżąco jako szkic dla aplikacji; `step` zapisuje kroki rozumowania
         (szkic przed sprawdzeniem, wynik kontroli, poprawka)."""
@@ -246,7 +257,7 @@ class Assistant:
         step("szkic", "Szkic odpowiedzi", [], _MARKERS.sub("", PERIOD_TAG.sub("", draft.odpowiedz)).strip())
         if progress:
             progress("etap", {"nazwa": "sprawdzanie"})
-        checked = check(draft, listed, context, leads)
+        checked = check(draft, listed, context, leads, targeted)
         step("kontrola", "Sprawdzenie cytatów i liczb", _check_details(checked, listed))
         for _ in range(self.repairs):
             if not checked.to_repair:
@@ -260,7 +271,7 @@ class Assistant:
             except LLMError:
                 step("poprawka", "Poprawka", ["Prośba o poprawkę nie powiodła się — została pierwsza wersja."])
                 break
-            rechecked = check(repaired, listed, context, leads)
+            rechecked = check(repaired, listed, context, leads, targeted)
             if _better(rechecked, checked):
                 left = len(rechecked.to_repair)
                 step("poprawka", "Poprawka", ["Model poprawił odpowiedź; przyjęto poprawioną wersję."
@@ -269,6 +280,22 @@ class Assistant:
             else:
                 step("poprawka", "Poprawka", ["Poprawiona wersja nie była lepsza — została pierwsza."])
         return draft, checked
+
+    def _add_income_table(self, question: str, result: SearchResult, day: date) -> None:
+        """Pytanie o stypendium socjalne z kwotą dochodu („dochód 1800 zł na osobę”): tabela progów dochodu
+        z porozumienia obowiązującego w tym dniu trafia do przepisów dla modelu, jeśli wyszukiwanie jej nie znalazło —
+        z niej kod wylicza kwotę stypendium (answering/hints.py)."""
+        if not hints.asks_income(question):
+            return
+        if any(hints.brackets(hit.entry.text) for hit in result.hits + result.context):
+            return
+        catalog = self.searcher.catalog
+        allowed = catalog.in_force(day)
+        tables = [entry for index, entry in enumerate(catalog.entries)
+                  if allowed[index] and entry.work == "swiadczenia-ustalenia" and hints.brackets(entry.text)]
+        if tables:
+            latest = max(tables, key=lambda entry: entry.valid_from or date.min)
+            result.context.append(Hit(latest, 0.0, "tabela progów dochodu", required=True))
 
     def _search(self, question: str, info: QuestionInfo, day: date,
                 cohort: str | None) -> tuple[SearchResult, list[list[Hit]]]:
@@ -280,6 +307,12 @@ class Assistant:
             merged = merge(found[0], found[1:], config.top_k, config.context_chars)
             return merged, [result.hits[:PERIOD_LEADS] for result in reversed(found)]
         result = self.searcher.search(question, day, cohort)
+        if self.decompose and (pair := concept_pair(question)):
+            # „Czym różni się urlop zdrowotny od urlopu nieuwarunkowanego?”: każde pojęcie osobno, a przepisy aktu,
+            # w którym są oba (regulamin studiów § 46), na początek — nie urlop pracownika z regulaminu pracy.
+            parts = [self.searcher.search(concept, day, cohort) for concept in pair]
+            merged = merge(result, parts, config.top_k, config.context_chars)
+            return prefer_shared_work(merged, parts), []
         if not self.decompose or not info.subquestions:
             return result, []
         return merge(result, [self.searcher.search(sub, day, cohort) for sub in info.subquestions],
@@ -326,18 +359,54 @@ def merge(main: SearchResult, parts: list[SearchResult], top_k: int, context_cha
     kept = {_wording(hit) for hit in hits}
     context, budget = [], context_chars
     for hit in [hit for result in [main, *parts] for hit in result.context]:
-        if _wording(hit) not in kept and len(hit.entry.text) <= budget:
+        # Ustęp, do którego odsyła wynik („osoba, o której mowa w ust. 1”), poza budżetem — jak w wyszukiwaniu.
+        if _wording(hit) not in kept and (hit.required or len(hit.entry.text) <= budget):
             kept.add(_wording(hit))
-            budget -= len(hit.entry.text)
+            budget -= 0 if hit.required else len(hit.entry.text)
             context.append(hit)
     scores = [result.best_score for result in [main, *parts] if result.best_score is not None]
+    chosen = {_wording(hit) for hit in hits}
     return SearchResult(
         main.question, main.day, main.cohort,
         list(dict.fromkeys(term for result in [main, *parts] for term in result.expansions)),
         main.references, hits, context, main.cohort_hits + [h for part in parts for h in part.cohort_hits],
         max(scores) if scores else None,
         {name: round(sum(r.seconds.get(name, 0.0) for r in [main, *parts]), 3) for name in main.seconds},
+        main.groups, [hit for hit in main.rivals if _wording(hit) in chosen],
     )
+
+
+# Porównanie dwóch pojęć: „Czym (się) różni (się) A od B?”, „Jaka jest różnica między A a B?”.
+_CONCEPTS = (
+    re.compile(r"\bczym\s+(?:się\s+)?różni\w*(?:\s+się)?\s+(.+?)\s+od\s+(.+?)\s*[?.!]*$", re.IGNORECASE),
+    re.compile(r"\bróżnic\w*\s+(?:jest\s+|są\s+)?(?:po)?między\s+(.+?)\s+a\s+(.+?)\s*[?.!]*$", re.IGNORECASE),
+)
+SHARED_TOP = 3  # przepis aktu wśród tylu pierwszych wyników każdego pojęcia: akt opisuje oba
+
+
+def concept_pair(question: str) -> tuple[str, str] | None:
+    """Dwa porównywane pojęcia z pytania („urlop zdrowotny”, „urlopu nieuwarunkowanego”); None bez porównania."""
+    for pattern in _CONCEPTS:
+        if match := pattern.search(question.strip()):
+            first, second = (part.strip(" ,") for part in match.groups())
+            if len(first.split()) <= 8 and len(second.split()) <= 8:
+                return first, second
+    return None
+
+
+def prefer_shared_work(merged: SearchResult, parts: list[SearchResult]) -> SearchResult:
+    """Wyniki z aktu, którego przepisy są wśród `SHARED_TOP` pierwszych wyników obu pojęć, na początek (w dotychczasowej
+    kolejności); bez takiego aktu — bez zmian. Z kilku takich aktów — ten z najwyższą sumą ocen rerankera: urlop
+    zdrowotny i nieuwarunkowany są i w regulaminie pracy (urlop pracownika), i w regulaminie studiów (§ 46), ale
+    przepisy regulaminu studiów oceniono wyżej (13,7 wobec 11,8)."""
+    tops = [part.hits[:SHARED_TOP] for part in parts]
+    shared = [work for work in dict.fromkeys(hit.entry.work for hit in tops[0])
+              if all(any(hit.entry.work == work for hit in top) for top in tops[1:])]
+    if not shared:
+        return merged
+    best = max(shared, key=lambda work: sum(max(hit.score for hit in top if hit.entry.work == work) for top in tops))
+    merged.hits.sort(key=lambda hit: hit.entry.work != best)
+    return merged
 
 
 def _draft_stream(report: Progress) -> Callable[[str], None]:

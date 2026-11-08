@@ -375,3 +375,61 @@ Kolejność dobrana tak, żeby każdy przebieg ewaluacji porównywał jedną zmi
 4. **USOS: zakres `studies` i profil w sesji** — w Etapie 10 czy jako osobny etap?
 5. **Magazyn programów z BIP** — najpierw WEiI, a skany WCh przez OCR czy pominąć?
 6. **Kolejność poprawek logiki** (4.8) — zaczynamy od przepisów odsyłających i grupy osób?
+
+---
+
+## Stan wdrożenia (Etap E, 8.11.2026)
+
+Decyzje 1–3 i 6 rozstrzygnięte: dokumenty P1 i wybrane P2 są w korpusie, strony jednostek wchodzą jako
+„informacja jednostki”, wyciąg z ustawy jest dodany, a poprawki logiki 4.1–4.7 wdrożone. Decyzje 4 i 5 (USOS, programy
+studiów) czekają.
+
+**Dokumenty (sekcja 1):**
+- **Regulamin CIB** (zał. do zarządzenia 118/2024) — 85 przepisów;
+- **strona CJO o egzaminie lektoratowym B2** i **dwie strony CSA** (WF, Alternatywne Formy WF) — jako informacja
+  jednostki: oznaczenie na karcie i w panelu („Informacja jednostki: …, strona WWW, stan z 08.11.2026”) i przy
+  przepisie w prompcie;
+- strona CJO o wyborze języka na II stopniu ma tylko menu — sync ją pomija;
+- **Rzecznik Praw Studentów:** strona i zarządzenia 92/2021 i 103/2024;
+- **regulamin praw autorskich** (uchwała 51/2020 — mimo tytułu zatwierdza cały regulamin, więc to akt bazowy);
+- **BON:** zarządzenie 3/2021 ze zmianą 113/2022 (naniesioną, od 1.01.2023) i regulamin wypożyczalni (zarządzenie
+  54/2021);
+- **sprawy dyscyplinarne:** na stronach uczelni nie ma już zarządzeń 130/2020 i 103/2021 — są aktualne: rzecznik
+  dyscyplinarny (75/2026), komisje (uchwały 49 i 50/2024 ze zmianami 101 i 102/2025), mediator (105/2024);
+- **wyciąg z ustawy o świadczeniach opieki zdrowotnej** (tekst ujednolicony z ELI, stan na 27.10.2026, bez 240 aktów
+  zmieniających): art. 3 ust. 2 pkt 1, art. 5 pkt 3, art. 66 ust. 1 pkt 20 i ust. 2, art. 67 ust. 1 i 5, art. 73
+  pkt 4, art. 75 ust. 4. Art. 86 ust. 1 pkt 6 jest w obecnym tekście uchylony.
+
+**Słownik (sekcja 3):** wszystkie 20 wpisów; „warunek z” tylko z przyimkiem.
+
+**Logika (sekcja 4):**
+- 4.1 — ustęp, do którego odsyła przepis z wyników, zawsze w prompcie, a kontrola zgłasza przepis o osobie z ustępu
+  zawężającego grupę (cudzoziemcy, pracownicy, doktoranci…);
+- 4.2 i 4.6 — wskazówki przy pytaniu i kontrole bez zmiany stałego polecenia;
+- 4.3 — grupy osób z `corpus/grupy.yaml`, obniżenie w rankingu i odpowiedź dla obu grup;
+- 4.4b — przedział dochodu z tabeli progów wyliczany w kodzie;
+- 4.5 — porównanie dwóch pojęć z preferencją wspólnego aktu;
+- 4.7 — podpytania bez nowej treści odpadają.
+
+**Pytania kontrolne:**
+
+| # | Przed | Po |
+|---|---|---|
+| 1 | podyplomowe § 28 jako [1] | § 42 ust. 1–3 regulaminu studiów |
+| 4 | sam próg | „1480 zł miesięcznie”, cytat z porozumienia |
+| 8 | warunki „odpowiednio” połączone „oraz” | kryteria spełnione na ostatnim roku studiów I stopnia |
+| 14 | reguła ogólna, wyjątek na końcu | odpowiedź zaczyna się od 31 października |
+| 15 | art. 325 ust. 2 (cudzoziemcy) | art. 75 ust. 4 i art. 66 ust. 1 pkt 20 wyciągu z ustawy |
+| 17 | tylko Szkoła Doktorska | student (§ 48 ust. 6) i doktorant (SD § 13) osobno |
+| 18, 19, 21 | odmowa | AFWF CSA, blokada konta (§ 11 ust. 3 CIB), certyfikat B2 (CJO) |
+| 20 | odmowa | odmowa (obiegówki nie ma w dokumentach ogólnouczelnianych) |
+
+**Ewaluacja:** 142 pytania, w tym 15 nowych A001–A015. Na 127 dotychczasowych pytaniach:
+- wymagane przepisy: 88,6% → 89,0%;
+- fragmenty kluczowe: 89,8% → 90,3%;
+- trafne cytaty: 61,5% → 60,7%;
+- zachowanie: 100% → 99,2% (B012 jak wcześniej: treść poprawna, bez cytatu);
+- top 10 wyszukiwania: bez zmian (96,6%).
+
+Na 15 nowych pytaniach wymagane przepisy, fragmenty kluczowe i zachowanie mają po 100%. Szczegóły: `PLAN.md`,
+Etap 9, wpis „Etap E”.

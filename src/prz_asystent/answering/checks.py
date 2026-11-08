@@ -21,6 +21,7 @@ from ..retrieval.catalog import Catalog, Entry
 from ..versions.references import keyword_present
 from . import scoring
 from .courses import course_problems
+from .hints import Hint
 from .prompt import Draft, Source, asks_one_requirement, covered, people_heading, validity
 from .question import Period, polish_date
 
@@ -64,9 +65,10 @@ class Checked:
 
 
 def check(draft: Draft, listed: list[Source], context: str,
-          periods: list[tuple[Period, list[Source]]] | None = None) -> Checked:
+          periods: list[tuple[Period, list[Source]]] | None = None, hints: list[Hint] | None = None) -> Checked:
     """`context`: pytanie i dzień stanu prawnego — liczby z nich też mogą paść w odpowiedzi. `periods`: porównywane
-    okresy z przepisami najlepiej pasującymi w każdym z nich (pytanie porównawcze)."""
+    okresy z przepisami najlepiej pasującymi w każdym z nich (pytanie porównawcze). `hints`: wskazówki celowane
+    z wiadomości dla modelu (answering/hints.py) — odpowiedź ma się do nich stosować."""
     by_number = {source.number: source for source in listed}
     citations: dict[int, str | None] = {}
     renumbered: dict[int, int] = {}
@@ -137,6 +139,9 @@ def check(draft: Draft, listed: list[Source], context: str,
     # Pytanie o jeden warunek („jaka średnia na dyplom z wyróżnieniem”), a przepis stawia kilka łącznie —
     # odpowiedź ma powiedzieć, że to nie jedyny warunek, i wymienić pozostałe. Samo polecenie Bielik pomijał.
     named: set[int] = set()  # przepisy, o których warunki już prosimy (kolejne kontrole ich nie powtarzają)
+    # Przepis „spełni odpowiednio …” z punktem wskazanym dla sytuacji z pytania: o jego warunki prosi kontrola
+    # wskazówki, a nie ogólne prośby o „istotę warunków” (te wskazywały pierwszy punkt, czyli inną sytuację).
+    named |= {hint.number for hint in hints or [] if hint.kind == "odpowiednio"}
     for number in citations:
         missing = partial_conditions(by_number[number].hit.entry.text, text)
         if missing:
@@ -208,12 +213,118 @@ def check(draft: Draft, listed: list[Source], context: str,
                              "przepisy nie mówią")
     if citations:  # odmowa (bez przepisów) nie musi omawiać okresów
         cited = [by_number[n] for n in citations if n in by_number]
+        to_repair += subject_problems(cited, listed, context)
+        to_repair += hint_problems(text, hints or [], citations)
         to_repair += period_problems(text, periods or [], cited, context)
         # Kwota z tabeli opłat dla kierunku, którego w niej nie ma (słowo tylko w nazwie wydziału) albo który na
         # pytanym poziomie studiów ma kreskę. `context` zaczyna się od pytania.
         to_repair += course_problems(context, text, cited)
         text = attach_markers(text, cited, citations, [period for period, _ in periods or []], context)
     return Checked(text, dict(sorted(citations.items())), to_repair, notes)
+
+
+# Przepis, którego podmiot określa inny ustęp: „Osoba, o której mowa w ust. 1, podlega obowiązkowi ubezpieczenia…”
+# (art. 325 ust. 2 ustawy — ust. 1 dotyczy cudzoziemca, któremu uczelnia powierza pracę).
+_SUBJECT_BY_REFERENCE = re.compile(
+    r"\b(?:osob\w*|student\w*|pracowni\w*|doktorant\w*|nauczyciel\w*|cudzoziem\w*|słuchacz\w*|absolwent\w*|"
+    r"kandydat\w*|uczestni\w*)\s*,?\s*o\s+któr\w+\s+mowa\s+w\s+ust\.\s*(\d+[a-z]?)\b", re.IGNORECASE)
+# Grupy osób, które ustęp odsyłania zawęża, i jak je rozpoznać w pytaniu (student to grupa domyślna pytań).
+_NARROWED = (
+    ("cudzoziemców", re.compile(r"cudzoziem", re.IGNORECASE)),
+    ("pracowników uczelni", re.compile(r"\bpracowni\w*|zatrudni\w*|powierz\w*\s+(?:\w+\s+)?prac\w*|stosunk\w*\s+pracy",
+                                       re.IGNORECASE)),
+    ("doktorantów", re.compile(r"doktorant", re.IGNORECASE)),
+    ("nauczycieli akademickich", re.compile(r"nauczyciel\w*\s+akademick", re.IGNORECASE)),
+    ("słuchaczy studiów podyplomowych", re.compile(r"słuchacz|podyplom", re.IGNORECASE)),
+    ("kandydatów na studia", re.compile(r"kandydat", re.IGNORECASE)),
+)
+
+
+SUBJECT_CHARS = 150
+
+
+def subject_problems(cited: list[Source], listed: list[Source], context: str) -> list[str]:
+    """Przepis cytowany na poparcie odpowiedzi dotyczy osoby z innego ustępu („osoba, o której mowa w ust. 1”),
+    a ten ustęp zawęża ją do grupy, o którą pytanie nie pyta (pyt. 15 audytu: art. 325 ust. 2 — cudzoziemcy, którym
+    uczelnia powierza pracę — jako podstawa zgłaszania studentów do ubezpieczenia zdrowotnego)."""
+    problems = []
+    for source in cited:
+        entry = source.hit.entry
+        match = _SUBJECT_BY_REFERENCE.search(entry.text)
+        if match is None:
+            continue
+        target = f"{entry.parent}/ust{match.group(1)}"
+        referenced = next((s for s in listed if s.hit.entry.work == entry.work and s.hit.entry.unit == target), None)
+        if referenced is None:
+            continue
+        # Grupa z początku ustępu (jego podmiot), nie ze wzmianki w dalszej treści.
+        opening = referenced.hit.entry.text[:SUBJECT_CHARS]
+        narrowed = [name for name, pattern in _NARROWED if pattern.search(opening) and not pattern.search(context)]
+        if narrowed:
+            problems.append(f"przepis [{source.number}] dotyczy osoby, o której mowa w ust. {match.group(1)} "
+                            f"(przepis [{referenced.number}]: {', '.join(narrowed)}), a pytanie nie dotyczy tej grupy: "
+                            f"nie opieraj na nim odpowiedzi — usuń zdania z odwołaniem [{source.number}] albo napisz "
+                            f"wprost, że ten przepis dotyczy tylko tej grupy")
+    return problems
+
+
+def hint_problems(text: str, hints: list[Hint], citations: dict[int, str | None]) -> list[str]:
+    """Czy odpowiedź stosuje się do wskazówek celowanych (answering/hints.py)."""
+    problems = []
+    first = _first_sentence(text)
+    for hint in hints:
+        if hint.kind == "wyjatek":
+            clause = hint.expected[0]
+            wanted = numbers(clause) or None
+            starts = (wanted <= numbers(first)) if wanted else len(_stems(clause) & _stems(first)) >= 3
+            if not starts:
+                problems.append(f"przepis [{hint.number}] ma osobną zasadę dla sytuacji z pytania („{clause}”): "
+                                f"zacznij odpowiedź od tej zasady, z odwołaniem [{hint.number}]; regułę ogólną podaj "
+                                "najwyżej jako uzupełnienie")
+        elif hint.kind == "odpowiednio" and hint.number in citations:
+            chosen = hint.expected[0]
+            wrong = [point for point in hint.avoid if _mentions_point(point, chosen, hint.lead, text)]
+            if wrong:
+                problems.append(f"przepis [{hint.number}] wymienia warunki „odpowiednio” — każdy punkt dotyczy innej "
+                                f"sytuacji; w sytuacji z pytania stosuje się tylko punkt „{_beginning(chosen, 12)}”: "
+                                f"nie podawaj jako warunku {'; '.join(f'„{_beginning(p, 8)}”' for p in wrong)} i nie "
+                                "łącz punktów spójnikiem „oraz”")
+            elif not _covered(chosen, hint.lead, text):
+                problems.append(f"podaj warunek z przepisu [{hint.number}], który dotyczy sytuacji z pytania: "
+                                f"„{_beginning(chosen, 16)}”")
+        elif hint.kind == "grupy":
+            both = re.search(r"\bstudent", text, re.IGNORECASE) and re.search(r"\bdoktorant", text, re.IGNORECASE)
+            if not both:
+                marks = ", ".join(f"[{n}]" for n in hint.numbers)
+                problems.append(f"pytanie nie wskazuje, czy chodzi o studenta, czy doktoranta, a przepisy [{hint.number}] "
+                                f"i {marks} regulują to osobno: odpowiedz krótko osobno dla studentów i dla doktorantów, "
+                                "z numerami przepisów")
+        elif hint.kind == "dochod":
+            # Kwota i przedział są w tabeli progów: bez odwołania do niej liczby nie mają podstawy (dokument
+            # „Dochód uprawniający…” podaje tylko próg, a model cytował go przy kwocie z tabeli).
+            if not set(map(_canonical, hint.expected)) <= numbers(text) or hint.number not in citations:
+                quote = f" i cytatem „{hint.lead}”" if hint.lead else ""
+                problems.append(f"podaj kwotę wyliczoną z tabeli progów w przepisie [{hint.number}]: "
+                                f"{' / '.join(hint.expected)} zł (wskazówka przy pytaniu), z odwołaniem [{hint.number}]"
+                                f"{quote}")
+    return problems
+
+
+def _mentions_point(point: str, chosen: str, lead: str, answer: str) -> bool:
+    """Odpowiedź podaje punkt innej sytuacji: co najmniej dwa (i połowa) rdzenie wyrazów, które ma tylko ten punkt —
+    nie wybrany punkt ani wstęp („zaliczy co najmniej pierwszy rok …” obok „studiuje na pierwszym roku …”)."""
+    own = _stems(point) - _stems(chosen) - _stems(lead)
+    found = own & _stems(answer)
+    return len(found) >= 2 and len(found) >= len(own) / 2
+
+
+def _first_sentence(text: str) -> str:
+    """Pierwsze zdanie odpowiedzi (bez odwołań [n]); kropka po skrócie albo w liczbie nie kończy zdania."""
+    plain = _MARKER.sub("", text).strip()
+    for part in _SENTENCE_BREAK.split(plain):
+        if part.strip():
+            return part
+    return plain
 
 
 # Wstęp do warunków łącznych: „pod warunkiem, że spełnił niżej wymienione warunki:”, „spełniający łącznie warunki:”.

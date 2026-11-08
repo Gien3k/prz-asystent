@@ -11,10 +11,10 @@ Plan zaakceptowany 27.10.2026. Ten plik jest bieżącym źródłem prawdy o zakr
 | 3 | Ekstrakcja tekstu i parser struktury | zrobione (raport: `reports/struktura.md`, 0 ostrzeżeń, pokrycie 100%) |
 | 4 | Wersje i powiązania przepisów | zrobione (4a: baza `data/korpus.sqlite`, raport `reports/wersje.md`; 4b: brzmienia składane z aktów zmieniających, 31.10.2026) |
 | 5 | Zbiór testowy i ewaluacja | zrobione (90 pytań w `eval/pytania.yaml`, raport `reports/ewaluacja.md`) |
-| 6 | Wyszukiwanie | zrobione (raport `reports/wyszukiwanie.md`; właściwy przepis w top 10: 97% na pytaniach kontrolnych, 0 przepisów nieobowiązujących); ostatnia ewaluacja 8.11.2026 (127 pytań, `reports/ewaluacja-wyszukiwanie.md`): top 10 97% (kontrolne 98%), MRR 0,87, 0 przepisów nieobowiązujących |
-| 7 | Odpowiedzi | zrobione (raport `reports/ewaluacja-odpowiedzi.md`; na pytaniach kontrolnych: 100% właściwego zachowania, 85% wymaganych przepisów zacytowanych, 96% trafnych cytatów po przeglądzie, 31 z 33 odpowiedzi merytorycznie poprawnych); ostatnia ewaluacja 8.11.2026 (127 pytań): zachowanie 100%, wymagane przepisy 88% (kontrolne 85%), trafne cytaty 62%, fragmenty kluczowe 88%, cytaty we właściwej wersji 100% |
+| 6 | Wyszukiwanie | zrobione (raport `reports/wyszukiwanie.md`; właściwy przepis w top 10: 97% na pytaniach kontrolnych, 0 przepisów nieobowiązujących); ostatnia ewaluacja 8.11.2026 po Etapie E (142 pytania, `reports/ewaluacja-wyszukiwanie.md`): top 10 95% (kontrolne 97%; na 127 dotychczasowych pytaniach bez zmian, 97%), MRR 0,86, 0 przepisów nieobowiązujących |
+| 7 | Odpowiedzi | zrobione (raport `reports/ewaluacja-odpowiedzi.md`; na pytaniach kontrolnych: 100% właściwego zachowania, 85% wymaganych przepisów zacytowanych, 96% trafnych cytatów po przeglądzie, 31 z 33 odpowiedzi merytorycznie poprawnych); ostatnia ewaluacja 8.11.2026 po Etapie E (142 pytania): zachowanie 99% (B012), wymagane przepisy 90% (kontrolne 87%), trafne cytaty 61%, fragmenty kluczowe 91%, cytaty we właściwej wersji 100% |
 | 8 | API i aplikacja webowa (MVP) | zrobione (FastAPI z kolejką i SSE, własna strona; obraz Dockera i usługa `app` do sprawdzenia na serwerze w Etapie 10) |
-| 9 | Rozszerzenia: korpus, aktualizacje, zabezpieczenia | zrobione: nowe regulaminy, wykrywanie nowych aktów, limit pytań, logowanie kontem USOS PRz, historia ustawy i rozporządzenia składana z aktów zmieniających z ELI, porównania lat i semestrów, rozumowanie zwinięte nad odpowiedzią |
+| 9 | Rozszerzenia: korpus, aktualizacje, zabezpieczenia | zrobione: nowe regulaminy, wykrywanie nowych aktów, limit pytań, logowanie kontem USOS PRz, historia ustawy i rozporządzenia składana z aktów zmieniających z ELI, porównania lat i semestrów, rozumowanie zwinięte nad odpowiedzią; Etap E po audycie pokrycia: biblioteka, CJO, CSA, Rzecznik Praw Studentów, BON, sprawy dyscyplinarne, wyciąg z ustawy o ubezpieczeniu zdrowotnym, grupy osób i wskazówki celowane |
 | 10 | Wdrożenie na serwerze i podmiana na lokalny model | do zrobienia |
 | 11 | Dokumentacja | do zrobienia |
 
@@ -467,6 +467,61 @@ Etap jest podzielony, żeby szybciej dojść do działającej aplikacji:
   - karty „Podstawa prawna”: zawijany rząd zamiast siatki — karta z wycinkiem tabeli zajmuje cały wiersz, zwarte dzielą wiersz po równo, a karta, która zostaje sama w wierszu (pod tabelą albo trzecia z trzech), rozciąga się na całą szerokość; karty w jednym wierszu mają tę samą wysokość;
   - sprawdzone z Bielikiem: w rozmowie po „Ile wynosi stypendium rektora?” pytanie „ile wynosi stypendium teraz a rok wcześniej?” jest przepisane z zachowaniem określeń czasu („… stypendium rektora … teraz, a ile wynosiło rok wcześniej?”), każdy z trzech okresów ma swoje porozumienie, odpowiedź: 1350 zł (zima 2025/2026), 1470 zł (lato 2025/2026), 1400 zł (obecnie); bez rozmowy samo „stypendium” trafia na stypendium doktoranckie i ministra (niejednoznaczne pytanie, tak samo bez porównania). „Ile kosztuje semestr zaocznej architektóry 2 stopień dla rocznika 2026/2027?” — kontrola wychwyciła kwotę z „Budownictwa”, po poprawce: „Kierunek architektura nie jest wymieniony w tabeli opłat za studia niestacjonarne…”. W przeglądarce (komputer i telefon, jasny i ciemny motyw): karty w trzech układach (tabela i jedna zwarta, trzy zwarte, tabela i trzy zwarte), panel z akordeonem wcześniejszych brzmień, wycinkiem „Informatyka” i pełną tabelą z 2019 r. (37 wierszy, przewijana w ramce, bez pogrubionej ściany tekstu);
   - testy 242 (7 nowych); ewaluacja odpowiedzi (127 pytań) bez zmiany żadnej miary w żadnym pytaniu: zachowanie 100%, wymagane przepisy 89%, fragmenty kluczowe 90%, trafne cytaty 62%, wersje 100% (kontrola kierunku nie zadziałała w żadnym pytaniu ewaluacji — bez fałszywych alarmów); kontener deweloperski przebudowany.
+- **Etap E poprawek po audycie pokrycia (8.11.2026, `reports/audyt-pokrycia-i-pytan.md`, sekcja „Stan wdrożenia”):**
+  - nowe dzieła (`corpus/sources.yaml`):
+    - `biblioteka` — Regulamin CIB, zał. do zarządzenia 118/2024; data w `overrides.yaml`;
+    - `cjo-lektoraty` i `csa-wychowanie-fizyczne` — strony jednostek;
+    - `rzecznik-praw-studentow` — strona oraz zarządzenia 92/2021 i 103/2024 jako samodzielne dokumenty, bo powołanie nie zastępuje zasad;
+    - `prawa-autorskie` — uchwała 51/2020: mimo tytułu „w sprawie zmian” zatwierdza cały regulamin i uchyla 74/2019, więc w `overrides.yaml` dostała rolę akt bazowy;
+    - `bon` — zarządzenie 3/2021 i zmiana 113/2022 (docx, od 1.01.2023, naniesiona bez problemów) oraz zarządzenie 54/2021 z regulaminem wypożyczalni jako samodzielne dokumenty;
+    - `dyscyplinarne` — na stronach uczelni nie ma już zarządzeń 130/2020 i 103/2021; są aktualne: rzecznik dyscyplinarny 75/2026, komisje (uchwały 49 i 50/2024 ze zmianami 101 i 102/2025), mediator 105/2024;
+    - `ubezpieczenie-zdrowotne` — wyciąg z ustawy o świadczeniach opieki zdrowotnej (szczegóły niżej).
+
+    Strona CJO o wyborze języka na II stopniu ma tylko menu, więc sync ją pomija. Przepisów: 85 + 3 + 5 + 37 + 56 + 53 + 19 + 8;
+  - **informacja jednostki:**
+    - strona z opcją `content: true` i `unit_info: <jednostka>` dostaje w spisie nazwę jednostki i dzień pobrania (`Document.unit_info`, `fetched`; kolumny `unit_info` i `fetched` w tabeli `documents`);
+    - karta i panel pokazują „Informacja jednostki: Centrum Języków Obcych (strona WWW, stan z 08.11.2026)”;
+    - przy przepisie w prompcie stoi „informacja jednostki (…), strona WWW pobrana …” — zmienia się tylko prompt pytań z tymi stronami;
+    - sprawdzone w Chrome bez okna (komputer i telefon); `.badge.badge-info` z podwójną klasą, bo `.badge` niżej w pliku nadpisywał kolory;
+  - **wyciąg z ELI:**
+    - `current_only: true` przy akcie ELI pobiera sam tekst ujednolicony, bez aktu bazowego, tekstów jednolitych i 240 aktów zmieniających;
+    - `units: [...]` przy dziele (`structure/documents.select_units`) zostawia wybrane jednostki, a punkt „art66/ust1/pkt20” staje się osobnym przepisem ze wstępem ustępu i treścią punktu;
+    - wybrane: art. 3 ust. 2 pkt 1 (cudzoziemcy — wyłączenie z art. 66 ust. 1 pkt 20), art. 5 pkt 3 (członek rodziny do 26 lat), art. 66 ust. 1 pkt 20 i ust. 2, art. 67 ust. 1 i 5 (4 miesiące po studiach), art. 73 pkt 4, art. 75 ust. 4;
+    - art. 86 ust. 1 pkt 6 z zamówienia jest w tekście z 27.10.2026 uchylony;
+    - `corpus.sync --eli FRAGMENT` (także z `--strony`) odświeża tylko wskazane akty; raport korpusu obsługuje dzieło bez aktu bazowego;
+  - **słownik:**
+    - wszystkie 20 par z audytu, a do „warun” doszedł „dług dopuszczalny”;
+    - „warunek z” działa tylko z przyimkiem, więc nie łapie „Warunkiem zaliczenia…” ani „warunki”;
+    - rozwinięcie zmieniło się w 1 ze 127 pytań ewaluacji (K004: MRR 1 → 0,5);
+  - **odesłania do ustępów (4.1):**
+    - wyszukiwanie dociąga ustęp tej samej jednostki, do którego odsyła wynik („o której mowa w ust. 1”, „w ust. 1 i 2”; bez odesłań do innych artykułów i aktów), poza budżetem kontekstu (`Hit.required`, do 3000 znaków);
+    - budżet promptu i łączenie wyników podpytań go nie usuwają;
+    - kontrola `checks.subject_problems`: przepis „Osoba / Student / Pracownik …, o której mowa w ust. N”, gdy początek ust. N zawęża grupę (cudzoziemcy, pracownicy, doktoranci, nauczyciele akademiccy, słuchacze, kandydaci), a pytanie jej nie wymienia — prośba o poprawkę (pyt. 15: art. 325 ust. 2);
+  - **grupy osób (4.3):**
+    - `corpus/grupy.yaml` przypisuje dzieła do grup (studenci, doktoranci, podyplomowe, pracownicy, wspólne) i podaje słowa pytania, które wskazują grupę; uwzględnia oboczności: „po inżynierce”, „na doktoracie” — pierwszy przebieg zgubił E010;
+    - przepisy dzieł obniżonych grup tracą 3 pkt oceny rerankera (trafne mają ok. 10; promotor w SD wyprzedzał regulamin studiów o 0,4);
+    - pytanie bez grupy obniża Szkołę Doktorską i studia podyplomowe, wprost o studenta — także pracowników; doktorant i pracownik obniżają studia podyplomowe, słuchacz — Szkołę Doktorską;
+    - przepis SD wśród 3 pierwszych wyników i najwyżej 1,5 pkt mocniejszy od najlepszego przepisu dla studentów (pytanie bez grupy) to „rywal”: wskazówka i kontrola wymagają odpowiedzi osobno dla studenta i doktoranta (pyt. 17);
+    - żadne pytanie ewaluacji nie ma wzorca w obniżanej grupie;
+  - **wskazówki celowane (`answering/hints.py`, 4.2, 4.4b, 4.6):**
+    - stałe polecenie bez zmian; wskazówka idzie do wiadomości z pytaniem tylko przy spełnionym warunku, a kontrola (`checks.hint_problems`) prosi o poprawkę;
+    - wyjątek: przepis z klauzulą „zaś w przypadku / z wyjątkiem” dla sytuacji z pytania („po obronie inżynierki” → absolwent studiów pierwszego stopnia); pierwsze zdanie odpowiedzi ma podać tę zasadę (liczby z klauzuli albo 3 wspólne rdzenie);
+    - „spełni odpowiednio następujące warunki”: punkt dla sytuacji z pytania („po skończeniu inżynierki … na magisterce” → pkt 2, pierwszy rok studiów II stopnia); punkty innych sytuacji (lat i stopni) nie mogą być warunkami, a punkt wspólny (rejestracja) zostaje; ogólne prośby o „istotę warunków” (pierwszy punkt) przy takiej wskazówce nie działają;
+    - przedział dochodu: kwota z pytania („dochód 1800 zł na osobę”) w tabeli progów porozumienia obowiązującego w dniu pytania (dociągana, gdy wyszukiwanie jej nie znalazło) daje kwotę stypendium wyliczoną w kodzie (1480 zł; zwiększone tylko do 823 zł), z wierszem tabeli do zacytowania — inne dokumenty zaczynają się tymi samymi słowami i model brał cytat stamtąd; kontrola wymaga kwoty i odwołania do tabeli;
+  - **podpytania i porównanie pojęć (4.5, 4.7):**
+    - `useful_subquestions(parts, question)` odrzuca części bez słowa treści ponad pytanie i ogólniki („zasady”, „informacje”, „gdzie znaleźć”, „warunki”, „Politechnika Rzeszowska”); część z nową treścią zostaje także sama;
+    - to inny wariant niż odrzucony 8.11 — tam odpadały części z treścią spoza pytania;
+    - „Czym różni się A od B?” / „różnica między A a B”: każde pojęcie wyszukiwane osobno, a wyniki aktu obecnego wśród 3 pierwszych wyników obu pojęć idą na początek (przy kilku — najwyższa suma ocen; po miejscach wygrywał regulamin pracy i pytanie o urlop zdrowotny kończyło się odmową);
+  - **pytania kontrolne audytu (24 + P029 + 9 nowych):** zmiany w pytaniach 1, 4, 8, 14, 15, 17, 18, 19 i 21 jak w tabeli raportu; P029 bez zmian (wzór opłaty z zasad z 2019 r.); obiegówka nadal odmowa;
+  - **ewaluacja** (142 pytania; zbiór uzupełniony o A001–A015 z `eval/reczne.yaml` — nowe dokumenty i pytania kontrolne audytu; przebiegi sprzed zmian w katalogu pomocniczym sesji):
+    - wyszukiwanie na 127 dotychczasowych pytaniach: top 10 96,6% (bez zmian), MRR 0,871 → 0,867 (K004; P025 i P031 zamiana miejsc);
+    - odpowiedzi na 127 dotychczasowych pytaniach: wymagane przepisy 88,6% → 89,0%, fragmenty kluczowe 89,8% → 90,3%, trafne cytaty 61,5% → 60,7%, wersje 100%;
+    - zachowanie 100% → 99,2% — B012: ta sama treść („przepisy nie określają opłat”), ale bez cytatu, więc odmowa; niestabilne już wcześniej;
+    - przepisy obowiązujące w top 10: 99,2% → 98,4% — C101: po obniżeniu przepisów rekrutacji do SD w top 10 jedno brzmienie przyszłe, niecytowane;
+    - część kontrolna: wymagane przepisy 87% → 85% — P025 „kadencja rzeczników”: odpowiedź opisuje Rzecznika Praw Studentów i rzecznika dyscyplinarnego ds. studentów (statut § 78 ust. 5, ta sama treść co wzorcowy § 64 ust. 13 innych rzeczników); wzorzec bez zmian;
+    - część strojeniowa: 90% → 92%;
+    - 15 nowych pytań: wymagane przepisy, fragmenty kluczowe i zachowanie po 100%, trafne cytaty 66%;
+  - testy 256 (14 nowych, `tests/test_coverage_stage.py`); kontener deweloperski przebudowany.
 
 ### Etap 10. Wdrożenie na serwerze i podmiana na lokalny model
 

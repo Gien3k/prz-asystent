@@ -28,6 +28,21 @@ Copy-Item .env.example .env   # potem wpisz klucz API w LLM_API_KEY
 
 Raport: [reports/korpus.md](reports/korpus.md).
 
+Opcje źródeł w `corpus/sources.yaml` (poza regułami plików stron BIP):
+
+- `content: true` z `unit_info: <jednostka>` — treść strony WWW jednostki uczelni (np. zasady egzaminu lektoratowego
+  CJO) jako „informacja jednostki”, a nie akt prawny; sync zapisuje dzień pobrania, a karta podstawy prawnej i opis
+  przepisu dla modelu to pokazują;
+- `current_only: true` przy akcie z ELI — sam tekst ujednolicony, bez historii (wyciąg z ustawy spoza szkolnictwa
+  wyższego), a `units: [...]` przy dziele — tylko wybrane przepisy, także pojedyncze punkty („art66/ust1/pkt20”);
+- `corpus/grupy.yaml` — grupa osób każdego dzieła (studenci, doktoranci, studia podyplomowe, pracownicy, wspólne)
+  i słowa pytania, które ją wskazują; przepisy innej grupy schodzą w wyszukiwaniu niżej.
+
+```powershell
+# tylko wskazane strony i akty ELI (reszta spisu bez zmian)
+.\.venv\Scripts\python.exe -I -m prz_asystent.corpus.sync --strony cjo.prz.edu.pl --eli DU/2004/2135
+```
+
 ### Aktualizacja korpusu
 
 ```powershell

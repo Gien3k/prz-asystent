@@ -7355,3 +7355,366 @@
   note: 'poza korpusem do decyzji: dokument zastrzega „Kopiowanie i rozpowszechnianie bez pisemnej zgody właściciela jest
     zabronione” (Centrum Języków Obcych), a asystent cytuje treść dokumentów'
   verified: true
+- id: biblioteka/regulamin_cib-1
+  work: biblioteka
+  source: bip
+  origin: https://biblio.prz.edu.pl/zasady-korzystania/regulamin-centrum-informacyjno-bibliotecznego
+  filename: regulamin_cib-1.pdf
+  labels:
+  - Regulamin korzystania ze zbiorów i usług Centrum Informacyjno-Bibliotecznego
+  - stanowiący załącznik do Zarządzenia nr 118/2024 Rektora PRz z 6.12.2024 r.
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 118/2024
+  organ: Rektor
+  act_date: '2024-12-06'
+  pages: 13
+  text_layer: true
+  path: data/raw/biblio/zasady-korzystania_regulamin-centrum-informacyjno-bibliotecznego/regulamin_cib-1.pdf
+  sha256: a9ab6239b673ffa63ea5592a6db986f631c7c651f8259d76149213d6c1ce6eff
+  note: załącznik do zarządzenia Rektora nr 118/2024 z 6.12.2024 (data z opisu pliku na stronie CIB)
+  verified: true
+- id: cjo-lektoraty/lektoratowe
+  work: cjo-lektoraty
+  source: bip
+  origin: https://cjo.prz.edu.pl/egzaminy-uczelniane/lektoratowe
+  filename: lektoratowe.txt
+  labels:
+  - Egzamin lektoratowy z języka obcego na poziomie B2 — zasady (Centrum Języków Obcych)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/cjo/egzaminy-uczelniane_lektoratowe/lektoratowe.txt
+  sha256: 4b6781295cb786bfda3dc902e554e18add11eed63529883e7db698d5e366182d
+  unit_info: Centrum Języków Obcych
+  fetched: '2026-11-08'
+- id: cjo-lektoraty/wybor-jezyka-obcego-na-studiach-uzupelniajacych
+  work: cjo-lektoraty
+  source: bip
+  origin: https://cjo.prz.edu.pl/studenci/wybor-jezyka-obcego-na-studiach-uzupelniajacych
+  filename: wybor-jezyka-obcego-na-studiach-uzupelniajacych.txt
+  labels:
+  - Wybór języka obcego na studiach drugiego stopnia (Centrum Języków Obcych)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: false
+  path: data/raw/cjo/studenci_wybor-jezyka-obcego-na-studiach-uzupelniajacych/wybor-jezyka-obcego-na-studiach-uzupelniajacych.txt
+  sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  note: 'pominięty: strona nie ma bloku treści'
+  unit_info: Centrum Języków Obcych
+  fetched: '2026-11-08'
+- id: csa-wychowanie-fizyczne/wychowanie-fizyczne
+  work: csa-wychowanie-fizyczne
+  source: bip
+  origin: https://csa.prz.edu.pl/dydaktyka/wychowanie-fizyczne
+  filename: wychowanie-fizyczne.txt
+  labels:
+  - Wychowanie fizyczne — zasady przedmiotu (Centrum Sportu Akademickiego)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/csa/dydaktyka_wychowanie-fizyczne/wychowanie-fizyczne.txt
+  sha256: e291bd22688e36db54155f7591c88b899c817b1cb9114c44a50b5b982b07c76c
+  unit_info: Centrum Sportu Akademickiego
+  fetched: '2026-11-08'
+- id: csa-wychowanie-fizyczne/alternatywne-formy-wychowania-fizycznego
+  work: csa-wychowanie-fizyczne
+  source: bip
+  origin: https://csa.prz.edu.pl/dydaktyka/wychowanie-fizyczne/alternatywne-formy-wychowania-fizycznego
+  filename: alternatywne-formy-wychowania-fizycznego.txt
+  labels:
+  - Alternatywne Formy Wychowania Fizycznego — zaliczenie WF przy zwolnieniu lekarskim lub niepełnosprawności (Centrum Sportu
+    Akademickiego)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/csa/dydaktyka_wychowanie-fizyczne_alternatywne-formy-wychowania-fizycznego/alternatywne-formy-wychowania-fizycznego.txt
+  sha256: 4957301c1f5b5f71b535c6526685101ddaaf94b73d81a29e20a4abe4922477f3
+  unit_info: Centrum Sportu Akademickiego
+  fetched: '2026-11-08'
+- id: rzecznik-praw-studentow/rzecznik-praw-studentow
+  work: rzecznik-praw-studentow
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/dobre-praktyki/rzecznik-praw-studentow
+  filename: rzecznik-praw-studentow.txt
+  labels:
+  - Rzecznik Praw Studentów — kto pełni funkcję, kontakt i dyżur (strona uczelni)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/w/uczelnia_dobre-praktyki_rzecznik-praw-studentow/rzecznik-praw-studentow.txt
+  sha256: 0c03e91b18ebf42f6e1224c961d1c2fedd747018474f3ecbd126105ab766cadf
+  unit_info: Politechnika Rzeszowska, strona „Rzecznik Praw Studentów”
+  fetched: '2026-11-08'
+- id: rzecznik-praw-studentow/zarzadzenie_nr_92_rektora_prz_z_30_09_2021_w_spr_rzecznika_praw_studentow
+  work: rzecznik-praw-studentow
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/dobre-praktyki/rzecznik-praw-studentow
+  filename: zarzadzenie_nr_92_rektora_prz_z_30_09_2021_w_spr_rzecznika_praw_studentow.pdf
+  labels:
+  - ZARZĄDZENIE Nr 92/2021 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 30 września 2021 r.
+  - w sprawie ustanowienia funkcji Rzecznika Praw Studentów na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 92/2021
+  organ: Rektor
+  act_date: '2021-09-30'
+  pages: 5
+  text_layer: true
+  path: data/raw/w/uczelnia_dobre-praktyki_rzecznik-praw-studentow/zarzadzenie_nr_92_rektora_prz_z_30_09_2021_w_spr_rzecznika_praw_studentow.pdf
+  sha256: 12bcdde40022bb64a2ac0456eb26d848b2076ce38eb3d126003a958266c6bf00
+- id: rzecznik-praw-studentow/zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow
+  work: rzecznik-praw-studentow
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/dobre-praktyki/rzecznik-praw-studentow
+  filename: zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow.pdf
+  labels:
+  - ZARZĄDZENIE NR 103/2024 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 17 października 2024 r.
+  - w sprawie powołania Rzecznika Praw Studentów
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 103/2024
+  organ: Rektor
+  act_date: '2024-10-17'
+  pages: 1
+  text_layer: true
+  path: data/raw/w/uczelnia_dobre-praktyki_rzecznik-praw-studentow/zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow.pdf
+  sha256: 446ca34552abc3d26881f87c4b55001c0dac94e9eae40579add49ba2db77661b
+- id: prawa-autorskie/7_uchwala_nr_51_2020
+  work: prawa-autorskie
+  source: bip
+  origin: /akty-prawne/regulaminy/regulamin-zarzadzania-prawami-autorskimi
+  filename: 7_uchwala_nr_51_2020.pdf
+  labels:
+  - Regulamin zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz komercjalizacji w Politechnice
+    Rzeszowskiej
+  role: akt_bazowy
+  act_kind: uchwała
+  act_number: 51/2020
+  organ: Senat
+  act_date: '2020-11-26'
+  effective_clauses:
+  - wchodzi w życie z dniem jej podjęcia
+  effective_from: '2020-11-26'
+  pages: 7
+  text_layer: true
+  path: data/raw/bip/akty-prawne_regulaminy_regulamin-zarzadzania-prawami-autorskimi/7_uchwala_nr_51_2020.pdf
+  sha256: c33c768a08d3f8748639879786cecc277aa11afe8832f664096d08a59851ae18
+  note: Mimo tytułu („w sprawie zmian w Regulaminie…”) uchwała zatwierdza cały nowy Regulamin (załącznik) i uchyla uchwałę
+    nr 74/2019, więc to pełny tekst regulacji, a nie akt zmieniający.
+  verified: true
+- id: bon/zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm
+  work: bon
+  source: bip
+  origin: https://bon.prz.edu.pl/akty-prawne-i-dokumenty
+  filename: zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm.pdf
+  labels:
+  - Zarządzenie nr 3/2021 Rektora Politechniki Rzeszowskiej z dnia 12 stycznia 2021 r. w sprawie Regulaminu wykorzystania
+    dotacji podmiotowej przeznaczonej na zadania związane z zapewnieniem osobom z niepełnosprawnościami warunków do pełnego
+    udziału w procesie przyjmowania na studia, do szkół doktorskich, kształceniu na studiach i w szkołach doktorskich lub
+    prowadzeniu działalności naukowej
+  role: akt_bazowy
+  act_kind: zarządzenie
+  act_number: 3/2021
+  organ: Rektor
+  act_date: '2021-01-12'
+  effective_clauses:
+  - wchodzi w życie z dniem podpisania
+  effective_from: '2021-01-12'
+  pages: 9
+  text_layer: true
+  path: data/raw/bon/akty-prawne-i-dokumenty/zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm.pdf
+  sha256: 1da4b8b5dcd887603e1008f29af02e833af3d97540ecb177b72820d56ea93cc7
+  note: opis pliku na stronie BON jest zniekształcony; numer i tytuł z treści
+  verified: true
+- id: bon/zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31-doc
+  work: bon
+  source: bip
+  origin: https://bon.prz.edu.pl/akty-prawne-i-dokumenty
+  filename: zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31.docx
+  labels:
+  - Zarządzenie nr 113/2022 Rektora Politechniki Rzeszowskiej z dnia 30 grudnia 2022 r. w sprawie zmian w Regulaminie wykorzystania
+    dotacji podmiotowej przeznaczonej na zadania związane z zapewnieniem osobom z niepełnosprawnościami warunków do pełnego
+    udziału w procesie przyjmowania na studia, do szkół doktorskich, kształceniu na studiach i w szkołach doktorskich lub
+    prowadzeniu działalności naukowej
+  role: zmiana
+  act_kind: zarządzenie
+  act_number: 113/2022
+  organ: Rektor
+  act_date: '2022-12-30'
+  amends: 3/2021
+  effective_clauses:
+  - wchodzi w życie z dniem podpisania z mocą obowiązującą od dnia 1 stycznia 2023 r
+  effective_from: '2023-01-01'
+  applies_from: '2023-01-01'
+  applies_basis: klauzula „z mocą od” w akcie
+  mentions_consolidated: true
+  pages: 1
+  text_layer: true
+  path: data/raw/bon/akty-prawne-i-dokumenty/zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31.docx
+  sha256: e4564acfbdab6506583508a8a03386f8f4a4428564512df47de550be0757c6c1
+  note: „wchodzi w życie z dniem podpisania z mocą obowiązującą od dnia 1 stycznia 2023 r.”
+  verified: true
+- id: bon/zarzadzenie_nr_54_rektora_prz_z_19_05_2021_w_spr_wprow_regul_wypozycz_urzadzen_specjalist_dla_osob_z_niepelnospr-1-1
+  work: bon
+  source: bip
+  origin: https://bon.prz.edu.pl/akty-prawne-i-dokumenty
+  filename: zarzadzenie_nr_54_rektora_prz_z_19_05_2021_w_spr_wprow_regul_wypozycz_urzadzen_specjalist_dla_osob_z_niepelnospr-1-1.pdf
+  labels:
+  - ZARZĄDZENIE Nr 54/2021 REKTORA POLITECHNIKI RZESZOWSKIEJ IM.IGNACEGO ŁUKASIEWICZA z dnia 19 maja 2021
+  - w sprawie wprowadzenia regulaminu wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 54/2021
+  organ: Rektor
+  act_date: '2021-05-19'
+  pages: 1
+  text_layer: true
+  path: data/raw/bon/akty-prawne-i-dokumenty/zarzadzenie_nr_54_rektora_prz_z_19_05_2021_w_spr_wprow_regul_wypozycz_urzadzen_specjalist_dla_osob_z_niepelnospr-1-1.pdf
+  sha256: 1dbd67ca8375eaa2a9c957e673b19735297368e740ffff87416441e8edf7bca0
+- id: bon/zal_regul_wypozycz_urzadzen
+  work: bon
+  source: bip
+  origin: https://bon.prz.edu.pl/akty-prawne-i-dokumenty
+  filename: zal_regul_wypozycz_urzadzen.pdf
+  labels:
+  - Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami prowadzonej przez Biuro ds. Osób z
+    Niepełnosprawnościami (załącznik do zarządzenia Rektora nr 54/2021)
+  role: zalacznik
+  label_valid_from: '2021-05-19'
+  pages: 2
+  text_layer: true
+  path: data/raw/bon/akty-prawne-i-dokumenty/zal_regul_wypozycz_urzadzen.pdf
+  sha256: 5837c55ca79cfa3559f66f33127f4e99f2f10b9b21e79e6865e73525b8fb6d6d
+  note: obowiązuje od wejścia w życie zarządzenia 54/2021 (z dniem podpisania, 19.05.2021)
+  verified: true
+- id: dyscyplinarne/14_uchwala_senatu_49_2024_kom_dysc_ds_stud_i_doktor_2
+  work: dyscyplinarne
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/odpowiedzialnosc-dyscyplinarna/studenci
+  filename: 14_uchwala_senatu_49_2024_kom_dysc_ds_stud_i_doktor_2.pdf
+  labels:
+  - Uchwała nr 49/2024 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 26 września 2024 r.
+  - w sprawie powołania Komisji dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028
+  role: zalacznik
+  act_kind: uchwała
+  act_number: 49/2024
+  organ: Senat
+  act_date: '2024-09-26'
+  pages: 2
+  text_layer: true
+  path: data/raw/w/uczelnia_odpowiedzialnosc-dyscyplinarna_studenci/14_uchwala_senatu_49_2024_kom_dysc_ds_stud_i_doktor_2.pdf
+  sha256: fcd6fa85a6cb343a7914ee56f16fb7f48bbffc3e196e1014178e00f672addb82
+- id: dyscyplinarne/15__uchwala_50_2024_ws_powolania_odwolawczej_komisji_dyscyplinarnej_do_spraw_studentow_i_doktorantow_3
+  work: dyscyplinarne
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/odpowiedzialnosc-dyscyplinarna/studenci
+  filename: 15__uchwala_50_2024_ws_powolania_odwolawczej_komisji_dyscyplinarnej_do_spraw_studentow_i_doktorantow_3.pdf
+  labels:
+  - Uchwała nr 50/2024 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 26 września 2024 r.
+  - w sprawie powołania Odwoławczej komisji dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028
+  role: zalacznik
+  act_kind: uchwała
+  act_number: 50/2024
+  organ: Senat
+  act_date: '2024-09-26'
+  pages: 2
+  text_layer: true
+  path: data/raw/w/uczelnia_odpowiedzialnosc-dyscyplinarna_studenci/15__uchwala_50_2024_ws_powolania_odwolawczej_komisji_dyscyplinarnej_do_spraw_studentow_i_doktorantow_3.pdf
+  sha256: ed86e21589791c52d14a7f6bc71e9bcfbf2403583e075cfb86ae5e5714916a76
+- id: dyscyplinarne/uchwala_nr_101_2025
+  work: dyscyplinarne
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/odpowiedzialnosc-dyscyplinarna/studenci
+  filename: uchwala_nr_101_2025.pdf
+  labels:
+  - Uchwała nr 101/2025 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 stycznia 2025 r.
+  - zmieniająca uchwałę nr 49/2024 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 26 września 2024 r. w
+    sprawie powołania Komisji dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028 oraz ustalenia zakresu
+    jej działania
+  role: zalacznik
+  act_kind: uchwała
+  act_number: 101/2025
+  organ: Senat
+  act_date: '2025-01-30'
+  amends: 49/2024
+  pages: 2
+  text_layer: true
+  path: data/raw/w/uczelnia_odpowiedzialnosc-dyscyplinarna_studenci/uchwala_nr_101_2025.pdf
+  sha256: fcf316d30da6540429471b32088a765e01b28e7895a68ab4d9d1a53d97a69b12
+- id: dyscyplinarne/uchwala_nr_102_2025
+  work: dyscyplinarne
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/odpowiedzialnosc-dyscyplinarna/studenci
+  filename: uchwala_nr_102_2025.pdf
+  labels:
+  - Uchwała nr 102/2025 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 stycznia 2025 r.
+  - zmieniająca uchwałę nr 50/2024 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 26 września 2024 r. w
+    sprawie powołania Odwoławczej komisji dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028 oraz ustalenia
+    zakresu jej działania
+  role: zalacznik
+  act_kind: uchwała
+  act_number: 102/2025
+  organ: Senat
+  act_date: '2025-01-30'
+  amends: 50/2024
+  pages: 2
+  text_layer: true
+  path: data/raw/w/uczelnia_odpowiedzialnosc-dyscyplinarna_studenci/uchwala_nr_102_2025.pdf
+  sha256: 93205081a613dd874ca92c516afd06e075679934866a0a23db7c17be0829b2ea
+- id: dyscyplinarne/zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor
+  work: dyscyplinarne
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/odpowiedzialnosc-dyscyplinarna/studenci
+  filename: zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor.pdf
+  labels:
+  - Zarządzenie nr 75/2026 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 6 października 2026 r.
+  - w sprawie powołania rzecznika dyscyplinarnego ds. studentów i doktorantów
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 75/2026
+  organ: Rektor
+  act_date: '2026-10-06'
+  pages: 1
+  text_layer: true
+  path: data/raw/w/uczelnia_odpowiedzialnosc-dyscyplinarna_studenci/zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor.pdf
+  sha256: f2aa8b238f301900c5c45bd23b272fbe5c22b440026f93bdd0b5cf95c6df0b9f
+- id: dyscyplinarne/zarzadzenie_nr_105_rektora_prz_z_30_10_2024_w_spr_powol_mediatora_prz
+  work: dyscyplinarne
+  source: bip
+  origin: https://w.prz.edu.pl/uczelnia/dobre-praktyki/mediatorzy
+  filename: zarzadzenie_nr_105_rektora_prz_z_30_10_2024_w_spr_powol_mediatora_prz.pdf
+  labels:
+  - ZARZĄDZENIE Nr 105/2024 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 30 października 2024 r.
+  - w sprawie powołania mediatora na Politechnice Rzeszowskiej
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 105/2024
+  organ: Rektor
+  act_date: '2024-10-30'
+  pages: 1
+  text_layer: true
+  path: data/raw/w/uczelnia_dobre-praktyki_mediatorzy/zarzadzenie_nr_105_rektora_prz_z_30_10_2024_w_spr_powol_mediatora_prz.pdf
+  sha256: 8dbc4480d5dbd9d485bf3699a60c62f0fad3e0d263035501990a4cf9d7222995
+- id: ubezpieczenie-zdrowotne/DU-2004-2135-U
+  work: ubezpieczenie-zdrowotne
+  source: eli
+  origin: DU/2004/2135
+  filename: D20042135Lj.pdf
+  labels:
+  - Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych
+  role: tekst_ujednolicony
+  act_kind: ustawa
+  act_number: Dz.U. 2004 nr 210 poz. 2135
+  act_date: '2004-08-27'
+  label_valid_from: '2026-10-27'
+  pages: 383
+  text_layer: true
+  path: data/raw/eli/DU_2004_2135/D20042135Lj.pdf
+  sha256: bbd8951df737ba966210b64ed317b2ba4e246f1e02a4dc7b9f9e1b6bb5335ba5
+  note: 'wyciąg: tekst ujednolicony Kancelarii Sejmu, stan na 2026-10-27, bez wcześniejszych brzmień'

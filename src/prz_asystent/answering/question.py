@@ -139,7 +139,7 @@ def interpret(analysis: Analysis, question: str, today: date) -> QuestionInfo:
         if info.day:
             info.moment = moment
             info.notes.append(f"Stan prawny na {polish_date(info.day)} — z fragmentu „{moment}”.")
-    info.subquestions = useful_subquestions(analysis.podpytania)
+    info.subquestions = useful_subquestions(analysis.podpytania, question)
     # Pytanie porównujące lata albo semestry: zamiast jednego dnia stanu prawnego lista okresów (wyszukiwanie osobno
     # dla każdego, prompt z okresami). Dzień odpowiedzi to ostatni okres; podpytania z modelu zastępują okresy.
     if periods := comparison_periods(question, today):
@@ -186,10 +186,16 @@ _PREPOSITIONS = {"w", "we", "na", "do", "od", "z", "ze", "dla", "po", "przy", "o
 _ASKING = re.compile(r"(?:kiedy|jak\w*|któr\w*|czym|czego|kogo|komu|ile|ilu|co|gdzie|czyj\w*)$")
 
 
-def useful_subquestions(parts: list[str]) -> list[str]:
+def useful_subquestions(parts: list[str], question: str = "") -> list[str]:
     """Podpytania z analizy, o ile to pełne pytania (bez fragmentów) i każde wnosi coś więcej niż okres albo rocznik
     (część, która ponad pozostałe dodaje tylko „rocznik 2025/2026” czy „po którym roku”, odpada). Zostają co najmniej
-    dwie części albo żadna — wtedy wyszukujemy samo pytanie (wyszukiwane zawsze; podpytania dokładają wyniki)."""
+    dwie części albo żadna — wtedy wyszukujemy samo pytanie (wyszukiwane zawsze; podpytania dokładają wyniki).
+
+    Z dwóch lub trzech takich części odpadają jeszcze te, które ponad pytanie (`question`) nie wnoszą żadnego słowa
+    treści, tylko ogólniki: powtórzenie pytania, „Gdzie mogę znaleźć więcej informacji na ten temat?”, „Jakie są
+    zasady dotyczące warunków na Politechnice Rzeszowskiej?” (audyt pokrycia, pytanie 1: to podpytanie przynosiło
+    regulamin studiów podyplomowych). Część z nową treścią zostaje także sama („Jakie są koszty związane
+    z wznowieniem studiów?”)."""
     parts = [part.strip() for part in parts if part.strip()][:3]
     if len(parts) < 2 or any(_fragment(part) for part in parts):
         return []  # fragment pytania („w akademiku”, „Dla studenta Politechniki Rzeszowskiej”), a nie pytanie
@@ -199,7 +205,20 @@ def useful_subquestions(parts: list[str]) -> list[str]:
         own = words[index] - set().union(*(other for place, other in enumerate(words) if place != index))
         if not (own and own <= _TIME_PREFIXES):
             kept.append(part)
-    return kept if len(kept) >= 2 else []
+    if len(kept) < 2:
+        return []
+    if question:
+        asked = _prefixes(question)
+        kept = [part for part in kept if _prefixes(part) - asked - _VAGUE_PREFIXES]
+    return kept
+
+
+# Pierwsze 4 litery ogólników w podpytaniach: „zasady”, „dotyczące”, „informacji”, „więcej”, „znaleźć”, „temat”,
+# „warunki”, „wymagania”, „szczegóły”, „związane”, „Politechnice Rzeszowskiej”, „uczelni”, „regulamin” — po
+# ujednoliceniu oboczności jak w `_prefixes` („więcej” → „wiec”).
+_VAGUE_PREFIXES = {"zasa", "doty", "info", "wiec", "znal", "dowi", "tema", "szcz", "regu", "poli", "rzes", "ucze",
+                   "waru", "wyma", "wymo", "kryt", "zwia", "spos", "mozl", "opcj", "stud",
+                   "ten", "tym", "tego", "tej", "tych", "temu"}
 
 
 def _fragment(part: str) -> bool:

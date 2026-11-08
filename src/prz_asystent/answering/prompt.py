@@ -246,7 +246,9 @@ def sources(result: SearchResult, titles: dict[str, str]) -> list[Source]:
         if len(source.hit.entry.text) > LONG_PROVISION:
             source.excerpt = excerpt(source.hit.entry.text, terms)
     found = set(map(id, result.hits))
-    while _size(listed) > SOURCES_BUDGET and (context := [s for s in listed if id(s.hit) not in found]):
+    # Ustęp, do którego odsyła wynik („osoba, o której mowa w ust. 1”), zostaje: bez niego nie wiadomo, kogo dotyczy.
+    while _size(listed) > SOURCES_BUDGET and (context := [s for s in listed
+                                                          if id(s.hit) not in found and not s.hit.required]):
         listed.remove(context[-1])
     return [Source(number, source.hit, source.title, source.excerpt) for number, source in enumerate(listed, start=1)]
 
@@ -333,6 +335,13 @@ def covered(hit: Hit, periods: list[Period]) -> list[Period]:
     return [] if hit.upcoming else [period for period in periods if period.covers(since, until)]
 
 
+def unit_info_label(entry: Entry) -> str:
+    """„informacja jednostki (Centrum Języków Obcych), strona WWW pobrana 8 listopada 2026 r.” — treść strony
+    jednostki uczelni, nie akt prawny."""
+    fetched = f", strona WWW pobrana {polish_date(entry.fetched)}" if entry.fetched else ", strona WWW"
+    return f"informacja jednostki ({entry.unit_info}){fetched}"
+
+
 def render(source: Source, periods: list[Period] | None = None) -> str:
     state = validity(source.hit)
     if periods:
@@ -342,6 +351,9 @@ def render(source: Source, periods: list[Period] | None = None) -> str:
                else "nie obowiązuje w żadnym z porównywanych okresów")
         state = f"{state}; {tag}" if state else tag
     entry = source.hit.entry
+    if entry.unit_info:
+        # Strona WWW jednostki, a nie akt prawny (Etap E): model ma to wiedzieć, a pozostałe przepisy się nie zmieniają.
+        state = f"{state}; {unit_info_label(entry)}" if state else unit_info_label(entry)
     # Dokument tylko dla części osób (tytuł „TYLKO DLA …” z overrides.yaml): zakres przy samej treści, bo nagłówek
     # model pomija i podaje np. terminy siódmego semestru jako terminy wszystkich studentów.
     scope = re.match(r"TYLKO DLA (.+?) —", entry.document_title)
@@ -377,9 +389,11 @@ COMPARISON_HINT = ("Uwaga: pytanie porównuje okresy. Przy każdym przepisie pod
 
 def answer_messages(question: str, day: date, cohort: str | None, listed: list[Source],
                     periods: list[Period] | None = None,
-                    leads: list[tuple[Period, list[Source]]] | None = None) -> list[dict[str, str]]:
+                    leads: list[tuple[Period, list[Source]]] | None = None,
+                    hints: list[str] | None = None) -> list[dict[str, str]]:
     """`periods`: pytanie porównujące okresy; `leads`: dla każdego z nich przepisy najlepiej pasujące w wyszukiwaniu
-    tego okresu."""
+    tego okresu; `hints`: wskazówki celowane do tego pytania (answering/hints.py) — tylko gdy ich warunek jest
+    spełniony, więc wiadomość pozostałych pytań się nie zmienia."""
     lines = [f"Pytanie: {question}"]
     if periods:
         lines.append("Porównywane okresy: " + "; ".join(
@@ -402,5 +416,6 @@ def answer_messages(question: str, day: date, cohort: str | None, listed: list[S
         found = scoring.detect(question, listed)
         if found:
             lines.append(scoring.hint(found))
+    lines += hints or []
     lines += ["", "Przepisy:", "", "\n\n".join(render(source, periods) for source in listed)]
     return [{"role": "system", "content": ANSWER_PROMPT}, {"role": "user", "content": "\n".join(lines)}]

@@ -31,7 +31,7 @@ TextLoader = Callable[[Document], str]  # treść aktu zmieniającego (linie z P
 
 SCHEMA = """
 CREATE TABLE documents (id TEXT PRIMARY KEY, work TEXT, role TEXT, title TEXT, act_number TEXT, act_date TEXT,
-                        start TEXT, path TEXT, origin TEXT, filename TEXT);
+                        start TEXT, path TEXT, origin TEXT, filename TEXT, unit_info TEXT, fetched TEXT);
 CREATE TABLE states (work TEXT, start TEXT, end TEXT, source TEXT, approximate INTEGER, pending TEXT, events TEXT,
                      cycle TEXT, scope TEXT);
 CREATE TABLE provisions (id INTEGER PRIMARY KEY, work TEXT, unit TEXT, label TEXT, path TEXT, text TEXT,
@@ -651,9 +651,9 @@ def write(db_path: Path, documents: list[Document], versions: dict[str, WorkVers
     db = sqlite3.connect(db_path)
     db.executescript(SCHEMA)
     db.executemany(
-        "INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
         [(d.id, d.work, d.role, d.labels[0] if d.labels else "", d.act_number, _iso(d.act_date),
-          _iso(timeline.start_of(d)), d.path, d.origin, d.filename) for d in documents],
+          _iso(timeline.start_of(d)), d.path, d.origin, d.filename, d.unit_info, _iso(d.fetched)) for d in documents],
     )
     rows: list[Row] = []
     for work in versions.values():

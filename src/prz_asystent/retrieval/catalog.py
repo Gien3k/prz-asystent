@@ -58,6 +58,9 @@ class Entry:
     since: date | None = None
     until: date | None = None
     since_oldest: bool = False  # `since` to najstarszy tekst dzieła w bazie: brzmienie mogło obowiązywać wcześniej
+    # Treść strony WWW jednostki (np. Centrum Języków Obcych), a nie akt prawny: nazwa jednostki i dzień pobrania.
+    unit_info: str | None = None
+    fetched: date | None = None
 
     @property
     def parent(self) -> str:
@@ -174,7 +177,7 @@ class Catalog:
         db = sqlite3.connect(db_path)
         db.row_factory = sqlite3.Row
         rows = db.execute(
-            "SELECT p.*, d.title AS document_title, d.origin, d.act_date AS adopted "
+            "SELECT p.*, d.title AS document_title, d.origin, d.act_date AS adopted, d.unit_info, d.fetched "
             "FROM provisions p JOIN documents d ON d.id = p.document ORDER BY p.id"
         ).fetchall()
         windows = _pending_windows(db)
@@ -318,7 +321,8 @@ def _entry(row: sqlite3.Row) -> Entry:
         path=tuple(json.loads(row["path"] or "[]")), text=row["text"], document=row["document"],
         document_title=row["document_title"] or "", valid_from=valid_from, valid_to=valid_to,
         status=row["status"] or "", kind=row["kind"], cycle=row["cycle"], cohort=row["cohort"], adopted=adopted,
-        page=row["page"],
+        page=row["page"], unit_info=row["unit_info"] if "unit_info" in row.keys() else None,
+        fetched=_day(row["fetched"]) if "fetched" in row.keys() else None,
     )
 
 

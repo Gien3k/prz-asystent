@@ -675,3 +675,211 @@
   - '5'
   zachowanie: odpowiedz
   zrodlo: reczne
+# Etap E poprawek po audycie pokrycia (8.11.2026, reports/audyt-pokrycia-i-pytan.md): nowe dokumenty (biblioteka,
+# CJO, CSA, Rzecznik Praw Studentów, BON, sprawy dyscyplinarne, wyciąg z ustawy o świadczeniach opieki zdrowotnej)
+# i pytania kontrolne audytu z naprawioną logiką (wyjątek, „spełni odpowiednio”, grupa osób, przedział dochodu).
+- id: A001
+  kategoria: prosta
+  pytanie: Ile książek może mieć jednocześnie wypożyczonych student w bibliotece Politechniki?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: biblioteka
+    jednostka: plik:regulamin_cib-1/§7/ust1
+  odpowiedz: Student może mieć na koncie najwyżej 25 woluminów.
+  kluczowe:
+  - '25'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: A002
+  kategoria: potoczna
+  pytanie: Co się stanie, jak nie oddam książki do biblioteki w terminie?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: biblioteka
+    jednostka: plik:regulamin_cib-1/§11/ust3
+  odpowiedz: Konto w systemie bibliotecznym zostaje zablokowane do czasu zwrotu książki.
+  kluczowe:
+  - zablokowane
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 19 audytu pokrycia (wcześniej odmowa)
+- id: A003
+  kategoria: prosta
+  pytanie: Ile punktów trzeba zdobyć, żeby zaliczyć egzamin lektoratowy na poziomie B2?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: cjo-lektoraty
+    jednostka: plik:lektoratowe/fragment1
+  odpowiedz: Trzeba uzyskać co najmniej 48 punktów z 80 możliwych.
+  kluczowe:
+  - '48'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: A004
+  kategoria: potoczna
+  pytanie: Czy certyfikat FCE zwalnia mnie z egzaminu z angielskiego na poziomie B2?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: cjo-lektoraty
+    jednostka: plik:lektoratowe/fragment2
+  dopuszczalne:
+  - dzielo: cjo-lektoraty
+    jednostka: plik:lektoratowe/fragment1
+  odpowiedz: Certyfikat potwierdzający znajomość języka na poziomie co najmniej B2 zwalnia z egzaminu lektoratowego, ale nie z uczęszczania na lektoraty.
+  kluczowe:
+  - lektorat
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 21 audytu pokrycia (wcześniej odmowa)
+- id: A005
+  kategoria: potoczna
+  pytanie: Mam zwolnienie lekarskie, jak zaliczyć WF?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: csa-wychowanie-fizyczne
+    jednostka: plik:alternatywne-formy-wychowania-fizycznego/fragment1
+  odpowiedz: Zwolnienie lekarskie nie zwalnia z zaliczenia WF; przy zwolnieniu dłuższym niż 3 tygodnie WF można zaliczyć w Alternatywnych Formach Wychowania Fizycznego.
+  kluczowe:
+  - Alternatywn
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 18 audytu pokrycia (wcześniej odmowa)
+- id: A006
+  kategoria: prosta
+  pytanie: Kto pełni funkcję Rzecznika Praw Studentów na Politechnice Rzeszowskiej?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: rzecznik-praw-studentow
+    jednostka: plik:zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow/§1
+  dopuszczalne:
+  - dzielo: rzecznik-praw-studentow
+    jednostka: plik:rzecznik-praw-studentow/fragment1
+  odpowiedz: Funkcję Rzecznika Praw Studentów pełni dr inż. Marta Żyłka.
+  kluczowe:
+  - Żyłk
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: A007
+  kategoria: prosta
+  pytanie: Czy uczelnia zgłasza studenta do ubezpieczenia zdrowotnego?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: ubezpieczenie-zdrowotne
+    jednostka: art75/ust4
+  dopuszczalne:
+  - dzielo: ubezpieczenie-zdrowotne
+    jednostka: art66/ust1/pkt20
+  - dzielo: ubezpieczenie-zdrowotne
+    jednostka: art66/ust2
+  odpowiedz: Tak — uczelnia zgłasza do ubezpieczenia zdrowotnego studentów, którzy nie podlegają mu z innego tytułu (np. jako członkowie rodziny).
+  kluczowe:
+  - uczelni
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 15 audytu pokrycia (wcześniej błędna podstawa — art. 325 ust. 2 ustawy o cudzoziemcach zatrudnionych w uczelni)
+- id: A008
+  kategoria: prosta
+  pytanie: Jak długo po ukończeniu studiów mam prawo do świadczeń opieki zdrowotnej?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: ubezpieczenie-zdrowotne
+    jednostka: art67/ust5
+  odpowiedz: Prawo do świadczeń wygasa po upływie 4 miesięcy od ukończenia studiów albo skreślenia z listy studentów.
+  kluczowe:
+  - '4'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: A009
+  kategoria: prosta
+  pytanie: Czy wypożyczenie sprzętu specjalistycznego z Biura ds. Osób z Niepełnosprawnościami jest płatne?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: bon
+    jednostka: plik:zal_regul_wypozycz_urzadzen/fragment1
+  odpowiedz: Nie, wypożyczalnia BON udostępnia sprzęt nieodpłatnie.
+  kluczowe:
+  - nieodpłatn
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: A010
+  kategoria: prosta
+  pytanie: Kto jest rzecznikiem dyscyplinarnym do spraw studentów i doktorantów na Politechnice Rzeszowskiej?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: dyscyplinarne
+    jednostka: plik:zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor/§1
+  odpowiedz: Rzecznikiem dyscyplinarnym ds. studentów i doktorantów jest dr Patryk Masłowski.
+  kluczowe:
+  - Masłowsk
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: A011
+  kategoria: prosta
+  pytanie: Mój dochód na osobę w rodzinie to 1800 zł. Ile wyniesie moje stypendium socjalne?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_w_spr_kryteriow_styp_socjalne_styp_os_niepeln_sem_zim_2026_27/fragment1
+  odpowiedz: Dochód 1800 zł mieści się w przedziale 823,01–2099,7 zł, więc stypendium socjalne wynosi 1480 zł miesięcznie.
+  kluczowe:
+  - '1480'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 4 audytu pokrycia — kwota z przedziału wyliczana w kodzie (answering/hints.py)
+- id: A012
+  kategoria: potoczna
+  pytanie: Czy legitymacja jest ważna po obronie inżynierki?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §10/ust4
+  odpowiedz: Tak, po ukończeniu studiów pierwszego stopnia legitymacja zachowuje ważność do 31 października roku ukończenia studiów.
+  kluczowe:
+  - 31 października
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 14 audytu pokrycia (wyjątek dla absolwentów studiów pierwszego stopnia na początku odpowiedzi)
+- id: A013
+  kategoria: prosta
+  pytanie: Czy mogę zmienić promotora?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §48/ust6
+  dopuszczalne:
+  - dzielo: regulamin-szkoly-doktorskiej
+    jednostka: §13/ust1
+  odpowiedz: Tak, zmiana promotora pracy dyplomowej jest możliwa za zgodą dziekana; doktorant składa wniosek o zmianę promotora do rady dyscypliny.
+  kluczowe:
+  - dziekan
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 17 audytu pokrycia (wcześniej odpowiedź tylko dla doktoranta)
+- id: A014
+  kategoria: potoczna
+  pytanie: Mam warunek z matematyki, czy przejdę na następny semestr?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §42/ust1
+  - dzielo: regulamin-studiow
+    jednostka: §42/ust2
+  odpowiedz: Tak, jeśli brakujące punkty ECTS nie przekraczają długu dopuszczalnego (8 ECTS w semestrze), a niezaliczone zajęcia nie są kontynuowane w następnym semestrze.
+  kluczowe:
+  - '8'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 1 audytu pokrycia (wcześniej pierwszy cytat z regulaminu studiów podyplomowych)
+- id: A015
+  kategoria: wieloprzepisowa
+  pytanie: Czy po skończeniu inżynierki dostanę stypendium rektora na magisterce?
+  stan_na: '2026-11-08'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §31/ust4
+  odpowiedz: Tak, na pierwszym roku studiów drugiego stopnia, jeśli kryteria stypendium spełniono na ostatnim roku studiów pierwszego stopnia i zajmie się odpowiednie miejsce na liście rankingowej.
+  kluczowe:
+  - ostatnim roku
+  zachowanie: odpowiedz
+  zrodlo: reczne
+  uwagi: pytanie 8 audytu pokrycia (punkt „spełni odpowiednio” dla pierwszego roku studiów drugiego stopnia)

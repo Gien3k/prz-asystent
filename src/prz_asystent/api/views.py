@@ -174,6 +174,10 @@ def entry_json(entry: Entry, library: Library, upcoming: bool = False, quote_tex
         "do": until.isoformat() if until else None,
         "przyszly": upcoming,
         "tytul_dokumentu": entry.document_title,
+        # Strona WWW jednostki, a nie akt prawny: oznaczenie na karcie i w panelu.
+        "informacja": (f"Informacja jednostki: {entry.unit_info}"
+                       + (f" (strona WWW, stan z {entry.fetched.strftime('%d.%m.%Y')})" if entry.fetched else "")
+                       if entry.unit_info else None),
         "pdf": library.pdf_url(entry.document, entry.page),
         "zrodlo": library.source_url(entry.document),
     }

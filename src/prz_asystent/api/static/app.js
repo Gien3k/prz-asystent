@@ -788,6 +788,8 @@ function citationCard(answerId, source) {
   // Dwa wiersze z serwera: oznaczenie i dokument albo, dla fragmentu pliku bez paragrafów, nazwa pliku i dzieło.
   open.append(element("span", "citation-unit", source.tytul),
     element("span", "citation-doc", source.przyszly ? `${source.podtytul}, jeszcze nie obowiązuje` : source.podtytul));
+  // Strona WWW jednostki (np. Centrum Języków Obcych), a nie akt prawny — z dniem pobrania strony.
+  if (source.informacja) open.append(element("span", "citation-info", source.informacja));
   open.addEventListener("click", () => openPanel(answerId, source.numer, open));
   card.append(number, open);
   if (source.tabela_podglad) card.append(previewTable(source.tabela_podglad));
@@ -946,6 +948,7 @@ function renderSource(source) {
   article.append(head);
 
   article.append(element("span", source.przyszly ? "badge badge-future" : "badge", validityLabel(source)));
+  if (source.informacja) article.append(element("span", "badge badge-info", source.informacja));
 
   const text = renderBody(source);
   article.append(text);

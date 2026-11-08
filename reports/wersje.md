@@ -34,6 +34,14 @@ Raport generuje `python -m prz_asystent.versions build`; baza: `data/korpus.sqli
 | [Regulamin Samorządu Studenckiego Politechniki Rzeszowskiej wraz z Ordynacją wyborczą](#samorzad-studencki) | 0 | 0 | 320 | 100% z 15 | 0 | 0 | 0 |
 | [Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość (zarządzenie Rektora nr 37/2014)](#ksztalcenie-na-odleglosc) | 1 | 0 | 40 | 100% z 7 | 0 | 1 | 0 |
 | [Księga Jakości Centrum Języków Obcych Politechniki Rzeszowskiej (lektoraty, zaliczenia i egzaminy z języków obcych)](#centrum-jezykow-obcych) | 0 | 0 | 0 | — | 0 | 0 | 0 |
+| [Regulamin korzystania ze zbiorów i usług Centrum Informacyjno-Bibliotecznego Politechniki Rzeszowskiej (załącznik do zarządzenia Rektora nr 118/2024)](#biblioteka) | 0 | 0 | 85 | 100% z 7 | 0 | 0 | 0 |
+| [Egzaminy lektoratowe z języków obcych — informacja Centrum Języków Obcych Politechniki Rzeszowskiej (strona WWW)](#cjo-lektoraty) | 0 | 0 | 3 | 0% z 1 | 0 | 0 | 0 |
+| [Wychowanie fizyczne i Alternatywne Formy Wychowania Fizycznego — informacja Centrum Sportu Akademickiego Politechniki Rzeszowskiej (strony WWW)](#csa-wychowanie-fizyczne) | 0 | 0 | 5 | — | 0 | 0 | 0 |
+| [Rzecznik Praw Studentów Politechniki Rzeszowskiej (zarządzenia Rektora nr 92/2021 i 103/2024, strona uczelni)](#rzecznik-praw-studentow) | 0 | 0 | 37 | 100% z 5 | 0 | 0 | 0 |
+| [Regulamin zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz komercjalizacji w Politechnice Rzeszowskiej (uchwała Senatu nr 51/2020)](#prawa-autorskie) | 1 | 0 | 56 | 100% z 13 | 0 | 0 | 0 |
+| [Wsparcie osób z niepełnosprawnościami na Politechnice Rzeszowskiej — regulamin wykorzystania dotacji i regulamin wypożyczalni urządzeń specjalistycznych (Biuro ds. Osób z Niepełnosprawnościami)](#bon) | 2 | 0 | 38 | 100% z 9 | 0 | 4 | 0 |
+| [Odpowiedzialność dyscyplinarna studentów i doktorantów Politechniki Rzeszowskiej — komisje dyscyplinarne, rzecznik dyscyplinarny i mediator (uchwały Senatu i zarządzenia Rektora)](#dyscyplinarne) | 0 | 0 | 19 | 100% z 2 | 0 | 0 | 0 |
+| [Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wyciąg — ubezpieczenie zdrowotne studentów i doktorantów)](#ubezpieczenie-zdrowotne) | 1 | 0 | 8 | 50% z 2 | 0 | 0 | 0 |
 
 <a id="regulamin-studiow"></a>
 
@@ -634,3 +642,71 @@ Przykłady zmian numeracji: zal_regulamin_przeciwdz_mobbingowi_na_pr: §8/ust1 �
 
 | Od | Do | Brzmienie z | Nieuwzględnione zmiany |
 |---|---|---|---|
+
+<a id="biblioteka"></a>
+
+## Regulamin korzystania ze zbiorów i usług Centrum Informacyjno-Bibliotecznego Politechniki Rzeszowskiej (załącznik do zarządzenia Rektora nr 118/2024)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="cjo-lektoraty"></a>
+
+## Egzaminy lektoratowe z języków obcych — informacja Centrum Języków Obcych Politechniki Rzeszowskiej (strona WWW)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 1: „§17” → `§17`
+
+<a id="csa-wychowanie-fizyczne"></a>
+
+## Wychowanie fizyczne i Alternatywne Formy Wychowania Fizycznego — informacja Centrum Sportu Akademickiego Politechniki Rzeszowskiej (strony WWW)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="rzecznik-praw-studentow"></a>
+
+## Rzecznik Praw Studentów Politechniki Rzeszowskiej (zarządzenia Rektora nr 92/2021 i 103/2024, strona uczelni)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="prawa-autorskie"></a>
+
+## Regulamin zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz komercjalizacji w Politechnice Rzeszowskiej (uchwała Senatu nr 51/2020)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+| 2020-11-26 | — | `prawa-autorskie/7_uchwala_nr_51_2020` | — |
+
+<a id="bon"></a>
+
+## Wsparcie osób z niepełnosprawnościami na Politechnice Rzeszowskiej — regulamin wykorzystania dotacji i regulamin wypożyczalni urządzeń specjalistycznych (Biuro ds. Osób z Niepełnosprawnościami)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+| 2021-01-12 | 2023-01-01 | `bon/zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm` | — |
+| 2023-01-01 | — | `bon/zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm` | — |
+
+<a id="dyscyplinarne"></a>
+
+## Odpowiedzialność dyscyplinarna studentów i doktorantów Politechniki Rzeszowskiej — komisje dyscyplinarne, rzecznik dyscyplinarny i mediator (uchwały Senatu i zarządzenia Rektora)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="ubezpieczenie-zdrowotne"></a>
+
+## Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wyciąg — ubezpieczenie zdrowotne studentów i doktorantów)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+| 2026-10-27 | — | `ubezpieczenie-zdrowotne/DU-2004-2135-U` | — |
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- art. 3 ust. 2 pkt 1: „ust. 1” → `art3/ust1`

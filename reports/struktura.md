@@ -197,3 +197,21 @@ Raport generuje `python -m prz_asystent.structure parse`; wynik: `data/parsed/`.
 | `samorzad-studencki/Ordynacja-wyborcza-Samorzadu-Studenckiego-Politechniki-Rzeszowskiej-im.-Ignacego-LukasiewiczaL` | zalacznik | tekst | 57 (§ 1–57) | 190 | 100.0% | 0 |
 | `samorzad-studencki/Regulamin-Samorzadu-Studenckiego-Politechniki-Rzeszowskiej-im.-Ignacego-Lukasiewicza` | zalacznik | tekst | 45 (§ 1–44) | 130 | 100.0% | 0 |
 | `ksztalcenie-na-odleglosc/zarzadzenie_nr_37_rektora_prz_z_02_12_14_w_spr_wprow_regul_tworz_i_prow_zajec_dyd_w_formie_elektr_...._pdf.docx` | akt_bazowy | czesc, zal, tekst, zal1, zal2 | czesc: 3 (§ 1–3); 11 (§ 1–11) | 40 | 100.0% | 0 |
+| `biblioteka/regulamin_cib-1` | zalacznik | tekst | 31 (§ 1–31) | 85 | 100.0% | 0 |
+| `cjo-lektoraty/lektoratowe` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `csa-wychowanie-fizyczne/wychowanie-fizyczne` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `csa-wychowanie-fizyczne/alternatywne-formy-wychowania-fizycznego` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `rzecznik-praw-studentow/rzecznik-praw-studentow` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `rzecznik-praw-studentow/zarzadzenie_nr_92_rektora_prz_z_30_09_2021_w_spr_rzecznika_praw_studentow` | zalacznik | tekst, zal | 8 (§ 1–8) | 32 | 100.0% | 0 |
+| `rzecznik-praw-studentow/zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow` | zalacznik | tekst, zal | 3 (§ 1–3) | 4 | 100.0% | 0 |
+| `prawa-autorskie/7_uchwala_nr_51_2020` | akt_bazowy | akt, tekst | akt: 3 (§ 1–3); 13 (§ 1–13) | 56 | 98.7% | 0 |
+| `bon/zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm` | akt_bazowy | czesc, zal, tekst, zal1, zal2 | czesc: 5 (§ 1–5); 6 (§ 1–6) | 28 | 100.0% | 0 |
+| `bon/zarzadzenie_nr_54_rektora_prz_z_19_05_2021_w_spr_wprow_regul_wypozycz_urzadzen_specjalist_dla_osob_z_niepelnospr-1-1` | zalacznik | tekst, zal | 3 (§ 1–3) | 4 | 100.0% | 0 |
+| `bon/zal_regul_wypozycz_urzadzen` | zalacznik | tekst |  | 5 | 100.0% | 0 |
+| `dyscyplinarne/14_uchwala_senatu_49_2024_kom_dysc_ds_stud_i_doktor_2` | zalacznik | tekst | 2 (§ 1–2) | 2 | 100.0% | 0 |
+| `dyscyplinarne/15__uchwala_50_2024_ws_powolania_odwolawczej_komisji_dyscyplinarnej_do_spraw_studentow_i_doktorantow_3` | zalacznik | tekst | 2 (§ 1–2) | 2 | 100.0% | 0 |
+| `dyscyplinarne/uchwala_nr_101_2025` | zalacznik | tekst | 3 (§ 1–3) | 3 | 100.0% | 0 |
+| `dyscyplinarne/uchwala_nr_102_2025` | zalacznik | tekst | 3 (§ 1–3) | 3 | 100.0% | 0 |
+| `dyscyplinarne/zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor` | zalacznik | tekst, zal | 3 (§ 1–3) | 4 | 100.0% | 0 |
+| `dyscyplinarne/zarzadzenie_nr_105_rektora_prz_z_30_10_2024_w_spr_powol_mediatora_prz` | zalacznik | tekst, zal | 3 (§ 1–3) | 5 | 100.0% | 0 |
+| `ubezpieczenie-zdrowotne/DU-2004-2135-U` | tekst_ujednolicony | tekst, czesc | 408 (art. 1–195) | 8 | 0.4% | 0 |

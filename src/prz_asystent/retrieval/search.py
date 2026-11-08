@@ -31,9 +31,16 @@ from .catalog import Catalog, Entry, parent_of
 from .encoders import Embedder, Reranker, VectorCache
 from .lemmas import MODEL as LEMMA_MODEL
 from .lemmas import Lemmatizer
-from .query import Glossary, UnitReference, unit_references
+from .query import DOCTORAL, STUDENTS, Glossary, Groups, UnitReference, unit_references
 
 INDEX_DIR = Path("data/index")
+# Przepisy dzieł innej grupy osób niż grupa z pytania (corpus/grupy.yaml) tracą tyle punktów oceny rerankera
+# (trafne przepisy mają ok. 10 pkt, a przepis Szkoły Doktorskiej o zmianie promotora wyprzedzał przepis regulaminu
+# studiów o 0,4 pkt). Przepis Szkoły Doktorskiej najwyżej o RIVAL_MARGIN niżej od najlepszego przepisu dla studentów
+# (przed obniżeniem — wśród trzech pierwszych) przy pytaniu bez wskazania grupy: sprawa dotyczy obu grup.
+GROUP_PENALTY = 3.0
+RIVAL_MARGIN = 1.5
+RIVAL_TOP = 3
 
 
 @dataclass
@@ -43,6 +50,7 @@ class SearchConfig:
     bm25: bool = True
     glossary: bool = True
     direct: bool = True
+    groups: bool = True  # obniżanie przepisów innej grupy osób niż grupa z pytania (corpus/grupy.yaml)
     depth: int = 100  # ile wyników każdej metody wchodzi do łączenia RRF
     candidates: int = 40  # ilu najlepszych kandydatów po RRF ocenia reranker
     top_k: int = 10
@@ -59,6 +67,9 @@ class Hit:
     reason: str  # „wyszukiwanie”, „wskazany w pytaniu”, „ten sam paragraf: …”, „odesłanie z: …”
     ranks: dict[str, int] = field(default_factory=dict)  # miejsce w poszczególnych rankingach (od 1)
     upcoming: bool = False  # przepis przyjęty, ale w wybranym dniu jeszcze nieobowiązujący
+    # Ustęp, do którego odsyła przepis z wyników („osoba, o której mowa w ust. 1”): bez niego nie wiadomo, kogo
+    # przepis dotyczy, więc zostaje w prompcie także przy przekroczeniu budżetu.
+    required: bool = False
 
 
 @dataclass
@@ -73,6 +84,10 @@ class SearchResult:
     cohort_hits: list[Hit]  # trafne przepisy zależne od rocznika, gdy rocznik nie jest znany
     best_score: float | None  # najwyższa ocena rerankera wśród wyników
     seconds: dict[str, float]
+    groups: list[str] = field(default_factory=list)  # grupy osób wskazane w pytaniu (corpus/grupy.yaml)
+    # Przepisy Szkoły Doktorskiej równie trafne jak przepisy dla studentów, gdy pytanie nie wskazuje grupy: odpowiedź
+    # ma rozróżnić obie grupy.
+    rivals: list[Hit] = field(default_factory=list)
 
     @property
     def needs_cohort(self) -> bool:
@@ -97,6 +112,8 @@ class Searcher:
         self.bm25 = BM25(self._doc_lemmas())
         self.refs = _load_refs(db_path)
         self.narrow = self._narrow_scopes()
+        self.groups = Groups.load()
+        self.entry_group = [self.groups.of_work.get(entry.work, "wspolne") for entry in self.catalog.entries]
         self.embedder: Embedder | None = None
         self.reranker: Reranker | None = None
         self.use_embedder(self.config.embedder)
@@ -175,10 +192,18 @@ class Searcher:
         candidates = list(dict.fromkeys(index for index in suggested + fused if index not in forced))
         candidates = candidates[: config.candidates + len(suggested)]
         scores: dict[int, float] = {}
+        asked = self.groups.asked(question) if config.groups else set()
+        rival_indices: list[int] = []
         if self.reranker is not None and candidates:
             passages = [self.passage(self.catalog.entries[index]) for index in candidates]
             scores = dict(zip(candidates, self.reranker.scores(query, passages).tolist()))
             candidates.sort(key=lambda index: -scores[index])
+            if config.groups:
+                rival_indices = self._rivals(candidates, scores, asked)
+                demoted = self.groups.demoted(asked)
+                adjusted = {index: scores[index] - (GROUP_PENALTY if self.entry_group[index] in demoted else 0.0)
+                            for index in candidates}
+                candidates.sort(key=lambda index: -adjusted[index])
             clock.lap("reranker")
 
         ordered = forced + candidates
@@ -200,8 +225,21 @@ class Searcher:
         context = self._context(hits, allowed | upcoming, upcoming)
         clock.lap("kontekst")
         best = max((scores[index] for index in found if index in scores), default=None)
+        rivals = [hit for hit in hits if hit.entry.provision in {self.catalog.entries[i].provision for i in rival_indices}]
         return SearchResult(question, day, cohort, expansions, references, hits, context, cohort_hits, best,
-                            clock.laps)
+                            clock.laps, sorted(asked), rivals)
+
+    def _rivals(self, ranked: list[int], scores: dict[int, float], asked: set[str]) -> list[int]:
+        """Przepisy Szkoły Doktorskiej wśród `RIVAL_TOP` pierwszych wyników, gdy najlepszy przepis dla studentów
+        (też wśród pierwszych) jest od nich słabszy najwyżej o `RIVAL_MARGIN` — przy pytaniu bez wskazania grupy
+        („Czy mogę zmienić promotora?”: oba regulaminy mają taki przepis)."""
+        if asked:
+            return []
+        student = next((index for index in ranked[: RIVAL_TOP + 2] if self.entry_group[index] == STUDENTS), None)
+        if student is None:
+            return []
+        return [index for index in ranked[:RIVAL_TOP] if self.entry_group[index] == DOCTORAL
+                and scores[student] >= scores[index] - RIVAL_MARGIN]
 
     def passage(self, entry: Entry) -> str:
         """Tekst przepisu dla rerankera: najpierw treść, potem dokument, rozdział i oznaczenie. Z nagłówkiem na
@@ -276,6 +314,17 @@ class Searcher:
         seen = {hit.entry.provision for hit in hits}
         budget = self.config.context_chars
         context: list[Hit] = []
+        # Najpierw ustępy, do których odsyłają wyniki („Osoba, o której mowa w ust. 1, podlega…”): bez nich model
+        # odnosił art. 325 ust. 2 (cudzoziemcy zatrudnieni w uczelni) do studenta. Poza budżetem kontekstu.
+        for hit in hits:
+            mask = allowed & (upcoming if hit.upcoming else ~upcoming)
+            for unit in referenced_units(hit.entry):
+                for index in self._unit_entries(hit.entry.work, unit, mask):
+                    candidate = self.catalog.entries[index]
+                    if candidate.provision not in seen and len(candidate.text) <= REQUIRED_CHARS:
+                        seen.add(candidate.provision)
+                        context.append(Hit(candidate, 0.0, f"odesłanie z: {hit.entry.label}",
+                                           upcoming=bool(upcoming[index]), required=True))
         for hit in hits:
             entry = hit.entry
             mask = allowed & (upcoming if hit.upcoming else ~upcoming)
@@ -315,6 +364,28 @@ _UNIVERSITY = re.compile(r"\s*\b(?:(?:na|w|przez|dla|od)\s+)?(?:Politechni\w+\s+
 _COMMON_SCOPE = {"student", "studia", "studium", "semestr", "stopień", "pierwszy", "drugi", "stacjonarny",
                  "niestacjonarny", "wydział"}
 _ORDINAL_ALIASES = {"szósty": {"6", "vi"}, "siódmy": {"7", "vii"}, "ósmy": {"8", "viii"}}
+
+
+REQUIRED_CHARS = 3000  # dłuższy ustęp odsyłania trafia tylko jako zwykły kontekst
+# „o której mowa w ust. 1”, „o których mowa w ust. 1 i 2” — ustęp tej samej jednostki; bez odesłań do innych aktów
+# („w ust. 1 ustawy …”) i do ustępów innych artykułów („w art. 66 ust. 1” nie pasuje: „w” stoi przed „art.”).
+_SAME_UNIT_REFERENCE = re.compile(
+    r"o\s+któr\w+\s+mowa\s+w\s+ust\.\s*(\d+[a-z]?)((?:\s*(?:,|i|oraz|lub)\s*\d+[a-z]?)*)"
+    r"(?![\w.]*\s*(?:pkt\s*\d+\w*\s*)?(?:ustaw|rozporządz|regulamin|zarządz|uchwał|statut|kodeks))", re.IGNORECASE)
+
+
+def referenced_units(entry: Entry) -> list[str]:
+    """Ustępy tej samej jednostki, do których odsyła przepis („Osoba, o której mowa w ust. 1, …” w art. 325 ust. 2
+    → „art325/ust1”). Tylko przepisy podzielone na ustępy."""
+    if "/ust" not in entry.unit:
+        return []
+    found = []
+    for match in _SAME_UNIT_REFERENCE.finditer(entry.text):
+        for number in [match.group(1), *re.findall(r"\d+[a-z]?", match.group(2) or "")]:
+            unit = f"{entry.parent}/ust{number}"
+            if unit != entry.unit and unit not in found:
+                found.append(unit)
+    return found
 
 
 def expanded_query(question: str, expansions: list[str]) -> str:

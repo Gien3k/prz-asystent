@@ -192,7 +192,10 @@ def _cohort_table(docs: list[Document], today: date, report: WorkReport) -> list
 
 
 def _eli_summary(docs: list[Document], today: date) -> list[str]:
-    base = next(document for document in docs if document.role == "akt_bazowy")
+    base = next((document for document in docs if document.role == "akt_bazowy"), None)
+    if base is None:  # wyciąg (`current_only`): sam tekst ujednolicony, bez aktu bazowego i zmian
+        unified = next((d for d in docs if d.role == "tekst_ujednolicony"), None)
+        return [f"Wyciąg z tekstu ujednoliconego: `{unified.filename}` ({unified.note})."] if unified else []
     consolidated = sorted((d for d in docs if d.role == "tekst_jednolity"), key=lambda d: d.act_date or date.min)
     unified = next((d for d in docs if d.role == "tekst_ujednolicony"), None)
     latest = consolidated[-1].act_date if consolidated else None

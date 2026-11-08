@@ -1,0 +1,59 @@
+# Grupy osób, których dotyczą dzieła korpusu (Etap E, audyt pokrycia 4.3; 8.11.2026). Używane w wyszukiwaniu
+# (retrieval/query.py: Groups): przepisy z dzieł innej grupy niż grupa z pytania schodzą niżej w rankingu.
+# Grupy: studenci, doktoranci, podyplomowe (słuchacze studiów podyplomowych), pracownicy, wspolne (wszyscy).
+dziela:
+  studenci: [regulamin-studiow, regulamin-swiadczen, zasady-oplat, oplaty-powtarzanie, wysokosc-oplat,
+             swiadczenia-ustalenia, stypendium-wlasny-fundusz, stypendium-ministra, organizacja-roku, rekrutacja,
+             praktyki-studenckie, prace-dyplomowe, samorzad-studencki, erasmus, centrum-jezykow-obcych,
+             cjo-lektoraty, csa-wychowanie-fizyczne, rzecznik-praw-studentow]
+  doktoranci: [regulamin-szkoly-doktorskiej, rekrutacja-szkola-doktorska, stopien-doktora]
+  podyplomowe: [regulamin-studiow-podyplomowych]
+  pracownicy: [regulamin-pracy, regulamin-wynagradzania, wynagrodzenie-profesora, stopien-habilitacja]
+  wspolne: [statut, ustawa-pswin, rozporzadzenie-studia, domy-studenckie, regulamin-organizacyjny,
+            ksztalcenie-na-odleglosc, przeciwdzialanie-mobbingowi, biblioteka, bon, prawa-autorskie, dyscyplinarne,
+            ubezpieczenie-zdrowotne]
+
+# Wyrażenia regularne (bez rozróżniania wielkości liter): słowa pytania, które wskazują grupę osoby pytającej
+# albo sprawy. Pytanie bez żadnego z nich traktujemy jak pytanie studenta, ale bez obniżania przepisów pracowników.
+wyrazy:
+  studenci:
+    - \binżynier[kc]  # „inżynierka”, „po inżynierce” (oboczność k : c)
+    - \bmagister[kc]
+    - \blicencja[tc]
+    - \bdziekan[kc]
+    - \bwarun(?!k)
+    - \bstudent(?!\w*\s+(?:studiów\s+)?podyplom)
+    - \bstudi\w*\s+(?:pierwszego|drugiego|I|II)\s+stopnia
+    - \bjednolit\w*\s+studi
+    - \blegitymacj\w*\s+studenck
+    - \blegitk
+    - \bdług\w*\s+(?:ECTS|dopuszczaln)
+  doktoranci:
+    - \bdoktorant
+    - \bdoktorsk
+    - \bdoktora[tc]  # „doktorat”, „na doktoracie”; nie „stopień doktora”
+    - \bszko[łl]\w*\s+doktorsk
+    - \bocen\w*\s+śródokresow
+    - \bindywidualn\w*\s+plan\w*\s+badawcz
+    - \bIPB\b
+    - \bpromotor\w*\s+pomocnicz
+  podyplomowe:
+    - podyplom
+    - \bsłuchacz
+  pracownicy:
+    - \bpensum
+    - \badiunkt
+    - \bprofesor
+    - \bnauczyciel\w*\s+akademick
+    - \bpracowni(?:k|cy|ka|ków|kom|kowi)\b
+    - \burlop\w*\s+(?:naukow|wypoczynkow|dla\s+poratowania)
+    - \bocen\w*\s+okresow
+    - \bwynagrodze
+    - \bpensj
+    - \bzarob
+    - \betat
+    - \bzatrudni
+    - \bhabilit
+    - \bumow\w*\s+o\s+prac
+    - \bgodzin\w*\s+ponadwymiarow
+    - \bwykładowc

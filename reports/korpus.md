@@ -36,6 +36,14 @@ Daty wejścia w życie sprawdzone drugi raz przez Bielika: 49 aktów.
 | [Regulamin Samorządu Studenckiego Politechniki Rzeszowskiej wraz z Ordynacją wyborczą](#samorzad-studencki) | 2 | 1 | 2 |
 | [Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość (zarządzenie Rektora nr 37/2014)](#ksztalcenie-na-odleglosc) | 1 | 0 | 1 |
 | [Księga Jakości Centrum Języków Obcych Politechniki Rzeszowskiej (lektoraty, zaliczenia i egzaminy z języków obcych)](#centrum-jezykow-obcych) | 1 | 1 | 2 |
+| [Regulamin korzystania ze zbiorów i usług Centrum Informacyjno-Bibliotecznego Politechniki Rzeszowskiej (załącznik do zarządzenia Rektora nr 118/2024)](#biblioteka) | 1 | 1 | 1 |
+| [Egzaminy lektoratowe z języków obcych — informacja Centrum Języków Obcych Politechniki Rzeszowskiej (strona WWW)](#cjo-lektoraty) | 2 | 2 | 1 |
+| [Wychowanie fizyczne i Alternatywne Formy Wychowania Fizycznego — informacja Centrum Sportu Akademickiego Politechniki Rzeszowskiej (strony WWW)](#csa-wychowanie-fizyczne) | 2 | 1 | 0 |
+| [Rzecznik Praw Studentów Politechniki Rzeszowskiej (zarządzenia Rektora nr 92/2021 i 103/2024, strona uczelni)](#rzecznik-praw-studentow) | 3 | 1 | 0 |
+| [Regulamin zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz komercjalizacji w Politechnice Rzeszowskiej (uchwała Senatu nr 51/2020)](#prawa-autorskie) | 1 | 1 | 1 |
+| [Wsparcie osób z niepełnosprawnościami na Politechnice Rzeszowskiej — regulamin wykorzystania dotacji i regulamin wypożyczalni urządzeń specjalistycznych (Biuro ds. Osób z Niepełnosprawnościami)](#bon) | 4 | 1 | 4 |
+| [Odpowiedzialność dyscyplinarna studentów i doktorantów Politechniki Rzeszowskiej — komisje dyscyplinarne, rzecznik dyscyplinarny i mediator (uchwały Senatu i zarządzenia Rektora)](#dyscyplinarne) | 6 | 1 | 0 |
+| [Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wyciąg — ubezpieczenie zdrowotne studentów i doktorantów)](#ubezpieczenie-zdrowotne) | 1 | 0 | 1 |
 
 
 <a id="regulamin-studiow"></a>
@@ -1204,3 +1212,169 @@ Akty zmieniające: 2. Zmiany z terminem późniejszym niż ostatni tekst jednoli
 
 - `ksiega_jakosci_cjo_prz_kwiecien_2026.docx`: uwaga: poza korpusem do decyzji: dokument zastrzega „Kopiowanie i rozpowszechnianie bez pisemnej zgody właściciela jest zabronione” (Centrum Języków Obcych), a asystent cytuje treść dokumentów
 - `ksiega_jakosci_cjo_prz_kwiecien_2026.docx`: sprawdzone ręcznie: nierozpoznana rola dokumentu
+
+<a id="biblioteka"></a>
+
+## Regulamin korzystania ze zbiorów i usług Centrum Informacyjno-Bibliotecznego Politechniki Rzeszowskiej (załącznik do zarządzenia Rektora nr 118/2024)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| 2024-12-06 | Zarządzenie nr 118/2024 | załącznik | — | — | `regulamin_cib-1.pdf` |
+
+### Informacje
+
+- `regulamin_cib-1.pdf`: uwaga: załącznik do zarządzenia Rektora nr 118/2024 z 6.12.2024 (data z opisu pliku na stronie CIB)
+
+<a id="cjo-lektoraty"></a>
+
+## Egzaminy lektoratowe z języków obcych — informacja Centrum Języków Obcych Politechniki Rzeszowskiej (strona WWW)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| — | Egzamin lektoratowy z języka obcego na poziomie B2 — zasady (Centrum Języków Obcych) | załącznik | — | — | `lektoratowe.txt` |
+| — | Wybór języka obcego na studiach drugiego stopnia (Centrum Języków Obcych) | załącznik | — | — | `wybor-jezyka-obcego-na-studiach-uzupelniajacych.txt` |
+
+### Do przejrzenia
+
+- `wybor-jezyka-obcego-na-studiach-uzupelniajacych.txt`: skan bez warstwy tekstowej: wymaga OCR
+
+### Informacje
+
+- `wybor-jezyka-obcego-na-studiach-uzupelniajacych.txt`: uwaga: pominięty: strona nie ma bloku treści
+
+<a id="csa-wychowanie-fizyczne"></a>
+
+## Wychowanie fizyczne i Alternatywne Formy Wychowania Fizycznego — informacja Centrum Sportu Akademickiego Politechniki Rzeszowskiej (strony WWW)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| — | Alternatywne Formy Wychowania Fizycznego — zaliczenie WF przy zwolnieniu lekarskim lub niepełnosprawności (Centrum Sportu Akademickiego) | załącznik | — | — | `alternatywne-formy-wychowania-fizycznego.txt` |
+| — | Wychowanie fizyczne — zasady przedmiotu (Centrum Sportu Akademickiego) | załącznik | — | — | `wychowanie-fizyczne.txt` |
+
+<a id="rzecznik-praw-studentow"></a>
+
+## Rzecznik Praw Studentów Politechniki Rzeszowskiej (zarządzenia Rektora nr 92/2021 i 103/2024, strona uczelni)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| — | Rzecznik Praw Studentów — kto pełni funkcję, kontakt i dyżur (strona uczelni) | załącznik | — | — | `rzecznik-praw-studentow.txt` |
+| 2021-09-30 | Zarządzenie nr 92/2021 | załącznik | — | — | `zarzadzenie_nr_92_rektora_prz_z_30_09_2021_w_spr_rzecznika_praw_studentow.pdf` |
+| 2024-10-17 | Zarządzenie nr 103/2024 | załącznik | — | — | `zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow.pdf` |
+
+<a id="prawa-autorskie"></a>
+
+## Regulamin zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz komercjalizacji w Politechnice Rzeszowskiej (uchwała Senatu nr 51/2020)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+| 2020-11-26 | Uchwała nr 51/2020 (akt bazowy) | ✔ tekst w akcie bazowym `7_uchwala_nr_51_2020.pdf` |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| 2020-11-26 | Uchwała nr 51/2020 | akt bazowy | 2020-11-26 | — | `7_uchwala_nr_51_2020.pdf` |
+
+### Informacje
+
+- `7_uchwala_nr_51_2020.pdf`: uwaga: Mimo tytułu („w sprawie zmian w Regulaminie…”) uchwała zatwierdza cały nowy Regulamin (załącznik) i uchyla uchwałę nr 74/2019, więc to pełny tekst regulacji, a nie akt zmieniający.
+
+<a id="bon"></a>
+
+## Wsparcie osób z niepełnosprawnościami na Politechnice Rzeszowskiej — regulamin wykorzystania dotacji i regulamin wypożyczalni urządzeń specjalistycznych (Biuro ds. Osób z Niepełnosprawnościami)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+| 2021-01-12 | Zarządzenie nr 3/2021 (akt bazowy) | ✔ tekst w akcie bazowym `zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm.pdf` |
+| 2023-01-01 | Zarządzenie nr 113/2022 (zmiana) | ◐ akt wspomina tekst jednolity: do wyodrębnienia z `zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31.docx` |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| — | Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami prowadzonej przez Biuro ds. Osób z Niepełnosprawnościami (załącznik do zarządzenia Rektora nr 54/2021) | załącznik | — | — | `zal_regul_wypozycz_urzadzen.pdf` |
+| 2021-01-12 | Zarządzenie nr 3/2021 | akt bazowy | 2021-01-12 | — | `zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm.pdf` |
+| 2021-05-19 | Zarządzenie nr 54/2021 | załącznik | — | — | `zarzadzenie_nr_54_rektora_prz_z_19_05_2021_w_spr_wprow_regul_wypozycz_urzadzen_specjalist_dla_osob_z_niepelnospr-1-1.pdf` |
+| 2022-12-30 | Zarządzenie nr 113/2022 | zmiana | 2023-01-01 | 2023-01-01 | `zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31.docx` |
+
+### Informacje
+
+- `zal_regul_wypozycz_urzadzen.pdf`: uwaga: obowiązuje od wejścia w życie zarządzenia 54/2021 (z dniem podpisania, 19.05.2021)
+- `zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm.pdf`: uwaga: opis pliku na stronie BON jest zniekształcony; numer i tytuł z treści
+- `zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31.docx`: stosowanie od 2023-01-01: klauzula „z mocą od” w akcie
+- `zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31.docx`: uwaga: „wchodzi w życie z dniem podpisania z mocą obowiązującą od dnia 1 stycznia 2023 r.”
+
+<a id="dyscyplinarne"></a>
+
+## Odpowiedzialność dyscyplinarna studentów i doktorantów Politechniki Rzeszowskiej — komisje dyscyplinarne, rzecznik dyscyplinarny i mediator (uchwały Senatu i zarządzenia Rektora)
+
+### Oś czasu
+
+| Od | Zdarzenie | Tekst do indeksu |
+|---|---|---|
+| 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| 2024-09-26 | Uchwała nr 49/2024 | załącznik | — | — | `14_uchwala_senatu_49_2024_kom_dysc_ds_stud_i_doktor_2.pdf` |
+| 2024-09-26 | Uchwała nr 50/2024 | załącznik | — | — | `15__uchwala_50_2024_ws_powolania_odwolawczej_komisji_dyscyplinarnej_do_spraw_studentow_i_doktorantow_3.pdf` |
+| 2024-10-30 | Zarządzenie nr 105/2024 | załącznik | — | — | `zarzadzenie_nr_105_rektora_prz_z_30_10_2024_w_spr_powol_mediatora_prz.pdf` |
+| 2025-01-30 | Uchwała nr 101/2025 | załącznik | — | — | `uchwala_nr_101_2025.pdf` |
+| 2025-01-30 | Uchwała nr 102/2025 | załącznik | — | — | `uchwala_nr_102_2025.pdf` |
+| 2026-10-06 | Zarządzenie nr 75/2026 | załącznik | — | — | `zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor.pdf` |
+
+<a id="ubezpieczenie-zdrowotne"></a>
+
+## Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wyciąg — ubezpieczenie zdrowotne studentów i doktorantów)
+
+Wyciąg z tekstu ujednoliconego: `D20042135Lj.pdf` (wyciąg: tekst ujednolicony Kancelarii Sejmu, stan na 2026-10-27, bez wcześniejszych brzmień).
+
+### Dokumenty w korpusie
+
+| Data aktu | Akt | Rola | Wejście w życie | Stosowanie od | Plik |
+|---|---|---|---|---|---|
+| 2004-08-27 | Dz.U. 2004 nr 210 poz. 2135 | tekst ujednolicony | — | — | `D20042135Lj.pdf` |
+
+### Informacje
+
+- `D20042135Lj.pdf`: uwaga: wyciąg: tekst ujednolicony Kancelarii Sejmu, stan na 2026-10-27, bez wcześniejszych brzmień

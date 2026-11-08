@@ -144,6 +144,44 @@ works:
     title: Księga Jakości Centrum Języków Obcych Politechniki Rzeszowskiej (lektoraty, zaliczenia i egzaminy z języków obcych)
     short: Centrum Języków Obcych  # w aplikacji
     versioning: czas
+  # Etap E poprawek po audycie pokrycia (8.11.2026, reports/audyt-pokrycia-i-pytan.md, sekcja 1).
+  biblioteka:
+    title: Regulamin korzystania ze zbiorów i usług Centrum Informacyjno-Bibliotecznego Politechniki Rzeszowskiej (załącznik do zarządzenia Rektora nr 118/2024)
+    short: Regulamin biblioteki (CIB)  # w aplikacji
+    versioning: czas
+  cjo-lektoraty:
+    title: Egzaminy lektoratowe z języków obcych — informacja Centrum Języków Obcych Politechniki Rzeszowskiej (strona WWW)
+    short: Centrum Języków Obcych (strona WWW)  # w aplikacji
+    versioning: czas
+  csa-wychowanie-fizyczne:
+    title: Wychowanie fizyczne i Alternatywne Formy Wychowania Fizycznego — informacja Centrum Sportu Akademickiego Politechniki Rzeszowskiej (strony WWW)
+    short: Centrum Sportu Akademickiego (strona WWW)  # w aplikacji
+    versioning: czas
+  rzecznik-praw-studentow:
+    title: Rzecznik Praw Studentów Politechniki Rzeszowskiej (zarządzenia Rektora nr 92/2021 i 103/2024, strona uczelni)
+    short: Rzecznik Praw Studentów  # w aplikacji
+    versioning: czas
+  prawa-autorskie:
+    title: Regulamin zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz komercjalizacji w Politechnice Rzeszowskiej (uchwała Senatu nr 51/2020)
+    short: Regulamin praw autorskich i komercjalizacji  # w aplikacji
+    versioning: czas
+  bon:
+    title: Wsparcie osób z niepełnosprawnościami na Politechnice Rzeszowskiej — regulamin wykorzystania dotacji i regulamin wypożyczalni urządzeń specjalistycznych (Biuro ds. Osób z Niepełnosprawnościami)
+    short: Wsparcie osób z niepełnosprawnościami (BON)  # w aplikacji
+    versioning: czas
+  dyscyplinarne:
+    title: Odpowiedzialność dyscyplinarna studentów i doktorantów Politechniki Rzeszowskiej — komisje dyscyplinarne, rzecznik dyscyplinarny i mediator (uchwały Senatu i zarządzenia Rektora)
+    short: Sprawy dyscyplinarne i mediacja  # w aplikacji
+    versioning: czas
+  ubezpieczenie-zdrowotne:
+    title: Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wyciąg — ubezpieczenie zdrowotne studentów i doktorantów)
+    short: Ustawa o świadczeniach opieki zdrowotnej (wyciąg)  # w aplikacji
+    versioning: czas
+    # Tylko przepisy o studentach i doktorantach (structure/documents.py: select_units): kto podlega ubezpieczeniu
+    # (art. 66 ust. 1 pkt 20 z wyłączeniem cudzoziemców z art. 3 ust. 2 pkt 1), członek rodziny do 26 lat (art. 5
+    # pkt 3, art. 66 ust. 2), składka i prawo do świadczeń po studiach (art. 67), początek i koniec obowiązku
+    # (art. 73 pkt 4), zgłoszenie przez uczelnię (art. 75 ust. 4). Art. 86 ust. 1 pkt 6 jest dziś uchylony.
+    units: [art3/ust2/pkt1, art5/pkt3, art66/ust1/pkt20, art66/ust2, art67/ust1, art67/ust5, art73/pkt4, art75/ust4]
 
 bip_pages:
   - path: /akty-prawne/regulaminy/regulaminy-studiow
@@ -480,6 +518,85 @@ bip_pages:
         role: zalacznik
     skip_unmatched: true
 
+  # Etap E poprawek po audycie pokrycia (8.11.2026). Strony jednostek z zasadami podanymi tylko w HTML (`content`)
+  # to informacja jednostki, a nie akt prawny (`unit_info`: nazwa jednostki; dzień pobrania zapisuje sync). Okres:
+  # bieżący rok akademicki, jak przy stronach Erasmusa.
+  # Biblioteka: regulamin CIB (załącznik do zarządzenia 118/2024); osobny plik z rozdziałem 1 to ten sam tekst.
+  - url: https://biblio.prz.edu.pl/zasady-korzystania/regulamin-centrum-informacyjno-bibliotecznego
+    rules:
+      - match: ^regulamin_cib
+        work: biblioteka
+        role: zalacznik
+    skip_unmatched: true
+  - url: https://cjo.prz.edu.pl/egzaminy-uczelniane/lektoratowe
+    work: cjo-lektoraty
+    content: true
+    title: Egzamin lektoratowy z języka obcego na poziomie B2 — zasady (Centrum Języków Obcych)
+    valid_from: 2026-10-01
+    unit_info: Centrum Języków Obcych
+  # Strona o wyborze języka na studiach II stopnia (8.11.2026) ma tylko menu, bez własnej treści: sync ją pomija.
+  - url: https://cjo.prz.edu.pl/studenci/wybor-jezyka-obcego-na-studiach-uzupelniajacych
+    work: cjo-lektoraty
+    content: true
+    title: Wybór języka obcego na studiach drugiego stopnia (Centrum Języków Obcych)
+    valid_from: 2026-10-01
+    unit_info: Centrum Języków Obcych
+  - url: https://csa.prz.edu.pl/dydaktyka/wychowanie-fizyczne
+    work: csa-wychowanie-fizyczne
+    content: true
+    title: Wychowanie fizyczne — zasady przedmiotu (Centrum Sportu Akademickiego)
+    valid_from: 2026-10-01
+    unit_info: Centrum Sportu Akademickiego
+  - url: https://csa.prz.edu.pl/dydaktyka/wychowanie-fizyczne/alternatywne-formy-wychowania-fizycznego
+    work: csa-wychowanie-fizyczne
+    content: true
+    title: Alternatywne Formy Wychowania Fizycznego — zaliczenie WF przy zwolnieniu lekarskim lub niepełnosprawności (Centrum Sportu Akademickiego)
+    valid_from: 2026-10-01
+    unit_info: Centrum Sportu Akademickiego
+  # Rzecznik Praw Studentów: kto pełni funkcję i kontakt (treść strony) oraz zarządzenia o ustanowieniu funkcji
+  # i powołaniu — samodzielne dokumenty, bo powołanie nie zastępuje zasad z zarządzenia 92/2021.
+  - url: https://w.prz.edu.pl/uczelnia/dobre-praktyki/rzecznik-praw-studentow
+    work: rzecznik-praw-studentow
+    content: true
+    title: Rzecznik Praw Studentów — kto pełni funkcję, kontakt i dyżur (strona uczelni)
+    valid_from: 2026-10-01
+    unit_info: Politechnika Rzeszowska, strona „Rzecznik Praw Studentów”
+  - url: https://w.prz.edu.pl/uczelnia/dobre-praktyki/rzecznik-praw-studentow
+    rules:
+      - match: ^zarzadzenie_nr_(92|103)_rektora
+        work: rzecznik-praw-studentow
+        role: zalacznik
+    skip_unmatched: true
+  - path: /akty-prawne/regulaminy/regulamin-zarzadzania-prawami-autorskimi
+    work: prawa-autorskie
+  # BON: regulamin wykorzystania dotacji (zarządzenie 113/2022 zastępuje 3/2021) i wypożyczalnia urządzeń
+  # (zarządzenie 54/2021 z regulaminem — samodzielne dokumenty obok regulaminu dotacji). Bez zarządzeń o strukturze
+  # organizacyjnej, aktów ogólnopolskich (Konstytucja, konwencja, ustawa o dostępności), wzorów umów i wniosków.
+  - url: https://bon.prz.edu.pl/akty-prawne-i-dokumenty
+    rules:
+      - match: ^zarzadzenie_nr_(3|113)_rektora
+        work: bon
+        role: akt_bazowy  # opisy plików na stronie są zniekształcone („_NR_3/2021_Rektora…”)
+      - match: ^zarzadzenie_nr_54_rektora|^zal_regul_wypozycz
+        work: bon
+        role: zalacznik
+    skip_unmatched: true
+  # Sprawy dyscyplinarne studentów i doktorantów: komisje (uchwały Senatu 49 i 50/2024 ze zmianami z 2025 r.),
+  # rzecznik dyscyplinarny (zarządzenie 75/2026; dawniej 130/2020) i mediator (zarządzenie 105/2024; dawniej 103/2021).
+  # Każdy akt to samodzielny dokument: powołania nie zastępują się nawzajem.
+  - url: https://w.prz.edu.pl/uczelnia/odpowiedzialnosc-dyscyplinarna/studenci
+    rules:
+      - match: \.pdf$
+        work: dyscyplinarne
+        role: zalacznik
+    skip_unmatched: true
+  - url: https://w.prz.edu.pl/uczelnia/dobre-praktyki/mediatorzy
+    rules:
+      - match: ^zarzadzenie_nr_105_rektora
+        work: dyscyplinarne
+        role: zalacznik
+    skip_unmatched: true
+
 eli_acts:
   - eli: DU/2018/1668
     work: ustawa-pswin
@@ -493,3 +610,8 @@ eli_acts:
   # w swiadczenia-ustalenia).
   - eli: DU/2019/658
     work: stypendium-ministra
+  # Ubezpieczenie zdrowotne studentów i doktorantów (Etap E, 8.11.2026): sam tekst ujednolicony, bez 240 aktów
+  # zmieniających; wybrane przepisy w `units` dzieła.
+  - eli: DU/2004/2135
+    work: ubezpieczenie-zdrowotne
+    current_only: true

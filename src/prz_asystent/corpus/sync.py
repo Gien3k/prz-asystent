@@ -31,26 +31,31 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--refresh", action="store_true", help="pobierz ponownie pliki, które są już lokalnie")
     parser.add_argument("--strony", nargs="+", metavar="FRAGMENT",
                         help="tylko strony BIP, których adres zawiera fragment; reszta spisu zostaje bez zmian")
+    parser.add_argument("--eli", nargs="+", metavar="FRAGMENT",
+                        help="tylko akty ELI, których identyfikator zawiera fragment (z --strony albo osobno)")
     args = parser.parse_args(argv)
+    partial = bool(args.strony or args.eli)
     sys.stdout.reconfigure(encoding="utf-8")
 
     sources = yaml.safe_load((CORPUS_DIR / "sources.yaml").read_text(encoding="utf-8"))
     works = sources["works"]
     pages = [page for page in sources["bip_pages"]
-             if not args.strony or any(part in (page.get("path") or page["url"]) for part in args.strony)]
+             if not partial or any(part in (page.get("path") or page["url"]) for part in args.strony or [])]
+    eli_acts = [entry for entry in sources["eli_acts"]
+                if not partial or any(part in entry["eli"] for part in args.eli or [])]
     documents: list[Document] = []
     client = PoliteClient()
     try:
         for page in pages:
             print(f"BIP {page.get('path') or page['url']}")
             documents += sync_bip_page(client, page, works, refresh=args.refresh)
-        for entry in sources["eli_acts"] if not args.strony else []:
+        for entry in eli_acts:
             print(f"ELI {entry['eli']}")
             documents += sync_eli_act(client, entry, refresh=args.refresh)
     finally:
         client.close()
 
-    if args.strony:
+    if partial:
         documents = _merge_pages(inventory.load(CORPUS_DIR / "inventory.yaml"), documents)
     # Ten sam plik bywa na kilku stronach BIP; zostawiamy pierwsze wystąpienie.
     unique: dict[str, Document] = {}
@@ -160,7 +165,8 @@ def sync_bip_page(
 def _content_document(client: PoliteClient, page: dict[str, Any], url: str, target_dir: Path) -> Document:
     """Treść samej strony jako dokument (`content: true`), gdy zasady są tylko w HTML, a pliki obok to skany albo
     menu boczne (np. stawki i zasady Erasmusa). Tekst zapisujemy przy każdym pobraniu do pliku .txt; okres z opcji
-    strony (`valid_from`, `valid_to`), tytuł z opcji `title`."""
+    strony (`valid_from`, `valid_to`), tytuł z opcji `title`. Opcja `unit_info` (nazwa jednostki, np. „Centrum
+    Języków Obcych”) oznacza informację jednostki ze strony WWW, a nie akt prawny: z dniem pobrania strony."""
     text = bip.page_content(client.get(url).text)
     stem = urlparse(url).path.strip("/").rsplit("/", 1)[-1]
     local = target_dir / f"{stem}.txt"
@@ -176,6 +182,8 @@ def _content_document(client: PoliteClient, page: dict[str, Any], url: str, targ
         role=page.get("role", "zalacznik"),
         label_valid_from=page.get("valid_from"),
         label_valid_to=page.get("valid_to"),
+        unit_info=page.get("unit_info"),
+        fetched=date.today() if page.get("unit_info") else None,
     )
     _describe_file(document, local)
     if not document.text_layer:
@@ -187,6 +195,14 @@ def sync_eli_act(client: PoliteClient, entry: dict[str, Any], refresh: bool) -> 
     work, base_eli = entry["work"], entry["eli"]
     target_dir = RAW_DIR / "eli" / base_eli.replace("/", "_")
     base = eli.act(client, base_eli)
+    if entry.get("current_only"):
+        # Wyciąg z ustawy spoza szkolnictwa wyższego (np. ubezpieczenie zdrowotne studentów): tylko obecne brzmienie
+        # z tekstu ujednoliconego, bez historii — akt ma setki zmian, a potrzebne są pojedyncze przepisy.
+        unified = _eli_document(client, work, base_eli, base, "tekst_ujednolicony", eli.UNIFIED, target_dir, refresh)
+        unified.note = (f"wyciąg: tekst ujednolicony Kancelarii Sejmu, stan na {base.get('changeDate', '')[:10]}, "
+                        "bez wcześniejszych brzmień")
+        unified.label_valid_from = _iso_date(base.get("changeDate"))
+        return [unified]
     documents = [_eli_document(client, work, base_eli, base, "akt_bazowy", eli.PUBLISHED, target_dir, refresh)]
     if eli.text_file(base, eli.UNIFIED):
         unified = _eli_document(client, work, base_eli, base, "tekst_ujednolicony", eli.UNIFIED, target_dir, refresh)

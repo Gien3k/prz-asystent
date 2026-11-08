@@ -57,6 +57,10 @@ class Document(BaseModel):
     sha256: str | None = None
     note: str | None = None
     verified: bool = False  # metadane sprawdzone przez człowieka
+    # Treść strony WWW jednostki (np. Centrum Języków Obcych), a nie akt prawny: nazwa jednostki i dzień pobrania
+    # strony — na karcie podstawy prawnej i przy przepisie dla modelu.
+    unit_info: str | None = None
+    fetched: date | None = None
 
 
 def save(documents: list[Document], path: Path) -> None:

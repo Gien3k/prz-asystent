@@ -67,6 +67,40 @@ class Glossary:
         return found
 
 
+GROUPS_PATH = Path("corpus/grupy.yaml")
+STUDENTS, DOCTORAL, POSTGRADUATE, STAFF = "studenci", "doktoranci", "podyplomowe", "pracownicy"
+
+
+class Groups:
+    """Grupy osób (corpus/grupy.yaml): których dzieł dotyczy pytanie. Przepisy dzieł innej grupy schodzą w rankingu
+    niżej: na „Czy mogę zmienić promotora?” albo „Mam warunek z matematyki” pierwsze były przepisy Szkoły
+    Doktorskiej i studiów podyplomowych (audyt pokrycia, pytania 1 i 17)."""
+
+    def __init__(self, works: dict[str, list[str]], cues: dict[str, list[str]]) -> None:
+        self.of_work = {work: group for group, members in works.items() for work in members}
+        self.cues = {group: [re.compile(pattern, re.IGNORECASE) for pattern in patterns]
+                     for group, patterns in cues.items()}
+
+    @classmethod
+    def load(cls, path: Path = GROUPS_PATH) -> Groups:
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        return cls(data.get("dziela", {}), data.get("wyrazy", {}))
+
+    def asked(self, question: str) -> set[str]:
+        """Grupy, które wskazują słowa pytania („inżynierka” → studenci, „pensum” → pracownicy)."""
+        return {group for group, patterns in self.cues.items() if any(p.search(question) for p in patterns)}
+
+    def demoted(self, asked: set[str]) -> set[str]:
+        """Grupy, których dzieła obniżamy: pytanie bez wskazania grupy (albo wprost studenta) to zwykle pytanie
+        studenta — niżej Szkoła Doktorska i studia podyplomowe, a przy pytaniu wprost o studenta także pracownicy.
+        Pytanie doktoranta obniża studia podyplomowe, słuchacza — Szkołę Doktorską, pracownika — studia podyplomowe."""
+        if not asked or asked == {STUDENTS}:
+            return {DOCTORAL, POSTGRADUATE} | ({STAFF} if asked else set())
+        if POSTGRADUATE in asked:
+            return {DOCTORAL} - asked
+        return {POSTGRADUATE} - asked
+
+
 def _inflected(word: str, term: str) -> bool:
     """Czy `word` to odmiana wyrazu `term`: temat (bez końcowej samogłoski) i typowa końcówka."""
     stem = term[:-1] if len(term) > 4 and term[-1] in _VOWELS else term

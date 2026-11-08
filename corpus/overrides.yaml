@@ -389,3 +389,43 @@ przeciwdzialanie-mobbingowi/regulamin_przeciwdzialania_mobbingowi_na_politechnic
     załącznik do zarządzenia nr 28/2025 Rektora z dnia 29 kwietnia 2025 r. (wchodzi w życie z dniem podpisania); od
     tej wersji regulamin obejmuje też dyskryminację
   verified: true
+
+# Etap E poprawek po audycie pokrycia (8.11.2026).
+biblioteka/regulamin_cib-1:
+  act_kind: zarządzenie
+  act_date: 2024-12-06
+  note: załącznik do zarządzenia Rektora nr 118/2024 z 6.12.2024 (data z opisu pliku na stronie CIB)
+  verified: true
+
+prawa-autorskie/7_uchwala_nr_51_2020:
+  role: akt_bazowy
+  note: >-
+    Mimo tytułu („w sprawie zmian w Regulaminie…”) uchwała zatwierdza cały nowy Regulamin (załącznik) i uchyla uchwałę
+    nr 74/2019, więc to pełny tekst regulacji, a nie akt zmieniający.
+  verified: true
+
+bon/zarzadzenie_nr_3_rektora_prz_z_12_01_2021_w_spr_regul_wykorzyst_dotacji_podm:
+  act_kind: zarządzenie
+  act_number: 3/2021
+  labels:
+    - Zarządzenie nr 3/2021 Rektora Politechniki Rzeszowskiej z dnia 12 stycznia 2021 r. w sprawie Regulaminu wykorzystania dotacji podmiotowej przeznaczonej na zadania związane z zapewnieniem osobom z niepełnosprawnościami warunków do pełnego udziału w procesie przyjmowania na studia, do szkół doktorskich, kształceniu na studiach i w szkołach doktorskich lub prowadzeniu działalności naukowej
+  note: opis pliku na stronie BON jest zniekształcony; numer i tytuł z treści
+  verified: true
+
+bon/zarzadzenie_nr_113_rektora_prz_z_30_12_2022_w_spr_regul_wykorzyst_dotacji_podm_przezn_na_zadania_zw_z_zapewn_osobom_z_niepelnospr_warun_do_pelnego_udz_w_proc_przyjm_na_studia_31-doc:
+  role: zmiana
+  act_kind: zarządzenie
+  act_number: 113/2022
+  amends: 3/2021
+  effective_from: 2023-01-01
+  labels:
+    - Zarządzenie nr 113/2022 Rektora Politechniki Rzeszowskiej z dnia 30 grudnia 2022 r. w sprawie zmian w Regulaminie wykorzystania dotacji podmiotowej przeznaczonej na zadania związane z zapewnieniem osobom z niepełnosprawnościami warunków do pełnego udziału w procesie przyjmowania na studia, do szkół doktorskich, kształceniu na studiach i w szkołach doktorskich lub prowadzeniu działalności naukowej
+  note: „wchodzi w życie z dniem podpisania z mocą obowiązującą od dnia 1 stycznia 2023 r.”
+  verified: true
+
+bon/zal_regul_wypozycz_urzadzen:
+  label_valid_from: 2021-05-19
+  labels:
+    - Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami prowadzonej przez Biuro ds. Osób z Niepełnosprawnościami (załącznik do zarządzenia Rektora nr 54/2021)
+  note: obowiązuje od wejścia w życie zarządzenia 54/2021 (z dniem podpisania, 19.05.2021)
+  verified: true
