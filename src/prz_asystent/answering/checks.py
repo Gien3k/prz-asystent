@@ -18,6 +18,7 @@ from pathlib import Path
 
 from ..retrieval.catalog import Catalog, Entry
 from ..versions.references import keyword_present
+from . import scoring
 from .prompt import Draft, Source, asks_one_requirement, people_heading, validity
 from .question import polish_date
 
@@ -88,12 +89,8 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
     labels: dict[str, list[int]] = {}
     for source in listed:
         labels.setdefault(" ".join(source.hit.entry.display.split()), []).append(source.number)
-    flat = " ".join(text.split())
-    for label, numbers_ in labels.items():
-        # Bez „§ 31 ust. 45”, „§ 31 ust. 4a” i bez „§ 31”, gdy po nim idzie „ust.” innego przepisu.
-        mentioned = re.search(re.escape(label) + r"(?!\d|[a-z]\b|\s*(?:ust|pkt|lit)\b)", flat)
-        if label.startswith(("§", "art.")) and len(numbers_) == 1 and mentioned:
-            citations.setdefault(numbers_[0], None)
+    for number in _named(text, labels):
+        citations.setdefault(number, None)
     to_repair = []
     for number in markers(text):
         if number in by_number:
@@ -112,8 +109,12 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
     to_repair += [f"forma zdradzająca płeć: „{match.group(0)}” — przepisz to zdanie bezosobowo (np. „po ukończeniu "
                   "studiów”, „osoba, która ukończyła”, „można”, „należy”)"
                   for match in _GENDERED.finditer(_BOTH_FORMS.sub(" ", text))]
+    # Usuwamy samo zgadywanie: bez prośby o zostawienie reszty Bielik wyrzucał cały tekst z cytatami i odpowiadał
+    # „podstawa: brak” (B012: „nie określają, czy siłownia jest za darmo”, bez tego, kto może z niej korzystać), co
+    # system bierze za odmowę.
     to_repair += [f"wniosek z tego, o czym przepisy milczą („{' '.join(match.group(0).split())}”): napisz wprost, że "
-                  "przepisy z listy tego nie określają, i nie zgaduj, jak jest" for match in _SILENCE.finditer(text)]
+                  "przepisy z listy tego nie określają, i nie zgaduj, jak jest; resztę odpowiedzi — to, co przepisy mówią "
+                  "o tej sprawie — zostaw z numerami przepisów i cytatami" for match in _SILENCE.finditer(text)]
     # Zasada 5: przepis, który jeszcze nie obowiązuje, tylko z datą wejścia w życie („Tak, dostaniesz…” bez daty
     # przedstawiało przyszłe brzmienie ustawy jak obowiązujące).
     future: dict[str, list[int]] = {}
@@ -125,9 +126,11 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
                   f"obowiązywać {day} r., i nie przedstawiaj ich jako obowiązujących" for day, group in future.items()]
     # Pytanie o jeden warunek („jaka średnia na dyplom z wyróżnieniem”), a przepis stawia kilka łącznie —
     # odpowiedź ma powiedzieć, że to nie jedyny warunek, i wymienić pozostałe. Samo polecenie Bielik pomijał.
+    named: set[int] = set()  # przepisy, o których warunki już prosimy (kolejne kontrole ich nie powtarzają)
     for number in citations:
         missing = partial_conditions(by_number[number].hit.entry.text, text)
         if missing:
+            named.add(number)
             to_repair.append(f"przepis [{number}] stawia kilka warunków, które trzeba spełnić łącznie, a odpowiedź "
                              f"podaje tylko część z nich: dopisz, że to nie jedyny warunek, i wymień pozostałe jako "
                              f"listę, każdy w osobnej linii zaczynającej się od „- ” "
@@ -143,11 +146,16 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
                                  f"wymienia je w jednym zdaniu: zapisz te warunki jako listę, każdy w osobnej linii "
                                  f"zaczynającej się od „- ”, bez zmiany ich treści i z numerem przepisu")
                 break
+    # Ogólnik zamiast warunków („spełnić inne wymagania określone w przepisach (§ 31 ust. 4)”), choć przepis je wymienia.
+    for problem, number in vague_conditions(text, listed, citations, labels, context):
+        if number not in named:
+            to_repair.append(problem)
+            named.add(number)
     # Pytanie o próg („jaką średnią trzeba mieć, żeby dostać stypendium rektora”), a warunki łączne tej samej sprawy
     # stoją w innym przepisie z listy, którego odpowiedź nie cytuje (miejsce na liście rankingowej, zaliczony rok).
     if asks_one_requirement(context) and not any("warunków, które trzeba" in problem for problem in to_repair):
         for source in listed:
-            if source.number in citations:
+            if source.number in citations or source.number in named:
                 continue
             found = joint_conditions(source.hit.entry.text)
             if found is None or len(_stems(found[0]) & _stems(context) - _GENERIC) < 2:
@@ -155,17 +163,39 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
             if all(not _covered(point, found[0], text) for point in found[1]):
                 # Jednym zdaniem i razem ze wstępem („zajmie odpowiednie miejsce na liście rankingowej oraz …”):
                 # przepisywanie wszystkich punktów wydłużało odpowiedź i gubiło to, co we wstępie.
-                lead = re.sub(r"^\s*\d+[a-z]?\.\s*", "", found[0].rsplit("\n", 1)[-1]).strip()
+                lead = _lead(found)
                 if re.search(r"\bodpowiednio\b", lead, re.IGNORECASE):
                     # „spełni odpowiednio następujące warunki”: punkty zależą od sytuacji (roku studiów); wyliczone
-                    # w prośbie trafiały do odpowiedzi jako warunki obowiązujące wszystkich naraz.
-                    what = f"Streść jednym zdaniem sam wstęp przepisu, bez wyliczania jego punktów: „{lead}”."
+                    # w prośbie trafiały do odpowiedzi jako warunki obowiązujące wszystkich naraz, a prośba
+                    # o streszczenie wstępu — wklejała cały przepis. Prosimy tylko o to, czego brakuje.
+                    wanted = _essence(found, text)
+                    if not wanted:
+                        continue
+                    what = "Dopisz " + " oraz ".join(wanted) + "."
                 else:
                     what = f"Przepis: „{lead}” ({'; '.join(_beginning(point, 8) for point in found[1])})."
                 to_repair.append(f"przepis [{source.number}] stawia dla tej sprawy jeszcze inne warunki, a odpowiedź "
                                  f"ich nie podaje: dopisz jednym zdaniem, że to nie jedyny warunek i od czego jeszcze to "
                                  f"zależy, z odwołaniem [{source.number}]. {what}")
+                named.add(source.number)
                 break
+    # Próg w sprawie rozstrzyganej punktacją albo listą rankingową (scoring): odpowiedź ma wyjaśnić, jak działa ocena —
+    # tylko elementami, które są w przepisach tej sprawy z listy. Po kontroli warunków łącznych, żeby nie prosić
+    # dwa razy o to samo.
+    if asks_one_requirement(context):
+        found = scoring.detect(context, listed, citations)
+        # Kategorię progu poznajemy po pytaniu i cytowanym przepisie z progiem, bez samych przepisów z punktacją (te
+        # wymieniają wszystkie kategorie, więc wskazywały przypadkową).
+        threshold = " ".join(by_number[n].hit.entry.text for n in citations if n in by_number
+                             and n not in (found.points if found else ()))
+        # Lista rankingowa jest już w prośbie o warunki z jej przepisu (wstęp „zajmie odpowiednie miejsce …”).
+        gaps = (scoring.missing(found, text, context, threshold, skip_ranking=set(found.ranking) <= named)
+                if found else [])
+        if gaps:
+            to_repair.append("pytanie dotyczy progu w sprawie rozstrzyganej punktacją albo listą rankingową, a odpowiedź "
+                             "nie wyjaśnia, jak działa ocena: dopisz krótko, z numerami przepisów, że sam próg nie "
+                             "przesądza o przyznaniu, oraz: " + "; ".join(gaps) + ". Nie dopisuj niczego, czego te "
+                             "przepisy nie mówią")
     return Checked(text, dict(sorted(citations.items())), to_repair, notes)
 
 
@@ -215,12 +245,101 @@ def joint_conditions(provision: str) -> tuple[str, list[str]] | None:
 
 def partial_conditions(provision: str, answer: str) -> list[str] | None:
     """Punkty z warunkami łącznymi, których odpowiedź nie obejmuje — gdy obejmuje co najmniej jeden (czyli mówi o tych
-    warunkach), a nie wszystkie; inaczej None."""
+    warunkach), a nie wszystkie; inaczej None. Bez przepisów „spełni odpowiednio następujące warunki”: ich punkty
+    dotyczą różnych sytuacji (lat studiów), więc wystarczy istota warunku, a nie wszystkie punkty naraz."""
     found = joint_conditions(provision)
-    if found is None:
+    if found is None or re.search(r"\bodpowiednio\b", found[0], re.IGNORECASE):
         return None
     missing = [point for point in found[1] if not _covered(point, found[0], answer)]
     return missing if 0 < len(missing) < len(found[1]) else None
+
+
+def _named(text: str, labels: dict[str, list[int]]) -> list[int]:
+    """Przepisy z listy wymienione w tekście z nazwy („określone w § 31 ust. 4”), gdy nazwa wskazuje jeden przepis."""
+    flat = " ".join(text.split())
+    found = []
+    for label, numbers_ in labels.items():
+        # Bez „§ 31 ust. 45”, „§ 31 ust. 4a” i bez „§ 31”, gdy po nim idzie „ust.” innego przepisu.
+        mentioned = re.search(re.escape(label) + r"(?!\d|[a-z]\b|\s*(?:ust|pkt|lit)\b)", flat)
+        if label.startswith(("§", "art.")) and len(numbers_) == 1 and mentioned:
+            found.append(numbers_[0])
+    return found
+
+
+# Ogólnik w miejscu warunków: „spełnić inne wymagania określone w przepisach”, „pozostałe warunki z § 31”, „warunki
+# wskazane w regulaminie”. Nie: „inne warunki, takie jak …”, „pozostałe warunki: …” (wymienia je) ani „nie ma innych
+# warunków”.
+_VAGUE = re.compile(
+    r"\b(?:inn|pozostał|dodatkow)\w*\s+(?:wymaga|warunk|kryteri)\w*"
+    r"(?![^.\n]{0,12}(?::|\btak\w*\s+jak\b|\bm\.\s?in\.|\bczyli\b|\bnp\.|\bw tym\b))"
+    r"|\b(?:wymaga|warunk|kryteri)\w*\s+(?:określon|wskazan|wymienion|zawart|przewidzian)\w*\s+w\s+"
+    r"(?:przepisach|regulamin\w*|ustaw\w*|§|art\.|\[)",
+    re.IGNORECASE)
+_SUBJECT = re.compile(r"^.*?\b(?:któr[yaeą]|kto)\b\s*", re.IGNORECASE | re.DOTALL)
+_TAIL = re.compile(r",?\s*(?:oraz|i|a także)?\s*spełni\w*\s+(?:odpowiednio\s+)?(?:\w+\s+){0,3}(?:warunk|wymaga)\w*:$",
+                   re.IGNORECASE)
+
+
+def vague_conditions(text: str, listed: list[Source], citations: dict[int, str | None],
+                     labels: dict[str, list[int]], context: str) -> list[tuple[str, int]]:
+    """Ogólnik zamiast warunków z przepisu, który je wymienia: prośby o poprawkę z pominiętymi warunkami i numer
+    przepisu. Przepis to ten wskazany w zdaniu z ogólnikiem ([n] albo „§ 31 ust. 4”), a bez wskazania — przepis
+    z warunkami łącznymi tej samej sprawy z listy. Przy „spełni odpowiednio następujące warunki” (punkty dla różnych
+    lat studiów) prosimy o istotę warunku, np. zaliczenie co najmniej pierwszego roku, bez wyliczania wszystkich
+    punktów."""
+    by_number = {source.number: source for source in listed}
+    works = {by_number[n].hit.entry.work for n in citations if n in by_number}
+    problems: list[tuple[str, int]] = []
+    # Zdanie kończy się przed wielką literą: „pozostałe warunki z § 54 ust. 3 [1]” to jedno zdanie mimo „ust.”.
+    for sentence in re.split(r"(?<=[.!?])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ„])|\n+", text):
+        match = _VAGUE.search(sentence)
+        # „Przepisy nie stawiają innych warunków” to nie ogólnik (ale „średnia nie niższa niż 4,600 i pozostałe
+        # warunki” — tak): przeczenie najwyżej dwa wyrazy przed nim.
+        if match is None or re.search(r"\b(?:nie|brak)\s+(?:\w+\s+){0,2}$", sentence[: match.start()], re.IGNORECASE):
+            continue
+        targets = [n for n in markers(sentence) if n in by_number] + _named(sentence, labels)
+        if not targets:
+            targets = [s.number for s in listed if s.hit.entry.work in works and joint_conditions(s.hit.entry.text)
+                       and len(_stems(s.hit.entry.text) & _stems(context) - _GENERIC) >= 2]
+        for number in dict.fromkeys(targets):
+            found = joint_conditions(by_number[number].hit.entry.text)
+            if found is None or number in {n for _, n in problems}:
+                continue
+            lead = _lead(found)
+            phrase = " ".join(match.group(0).split())
+            if re.search(r"\bodpowiednio\b", lead, re.IGNORECASE):
+                wanted = _essence(found, text)
+                if wanted:
+                    problems.append((f"ogólnik „{phrase}” zamiast warunków z przepisu [{number}]: nazwij je wprost, "
+                                     f"z odwołaniem [{number}] — {' oraz '.join(wanted)}", number))
+                continue
+            omitted = [point for point in found[1] if not _covered(point, found[0], text)]
+            if omitted:
+                problems.append((f"ogólnik „{phrase}” zamiast warunków z przepisu [{number}]: nazwij je wprost, "
+                                 f"z odwołaniem [{number}] („{lead}” {'; '.join(_beginning(p) for p in omitted)})",
+                                 number))
+    return problems
+
+
+def _lead(found: tuple[str, list[str]]) -> str:
+    """Wstęp warunków bez numeru ustępu: „Stypendium rektora … może otrzymać student, który zajmie … oraz spełni …:”."""
+    return re.sub(r"^\s*\d+[a-z]?\.\s*", "", found[0].rsplit("\n", 1)[-1]).strip()
+
+
+def _essence(found: tuple[str, list[str]], answer: str) -> list[str]:
+    """Czego brakuje w odpowiedzi z przepisu „… spełni odpowiednio następujące warunki: 1) … 2) …”: rdzeń wstępu
+    („zajmie odpowiednie miejsce na liście rankingowej”), gdy odpowiedź go nie podaje, i istota warunków (pierwszy
+    punkt, np. „zaliczy co najmniej pierwszy rok studiów”), gdy nie podaje żadnego — bez wyliczania punktów dla
+    poszczególnych lat studiów."""
+    core = _TAIL.sub("", _SUBJECT.sub("", _lead(found))).strip(" ,")
+    wanted = []
+    if core and len(_stems(core) & _stems(answer) - _GENERIC) < 2:
+        wanted.append(f"„{core}”")
+    if not any(_covered(point, found[0], answer) for point in found[1]):
+        wanted.append(f"istotę pozostałych warunków jednym zdaniem, np. „{_beginning(found[1][0], 10)}”, bez wyliczania "
+                      "punktów dla poszczególnych lat studiów i bez ogólników w rodzaju „inne wymagania określone "
+                      "w regulaminie”")
+    return wanted
 
 
 def _covered(point: str, lead: str, answer: str) -> bool:

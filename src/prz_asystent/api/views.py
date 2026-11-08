@@ -355,7 +355,9 @@ TIMELINE_SLOT = "<!-- znaczniki osi czasu -->"  # miejsce na znaczniki w logowan
 
 def timeline_marks(data: dict[str, Any]) -> str:
     """Znaczniki osi czasu na stronę logowania: każdy dzień nowego tekstu dokumentu uczelni albo zmian ustawy raz,
-    z opisem w podpowiedzi. Położenie na osi wylicza skrypt strony (login.js), bo zależy od dzisiejszej daty."""
+    z opisem w podpowiedzi. Położenie na osi wylicza skrypt strony (login.js), bo zależy od dzisiejszej daty, a bliskie
+    znaczniki łączy w jeden przy danej szerokości osi — stąd data i opis osobno (podpowiedź łączonego znacznika
+    wymienia akty dzień po dniu)."""
     marks: list[str] = []
     seen: set[tuple[str, str]] = set()
     for marker in data["znaczniki"]:
@@ -363,11 +365,11 @@ def timeline_marks(data: dict[str, Any]) -> str:
             continue
         seen.add((marker["dzien"], marker["dzielo"]))
         kind = "ustawa" if marker["dzielo"] == "ustawa-pswin" else "uczelnia"
-        label = f"{polish_date(date.fromisoformat(marker['dzien']))} {marker['opis']}"
-        if marker.get("zdarzenie"):
-            label += f" ({marker['zdarzenie']})"
+        day = polish_date(date.fromisoformat(marker["dzien"]))
+        description = marker["opis"] + (f" ({marker['zdarzenie']})" if marker.get("zdarzenie") else "")
         marks.append(f'<span class="band-mark" data-day="{html.escape(marker["dzien"])}" data-kind="{kind}" '
-                     f'style="--i: {len(marks)}" title="{html.escape(label)}"></span>')
+                     f'style="--i: {len(marks)}" title="{html.escape(f"{day} {description}")}" '
+                     f'data-date="{html.escape(day)}" data-desc="{html.escape(description)}"></span>')
     return "\n        ".join(marks)
 
 

@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from ..retrieval.catalog import WHOLE_DOCUMENT, Entry, short_document_title
 from ..retrieval.search import Hit, SearchResult
+from . import scoring
 from .question import polish_date
 
 ANSWER_PROMPT = """Odpowiadasz na pytania o studia na Politechnice Rzeszowskiej wyłącznie na podstawie przepisów \
@@ -343,5 +344,9 @@ def answer_messages(question: str, day: date, cohort: str | None, listed: list[S
         # Tylko przy takich pytaniach: ogólna zasada w poleceniu sprawiała, że Bielik dopisywał „to nie jedyny warunek”
         # także do pytań o kwoty (opłata rekrutacyjna) i wymyślał warunki.
         lines.append(REQUIREMENT_HINT)
+        # Próg w sprawie rozstrzyganej punktacją albo listą rankingową — tylko gdy opisują ją przepisy z listy.
+        found = scoring.detect(question, listed)
+        if found:
+            lines.append(scoring.hint(found))
     lines += ["", "Przepisy:", "", "\n\n".join(render(source) for source in listed)]
     return [{"role": "system", "content": ANSWER_PROMPT}, {"role": "user", "content": "\n".join(lines)}]

@@ -128,3 +128,6 @@ dopuszczalne:
   K006: [ustawa-pswin art87/ust2, regulamin-swiadczen §24/ust3]  # próg dochodowy i sposób liczenia dochodu
   K101: [ustawa-pswin art85/ust1]  # prawo studenta do urlopu
   E001: [regulamin-szkoly-doktorskiej §22/ust8]  # termin oceny śródokresowej ustala kierownik
+  # G007 (kontrola; decyzja 8.11.2026): zasady uznania pracy zawodowej za praktykę są w § 40a regulaminu studiów, a
+  # wzorzec wskazuje tylko przepisy odsyłające (§ 9 ust. 1 zasad praktyk, § 40 ust. 6) — poprawka niepełnego wzorca.
+  G007: [regulamin-studiow §40a/ust1, regulamin-studiow §40a/ust2, regulamin-studiow §40a/ust3]

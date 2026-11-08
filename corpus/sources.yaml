@@ -290,6 +290,9 @@ bip_pages:
         role: zalacznik  # regulaminy pralni i siłowni: samodzielne pliki do regulaminu
       - match: ^zarzadzenie
         work: domy-studenckie
+      - match: ^regulamin_domow_studenckich  # wcześniejsze regulaminy (pliki z archiwum, bez opisu na stronie)
+        work: domy-studenckie
+        role: akt_bazowy
     skip_unmatched: true
     # Cenniki z poprzednich lat zdjęte ze strony, ale nadal na serwerze (adresy z web.archive.org); wakacyjny 2025 tylko
     # w archiwum. Okres z nazwy pliku („2020-21”, „od_1102023_do_30062024”); cennik z 2019 r. bez końca — data
@@ -304,6 +307,12 @@ bip_pages:
       - https://os.prz.edu.pl/fcp/VGBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVTnpBG1gnBVcoFW8SBDRKHg/60/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.pdf
       - https://os.prz.edu.pl/fcp/VGBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVTnpBG1gnBVcoFW8SBDRKHg/60/cennik_oplat_za_zakwaterowanie_nwroku_akad_2025-2026_zarzadzenie_nr_57.pdf
       - https://web.archive.org/web/20260520041348id_/https://os.prz.edu.pl/download/ZNEVEBMQRybRMeVAwTTkN6FEUICTUzJhYGETABeggCMSMWSBk-BEgpTDZFDiUZKFIWSwcEJTIXHClPYUcQLRkPKw1CCiUVQzJGHkoSE0lBCwdEAA,OMB1wULBUUPUc4WBM5HhIcVwZfASZhCQYMDmhRB0tEV35O/cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56.pdf
+      # Wcześniejsze regulaminy domów studenckich (8.11.2026, tylko w web.archive.org; adresy plików na stronie mają
+      # jednorazowe tokeny): zarządzenie 86/2022 z 27.09.2022 i zarządzenie 67/2023 z 14.09.2023 (uchyla 86/2022;
+      # samo traci moc przez zarządzenie 70/2025). Starszy regulamin (sprzed 2021 r., „prz-1”) ma tekst w zakodowanej
+      # czcionce, a regulaminu z zarządzenia 73/2021 nie ma w archiwum — historia DS zaczyna się 27.09.2022.
+      - https://web.archive.org/web/20240606053232id_/https://os.prz.edu.pl/download/vtB0cXJxJkewUIQhoFWFVsE1MXBCYvAgYONCMMXgsCJzwVQBwsCFgmXDRaKWhaUwFVBkVJZD4LCQ,CAB1wULBUUPUc4WBM5HhIcVwZfASZhCQYMDmhRB0tEV35O/regulamin_domow_studenckich_20224058.pdf
+      - https://web.archive.org/web/20250321231023id_/https://os.prz.edu.pl/download/rqBkYWJhNlegQJQxsEWVRtElIWBScuAwcPNSINXwoDJj0UQR0tCVknXTVbKCE0BFw_BkVAcn1eXFIYaBJWAw,trA1gQKBEQOUM8XBc9GhYYUwJbBSJlDQIICmxVA09AU3pK/regulamin_domow_studenckich_z_dn_14092023r.pdf
   # Rekrutacja: zasady na rok akademicki X/X+1 (uchwała Senatu z czerwca roku X-1; olimpiady i konkursy z kilkuletnim
   # wyprzedzeniem) obowiązują od przyjęcia do końca naboru, 30 września roku X (`period: rekrutacja`).
   - url: https://rekrutacja.prz.edu.pl/rekrutacja/2026

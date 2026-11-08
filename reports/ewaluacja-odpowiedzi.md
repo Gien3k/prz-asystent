@@ -5,14 +5,14 @@ Zbiór: `eval\pytania.yaml`, część: wszystkie, data: 2026-11-08. Raport gener
 | Kategoria | Pytań | Właściwy przepis w top 10 | MRR@10 | Top 10 obowiązuje w dniu pytania | Trafne cytaty | Trafne cytaty (ten sam paragraf) | Zacytowane wymagane przepisy | Fragmenty kluczowe w odpowiedzi | Właściwe zachowanie | Cytaty we właściwej wersji | Czas [s] |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | bez_odpowiedzi | 8 | — | — | 100% | — | — | — | — | 100% | — | 0.6 |
-| czasowa | 14 | 100% | 0.90 | 100% | 86% | 96% | 100% | 100% | 100% | 100% | 2.3 |
-| potoczna | 15 | 80% | 0.71 | 100% | 35% | 60% | 73% | 80% | 87% | 100% | 3.9 |
-| prosta | 64 | 97% | 0.88 | 98% | 60% | 73% | 92% | 88% | 100% | 100% | 2.6 |
-| rocznik | 7 | 100% | 0.92 | 100% | 92% | 92% | 100% | 100% | 100% | 100% | 2.7 |
-| wieloprzepisowa | 19 | 87% | 0.81 | 100% | 59% | 73% | 71% | 84% | 100% | 100% | 3.6 |
-| **razem** | 127 | 94% | 0.85 | 99% | 61% | 75% | 88% | 88% | 98% | 100% | 2.8 |
+| czasowa | 14 | 100% | 0.90 | 100% | 86% | 96% | 100% | 100% | 100% | 100% | 1.4 |
+| potoczna | 15 | 87% | 0.72 | 100% | 34% | 70% | 73% | 80% | 100% | 100% | 3.7 |
+| prosta | 64 | 97% | 0.88 | 98% | 60% | 73% | 92% | 88% | 100% | 100% | 1.0 |
+| rocznik | 7 | 100% | 0.92 | 100% | 92% | 92% | 100% | 100% | 100% | 100% | 0.8 |
+| wieloprzepisowa | 19 | 87% | 0.81 | 100% | 63% | 77% | 71% | 84% | 100% | 100% | 0.8 |
+| **razem** | 127 | 94% | 0.85 | 99% | 62% | 77% | 88% | 88% | 100% | 100% | 1.3 |
 
-Czas odpowiedzi: 95% pytań w ciągu 11.2 s, najdłużej 21.1 s (odpowiedzi z pamięci podręcznej modelu liczą się jako natychmiastowe).
+Czas odpowiedzi: 95% pytań w ciągu 2.0 s, najdłużej 19.6 s (odpowiedzi z pamięci podręcznej modelu liczą się jako natychmiastowe).
 
 Pytania, dla których żaden wzorcowy przepis nie trafił do top 10:
 
@@ -21,4 +21,3 @@ Pytania, dla których żaden wzorcowy przepis nie trafił do top 10:
 - K001: Jakie warunki muszę spełnić, żeby dostać stypendium socjalne, jeśli mieszkam w DS-ie?
 - K006: Jakie są kryteria dochodowe, aby dostać socjal?
 - X004: Czy zmieni się sposób wydawania dyplomu doktorskiego?
-- K102: Biorę dziekankę na cały semestr. Czy mogę dalej mieszkać w akademiku?

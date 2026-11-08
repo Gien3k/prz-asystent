@@ -231,18 +231,70 @@ function demoReading(example) {
   }
 })();
 
-// Oś czasu w pasie u dołu: znaczniki (dni nowych tekstów dokumentów i zmian ustawy) wstawia serwer z bazy; tu lata
-// i położenie na osi, która biegnie od 1 października 2019 r. do kilku miesięcy po dziś albo po ostatnim znaczniku.
+// Podpowiedź znacznika łączącego kilka aktów: dzień po dniu, najpierw dokumenty uczelni; przy wielu aktach
+// najwyżej TIP_LINES z nich i liczba pozostałych.
+const TIP_LINES = 8;
+
+function others(count) {
+  if (count === 1) return "i 1 inny akt";
+  const few = count % 10 >= 2 && count % 10 <= 4 && (count % 100 < 10 || count % 100 >= 20);
+  return `i ${count} ${few ? "inne akty" : "innych aktów"}`;
+}
+
+function clusterTip(items) {
+  if (items.length === 1) return items[0].title;
+  const shown = [...items].sort((a, b) => (a.kind === b.kind ? a.time - b.time : a.kind === "uczelnia" ? -1 : 1))
+    .slice(0, TIP_LINES).sort((a, b) => a.time - b.time);
+  const lines = [];
+  let day = null;
+  for (const item of shown) {
+    if (item.date !== day) lines.push(item.date);
+    day = item.date;
+    lines.push(`– ${item.desc}`);
+  }
+  if (items.length > shown.length) lines.push(others(items.length - shown.length));
+  return lines.join("\n");
+}
+
+// Znaczniki, które przy danej szerokości osi stałyby bliżej niż suma promieni, pierścienia (--ring) i 1 px, łączymy
+// w jeden — zawsze najbardziej nachodzącą parę sąsiadów, aż żadna nie nachodzi; połączony stoi w średnim położeniu
+// swoich aktów. Kolor „dokumenty uczelni”, jeśli jest wśród nich choć jeden dokument uczelni, inaczej „zmiany ustawy”.
+function clusterMarks(items, width, radius, ring) {
+  const groups = items.map((item) => ({ items: [item], x: item.share * width }));
+  const kind = (group) => (group.items.some((item) => item.kind === "uczelnia") ? "uczelnia" : "ustawa");
+  for (;;) {
+    let worst = 0;
+    let deficit = 0;
+    for (let i = 1; i < groups.length; i += 1) {
+      const need = radius[kind(groups[i - 1])] + radius[kind(groups[i])] + ring + 1;
+      const missing = need - (groups[i].x - groups[i - 1].x);
+      if (missing > deficit) {
+        deficit = missing;
+        worst = i;
+      }
+    }
+    if (!worst) break;
+    const merged = [...groups[worst - 1].items, ...groups[worst].items];
+    const x = merged.reduce((sum, item) => sum + item.share * width, 0) / merged.length;
+    groups.splice(worst - 1, 2, { items: merged, x });
+  }
+  return groups.map((group) => ({ ...group, kind: kind(group) }));
+}
+
+// Oś czasu w pasie u dołu: znaczniki (dni nowych tekstów dokumentów i zmian ustawy) wstawia serwer z bazy; tu lata,
+// położenie na osi, która biegnie od 1 października 2019 r. do kilku miesięcy po dziś albo po ostatnim znaczniku,
+// i łączenie bliskich znaczników, liczone od nowa przy każdej zmianie szerokości osi.
 (function placeTimeline() {
   const line = document.getElementById("os");
   if (!line) return;
   const DAY = 86400000;
   const today = new Date();
   const now = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
-  const marks = [...line.querySelectorAll(".band-mark")];
+  const sources = [...line.querySelectorAll(".band-mark")];
   const start = Date.parse(line.dataset.start);
-  const end = Math.max(now, ...marks.map((mark) => Date.parse(mark.dataset.day))) + 150 * DAY;
-  const at = (time) => `${Math.min(100, Math.max(0, ((time - start) / (end - start)) * 100))}%`;
+  const end = Math.max(now, ...sources.map((mark) => Date.parse(mark.dataset.day))) + 150 * DAY;
+  const share = (time) => Math.min(1, Math.max(0, (time - start) / (end - start)));
+  const at = (time) => `${share(time) * 100}%`;
   let previous = line.querySelector(".band-track");
   for (let year = new Date(start).getUTCFullYear() + 1; Date.UTC(year, 0, 1) <= end; year += 1) {
     const label = demoNode("span", String(year), "band-year");
@@ -250,8 +302,50 @@ function demoReading(example) {
     previous.after(label);
     previous = label;
   }
-  for (const mark of marks) mark.style.setProperty("--at", at(Date.parse(mark.dataset.day)));
-  document.getElementById("dzis").style.setProperty("--at", at(now));
+  const todayMark = document.getElementById("dzis");
+  todayMark.style.setProperty("--at", at(now));
+
+  // Znaczniki z serwera są danymi: rysujemy połączone, w miejscu tamtych (przed znacznikiem dzisiejszego dnia).
+  const items = sources.map((mark) => ({
+    time: Date.parse(mark.dataset.day), kind: mark.dataset.kind, title: mark.title,
+    date: mark.dataset.date || "", desc: mark.dataset.desc || mark.title,
+  })).sort((a, b) => a.time - b.time);
+  items.forEach((item) => { item.share = share(item.time); });
+  const measure = (kind) => {
+    const probe = demoNode("span", null, "band-mark");
+    probe.dataset.kind = kind;
+    probe.style.visibility = "hidden";
+    line.append(probe);
+    const size = { radius: probe.offsetWidth / 2, ring: parseFloat(getComputedStyle(probe).getPropertyValue("--ring")) || 0 };
+    probe.remove();
+    return size;
+  };
+  sources.forEach((mark) => mark.remove());
+  const big = measure("uczelnia");
+  const radius = { uczelnia: big.radius, ustawa: measure("ustawa").radius };
+
+  let drawn = [];
+  let drawnWidth = 0;
+  function draw() {
+    const width = line.clientWidth;
+    if (!width || width === drawnWidth) return;
+    const first = !drawnWidth;
+    drawnWidth = width;
+    drawn.forEach((node) => node.remove());
+    drawn = clusterMarks(items, width, radius, big.ring).map((group, index) => {
+      const node = demoNode("span", null, "band-mark");
+      node.dataset.kind = group.kind;
+      node.title = clusterTip(group.items);
+      node.style.setProperty("--at", `${(group.x / width) * 100}%`);
+      if (first) node.style.setProperty("--i", String(index));
+      else node.dataset.static = "";
+      line.insertBefore(node, todayMark);
+      return node;
+    });
+  }
+  draw();
+  if ("ResizeObserver" in window) new ResizeObserver(() => requestAnimationFrame(draw)).observe(line);
+  else window.addEventListener("resize", () => requestAnimationFrame(draw));
 })();
 
 // Pętla przykładów w oknie (#pole, #odpowiedz): pytanie się wpisuje (pod nim szkic odpowiedzi), „wysłanie”,

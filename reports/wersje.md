@@ -19,7 +19,7 @@ Raport generuje `python -m prz_asystent.versions build`; baza: `data/korpus.sqli
 | [Świadczenia dla studentów PRz — ustalenia na semestr i rok akademicki (porozumienia z Samorządem, procedury)](#swiadczenia-ustalenia) | 0 | 0 | 140 | 24% z 84 | 0 | 2 | 0 |
 | [Regulamin przyznawania stypendiów dla studentów z własnego funduszu na stypendia Politechniki Rzeszowskiej](#stypendium-wlasny-fundusz) | 3 | 0 | 102 | 100% z 43 | 0 | 1 | 0 |
 | [Szczegółowa organizacja roku akademickiego na Politechnice Rzeszowskiej (zarządzenia Rektora i harmonogramy semestrów)](#organizacja-roku) | 0 | 0 | 146 | 100% z 15 | 0 | 0 | 0 |
-| [Regulamin domów studenckich Politechniki Rzeszowskiej](#domy-studenckie) | 2 | 1 | 237 | 70% z 27 | 0 | 0 | 0 |
+| [Regulamin domów studenckich Politechniki Rzeszowskiej](#domy-studenckie) | 4 | 1 | 333 | 66% z 44 | 0 | 0 | 0 |
 | [Warunki, tryb i terminy rekrutacji na studia na Politechnice Rzeszowskiej (uchwały Senatu, opłata rekrutacyjna)](#rekrutacja) | 0 | 0 | 648 | 87% z 395 | 0 | 9 | 0 |
 | [Zasady organizacji i zwalniania z praktyk studenckich na Politechnice Rzeszowskiej](#praktyki-studenckie) | 2 | 0 | 124 | 100% z 21 | 0 | 4 | 0 |
 | [Zasady i tryb wykonania oraz archiwizacji prac dyplomowych na Politechnice Rzeszowskiej](#prace-dyplomowe) | 1 | 0 | 33 | 100% z 9 | 0 | 2 | 0 |
@@ -429,8 +429,19 @@ Zmiany między kolejnymi tekstami (ustęp po ustępie):
 
 | Od | Do | Brzmienie z | Nieuwzględnione zmiany |
 |---|---|---|---|
+| 2022-09-27 | 2023-09-14 | `domy-studenckie/regulamin_domow_studenckich_20224058` | — |
+| 2023-09-14 | 2025-07-15 | `domy-studenckie/regulamin_domow_studenckich_z_dn_14092023r` | — |
 | 2025-07-15 | 2026-10-05 | `domy-studenckie/zarzadzenie_nr_70_rektora_prz_z_15_07_2025_w_spr_regul_domow_studenckich` | — |
 | 2026-10-05 | — | `domy-studenckie/zarzadzenie_nr_70_rektora_prz_z_15_07_2025_w_spr_regul_domow_studenckich` | ⚠ Zarządzenie nr 73/2026 |
+
+Zmiany między kolejnymi tekstami (ustęp po ustępie):
+
+| Z tekstu | Na tekst | Bez zmian | Zmienione | Przenumerowane | Dodane | Usunięte |
+|---|---|---|---|---|---|---|
+| `regulamin_domow_studenckich_20224058` | `regulamin_domow_studenckich_z_dn_1409202` | 26 | 13 | 2 | 3 | 3 |
+| `regulamin_domow_studenckich_z_dn_1409202` | `zarzadzenie_nr_70_rektora_prz_z_15_07_20` | 17 | 22 | 1 | 3 | 4 |
+
+Przykłady zmian numeracji: regulamin_domow_studenckich_z_dn_1409202: §15/ust3 → §15/ust2; regulamin_domow_studenckich_z_dn_1409202: §15/ust4 → §15/ust3; zarzadzenie_nr_70_rektora_prz_z_15_07_20: §11/ust4 → §11/ust5.
 
 Nierozwiązane odesłania (obecne brzmienie, do 8):
 

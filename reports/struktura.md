@@ -134,6 +134,8 @@ Raport generuje `python -m prz_asystent.structure parse`; wynik: `data/parsed/`.
 | `domy-studenckie/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025` | zalacznik | tekst |  | 11 | 100.0% | 0 |
 | `domy-studenckie/cennik_oplat_za_zakwaterowanie_nwroku_akad_2025-2026_zarzadzenie_nr_57` | zalacznik | tekst, zal | 8 (§ 1–8) | 27 | 100.0% | 0 |
 | `domy-studenckie/cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56` | zalacznik | tekst, zal | 6 (§ 1–6) | 20 | 100.0% | 0 |
+| `domy-studenckie/regulamin_domow_studenckich_20224058` | akt_bazowy | akt, zal, tekst | akt: 4 (§ 1–4); 15 (§ 1–15) | 48 | 100.0% | 0 |
+| `domy-studenckie/regulamin_domow_studenckich_z_dn_14092023r` | akt_bazowy | akt, zal, tekst | akt: 4 (§ 1–4); 15 (§ 1–15) | 48 | 100.0% | 0 |
 | `rekrutacja/uchwala_nr_63_2025_zasady_rekrutacji_2026_2027` | zalacznik | tekst | 2 (§ 1–2) | 2 | 100.0% | 0 |
 | `rekrutacja/zal_do_uch_63_2025_zasady_rekrutacji_2026_2027` | zalacznik | tekst | 37 (§ 1–37) | 187 | 100.0% | 0 |
 | `rekrutacja/uchwala_37_2026_zm_uch_63_2025_zasady_rekrutacji_2026_2027` | zalacznik | tekst | 3 (§ 1–3) | 5 | 100.0% | 0 |

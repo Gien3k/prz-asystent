@@ -1222,7 +1222,7 @@
 - id: K102
   kategoria: potoczna
   pytanie: Biorę dziekankę na cały semestr. Czy mogę dalej mieszkać w akademiku?
-  stan_na: '2026-10-27'
+  stan_na: '2026-04-15'
   przepisy:
   - dzielo: regulamin-swiadczen
     jednostka: zal24/§2/ust1
@@ -1522,6 +1522,13 @@
     jednostka: §9/ust1
   - dzielo: regulamin-studiow
     jednostka: §40/ust6
+  dopuszczalne:
+  - dzielo: regulamin-studiow
+    jednostka: §40a/ust1
+  - dzielo: regulamin-studiow
+    jednostka: §40a/ust2
+  - dzielo: regulamin-studiow
+    jednostka: §40a/ust3
   odpowiedz: Tak, student może ubiegać się o uznanie pracy zawodowej w poczet praktyki; zasady określają Regulamin studiów
     i zarządzenie o praktykach.
   kluczowe:

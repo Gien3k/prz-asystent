@@ -21,7 +21,7 @@ Daty wejścia w życie sprawdzone drugi raz przez Bielika: 49 aktów.
 | [Świadczenia dla studentów PRz — ustalenia na semestr i rok akademicki (porozumienia z Samorządem, procedury)](#swiadczenia-ustalenia) | 38 | 1 | 38 |
 | [Regulamin przyznawania stypendiów dla studentów z własnego funduszu na stypendia Politechniki Rzeszowskiej](#stypendium-wlasny-fundusz) | 4 | 1 | 0 |
 | [Szczegółowa organizacja roku akademickiego na Politechnice Rzeszowskiej (zarządzenia Rektora i harmonogramy semestrów)](#organizacja-roku) | 26 | 1 | 26 |
-| [Regulamin domów studenckich Politechniki Rzeszowskiej](#domy-studenckie) | 14 | 1 | 11 |
+| [Regulamin domów studenckich Politechniki Rzeszowskiej](#domy-studenckie) | 16 | 1 | 13 |
 | [Warunki, tryb i terminy rekrutacji na studia na Politechnice Rzeszowskiej (uchwały Senatu, opłata rekrutacyjna)](#rekrutacja) | 12 | 1 | 12 |
 | [Zasady organizacji i zwalniania z praktyk studenckich na Politechnice Rzeszowskiej](#praktyki-studenckie) | 2 | 1 | 0 |
 | [Zasady i tryb wykonania oraz archiwizacji prac dyplomowych na Politechnice Rzeszowskiej](#prace-dyplomowe) | 1 | 1 | 0 |
@@ -794,6 +794,8 @@ Pominięte: w nazwie pliku nie ma semestru ani roku akademickiego (1); przestał
 | Od | Zdarzenie | Tekst do indeksu |
 |---|---|---|
 | 2019-10-01 | brak w spisie aktu obowiązującego w tym dniu | ✘ do pozyskania |
+| 2022-09-27 | Zarządzenie nr 86/2022 (akt bazowy) | ✔ tekst w akcie bazowym `regulamin_domow_studenckich_20224058.pdf` |
+| 2023-09-14 | Zarządzenie nr 67/2023 (akt bazowy) | ✔ tekst w akcie bazowym `regulamin_domow_studenckich_z_dn_14092023r.pdf` |
 | 2025-07-15 | Zarządzenie nr 70/2025 (akt bazowy) | ✔ tekst w akcie bazowym `zarzadzenie_nr_70_rektora_prz_z_15_07_2025_w_spr_regul_domow_studenckich.pdf` |
 | 2026-10-05 | Zarządzenie nr 73/2026 (zmiana) | ✘ do złożenia w Etapie 4 (poprzednie brzmienie + zmiany) |
 
@@ -805,8 +807,10 @@ Pominięte: w nazwie pliku nie ma semestru ani roku akademickiego (1); przestał
 | — | Cennik opłat za zamieszkanie w domach studenckich od 01.03.2022 r. do 30.06.2022 r. (DS/434/1/2022) | załącznik | — | — | `cennik_oplat_2021-22.pdf` |
 | — | Cennik opłat za zamieszkanie w domach studenckich w roku akademickim 2021/2022 (DS/434/8/2021) | załącznik | — | — | `cennik_oplat_na_rok_ak_2021-22.pdf` |
 | — | Cennik opłat za zamieszkanie w domach studenckich obowiązujący od 01.02.2019 r. (DS-434-1-2019) | załącznik | — | — | `cennik_oplat_obowiazujacy_od_01022019.pdf` |
-| — | Cennik opłat w domach studenckich w roku akademickim 2024/2025 (zarządzenie nr 56/2024) | załącznik | — | — | `cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.pdf` |
 | — | Odpłatność za zakwaterowanie w domach studenckich w okresie wakacyjnym od 1 lipca do 30 września 2021 r. (DS-434/7/2021) | załącznik | — | — | `cennik_oplat_w_okresie_01062021-30092021.pdf` |
+| 2022-09-27 | Zarządzenie nr 86/2022 | akt bazowy | 2022-09-27 | — | `regulamin_domow_studenckich_20224058.pdf` |
+| 2023-09-14 | Zarządzenie nr 67/2023 | akt bazowy | 2023-09-14 | — | `regulamin_domow_studenckich_z_dn_14092023r.pdf` |
+| 2024-06-18 | Zarządzenie nr 56/2024 | załącznik | — | — | `cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.pdf` |
 | 2025-06-13 | Zarządzenie nr 57/2025 | załącznik | — | — | `cennik_oplat_za_zakwaterowanie_nwroku_akad_2025-2026_zarzadzenie_nr_57.pdf` |
 | 2025-06-13 | Zarządzenie nr 56/2025 | załącznik | — | — | `cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56.pdf` |
 | 2025-07-15 | Zarządzenie nr 70/2025 | załącznik | — | — | `zalacznik_nr_8_do_regulaminu_domow_studenckich_regulamin_korzystania_z_pralni_w_domach_studenckich.pdf` |
@@ -822,8 +826,10 @@ Pominięte: w nazwie pliku nie ma semestru ani roku akademickiego (1); przestał
 - `cennik_oplat_2021-22.pdf`: uwaga: Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron, w corpus/ocr/cennik_oplat_2021-22.txt. Okres z treści.
 - `cennik_oplat_na_rok_ak_2021-22.pdf`: uwaga: Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron, w corpus/ocr/cennik_oplat_na_rok_ak_2021-22.txt. W treści „od 01.10.2021 r. do 30.06.2022 r.”, ale od 01.03.2022 zastąpiony cennikiem z 27.01.2022 (cennik_oplat_2021-22).
 - `cennik_oplat_obowiazujacy_od_01022019.pdf`: uwaga: Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron, w corpus/ocr/cennik_oplat_obowiazujacy_od_01022019.txt. W treści „od 01.02.2019 r. – do odwołania”; obowiązywał do cennika od 01.10.2020.
-- `cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.pdf`: uwaga: Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron, w corpus/ocr/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.txt. W treści „od 01.10.2024 r. do 30.06.2025 r.”.
 - `cennik_oplat_w_okresie_01062021-30092021.pdf`: uwaga: Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron, w corpus/ocr/cennik_oplat_w_okresie_01062021-30092021.txt. Okres z treści (od 1 lipca), nazwa pliku podaje 01.06.2021.
+- `regulamin_domow_studenckich_20224058.pdf`: uwaga: plik tylko w web.archive.org (zdjęty ze strony); zarządzenie nr 86/2022 Rektora z 27 września 2022 r., wchodzi w życie z dniem podpisania; uchyla regulamin z zarządzenia nr 73/2021 (niedostępny)
+- `regulamin_domow_studenckich_z_dn_14092023r.pdf`: uwaga: plik tylko w web.archive.org (zdjęty ze strony); zarządzenie nr 67/2023 Rektora z 14 września 2023 r., wchodzi w życie z dniem podpisania; uchyla regulamin z zarządzenia nr 86/2022, traci moc z zarządzeniem nr 70/2025
+- `cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.pdf`: uwaga: Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron, w corpus/ocr/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.txt. W treści „od 01.10.2024 r. do 30.06.2025 r.”.
 - `cennik_oplat_za_zakwaterowanie_nwroku_akad_2025-2026_zarzadzenie_nr_57.pdf`: uwaga: rok akademicki do 30.06.2026 (okres w treści cennika); od 01.07.2026 cennik wakacyjny 2026
 - `cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56.pdf`: uwaga: plik zdjęty ze strony, kopia z web.archive.org
 - `cennik_zakwaterowania_w_domach_studenckich_w_okresie_wakacyjnym_2026.pdf`: uwaga: obowiązuje: wakacje 2026 (okres z nazwy pliku)

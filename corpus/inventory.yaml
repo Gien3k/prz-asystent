@@ -4853,6 +4853,10 @@
   labels:
   - Cennik opłat w domach studenckich w roku akademickim 2024/2025 (zarządzenie nr 56/2024)
   role: zalacznik
+  act_kind: zarządzenie
+  act_number: 56/2024
+  organ: Rektor
+  act_date: '2024-06-18'
   cycle: 2024/2025
   label_valid_from: '2024-10-01'
   label_valid_to: '2025-06-30'
@@ -4902,6 +4906,50 @@
   path: data/raw/os/domy-studenckie_dokumenty-i-akty-prawne/cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56.pdf
   sha256: 9c0e956172785e306d46a991876ecfb8bd1d4c719d480c7e6b706ef3087e41f4
   note: plik zdjęty ze strony, kopia z web.archive.org
+  verified: true
+- id: domy-studenckie/regulamin_domow_studenckich_20224058
+  work: domy-studenckie
+  source: bip
+  origin: https://os.prz.edu.pl/domy-studenckie/dokumenty-i-akty-prawne
+  filename: regulamin_domow_studenckich_20224058.pdf
+  labels:
+  - Regulamin domów studenckich (zarządzenie nr 86/2022)
+  role: akt_bazowy
+  act_kind: zarządzenie
+  act_number: 86/2022
+  organ: Rektor
+  act_date: '2022-09-27'
+  effective_clauses:
+  - wchodzi w życie z dniem podpisania
+  effective_from: '2022-09-27'
+  pages: 11
+  text_layer: true
+  path: data/raw/os/domy-studenckie_dokumenty-i-akty-prawne/regulamin_domow_studenckich_20224058.pdf
+  sha256: f3099876e19c8bccf423865bdbf21db43abf99a97c6d932bdaf11312d28cb4e3
+  note: plik tylko w web.archive.org (zdjęty ze strony); zarządzenie nr 86/2022 Rektora z 27 września 2022 r., wchodzi w życie
+    z dniem podpisania; uchyla regulamin z zarządzenia nr 73/2021 (niedostępny)
+  verified: true
+- id: domy-studenckie/regulamin_domow_studenckich_z_dn_14092023r
+  work: domy-studenckie
+  source: bip
+  origin: https://os.prz.edu.pl/domy-studenckie/dokumenty-i-akty-prawne
+  filename: regulamin_domow_studenckich_z_dn_14092023r.pdf
+  labels:
+  - Regulamin domów studenckich (zarządzenie nr 67/2023)
+  role: akt_bazowy
+  act_kind: zarządzenie
+  act_number: 67/2023
+  organ: Rektor
+  act_date: '2023-09-14'
+  effective_clauses:
+  - wchodzi w życie z dniem podpisania
+  effective_from: '2023-09-14'
+  pages: 11
+  text_layer: true
+  path: data/raw/os/domy-studenckie_dokumenty-i-akty-prawne/regulamin_domow_studenckich_z_dn_14092023r.pdf
+  sha256: 06c2fb73fcc60753bcf9817e8c167fa83f7f798193fbada4a739cc7dd7964e40
+  note: plik tylko w web.archive.org (zdjęty ze strony); zarządzenie nr 67/2023 Rektora z 14 września 2023 r., wchodzi w życie
+    z dniem podpisania; uchyla regulamin z zarządzenia nr 86/2022, traci moc z zarządzeniem nr 70/2025
   verified: true
 - id: rekrutacja/uchwala_nr_63_2025_zasady_rekrutacji_2026_2027
   work: rekrutacja

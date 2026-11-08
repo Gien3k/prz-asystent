@@ -107,6 +107,22 @@ regulamin-swiadczen/zal_24_zasady_przyznawania_miejsc_i_zakwaterowania_w_ds_2025
     zawiera załącznik nr 24
   verified: true
 
+domy-studenckie/regulamin_domow_studenckich_20224058:
+  labels:
+  - Regulamin domów studenckich (zarządzenie nr 86/2022)
+  note: >-
+    plik tylko w web.archive.org (zdjęty ze strony); zarządzenie nr 86/2022 Rektora z 27 września 2022 r., wchodzi
+    w życie z dniem podpisania; uchyla regulamin z zarządzenia nr 73/2021 (niedostępny)
+  verified: true
+
+domy-studenckie/regulamin_domow_studenckich_z_dn_14092023r:
+  labels:
+  - Regulamin domów studenckich (zarządzenie nr 67/2023)
+  note: >-
+    plik tylko w web.archive.org (zdjęty ze strony); zarządzenie nr 67/2023 Rektora z 14 września 2023 r., wchodzi
+    w życie z dniem podpisania; uchyla regulamin z zarządzenia nr 86/2022, traci moc z zarządzeniem nr 70/2025
+  verified: true
+
 domy-studenckie/cennik_oplat_obowiazujacy_od_01022019:
   labels:
   - Cennik opłat za zamieszkanie w domach studenckich obowiązujący od 01.02.2019 r. (DS-434-1-2019)

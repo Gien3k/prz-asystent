@@ -30,10 +30,23 @@ body {
   height: 2.9rem;
 }
 
+/* Nazwa asystenta i pod nią „projekt studencki”: dwa wiersze po prawej równoważą znak uczelni po lewej i mówią od
+   razu, że to nie jest strona Politechniki. */
 .page-product {
+  display: grid;
+  justify-items: end;
+  gap: 0.1rem;
   font-size: var(--text-sm);
   font-weight: 700;
+  line-height: 1.25;
+  text-align: right;
   color: var(--ink-soft);
+}
+
+.page-note {
+  font-size: var(--text-xs);
+  font-weight: 400;
+  color: var(--ink-faint);
 }
 
 .headline {
@@ -49,6 +62,22 @@ body {
   margin: 0;
   color: var(--ink-soft);
   line-height: 1.6;
+}
+
+/* Przycisk z podpisem pod spodem: podpis bliżej przycisku niż akapit nad nim i tej samej szerokości co akapit. */
+.signin {
+  display: grid;
+  justify-items: start;
+  gap: 0.85rem;
+  max-width: 31rem;
+}
+
+.signin-note {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  text-wrap: pretty;
 }
 
 .signin-button {
@@ -341,20 +370,17 @@ body {
   border-radius: 12px;
 }
 
-/* Na wąskim ekranie przycisk mieści się w jednej linii: „Zaloguj się przez USOS”. */
-@media (max-width: 26rem) {
-  .signin-extra {
-    display: none;
-  }
-}
-
 @media (max-width: 45rem) {
   .page-head .prz-logo {
     height: 2.4rem;
   }
 
   .page-product {
-    display: none;
+    font-size: var(--text-xs);
+  }
+
+  .page-note {
+    font-size: 0.72rem;
   }
 
   .demo-field {
@@ -390,8 +416,9 @@ body {
   gap: 1.5rem;
 }
 
+/* Krótki tytuł w dwóch wierszach („Zapytaj o studia / na PRz.”) może być większy niż dawne cztery wiersze. */
 .split-copy .headline {
-  font-size: clamp(2.3rem, 3.7vw, 3.5rem);
+  font-size: clamp(2.5rem, 4.4vw, 4rem);
 }
 
 .split-copy .lead {
@@ -482,7 +509,10 @@ body {
   background: var(--rule-strong);
 }
 
+/* Znacznik: kropka z pierścieniem w kolorze tła. login.js łączy znaczniki, które przy danej szerokości osi stałyby
+   bliżej niż suma promieni i pierścienia (--ring), w jeden — kropki nigdy się nie stykają ani nie zakrywają. */
 .band-mark {
+  --ring: 3px;
   position: absolute;
   top: 2.5rem;
   left: var(--at, 0%);
@@ -490,10 +520,15 @@ body {
   height: 0.75rem;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 3px var(--surface);
+  box-shadow: 0 0 0 var(--ring) var(--surface);
   transform: translate(-50%, -50%);
   animation: mark-pop 0.35s ease-out both;
   animation-delay: calc(0.25s + var(--i, 0) * 28ms);
+}
+
+/* Po zmianie szerokości znaczniki rysują się od nowa, już bez animacji wejścia. */
+.band-mark[data-static] {
+  animation: none;
 }
 
 .band-mark[data-kind="ustawa"] {
@@ -611,7 +646,7 @@ body {
   }
 
   .split-copy .headline {
-    font-size: 1.85rem;
+    font-size: 2.2rem;
   }
 
   .split-copy .signin-button {

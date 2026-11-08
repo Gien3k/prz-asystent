@@ -134,6 +134,8 @@ def test_login_timeline_marks_each_day_and_document_once_with_escaped_descriptio
     assert ('data-day="2023-10-01" data-kind="uczelnia" style="--i: 0" '
             'title="1 października 2023 r. Nowy tekst: Regulamin studiów (Uchwała nr 20/2023)"') in marks
     assert 'data-kind="ustawa" style="--i: 1"' in marks and "&lt;b&gt;&quot;A&quot;&lt;/b&gt;" in marks
+    # Data i opis osobno: podpowiedź znacznika łączącego kilka aktów (login.js) grupuje je według dni.
+    assert 'data-date="1 października 2023 r." data-desc="Nowy tekst: Regulamin studiów (Uchwała nr 20/2023)"' in marks
 
 
 def test_history_lists_each_wording_once():
