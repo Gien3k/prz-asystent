@@ -89,3 +89,32 @@ def test_history_needs_a_session(tmp_path):
     with TestClient(login_app(tmp_path)) as test_client:
         assert test_client.get("/api/rozmowy").status_code == 401
         assert test_client.delete("/api/rozmowy").status_code == 401
+
+
+def test_old_conversations_get_card_previews_when_opened(tmp_path):
+    import json
+    import sqlite3
+
+    app = login_app(tmp_path)
+    with TestClient(app) as test_client:
+        log_in(test_client)
+        conversation = test_client.post("/api/pytanie", json={"pytanie": "Ile kosztuje informatyka?"}).json()["rozmowa"]
+        # Zapis sprzed podglądu na kartach: bez `tabela_podglad` i `cytat_podglad`, z blokami i zaznaczonym wierszem.
+        db = sqlite3.connect(tmp_path / "historia.sqlite")
+        turns = json.loads(db.execute("SELECT tury FROM rozmowy WHERE id = ?", (conversation,)).fetchone()[0])
+        source = turns[0]["odpowiedz"]["podstawa"][0]
+        for key in ("tabela_podglad", "cytat_podglad"):
+            source.pop(key, None)
+        source["bloki"] = [{"typ": "tabela", "kolumny": ["", "studia I stopnia"], "wiersze": [
+            {"grupa": "Wydział Elektrotechniki i Informatyki", "zaznaczony": True},
+            {"komorki": ["Elektrotechnika", "3750"], "zaznaczony": False},
+            {"komorki": ["Informatyka", "3870"], "zaznaczony": True}]}]
+        db.execute("UPDATE rozmowy SET tury = ? WHERE id = ?", (json.dumps(turns, ensure_ascii=False), conversation))
+        db.commit()
+        db.close()
+        opened = test_client.get(f"/api/rozmowy/{conversation}").json()
+
+    preview = opened["tury"][0]["odpowiedz"]["podstawa"][0]["tabela_podglad"]
+    assert [row.get("grupa") or row["komorki"][0] for row in preview["wiersze"]] == [
+        "Wydział Elektrotechniki i Informatyki", "Elektrotechnika", "Informatyka"]
+    assert preview["wiersze"][-1]["zaznaczony"] is True

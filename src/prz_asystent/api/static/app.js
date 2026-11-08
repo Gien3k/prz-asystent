@@ -8,10 +8,19 @@ const MONTHS = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "l
   "października", "listopada", "grudnia"];
 const STAGES = {
   analiza: () => "Czytam pytanie",
-  wyszukiwanie: () => `Szukam przepisów obowiązujących ${polishDate(dayInput.value || todayIso())}`,
-  odpowiedz: (data) => `Piszę odpowiedź na podstawie znalezionych przepisów (${data.przepisy})`,
+  wyszukiwanie: (data) => (data.okresy > 1 ? `Szukam przepisów dla ${data.okresy} porównywanych okresów`
+    : `Szukam przepisów obowiązujących ${data.dzien || polishDate(dayInput.value || todayIso())}`),
+  odpowiedz: (data) => `Piszę szkic odpowiedzi na podstawie znalezionych przepisów (${data.przepisy})`,
   sprawdzanie: () => "Sprawdzam cytaty i liczby w przepisach",
+  poprawka: () => "Poprawiam odpowiedź po sprawdzeniu",
 };
+// Etap ze strumienia → krok rozumowania, który go zamyka (zdarzenie „krok”).
+const STEP_OF_STAGE = { analiza: "analiza", wyszukiwanie: "wyszukiwanie", odpowiedz: "szkic", sprawdzanie: "kontrola",
+  poprawka: "poprawka" };
+const STEP_TITLES = { analiza: "Analiza pytania", wyszukiwanie: "Wyszukiwanie przepisów", szkic: "Szkic odpowiedzi",
+  kontrola: "Sprawdzenie cytatów i liczb", poprawka: "Poprawka" };
+const MARKERS = /\s*\[\d+(?:\s*,\s*\d+)*\]/g; // odwołania [n] szkicu: numery z listy dla modelu, nie z kart
+const PERIOD_TAG = /\s*\(okres porównania:[^)]*\)/g; // oznaczenie z listy przepisów przepisane do szkicu porównania
 const SCOPE = "Asystent zna regulaminy studiów, studiów podyplomowych, świadczeń dla studentów i Szkoły Doktorskiej, " +
   "statut, zasady i wysokość opłat, organizację roku akademickiego (sesje, przerwy), zasady rekrutacji na studia " +
   "i do Szkoły Doktorskiej, praktyk i prac dyplomowych, tryb nadawania stopni doktora i doktora habilitowanego, " +
@@ -41,6 +50,8 @@ const sidebarToggle = $("#przelacz-historie");
 const chatList = $("#rozmowy");
 const confirmDialog = $("#potwierdzenie");
 const narrow = window.matchMedia("(max-width: 70rem)");
+// Ograniczony ruch: odpowiedź i karty pojawiają się od razu, bez pisania słowo po słowie i bez animacji.
+const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
 const SIDEBAR_KEY = "asystent.historia"; // tylko wygoda: czy historia ma być otwarta na szerokim ekranie
 const MONTHS_NOMINATIVE = ["styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień",
   "wrzesień", "październik", "listopad", "grudzień"];
@@ -103,12 +114,24 @@ function setDay(iso, { quiet = false } = {}) {
   if (!quiet) announce(`Kolejne odpowiedzi według stanu prawnego na ${polishDate(iso)}`);
 }
 
+// Najwięcej dni w podpowiedzi połączonego znacznika; pozostałe jako „i N innych dni”.
+const TIP_DAYS = 6;
+
+function otherDays(count) {
+  if (count === 1) return "inny dzień";
+  const few = count % 10 >= 2 && count % 10 <= 4 && (count % 100 < 10 || count % 100 >= 20);
+  return few ? "inne dni" : "innych dni"; // „i 2 inne dni”, „i 5 innych dni”, „i 22 inne dni”
+}
+
 const timeline = {
   root: $("#os"),
   start: 0,
   end: 0,
   needle: null,
   tip: null,
+  days: [], // dni znaczników: { day, labels, future }
+  markers: [],
+  drawnWidth: 0,
 
   async load() {
     try {
@@ -141,25 +164,17 @@ const timeline = {
       tick.style.left = `${this.position(`${year}-01-01`)}%`;
       this.root.append(tick);
     }
-    for (const [day, items] of groups) {
-      const marker = element("button", "timeline-marker");
-      marker.type = "button";
-      marker.style.left = `${this.position(day)}%`;
-      marker.dataset.future = String(day > today);
-      const label = `${polishDate(day)}: ${[...new Set(items.map((item) => item.opis))].join("; ")}`;
-      marker.setAttribute("aria-label", `${label}. Ustaw ten dzień.`);
-      marker.addEventListener("click", (event) => {
-        event.stopPropagation();
-        setDay(day);
-      });
-      for (const show of ["mouseenter", "focus"]) marker.addEventListener(show, () => this.showTip(marker, label));
-      for (const hide of ["mouseleave", "blur"]) marker.addEventListener(hide, () => this.hideTip());
-      this.root.append(marker);
-    }
+    this.days = [...groups].map(([day, items]) => ({
+      day, labels: [...new Set(items.map((item) => item.opis))], future: day > today,
+    })).sort((a, b) => a.day.localeCompare(b.day));
     this.needle = element("span", "timeline-needle");
     this.tip = element("span", "timeline-tip");
     this.tip.hidden = true;
     this.root.append(this.needle, this.tip);
+    this.drawMarkers();
+    // Znaczniki zależą od szerokości osi (łączenie bliskich): od nowa przy zmianie szerokości okna albo panelu.
+    if ("ResizeObserver" in window) new ResizeObserver(() => requestAnimationFrame(() => this.drawMarkers())).observe(this.root);
+    else window.addEventListener("resize", () => requestAnimationFrame(() => this.drawMarkers()));
     this.root.addEventListener("click", (event) => {
       const box = this.root.getBoundingClientRect();
       const share = Math.min(1, Math.max(0, (event.clientX - box.left) / box.width));
@@ -173,6 +188,66 @@ const timeline = {
   update() {
     if (!this.needle) return;
     this.needle.style.left = `${Math.min(100, Math.max(0, this.position(dayInput.value || todayIso())))}%`;
+  },
+
+  // Znaczniki dni, które przy obecnej szerokości osi stałyby bliżej niż średnica kropki z obwódką i 2 px odstępu,
+  // łączymy w jeden (jak na stronie logowania): zawsze najbardziej nachodzącą parę sąsiadów, aż żadna nie nachodzi.
+  // Połączony stoi w średnim położeniu swoich dni, kliknięty ustawia najpóźniejszy z nich (stan po tych zmianach),
+  // a podpowiedź wymienia dni z opisami. Przyszły (fioletowy) tylko wtedy, gdy wszystkie jego dni są przyszłe.
+  drawMarkers() {
+    const width = this.root.clientWidth;
+    if (!width || width === this.drawnWidth) return; // oś ukryta (telefon) albo bez zmiany szerokości
+    this.drawnWidth = width;
+    const probe = element("span", "timeline-marker");
+    probe.style.visibility = "hidden";
+    this.root.append(probe);
+    const ring = parseFloat(getComputedStyle(probe).getPropertyValue("--ring")) || 0;
+    const need = probe.offsetWidth + 2 * ring + 2;
+    probe.remove();
+
+    let groups = this.days.map((item) => ({ items: [item], x: (this.position(item.day) / 100) * width }));
+    for (;;) {
+      let worst = 0;
+      let deficit = 0;
+      for (let i = 1; i < groups.length; i += 1) {
+        const missing = need - (groups[i].x - groups[i - 1].x);
+        if (missing > deficit) {
+          deficit = missing;
+          worst = i;
+        }
+      }
+      if (!worst) break;
+      const items = [...groups[worst - 1].items, ...groups[worst].items];
+      const x = items.reduce((sum, item) => sum + (this.position(item.day) / 100) * width, 0) / items.length;
+      groups.splice(worst - 1, 2, { items, x });
+    }
+
+    for (const marker of this.markers) marker.remove();
+    this.markers = groups.map((group) => this.marker(group, width));
+    for (const marker of this.markers) this.root.insertBefore(marker, this.needle);
+  },
+
+  marker(group, width) {
+    const { items } = group;
+    const latest = items.at(-1).day;
+    const marker = element("button", "timeline-marker");
+    marker.type = "button";
+    marker.style.left = `${(group.x / width) * 100}%`;
+    marker.dataset.future = String(items.every((item) => item.future));
+    if (items.length > 1) marker.dataset.count = String(items.length);
+    const lines = items.slice(0, TIP_DAYS).map((item) => `${polishDate(item.day)}: ${item.labels.join("; ")}`);
+    if (items.length > TIP_DAYS) lines.push(`i ${items.length - TIP_DAYS} ${otherDays(items.length - TIP_DAYS)}`);
+    const tip = lines.join("\n");
+    marker.setAttribute("aria-label", items.length > 1
+      ? `${items.length} dni zmian. ${lines.join(". ")}. Ustaw dzień ${polishDate(latest)}.`
+      : `${lines[0]}. Ustaw ten dzień.`);
+    marker.addEventListener("click", (event) => {
+      event.stopPropagation();
+      setDay(latest);
+    });
+    for (const show of ["mouseenter", "focus"]) marker.addEventListener(show, () => this.showTip(marker, tip));
+    for (const hide of ["mouseleave", "blur"]) marker.addEventListener(hide, () => this.hideTip());
+    return marker;
   },
 
   showTip(marker, text) {
@@ -271,17 +346,18 @@ function handle(turn, question, event, data, reply) {
   const pinned = nearBottom();
   if (event === "kolejka") {
     const text = data.przed > 0 ? `Pytanie czeka w kolejce. Przed nim: ${data.przed}` : "Zaczynam";
-    turn.working.lastChild.textContent = text;
+    turn.reasoning.status(text);
     announce(text);
   } else if (event === "etap") {
     const text = (STAGES[data.nazwa] || (() => "Pracuję nad odpowiedzią"))(data);
-    turn.working.lastChild.textContent = text;
-    if (data.nazwa === "wyszukiwanie") announce(`${text}…`);
+    turn.reasoning.stage(data.nazwa, text);
+    if (data.nazwa === "wyszukiwanie") announce(text.endsWith(".") ? text : `${text}…`);
+  } else if (event === "krok") {
+    turn.reasoning.step(data);
   } else if (event === "szkic") {
-    renderText(turn.text, data.tekst, null);
-    turn.text.dataset.draft = "true";
+    turn.reasoning.stream(data.tekst); // szkic tylko w rozumowaniu: w odpowiedzi stoi wyłącznie wersja po kontrolach
   } else if (event === "odpowiedz") {
-    renderAnswer(turn, data);
+    renderAnswer(turn, data, { animate: !calm.matches });
     state.turns.push({ pytanie: question, rodzaj: data.rodzaj, odpowiedz: data.tekst, dzien: turn.day });
     if (data.rozmowa) {
       state.conversation = data.rozmowa;
@@ -306,17 +382,200 @@ function addTurn(question) {
   const avatar = element("span", "avatar", "§");
   avatar.setAttribute("aria-hidden", "true");
   const body = element("div", "message-body");
-  const working = element("p", "working");
-  const dots = element("span", "dots");
-  dots.setAttribute("aria-hidden", "true");
-  dots.append(element("span"), element("span"), element("span"));
-  working.append(dots, element("span", null, "Wysyłam pytanie"));
+  const reasoning = new Reasoning(id);
   const text = element("div", "answer-text");
-  body.append(working, text);
+  body.append(reasoning.root, text);
   item.append(avatar, body);
   messages.append(user, item);
   scrollToBottom();
-  return { id, item, user, body, working, text };
+  return { id, item, user, body, reasoning, text };
+}
+
+// --- rozumowanie: etapy, analiza pytania, znalezione przepisy, szkic i kontrola — zwinięte nad odpowiedzią ---
+
+// Jak „myślenie” w czatach: w trakcie pracy przycisk pokazuje bieżący etap, a po odpowiedzi „Pokaż rozumowanie”.
+// Rozwijane w każdej chwili (także w trakcie); kroki przychodzą zdarzeniami „krok”, szkic — zdarzeniami „szkic”.
+// Rozmowa z historii odtwarza kroki z zapisanej odpowiedzi (`rozumowanie`, w starszych — `przyjeto`).
+class Reasoning {
+  constructor(id) {
+    this.root = element("div", "reasoning");
+    this.root.dataset.state = "working";
+    this.toggle = element("button", "reasoning-toggle");
+    this.toggle.type = "button";
+    this.toggle.setAttribute("aria-expanded", "false");
+    this.toggle.setAttribute("aria-controls", `rozumowanie-${id}`);
+    const mark = element("span", "reasoning-mark");
+    mark.setAttribute("aria-hidden", "true");
+    this.label = element("span", "reasoning-label", "Wysyłam pytanie");
+    this.meta = element("span", "reasoning-meta");
+    const chevron = icon("chevron");
+    chevron.classList.add("reasoning-chevron");
+    this.toggle.append(mark, this.label, this.meta, chevron);
+    this.toggle.addEventListener("click", () => this.setOpen(!this.open));
+    this.panel = element("div", "reasoning-panel");
+    this.panel.id = `rozumowanie-${id}`;
+    this.panel.setAttribute("role", "region");
+    this.panel.setAttribute("aria-label", "Rozumowanie asystenta");
+    this.panel.inert = true;
+    const inner = element("div", "reasoning-inner");
+    this.list = element("ol", "reasoning-steps");
+    inner.append(this.list);
+    this.panel.append(inner);
+    this.root.append(this.toggle, this.panel);
+    this.open = false;
+    this.current = "Wysyłam pytanie";
+    this.pending = null; // { stage, item }: etap w toku, zamknie go krok o tej nazwie
+    this.draft = null; // ramka szkicu (płynie strumieniem)
+    this.typer = null;
+  }
+
+  setOpen(open) {
+    this.open = open;
+    this.root.toggleAttribute("data-open", open);
+    this.toggle.setAttribute("aria-expanded", String(open));
+    this.panel.inert = !open;
+    this.updateLabel();
+  }
+
+  updateLabel() {
+    const text = this.root.dataset.state === "working" ? this.current
+      : this.open ? "Ukryj rozumowanie" : "Pokaż rozumowanie";
+    if (this.label.textContent === text) return;
+    this.label.textContent = text;
+    this.label.classList.remove("reasoning-label-in"); // nowy etap wchodzi z lekkim wygaszeniem
+    void this.label.offsetWidth;
+    this.label.classList.add("reasoning-label-in");
+  }
+
+  status(text) {
+    this.current = text;
+    this.updateLabel();
+  }
+
+  // Etap w toku: opis w nagłówku („Szukam przepisów…”), a na liście pulsujący krok z jego nazwą.
+  stage(name, text) {
+    this.status(text);
+    const stage = STEP_OF_STAGE[name];
+    if (!stage || this.pending?.stage === stage) return;
+    this.pending?.item.remove(); // etap bez kroku (np. przerwany) nie zostaje na liście
+    const item = this.row(stage);
+    item.dataset.pending = "true";
+    item.append(element("p", "reasoning-step-title", STEP_TITLES[stage]));
+    this.pending = { stage, item };
+  }
+
+  // Szkic odpowiedzi na bieżąco, w ramce kroku „szkic” — bez numerów [n] z listy dla modelu.
+  stream(text) {
+    if (this.pending?.stage !== "szkic") this.stage("odpowiedz", STAGES.odpowiedz({ przepisy: "…" }));
+    if (!this.draft) {
+      this.draft = element("div", "reasoning-draft");
+      this.pending.item.append(this.draft);
+      this.typer = calm.matches ? null : new Typewriter(this.draft, { follow: false });
+    }
+    const clean = text.replace(MARKERS, "").replace(PERIOD_TAG, "");
+    if (this.typer) this.typer.write(clean);
+    else renderText(this.draft, clean, null);
+  }
+
+  // Ukończony krok: zastępuje etap w toku o tej nazwie albo dopisuje się na końcu.
+  step(data) {
+    let item;
+    if (this.pending?.stage === data.etap) {
+      item = this.pending.item;
+      delete item.dataset.pending;
+      this.pending = null;
+    } else {
+      item = this.row(data.etap);
+    }
+    const draft = data.etap === "szkic" ? this.draft : null;
+    item.replaceChildren(element("p", "reasoning-step-title", data.tytul));
+    if (data.szczegoly?.length) {
+      const details = element("ul", "reasoning-details");
+      for (const detail of data.szczegoly) details.append(element("li", null, detail));
+      item.append(details);
+    }
+    if (data.tekst) {
+      const box = draft || element("div", "reasoning-draft");
+      item.append(box);
+      if (draft && this.typer) this.typer.write(data.tekst);
+      else renderText(box, data.tekst, null);
+    }
+    if (data.szczegoly?.some((detail) => detail.startsWith("Do poprawy"))) item.dataset.issues = "true";
+    return item;
+  }
+
+  row(stage) {
+    const item = element("li", "reasoning-step");
+    item.dataset.stage = stage;
+    this.list.append(item);
+    return item;
+  }
+
+  // Odpowiedź gotowa: kroki z odpowiedzi (gdy strumień ich nie dał — historia, zgubione zdarzenie), stan „gotowe”.
+  finish(data) {
+    const steps = data.rozumowanie?.length ? data.rozumowanie : storedSteps(data);
+    const done = this.list.querySelectorAll(".reasoning-step:not([data-pending])").length;
+    if (this.pending || done !== steps.length) {
+      this.list.replaceChildren();
+      this.pending = null;
+      this.draft = null;
+      this.typer = null;
+      for (const step of steps) this.step(step);
+    }
+    const draft = steps.find((step) => step.etap === "szkic");
+    if (data.rodzaj === "odpowiedz" && draft?.tekst && data.tekst.replace(MARKERS, "").trim() === draft.tekst) {
+      const item = this.list.querySelector('.reasoning-step[data-stage="szkic"] .reasoning-step-title');
+      item?.after(element("p", "reasoning-note", "Odpowiedź po sprawdzeniu nie różni się od szkicu."));
+    }
+    this.root.dataset.state = "done";
+    const seconds = Object.values(data.czas || {}).reduce((sum, value) => sum + value, 0);
+    this.meta.textContent = [stepsLabel(steps.length), seconds >= 1 ? `${Math.round(seconds)} s` : null]
+      .filter(Boolean).join(", ");
+    this.updateLabel();
+  }
+
+  // Błąd albo przerwane połączenie: ukończone kroki zostają do wglądu, bez kroków — nie ma czego pokazywać.
+  fail() {
+    this.pending?.item.remove();
+    this.pending = null;
+    if (!this.list.children.length) {
+      this.root.remove();
+      return;
+    }
+    this.root.dataset.state = "done";
+    this.meta.textContent = "przerwane";
+    this.updateLabel();
+  }
+}
+
+// Kroki odpowiedzi zapisanej przed rozumowaniem w aplikacji: co przyjęto z pytania i ile przepisów wskazano.
+function storedSteps(data) {
+  const details = data.przyjeto?.length ? [...data.przyjeto] : [`Stan prawny na ${data.dzien_slownie}`];
+  if (data.rocznik && !details.some((detail) => detail.includes("rocznik"))) {
+    details.push(`Cykl kształcenia: ${data.rocznik}.`);
+  }
+  const steps = [{ etap: "analiza", tytul: "Analiza pytania", szczegoly: details }];
+  if (data.podstawa?.length) {
+    steps.push({ etap: "wyszukiwanie", tytul: "Podstawa prawna",
+      szczegoly: [`Przepisy wskazane w odpowiedzi: ${data.podstawa.length}.`] });
+  }
+  return steps;
+}
+
+function stepsLabel(count) {
+  const last = count % 10;
+  const tens = count % 100;
+  const word = count === 1 ? "krok" : last >= 2 && last <= 4 && (tens < 12 || tens > 14) ? "kroki" : "kroków";
+  return `${count} ${word}`;
+}
+
+// Nagłówek odpowiedzi: dzień stanu prawnego albo porównywane semestry.
+function answerContext(data) {
+  if (data.okresy?.length > 1) {
+    return `Porównanie semestrów: ${data.okresy.map((period) => period.etykieta.replace(/^semestr /, "")
+      .replace(/\s*\(rok \d{4}\)$/, "")).join(", ")}`;
+  }
+  return `Stan prawny na ${data.dzien_slownie}${data.rocznik ? `, rocznik ${data.rocznik}` : ""}`;
 }
 
 // Tekst odpowiedzi: akapity rozdzielone pustą linią, a linie zaczynające się od „- ” (albo „1.”) to punkty listy
@@ -377,20 +636,30 @@ function renderInline(node, text, onReference) {
   node.append(document.createTextNode(rest));
 }
 
-function renderAnswer(turn, data) {
-  turn.working.remove();
+// Odpowiedź z kartami podstawy prawnej. Rozumowanie (etapy, szkic, kontrola) zostaje zwinięte nad nią, a w samej
+// odpowiedzi stoi tylko wersja po kontrolach: nowa (`animate`) dopisuje się słowo po słowie, potem miękko wchodzą
+// karty, a w karcie z tabelą rozwija się zaznaczenie wiersza. Rozmowa z historii otwiera się od razu (bez `await`,
+// więc też synchronicznie).
+async function renderAnswer(turn, data, { animate = false } = {}) {
+  turn.reasoning.finish(data);
   turn.item.dataset.kind = data.rodzaj;
-  delete turn.text.dataset.draft;
   state.answers.set(turn.id, { ...data, pytanie: data.pytanie_rozumiane || data.pytanie });
 
-  const meta = element("p", "message-meta",
-    `Stan prawny na ${data.dzien_slownie}${data.rocznik ? `, rocznik ${data.rocznik}` : ""}`);
-  turn.body.prepend(meta);
+  const meta = element("p", "message-meta", answerContext(data));
+  turn.reasoning.root.after(meta);
 
   const numbers = new Set(data.podstawa.map((source) => source.numer));
-  renderText(turn.text, data.tekst, (number, button) => {
+  const onReference = (number, button) => {
     if (numbers.has(number)) openPanel(turn.id, number, button);
-  });
+  };
+  if (animate) {
+    turn.text.dataset.typing = "true";
+    await (turn.typer ||= new Typewriter(turn.text)).write(data.tekst, onReference);
+    delete turn.text.dataset.typing;
+  } else {
+    renderText(turn.text, data.tekst, onReference);
+  }
+  const pinned = nearBottom();
 
   if (data.rodzaj === "odmowa") turn.text.append(element("p", "scope", SCOPE));
   if (data.rodzaj === "dopytanie") turn.body.append(cohortReplies());
@@ -410,41 +679,163 @@ function renderAnswer(turn, data) {
     title.id = `podstawa-${turn.id}`;
     section.setAttribute("aria-labelledby", title.id);
     const list = element("ul", "citation-list");
-    for (const source of data.podstawa) {
+    data.podstawa.forEach((source, index) => {
       const item = element("li");
-      item.append(citationCard(turn.id, source));
+      const card = citationCard(turn.id, source);
+      if (animate) {
+        card.classList.add("citation-enter"); // wejście kart jedna po drugiej, potem zaznaczenie od lewej
+        card.style.setProperty("--i", String(index));
+      }
+      item.append(card);
+      if (card.querySelector(".card-table")) item.classList.add("citation-wide"); // tabela potrzebuje szerokości
       list.append(item);
-    }
+    });
     section.append(title, list);
     turn.body.append(section);
   }
 
-  if (data.przyjeto.length) {
-    const notes = element("div", "notes");
-    const text = element("div");
-    for (const note of data.przyjeto) text.append(element("p", null, note));
-    notes.append(icon("info"), text);
-    turn.body.append(notes);
-  }
-
   if (data.rodzaj === "odpowiedz") turn.body.append(answerActions(data));
+  if (animate && pinned) scrollToBottom();
 }
 
+// --- płynne pisanie odpowiedzi (jak w oknie przykładu na stronie logowania) ---
+
+// Szkic ze strumienia i odpowiedź po kontrolach dopisują się słowo po słowie, a nowe słowa wchodzą z lekkim
+// wygaszeniem — zamiast podmiany całego tekstu naraz. Tempo dogania strumień (im więcej zaległych słów, tym więcej
+// słów na krok), więc pisanie nie opóźnia czytania. Odpowiedź po kontrolach zwykle zaczyna się tak samo jak szkic:
+// wspólny początek zostaje na ekranie, dopisuje się tylko reszta.
+const TYPE_STEP_MS = 28;
+const TYPE_CATCH_UP = 16; // zaległe słowa nadrabiane w ok. tylu krokach
+
+class Typewriter {
+  // `follow`: przewijanie rozmowy za pisanym tekstem (szkic w rozumowaniu przewija tylko obsługa zdarzeń).
+  constructor(container, { follow = true } = {}) {
+    this.container = container;
+    this.follow = follow;
+    this.tokens = [];
+    this.shown = 0;
+    this.onReference = null;
+    this.timer = null;
+    this.resolve = null;
+  }
+
+  write(text, onReference = null) {
+    const next = text.match(/\S+\s*|\s+/g) || [];
+    let common = 0;
+    while (common < Math.min(this.shown, next.length) && next[common] === this.tokens[common]) common += 1;
+    const changed = onReference !== this.onReference;
+    this.tokens = next;
+    this.onReference = onReference;
+    if (common < this.shown || changed) {
+      this.shown = common; // inne zakończenie albo odwołania [n] jako przyciski: od wspólnego początku
+      this.render(0);
+    }
+    return new Promise((resolve) => {
+      this.resolve?.(); // poprzedni tekst docelowy już nie obowiązuje
+      this.resolve = resolve;
+      if (!this.timer) this.step();
+    });
+  }
+
+  step() {
+    this.timer = null;
+    const remaining = this.tokens.length - this.shown;
+    if (remaining <= 0) {
+      this.resolve?.();
+      this.resolve = null;
+      return;
+    }
+    const count = Math.max(1, Math.ceil(remaining / TYPE_CATCH_UP));
+    this.shown += count;
+    this.render(count);
+    this.timer = setTimeout(() => this.step(), TYPE_STEP_MS);
+  }
+
+  render(fresh) {
+    const pinned = this.follow && nearBottom();
+    renderText(this.container, this.tokens.slice(0, this.shown).join(""), this.onReference);
+    if (fresh) fadeTail(this.container, fresh);
+    if (pinned) scrollToBottom(false);
+  }
+}
+
+// Ostatnie `count` słów tekstu w osobnym elemencie z wygaszeniem (nowe słowa; wcześniejsze stoją bez ruchu).
+function fadeTail(container, count) {
+  const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+  let last = null;
+  while (walker.nextNode()) if (walker.currentNode.textContent.trim()) last = walker.currentNode;
+  if (!last || last.parentElement.closest("button")) return;
+  const parts = last.textContent.match(/\S+\s*/g) || [];
+  const tail = parts.slice(-count).join("");
+  if (!tail) return;
+  last.textContent = last.textContent.slice(0, last.textContent.length - tail.length);
+  last.after(element("span", "word-in", tail));
+}
+
+// Karta podstawy prawnej pod odpowiedzią: zwarta — oznaczenie i dokument; tylko przepis z tabelą (np. opłaty) dostaje
+// pod nimi wycinek tabeli z zaznaczonym wierszem. Treść z cytatem jest w panelu. Cała karta otwiera panel z pełnym
+// brzmieniem: przycisk z oznaczeniem rozciąga się na całą kartę (tabela w przycisku byłaby niepoprawnym HTML-em).
 function citationCard(answerId, source) {
-  const card = element("button", "citation");
-  card.type = "button";
+  const card = element("div", "citation");
   card.dataset.answer = String(answerId);
   card.dataset.number = String(source.numer);
   if (source.przyszly) card.dataset.future = "true";
-  card.setAttribute("aria-label", `Przepis ${source.numer}: ${source.naglowek}. Pokaż brzmienie.`);
+  const number = element("span", "citation-number", String(source.numer));
+  number.setAttribute("aria-hidden", "true");
+  const open = element("button", "citation-open");
+  open.type = "button";
+  open.setAttribute("aria-label", `Przepis ${source.numer}: ${source.naglowek}. Pokaż brzmienie.`);
   // Dwa wiersze z serwera: oznaczenie i dokument albo, dla fragmentu pliku bez paragrafów, nazwa pliku i dzieło.
-  card.append(element("span", "citation-number", String(source.numer)),
-    element("span", "citation-unit", source.tytul),
+  open.append(element("span", "citation-unit", source.tytul),
     element("span", "citation-doc", source.przyszly ? `${source.podtytul}, jeszcze nie obowiązuje` : source.podtytul));
-  // Numer ustępu jest już w oznaczeniu karty: „„1. W roku…” → „„W roku…”.
-  if (source.cytat) card.append(element("span", "citation-quote", `„${source.cytat.replace(/^\d+[a-z]?[.)]\s+/, "")}”`));
-  card.addEventListener("click", () => openPanel(answerId, source.numer, card));
+  open.addEventListener("click", () => openPanel(answerId, source.numer, open));
+  card.append(number, open);
+  if (source.tabela_podglad) card.append(previewTable(source.tabela_podglad));
   return card;
+}
+
+function previewTable(preview) {
+  const rows = preview.wiersze;
+  const width = Math.max(preview.kolumny ? preview.kolumny.length : 0,
+    ...rows.map((row) => (row.komorki ? row.komorki.length : 1)));
+  const numeric = numericColumns(rows, width);
+  const table = element("table", "card-table");
+  if (preview.kolumny && preview.kolumny.some(Boolean)) {
+    const head = element("tr");
+    preview.kolumny.forEach((name, place) => {
+      const cell = element("th", place && !numeric[place] ? "table-text" : null, name);
+      cell.scope = "col";
+      head.append(cell);
+    });
+    const thead = element("thead");
+    thead.append(head);
+    table.append(thead);
+  }
+  const body = element("tbody");
+  for (const row of rows) {
+    const line = element("tr");
+    if (row.grupa !== undefined) {
+      line.className = "group";
+      const cell = element("th", null, row.grupa);
+      cell.colSpan = width;
+      line.append(cell);
+    } else {
+      if (row.zaznaczony) line.dataset.marked = "true";
+      row.komorki.forEach((value, place) => {
+        const empty = EMPTY_CELL.test(value);
+        const cell = element(place ? "td" : "th", place && !numeric[place] && !empty ? "table-text" : null,
+          empty ? "—" : value);
+        if (!place) cell.scope = "row";
+        cell.style.setProperty("--cell", String(place)); // zaznaczenie wiersza rozwija się komórka po komórce
+        line.append(cell);
+      });
+    }
+    body.append(line);
+  }
+  table.append(body);
+  const box = element("div", "card-preview");
+  box.append(table);
+  return box;
 }
 
 function cohortReplies() {
@@ -472,7 +863,7 @@ function answerActions(data) {
   copy.append(icon("copy"), label);
   copy.addEventListener("click", async () => {
     const sources = data.podstawa.map((source) => `[${source.numer}] ${source.naglowek}`).join("\n");
-    const text = `${data.tekst}\n\nStan prawny na ${data.dzien_slownie}\n${sources ? `\nPodstawa prawna:\n${sources}` : ""}`;
+    const text = `${data.tekst}\n\n${answerContext(data)}\n${sources ? `\nPodstawa prawna:\n${sources}` : ""}`;
     try {
       await navigator.clipboard.writeText(text);
       copy.replaceChildren(icon("check"), element("span", null, "Skopiowano"));
@@ -486,8 +877,7 @@ function answerActions(data) {
 }
 
 function showFailure(turn, message, question, reply) {
-  turn.working.remove();
-  delete turn.text.dataset.draft;
+  turn.reasoning.fail();
   turn.item.dataset.kind = "blad";
   turn.text.replaceChildren(element("p", null, message));
   const retry = element("button", "reply", "Zadaj pytanie ponownie");
@@ -618,15 +1008,19 @@ function renderParagraph(block) {
 const EMPTY_CELL = /^[-–—]$/;
 const AMOUNT = /^\d[\d\s.,]*(?:\s?(?:zł|€|%|euro))?$/;
 
+// Kolumna z samymi kwotami jest wyrównana do prawej, opisowa (np. „56 € na uczestnika”) do lewej.
+function numericColumns(rows, width) {
+  return Array.from({ length: width }, (_, place) => place > 0 && rows.every((row) => {
+    const value = row.komorki ? row.komorki[place] : undefined;
+    return value === undefined || EMPTY_CELL.test(value) || AMOUNT.test(value);
+  }));
+}
+
 function renderTable(block) {
   const rows = block.wiersze;
   const width = Math.max(block.kolumny ? block.kolumny.length : 0,
     ...rows.map((row) => (row.komorki ? row.komorki.length : 1)));
-  // Kolumna z samymi kwotami jest wyrównana do prawej, opisowa (np. „56 € na uczestnika”) do lewej.
-  const numeric = Array.from({ length: width }, (_, place) => place > 0 && rows.every((row) => {
-    const value = row.komorki ? row.komorki[place] : undefined;
-    return value === undefined || EMPTY_CELL.test(value) || AMOUNT.test(value);
-  }));
+  const numeric = numericColumns(rows, width);
   const table = element("table", "source-table");
   if (block.kolumny) {
     const head = element("thead");
@@ -702,23 +1096,47 @@ async function toggleHistory(article, source, button) {
   }
   button.disabled = true;
   try {
+    // Wiersz tabeli zaznaczony w odpowiedzi (np. „Informatyka”): brzmienia pokazują tylko jego wycinek.
+    const focus = markedRow(source);
     const query = new URLSearchParams({ dzielo: source.dzielo, jednostka: source.jednostka });
+    if (focus) query.set("wiersz", focus);
     const response = await fetch(`/api/przepis/historia?${query}`);
     if (expired(response)) return;
     const versions = response.ok ? await response.json() : [];
     const list = element("div", "history");
-    const others = versions.filter((version) => version.tekst !== source.tekst || version.od !== source.od);
-    if (!others.length) list.append(element("p", null, "Ten przepis nie miał innego brzmienia od 1 października 2019 r."));
-    for (const version of others) {
-      const item = element("div");
+    // Od najnowszego; rozwinięte jest najnowsze brzmienie wcześniejsze niż cytowane (późniejsze — np. tabela opłat
+    // nowszego cyklu — stoją wyżej z dopiskiem), reszta zwinięta do nagłówka z okresem.
+    const others = versions.filter((version) => version.tekst !== source.tekst || version.od !== source.od).reverse();
+    const opened = Math.max(0, others.findIndex((version) => !source.od || (version.od || "") < source.od));
+    if (!others.length) list.append(element("p", "history-none", "Ten przepis nie miał innego brzmienia od 1 października 2019 r."));
+    else if (focus && others.some((version) => version.wycinek)) {
+      list.append(element("p", "history-none", `Wycinek dla wiersza „${focus}”; pełną tabelę pokazuje przycisk pod nim.`));
+    }
+    others.forEach((version, place) => {
+      const item = element("details", "history-item");
+      const summary = element("summary", "history-summary");
       const span = version.do ? `Od ${polishDate(version.od)} do ${polishDate(dayBefore(version.do))}`
         : `Od ${polishDate(version.od)}`;
       // Po zmianie numeracji pokazujemy ówczesny odpowiednik, a nie przepis, który wtedy miał ten numer.
       const moved = version.odpowiednik ? `, jako ${version.odpowiednik.oznaczenie}` : "";
-      item.append(element("p", null, `${span}${moved}${version.przyszly ? " (jeszcze nie obowiązuje)" : ""}`),
-        renderBody(version.odpowiednik || version));
+      const later = source.od && version.od && version.od > source.od ? " (późniejsze)" : "";
+      summary.append(icon("chevron"), element("span", "history-span",
+        `${span}${moved}${version.przyszly ? " (jeszcze nie obowiązuje)" : later}`));
+      // Inny tytuł pod tym samym oznaczeniem („załącznik nr 1” był kiedyś tabelą opłat za powtarzanie zajęć).
+      if (version.tytul && version.tytul !== source.tytul) summary.append(element("span", "history-title", version.tytul));
+      item.append(summary);
+      const fill = () => {
+        if (item.dataset.filled) return;
+        item.dataset.filled = "true";
+        item.append(historyBody(version, focus));
+      };
+      item.addEventListener("toggle", () => { if (item.open) fill(); }); // treść starszych powstaje przy rozwinięciu
+      if (place === opened) {
+        item.open = true;
+        fill();
+      }
       list.append(item);
-    }
+    });
     article.append(list);
     label.textContent = "Ukryj wcześniejsze brzmienia";
   } catch {
@@ -726,6 +1144,39 @@ async function toggleHistory(article, source, button) {
   } finally {
     button.disabled = false;
   }
+}
+
+// Nazwa pierwszego wiersza tabeli zaznaczonego w odpowiedzi (kwota z odpowiedzi), np. „Informatyka”.
+function markedRow(source) {
+  for (const block of source.bloki || []) {
+    if (block.typ !== "tabela") continue;
+    const row = block.wiersze.find((item) => item.zaznaczony && item.komorki);
+    if (row) return row.komorki[0];
+  }
+  return null;
+}
+
+// Treść wcześniejszego brzmienia: przy tabeli z zaznaczonym wierszem tylko jego wycinek (z nagłówkiem wydziału)
+// i przycisk „Pokaż pełną tabelę”; inaczej cała treść.
+function historyBody(version, focus) {
+  const shown = version.odpowiednik || version;
+  const box = element("div", "history-body");
+  if (!version.wycinek) {
+    box.append(renderBody(shown));
+    return box;
+  }
+  if (version.wycinek.wiersze.length) box.append(renderTable(version.wycinek));
+  else box.append(element("p", "history-missing", `W tym brzmieniu nie ma wiersza „${focus}”.`));
+  const full = element("button", "chip", "Pokaż pełną tabelę");
+  full.type = "button";
+  full.addEventListener("click", () => {
+    const body = renderBody(shown);
+    full.replaceWith(body);
+    body.setAttribute("tabindex", "-1");
+    body.focus({ preventScroll: true });
+  });
+  box.append(full);
+  return box;
 }
 
 // --- pole pytania i przyciski ---

@@ -22,6 +22,7 @@ _LETTER = re.compile(r"[^\W\d_]")
 MAX_COLUMNS = 6  # więcej wartości w wierszu to raczej kalendarz (harmonogram semestru) niż czytelna tabela
 MIN_ROWS = 3
 MAX_HEADING = 100  # dłuższa linia między wierszami to już akapit, nie nagłówek grupy
+WIDE = 3  # tabela z co najmniej tyloma wartościami w wierszu (opłaty dla kilku rodzajów studiów) — rzadko proza
 
 
 @dataclass
@@ -47,7 +48,7 @@ def layout(text: str, marked: list[list[int]] | None = None, paragraphs: Callabl
     `marked`: zaznaczone fragmenty [od, do) w `text` (cytat bywa złożony z kilku kawałków: tytuł tabeli i jeden jej
     wiersz); `paragraphs`: łączenie linii akapitu (np. `reflow` dla tekstu prosto z PDF); `find`: odszukanie fragmentu
     w tekście akapitu po połączeniu linii (np. `highlight`)."""
-    lines = [_parse(match) for match in re.finditer(r"[^\n]+", text) if match.group().strip()]
+    lines = _split_runs([_parse(match) for match in re.finditer(r"[^\n]+", text) if match.group().strip()])
     blocks: list[dict[str, Any]] = []
     pending: list[_Line] = []
 
@@ -98,20 +99,91 @@ def _split_row(text: str) -> tuple[str, list[str]] | None:
         else:
             break
     label = " ".join(tokens)
-    if not values or len(values) > MAX_COLUMNS or not _LETTER.search(label) or all(v in _DASH for v in values):
+    if not values or len(values) > MAX_COLUMNS or all(v in _DASH for v in values):
         return None
+    if not _LETTER.search(label):
+        # Same wartości („– - - - 2564”) to wiersz, którego nazwa stoi w liniach nad nim („Inżynieria” /
+        # „mechaniczna dla” / „przemysłu lotniczego”); pojedyncza liczba to raczej numer strony.
+        return ("", values) if not label and len(values) >= 2 else None
     return label, values
 
 
+# Nagłówek grupy w tabeli opłat: „Wydział Chemiczny”, „Instytut …”.
+_UNIT = re.compile(r"^(?:Wydział|Instytut|Kolegium|Filia|Szkoła)\b")
+
+
+def _split_runs(lines: list[_Line]) -> list[_Line]:
+    """Linie z wieloma wierszami tabeli naraz rozbite na wiersze. W PDF z 2019 r. po wierszu „– - - - 2564” cała reszta
+    tabeli (siedem wydziałów) stoi w jednej linii: „… 2564 Lotnictwo i kosmonautyka 2808 2808 2564 2220 2564 …
+    Wydział Chemiczny Biogospodarka 3300 - - - - …”; bez rozbicia była jednym pogrubionym akapitem. Szerokość wiersza
+    to najczęstsza liczba wartości w zwykłych wierszach tekstu; rozbijamy tylko linie, które w całości dzielą się na
+    nazwy z dokładnie tyloma wartościami."""
+    widths = [len(line.values or []) for line in lines if line.is_row and len(line.label or "") <= MAX_HEADING]
+    if len(widths) < MIN_ROWS:
+        return lines
+    width = max(set(widths), key=widths.count)
+    if width < WIDE:
+        return lines  # przy jednej–dwóch wartościach w wierszu rozbijalibyśmy prozę przy każdej liczbie („Art. 30062”)
+    result: list[_Line] = []
+    for line in lines:
+        tokens = list(re.finditer(r"\S+", line.text))
+        if sum(bool(_VALUE.match(token.group())) for token in tokens) < 2 * width or not (pieces := _run(line, tokens, width)):
+            result.append(line)
+            continue
+        result += pieces
+    return result
+
+
+def _run(line: _Line, tokens: list[re.Match[str]], width: int) -> list[_Line] | None:
+    pieces: list[_Line] = []
+
+    def piece(first: int, last: int, values: list[str] | None = None) -> _Line:
+        start, end = tokens[first].start(), tokens[last].end()
+        part = _Line(line.start + start, line.start + end, line.text[start:end])
+        if values is not None:
+            part.label = " ".join(token.group() for token in tokens[first:last + 1 - len(values)])
+            part.values = values
+        return part
+
+    name, position, rows = 0, 0, 0
+    while position < len(tokens):
+        if not _VALUE.match(tokens[position].group()):
+            position += 1
+            continue
+        end = position
+        while end < len(tokens) and _VALUE.match(tokens[end].group()):
+            end += 1
+        if end - position != width:
+            return None
+        # „Wydział Chemiczny Biogospodarka”: nagłówek do ostatniego wyrazu od wielkiej litery, potem nazwa kierunku
+        # (pisana od wielkiej litery tylko w pierwszym wyrazie).
+        if position > name and _UNIT.match(tokens[name].group()):
+            capital = max((place for place in range(name + 1, position) if tokens[place].group()[:1].isupper()),
+                          default=None)
+            if capital is not None:
+                pieces.append(piece(name, capital - 1))
+                name = capital
+        pieces.append(piece(name, end - 1, [token.group() for token in tokens[position:end]]))
+        rows += 1
+        name = position = end
+    if name < len(tokens):
+        pieces.append(piece(name, len(tokens) - 1))
+    return pieces if rows >= 2 else None
+
+
 def _value_table(lines: list[_Line], index: int) -> tuple[int, int, dict[str, Any]] | None:
-    """Tabela zaczynająca się wierszem `index` (z nagłówkiem nad nim): (pierwsza linia, ostatnia linia, blok)."""
-    if not lines[index].is_row:
+    """Tabela zaczynająca się wierszem `index` (z nagłówkiem nad nim): (pierwsza linia, ostatnia linia, blok).
+    Wiersz z samymi wartościami nie zaczyna tabeli: jego nazwa stoi nad nim, poza tabelą."""
+    if not lines[index].is_row or not lines[index].label:
         return None
     width = len(lines[index].values or [])
     rows, last, position = 1, index, index
     while True:
         following = position + 1
-        while (following < len(lines) and not lines[following].is_row and following - position <= 2
+        # Między wierszami najwyżej dwie linie (nagłówek grupy, złamana nazwa), w szerokiej tabeli trzy: „Inżynieria” /
+        # „mechaniczna dla” / „przemysłu lotniczego”.
+        gap = 3 if width >= WIDE else 2
+        while (following < len(lines) and not lines[following].is_row and following - position <= gap
                and len(lines[following].text) <= MAX_HEADING):
             following += 1
         if following < len(lines) and lines[following].is_row and len(lines[following].values or []) == width:
@@ -134,19 +206,24 @@ def _value_table(lines: list[_Line], index: int) -> tuple[int, int, dict[str, An
         first = index - 1  # tabela bez nazw kolumn, z nagłówkiem grupy nad pierwszym wierszem
 
     body: list[dict[str, Any]] = []
-    prefix: _Line | None = None
+    between: list[_Line] = []  # linie od poprzedniego wiersza: nagłówki grup i początek złamanej nazwy
     for position in range(first + (columns is not None), last + 1):
         line = lines[position]
         if not line.is_row:
-            following = lines[position + 1] if position < last else None
-            if following is not None and following.is_row and (following.label or " ")[0].islower():
-                prefix = line  # złamana nazwa: „Geodezja i planowanie” / „przestrzenne 3510 3090”
-            else:
-                body.append({"grupa": line.text, "zakres": (line.start, line.end)})
+            between.append(line)
             continue
-        label = f"{prefix.text} {line.label}" if prefix else line.label
-        body.append({"komorki": [label, *(line.values or [])], "zakres": (prefix or line).span_to(line)})
-        prefix = None
+        name: list[_Line] = []
+        if not line.label or line.label[0].islower():
+            # Złamana nazwa: „Geodezja i planowanie” / „przestrzenne 3510 3090”, „Inżynieria” / „mechaniczna dla” /
+            # „przemysłu lotniczego” / „– - - - 2564” — linie od małej litery i jedna od wielkiej (nie nagłówek grupy).
+            while between and between[-1].text[:1].islower():
+                name.insert(0, between.pop())
+            if between and not _UNIT.match(between[-1].text) and not between[-1].text.endswith((":", ".", ";")):
+                name.insert(0, between.pop())  # „O zasięgu ogólnopolskim:” to nagłówek, nie początek nazwy
+        body += [{"grupa": group.text, "zakres": (group.start, group.end)} for group in between]
+        between = []
+        label = " ".join([*(part.text for part in name), line.label or ""]).strip()
+        body.append({"komorki": [label, *(line.values or [])], "zakres": (name[0] if name else line).span_to(line)})
     return first, last, {"typ": "tabela", "kolumny": ["", *columns] if columns else None, "wiersze": body}
 
 

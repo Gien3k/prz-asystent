@@ -194,6 +194,23 @@ def test_files_with_own_period_get_no_recent_change_or_pending_warnings():
     assert warnings([source], TODAY, None, unknown, catalog) == []
 
 
+def test_recently_changed_provision_gets_no_recent_change_warning():
+    from prz_asystent.answering.checks import warnings
+
+    # Regulamin świadczeń zmieniony kilka dni przed pytaniem: bez „brzmienie zmieniło się niedawno” (usunięte), ale
+    # przepis przyjęty i jeszcze nieobowiązujący nadal z datą wejścia w życie.
+    recent = entry(1, "§28/ust6", "6. Oświadczenie o miejscu zamieszkania.", work="regulamin-swiadczen",
+                   valid_from=date(2026, 10, 20), changed=True)
+    later = entry(2, "§28/ust7", "7. Nowy termin.", work="regulamin-swiadczen", valid_from=date(2027, 1, 1),
+                  adopted=date(2026, 10, 1))
+    catalog = Catalog([recent, later], {}, {"regulamin-swiadczen": "Regulamin świadczeń"})
+    cited = [Source(1, Hit(recent, 1.0, "wyszukiwanie"), "Regulamin świadczeń"),
+             Source(2, Hit(later, 1.0, "wyszukiwanie", upcoming=True), "Regulamin świadczeń")]
+    found = warnings(cited, TODAY, None, Metadata({}, {}), catalog)
+    assert not any("niedawno" in text for text in found)
+    assert any("1 stycznia 2027" in text for text in found)
+
+
 def test_likely_target_of_suspicious_reference():
     entries = [
         entry(1, "§30/ust1", "W Uczelni jest stosowana następująca skala ocen"),
@@ -318,14 +335,22 @@ def test_reply_to_cohort_question_completes_previous_question_and_progress_is_re
     helper = assistant(result, [Analysis(), draft])
     asked: list[tuple] = []
     helper.searcher.search = lambda question, day, cohort=None: asked.append((question, cohort)) or result
-    events: list[str] = []
+    events: list[tuple[str, dict]] = []
 
     history = [Turn("Ile płacę za semestr zaocznego budownictwa?", "dopytanie")]
-    response = helper.ask("2024/2025", TODAY, history=history, progress=lambda event, data: events.append(event))
+    response = helper.ask("2024/2025", TODAY, history=history, progress=lambda event, data: events.append((event, data)))
 
     assert asked == [("Ile płacę za semestr zaocznego budownictwa?", "2024/2025")]
     assert response.kind == "odpowiedz" and response.cohort == "2024/2025"
-    assert events[:3] == ["etap", "etap", "etap"] and "szkic" in events
+    # Etapy dla wskaźnika postępu i kroki rozumowania po kolei; szkic płynie przed kontrolą.
+    order = [data.get("nazwa") or data.get("etap") for event, data in events if event in ("etap", "krok")]
+    assert order == ["analiza", "analiza", "wyszukiwanie", "wyszukiwanie", "odpowiedz", "szkic", "sprawdzanie",
+                     "kontrola"]
+    assert "szkic" in [event for event, _ in events]
+    assert [step.stage for step in response.steps] == ["analiza", "wyszukiwanie", "szkic", "kontrola"]
+    assert "Cykl kształcenia: 2024/2025." in response.steps[0].details
+    assert response.steps[2].text == "Opłata za semestr wynosi 3650 zł."  # szkic bez numerów z listy dla modelu
+    assert response.steps[3].details[0] == "Potwierdzone cytaty: 1 z 1 wskazanych przepisów."
 
 
 def test_day_changed_in_app_wins_over_period_carried_from_conversation():
@@ -564,3 +589,434 @@ def test_gendered_forms_are_replaced_without_asking_the_model():
     assert "gdy ukończyłeś/ukończyłaś studia [1]" in checked.text
     gendered = [problem for problem in checked.to_repair if "płeć" in problem]
     assert len(gendered) == 1 and "Pan" in gendered[0]  # zostaje tylko to, czego nie da się zamienić
+
+
+# --- Pytania porównujące lata i semestry ---------------------------------------------------------------------------
+
+def test_comparison_periods_from_years_cycles_and_semesters():
+    from prz_asystent.answering.question import comparison_periods
+
+    today = date(2026, 11, 8)
+
+    def labels(question: str) -> list[str]:
+        return [period.label for period in comparison_periods(question, today)]
+
+    # Rok kalendarzowy: semestr letni (od 1 marca) i zimowy (od 1 października) — porozumienia są na semestr.
+    assert labels("Porównaj stypendia rektora w 2024 i 2025 roku") == [
+        "semestr letni 2023/2024 (rok 2024)", "semestr zimowy 2024/2025 (rok 2024)",
+        "semestr letni 2024/2025 (rok 2025)", "semestr zimowy 2025/2026 (rok 2025)"]
+    assert labels("Jak zmieniło się stypendium socjalne między 2024 a 2025?") == labels("w 2024 i 2025 roku")
+    # Rok akademicki: zimowy i letni; pytanie o jeden rodzaj semestru — tylko on.
+    assert labels("Stypendium rektora 2024/2025 vs 2025/2026") == [
+        "semestr zimowy 2024/2025", "semestr letni 2024/2025", "semestr zimowy 2025/2026", "semestr letni 2025/2026"]
+    assert labels("Ile wynosiło stypendium w semestrze zimowym 2024/2025 i 2025/2026?") == [
+        "semestr zimowy 2024/2025", "semestr zimowy 2025/2026"]
+    assert labels("Czym różni się stypendium w semestrze zimowym i letnim 2024/2025?") == [
+        "semestr zimowy 2024/2025", "semestr letni 2024/2025"]
+    # Dni: środek semestru, a trwającego — dziś; granice semestrów.
+    periods = comparison_periods("Porównaj semestr zimowy 2025/2026 i 2026/2027", today)
+    assert [(p.day, p.start, p.end) for p in periods] == [
+        (date(2025, 11, 15), date(2025, 10, 1), date(2026, 3, 1)), (today, date(2026, 10, 1), date(2027, 3, 1))]
+    # Najwyżej 6 okresów.
+    assert len(comparison_periods("Porównaj opłaty w 2022, 2023, 2024 i 2025", today)) == 6
+    # Nie porównanie: jeden okres, dwa lata w różnych rolach, rok akademicki z łącznikiem.
+    for question in ["Ile wynosi stypendium rektora w 2025 roku?", "Studiuję od 2024 roku, ile zapłacę w 2026?",
+                     "Ile wynosi opłata dla cyklu 2024/2025 w roku 2026/2027?",
+                     "Ile wynosi stypendium rektora w roku akademickim 2024-2025?",
+                     "Ile wynosi stypendium w semestrze letnim 2025/2026?"]:
+        assert comparison_periods(question, today) == [], question
+
+
+def test_interpret_replaces_single_legal_day_with_compared_periods():
+    analysis = Analysis(data_stanu_prawnego="w 2024 i 2025 roku", podpytania=["Ile w 2024?", "Ile w 2025?"])
+    info = interpret(analysis, "Porównaj stypendium rektora w 2024 i 2025 roku", date(2026, 11, 8))
+    assert len(info.periods) == 4 and info.day == info.periods[-1].day == date(2025, 11, 15)
+    assert info.subquestions == [] and not any(note.startswith("Stan prawny") for note in info.notes)
+    assert info.notes[-1].startswith("Porównanie okresów: semestr letni 2023/2024 (rok 2024); ")
+
+
+def porozumienie(provision: int, semester: str, amount: int, start: date, end: date) -> Hit:
+    text = f"Wysokość stypendium rektora w semestrze {semester} wynosi miesięcznie {amount} zł."
+    return Hit(entry(provision, "plik:porozumienie/fragment1", text, work="swiadczenia-ustalenia",
+                     document=f"por-{provision}", valid_from=start, valid_to=end, since=start, until=end,
+                     document_title=f"Porozumienie w sprawie stypendium rektora w semestrze {semester}"),
+               3.0, "wyszukiwanie")
+
+
+def test_comparison_searches_each_period_and_marks_periods_in_prompt():
+    from prz_asystent.answering.prompt import ComparisonDraft
+
+    hits = {date(2024, 11, 15): porozumienie(1, "zimowym 2024/2025", 1000, date(2024, 10, 1), date(2025, 3, 1)),
+            date(2025, 4, 15): porozumienie(2, "letnim 2024/2025", 1100, date(2025, 3, 1), date(2025, 10, 1)),
+            date(2025, 11, 15): porozumienie(3, "zimowym 2025/2026", 1200, date(2025, 10, 1), date(2026, 3, 1))}
+    searched: list[date] = []
+
+    def search(question, day, cohort=None):
+        searched.append(day)
+        found = [hits[day]] if day in hits else []
+        return SearchResult(question, day, cohort, [], [], found, [], [], 3.0 if found else None, {})
+
+    draft = ComparisonDraft(przepisy=[Evidence(nr=n, cytat=f"wynosi miesięcznie {amount} zł")
+                                      for n, amount in [(1, 1000), (2, 1100), (3, 1200)]], podstawa="czesciowa",
+                            odpowiedz="W semestrze zimowym 2024/2025 stypendium wynosiło 1000 zł [1], w letnim 1100 zł "
+                                      "[2], a w zimowym 2025/2026 1200 zł [3]. Dla semestru letniego 2023/2024 nie ma "
+                                      "danych.")
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [], [], [], None, {}), [Analysis(), draft])
+    helper.searcher.search = search
+    helper.searcher.catalog.titles["swiadczenia-ustalenia"] = "Ustalenia w sprawie świadczeń"
+    calls: list[tuple] = []
+    structured = helper.llm.structured
+    helper.llm.structured = lambda messages, schema, **kw: calls.append((messages, schema)) or structured(
+        messages, schema, **kw)
+    queries: list[str] = []
+    helper.verifier = SimpleNamespace(scores=lambda query, passages: queries.append(query) or np.array([2.0]))
+    helper.searcher.passage = lambda entry: entry.text
+
+    response = helper.ask("Porównaj stypendium rektora w 2024 i 2025 roku", date(2026, 11, 8))
+
+    # Każdy okres wyszukany osobno, wyniki połączone.
+    assert sorted(searched) == [date(2024, 4, 15), date(2024, 11, 15), date(2025, 4, 15), date(2025, 11, 15)]
+    assert response.kind == "odpowiedz" and len(response.citations) == 3 and len(response.periods) == 4
+    # Weryfikator ocenia sam temat, bez lat.
+    assert queries and "2024" not in queries[0] and "2025" not in queries[0]
+    # Prompt: okresy zamiast jednego dnia, przy każdym przepisie jego okres; schemat z większą liczbą przepisów.
+    messages, schema = calls[-1]  # pierwsze wywołanie to analiza pytania
+    prompt = messages[1]["content"]
+    assert schema is ComparisonDraft and "Stan prawny na dzień" not in prompt
+    assert ("Porównywane okresy: semestr letni 2023/2024 (rok 2024) (od 1 marca 2024 r. do 30 września 2024 r.)"
+            in prompt)
+    assert "okres porównania: semestr zimowy 2024/2025 (rok 2024))" in prompt
+    assert "Nie przenoś kwot" in prompt
+    # Rozumowanie: okres bez przepisu wskazany wprost.
+    search_step = next(step for step in response.steps if step.stage == "wyszukiwanie")
+    assert "semestr letni 2023/2024 (rok 2024): brak przepisu z tego okresu." in search_step.details
+
+
+def test_quote_with_other_semester_dates_does_not_confirm_twin_agreement():
+    """Porozumienia z kolejnych semestrów różnią się tylko datami: cytat z datami jednego nie potwierdza drugiego,
+    a dosłowny cytat z innego przepisu z listy przenosi odwołanie do niego."""
+    twin = "Stypendium rektora w semestrze letnim student będzie otrzymywał przez okres 5 miesięcy od 1 marca {} r. do 31 lipca {} r."
+    later, earlier = twin.format(2026, 2026), twin.format(2025, 2025)
+    quote = earlier.removeprefix("Stypendium rektora ")
+    assert contains(earlier, quote) and not contains(later, quote)
+    assert contains(earlier, quote.replace("będzie otrzymywał", "otrzyma"))  # drobna różnica w słowach — wciąż cytat
+
+    listed = [source(1, later), source(2, earlier)]
+    draft = Draft(przepisy=[Evidence(nr=1, cytat=quote)], podstawa="pelna", odpowiedz="Stypendium wypłaca się 5 miesięcy [1].")
+    checked = check(draft, listed, "")
+    assert checked.citations == {2: quote} and "[2]" in checked.text
+
+
+def test_comparison_answer_skipping_a_period_is_sent_back():
+    from prz_asystent.answering.checks import mentions_period
+    from prz_asystent.answering.question import comparison_periods
+
+    periods = comparison_periods("Porównaj stypendium rektora w 2024 i 2025 roku", date(2026, 11, 8))
+    text = ("W semestrze zimowym 2024/2025 stypendium wynosiło 1300 zł [1]. W semestrze zimowym i letnim 2024/25 "
+            "wypłacano je przez 5 miesięcy [1].")
+    assert [mentions_period(text, period) for period in periods] == [False, True, True, False]
+
+    listed = [source(1, "Wysokość stypendium rektora wynosi miesięcznie 1300 zł."),
+              source(2, "Wysokość stypendium rektora wynosi miesięcznie 1350 zł.")]
+    leads = [(periods[0], []), (periods[1], [listed[0]]), (periods[2], [listed[0]]), (periods[3], [listed[1]])]
+    draft = Draft(przepisy=[Evidence(nr=1, cytat="wynosi miesięcznie 1300 zł")], podstawa="pelna",
+                  odpowiedz="W semestrze zimowym i letnim 2024/2025 stypendium wynosiło 1300 zł [1].")
+    missing = [problem for problem in check(draft, listed, "", leads).to_repair if "pomija okres" in problem]
+    assert len(missing) == 2
+    assert missing[0].startswith("odpowiedź pomija okres semestr letni 2023/2024 (rok 2024): dopisz osobne zdanie")
+    assert "przepis [2]" in missing[1] and "semestr zimowy 2025/2026" in missing[1]
+    assert not [p for p in check(draft, listed, "").to_repair if "pomija okres" in p]  # bez porównania — bez kontroli
+    # Oznaczenie z listy przepisów przepisane przez model do odpowiedzi znika.
+    echo = draft.model_copy(update={"odpowiedz": "W semestrze zimowym 2024/2025 (okres porównania: semestr zimowy "
+                                                 "2024/2025) stypendium wynosiło 1300 zł [1]."})
+    assert check(echo, listed, "").text == "W semestrze zimowym 2024/2025 stypendium wynosiło 1300 zł [1]."
+
+
+def test_comparison_claim_about_period_needs_provision_from_that_period():
+    from prz_asystent.answering.question import comparison_periods
+
+    periods = comparison_periods("Porównaj stypendium rektora w roku 2023/2024 i 2024/2025", date(2026, 11, 8))
+    later = porozumienie(1, "zimowym 2024/2025", 1300, date(2024, 10, 1), date(2025, 3, 1))
+    listed = [Source(1, later, "Ustalenia")]
+    leads = [(period, [listed[0]] if period.start.year >= 2024 else []) for period in periods]
+    quote = "wynosi miesięcznie 1300 zł"
+    claim = ("W semestrze zimowym 2024/2025 i letnim 2024/2025 stypendium wynosiło 1300 zł [1]. Kwota była taka sama "
+             "jak w semestrze zimowym i letnim 2023/2024.")
+    problems = check(Draft(przepisy=[Evidence(nr=1, cytat=quote)], podstawa="pelna", odpowiedz=claim), listed, "",
+                     leads).to_repair
+    unbacked = [problem for problem in problems if "żaden cytowany przepis" in problem]
+    assert len(unbacked) == 3  # oba semestry 2023/2024 i letni 2024/2025 (porozumienie jest tylko na zimowy)
+    assert any("semestr zimowy 2023/2024" in problem for problem in unbacked)
+    # Zdanie mówiące wprost, że danych nie ma, wystarcza.
+    honest = ("W semestrze zimowym i letnim 2024/2025 stypendium wynosiło 1300 zł [1]. Dla semestru zimowego "
+              "i letniego 2023/2024 w dokumentach nie ma danych o wysokości stypendium.")
+    problems = check(Draft(przepisy=[Evidence(nr=1, cytat=quote)], podstawa="pelna", odpowiedz=honest), listed, "",
+                     leads).to_repair
+    assert [problem for problem in problems if "okres" in problem] == [
+        next(p for p in problems if "semestr letni 2024/2025" in p)]
+
+
+def test_amount_in_sentence_about_period_must_come_from_that_period():
+    from prz_asystent.answering.question import comparison_periods
+
+    periods = comparison_periods("Porównaj stypendium rektora w roku 2023/2024 i 2024/2025", date(2026, 11, 8))
+    rules = Source(1, Hit(entry(1, "§40", "Student ponownie składa wniosek o stypendium rektora.", work="swiadczenia",
+                                valid_from=date(2023, 10, 1), valid_to=date(2025, 1, 28), since=date(2023, 10, 1),
+                                until=date(2025, 1, 28)), 3.0, "wyszukiwanie"), "Regulamin świadczeń")
+    winter = Source(2, porozumienie(2, "zimowym 2024/2025", 1300, date(2024, 10, 1), date(2025, 3, 1)), "Ustalenia")
+    summer = Source(3, porozumienie(3, "letnim 2024/2025", 1300, date(2025, 3, 1), date(2025, 10, 1)), "Ustalenia")
+    listed = [rules, winter, summer]
+    leads = [(period, []) for period in periods]
+    evidence = [Evidence(nr=1, cytat="ponownie składa wniosek"), Evidence(nr=2, cytat="wynosi miesięcznie 1300 zł"),
+                Evidence(nr=3, cytat="wynosi miesięcznie 1300 zł")]
+    copied = ("W semestrze zimowym i letnim 2023/2024 stypendium wynosiło 1300 zł miesięcznie [1]. W semestrze "
+              "zimowym i letnim 2024/2025 wynosiło 1300 zł [2, 3].")
+    problems = check(Draft(przepisy=evidence, podstawa="pelna", odpowiedz=copied), listed, "", leads).to_repair
+    assert [p for p in problems if "okres" in p] == [
+        "liczby 1300 w zdaniu o okresie semestr zimowy 2023/2024, semestr letni 2023/2024 nie ma w cytowanych "
+        "przepisach z tego okresu: podaj dla tego okresu tylko to, co mówią przepisy z tego okresu, albo napisz, że "
+        "dla niego w dokumentach dostępnych w systemie nie ma tych danych"]
+    # Zdanie o dwóch okresach: liczby z przepisów któregoś z nich („wzrosło z 1300 zł do 1350 zł”).
+    raised = porozumienie(4, "zimowym 2025/2026", 1350, date(2025, 10, 1), date(2026, 3, 1))
+    pair = comparison_periods("Porównaj stypendium w semestrze zimowym 2024/2025 i 2025/2026", date(2026, 11, 8))
+    both = [winter, Source(4, raised, "Ustalenia")]
+    text = "Między semestrem zimowym 2024/2025 a zimowym 2025/2026 stypendium wzrosło z 1300 zł do 1350 zł [2, 4]."
+    draft = Draft(przepisy=[Evidence(nr=2, cytat="wynosi miesięcznie 1300 zł"),
+                            Evidence(nr=4, cytat="wynosi miesięcznie 1350 zł")], podstawa="pelna", odpowiedz=text)
+    assert not [p for p in check(draft, both, "", [(p, []) for p in pair]).to_repair if "okres" in p]
+
+
+def test_markers_attached_to_sentences_with_amounts_from_their_provisions():
+    from prz_asystent.answering.checks import attach_markers
+    from prz_asystent.answering.question import comparison_periods
+
+    periods = comparison_periods("Porównaj stypendium rektora w roku 2024/2025 i 2025/2026", date(2026, 11, 8))
+    cited = [Source(1, porozumienie(1, "zimowym 2024/2025", 1300, date(2024, 10, 1), date(2025, 3, 1)), "U"),
+             Source(2, porozumienie(2, "letnim 2024/2025", 1300, date(2025, 3, 1), date(2025, 10, 1)), "U"),
+             Source(3, porozumienie(3, "zimowym 2025/2026", 1350, date(2025, 10, 1), date(2026, 3, 1)), "U"),
+             Source(4, porozumienie(4, "letnim 2025/2026", 1470, date(2026, 3, 1), date(2026, 10, 1)), "U")]
+    text = ("W semestrze zimowym 2024/2025 stypendium wynosiło 1300 zł miesięcznie. W semestrze letnim 2024/2025 "
+            "wynosiło 1300 zł. W semestrze zimowym 2025/2026 wynosiło 1350 zł [3]. W semestrze letnim 2025/2026 "
+            "wynosiło 1470 zł.\nMiędzy semestrem letnim 2024/2025 a letnim 2025/2026 stypendium wzrosło z 1300 zł "
+            "do 1470 zł. Dla semestru zimowego 2023/2024 nie ma danych o kwocie 1300 zł.")
+    assert attach_markers(text, cited, {}, periods) == (
+        "W semestrze zimowym 2024/2025 stypendium wynosiło 1300 zł miesięcznie [1]. W semestrze letnim 2024/2025 "
+        "wynosiło 1300 zł [2]. W semestrze zimowym 2025/2026 wynosiło 1350 zł [3]. W semestrze letnim 2025/2026 "
+        "wynosiło 1470 zł [4].\nMiędzy semestrem letnim 2024/2025 a letnim 2025/2026 stypendium wzrosło z 1300 zł "
+        "do 1470 zł [2, 4]. Dla semestru zimowego 2023/2024 nie ma danych o kwocie 1300 zł.")
+    # Bez porównania: liczba w jednym przepisie — odwołanie; w trzech — bez odwołania (nie wiadomo, który);
+    # liczba z pytania i zdanie bez liczb — bez odwołania.
+    fees = [source(1, "Opłata za semestr wynosi 3870 zł."), source(2, "Opłata za egzamin wynosi 200 zł."),
+            source(3, "Kara wynosi 200 zł."), source(4, "Zwrot wynosi 200 zł.")]
+    plain = "Semestr kosztuje 3870 zł. Opłata wynosi 200 zł. Rocznik 2025/2026 płaci tyle samo. Wniosek składa się w USOS."
+    assert attach_markers(plain, fees, {}, [], "Ile kosztuje semestr dla rocznika 2025/2026?") == (
+        "Semestr kosztuje 3870 zł [1]. Opłata wynosi 200 zł. Rocznik 2025/2026 płaci tyle samo. Wniosek składa się "
+        "w USOS.")
+    # Przy kilku przepisach z liczbą rozstrzyga potwierdzony cytat.
+    assert attach_markers("Opłata wynosi 200 zł.", fees, {3: "Kara wynosi 200 zł."}, []) == "Opłata wynosi 200 zł [3]."
+    # Zdanie bez liczb: przepis, którego treść wyraźnie powtarza; w punkcie listy — bez odwołania.
+    leave = [source(1, "Student, który zaliczył co najmniej pierwszy rok studiów na studiach pierwszego stopnia, może "
+                       "otrzymać urlop nieuwarunkowany."), source(2, "Urlopu udziela dziekan na wniosek studenta.")]
+    said = "Możesz wziąć urlop nieuwarunkowany po zaliczeniu co najmniej pierwszego roku studiów pierwszego stopnia."
+    assert attach_markers(said, leave, {}, []) == said[:-1] + " [1]."
+    point = "- urlop nieuwarunkowany po zaliczeniu co najmniej pierwszego roku studiów pierwszego stopnia"
+    assert attach_markers(point, leave, {}, []) == point
+    assert attach_markers("Wniosek złożysz w dziekanacie.", leave, {}, []) == "Wniosek złożysz w dziekanacie."
+    # Skróty: „ul. Powstańców” nie kończy zdania, a odwołanie po „2025 r.” stoi za kropką skrótu.
+    office = [source(1, "Wniosek składa się w Biurze Pomocy Materialnej, ul. Powstańców Warszawy 12, do 15 października "
+                        "2025 r.")]
+    assert attach_markers("Wniosek złóż w biurze, ul. Powstańców Warszawy 12, do 15 października 2025 r.", office, {},
+                          []) == "Wniosek złóż w biurze, ul. Powstańców Warszawy 12, do 15 października 2025 r. [1]"
+    # „r. do” w środku zdania i „p. I” (piętro) też nie dzielą zdania.
+    assert attach_markers("Od 15 października 2025 r. do 12 dnia, budynek J p. I, pokój 12.", office, {}, []) == (
+        "Od 15 października 2025 r. do 12 dnia, budynek J p. I, pokój 12 [1].")
+
+
+def test_subquestions_without_fragments_and_split_off_periods():
+    from prz_asystent.answering.question import useful_subquestions
+
+    def kept(question: str, parts: list[str]) -> list[str]:  # pytanie tylko dla czytelności przypadków
+        return useful_subquestions(parts)
+
+    # Fragmenty pytania zamiast pytań.
+    assert kept("Ile wynosi opłata za miejsce w pokoju dwuosobowym w akademiku w roku 2026/2027?",
+                ["Ile wynosi opłata za miejsce w pokoju dwuosobowym", "w akademiku", "w roku 2026/2027"]) == []
+    assert kept("Czy mogę złożyć anonimową skargę na mobbing na Politechnice Rzeszowskiej?",
+                ["Czy mogę złożyć anonimową skargę na mobbing?", "Na Politechnice Rzeszowskiej?"]) == []
+    # Odcięty rocznik albo okres tej samej sprawy.
+    assert kept("Ile kosztuje semestr informatyki na studiach niestacjonarnych dla rocznika 2025/2026?",
+                ["Ile kosztuje semestr informatyki na studiach niestacjonarnych?",
+                 "Jaki jest koszt semestru dla rocznika 2025/2026?"]) == []
+    assert kept("Czy mogę wziąć urlop dziekański po pierwszym roku?",
+                ["Czy mogę wziąć urlop dziekański?", "Po którym roku mogę wziąć urlop dziekański?"]) == []
+    # Część, która dodaje tylko okres, odpada; pozostałe zostają. Dopiski i parafrazy modelu też zostają — działają
+    # jak rozszerzenie zapytania (ich odrzucanie pogorszyło ewaluację).
+    additions = ["Ile wynosi opłata za semestr niestacjonarnych studiów pierwszego stopnia",
+                 "Czy opłata różni się w zależności od kierunku studiów",
+                 "Czy są dostępne zniżki lub stypendia dla studentów niestacjonarnych"]
+    assert kept("Ile wynosi opłata za semestr niestacjonarnych studiów pierwszego stopnia na budownictwie?",
+                additions) == additions
+    transfer =["Jakie są warunki przeniesienia studenta z innej uczelni na Politechnikę Rzeszowską?",
+                "Jak ustala się różnice programowe przy przeniesieniu na Politechnikę Rzeszowską?",
+                "Na który semestr można przenieść się na Politechnikę Rzeszowską?"]
+    assert kept("Jakie są warunki i procedura przeniesienia studenta z innej uczelni na Politechnikę Rzeszowską, "
+                "w tym ustalenie różnic programowych i semestru rozpoczęcia studiów?", transfer) == transfer[:2]
+    # Osobne sprawy zostają (także różniące się tylko słowem pytającym; „powód” i „powodu” to ten sam wyraz).
+    for question, parts in [
+        ("Ile wynosi stypendium rektora i jak złożyć wniosek?",
+         ["Ile wynosi stypendium rektora?", "Jak złożyć wniosek o stypendium rektora?"]),
+        ("Co to jest praca dyplomowa i jakie umiejętności powinna prezentować?",
+         ["Co to jest praca dyplomowa?", "Jakie umiejętności powinna prezentować praca dyplomowa?"]),
+        ("Kiedy i kto może odbywać staż studencki na studiach drugiego stopnia?",
+         ["Kiedy można odbywać staż studencki na studiach drugiego stopnia?",
+          "Kto może odbywać staż studencki na studiach drugiego stopnia?"]),
+        ("Czy po pierwszym roku mogę iść na dziekankę bez podawania powodu?",
+         ["Czy mogę iść na dziekankę?", "Czy muszę podawać powód?"]),
+    ]:
+        assert kept(question, parts) == parts, question
+
+
+def test_rewritten_question_keeps_the_periods_the_person_named():
+    hit = porozumienie(1, "zimowym 2024/2025", 1300, date(2024, 10, 1), date(2025, 3, 1))
+    draft = Draft(przepisy=[], podstawa="brak", odpowiedz="Nie ma danych.")
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}),
+                       [Standalone(pytanie="Jakie są różnice w stypendium w roku 2024/2025 w porównaniu do 2023/2024?"),
+                        Analysis(), draft])
+    history = [Turn("Ile kosztuje informatyka?", "odpowiedz", "3870 zł.", date(2026, 11, 8))]
+    response = helper.ask("Porównaj stypendium rektora w 2024 i 2025 roku", date(2026, 11, 8), history=history)
+    assert response.asked == "Porównaj stypendium rektora w 2024 i 2025 roku"
+    assert [period.label for period in response.periods][0] == "semestr letni 2023/2024 (rok 2024)"
+
+
+def test_comparison_draft_allows_six_provisions_and_default_draft_three():
+    from prz_asystent.answering.prompt import ComparisonDraft
+
+    many = {"przepisy": [{"nr": n, "cytat": "x"} for n in range(1, 9)], "podstawa": "pelna", "odpowiedz": "x"}
+    assert len(ComparisonDraft.model_validate(many).przepisy) == 6
+    assert len(Draft.model_validate(many).przepisy) == 3
+    assert ComparisonDraft.model_json_schema()["properties"]["przepisy"]["maxItems"] == 6
+
+
+def test_merge_keeps_one_copy_of_unchanged_wording_and_prefers_current():
+    from prz_asystent.answering.assistant import merge
+
+    text = "Student może otrzymać urlop nieuwarunkowany."
+    later = Hit(entry(10, "§46/ust8", text), 4.0, "wyszukiwanie", upcoming=True)
+    current = Hit(entry(11, "§46/ust8", text, document="rs2025"), 3.0, "wyszukiwanie")
+    other = Hit(entry(12, "§47/ust1", "Inny przepis."), 2.0, "wyszukiwanie")
+    main = SearchResult("q", TODAY, None, [], [], [later, other], [], [], 4.0, {})
+    part = SearchResult("q", TODAY, None, [], [], [current], [], [], 3.0, {})
+    merged = merge(main, [part], top_k=10, context_chars=1000)
+    assert [hit.entry.provision for hit in merged.hits] == [11, 12] and not merged.hits[0].upcoming
+
+
+def test_check_details_name_provisions_and_drop_instructions_for_the_model():
+    from prz_asystent.answering.assistant import _check_details
+    from prz_asystent.answering.checks import Checked
+
+    listed = [source(1, "Opłata wynosi 100 zł.")]
+    checked = Checked("tekst", {1: "Opłata wynosi 100 zł."}, to_repair=[
+        "liczby 150 nie ma w cytowanych przepisach",
+        "ogólnik „o ile spełniasz warunki” zamiast warunków z przepisu [1]: nazwij je wprost, z odwołaniem [1]"])
+    details = _check_details(checked, listed)
+    assert details[:2] == ["Potwierdzone cytaty: 1 z 1 wskazanych przepisów.",
+                           "Do poprawy: liczby 150 nie ma w cytowanych przepisach."]
+    assert details[2].startswith("Do poprawy: ogólnik „o ile spełniasz warunki” zamiast warunków z przepisu „")
+    assert "[1]" not in details[2] and "nazwij" not in details[2]
+
+
+# --- Porównania względne („teraz a rok wcześniej”) ----------------------------------------------------------------
+
+def test_relative_comparison_periods_are_counted_from_the_selected_day():
+    from prz_asystent.answering.question import comparison_periods, comparison_topic
+
+    def labels(question: str, day: date = date(2026, 11, 8)) -> list[str]:
+        return [period.label for period in comparison_periods(question, day)]
+
+    # 8.11.2026: obecny semestr zimowy 2026/2027 i oba semestry poprzedniego roku akademickiego.
+    assert labels("ile wynosi stypendium teraz a rok wcześniej?") == [
+        "semestr zimowy 2025/2026 (rok wcześniej)", "semestr letni 2025/2026 (rok wcześniej)",
+        "semestr zimowy 2026/2027 (obecnie)"]
+    periods = comparison_periods("ile wynosi stypendium teraz a rok wcześniej?", date(2026, 11, 8))
+    assert periods[-1].day == date(2026, 11, 8)  # trwający semestr — według wybranego dnia
+    # W semestrze letnim „teraz” to semestr letni, a „rok wcześniej” — rok akademicki 2024/2025.
+    assert labels("ile wynosi stypendium teraz a rok wcześniej?", date(2026, 4, 20)) == [
+        "semestr zimowy 2024/2025 (rok wcześniej)", "semestr letni 2024/2025 (rok wcześniej)",
+        "semestr letni 2025/2026 (obecnie)"]
+    assert labels("Ile wynosi stypendium w tym semestrze, a ile w poprzednim semestrze?") == [
+        "semestr letni 2025/2026 (poprzedni semestr)", "semestr zimowy 2026/2027 (obecnie)"]
+    # Jedno określenie względne i wyraźne porównanie — z obecnym semestrem; z rokiem z cyfr — porównanie.
+    assert labels("Czy stypendium wzrosło w porównaniu z zeszłym rokiem?")[-1] == "semestr zimowy 2026/2027 (obecnie)"
+    assert labels("Porównaj opłatę teraz i w 2023 roku") == [
+        "semestr letni 2022/2023 (rok 2023)", "semestr zimowy 2023/2024 (rok 2023)", "semestr zimowy 2026/2027 (obecnie)"]
+    # Bez porównania: jedno określenie bez porównania wartości, pytanie o zmiany, „teraz” samo.
+    for question in ["Ile wynosiło stypendium w zeszłym roku?", "Jakie zmiany wprowadzono w regulaminie w zeszłym roku?",
+                     "Czy teraz mogę wziąć dziekankę?"]:
+        assert labels(question) == [], question
+    assert comparison_topic("ile wynosi stypendium rektora teraz a rok wcześniej?") == "ile wynosi stypendium rektora?"
+
+
+def test_conversation_keeps_relative_comparison_when_rewrite_turns_it_into_years():
+    hit = porozumienie(1, "zimowym 2026/2027", 1400, date(2026, 10, 1), date(2027, 3, 1))
+    draft = Draft(przepisy=[Evidence(nr=1, cytat="wynosi miesięcznie 1400 zł")], podstawa="czesciowa",
+                  odpowiedz="W semestrze zimowym 2026/2027 stypendium wynosi 1400 zł [1].")
+    history = [Turn("Ile wynosi stypendium rektora?", "odpowiedz", "1400 zł.", date(2026, 11, 8))]
+    # Dopowiedzenie: przepisanie dodaje temat, ale zamienia „teraz a rok wcześniej” na lata — okresy z jej słów.
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}),
+                       [Standalone(pytanie="Ile wynosi stypendium rektora w roku 2026 i 2025?"), Analysis(), draft, draft])
+    response = helper.ask("A teraz a rok wcześniej?", date(2026, 11, 8), history=history)
+    assert response.asked == "Ile wynosi stypendium rektora w roku 2026 i 2025?"
+    assert [period.label for period in response.periods] == [
+        "semestr zimowy 2025/2026 (rok wcześniej)", "semestr letni 2025/2026 (rok wcześniej)",
+        "semestr zimowy 2026/2027 (obecnie)"]
+    # Pytanie z własnym tematem: przepisanie zmieniające okresy jest cofane.
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}),
+                       [Standalone(pytanie="Ile wynosi stypendium rektora w 2026/2027 i 2025/2026?"), Analysis(), draft,
+                        draft])
+    response = helper.ask("Ile wynosi stypendium rektora teraz a rok wcześniej?", date(2026, 11, 8), history=history)
+    assert response.asked == "Ile wynosi stypendium rektora teraz a rok wcześniej?" and len(response.periods) == 3
+
+
+# --- Kierunek z pytania a wiersze tabeli opłat ------------------------------------------------------------------
+
+PART_TIME_FEES = """Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych
+(opłata za semestr w zł)
+Kierunek Poziom studiów
+studia I stopnia studia II stopnia
+Wydział Budownictwa, Inżynierii Środowiska i Architektury
+Budownictwo 3650 3100
+Inżynieria środowiska 3650 3050
+Wydział Mechaniczno-Technologiczny w Stalowej Woli
+Inteligentne systemy i technologie
+produkcji 4150 -
+Mechanika i budowa maszyn - 4100"""
+
+
+def test_fee_from_another_course_when_asked_course_is_only_in_faculty_name():
+    from prz_asystent.answering.courses import course_problems
+
+    fees = source(3, PART_TIME_FEES)
+    # „architektóry” (z literówką) jest tylko w nazwie wydziału: 3100 zł to Budownictwo II stopnia.
+    problems = course_problems("Ile kosztuje semestr zaocznej architektóry 2 stopień?",
+                               "Opłata za semestr architektury II stopnia wynosi 3100 zł [3].", [fees])
+    assert len(problems) == 1 and "„architektóry”" in problems[0] and "tylko w nazwie wydziału" in problems[0]
+    # Kierunek z kreską w kolumnie pytanego poziomu.
+    problems = course_problems("Ile kosztują zaocznie inteligentne systemy i technologie produkcji II stopnia?",
+                               "Opłata wynosi 4150 zł [3].", [fees])
+    assert len(problems) == 1 and "„studia II stopnia” kreskę" in problems[0]
+    # Bez problemu: kierunek jest w tabeli; odpowiedź bez kwoty; miejsce („w Stalowej Woli”) to nie kierunek;
+    # pytanie samo nazywa wydział.
+    for question, answer in [("Ile kosztuje budownictwo II stopnia zaocznie?", "Opłata wynosi 3100 zł [3]."),
+                             ("Ile kosztuje zaocznie architektura?", "W tabeli opłat nie ma kierunku Architektura."),
+                             ("Ile kosztują studia zaoczne w Stalowej Woli?", "Opłata wynosi 4150 zł [3]."),
+                             ("Ile kosztuje mechanika i budowa maszyn II stopnia?", "Opłata wynosi 4100 zł [3]."),
+                             ("Ile kosztuje kierunek na Wydziale Budownictwa, Inżynierii Środowiska i Architektury?",
+                              "Opłata wynosi 3650 zł [3].")]:
+        assert course_problems(question, answer, [fees]) == [], question
+
+    # W całej kontroli: prośba o poprawkę z oznaczeniem przepisu.
+    draft = Draft(przepisy=[Evidence(nr=3, cytat="Budownictwo 3650 3100")], podstawa="pelna",
+                  odpowiedz="Opłata za semestr architektury II stopnia wynosi 3100 zł [3].")
+    checked = check(draft, [source(1, "Inny przepis."), source(2, "Inny przepis."), fees],
+                    "Ile kosztuje semestr zaocznej architektóry 2 stopień?")
+    assert any("tabeli opłat [3]" in problem for problem in checked.to_repair)

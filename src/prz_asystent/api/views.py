@@ -6,7 +6,7 @@ import html
 import json
 import re
 import sqlite3
-from datetime import date
+from datetime import date, timedelta
 from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
@@ -14,6 +14,7 @@ from typing import Any
 from urllib.parse import quote
 
 from ..answering.assistant import Response
+from ..answering.courses import missing_course, same_word
 from ..answering.prompt import Source, card_titles, people_heading, validity
 from ..answering.question import polish_date
 from ..corpus.sync import HISTORY_START
@@ -77,6 +78,11 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         "dzien_slownie": polish_date(response.day),
         "rocznik": response.cohort,
         "przyjeto": response.notes,
+        # Pytanie porównujące okresy: dzień odpowiedzi to ostatni okres, a aplikacja pokazuje wszystkie.
+        "okresy": [{"etykieta": period.label, "dzien": period.day.isoformat(), "od": period.start.isoformat(),
+                    "do": (period.end - timedelta(days=1)).isoformat()} for period in response.periods],
+        # Kroki rozumowania (zwinięte nad odpowiedzią), jak w zdarzeniach „krok” strumienia.
+        "rozumowanie": [step.data() for step in response.steps],
         "ostrzezenia": response.warnings,
         "podstawa": [source_json(citation.source, library, citation.quote, shown[citation.source.number],
                                  answer=f"{asked}\n{text}")
@@ -101,13 +107,50 @@ def source_json(source: Source, library: Library, quote_text: str | None = None,
     item = entry_json(entry, library, source.hit.upcoming, quote_text)
     if answer:
         answer_rows(item["bloki"], answer)
-    return {
+    card = {
         "numer": number or source.number,
         "naglowek": people_heading(entry, item["dokument"]),
         **item,
         "cytat": quote_text,
         "zaznaczenie": highlight(item["tekst"], quote_text) if quote_text else None,
     }
+    return {**card, **card_preview(card)}
+
+
+def card_preview(source: dict[str, Any]) -> dict[str, Any]:
+    """Podgląd na karcie podstawy prawnej pod odpowiedzią: wycinek tabeli z zaznaczonym wierszem (`tabela_podglad`,
+    np. opłata dla kierunku). Karta przepisu bez tabeli jest zwarta — oznaczenie i dokument, treść z cytatem
+    w panelu po kliknięciu (podgląd cytatu na karcie usunięty 8.11.2026: przy kilku kartach zajmował więcej miejsca
+    niż odpowiedź).
+
+    Liczony tylko z pól, które historia rozmów też zapisuje (`bloki`), więc dawne rozmowy dostają podgląd przy
+    otwarciu (app: GET /api/rozmowy/{id})."""
+    return {"tabela_podglad": table_preview(source.get("bloki") or [])}
+
+
+def table_preview(blocks: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """Wycinek pierwszej tabeli z zaznaczonym wierszem: nazwy kolumn, nagłówek grupy nad wierszem („Wydział …”),
+    zaznaczony wiersz (z drugim zaznaczonym tuż obok, np. dwa kierunki) albo najwyżej jeden sąsiedni wiersz tej samej
+    grupy — poprzedni, a gdy go nie ma, następny. None, gdy żadna tabela nie ma zaznaczonego wiersza."""
+    for block in blocks:
+        if block.get("typ") != "tabela":
+            continue
+        rows = block["wiersze"]
+        marked = [place for place, row in enumerate(rows) if row.get("zaznaczony") and "komorki" in row]
+        if not marked:
+            continue
+        first = marked[0]
+        if len(marked) > 1 and marked[1] - first == 1:
+            chosen = [first, marked[1]]
+        else:
+            neighbour = next((place for place in (first - 1, first + 1)
+                              if 0 <= place < len(rows) and "komorki" in rows[place]), None)
+            chosen = [first] if neighbour is None else sorted([first, neighbour])
+        group = next((place for place in range(chosen[0] - 1, -1, -1) if "grupa" in rows[place]), None)
+        shown = [{"grupa": rows[group]["grupa"]}] if group is not None else []
+        shown += [{"komorki": rows[place]["komorki"], "zaznaczony": place in marked} for place in chosen]
+        return {"kolumny": block.get("kolumny"), "wiersze": shown}
+    return None
 
 
 def entry_json(entry: Entry, library: Library, upcoming: bool = False, quote_text: str | None = None) -> dict[str, Any]:
@@ -225,9 +268,14 @@ def answer_rows(blocks: list[dict[str, Any]], answer: str) -> list[dict[str, Any
     if not amounts:
         return blocks
     words = _label_stems(answer)
+    question = answer.split("\n", 1)[0]
     chosen = False
     for block in blocks:
         if block["typ"] != "tabela":
+            continue
+        if missing_course(question, block):
+            # Kierunek z pytania jest tylko w nazwie wydziału („Architektura” w „Wydział Budownictwa, Inżynierii
+            # Środowiska i Architektury”): wiersz z tą kwotą to inny kierunek, więc go nie zaznaczamy.
             continue
         rows = block["wiersze"]
         candidates = [place for place, row in enumerate(rows)
@@ -279,10 +327,13 @@ def provision_at(catalog: Catalog, library: Library, work: str, unit: str, day: 
             if (mask[index] or upcoming[index]) and _within(catalog.entries[index].unit, unit)]
 
 
-def provision_history(catalog: Catalog, library: Library, work: str, unit: str) -> list[dict[str, Any]]:
+def provision_history(catalog: Catalog, library: Library, work: str, unit: str,
+                      row: str | None = None) -> list[dict[str, Any]]:
     """Kolejne brzmienia przepisu, od najstarszego (z brzmieniem „po zmianie” z tekstu ujednoliconego). Teksty
     dokumentu powtarzające to samo brzmienie dają jedną pozycję. Gdy pod tym numerem stał wcześniej inny przepis
-    (zmiana numeracji), pozycja dostaje odpowiednik z ówczesnego tekstu (jak `prz_asystent.versions historia`)."""
+    (zmiana numeracji), pozycja dostaje odpowiednik z ówczesnego tekstu (jak `prz_asystent.versions historia`).
+    `row`: wiersz tabeli z odpowiedzi („Informatyka”) — brzmienie z tabelą dostaje `wycinek` z tym wierszem i jego
+    nagłówkiem grupy, zamiast całej tabeli wszystkich wydziałów w panelu."""
     indexes = catalog.by_unit.get((work, unit.replace("@po_zmianie", "")), [])
     versions = sorted((catalog.entries[index] for index in indexes), key=lambda e: (e.valid_from or date.min, e.provision))
     shown: list[tuple[Entry, dict[str, Any]]] = []
@@ -300,7 +351,42 @@ def provision_history(catalog: Catalog, library: Library, work: str, unit: str) 
                 following = match
                 continue
         following = entry
+    if row:
+        for _, item in shown:
+            item["wycinek"] = row_excerpt(item["bloki"], row)
     return [item for _, item in shown]
+
+
+def row_excerpt(blocks: list[dict[str, Any]], label: str) -> dict[str, Any] | None:
+    """Wycinek tabel z wierszami o nazwie `label` (ta sama nazwa mimo odmiany: „Mechanika i budowa maszyn” na dwóch
+    wydziałach — oba wiersze z nagłówkami grup). Bez wierszy, gdy tabela jest, a takiego wiersza w niej nie ma;
+    None, gdy przepis nie ma tabeli (panel pokazuje wtedy całą treść)."""
+    tables = [block for block in blocks if block["typ"] == "tabela"]
+    if not tables:
+        return None
+    wanted = _name_words(label)
+    for block in tables:
+        rows = block["wiersze"]
+        found = [place for place, item in enumerate(rows) if "komorki" in item
+                 and _same_name(_name_words(item["komorki"][0]), wanted)]
+        if not found:
+            continue
+        shown: list[dict[str, Any]] = []
+        for place in found:
+            group = next((before for before in range(place - 1, -1, -1) if "grupa" in rows[before]), None)
+            if group is not None and {"grupa": rows[group]["grupa"]} not in shown:
+                shown.append({"grupa": rows[group]["grupa"]})
+            shown.append({"komorki": rows[place]["komorki"], "zaznaczony": True})
+        return {"kolumny": block.get("kolumny"), "wiersze": shown}
+    return {"kolumny": None, "wiersze": []}
+
+
+def _name_words(text: str) -> list[str]:
+    return re.findall(r"[^\W\d_]{3,}", text.casefold())
+
+
+def _same_name(words: list[str], wanted: list[str]) -> bool:
+    return bool(words) and len(words) == len(wanted) and all(same_word(a, b) or a == b for a, b in zip(words, wanted))
 
 
 def _counterpart(catalog: Catalog, document: str, text: str) -> Entry | None:

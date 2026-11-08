@@ -10,14 +10,14 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 from datetime import date, timedelta
-from typing import Literal
+from typing import ClassVar, Literal
 
 from pydantic import BaseModel, Field, field_validator
 
 from ..retrieval.catalog import WHOLE_DOCUMENT, Entry, short_document_title
 from ..retrieval.search import Hit, SearchResult
 from . import scoring
-from .question import polish_date
+from .question import Period, polish_date
 
 ANSWER_PROMPT = """Odpowiadasz na pytania o studia na Politechnice Rzeszowskiej wyłącznie na podstawie przepisów \
 podanych w wiadomości. Zasady:
@@ -60,6 +60,8 @@ class Evidence(BaseModel):
 
 
 class Draft(BaseModel):
+    LIMIT: ClassVar[int] = 3  # najwięcej przepisów w odpowiedzi
+
     przepisy: list[Evidence] = Field(max_length=3, description=(
         "przepisy z listy, z których odpowiedź wynika wprost, od najważniejszego (zwykle 1–2, najwyżej 3); pusta "
         "lista, gdy żaden przepis nie odpowiada na pytanie"))
@@ -74,7 +76,21 @@ class Draft(BaseModel):
     @classmethod
     def _first_three(cls, value: object) -> object:
         """Jak przy cytacie: bez schematu z serwera model podaje czasem więcej przepisów; zostają najważniejsze."""
-        return value[:3] if isinstance(value, list) else value
+        return value[: cls.LIMIT] if isinstance(value, list) else value
+
+
+class ComparisonDraft(Draft):
+    """Odpowiedź na pytanie porównujące okresy: każdy okres ma zwykle własny przepis (porozumienie na semestr),
+    więc do 6 przepisów i dłuższy tekst."""
+
+    LIMIT: ClassVar[int] = 6
+
+    przepisy: list[Evidence] = Field(max_length=6, description=(
+        "przepisy z listy, z których odpowiedź wynika wprost — dla każdego porównywanego okresu jego przepis, po "
+        "kolei od najwcześniejszego okresu (najwyżej 6); pusta lista, gdy żaden przepis nie odpowiada na pytanie"))
+    odpowiedz: str = Field(description=(
+        "odpowiedź dla osoby pytającej w 3–8 zdaniach: osobno dla każdego okresu, potem różnice; przy każdym "
+        "stwierdzeniu numer przepisu w nawiasie kwadratowym, np. [2]"))
 
 
 _ESCAPES = {"n": "\n", "t": "\t", "r": "\r", "b": "\b", "f": "\f", '"': '"', "\\": "\\", "/": "/"}
@@ -310,8 +326,21 @@ def validity(hit: Hit) -> str:
     return ", ".join(parts)
 
 
-def render(source: Source) -> str:
+def covered(hit: Hit, periods: list[Period]) -> list[Period]:
+    """Porównywane okresy, w których obowiązywało brzmienie przepisu (w dniu wyszukiwania okresu)."""
+    entry = hit.entry
+    since, until = (entry.since, entry.until) if entry.since else (entry.valid_from, entry.valid_to)
+    return [] if hit.upcoming else [period for period in periods if period.covers(since, until)]
+
+
+def render(source: Source, periods: list[Period] | None = None) -> str:
     state = validity(source.hit)
+    if periods:
+        # Pytanie porównawcze: przy każdym przepisie okresy, w których obowiązywał — model nie musi ich wyliczać z dat.
+        within = covered(source.hit, periods)
+        tag = (f"okres porównania: {', '.join(period.label for period in within)}" if within
+               else "nie obowiązuje w żadnym z porównywanych okresów")
+        state = f"{state}; {tag}" if state else tag
     entry = source.hit.entry
     # Dokument tylko dla części osób (tytuł „TYLKO DLA …” z overrides.yaml): zakres przy samej treści, bo nagłówek
     # model pomija i podaje np. terminy siódmego semestru jako terminy wszystkich studentów.
@@ -336,11 +365,36 @@ def asks_one_requirement(question: str) -> bool:
     return bool(_REQUIREMENT.search(question)) and not _ALL_CONDITIONS.search(question)
 
 
-def answer_messages(question: str, day: date, cohort: str | None, listed: list[Source]) -> list[dict[str, str]]:
-    lines = [f"Pytanie: {question}", f"Stan prawny na dzień: {polish_date(day)}"]
+COMPARISON_HINT = ("Uwaga: pytanie porównuje okresy. Przy każdym przepisie podano, w którym z nich obowiązywał "
+                   "(„okres porównania”). Dla każdego okresu po kolei podaj osobno, co przepisy z tego okresu mówią "
+                   "o sprawie, o którą pyta pytanie (z numerami przepisów), a na końcu napisz, co się zmieniło. Pisz "
+                   "tylko o tej sprawie — nie opisuj innych świadczeń ani spraw z listy. Nie przenoś kwot ani "
+                   "warunków z jednego okresu na drugi. Jeśli dla któregoś okresu przepisy z listy nie podają tego, "
+                   "o co pyta pytanie (np. kwoty), napisz wprost, że dla tego okresu w dokumentach dostępnych "
+                   "w systemie nie ma tych danych. Oznaczeń „okres porównania” nie przepisuj do odpowiedzi. Możesz "
+                   "napisać do 8 zdań.")
+
+
+def answer_messages(question: str, day: date, cohort: str | None, listed: list[Source],
+                    periods: list[Period] | None = None,
+                    leads: list[tuple[Period, list[Source]]] | None = None) -> list[dict[str, str]]:
+    """`periods`: pytanie porównujące okresy; `leads`: dla każdego z nich przepisy najlepiej pasujące w wyszukiwaniu
+    tego okresu."""
+    lines = [f"Pytanie: {question}"]
+    if periods:
+        lines.append("Porównywane okresy: " + "; ".join(
+            f"{period.label} (od {polish_date(period.start)} do {polish_date(period.end - timedelta(days=1))})"
+            for period in periods))
+        lines.append(COMPARISON_HINT)
+        if leads:
+            lines.append("Przepisy najlepiej pasujące do pytania w poszczególnych okresach: " + "; ".join(
+                f"{period.label}: " + (", ".join(f"[{source.number}]" for source in found) if found
+                                       else "brak przepisów z tego okresu") for period, found in leads) + ".")
+    else:
+        lines.append(f"Stan prawny na dzień: {polish_date(day)}")
     if cohort:
         lines.append(f"Osoba pytająca rozpoczęła studia w cyklu kształcenia {cohort}.")
-    if asks_one_requirement(question):
+    if not periods and asks_one_requirement(question):
         # Tylko przy takich pytaniach: ogólna zasada w poleceniu sprawiała, że Bielik dopisywał „to nie jedyny warunek”
         # także do pytań o kwoty (opłata rekrutacyjna) i wymyślał warunki.
         lines.append(REQUIREMENT_HINT)
@@ -348,5 +402,5 @@ def answer_messages(question: str, day: date, cohort: str | None, listed: list[S
         found = scoring.detect(question, listed)
         if found:
             lines.append(scoring.hint(found))
-    lines += ["", "Przepisy:", "", "\n\n".join(render(source) for source in listed)]
+    lines += ["", "Przepisy:", "", "\n\n".join(render(source, periods) for source in listed)]
     return [{"role": "system", "content": ANSWER_PROMPT}, {"role": "user", "content": "\n".join(lines)}]

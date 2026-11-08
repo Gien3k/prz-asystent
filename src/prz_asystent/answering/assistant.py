@@ -16,18 +16,20 @@ import re
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any, Literal
 
 from ..config import Settings
 from ..llm import LLMClient, LLMError
 from ..retrieval.encoders import Reranker
-from ..retrieval.search import Clock, Searcher, SearchResult, expanded_query
+from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
-from .checks import Checked, Metadata, check, warnings
-from .prompt import Draft, Source, answer_messages, partial_string, sources
-from .question import QuestionInfo, Turn, analyze, cohort_of, polish_date, said, standalone
+from .checks import PERIOD_TAG, Checked, Metadata, check, warnings
+from .prompt import (ComparisonDraft, Draft, Source, answer_messages, card_titles, covered, partial_string,
+                     people_heading, sources)
+from .question import (Period, QuestionInfo, Turn, analyze, cohort_of, compare, comparison_periods, comparison_topic,
+                       adds_topic, polish_date, said, standalone)
 
 Progress = Callable[[str, dict[str, Any]], None]  # (zdarzenie, dane): etap, szkic odpowiedzi
 
@@ -39,6 +41,8 @@ COHORT_QUESTION = (
 NO_BASIS = "W dokumentach uczelni dostępnych w systemie nie ma odpowiedzi na to pytanie."
 FAILURE = "Nie udało się przygotować odpowiedzi. Spróbuj zadać pytanie jeszcze raz, krócej albo innymi słowami."
 VERIFIED_HITS = 5  # ile najlepszych wyników ocenia weryfikator przed odpowiedzią
+PERIOD_LEADS = 1  # najlepszy wynik wyszukiwania każdego porównywanego okresu wskazany modelowi (drugi — np. dochód
+# uprawniający do stypendium socjalnego przy pytaniu o stypendium rektora — sprowadzał odpowiedź na inne świadczenia)
 # Rok kalendarzowy w pytaniu („w 2026 roku”) wyznacza dzień stanu prawnego (analiza pytania), a weryfikator ocenia
 # pytanie bez niego: przepisy rzadko podają rok, a sam rok zaniża ocenę (wynagrodzenie profesora: −1,37 z rokiem,
 # 3,72 bez). Rok akademicki („2025/2026”) zostaje — podają go porozumienia na dany semestr.
@@ -58,6 +62,20 @@ class Citation:
 
 
 @dataclass
+class Step:
+    """Krok rozumowania pokazywany w aplikacji nad odpowiedzią (zwinięty): analiza pytania, znalezione przepisy,
+    szkic przed sprawdzeniem, wynik kontroli, poprawka."""
+
+    stage: str  # analiza | wyszukiwanie | szkic | kontrola | poprawka
+    title: str
+    details: list[str] = field(default_factory=list)
+    text: str | None = None  # szkic odpowiedzi
+
+    def data(self) -> dict[str, Any]:
+        return {"etap": self.stage, "tytul": self.title, "szczegoly": self.details, "tekst": self.text}
+
+
+@dataclass
 class Response:
     kind: Kind
     text: str
@@ -73,6 +91,8 @@ class Response:
     search: SearchResult | None = None
     relevance: float | None = None  # ocena weryfikatora: czy najlepsze wyniki dotyczą pytania
     seconds: dict[str, float] = field(default_factory=dict)
+    periods: list[Period] = field(default_factory=list)  # pytanie porównujące okresy
+    steps: list[Step] = field(default_factory=list)  # rozumowanie dla aplikacji
 
 
 class Assistant:
@@ -103,6 +123,9 @@ class Assistant:
         # („w semestrze zimowym 2026/2027” dopisany przy przepisywaniu pytania) nie może go nadpisać.
         new_day = bool(history) and history[-1].day is not None and history[-1].day != selected
         rewritten = False
+        # Okresy porównania z własnych słów osoby pytającej („teraz a rok wcześniej”, „w 2024 i 2025 roku”) — liczone
+        # od dnia wybranego w aplikacji; przepisanie pytania w rozmowie ich nie zmienia.
+        own = comparison_periods(question, selected)
         if history:
             last = history[-1]
             if last.kind == "dopytanie":
@@ -115,6 +138,12 @@ class Assistant:
                     rewritten = asked != question
                 except LLMError as error:
                     problems.append(f"uzupełnienie pytania z rozmowy nie powiodło się: {error}")
+                changed = rewritten and own and comparison_periods(asked, selected) != own
+                if changed and not adds_topic(asked, question):
+                    # Przepisanie zmieniło tylko porównywane okresy („w 2024 i 2025 roku” → „w roku akademickim
+                    # 2024/2025 w porównaniu do 2023/2024”): zostaje brzmienie osoby pytającej. Gdy dodało treść
+                    # z rozmowy („stypendium” → „stypendium rektora”), zostaje przepisane — okresy i tak z jej słów.
+                    asked, rewritten = question, False
         report("etap", {"nazwa": "analiza"})
         try:
             info = analyze(self.llm, asked, selected)
@@ -125,36 +154,57 @@ class Assistant:
         except LLMError as error:  # bez analizy: dzień z aplikacji, bez rocznika i podziału pytania
             info = QuestionInfo()
             problems.append(f"analiza pytania nie powiodła się: {error}")
+        if own and info.periods != own:
+            compare(info, own)  # przepisanie zgubiło albo zmieniło okresy z pytania (albo analiza się nie udała)
         if asked != question:
             notes.append(f"Pytanie rozumiane jako: „{asked}”.")
         clock.lap("analiza")
-        report("etap", {"nazwa": "wyszukiwanie"})
         day, cohort = info.day or selected, cohort or info.cohort
-        result = self._search(asked, info, day, cohort)
+        steps: list[Step] = []
+
+        def step(stage: str, title: str, details: list[str], text: str | None = None) -> None:
+            steps.append(Step(stage, title, [detail for detail in details if detail], text))
+            report("krok", steps[-1].data())
+
+        step("analiza", "Analiza pytania", _analysis_details(notes + info.notes, info, day, cohort, problems))
+        report("etap", {"nazwa": "wyszukiwanie", "dzien": polish_date(day), "okresy": len(info.periods)})
+        result, by_period = self._search(asked, info, day, cohort)
         clock.lap("wyszukiwanie")
         response = Response("odpowiedz", "", question, day, cohort, asked=asked, notes=notes + info.notes,
-                            problems=problems, search=result)
+                            problems=problems, search=result, periods=info.periods, steps=steps)
         if result.needs_cohort:
+            step("wyszukiwanie", "Wyszukiwanie przepisów", [
+                "Przepisy różnią się zależnie od cyklu kształcenia, a pytanie go nie podaje — potrzebny rocznik."])
             response.kind, response.text, response.seconds = "dopytanie", COHORT_QUESTION, clock.laps
             return response
         listed = sources(result, self.searcher.catalog.titles)
         response.sources = listed
+        leads = _period_leads(info.periods, by_period, listed)
         if self.verifier is not None and result.hits:
             passages = [self.searcher.passage(hit.entry) for hit in result.hits[:VERIFIED_HITS]]
-            # Jak w wyszukiwaniu („dziekanka” → „urlop od zajęć”), ale bez roku kalendarzowego.
-            query = expanded_query(_YEAR.sub("", asked), result.expansions)
+            # Jak w wyszukiwaniu („dziekanka” → „urlop od zajęć”), ale bez roku kalendarzowego; w pytaniu
+            # porównawczym sam temat — okresy wyznaczyły już wyszukiwanie.
+            plain = comparison_topic(asked) if info.periods else _YEAR.sub("", asked)
+            query = expanded_query(plain, result.expansions)
             response.relevance = round(float(self.verifier.scores(query, passages).max()), 2)
             clock.lap("weryfikacja")
             # Weryfikator zaniża ocenę długich tabel liczb: tabela opłat dla rocznika osoby pytającej wśród
             # najlepszych wyników oznacza pytanie o opłaty, więc o braku podstawy decyduje wtedy model.
             fee_table = any(hit.entry.cycle for hit in result.hits[:VERIFIED_HITS])
             if response.relevance < self.refusal_threshold and not fee_table:  # nic nie dotyczy pytania
+                step("wyszukiwanie", "Wyszukiwanie przepisów", self._search_details(listed, leads, info, response.relevance)
+                     + ["Żaden z najlepiej dopasowanych przepisów nie dotyczy pytania — bez odpowiedzi modelu."])
                 response.kind, response.text, response.seconds = "odmowa", NO_BASIS, clock.laps
                 return response
+        step("wyszukiwanie", "Wyszukiwanie przepisów", self._search_details(listed, leads, info, response.relevance))
         report("etap", {"nazwa": "odpowiedz", "przepisy": len(listed)})
+        # Liczby z okresów (lata, daty początku i końca semestrów) mogą paść w odpowiedzi porównawczej.
+        context = " ".join([asked, polish_date(day), cohort or "", *(
+            f"{period.label} {polish_date(period.start)} {polish_date(period.end - timedelta(days=1))}"
+            for period in info.periods)])
         try:
-            draft, checked = self._draft(answer_messages(asked, day, cohort, listed), listed,
-                                         f"{asked} {polish_date(day)} {cohort or ''}", progress)
+            draft, checked = self._draft(answer_messages(asked, day, cohort, listed, info.periods, leads), listed,
+                                         context, progress, ComparisonDraft if info.periods else Draft, step, leads)
         except LLMError as error:
             response.kind, response.text, response.seconds = "blad", FAILURE, clock.laps
             response.problems.append(f"odpowiedź modelu nie powiodła się: {error}")
@@ -175,56 +225,109 @@ class Assistant:
             if any("liczby" in problem for problem in checked.to_repair):
                 response.warnings.append("Nie wszystkie liczby z odpowiedzi udało się potwierdzić w cytowanych "
                                          "przepisach — sprawdź je w brzmieniu przepisów poniżej.")
+            if any("tabeli opłat" in problem for problem in checked.to_repair):
+                # Poprawka nie usunęła kwoty z innego kierunku (albo kolumny z kreską).
+                response.warnings.append("Kierunku z pytania nie ma w cytowanej tabeli opłat na tym poziomie albo w tej "
+                                         "formie studiów — kwota w odpowiedzi może dotyczyć innego kierunku. Sprawdź "
+                                         "tabelę w podstawie prawnej.")
         response.seconds = clock.laps
         return response
 
     def _draft(self, messages: list[dict[str, str]], listed: list[Source], context: str,
-               progress: Progress | None = None) -> tuple[Draft, Checked]:
+               progress: Progress | None = None, schema: type[Draft] = Draft,
+               step: Callable[..., None] | None = None,
+               leads: list[tuple[Period, list[Source]]] | None = None) -> tuple[Draft, Checked]:
         """Odpowiedź modelu po kontrolach; przy problemach jedna prośba o poprawkę (zostaje lepsza wersja).
-        Z `progress` pierwsza wersja płynie na bieżąco jako szkic dla aplikacji."""
-        draft = self.llm.structured(messages, Draft, max_tokens=1600,
+        Z `progress` pierwsza wersja płynie na bieżąco jako szkic dla aplikacji; `step` zapisuje kroki rozumowania
+        (szkic przed sprawdzeniem, wynik kontroli, poprawka)."""
+        step = step or (lambda *args, **kwargs: None)
+        draft = self.llm.structured(messages, schema, max_tokens=1600,
                                     on_text=_draft_stream(progress) if progress else None)
+        step("szkic", "Szkic odpowiedzi", [], _MARKERS.sub("", PERIOD_TAG.sub("", draft.odpowiedz)).strip())
         if progress:
             progress("etap", {"nazwa": "sprawdzanie"})
-        checked = check(draft, listed, context)
+        checked = check(draft, listed, context, leads)
+        step("kontrola", "Sprawdzenie cytatów i liczb", _check_details(checked, listed))
         for _ in range(self.repairs):
             if not checked.to_repair:
                 break
+            if progress:
+                progress("etap", {"nazwa": "poprawka"})
             retry = [*messages, {"role": "assistant", "content": draft.model_dump_json()},
                      {"role": "user", "content": _repair_request(checked)}]
             try:
-                repaired = self.llm.structured(retry, Draft, max_tokens=1600)
+                repaired = self.llm.structured(retry, schema, max_tokens=1600)
             except LLMError:
+                step("poprawka", "Poprawka", ["Prośba o poprawkę nie powiodła się — została pierwsza wersja."])
                 break
-            rechecked = check(repaired, listed, context)
+            rechecked = check(repaired, listed, context, leads)
             if _better(rechecked, checked):
+                left = len(rechecked.to_repair)
+                step("poprawka", "Poprawka", ["Model poprawił odpowiedź; przyjęto poprawioną wersję."
+                                              + (f" Nadal do sprawdzenia: {left}." if left else "")])
                 draft, checked = repaired, rechecked
+            else:
+                step("poprawka", "Poprawka", ["Poprawiona wersja nie była lepsza — została pierwsza."])
         return draft, checked
 
-    def _search(self, question: str, info: QuestionInfo, day: date, cohort: str | None) -> SearchResult:
+    def _search(self, question: str, info: QuestionInfo, day: date,
+                cohort: str | None) -> tuple[SearchResult, list[list[Hit]]]:
+        """Wyniki wyszukiwania i — przy pytaniu porównawczym — najlepsze wyniki każdego okresu (po kolei)."""
+        config = self.searcher.config
+        if info.periods:
+            # Pytanie porównawcze: każdy okres osobno (od ostatniego, który jest dniem odpowiedzi), wyniki przeplatane.
+            found = [self.searcher.search(question, period.day, cohort) for period in reversed(info.periods)]
+            merged = merge(found[0], found[1:], config.top_k, config.context_chars)
+            return merged, [result.hits[:PERIOD_LEADS] for result in reversed(found)]
         result = self.searcher.search(question, day, cohort)
         if not self.decompose or not info.subquestions:
-            return result
+            return result, []
         return merge(result, [self.searcher.search(sub, day, cohort) for sub in info.subquestions],
-                     self.searcher.config.top_k, self.searcher.config.context_chars)
+                     config.top_k, config.context_chars), []
+
+    def _search_details(self, listed: list[Source], leads: list[tuple[Period, list[Source]]], info: QuestionInfo,
+                        relevance: float | None) -> list[str]:
+        """Opis wyszukiwania dla osoby pytającej: ile przepisów, najlepsze z nich (przy porównaniu — w każdym okresie),
+        ocena weryfikatora."""
+        details = [f"Przepisy przekazane modelowi: {len(listed)}."]
+        if info.periods:
+            details += [f"{period.label}: " + ("; ".join(people_heading(s.hit.entry, s.title) for s in found)
+                                               if found else "brak przepisu z tego okresu.") for period, found in leads]
+        else:
+            details += [f"{people_heading(source.hit.entry, source.title)}." for source in listed[:3]]
+        if relevance is not None:
+            details.append(f"Dopasowanie najlepszych przepisów do pytania: {relevance:.2f}".replace(".", ",")
+                           + f" (odmowa poniżej {self.refusal_threshold:.1f}).".replace(".", ",", 1))
+        return details
 
 
 def merge(main: SearchResult, parts: list[SearchResult], top_k: int, context_chars: int) -> SearchResult:
-    """Wyniki pytania i podpytań na przemian (po jednym z każdego wyszukiwania), bez powtórzeń;
-    na każde podpytanie przypada kilka dodatkowych miejsc."""
+    """Wyniki pytania i podpytań (albo porównywanych okresów) na przemian, po jednym z każdego wyszukiwania, bez
+    powtórzeń; na każde dodatkowe wyszukiwanie przypada kilka dodatkowych miejsc.
+
+    Powtórzeniem jest to samo brzmienie przepisu: kolejne teksty dokumentu mają osobne wiersze z niezmienionym przepisem,
+    a okresy wyszukujemy w różnych dniach. Brzmienie znalezione raz jako przyszłe, a raz jako obowiązujące, zostaje
+    jako obowiązujące."""
     rankings = [main.hits] + [part.hits for part in parts]
-    hits, seen = [], set()
+    hits: list[Hit] = []
+    seen: dict[tuple[str, str, str], int] = {}
     for position in range(max(len(ranking) for ranking in rankings)):
         for ranking in rankings:
-            if position < len(ranking) and ranking[position].entry.provision not in seen:
-                seen.add(ranking[position].entry.provision)
-                hits.append(ranking[position])
+            if position >= len(ranking):
+                continue
+            hit = ranking[position]
+            key = _wording(hit)
+            if key not in seen:
+                seen[key] = len(hits)
+                hits.append(hit)
+            elif hits[seen[key]].upcoming and not hit.upcoming:
+                hits[seen[key]] = hit
     hits = hits[: top_k + 3 * len(parts)]
-    kept = {hit.entry.provision for hit in hits}
+    kept = {_wording(hit) for hit in hits}
     context, budget = [], context_chars
     for hit in [hit for result in [main, *parts] for hit in result.context]:
-        if hit.entry.provision not in kept and len(hit.entry.text) <= budget:
-            kept.add(hit.entry.provision)
+        if _wording(hit) not in kept and len(hit.entry.text) <= budget:
+            kept.add(_wording(hit))
             budget -= len(hit.entry.text)
             context.append(hit)
     scores = [result.best_score for result in [main, *parts] if result.best_score is not None]
@@ -263,3 +366,61 @@ def _repair_request(checked: Checked) -> str:
     problems = "\n".join(f"- {problem}" for problem in checked.to_repair)
     return ("W odpowiedzi są problemy:\n" + problems + "\nPopraw je: używaj tylko przepisów z listy, przepisuj "
             "liczby dokładnie z cytowanych przepisów i nie używaj form zdradzających płeć. Zwróć cały obiekt JSON.")
+
+
+_MARKERS = re.compile(r"\s*\[\d+(?:\s*,\s*\d+)*\]")  # odwołania [n] szkicu — numery z listy dla modelu, nie z kart
+
+
+def _wording(hit: Hit) -> tuple[str, str, str]:
+    return hit.entry.work, hit.entry.unit, hit.entry.text
+
+
+def _period_leads(periods: list[Period], by_period: list[list[Hit]],
+                  listed: list[Source]) -> list[tuple[Period, list[Source]]]:
+    """Dla każdego porównywanego okresu przepisy z listy, które najlepiej pasowały w wyszukiwaniu tego okresu
+    i obowiązywały w nim. Model dostaje je w prompcie — przy czterech okresach i kilkudziesięciu przepisach pomijał
+    okres („semestr zimowy 2025/2026”) albo nie pisał, że dla innego nie ma danych."""
+    by_wording = {_wording(source.hit): source for source in listed}
+    leads = []
+    for period, hits in zip(periods, by_period):
+        found = [by_wording[_wording(hit)] for hit in hits if _wording(hit) in by_wording]
+        unique = {id(source): source for source in found}.values()
+        leads.append((period, [source for source in unique if covered(source.hit, [period])]))
+    return leads
+
+
+def _analysis_details(notes: list[str], info: QuestionInfo, day: date, cohort: str | None,
+                      problems: list[str]) -> list[str]:
+    """Co wynika z pytania: rozumienie pytania z rozmowy, dzień stanu prawnego albo porównywane okresy, rocznik,
+    podział na podpytania."""
+    details = list(notes)
+    if not info.periods and not any(note.startswith("Stan prawny") for note in notes):
+        details.append(f"Stan prawny na {polish_date(day)}")  # „… 2026 r.” — z kropką na końcu
+    if cohort and not any("rocznik" in note for note in notes):
+        details.append(f"Cykl kształcenia: {cohort}.")
+    if info.subquestions:
+        details.append("Pytanie złożone — każdą część wyszukuję osobno: "
+                       + "; ".join(f"„{sub}”" for sub in info.subquestions) + ".")
+    if any(problem.startswith("analiza pytania") for problem in problems):
+        details.append("Analiza pytania nie powiodła się — przyjęto dzień wybrany w aplikacji.")
+    return details
+
+
+def _check_details(checked: Checked, listed: list[Source]) -> list[str]:
+    """Wynik kontroli szkicu dla osoby pytającej: potwierdzone cytaty i problemy, o których poprawę prosimy model —
+    bez poleceń dla modelu (część po dwukropku), z oznaczeniami przepisów zamiast numerów z listy dla modelu."""
+    by_number = {source.number: source for source in listed}
+
+    def named(match: re.Match[str]) -> str:
+        source = by_number.get(int(match.group(1)))
+        return f"„{card_titles(source.hit.entry, source.title)[0]}”" if source else match.group(0)
+
+    confirmed = sum(1 for quote in checked.citations.values() if quote)
+    details = [f"Potwierdzone cytaty: {confirmed} z {len(checked.citations)} wskazanych przepisów."
+               if checked.citations else "Szkic nie wskazuje żadnego przepisu."]
+    for problem in checked.to_repair:
+        short = re.sub(r"\[(\d+)\]", named, problem).split(": ", 1)[0].split(" — ", 1)[0]
+        details.append(f"Do poprawy: {short}.")
+    if checked.citations and not checked.to_repair:
+        details.append("Liczby i odwołania zgadzają się z cytowanymi przepisami.")
+    return details

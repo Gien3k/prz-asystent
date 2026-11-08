@@ -5,9 +5,10 @@ Uruchom z katalogu projektu (modele wyszukiwania wczytują się przy starcie, ok
 
 Endpointy:
   POST /api/pytanie            odpowiedź w JSON (czeka w kolejce)
-  POST /api/pytanie/strumien   to samo jako zdarzenia SSE: kolejka, etap, szkic, odpowiedz, blad, koniec
+  POST /api/pytanie/strumien   to samo jako zdarzenia SSE: kolejka, etap, krok (rozumowanie), szkic, odpowiedz,
+                               blad, koniec
   GET  /api/przepis            brzmienie przepisu na dzień
-  GET  /api/przepis/historia   kolejne brzmienia przepisu
+  GET  /api/przepis/historia   kolejne brzmienia przepisu (z `wiersz` — z wycinkiem tabeli dla tego wiersza)
   GET  /api/os-czasu           dni, od których obowiązują nowe teksty dokumentów
   GET  /api/stan               długość kolejki i model
   GET  /dokumenty/{id}         lokalna kopia PDF dokumentu
@@ -48,7 +49,8 @@ from .auth import Login, Usos
 from .history import ID, History, new_id
 from .limits import RateLimiter, client_key, minutes
 from .logbook import Logbook
-from .views import TIMELINE_SLOT, Library, provision_at, provision_history, response_json, timeline, timeline_marks
+from .views import (TIMELINE_SLOT, Library, card_preview, provision_at, provision_history, response_json, timeline,
+                    timeline_marks)
 from .worker import Job, Worker
 
 STATIC_DIR = Path(__file__).parent / "static"
@@ -231,8 +233,10 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
         return found
 
     @app.get("/api/przepis/historia", dependencies=[Depends(account)])
-    async def history(dzielo: str, jednostka: str) -> list[dict[str, Any]]:
-        return provision_history(app.state.assistant.searcher.catalog, app.state.library, dzielo, jednostka)
+    async def history(dzielo: str, jednostka: str, wiersz: str | None = None) -> list[dict[str, Any]]:
+        # `wiersz`: wiersz tabeli zaznaczony w odpowiedzi (np. „Informatyka”) — brzmienia dostają wycinek z nim.
+        return provision_history(app.state.assistant.searcher.catalog, app.state.library, dzielo, jednostka,
+                                 wiersz[:200] if wiersz else None)
 
     @app.get("/api/os-czasu", dependencies=[Depends(account)])
     async def timeline_view() -> dict[str, Any]:
@@ -260,6 +264,12 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
         found = store.get(key, conversation)
         if found is None:
             raise HTTPException(status_code=404, detail="Nie ma takiej rozmowy w Twojej historii.")
+        # Rozmowy zapisane przed podglądem na kartach (wycinek tabeli, cytat w kontekście) dostają go z zapisanych
+        # bloków i zaznaczeń — wyglądają jak nowe odpowiedzi.
+        for turn in found["tury"]:
+            for source in (turn.get("odpowiedz") or {}).get("podstawa") or []:
+                if "tabela_podglad" not in source:
+                    source.update(card_preview(source))
         return found
 
     @app.delete("/api/rozmowy/{conversation}")

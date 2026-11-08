@@ -7,8 +7,9 @@ from types import SimpleNamespace
 
 from fastapi.testclient import TestClient
 
-from prz_asystent.answering.assistant import Citation, Response
+from prz_asystent.answering.assistant import Citation, Response, Step
 from prz_asystent.answering.prompt import Source
+from prz_asystent.answering.question import Period
 from prz_asystent.api.app import create_app
 from prz_asystent.api.views import highlight, polish_quotes, provision_history, timeline_marks
 from prz_asystent.api.worker import Job, Worker
@@ -40,10 +41,14 @@ class FakeAssistant:
 
     def ask(self, question, day=None, cohort=None, history=None, progress=None):
         self.calls.append((question, day, [turn.question for turn in history or []]))
+        steps = [Step("analiza", "Analiza pytania", ["Stan prawny na 27 października 2026 r."])]
         progress("etap", {"nazwa": "analiza"})
+        progress("krok", steps[0].data())
         progress("szkic", {"tekst": "Tak, mo"})
+        periods = [Period("semestr zimowy 2025/2026", date(2025, 11, 15), date(2025, 10, 1), date(2026, 3, 1))]
         return Response("odpowiedz", "Tak, możesz [14].", question, day or date(2026, 10, 27), None,
-                        citations=[Citation(self.source, "urlop nieuwarunkowany")])
+                        citations=[Citation(self.source, "urlop nieuwarunkowany")], steps=steps,
+                        periods=periods if "porównaj" in question.lower() else [])
 
 
 def database(tmp_path) -> str:
@@ -89,9 +94,23 @@ def test_answer_as_server_sent_events_in_order(tmp_path):
 
     events = [line.removeprefix("event: ") for line in body.splitlines() if line.startswith("event: ")]
     assert events[0] == "kolejka" and events[-1] == "koniec"
-    assert events.index("etap") < events.index("szkic") < events.index("odpowiedz")
+    assert events.index("etap") < events.index("krok") < events.index("szkic") < events.index("odpowiedz")
     answer = next(json.loads(line[6:]) for line in body.splitlines() if line.startswith("data: ") and '"rodzaj"' in line)
     assert answer["rodzaj"] == "odpowiedz"
+    # Rozumowanie zapisane w odpowiedzi (do historii): te same kroki co w zdarzeniach „krok”.
+    assert answer["rozumowanie"] == [{"etap": "analiza", "tytul": "Analiza pytania",
+                                      "szczegoly": ["Stan prawny na 27 października 2026 r."], "tekst": None}]
+    assert answer["okresy"] == []
+    # Karta przepisu bez tabeli: bez podglądu cytatu.
+    assert answer["podstawa"][0]["tabela_podglad"] is None and "cytat_podglad" not in answer["podstawa"][0]
+
+
+def test_comparison_answer_lists_periods(tmp_path):
+    test_client, _ = client(tmp_path)
+    with test_client:
+        data = test_client.post("/api/pytanie", json={"pytanie": "Porównaj stypendium w 2025 i 2026"}).json()
+    assert data["okresy"] == [{"etykieta": "semestr zimowy 2025/2026", "dzien": "2025-11-15", "od": "2025-10-01",
+                               "do": "2026-02-28"}]
 
 
 def test_question_validation_and_other_endpoints(tmp_path):

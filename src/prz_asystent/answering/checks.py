@@ -14,13 +14,15 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date
 from difflib import SequenceMatcher
+from itertools import combinations
 from pathlib import Path
 
 from ..retrieval.catalog import Catalog, Entry
 from ..versions.references import keyword_present
 from . import scoring
-from .prompt import Draft, Source, asks_one_requirement, people_heading, validity
-from .question import polish_date
+from .courses import course_problems
+from .prompt import Draft, Source, asks_one_requirement, covered, people_heading, validity
+from .question import Period, polish_date
 
 _MARKER = re.compile(r"\[(\d+(?:\s*[,;]\s*\d+)*)\]")
 _UNIT_NUMBER = re.compile(r"(?:§|\bart\.|\bust\.|\bpkt\.?|\blit\.|\bnr|\bzałącznik\w*\s+nr)\s*\d+[a-z]?(?:/\d+)?",
@@ -51,7 +53,6 @@ _IMPERSONAL = {"znalazł": "znaleziono", "odnalazł": "odnaleziono", "sprawdził
                "przeanalizował": "przeanalizowano", "zauważył": "zauważono", "przejrzał": "przejrzano",
                "ustalił": "ustalono"}
 _FIRST_PERSON = re.compile(rf"\b({'|'.join(_IMPERSONAL)})(?:em|am)\b", re.IGNORECASE)
-RECENT_DAYS = 180
 
 
 @dataclass
@@ -62,18 +63,26 @@ class Checked:
     notes: list[str] = field(default_factory=list)  # pozostałe niezgodności (diagnostyka)
 
 
-def check(draft: Draft, listed: list[Source], context: str) -> Checked:
-    """`context`: pytanie i dzień stanu prawnego — liczby z nich też mogą paść w odpowiedzi."""
+def check(draft: Draft, listed: list[Source], context: str,
+          periods: list[tuple[Period, list[Source]]] | None = None) -> Checked:
+    """`context`: pytanie i dzień stanu prawnego — liczby z nich też mogą paść w odpowiedzi. `periods`: porównywane
+    okresy z przepisami najlepiej pasującymi w każdym z nich (pytanie porównawcze)."""
     by_number = {source.number: source for source in listed}
     citations: dict[int, str | None] = {}
     renumbered: dict[int, int] = {}
     notes: list[str] = []
     for evidence in draft.przepisy:
         source = by_number.get(evidence.nr)
-        if source is not None and contains(source.hit.entry.text, evidence.cytat):
+        if source is not None and contains(source.hit.entry.text, evidence.cytat, exact=True):
             citations.setdefault(source.number, evidence.cytat)
             continue
-        owner = next((s for s in listed if contains(s.hit.entry.text, evidence.cytat)), None)
+        # Cytat dosłownie z innego przepisu ma pierwszeństwo przed przybliżonym dopasowaniem do wskazanego: porozumienia
+        # z kolejnych semestrów różnią się tylko datami i kwotami (pytanie porównujące okresy).
+        owner = next((s for s in listed if contains(s.hit.entry.text, evidence.cytat, exact=True)), None)
+        if owner is None and source is not None and contains(source.hit.entry.text, evidence.cytat):
+            citations.setdefault(source.number, evidence.cytat)
+            continue
+        owner = owner or next((s for s in listed if contains(s.hit.entry.text, evidence.cytat)), None)
         if owner is not None:
             citations.setdefault(owner.number, evidence.cytat)
             renumbered[evidence.nr] = owner.number
@@ -84,6 +93,7 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
         else:
             notes.append(f"przepisu [{evidence.nr}] nie ma na liście")
     text = neutral_forms(list_lines(_MARKER.sub(lambda match: _renumber(match, renumbered), draft.odpowiedz)))
+    text = PERIOD_TAG.sub("", text)  # oznaczenie z listy przepisów przepisane do odpowiedzi porównawczej
     # Przepis z listy wymieniony w odpowiedzi z nazwy („określone w § 31 ust. 4”) zamiast numerem [n]: też trafia do
     # podstawy prawnej, o ile ta nazwa wskazuje jeden przepis z listy.
     labels: dict[str, list[int]] = {}
@@ -196,6 +206,13 @@ def check(draft: Draft, listed: list[Source], context: str) -> Checked:
                              "nie wyjaśnia, jak działa ocena: dopisz krótko, z numerami przepisów, że sam próg nie "
                              "przesądza o przyznaniu, oraz: " + "; ".join(gaps) + ". Nie dopisuj niczego, czego te "
                              "przepisy nie mówią")
+    if citations:  # odmowa (bez przepisów) nie musi omawiać okresów
+        cited = [by_number[n] for n in citations if n in by_number]
+        to_repair += period_problems(text, periods or [], cited, context)
+        # Kwota z tabeli opłat dla kierunku, którego w niej nie ma (słowo tylko w nazwie wydziału) albo który na
+        # pytanym poziomie studiów ma kreskę. `context` zaczyna się od pytania.
+        to_repair += course_problems(context, text, cited)
+        text = attach_markers(text, cited, citations, [period for period, _ in periods or []], context)
     return Checked(text, dict(sorted(citations.items())), to_repair, notes)
 
 
@@ -426,16 +443,164 @@ def _beginning(point: str, words: int = 14) -> str:
     return " ".join(parts[:words]) + ("…" if len(parts) > words else "")
 
 
-def contains(text: str, quote: str) -> bool:
-    """Czy cytat występuje w tekście: dosłownie (po ujednoliceniu odstępów i wielkości liter) albo z drobnymi
-    różnicami (co najmniej 85% słów cytatu w tej samej kolejności)."""
+_SEMESTER_STEM = {"zimowy": "zimow", "letni": "letni"}
+PERIOD_TAG = re.compile(r"\s*\((?:okres porównania|nie obowiązuje w żadnym z porównywanych okresów)[^)]*\)",
+                         re.IGNORECASE)
+
+
+def period_sentences(text: str, period: Period) -> list[str]:
+    """Zdania odpowiedzi o okresie: z jego rokiem akademickim („2025/2026”, „2025/26”) i rodzajem semestru
+    („w semestrze zimowym 2025/2026”, „w semestrze zimowym i letnim 2024/2025”)."""
+    first = period.start.year if period.start.month >= 10 else period.start.year - 1
+    cycle = re.compile(rf"\b{first}\s*/\s*(?:{first + 1}|{(first + 1) % 100:02d})\b")
+    stem = _SEMESTER_STEM[period.label.split()[1]]
+    return [sentence for sentence in re.split(r"(?<=[.!?])\s+|\n+", text)
+            if cycle.search(sentence) and stem in sentence.lower()]
+
+
+def mentions_period(text: str, period: Period) -> bool:
+    return bool(period_sentences(text, period))
+
+
+# Zdanie mówiące, że dla okresu nie ma danych („przepisy nie podają wysokości”, „brak danych”).
+_NO_DATA = re.compile(r"\bnie\s+(?:ma\b|było\b|podaj\w*|określa\w*|zawiera\w*|obejmuj\w*|wskazuj\w*|znaleziono)|\bbrak\w*\b",
+                      re.IGNORECASE)
+
+
+def period_problems(text: str, periods: list[tuple[Period, list[Source]]], cited: list[Source],
+                    context: str = "") -> list[str]:
+    """Kontrole odpowiedzi porównawczej: każdy okres jest omówiony, a to, co odpowiedź mówi o okresie, opiera się na
+    cytowanym przepisie z tego okresu — albo zdanie mówi wprost, że danych nie ma. Liczby w zdaniu o okresie muszą być
+    w cytowanych przepisach z okresów, o których to zdanie mówi (zdanie o dwóch okresach — w przepisach któregoś z
+    nich). Bielik pomijał okres przy czterech semestrach, pisał, że kwota w semestrze bez porozumienia w systemie
+    „jest taka sama”, i przypisywał semestrom 2023/2024 kwotę z porozumienia na 2024/2025."""
+    problems = []
+    for sentence in re.split(r"(?<=[.!?])\s+|\n+", text):
+        about = [period for period, _ in periods if sentence in period_sentences(text, period)]
+        backing = [source for source in cited if covered(source.hit, about)]
+        if not about or not backing:
+            continue  # zdanie bez okresu albo okres bez przepisu (osobny problem niżej)
+        own = " ".join(f"{period.label} {polish_date(period.start)} {polish_date(period.end)}" for period in about)
+        known = numbers(" ".join(f"{s.hit.entry.text} {validity(s.hit)}" for s in backing) + f" {own} {context}")
+        labels = ", ".join(period.label for period in about)
+        problems += [f"liczby {value} w zdaniu o okresie {labels} nie ma w cytowanych przepisach z tego okresu: podaj "
+                     "dla tego okresu tylko to, co mówią przepisy z tego okresu, albo napisz, że dla niego w dokumentach "
+                     "dostępnych w systemie nie ma tych danych" for value in sorted(numbers(sentence) - known)
+                     if _checked_number(value)]
+    for period, found in periods:
+        sentences = period_sentences(text, period)
+        if not sentences:
+            where = f" — co mówi o nim przepis [{found[0].number}] —" if found else ""
+            problems.append(f"odpowiedź pomija okres {period.label}: dopisz osobne zdanie o tym okresie{where} albo, "
+                            "gdy przepisy z listy nie podają dla niego tego, o co pyta pytanie, napisz, że dla tego "
+                            "okresu w dokumentach dostępnych w systemie nie ma tych danych")
+        elif not any(covered(source.hit, [period]) for source in cited) and not any(map(_NO_DATA.search, sentences)):
+            problems.append(f"odpowiedź mówi o okresie {period.label}, ale żaden cytowany przepis nie obowiązywał w tym "
+                            "okresie: wskaż przepis z tego okresu (przy przepisach podano „okres porównania”) albo "
+                            "napisz, że dla tego okresu w dokumentach dostępnych w systemie nie ma tych danych; nie "
+                            "przenoś na ten okres kwot ani warunków z innych okresów")
+    return problems
+
+
+# Granica zdań: kropka, wykrzyknik albo pytajnik i nowe zdanie od wielkiej litery („2024 r. W semestrze…”), a nie
+# skrót w środku zdania („§ 5 ust. 1”, „od 1 października 2024 r. do…”, „ul. Powstańców”, „np. Portugalia”).
+# Separator w grupie — tekst wraca bez zmian.
+# Jednoliterowy skrót poza „r.” („p. I” — piętro) też nie kończy zdania, a liczba rzymska nie zaczyna nowego.
+_INSIDE = ("ul", "im", "np", "prof", "dr", "św", "al", "pl", "tzw", "tj", "ok", "godz", "mgr", "inż", "hab", "in", "zob")
+_SENTENCE_BREAK = re.compile("(" + "".join(rf"(?<!\b{word}\.)" for word in _INSIDE)
+                             + r"(?<!\b[a-qs-ząćęłńóśźż]\.)(?<=[.!?])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ„(])(?![IVX]+\b))")
+_ENDING = re.compile(r"^(.*?)([.!?:;…]*)(\s*)$", re.DOTALL)
+# Zdanie kończy się skrótem („28 lutego 2025 r.”, „itp.”): odwołanie po kropce skrótu, żeby jej nie zgubić.
+_ABBREVIATION_END = re.compile(r"\b(?:r|itp|itd|tzw|np|ust|pkt|lit|tj|ok|godz|zm|poz|nr|art|im|ul|al|pl|zob)\.$",
+                               re.IGNORECASE)
+MAX_ATTACHED = 2
+
+
+def attach_markers(text: str, cited: list[Source], quotes: dict[int, str | None], periods: list[Period],
+                   context: str = "") -> str:
+    """Odwołania [n] dopisane do zdań, które ich nie mają, a podają liczby (kwoty, daty, procenty): do cytowanych
+    przepisów, w których te liczby są — w odpowiedzi porównawczej tylko do przepisów z okresów, o których mówi zdanie.
+    Zdanie bez liczb (poza punktami listy — model stawia odwołanie na końcu listy) dostaje przepis, którego treść
+    wyraźnie powtarza (`_by_content`). Bielik w porównaniach, a często też przy kwotach, pisał odpowiedź bez odwołań,
+    więc zdań nie dało się kliknąć. Zdanie o braku danych, liczby z pytania i z oznaczeń okresów nie wskazują
+    przepisu; zdanie, którego liczb nie da się przypisać najwyżej dwóm przepisom, zostaje bez odwołania. Zbiór
+    cytowanych przepisów się nie zmienia."""
+    from_question = numbers(context)
+    known = {source.number: numbers(f"{source.hit.entry.text} {validity(source.hit)}") for source in cited}
+    quoted = {number: numbers(quote) for number, quote in quotes.items() if quote}
+    lines = []
+    for line in text.split("\n"):
+        point = bool(re.match(r"\s*(?:[-–•*]|\d+[.)])\s", line))
+        pieces = _SENTENCE_BREAK.split(line)
+        for index in range(0, len(pieces), 2):  # nieparzyste pozycje to separatory
+            sentence = pieces[index]
+            if not sentence.strip() or _MARKER.search(sentence) or _NO_DATA.search(sentence):
+                continue
+            about = [period for period in periods if period_sentences(sentence, period)]
+            own = " ".join(f"{period.label} {polish_date(period.start)} {polish_date(period.end)}" for period in about)
+            wanted = {value for value in numbers(sentence) if _checked_number(value)} - from_question - numbers(own)
+            sources = [source for source in cited if not about or covered(source.hit, about)]
+            if wanted:
+                chosen = _covering(wanted, sources, known, quoted)
+            else:
+                chosen = [] if point else _by_content(sentence, sources)
+            if chosen:
+                body, punctuation, space = _ENDING.match(sentence).groups()
+                marker = f"[{', '.join(str(number) for number in chosen)}]"
+                if _ABBREVIATION_END.search(body + punctuation[:1]):
+                    pieces[index] = f"{body}{punctuation} {marker}{space}"
+                else:
+                    pieces[index] = f"{body} {marker}{punctuation}{space}"
+        lines.append("".join(pieces))
+    return "\n".join(lines)
+
+
+def _by_content(sentence: str, sources: list[Source]) -> list[int]:
+    """Zdanie bez liczb: przepis, którego treść wyraźnie powtarza — jak przy sąsiednim ustępie co najmniej
+    `NEIGHBOUR_MIN` wspólnych rdzeni i dwa razy więcej niż z następnym przepisem („pod warunkiem zaliczenia co najmniej
+    pierwszego roku studiów” → § 46 ust. 8); inaczej bez odwołania."""
+    own = _stems(sentence) - _GENERIC
+    if len(own) < NEIGHBOUR_MIN:
+        return []
+    scored = sorted(((len(own & _stems(source.hit.entry.text)), source.number) for source in sources), reverse=True)
+    if scored and scored[0][0] >= NEIGHBOUR_MIN and (len(scored) == 1 or scored[0][0] >= 2 * scored[1][0]):
+        return [scored[0][1]]
+    return []
+
+
+def _covering(wanted: set[str], sources: list[Source], known: dict[int, set[str]],
+              quoted: dict[int, set[str]]) -> list[int]:
+    """Numery przepisów, w których są wszystkie liczby zdania: jeden albo dwa przepisy z każdą z nich (przy kilku —
+    te z liczbami w potwierdzonym cytacie), a gdy żaden nie ma wszystkich — jedyna para, która razem je ma i w której
+    każdy przepis wnosi coś swojego („wzrosło z 1300 zł do 1350 zł”)."""
+    full = [source.number for source in sources if wanted <= known[source.number]]
+    if full:
+        if len(full) > MAX_ATTACHED:
+            full = [number for number in full if wanted <= quoted.get(number, set())]
+        return sorted(full) if 1 <= len(full) <= MAX_ATTACHED else []  # w wielu przepisach — nie wiadomo, który
+    pairs = [(first.number, second.number) for first, second in combinations(sources, 2)
+             if wanted <= known[first.number] | known[second.number]
+             and wanted & known[first.number] - known[second.number]
+             and wanted & known[second.number] - known[first.number]]
+    return sorted(pairs[0]) if len(pairs) == 1 else []
+
+
+def contains(text: str, quote: str, exact: bool = False) -> bool:
+    """Czy cytat występuje w tekście: dosłownie (po ujednoliceniu odstępów, interpunkcji i wielkości liter) albo,
+    gdy nie `exact`, z drobnymi różnicami — co najmniej 85% słów cytatu w tej samej kolejności, a różnice nie
+    dotyczą liczb (cytat „od 1 marca 2025 r.” nie potwierdza porozumienia, w którym jest „od 1 marca 2026 r.”)."""
     quote_words, text_words = _words(quote), _words(text)
     if not quote_words:
         return False
     if " ".join(quote_words) in " ".join(text_words):
         return True
+    if exact:
+        return False
     blocks = SequenceMatcher(None, quote_words, text_words, autojunk=False).get_matching_blocks()
-    return sum(block.size for block in blocks) >= 0.85 * len(quote_words)
+    if sum(block.size for block in blocks) < 0.85 * len(quote_words):
+        return False
+    matched = {index for block in blocks for index in range(block.a, block.a + block.size)}
+    return not any(word.isdigit() for index, word in enumerate(quote_words) if index not in matched)
 
 
 def markers(text: str) -> list[int]:
@@ -462,7 +627,7 @@ def _checked_number(value: str) -> bool:
 
 def _renumber(match: re.Match[str], renumbered: dict[int, int]) -> str:
     numbers_in = [int(n) for n in re.split(r"\s*[,;]\s*", match.group(1))]
-    return "[" + ", ".join(str(renumbered.get(n, n)) for n in numbers_in) + "]"
+    return "[" + ", ".join(str(n) for n in dict.fromkeys(renumbered.get(n, n) for n in numbers_in)) + "]"
 
 
 def _words(text: str) -> list[str]:
@@ -520,14 +685,11 @@ def warnings(cited: list[Source], day: date, cohort: str | None, metadata: Metad
             upcoming.setdefault((source.hit.entry.work, source.hit.entry.parent, validity(source.hit)), []).append(source)
     for (_, _, state), group in upcoming.items():
         found.append(_sentence(f"{_joined_headings(group, named)}: {state.removeprefix('JESZCZE NIE OBOWIĄZUJE: ')}"))
+    # Bez ostrzeżenia „brzmienie zmieniło się niedawno” (usunięte 8.11.2026): przy Regulaminie świadczeń, zmienianym
+    # co semestr, pojawiało się pod większością odpowiedzi, a okres obowiązywania i tak widać przy każdym przepisie
+    # i w historii brzmień w panelu.
     for source in cited:
         entry = source.hit.entry
-        if (not source.hit.upcoming and entry.kind == "przepis" and not entry.cycle and not entry.is_file
-                and entry.changed and entry.valid_from and 0 <= (day - entry.valid_from).days <= RECENT_DAYS):
-            # Bez aktów według cyklu kształcenia i plików z okresem (cennik na rok, porozumienie na semestr): każdy
-            # jest nowy z założenia, a okres widać przy przepisie.
-            found.append(f"{named(source)}: brzmienie zmieniło się niedawno (obowiązuje od "
-                         f"{polish_date(entry.valid_from)}).")
         for raw, target, reason in metadata.suspicious.get(entry.provision, []):
             likely = likely_target(entry, target, reason, catalog)
             hint = f"; chodzi prawdopodobnie o {likely}" if likely else ""
