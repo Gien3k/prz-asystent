@@ -1,0 +1,486 @@
+# Źródła dokumentów korpusu. Plik edytowany ręcznie.
+# Pobieranie: .venv\Scripts\python.exe -I -m prz_asystent.corpus.sync
+
+works:
+  regulamin-studiow:
+    title: Regulamin studiów wyższych na Politechnice Rzeszowskiej
+    short: Regulamin studiów  # w aplikacji
+    versioning: czas
+    # Uchwały zmieniające wchodzą w życie z dniem podjęcia, ale nowe brzmienie stosuje się od 1 października.
+    applies_from_rule: rok_akademicki
+    applies_from_basis: art. 75 ust. 4 i 5 ustawy Prawo o szkolnictwie wyższym i nauce
+  regulamin-swiadczen:
+    title: Regulamin świadczeń dla studentów Politechniki Rzeszowskiej
+    short: Regulamin świadczeń  # w aplikacji
+    versioning: czas
+  statut:
+    title: Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza
+    short: Statut PRz  # w aplikacji
+    versioning: czas
+  zasady-oplat:
+    title: Zasady pobierania opłat za usługi edukacyjne oraz tryb i warunki zwalniania z opłat
+    short: Zasady pobierania opłat  # w aplikacji
+    versioning: czas
+    # Zarządzenie 47/2019 obowiązuje od 16.10.2019; wcześniejsze zasady (sprzed 2019 r.) są poza zakresem.
+    history_start: 2019-10-16
+  oplaty-powtarzanie:
+    title: Zasady ustalania opłat za powtarzanie zajęć
+    short: Opłaty za powtarzanie zajęć  # w aplikacji
+    versioning: czas
+    # Osobny akt istnieje dopiero od zarządzenia 81/2021.
+    history_start: 2021-09-13
+  wysokosc-oplat:
+    title: Wysokość opłat za usługi edukacyjne w danym cyklu kształcenia
+    short: Wysokość opłat  # w aplikacji
+    # Opłaty obowiązują według cyklu kształcenia (rocznika), a nie daty.
+    versioning: kohorta
+  ustawa-pswin:
+    title: Ustawa z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce
+    short: Ustawa o szkolnictwie wyższym i nauce  # w aplikacji
+    versioning: czas
+  rozporzadzenie-studia:
+    title: Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 27 września 2018 r. w sprawie studiów
+    short: Rozporządzenie w sprawie studiów  # w aplikacji
+    versioning: czas
+  # Etap 9: doktoranci i pracownicy.
+  regulamin-szkoly-doktorskiej:
+    title: Regulamin Szkoły Doktorskiej Politechniki Rzeszowskiej
+    short: Regulamin Szkoły Doktorskiej  # w aplikacji
+    versioning: czas
+  regulamin-pracy:
+    title: Regulamin pracy Politechniki Rzeszowskiej im. Ignacego Łukasiewicza
+    short: Regulamin pracy  # w aplikacji
+    versioning: czas
+  regulamin-wynagradzania:
+    title: Regulamin wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza
+    short: Regulamin wynagradzania  # w aplikacji
+    versioning: czas
+    # Na BIP jest od zarządzenia 28/2020 (wchodzi w życie dwa tygodnie po podaniu do wiadomości pracowników).
+    history_start: 2020-05-13
+  regulamin-organizacyjny:
+    title: Regulamin organizacyjny Politechniki Rzeszowskiej im. Ignacego Łukasiewicza
+    short: Regulamin organizacyjny  # w aplikacji
+    versioning: czas
+    # Na BIP jest od zarządzenia 41/2022 (obowiązuje od 1 maja 2022 r.).
+    history_start: 2022-05-01
+  swiadczenia-ustalenia:
+    title: Świadczenia dla studentów PRz — ustalenia na semestr i rok akademicki (porozumienia z Samorządem, procedury)
+    short: Świadczenia — porozumienia i procedury  # w aplikacji
+    # Każdy dokument obowiązuje w swoim semestrze albo roku akademickim (z nazwy pliku); starsze niż 2024/2025
+    # nie zachowały się ani na stronie, ani w archiwum internetowym.
+    versioning: czas
+  stypendium-wlasny-fundusz:
+    title: Regulamin przyznawania stypendiów dla studentów z własnego funduszu na stypendia Politechniki Rzeszowskiej
+    short: Stypendia z własnego funduszu PRz  # w aplikacji
+    versioning: czas
+  organizacja-roku:
+    title: Szczegółowa organizacja roku akademickiego na Politechnice Rzeszowskiej (zarządzenia Rektora i harmonogramy semestrów)
+    short: Organizacja roku akademickiego  # w aplikacji
+    versioning: czas
+  domy-studenckie:
+    title: Regulamin domów studenckich Politechniki Rzeszowskiej
+    short: Domy studenckie  # w aplikacji
+    versioning: czas
+  rekrutacja:
+    title: Warunki, tryb i terminy rekrutacji na studia na Politechnice Rzeszowskiej (uchwały Senatu, opłata rekrutacyjna)
+    short: Rekrutacja na studia  # w aplikacji
+    versioning: czas
+  praktyki-studenckie:
+    title: Zasady organizacji i zwalniania z praktyk studenckich na Politechnice Rzeszowskiej
+    short: Praktyki studenckie  # w aplikacji
+    versioning: czas
+  prace-dyplomowe:
+    title: Zasady i tryb wykonania oraz archiwizacji prac dyplomowych na Politechnice Rzeszowskiej
+    short: Prace dyplomowe  # w aplikacji
+    versioning: czas
+  wynagrodzenie-profesora:
+    title: Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 25 września 2018 r. w sprawie wysokości minimalnego miesięcznego wynagrodzenia zasadniczego dla profesora w uczelni publicznej
+    short: Wynagrodzenie profesora (rozporządzenie)  # w aplikacji
+    versioning: czas
+  # Pozycje ★★ z rankingu dokumentów (6.11.2026).
+  stopien-doktora:
+    title: Sposób postępowania w sprawie nadania stopnia doktora na Politechnice Rzeszowskiej (załącznik nr 1 do uchwały Senatu nr 46/2023)
+    short: Nadanie stopnia doktora  # w aplikacji
+    versioning: czas
+    history_start: 2023-05-25  # wcześniejsza uchwała 48/2020 nie jest już publikowana
+  stopien-habilitacja:
+    title: Sposób postępowania w sprawie nadania stopnia doktora habilitowanego na Politechnice Rzeszowskiej (załącznik nr 2 do uchwały Senatu nr 46/2023)
+    short: Nadanie stopnia doktora habilitowanego  # w aplikacji
+    versioning: czas
+    history_start: 2023-05-25
+  rekrutacja-szkola-doktorska:
+    title: Zasady rekrutacji do Szkoły Doktorskiej Politechniki Rzeszowskiej (uchwały Senatu na każdy rok akademicki)
+    short: Rekrutacja do Szkoły Doktorskiej  # w aplikacji
+    versioning: czas
+    # Nabór trwa do 30 września, a zasady na następny rok Senat przyjmuje w styczniu: do tego czasu obowiązują
+    # zasady ostatniego naboru (w tytule rok naboru), zamiast żadnych.
+    until_next: true
+  stypendium-ministra:
+    title: Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców
+    short: Stypendium ministra (rozporządzenie)  # w aplikacji
+    versioning: czas
+  regulamin-studiow-podyplomowych:
+    title: Regulamin studiów podyplomowych na Politechnice Rzeszowskiej
+    short: Regulamin studiów podyplomowych  # w aplikacji
+    versioning: czas
+  erasmus:
+    title: Program Erasmus+ na Politechnice Rzeszowskiej — zasady wyjazdów studentów na studia i praktyki, stawki dofinansowania (strony Działu Współpracy Międzynarodowej)
+    short: Erasmus+ (Dział Współpracy Międzynarodowej)  # w aplikacji
+    versioning: czas
+  przeciwdzialanie-mobbingowi:
+    title: Regulamin przeciwdziałania mobbingowi i dyskryminacji na Politechnice Rzeszowskiej
+    short: Przeciwdziałanie mobbingowi i dyskryminacji  # w aplikacji
+    versioning: czas
+  # Etap B poprawek po audycie (8.11.2026).
+  samorzad-studencki:
+    title: Regulamin Samorządu Studenckiego Politechniki Rzeszowskiej wraz z Ordynacją wyborczą
+    short: Samorząd Studencki  # w aplikacji
+    versioning: czas
+  ksztalcenie-na-odleglosc:
+    title: Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość (zarządzenie Rektora nr 37/2014)
+    short: Kształcenie na odległość (e-learning)  # w aplikacji
+    versioning: czas
+  centrum-jezykow-obcych:
+    title: Księga Jakości Centrum Języków Obcych Politechniki Rzeszowskiej (lektoraty, zaliczenia i egzaminy z języków obcych)
+    short: Centrum Języków Obcych  # w aplikacji
+    versioning: czas
+
+bip_pages:
+  - path: /akty-prawne/regulaminy/regulaminy-studiow
+    work: regulamin-studiow
+  - path: /akty-prawne/regulaminy/regulamin-przyznawania-swiadczen-pomocy-materialnej
+    work: regulamin-swiadczen
+    # Teksty jednolite i załączniki z lat 2019–2025 zdjęte ze strony, ale nadal na serwerze (adresy z web.archive.org);
+    # role i daty w overrides.yaml.
+    files:
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/zal_3_do_regulaminu_swiadczen_dla_studentow.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/zal_13_kryt_oceny_meryt_wnios_o_przyzn_styp_rektora.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/zal_21_wzor_osw_stud_o_doch_niepodl_opodat.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/regulamin_swiadczen_dla_studentow_tekst_jednolity_z_29_wrzesnia_2020.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2021/regulamin_swiadczen_dla_studentow_tekst_jednolity_z_21_wrzesnia_2021.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2021/zal_3_do_regul_swiad_dla_stud_spos_dokument_i_zasady_ustal_dochodu_rodziny_studenta.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2021/zal_1_do_zarz_85_2021_kryteria_oceny_merytor_wnios_o_przyzn_styp_rektora.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2021/zal_21_do_regul_swiad_dla_stud_oswiad_stud_o_dochodach_studenta.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2022/zal_15_regulamin_swiadczen_dla_studentow_tj_2022.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2022/zal_3_sposob_dokumentowania_i_zasady_ustalania_dochodu_rodziny_studenta.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2023/zal_11_regulamin_swiadczen_dla_studentow.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2025/zal_13_do_zarz_8_2025_regulamin_swiadczen_dla_studentow.pdf
+      - https://bip.prz.edu.pl/fcp/FGBUKOQtTKlQhbx08SlkTURZeUTgtCgg9ACFDC0RGTnlBG1gnBVcoFW8SBDRKHg/2/public/regulaminy/pomocy/2025/zal_24_zasady_przyznawania_miejsc_i_zakwaterowania_w_ds_2025_2026.pdf
+  - path: /akty-prawne/st-prz
+    work: statut
+  # Pierwotny Statut (uchwała 49/2019) i uchwała 13/2021 są tylko na stronach posiedzeń Senatu.
+  - path: /akty-prawne/uchwaly-senatu/2019/27062019
+    rules:
+      - match: 49_uchwala|statut_politechniki
+        work: statut
+    skip_unmatched: true
+  - path: /akty-prawne/uchwaly-senatu/2021/29042021
+    rules:
+      - match: uchwala_nr_13_2021
+        work: statut
+    skip_unmatched: true
+  - path: /studia/oplaty
+    # Na tej stronie są trzy rodzaje zarządzeń; przypisujemy je po nazwie pliku (pierwsza pasująca reguła).
+    rules:
+      - match: powt
+        work: oplaty-powtarzanie
+      - match: wys|oplaty_za_studia|odplatnosci
+        work: wysokosc-oplat
+      - match: zas|zasad|51_2021
+        work: zasady-oplat
+
+  - path: /szkola-doktorska/regulamin-szkoly-doktorskiej
+    # Uchwała Rady Samorządu Doktorantów to tylko akceptacja treści regulaminu, bez mocy normatywnej.
+    rules:
+      - match: ^(?!uchwala_7_2023)
+        work: regulamin-szkoly-doktorskiej
+    skip_unmatched: true
+  - path: /akty-prawne/regulaminy/regulamin-pracy-prz
+    work: regulamin-pracy
+  - path: /akty-prawne/regulaminy/regulamin-wynagradzania
+    work: regulamin-wynagradzania
+  - path: /akty-prawne/regulaminy/regulamin-organizacyjny-prz
+    # Większość plików to schematy i zmiany samej struktury organizacyjnej (załącznik nr 1); bierzemy regulamin
+    # i zarządzenia zmieniające jego treść.
+    rules:
+      - match: ^(?!.*schemat)(?=.*(?:regul_organ|regulamin_organizacyjny))
+        work: regulamin-organizacyjny
+    skip_unmatched: true
+
+  # Strony uczelni dla studentów (prz.edu.pl, ten sam system co BIP). Porozumienia Rektora z Samorządem Studenckim
+  # (kwota stypendium rektora, próg dochodu, kwoty stypendium socjalnego), procedury i terminy na dany semestr albo
+  # rok akademicki: `role` — samodzielny dokument, `period` — okres obowiązywania z nazwy pliku. Pliki z poprzednich
+  # semestrów są zdejmowane ze strony, ale zostają na serwerze; ich nazwy (`archived`) są z web.archive.org.
+  - url: https://prz.edu.pl/studenci_menu/swiadczenia-dla-studentow/stypendium-rektora
+    rules:
+      - match: ^porozumienie
+        work: swiadczenia-ustalenia
+    skip_unmatched: true
+    role: zalacznik
+    period: true
+    archived:
+      - studenci/swiadczenia/styp_rektora/2024/porozumienie_w_spr_styp_rektora_sem_zim_2024_25.pdf
+      - studenci/swiadczenia/styp_rektora/2025/porozumienie_w_spr_styp_rektora_sem__letni_2024_25.pdf
+      - studenci/swiadczenia/styp_rektora/2025/porozumienie_w_spr_styp_rektora_sem_zim_2025_26.pdf
+      - studenci/swiadczenia/styp_rektora/2026/porozumienie_styp_rektora_sem_letni_2025_26.pdf
+  - url: https://prz.edu.pl/studenci_menu/swiadczenia-dla-studentow/stypendium-socjalne--stypendium-dla-osob-niepelnosprawnych-i-zapomoga
+    # Pliki są na podstronie bieżącego roku akademickiego („…-rok-akad-2026-27”). Bez obwieszczeń ministra
+    # o dochodach z ryczałtu i gospodarstw rolnych (informacja ogólnopolska) i bez wykazu dochodów (formularz).
+    subpages: rok-akad-\d{4}-\d{2}
+    rules:
+      - match: ^(?!obwieszcz|wykaz_dochodow)
+        work: swiadczenia-ustalenia
+    skip_unmatched: true
+    role: zalacznik
+    period: true
+    archived:
+      - studenci/swiadczenia/styp_socjal/2024/dochod_uprawniajacy_do_ubiegania_sie_o_stypendium_socjalne_rok_akad_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2024/porozumienie_w_spr_dochodu_uprawn_do_ubiegania_sie_o_styp_socjalne_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2024/procedura_dotyczaca_ubiegania_sie_o_przyznanie_styp_socjalnego_rok_akad_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2024/procedura_skladania_wniosku_styp_dla_osob_niepelnosprawnych_rok_akad_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2024/samodzielnosc_finansowa_studenta_rok_akad_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2024/zapomoga_sem_zim_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2025/aneks_do_porozumienia_w_spr_dochodu_uprawn_do_ubiegania_sie_o_styp_socjalne_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2025/porozumienie_w_spr_styp_socjal_i_styp_niepeln_sem_letni_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2025/terminy_skladania_wnioskow_styp_socjalne_styp_os_niepeln_sem_letni_2024_25_kwiecien_maj.pdf
+      - studenci/swiadczenia/styp_socjal/2025/wykaz_dokumentow_do_stypendium_socjalnego_od_sem_letniego_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2025/zapomoga_sem_letni_2024_25.pdf
+      - studenci/swiadczenia/styp_socjal/2025/dochod_uprawniajacy_do_ubiegania_sie_o_stypendium_socjalne_rok_akad_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/porozumienie_w_spr_dochodu_uprawn_do_ubiegania_sie_o_styp_socjalne_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/porozumienie_w_spr_kryteriow_styp_socjalne_styp_os_niepeln_sem_zim_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/procedura_styp_dla_osob_niepelnosprawnych_rok_akad_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/procedura_styp_socjalne_rok_akad_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/samodzielnosc_finansowa_studenta_rok_akad_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/termin_skladania_wnioskow_styp_sem_zimowy_2025_26_wrzesien_pazdziernik.pdf
+      - studenci/swiadczenia/styp_socjal/2025/wykaz_dokumentow_do_stypendium_socjalnego_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2025/zapomoga_sem_zim_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2026/zapomoga_sem_letni_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2026/porozumienie_styp_socjalne_i_styp_niepeln_sem_letni_2025_26.pdf
+      - studenci/swiadczenia/styp_socjal/2026/termin_skladania_wnioskow_styp_socjalne_styp_os_niepeln_sem_letni_2025_26_kwiecien_maj.pdf
+  - url: https://prz.edu.pl/studenci_menu/swiadczenia-dla-studentow/stypendium-ministra
+    # Procedura uczelni (wniosek składa się przez PRz); samo stypendium przyznaje minister.
+    rules:
+      - match: ^procedura
+        work: swiadczenia-ustalenia
+    skip_unmatched: true
+    role: zalacznik
+    period: true
+  - url: https://prz.edu.pl/studenci_menu/swiadczenia-dla-studentow/stypendium-z-wlasnego-funduszu
+    work: stypendium-wlasny-fundusz
+
+  # Organizacja roku akademickiego: zarządzenia Rektora i harmonogramy semestrów (sesje, przerwy, dni wolne). Każdy
+  # dokument na cały rok akademicki, którego dotyczy (`period: rok`) — harmonogram semestru letniego jest potrzebny już
+  # jesienią. Bez wersji angielskich (order_…, schedule_…).
+  - url: https://prz.edu.pl/studenci_menu/kalendarz-rok-akademicki
+    rules:
+      - match: ^(?!order_|schedule_)
+        work: organizacja-roku
+    skip_unmatched: true
+    role: zalacznik
+    period: rok
+  # Domy studenckie (osiedle studenckie): regulamin (zarządzenie ze zmianami) i cenniki na rok akademicki i na wakacje.
+  - url: https://os.prz.edu.pl/domy-studenckie/dokumenty-i-akty-prawne
+    rules:
+      - match: ^cennik
+        work: domy-studenckie
+        role: zalacznik
+        period: rok
+      - match: ^zalacznik_nr_
+        work: domy-studenckie
+        role: zalacznik  # regulaminy pralni i siłowni: samodzielne pliki do regulaminu
+      - match: ^zarzadzenie
+        work: domy-studenckie
+    skip_unmatched: true
+    # Cenniki z poprzednich lat zdjęte ze strony, ale nadal na serwerze (adresy z web.archive.org); wakacyjny 2025 tylko
+    # w archiwum. Okres z nazwy pliku („2020-21”, „od_1102023_do_30062024”); cennik z 2019 r. bez końca — data
+    # w overrides.yaml. Pominięty skan bez tekstu i bez daty: cennik_oplat_za_zakwaterowanie_w_ds.pdf.
+    files:
+      - https://os.prz.edu.pl/fcp/6GBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVSG9PFRYqCl5tDXdAGHoV/60/code_cCUUAKgpAagNlQAYiRgZVFhoCHw/cennik_oplat_obowiazujacy_od_01022019.pdf
+      - https://os.prz.edu.pl/fcp/6GBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVSG9PFRYqCl5tDXdAGHoV/60/code_cCUUAKgpAagNlQAYiRgZVFhoCHw/cennik_2020-21.pdf
+      - https://os.prz.edu.pl/fcp/6GBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVSG9PFRYqCl5tDXdAGHoV/60/code_cCUUAKgpAagNlQAYiRgZVFhoCHw/cennik_oplat_w_okresie_01062021-30092021.pdf
+      - https://os.prz.edu.pl/fcp/6GBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVSG9PFRYqCl5tDXdAGHoV/60/code_cCUUAKgpAagNlQAYiRgZVFhoCHw/cennik_oplat_2021-22.pdf
+      - https://os.prz.edu.pl/fcp/6GBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVSG9PFRYqCl5tDXdAGHoV/60/code_cCUUAKgpAagNlQAYiRgZVFhoCHw/cennik_oplat_na_rok_ak_2021-22.pdf
+      - https://os.prz.edu.pl/fcp/VGBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVTnpBG1gnBVcoFW8SBDRKHg/60/cennik_oplat_obowiazujacy_w_domach_studenckich_od_1102023_do_30062024.pdf
+      - https://os.prz.edu.pl/fcp/VGBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVTnpBG1gnBVcoFW8SBDRKHg/60/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.pdf
+      - https://os.prz.edu.pl/fcp/VGBUKOQtTKlQhbx08SlkTVQRQX2o8DAoHNiwFE1xVTnpBG1gnBVcoFW8SBDRKHg/60/cennik_oplat_za_zakwaterowanie_nwroku_akad_2025-2026_zarzadzenie_nr_57.pdf
+      - https://web.archive.org/web/20260520041348id_/https://os.prz.edu.pl/download/ZNEVEBMQRybRMeVAwTTkN6FEUICTUzJhYGETABeggCMSMWSBk-BEgpTDZFDiUZKFIWSwcEJTIXHClPYUcQLRkPKw1CCiUVQzJGHkoSE0lBCwdEAA,OMB1wULBUUPUc4WBM5HhIcVwZfASZhCQYMDmhRB0tEV35O/cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56.pdf
+  # Rekrutacja: zasady na rok akademicki X/X+1 (uchwała Senatu z czerwca roku X-1; olimpiady i konkursy z kilkuletnim
+  # wyprzedzeniem) obowiązują od przyjęcia do końca naboru, 30 września roku X (`period: rekrutacja`).
+  - url: https://rekrutacja.prz.edu.pl/rekrutacja/2026
+    work: rekrutacja
+    role: zalacznik
+    period: rekrutacja
+  - url: https://rekrutacja.prz.edu.pl/rekrutacja/oplata
+    rules:
+      - match: ^zarz
+        work: rekrutacja
+    skip_unmatched: true
+    role: zalacznik
+    period: rekrutacja
+  - path: /akty-prawne/uchwaly-senatu/2026/30062026
+    # Zasady rekrutacji na rok 2027/2028.
+    rules:
+      - match: ^(uchwala_nr_51_2026|zalacznik_do_uchwaly_nr_51_2026)
+        work: rekrutacja
+    skip_unmatched: true
+    role: zalacznik
+    period: rekrutacja
+  - path: /akty-prawne/uchwaly-senatu/2023/29062023
+    # Olimpiady i konkursy w rekrutacji na rok 2027/2028.
+    rules:
+      - match: ^uchwala_nr_7[23]_2023
+        work: rekrutacja
+    skip_unmatched: true
+    role: zalacznik
+    period: rekrutacja
+  - path: /akty-prawne/uchwaly-senatu/2024/28062024
+    # Zasady rekrutacji na rok 2025/2026 (historia).
+    rules:
+      - match: zasady_rekrutacji_2025_2026
+        work: rekrutacja
+    skip_unmatched: true
+    role: zalacznik
+    period: rekrutacja
+  - path: /akty-prawne/uchwaly-senatu/2025/30062025-r
+    rules:
+      - match: ^uchwala_nr_62_2025
+        work: rekrutacja
+    skip_unmatched: true
+    role: zalacznik
+    period: rekrutacja
+  # Praktyki: zarządzenie ogólnouczelniane ze zmianą (pliki na stronie wydziału; ramowe programy praktyk kierunków
+  # i wersje angielskie pomijamy).
+  - url: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+    rules:
+      - match: ^zarzadzenie_nr_(39|2)_rektora
+        work: praktyki-studenckie
+    skip_unmatched: true
+  # Prace dyplomowe: zarządzenie ogólnouczelniane; strona wydziału nie ma do niego zwykłego odnośnika.
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa
+    work: prace-dyplomowe
+    role: akt_bazowy  # plik bez opisu na stronie: numer, datę i wejście w życie odczytujemy z treści
+    files:
+      - https://weii.prz.edu.pl/fcp/0GBUKOQtTKlQhbx08SlkTVRZeUTgtCgg9ACFDC0RFTnlBG1gnBVcoFW8SBDRKHg/6/code_eE1gULwFVagNlQAYiRgZVFhoCHw/dyplom/zarzadzenie_nr_4_rektora_prz_z_12_01_2021_w_spr_zasad_i_trybu_wykon_oraz_archiw_prac_dypl_na_prz.pdf
+
+  # Stopnie naukowe: uchwała 46/2023 przyjmuje dwa „Sposoby postępowania” (załączniki 1 i 2), uchwała 33/2026 je
+  # zmienia i ogłasza ich teksty jednolite (swoje załączniki 3 i 4). Bierzemy same teksty, każdy do swojego dzieła;
+  # załączniki 1 i 2 do 33/2026 to formularze, a uchwał nie potrzeba (daty tekstów w overrides.yaml).
+  - path: /postepowania-awansowe/sposob-postepowania-w-sprawie-nadania-stopnia-doktora-oraz-stopnia-doktora-habilitowanego
+    rules:
+      - match: ^zalacznik_1_uchwaly_senatu_46_2023
+        work: stopien-doktora
+        role: tekst
+      - match: ^zalacznik_nr_3_do_uchwaly_nr_33_2026
+        work: stopien-doktora
+        role: tekst_jednolity
+      - match: ^zalacznik_2_uchwaly_senatu_46_2023
+        work: stopien-habilitacja
+        role: tekst
+      - match: ^zalacznik_nr_4_do_uchwaly_nr_33_2026
+        work: stopien-habilitacja
+        role: tekst_jednolity
+    skip_unmatched: true
+  # Rekrutacja do Szkoły Doktorskiej: uchwała Senatu (ze stycznia albo lutego) na każdy rok akademicki, z zasadami
+  # w załączniku albo w samej uchwale; obowiązuje od przyjęcia do końca naboru (`period: rekrutacja`).
+  - path: /szkola-doktorska/rekrutacja
+    work: rekrutacja-szkola-doktorska
+    role: zalacznik
+    period: rekrutacja
+  - path: /studia-podyplomowe/regulamin-studiow-podyplomowych
+    # Bez regulaminu kursów dokształcających i szkoleń (inne formy kształcenia).
+    rules:
+      - match: ^(?!regulamin_kursow)
+        work: regulamin-studiow-podyplomowych
+    skip_unmatched: true
+  # Erasmus+: zasady i stawki są tylko w treści stron (uczelniane zasady w PDF to skany bez tekstu), więc bierzemy
+  # treść stron (`content`). Stan na rok akademicki 2026/2027; stawki praktyk strona opisuje jako 2025/2026.
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/dla-studentow/studia/zasady-dofinansowania
+    work: erasmus
+    content: true
+    title: Erasmus+ — zasady dofinansowania wyjazdów studentów na studia
+    valid_from: 2026-10-01
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/dla-studentow/praktyka/stawki
+    work: erasmus
+    content: true
+    title: Erasmus+ — stawki i zasady dofinansowania praktyk zagranicznych
+    valid_from: 2026-10-01
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/dla-studentow/studia/rekrutacja-kandydatow
+    work: erasmus
+    content: true
+    title: Erasmus+ — rekrutacja na wyjazdy na studia w roku akademickim 2026/2027
+    valid_from: 2026-10-01
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/dla-studentow/praktyka/rekrutacja
+    work: erasmus
+    content: true
+    title: Erasmus+ — rekrutacja na praktyki zagraniczne w roku akademickim 2026/2027
+    valid_from: 2026-10-01
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/dla-studentow/praktyka/informacje-ogolne
+    work: erasmus
+    content: true
+    title: Erasmus+ — praktyki zagraniczne, informacje ogólne
+    valid_from: 2026-10-01
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/o-programie
+    work: erasmus
+    content: true
+    title: Erasmus+ — o programie i wyjazdach studentów
+    valid_from: 2026-10-01
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/dla-studentow/studia/postepowanie-po-powrocie-z-uczelni-partnerskiej
+    work: erasmus
+    content: true
+    title: Erasmus+ — obowiązki studenta po powrocie z uczelni partnerskiej
+    valid_from: 2026-10-01
+  # Mobbing i dyskryminacja: kolejne pełne brzmienia regulaminu (załączniki do zarządzeń 14/2021, 74/2022, 75/2023
+  # i 28/2025; daty w overrides.yaml). Bez zarządzeń o składzie komisji, oświadczeń (docx) i kopii bieżącej wersji.
+  - url: https://w.prz.edu.pl/uczelnia/dobre-praktyki/przeciwdzialanie-mobbingowi
+    rules:
+      - match: ^(zal_regulamin_przeciwdz_mobbingowi_na_prz(-1)?|zal_2_regulamin_przeciwdz_mobbingowi_na_prz|regulamin_przeciwdzialania_mobbingowi_na_politechnice_rzeszowskiej_im_ignacego_lukasiewicza)\.pdf$
+        work: przeciwdzialanie-mobbingowi
+        role: tekst
+    skip_unmatched: true
+
+  # Etap B poprawek po audycie (8.11.2026).
+  # Erasmus+: procedura wyjazdów studentów na studia i praktyki (tylko .doc; tekst przez antiword).
+  - url: https://dwm.prz.edu.pl/erasmus/program-erasmus/procedura-realizacji-wyjazdow-studentow-na-studia-i-praktyki-erasmus
+    rules:
+      - match: ^procedura_wyjazdy
+        work: erasmus
+        role: zalacznik
+    skip_unmatched: true
+  # Samorząd Studencki: regulamin i ordynacja wyborcza (jej załącznik) na stronie Samorządu; regulamin wchodzi w życie
+  # po stwierdzeniu przez Rektora zgodności z ustawą i Statutem — data w overrides.yaml.
+  - url: https://ssprz.prz.edu.pl/dokumenty/
+    rules:
+      - match: ^Regulamin-Samorzadu|^Ordynacja-wyborcza
+        work: samorzad-studencki
+        role: zalacznik
+    skip_unmatched: true
+  # Kształcenie na odległość: zarządzenie 37/2014 z regulaminem (zastąpiło 6/2014) na stronie „Podstawy prawne”
+  # platformy e-learningowej; nadal wskazywane jako podstawa, więc obowiązuje mimo daty sprzed 2019 r. (`in_force`).
+  - url: https://e-learning.prz.edu.pl/mod/page/view.php?id=239
+    rules:
+      - match: ^zarzadzenie_nr_37_
+        work: ksztalcenie-na-odleglosc
+        role: akt_bazowy
+    skip_unmatched: true
+    in_force: true
+  # Centrum Języków Obcych: Księga Jakości (zasady lektoratów, zaliczeń i egzaminów) w .docx.
+  - url: https://cjo.prz.edu.pl/jakosc-ksztalcenia/ksiega-jakosci-sjo
+    rules:
+      - match: ^ksiega_jakosci_cjo
+        work: centrum-jezykow-obcych
+        role: zalacznik
+    skip_unmatched: true
+
+eli_acts:
+  - eli: DU/2018/1668
+    work: ustawa-pswin
+  - eli: DU/2018/1861
+    work: rozporzadzenie-studia
+  # Kwota, od której ustawa liczy wynagrodzenia (asystent co najmniej 50 %, adiunkt 73 %), stypendia doktoranckie
+  # i limit łącznego stypendium socjalnego i rektora (38 %).
+  - eli: DU/2018/1838
+    work: wynagrodzenie-profesora
+  # Kto może dostać stypendium ministra, za jakie osiągnięcia i w jakim trybie (procedura uczelni jest
+  # w swiadczenia-ustalenia).
+  - eli: DU/2019/658
+    work: stypendium-ministra

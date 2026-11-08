@@ -1,0 +1,317 @@
+# Plik generowany przez: python -m prz_asystent.corpus.llm_dates
+oplaty-powtarzanie/zarz_81_2021_z_13_09_2021_w_spr_zasad_ustal_oplat_za_powt_zajec:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-studiow/regulamin_studiow_wyzszych_od_01_10_2019:
+  data_wejscia: 1 października 2019 r.
+  klauzula: 2. Uchwała wchodzi w życie z dniem 1 października 2019 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+regulamin-studiow/regulamin_studiow_wyzszych_od_01_10_2021:
+  data_wejscia: 1 października 2021 r.
+  klauzula: 2. Uchwała wchodzi w życie z dniem 1 października 2021 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+regulamin-studiow/uch_23_2022_w_spr_zmiany_do_regulaminu_studiow_od_roku_akademickiego_2022_2023:
+  data_wejscia: null
+  klauzula: Uchwała wchodzi w życie z dniem podjęcia.
+  obowiazuje_do: null
+  termin: z dniem podjęcia
+  wyjatki: null
+regulamin-studiow/uch_28_2026:
+  data_wejscia: null
+  klauzula: Uchwała wchodzi w życie z dniem podjęcia.
+  obowiazuje_do: null
+  termin: z dniem podjęcia
+  wyjatki: null
+regulamin-studiow/uchwala_9_2022_zmieniajaca_uchwale_26_2021_regulamin_studiow_wyzszych_na_prz:
+  data_wejscia: null
+  klauzula: Uchwała wchodzi w życie z dniem podjęcia, z mocą obowiązującą do dnia
+    30 września 2022 r.
+  obowiazuje_do: 30 września 2022 r.
+  termin: z dniem podjęcia
+  wyjatki: null
+regulamin-studiow/uchwala_nr_10_2021:
+  data_wejscia: null
+  klauzula: Uchwała wchodzi w życie z dniem podjęcia, z mocą obowiązującą do dnia
+    30 września 2021 r.
+  obowiazuje_do: 30 września 2021 r.
+  termin: z dniem podjęcia
+  wyjatki: null
+regulamin-studiow/uchwala_nr_20_2023_2:
+  data_wejscia: null
+  klauzula: Uchwała wchodzi w życie z dniem podjęcia.
+  obowiazuje_do: null
+  termin: z dniem podjęcia
+  wyjatki: null
+regulamin-swiadczen/zarz_16_2026_z_27_03_2026_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_stud:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-swiadczen/zarz_18_2021_z_25_02_2021_zm_zarz_36_2019_z_dn_17_07_2019_regulamin_swiadczen_dla_studentow:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-swiadczen/zarz_18_2024_z_27_03_2024_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_regul_swiadcz_dla_student:
+  data_wejscia: 1 października 2024 r.
+  klauzula: Zarządzenie wchodzi w życie z dniem 1 października 2024 r., przy czym
+    wnioski o przyznanie świadczeń wskazanych w Regulaminie na semestr zimowy roku
+    akademickiego 2024/2025, przed 1 października 2024 r. składa się z uwzględnieniem
+    przepisów określonych niniejszym zarządzeniem.
+  obowiazuje_do: null
+  termin: z dniem podjęcia
+  wyjatki: wnioski o przyznanie świadczeń wskazanych w Regulaminie na semestr zimowy
+    roku akademickiego 2024/2025, przed 1 października 2024 r. składa się z uwzględnieniem
+    przepisów określonych niniejszym zarządzeniem.
+regulamin-swiadczen/zarz_31_2025_z_08_05_2025_zm_zarz_36_2019_z_dn_17_07_20219:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem ogłoszenia.
+  obowiazuje_do: null
+  termin: z dniem ogłoszenia
+  wyjatki: null
+regulamin-swiadczen/zarz_36_2019_z_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_studen:
+  data_wejscia: 1 października 2019 r.
+  klauzula: Zarządzenie wchodzi w życie z dniem 1 października 2019 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+? regulamin-swiadczen/zarz_39_2023_z_26_05_2023_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_studen_prz
+: data_wejscia: 1 października 2023 r.
+  klauzula: § 4 Zarządzenie wchodzi w życie z dniem 1 października 2023 r., przy czym
+    wnioski o przyznanie świadczeń wskazanych w Regulaminie na semestr zimowy roku
+    akademickiego 2023/2024, przed 1 października 2023 r. składa się na wzorach wniosków
+    w brzmieniu określonym niniejszym zarządzeniem.
+  obowiazuje_do: null
+  termin: z dniem podjęcia
+  wyjatki: wnioski o przyznanie świadczeń wskazanych w Regulaminie na semestr zimowy
+    roku akademickiego 2023/2024, przed 1 października 2023 r. składa się na wzorach
+    wniosków w brzmieniu określonym niniejszym zarządzeniem.
+? regulamin-swiadczen/zarz_39_2026_z_20_05_2026_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_studen_prz
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+? regulamin-swiadczen/zarz_53_2022_z_26_05_2022_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_regulaminu_swiadczen_dla_studentow
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-swiadczen/zarz_5_2022_z_27_01_2022_w_spr_zm_zarz_36_2019_z_17_07_2019_w_spr_wprow_regul_swiadczen_dla_studentow:
+  data_wejscia: 26 lutego 2022 r.
+  klauzula: Zarządzenie wchodzi w życie z dniem 26 lutego 2022 r.
+  obowiazuje_do: null
+  termin: z dniem ogłoszenia
+  wyjatki: null
+regulamin-swiadczen/zarz_5_2023_z_30_01_2023_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_regulaminu_swiadczen_dla_stud:
+  data_wejscia: z dniem podpisania
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania, za wyjątkiem §1 pkt 5,
+    który wchodzi w życie 25 lutego 2023 r.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: §1 pkt 5, który wchodzi w życie 25 lutego 2023 r.
+regulamin-swiadczen/zarz_5_2026_z_02_02_2026_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_stud:
+  data_wejscia: z dniem ogłoszenia
+  klauzula: § 5 Zarządzenie wchodzi w życie z dniem ogłoszenia z wyjątkiem § 1 pkt
+    2, który wchodzi w życie z dniem 1 października 2026 r.
+  obowiazuje_do: null
+  termin: z dniem ogłoszenia
+  wyjatki: § 1 pkt 2 z dniem 1 października 2026 r.
+? regulamin-swiadczen/zarz_70_2023_z_25_09_2023_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_studen_prz
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+? regulamin-swiadczen/zarz_85_2021_z_21_09_2021_w_spr_zm_zarz_nr_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_studentow
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-swiadczen/zarz_85_2025_z_20_10_2025_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_regul_swiadcz_dla_stud:
+  data_wejscia: z dniem podpisania
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania, z wyjątkiem § 1 pkt 1
+    i 5, które wchodzą w życie z dniem 1 października 2026 r.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: § 1 pkt 1 i 5, które wchodzą w życie z dniem 1 października 2026 r.
+regulamin-swiadczen/zarz_87_z_27_09_2022_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_regulaminu_swiadczen_dla_studentow:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-swiadczen/zarz_8_2025_z_28_01_2025_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_stud:
+  data_wejscia: null
+  klauzula: § 4 Zarządzenie wchodzi w życie z dniem ogłoszenia.
+  obowiazuje_do: null
+  termin: z dniem ogłoszenia
+  wyjatki: null
+regulamin-swiadczen/zarz_96_2024_z_27_09_2024_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_regul_swiadcz_dla_stud:
+  data_wejscia: 1 października 2024 r.
+  klauzula: Zarządzenie wchodzi w życie z dniem 1 października 2024 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+? regulamin-swiadczen/zarzadzenie_50_z_16_10_2019_w_spr_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiad_dla_stud
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem odpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+? regulamin-swiadczen/zarzadzenie_63_z_29_11_2019_w_spr_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiad_dla_stud_prz
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+regulamin-swiadczen/zarzadzenie_93_z_29_09_2020_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiad_dla_stud:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+statut/49_uchwala_w_sprawie_statutu_27062019_r:
+  data_wejscia: 1 października 2019 r.
+  klauzula: Statut wchodzi w życie z dniem 1 października 2019 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+statut/uchwala_nr_13_2021:
+  data_wejscia: 1 maja 2021 r.
+  klauzula: Uchwała wchodzi w życie z dniem 1 maja 2021 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+statut/uchwala_nr_16_2025:
+  data_wejscia: 1 kwietnia 2025 r.
+  klauzula: Uchwała wchodzi w życie z dniem 1 kwietnia 2025 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+statut/uchwala_nr_19_2023:
+  data_wejscia: 1 maja 2023 r.
+  klauzula: Uchwała wchodzi w życie z dniem 1 maja 2023 r.
+  obowiazuje_do: null
+  termin: data
+  wyjatki: null
+statut/uchwala_nr_81_2023:
+  data_wejscia: null
+  klauzula: Uchwała wchodzi w życie z dniem podjęcia
+  obowiazuje_do: null
+  termin: z dniem podjęcia
+  wyjatki: null
+statut/uchwala_zmieniajaca_statut_z_102021_:
+  data_wejscia: null
+  klauzula: § 3 Uchwała wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_101_2022_z_28_11_2022_zmieniajace_zarz_55_2022_dn_27_05_2022_w_spr_wys_oplat_za_uslugi_eduk_2022_23:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_35_2025_z_16_05_2025_w_spr_wysok_oplat_za_uslugi_eduk_2025_2026:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_43_2026_z_29_05_2026_w_spr_wysok_oplat_za_uslugi_eduk_2026_2027:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_44_2024_z_dnia_23_05_2024_w_spr_wysok_oplat_za_uslugi_edu_2024_25:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_45_2023_z_31_05_2023_w_spr_wysok_oplat_za_uslugi_eduk_2023_2024:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_55_2022_z_27_05_2022_w_spr_wysok_oplat_za_uslugi_edukacyjne_2022_23:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarz_62_2021_z_28_05_2021_w_spr_wysokosci_oplat_za_uslugi_edukacyjne_2021_22:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarzadzenie_25_2019_z_31052019_w_sprawie_wysokosci_oplat_za_uslugi_edukacyjne_2019_20:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+wysokosc-oplat/zarzadzenie_65_2020_z_24062020_w_sprawie_wysokosci_oplat_za_uslugi_edukacyjne_2020_21:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+zasady-oplat/zarz_36_2024_z_13_05_2024_zm_zarz_51_2021_z_dn_13_05_2021_w_spr_zasad_pob_oplat_za_uslugi_eduk:
+  data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+? zasady-oplat/zarz_3_2026_z_22_01_2026_zm_zarz_51_2021_z_dn_13_05_2021_w_spr_zas_pob_opl_za_usl_eduk_oraz_trybu_i_warun_zwaln_z_oplat
+: data_wejscia: null
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: W przypadku wniosku o wznowienie studiów złożonego przed wejściem w życie
+    niniejszego zarządzenia i dotyczących wznowienia studiów począwszy od semestru
+    letniego roku akademickiego 2025/2026, stosuje się przepisy zmienianego zarządzenia
+    w brzmieniu obowiązującym przed zmianą.
+zasady-oplat/zarz_47_2019_z_16_10_2019_w_spr_zasad_pobier_oraz_zwaln_z_oplat_na_stud_wyzszych:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania i dotyczy studentów
+    wpisanych na listę studentów począwszy od roku akademickiego 2019/2020.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+zasady-oplat/zarz_51_2021_z_13_05_2021_w_spr_zasad_pob_oplat_za_uslugi_eduk_oraz_trybu_i_warun_zwaln_z_oplat:
+  data_wejscia: null
+  klauzula: 3. Zarządzenie wchodzi w życie z dniem podpisania i dotyczy studentów
+    wpisanych na listę studentów począwszy od roku akademickiego 2019/2020.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: null
+zasady-oplat/zarz_65_2023_z_08_09_2023_zm_zarz_51_2021_z_dn_13_05_2023_w_spr_zasad_pob_oplat_za_uslugi_eduk:
+  data_wejscia: z dniem podpisania
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania z wyjątkiem § 1 pkt 1),
+    który wchodzi w życie od 1 października 2023 r.
+  obowiazuje_do: null
+  termin: z dniem podpisania
+  wyjatki: § 1 pkt 1) od 1 października 2023 r.
+? zasady-oplat/zarz_80_2025_z_29_09_2025_zm_zarz_nr_51_2021_z_dn_13_05_2021_w_spr_oplat_uslugi_edukacyjne_oraz_warunk_zwalniania
+: data_wejscia: z dniem podpisania
+  klauzula: Zarządzenie wchodzi w życie z dniem podpisania z mocą obowiązującą od
+    dnia 1 października 2025 r.
+  obowiazuje_do: 1 października 2025 r.
+  termin: z dniem podpisania
+  wyjatki: null

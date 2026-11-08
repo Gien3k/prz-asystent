@@ -1,0 +1,124 @@
+# Docelowe uruchomienie na serwerze (Linux + karta NVIDIA), Etap 10 planu.
+# W trakcie budowy model działa przez API, a ten plik rośnie razem z projektem.
+#
+# Uruchomienie (z katalogu deploy/):  docker compose up -d
+# Zatrzymanie (zwalnia pamięć karty): docker compose down
+#
+# Usługi: llm (Bielik w llama.cpp) i app (API, strona, wyszukiwanie). Wyszukiwanie nie ma osobnej usługi: indeks
+# (ok. 20 tys. przepisów) mieści się w pamięci procesu app, embeddingi i reranker działają na karcie (ok. 2 GB VRAM),
+# a weryfikator odmów na procesorze. Modele wyszukiwania leżą w ../models/hf (pobiera je scripts/pobierz_modele.sh
+# albo kopiuje się je z komputera deweloperskiego), obok pliku GGUF Bielika. Strona: http://127.0.0.1:8000
+#
+# Przełączniki wdrożenia w deploy/.env (plik tylko na serwerze, poza repozytorium; klucze i ustawienia aplikacji są
+# w ../.env): HF_HUB_OFFLINE=1 po pobraniu modeli (wpisuje go scripts/pobierz_modele.sh), HISTORY_WAL=0 wyłącza tryb
+# WAL historii rozmów, LLM_GGUF i LLM_CTX_SIZE wybierają plik modelu i długość kontekstu.
+name: prz-asystent
+
+services:
+  llm:
+    # llama.cpp przypięty do kompilacji b11804 (22.10.2026; tag i skrót obrazu): CUDA 12.8.1, Ubuntu 24.04, architektury
+    # domyślne ggml — m.in. 75-virtual, czyli kod PTX dla Turinga (Quadro RTX 8000, compute capability 7.5),
+    # kompilowany przez sterownik przy pierwszym uruchomieniu. Wymaga sterownika NVIDIA ≥ 570 (PTX z CUDA 12.8;
+    # sprawdza to scripts/server_check.sh). Skompilowany kod trafia do wolumenu llm-cuda-cache, więc kompilacja nie
+    # powtarza się przy każdym starcie. Nowsza wersja: inny tag server-cuda12-bNNNN i jego skrót z ghcr.io.
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda12-b11804@sha256:490d8cd8000203a3ab8fdfce14ef931e2aa85affd4dd4447bcc75f299f00fd9a
+    command:
+      - --model
+      - /models/${LLM_GGUF:-Bielik-11B-v3.0-Instruct.Q8_0.gguf}
+      - --alias
+      - bielik
+      - --jinja
+      # Jedna odpowiedź naraz; kolejne zapytania czekają w kolejce.
+      - --parallel
+      - "1"
+      - --ctx-size
+      - "${LLM_CTX_SIZE:-16384}"
+      - --n-gpu-layers
+      - "999"
+      # Kompresja pamięci kontekstu do q8_0 wymaga flash attention (wersja llama.cpp, działa na Turingu).
+      - --flash-attn
+      - "on"
+      - --cache-type-k
+      - q8_0
+      - --cache-type-v
+      - q8_0
+      # Model w całości na GPU, więc nie trzymamy jego kopii w RAM serwera.
+      - --no-mmap
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+    environment:
+      CUDA_CACHE_PATH: /cache/cuda
+      CUDA_CACHE_MAXSIZE: "4294967296"
+    volumes:
+      - ../models:/models:ro
+      - llm-cuda-cache:/cache/cuda
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+    # Gotowy, gdy model jest wczytany do karty (wczytanie Q8_0 trwa 1–2 min); do tego czasu app nie startuje.
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 300s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: prz-asystent-app
+    depends_on:
+      llm:
+        condition: service_healthy
+    restart: unless-stopped
+    # Klucze i ustawienia z ../.env; adres modelu nadpisany na lokalny llama.cpp. Żeby na serwerze korzystać
+    # z Bielika przez API (np. przed pobraniem modelu), usuń trzy zmienne LLM_* poniżej.
+    env_file: ../.env
+    environment:
+      LLM_BASE_URL: http://llm:8080/v1
+      LLM_API_KEY: brak
+      LLM_MODEL: bielik
+      SEARCH_VERIFIER_DEVICE: cpu
+      # Pamięć podręczna Hugging Face (m.in. kod rerankera polish-v3) w wolumenie z modelami, a nie w kontenerze:
+      # po odtworzeniu kontenera nic nie trzeba pobierać. scripts/pobierz_modele.sh pobiera modele wyszukiwania,
+      # sprawdza, że wczytują się bez sieci, i wpisuje HF_HUB_OFFLINE=1 do deploy/.env (aplikacja nie łączy się
+      # wtedy z Hugging Face przy starcie).
+      HF_HOME: /app/models/hf-home
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+      # Historia rozmów w trybie WAL (zapis nie blokuje odczytów): na serwerze data/ leży na dysku Linuxa. Na katalogu
+      # montowanym z Windows (komputer deweloperski) WAL bywa zawodny — tam zostaje wyłączony (HISTORY_WAL=0).
+      HISTORY_WAL: ${HISTORY_WAL:-1}
+    volumes:
+      # Baza wersji, indeks wyszukiwania, kopie PDF i dziennik zapytań; modele wyszukiwania.
+      - ../data:/app/data
+      - ../models:/app/models
+    # Tylko z serwera; dostęp z sieci uczelni przez serwer pośredniczący (Etap 9).
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/stan', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  # Kod CUDA skompilowany z PTX przez sterownik (Turing): przetrwa odtworzenie kontenera llm.
+  llm-cuda-cache:

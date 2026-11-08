@@ -1,0 +1,375 @@
+# Ręczne poprawki metadanych dokumentów (klucz: id z corpus/inventory.yaml).
+# Wpis nadpisuje pola wyliczone automatycznie; verified: true oznacza sprawdzenie przez człowieka.
+
+regulamin-swiadczen/zarzadzenie_50_z_16_10_2019_w_spr_zm_zarz_36_2019_z_dn_17_07_2019_w_spr_wprow_na_prz_regul_swiad_dla_stud:
+  effective_from: 2019-10-16
+  note: w źródle literówka „wchodzi w życie z dniem odpisania”; chodzi o dzień podpisania (data zarządzenia)
+  verified: true
+
+regulamin-swiadczen/zal_3_sposob_dokum_i_zasady_ustalania_doch_rodz_stud_tj_28012025:
+  role: inny
+  note: >-
+    Tekst jednolity załącznika nr 3 na dzień 28.01.2025 — ta sama treść jest w tekście jednolitym całego Regulaminu
+    z tego dnia (załącznik nr 13 do zarządzenia 8/2025, dodany w Etapie B), więc plik nie wchodzi do bazy osobno.
+  verified: true
+
+# Etap B (8.11.2026): teksty jednolite i załączniki Regulaminu świadczeń z lat 2019–2025 (pliki z serwera BIP, adresy
+# z web.archive.org). Teksty jednolite z 2022, 2023 i 2025 r. zawierają wszystkie załączniki; z 2020 i 2021 r. — sam
+# regulamin, więc załączniki nr 3, 13 i 21 z tych lat wchodzą jako osobne pliki z okresem.
+regulamin-swiadczen/regulamin_swiadczen_dla_studentow_tekst_jednolity_z_29_wrzesnia_2020:
+  role: tekst_jednolity
+  act_kind: zarządzenie
+  act_number: 93/2020
+  act_date: 2020-09-29
+  note: tekst jednolity Regulaminu (bez załączników) — załącznik nr 2 do zarządzenia nr 93/2020 z 29 września 2020 r.
+  verified: true
+
+regulamin-swiadczen/zal_15_regulamin_swiadczen_dla_studentow_tj_2022:
+  role: tekst_jednolity
+  note: tekst jednolity Regulaminu z załącznikami — załącznik nr 15 do zarządzenia nr 53/2022 z 26 maja 2022 r.
+  verified: true
+
+regulamin-swiadczen/zal_11_regulamin_swiadczen_dla_studentow:
+  role: tekst_jednolity
+  note: tekst jednolity Regulaminu z załącznikami — załącznik nr 11 do zarządzenia nr 39/2023 z 26 maja 2023 r.
+  verified: true
+
+regulamin-swiadczen/zal_13_do_zarz_8_2025_regulamin_swiadczen_dla_studentow:
+  role: tekst_jednolity
+  act_kind: zarządzenie
+  act_date: 2025-01-28
+  note: tekst jednolity Regulaminu z załącznikami — załącznik nr 13 do zarządzenia nr 8/2025 z 28 stycznia 2025 r.
+  verified: true
+
+regulamin-swiadczen/zal_3_do_regulaminu_swiadczen_dla_studentow:
+  labels:
+  - Załącznik nr 3
+  - Sposób dokumentowania i zasady ustalania dochodu rodziny studenta (wersja z 2019 r.)
+  label_valid_from: 2019-10-01
+  label_valid_to: 2021-09-20
+  note: >-
+    Pierwotny załącznik nr 3 (2019); zmiany zarządzeń 93/2020 i 18/2021 nie są naniesione (okres przybliżony z
+    ostrzeżeniem), kolejna wersja w pliku z 2021 r. po zarządzeniu 85/2021.
+  verified: true
+
+regulamin-swiadczen/zal_3_do_regul_swiad_dla_stud_spos_dokument_i_zasady_ustal_dochodu_rodziny_studenta:
+  labels:
+  - Załącznik nr 3
+  - Sposób dokumentowania i zasady ustalania dochodu rodziny studenta (wersja z 2021 r.)
+  label_valid_from: 2021-09-21
+  label_valid_to: 2022-05-25
+  note: załącznik nr 3 z katalogu 2021 na BIP (po zarządzeniu 85/2021); do tekstu jednolitego z 26 maja 2022 r.
+  verified: true
+
+regulamin-swiadczen/zal_3_sposob_dokumentowania_i_zasady_ustalania_dochodu_rodziny_studenta:
+  role: inny
+  note: załącznik nr 3 z katalogu 2022 na BIP — ta sama treść jest w tekście jednolitym z 26 maja 2022 r.
+  verified: true
+
+regulamin-swiadczen/zal_13_kryt_oceny_meryt_wnios_o_przyzn_styp_rektora:
+  labels:
+  - Załącznik nr 13
+  - Kryteria oceny merytorycznej wniosków o przyznanie stypendium rektora (wersja z 2019 r.)
+  label_valid_from: 2019-10-01
+  label_valid_to: 2021-09-20
+  note: pierwotny załącznik nr 13 (zarządzenie 36/2019); od 21.09.2021 kryteria z załącznika do zarządzenia 85/2021
+  verified: true
+
+regulamin-swiadczen/zal_1_do_zarz_85_2021_kryteria_oceny_merytor_wnios_o_przyzn_styp_rektora:
+  role: inny
+  note: ta sama treść jest w pliku zarządzenia 85/2021 (jego załącznik nr 1 staje się załącznikiem nr 13 Regulaminu)
+  verified: true
+
+regulamin-swiadczen/zal_21_wzor_osw_stud_o_doch_niepodl_opodat:
+  labels:
+  - Załącznik nr 21
+  - Oświadczenie studenta o dochodach niepodlegających opodatkowaniu (wersja z 2019 r.)
+  label_valid_from: 2019-10-01
+  label_valid_to: 2021-09-20
+  verified: true
+
+regulamin-swiadczen/zal_21_do_regul_swiad_dla_stud_oswiad_stud_o_dochodach_studenta:
+  labels:
+  - Załącznik nr 21
+  - Oświadczenie studenta o dochodach niepodlegających opodatkowaniu (wersja z 2021 r.)
+  label_valid_from: 2021-09-21
+  label_valid_to: 2022-05-25
+  verified: true
+
+regulamin-swiadczen/zal_24_zasady_przyznawania_miejsc_i_zakwaterowania_w_ds_2025_2026:
+  labels:
+  - Załącznik nr 24
+  - Szczegółowe zasady przyznawania miejsc i zakwaterowania w domach studenckich (rok akademicki 2025/2026)
+  label_valid_from: 2025-05-08
+  label_valid_to: 2026-02-01
+  note: >-
+    załącznik nr 2 do zarządzenia nr 31/2025 (dodaje załącznik nr 24); do tekstu jednolitego z 2 lutego 2026 r., który
+    zawiera załącznik nr 24
+  verified: true
+
+domy-studenckie/cennik_oplat_obowiazujacy_od_01022019:
+  labels:
+  - Cennik opłat za zamieszkanie w domach studenckich obowiązujący od 01.02.2019 r. (DS-434-1-2019)
+  label_valid_to: 2020-09-30
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/cennik_oplat_obowiazujacy_od_01022019.txt. W treści „od 01.02.2019 r. – do odwołania”; obowiązywał
+    do cennika od 01.10.2020.
+  verified: true
+
+domy-studenckie/cennik_2020-21:
+  labels:
+  - Cennik opłat za zamieszkanie w domach studenckich obowiązujący od 01.10.2020 r. (DS/434/13/2020)
+  label_valid_from: 2020-10-01
+  label_valid_to: 2021-06-30
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/cennik_2020-21.txt. W treści „od 01.10.2020 r. – do odwołania”; od 01.07.2021 cennik wakacyjny.
+  verified: true
+
+domy-studenckie/cennik_oplat_w_okresie_01062021-30092021:
+  labels:
+  - Odpłatność za zakwaterowanie w domach studenckich w okresie wakacyjnym od 1 lipca do 30 września 2021 r. (DS-434/7/2021)
+  label_valid_from: 2021-07-01
+  label_valid_to: 2021-09-30
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/cennik_oplat_w_okresie_01062021-30092021.txt. Okres z treści (od 1 lipca), nazwa pliku podaje
+    01.06.2021.
+  verified: true
+
+domy-studenckie/cennik_oplat_na_rok_ak_2021-22:
+  labels:
+  - Cennik opłat za zamieszkanie w domach studenckich w roku akademickim 2021/2022 (DS/434/8/2021)
+  label_valid_from: 2021-10-01
+  label_valid_to: 2022-02-28
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/cennik_oplat_na_rok_ak_2021-22.txt. W treści „od 01.10.2021 r. do 30.06.2022 r.”, ale od
+    01.03.2022 zastąpiony cennikiem z 27.01.2022 (cennik_oplat_2021-22).
+  verified: true
+
+domy-studenckie/cennik_oplat_2021-22:
+  labels:
+  - Cennik opłat za zamieszkanie w domach studenckich od 01.03.2022 r. do 30.06.2022 r. (DS/434/1/2022)
+  label_valid_from: 2022-03-01
+  label_valid_to: 2022-06-30
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/cennik_oplat_2021-22.txt. Okres z treści.
+  verified: true
+
+domy-studenckie/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025:
+  labels:
+  - Cennik opłat w domach studenckich w roku akademickim 2024/2025 (zarządzenie nr 56/2024)
+  label_valid_from: 2024-10-01
+  label_valid_to: 2025-06-30
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/cennik_oplat_w_domach_studenckich_w_roku_akademickiem_2024_2025.txt. W treści „od 01.10.2024 r.
+    do 30.06.2025 r.”.
+  verified: true
+
+domy-studenckie/cennik_oplat_za_zakwaterowanie_nwroku_akad_2025-2026_zarzadzenie_nr_57:
+  labels:
+  - Cennik opłat za zakwaterowanie w domach studenckich w roku akademickim 2025/2026 (zarządzenie nr 57/2025)
+  label_valid_to: 2026-06-30
+  note: rok akademicki do 30.06.2026 (okres w treści cennika); od 01.07.2026 cennik wakacyjny 2026
+  verified: true
+
+domy-studenckie/cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56:
+  labels:
+  - Cennik opłat za zakwaterowanie w domach studenckich w okresie wakacyjnym 2025 (zarządzenie nr 56/2025)
+  note: plik zdjęty ze strony, kopia z web.archive.org
+  verified: true
+
+erasmus/procedura_wyjazdy_na_studia-1-doc:
+  labels:
+  - Procedura realizacji studiów i praktyk za granicą przez studentów Politechniki Rzeszowskiej w ramach programu Erasmus+
+  label_valid_from: 2026-01-10
+  note: >-
+    tylko w .doc (tekst przez antiword); data przybliżona: pierwszy zapis tej wersji pliku w web.archive.org
+    (10.01.2026), w treści nie ma daty
+  verified: true
+
+samorzad-studencki/Regulamin-Samorzadu-Studenckiego-Politechniki-Rzeszowskiej-im.-Ignacego-Lukasiewicza:
+  label_valid_from: 2026-01-01
+  note: >-
+    data przybliżona: miesiąc publikacji na stronie Samorządu (01.2026); regulamin wchodzi w życie po stwierdzeniu
+    przez Rektora zgodności z ustawą i Statutem, data tego stwierdzenia nie jest podana
+  verified: true
+
+samorzad-studencki/Ordynacja-wyborcza-Samorzadu-Studenckiego-Politechniki-Rzeszowskiej-im.-Ignacego-LukasiewiczaL:
+  label_valid_from: 2026-01-01
+  note: załącznik do Regulaminu Samorządu Studenckiego; data przybliżona jak regulaminu (publikacja 01.2026)
+  verified: true
+
+ksztalcenie-na-odleglosc/zarzadzenie_nr_37_rektora_prz_z_02_12_14_w_spr_wprow_regul_tworz_i_prow_zajec_dyd_w_formie_elektr_...._pdf.docx:
+  act_kind: zarządzenie
+  act_number: 37/2014
+  organ: Rektor
+  act_date: 2014-12-02
+  effective_from: 2014-12-02
+  labels:
+  - Zarządzenie nr 37/2014 Rektora PRz z dnia 2 grudnia 2014 r.
+  - w sprawie wprowadzenia Regulaminu tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość
+  note: >-
+    wchodzi w życie z dniem podpisania; zastąpiło regulamin z zarządzenia 6/2014; wskazywane jako podstawa prawna na
+    platformie e-learningowej (stan na 8.11.2026)
+  verified: true
+
+centrum-jezykow-obcych/ksiega_jakosci_cjo_prz_kwiecien_2026-doc:
+  role: inny
+  note: >-
+    poza korpusem do decyzji: dokument zastrzega „Kopiowanie i rozpowszechnianie bez pisemnej zgody właściciela jest
+    zabronione” (Centrum Języków Obcych), a asystent cytuje treść dokumentów
+  verified: true
+
+regulamin-studiow/zalacznik_do_uchwaly__nr_20_2023_senatu_politechniki_rzeszowskiej_z_dnia_27042023_r_2:
+  note: >-
+    BIP opisuje ten plik raz jako obowiązujący od 1.10.2023, a raz od 1.10.2021. Poprawna data brzmienia to
+    1.10.2023 (uchwała 20/2023, art. 75 ust. 4 i 5 ustawy); 1.10.2021 to początek obowiązywania uchwały 26/2021.
+  verified: true
+
+regulamin-organizacyjny/zarzadzenie_nr_81_rektora_prz_z_01_10_2025_w_spr_zm_regul_organ_zm_strukt_organ_rv:
+  text_layer: true
+  note: >-
+    Skan bez warstwy tekstowej: tekst z OCR (wbudowany OCR Windows, język polski) poprawiony według obrazu stron,
+    w corpus/ocr/zarzadzenie_nr_81_rektora_prz_z_01_10_2025_w_spr_zm_regul_organ_zm_strukt_organ_rv.txt.
+  verified: true
+
+regulamin-wynagradzania/regulamin_nagrod_rektora_dla_nauczycieli_akademickich_2021:
+  role: zalacznik
+  note: >-
+    Załącznik do zarządzenia 117/2021 (osobny plik na BIP): nowe brzmienie załącznika nr 14 Regulaminu wynagradzania
+    („otrzymuje brzmienie określone w załączniku do niniejszego zarządzenia”). Jako „zmiana” jego przepisy dublowały
+    się z treścią samego zarządzenia (ten sam klucz akt:117-2021).
+  verified: true
+
+regulamin-wynagradzania/regulamin_wynagradzania_pracownikow_politechniki_rzeszowskiej_im_ignacego_lukasiewicza:
+  role: tekst
+  note: >-
+    Osobny plik z samym regulaminem (załącznik do zarządzenia 28/2020). Plik zarządzenia zawiera regulamin jako
+    załącznik, więc jego przepisy miałyby inne oznaczenia niż w kolejnych tekstach (zal_regulamin_wynagradzania_2022).
+  verified: true
+
+wynagrodzenie-profesora/DU-2026-525:
+  applies_from: 2026-01-01
+  applies_basis: § 2 rozporządzenia — nowa kwota ma zastosowanie do wynagrodzenia należnego od 1 stycznia 2026 r.
+  note: rozporządzenie weszło w życie 17.04.2026, ale kwotę stosuje się do wynagrodzeń od 1.01.2026
+  verified: true
+
+domy-studenckie/zarzadzenie_73_2026_zmieniajace_zarzadzenie_70_2025:
+  act_kind: zarządzenie
+  act_number: 73/2026
+  act_date: 2026-10-05
+  effective_from: 2026-10-05
+  note: data z nagłówka zarządzenia (strona i nazwa pliku jej nie podają); wchodzi w życie z dniem podpisania
+  verified: true
+
+domy-studenckie/cennik_zakwaterowania_w_domach_studenckich_w_roku_akademickim_2026_2027:
+  labels:
+  - Cennik opłat za zakwaterowanie w domach studenckich Politechniki Rzeszowskiej w roku akademickim 2026/2027
+  verified: true
+
+domy-studenckie/cennik_zakwaterowania_w_domach_studenckich_w_okresie_wakacyjnym_2026:
+  labels:
+  - Cennik opłat za zakwaterowanie w domach studenckich Politechniki Rzeszowskiej w okresie wakacyjnym 2026
+  verified: true
+
+# Zarządzenia o organizacji roku tylko dla części studentów: zakres na początku tytułu, żeby odpowiedź go podała
+# (inaczej terminy VII semestru wyglądają jak terminy całej uczelni).
+organizacja-roku/zarz_68_2026_z_17_09_2026_w_spr_organ_roku_akad_2026_2027_vii_semestr:
+  labels:
+  - TYLKO DLA STUDENTÓW SIÓDMEGO SEMESTRU STUDIÓW PIERWSZEGO STOPNIA — organizacja roku akademickiego 2026/2027 (zarządzenie nr 68/2026 Rektora z dnia 17 września 2026 r.)
+  verified: true
+
+organizacja-roku/zarz_68_2023_z_15_09_2023_w_spr_organ_roku_akad_2023_2024_dla_stud_weii:
+  labels:
+  - TYLKO DLA STUDENTÓW SIÓDMEGO SEMESTRU STUDIÓW STACJONARNYCH PIERWSZEGO STOPNIA NA WYDZIALE ELEKTROTECHNIKI I INFORMATYKI — organizacja roku akademickiego 2023/2024 (zarządzenie nr 68/2023 Rektora z dnia 15 września 2023 r.)
+  verified: true
+
+# Stopnie naukowe: teksty „Sposobów postępowania” (strona BIP opisuje pliki bez dat). Uchwała 46/2023 i uchwała
+# 33/2026 (zmiany i teksty jednolite) wchodzą w życie z dniem podjęcia.
+stopien-doktora/zalacznik_1_uchwaly_senatu_46_2023:
+  act_kind: uchwała
+  act_date: 2023-05-25
+  effective_from: 2023-05-25
+  note: załącznik nr 1 do uchwały Senatu nr 46/2023 z dnia 25 maja 2023 r. (wchodzi w życie z dniem podjęcia)
+  verified: true
+
+stopien-doktora/zalacznik_nr_3_do_uchwaly_nr_33_2026:
+  act_kind: uchwała
+  act_date: 2026-05-28
+  effective_from: 2026-05-28
+  note: tekst jednolity załącznika nr 1 do uchwały 46/2023 (§ 3 uchwały 33/2026, wchodzi w życie z dniem podjęcia)
+  verified: true
+
+stopien-habilitacja/zalacznik_2_uchwaly_senatu_46_2023:
+  act_kind: uchwała
+  act_date: 2023-05-25
+  effective_from: 2023-05-25
+  note: >-
+    załącznik nr 2 do uchwały Senatu nr 46/2023 z dnia 25 maja 2023 r. (wchodzi w życie z dniem podjęcia; § 7 ust. 1
+    i 3 załącznika — od 1 października 2023 r.)
+  verified: true
+
+stopien-habilitacja/zalacznik_nr_4_do_uchwaly_nr_33_2026:
+  act_kind: uchwała
+  act_date: 2026-05-28
+  effective_from: 2026-05-28
+  note: tekst jednolity załącznika nr 2 do uchwały 46/2023 (§ 3 uchwały 33/2026, wchodzi w życie z dniem podjęcia)
+  verified: true
+
+# Rekrutacja do Szkoły Doktorskiej: zasady w załączniku obowiązują od dnia uchwały (z opisu pliku nie wynika data,
+# więc okres naboru liczyłby się od czerwca poprzedniego roku).
+rekrutacja-szkola-doktorska/zal_do_uch_3_2026_zasady_rekrutacji_do_szkoly_doktorskiej_rok_akad_2026_27:
+  act_date: 2026-01-29
+  label_valid_from: 2026-01-29
+  note: załącznik do uchwały Senatu nr 3/2026 z dnia 29 stycznia 2026 r.
+  verified: true
+
+rekrutacja-szkola-doktorska/zal_do_uch_97_2025_zasady_rekrutacji_do_szkoly_doktorskiej_rok_akad_2025_26:
+  act_date: 2025-01-30
+  label_valid_from: 2025-01-30
+  note: załącznik do uchwały Senatu nr 97/2025 z dnia 30 stycznia 2025 r.
+  verified: true
+
+regulamin-studiow-podyplomowych/regulamin_studiow_podyplomowych_od_20112019:
+  label_valid_from: 2019-11-20
+  note: obowiązuje od 20 listopada 2019 r. (nazwa pliku) do 7 listopada 2021 r. (opis na stronie BIP)
+  verified: true
+
+# Regulamin przeciwdziałania mobbingowi: kolejne pełne brzmienia (załączniki do zarządzeń zmieniających zarządzenie
+# 14/2021); każde zarządzenie wchodzi w życie z dniem podpisania.
+przeciwdzialanie-mobbingowi/zal_regulamin_przeciwdz_mobbingowi_na_prz:
+  act_kind: zarządzenie
+  effective_from: 2021-02-11
+  note: załącznik do zarządzenia nr 14/2021 Rektora z dnia 11 lutego 2021 r. (wchodzi w życie z dniem podpisania)
+  verified: true
+
+przeciwdzialanie-mobbingowi/zal_regulamin_przeciwdz_mobbingowi_na_prz-1:
+  act_kind: zarządzenie
+  effective_from: 2022-07-06
+  note: załącznik do zarządzenia nr 74/2022 Rektora z dnia 6 lipca 2022 r. (wchodzi w życie z dniem podpisania)
+  verified: true
+
+przeciwdzialanie-mobbingowi/zal_2_regulamin_przeciwdz_mobbingowi_na_prz:
+  act_kind: zarządzenie
+  effective_from: 2023-10-27
+  note: załącznik nr 2 do zarządzenia nr 75/2023 Rektora z dnia 27 października 2023 r. (wchodzi w życie z dniem podpisania)
+  verified: true
+
+przeciwdzialanie-mobbingowi/regulamin_przeciwdzialania_mobbingowi_na_politechnice_rzeszowskiej_im_ignacego_lukasiewicza:
+  act_kind: zarządzenie
+  effective_from: 2025-04-29
+  note: >-
+    załącznik do zarządzenia nr 28/2025 Rektora z dnia 29 kwietnia 2025 r. (wchodzi w życie z dniem podpisania); od
+    tej wersji regulamin obejmuje też dyskryminację
+  verified: true

@@ -1,0 +1,30 @@
+# Uruchomienie na komputerze deweloperskim: sama aplikacja w kontenerze, Bielik przez API z ../.env (PublicAI).
+# Docelowy układ z lokalnym llama.cpp jest w docker-compose.yml (serwer, Etap 10).
+#
+# Uruchomienie (z katalogu deploy/):  docker compose -f docker-compose.dev.yml up -d --build
+# Zatrzymanie:                         docker compose -f docker-compose.dev.yml down
+# Strona: http://127.0.0.1:8001
+name: prz-asystent-dev
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: prz-asystent-app
+    env_file: ../.env
+    environment:
+      SEARCH_VERIFIER_DEVICE: cpu
+    volumes:
+      - ../data:/app/data
+      - ../models:/app/models
+    ports:
+      # Port na komputerze można zmienić zmienną APP_PORT (8000 bywa zajęty przez inne projekty).
+      - "127.0.0.1:${APP_PORT:-8001}:8000"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

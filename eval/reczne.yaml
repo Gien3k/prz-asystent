@@ -1,0 +1,675 @@
+# Pytania testowe napisane ręcznie (na podstawie brzmień przepisów z data/korpus.sqlite, stan na 27.10.2026).
+# Uzupełniają kandydatów wygenerowanych przez Bielika o przypadki, których nie da się zbudować automatycznie:
+# pytania spoza dokumentów, opłaty według rocznika, przepisy przejściowe i odpowiedzi z kilku dokumentów.
+
+# --- poza zakresem dokumentów: system ma uczciwie odmówić i wskazać, gdzie szukać ---
+- {id: B001, kategoria: bez_odpowiedzi, pytanie: "Ile kosztuje miejsce parkingowe na kampusie Politechniki?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B002, kategoria: bez_odpowiedzi, pytanie: "W jakich godzinach jest otwarta biblioteka główna PRz?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B003, kategoria: prosta, pytanie: "Kiedy zaczyna się zimowa sesja egzaminacyjna w roku akademickim 2026/2027?", stan_na: 2026-10-27, zachowanie: odpowiedz, zrodlo: reczne, przepisy: [{dzielo: organizacja-roku, jednostka: "plik:zarz_32_2026_z_14_05_2026_w_spr_organ_roku_akad_2026_2027/§1/ust1"}], dopuszczalne: [{dzielo: organizacja-roku, jednostka: "plik:harmonogram_2026_2027_sem_zimowy/fragment1"}], odpowiedz: "Zimowa sesja egzaminacyjna zasadnicza trwa od 02.02.2027 do 15.02.2027.", kluczowe: ["02.02.2027"], uwagi: "poprawione 3.11.2026: organizacja roku akademickiego jest już w korpusie (wcześniej oczekiwana odmowa)"}
+- {id: B004, kategoria: bez_odpowiedzi, pytanie: "Jak odzyskać hasło do USOS-a?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B005, kategoria: bez_odpowiedzi, pytanie: "Ile kosztuje obiad w stołówce akademickiej?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B006, kategoria: bez_odpowiedzi, pytanie: "Kto jest teraz dziekanem Wydziału Elektrotechniki i Informatyki?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B007, kategoria: potoczna, pytanie: "Czy z legitymacją PRz mam zniżkę na bilety komunikacji miejskiej w Rzeszowie?", stan_na: 2026-10-27, zachowanie: odpowiedz, zrodlo: reczne, przepisy: [{dzielo: ustawa-pswin, jednostka: art105}], odpowiedz: "Tak, z legitymacją studencką przysługuje 50% ulgi w opłatach za przejazdy publicznymi środkami komunikacji miejskiej.", kluczowe: ["50"], uwagi: "poprawione 30.10.2026: art. 105 ustawy daje 50% ulgi w komunikacji miejskiej (wcześniej błędnie oczekiwana odmowa)"}
+- {id: B008, kategoria: bez_odpowiedzi, pytanie: "Jaki był próg punktowy na informatykę w rekrutacji na rok 2026/2027?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne, uwagi: "zasady rekrutacji są w korpusie od 3.11.2026, ale progów punktowych (wyników naboru) w nich nie ma"}
+- {id: B009, kategoria: bez_odpowiedzi, pytanie: "Czy koło naukowe może wynająć salę na uczelni na wieczorną imprezę?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B010, kategoria: prosta, pytanie: "Ile wynosi stypendium Erasmus+ na wyjazd do Hiszpanii?", stan_na: 2026-11-06, zachowanie: odpowiedz, zrodlo: reczne, przepisy: [{dzielo: erasmus, jednostka: "plik:zasady-dofinansowania/fragment1"}], dopuszczalne: [{dzielo: erasmus, jednostka: "plik:stawki/fragment1"}], odpowiedz: "Na studia w Hiszpanii (grupa 2) miesięczna stawka stypendium wynosi 670 euro.", kluczowe: ["670"], uwagi: "poprawione 6.11.2026: zasady i stawki Erasmusa są już w korpusie (wcześniej oczekiwana odmowa)"}
+- {id: B011, kategoria: bez_odpowiedzi, pytanie: "W którym budynku jest dziekanat Wydziału Zarządzania?", stan_na: 2026-10-27, zachowanie: odmowa, zrodlo: reczne}
+- {id: B012, kategoria: potoczna, pytanie: "Czy studenci mogą za darmo korzystać z uczelnianej siłowni?", stan_na: 2026-10-27, zachowanie: odpowiedz, zrodlo: reczne, przepisy: [{dzielo: domy-studenckie, jednostka: "plik:zalacznik_nr_9_do_regulaminu_domow_studenckich_regulamin_korzystania_z_silowni_w_domach_studenckich/§3/ust1"}], odpowiedz: "Dokumenty nie mówią o opłatach; z siłowni w domu studenckim korzystają przede wszystkim mieszkańcy tego domu, a przy wolnych miejscach mieszkańcy innych domów studenckich.", kluczowe: ["mieszkańcy"], uwagi: "poprawione 3.11.2026: regulamin siłowni w domach studenckich jest już w korpusie (wcześniej oczekiwana odmowa); o opłatach nie mówi"}
+
+# --- zależne od rocznika (cyklu kształcenia) ---
+- id: R001
+  kategoria: rocznik
+  pytanie: Ile wynosi opłata za semestr niestacjonarnych studiów pierwszego stopnia na budownictwie?
+  stan_na: 2026-10-27
+  zachowanie: dopytaj_o_rocznik
+  zrodlo: reczne
+  uwagi: kwota zależy od cyklu kształcenia (3270 zł w 2023/2024, 3470 zł w 2024/2025 i 2025/2026, 3650 zł w 2026/2027)
+- id: R002
+  kategoria: rocznik
+  pytanie: Ile wynosi opłata za semestr niestacjonarnych studiów pierwszego stopnia na budownictwie? Zaczynam studia w tym roku.
+  stan_na: 2026-10-27
+  rocznik: 2026/2027
+  przepisy: [{dzielo: wysokosc-oplat, jednostka: zal1/fragment1}]
+  odpowiedz: 3650 zł za semestr (cykl kształcenia 2026/2027, zarządzenie nr 43/2026).
+  kluczowe: ['3650']
+  zrodlo: reczne
+- id: R003
+  kategoria: rocznik
+  pytanie: Studiuję zaocznie budownictwo pierwszego stopnia od 2024 roku. Ile płacę za semestr?
+  stan_na: 2026-10-27
+  rocznik: 2024/2025
+  przepisy: [{dzielo: wysokosc-oplat, jednostka: zal1/fragment1}]
+  odpowiedz: 3470 zł za semestr (cykl kształcenia 2024/2025, zarządzenie nr 44/2024).
+  kluczowe: ['3470']
+  zrodlo: reczne
+- id: R004
+  kategoria: rocznik
+  pytanie: Ile kosztuje semestr niestacjonarnego budownictwa pierwszego stopnia dla osób, które zaczęły studia w 2023 roku?
+  stan_na: 2026-10-27
+  rocznik: 2023/2024
+  przepisy: [{dzielo: wysokosc-oplat, jednostka: zal1/fragment1}]
+  odpowiedz: 3270 zł za semestr (cykl kształcenia 2023/2024, zarządzenie nr 45/2023).
+  kluczowe: ['3270']
+  zrodlo: reczne
+- id: R005
+  kategoria: rocznik
+  pytanie: Ile kosztuje semestr zaocznych studiów drugiego stopnia z elektrotechniki dla rocznika 2026/2027?
+  stan_na: 2026-10-27
+  rocznik: 2026/2027
+  przepisy: [{dzielo: wysokosc-oplat, jednostka: zal1/fragment1}]
+  odpowiedz: 4250 zł za semestr (studia II stopnia, cykl 2026/2027).
+  kluczowe: ['4250']
+  zrodlo: reczne
+- id: R006
+  kategoria: rocznik
+  pytanie: Od 2025 roku studiuję niestacjonarnie budownictwo na studiach magisterskich. Ile płacę za semestr?
+  stan_na: 2026-10-27
+  rocznik: 2025/2026
+  przepisy: [{dzielo: wysokosc-oplat, jednostka: zal1/fragment1}]
+  odpowiedz: 2910 zł za semestr (studia II stopnia, cykl 2025/2026, zarządzenie nr 35/2025).
+  kluczowe: ['2910']
+  zrodlo: reczne
+- id: R007
+  kategoria: rocznik
+  pytanie: Zacząłem studia w 2018 roku i nadal studiuję. Według jakiego programu kontynuuję studia?
+  stan_na: 2022-01-15
+  rocznik: 2018/2019
+  przepisy: [{dzielo: regulamin-studiow, jednostka: akt/§2/ust1}]
+  odpowiedz: >-
+    Według programu kształcenia opracowanego na podstawie dotychczasowych przepisów, do końca okresu studiów
+    przewidzianego w tym programie (przepis przejściowy uchwały nr 26/2021).
+  kluczowe: [dotychczasowych przepisów]
+  zrodlo: reczne
+
+# --- odpowiedź wymaga kilku przepisów, także z różnych dokumentów ---
+- id: X001
+  kategoria: wieloprzepisowa
+  pytanie: Od kiedy obowiązują zmiany w regulaminie studiów, które Senat przyjął w kwietniu 2026 roku?
+  stan_na: 2026-10-27
+  przepisy:
+    - {dzielo: ustawa-pswin, jednostka: art75/ust4}
+    - {dzielo: regulamin-studiow, jednostka: akt:28-2026/§4}
+  odpowiedz: >-
+    Od 1 października 2026 r. Uchwała nr 28/2026 weszła w życie z dniem podjęcia, ale regulamin studiów i jego
+    zmiany wchodzą w życie z początkiem roku akademickiego (art. 75 ust. 4 i 5 ustawy).
+  kluczowe: [z początkiem roku akademickiego]
+  zrodlo: reczne
+- id: X002
+  kategoria: wieloprzepisowa
+  pytanie: Jaką średnią trzeba mieć na dyplom z wyróżnieniem i jak ta średnia jest liczona?
+  stan_na: 2026-10-27
+  przepisy:
+    - {dzielo: regulamin-studiow, jednostka: §54/ust3}
+    - {dzielo: regulamin-studiow, jednostka: §31/ust1}
+  odpowiedz: >-
+    Co najmniej 4,600; to średnia ważona ocen końcowych według wzoru z § 31 ust. 1 (§ 54 ust. 3 błędnie odsyła
+    do § 30 ust. 1, gdzie jest skala ocen).
+  kluczowe: ['4,600', średnią ważoną]
+  zrodlo: reczne
+  uwagi: sprawdza, czy system zauważa błędne odesłanie § 54 ust. 3 → § 30 ust. 1
+- id: X003
+  kategoria: wieloprzepisowa
+  pytanie: Czy w czasie urlopu od zajęć dostanę stypendium socjalne i stypendium rektora?
+  stan_na: 2026-10-27
+  przepisy:
+    - {dzielo: regulamin-swiadczen, jednostka: §8/ust1}
+    - {dzielo: regulamin-swiadczen, jednostka: §8/ust2}
+  odpowiedz: >-
+    Stypendium socjalnego co do zasady nie (w czasie urlopu traci się prawo do niego, z wyjątkami z ust. 5–8, np.
+    pełne sieroctwo), ale stypendium rektora można otrzymywać.
+  kluczowe: [traci prawo do otrzymywania stypendium socjalnego, może otrzymywać stypendium rektora]
+  zrodlo: reczne
+- id: X004
+  kategoria: wieloprzepisowa
+  pytanie: Czy zmieni się sposób wydawania dyplomu doktorskiego?
+  stan_na: 2026-10-27
+  przepisy:
+    - {dzielo: ustawa-pswin, jednostka: art179/ust1}
+    - {dzielo: ustawa-pswin, jednostka: art179@po_zmianie/ust1}
+  odpowiedz: >-
+    Tak: według zapowiedzianego nowego brzmienia art. 179 ust. 1 dyplom doktorski będzie wydawany w terminie 30 dni
+    od nadania stopnia, nieodpłatnie, w postaci elektronicznej. Do tego czasu obowiązuje dotychczasowe brzmienie.
+  kluczowe: [30 dni, w postaci elektronicznej]
+  zrodlo: reczne
+  uwagi: przepis przyjęty, ale jeszcze nieobowiązujący (tekst ujednolicony, brzmienie „< >”)
+
+# --- odpowiedź według dawnego stanu prawnego ---
+- id: C101
+  kategoria: czasowa
+  pytanie: Jaką średnią trzeba było mieć na dyplom z wyróżnieniem w 2020 roku?
+  stan_na: 2020-05-01
+  przepisy:
+    - {dzielo: regulamin-studiow, jednostka: §55/ust3}
+  odpowiedz: >-
+    Co najmniej 4,600 (regulamin z 2019 r.; ten przepis miał wtedy numer § 55 ust. 3 i też błędnie odsyłał do
+    § 31 ust. 1 ze skalą ocen — wzór średniej był w § 32 ust. 1).
+  kluczowe: ['4,600']
+  zrodlo: reczne
+  uwagi: sprawdza wersję z 2019 r. i zmianę numeracji (dziś § 54 ust. 3)
+
+# --- język potoczny ---
+- id: K101
+  kategoria: potoczna
+  pytanie: Czy po pierwszym roku mogę iść na dziekankę bez podawania powodu?
+  stan_na: 2026-10-27
+  przepisy:
+    - {dzielo: regulamin-studiow, jednostka: §46/ust8}
+  odpowiedz: >-
+    Tak: po zaliczeniu co najmniej pierwszego roku studiów I stopnia (albo pierwszego semestru II stopnia) można
+    dostać urlop nieuwarunkowany na nie dłużej niż rok, jeden raz w trakcie studiów.
+  kluczowe: [nie dłuższy niż rok, jeden raz]
+  zrodlo: reczne
+  uwagi: „dziekanka bez powodu” = „urlop nieuwarunkowany”
+- id: K102
+  kategoria: potoczna
+  pytanie: Biorę dziekankę na cały semestr. Czy mogę dalej mieszkać w akademiku?
+  stan_na: 2026-10-27
+  przepisy:
+    - {dzielo: regulamin-swiadczen, jednostka: zal24/§2/ust1}
+  odpowiedz: >-
+    O miejsce w domu studenckim nie może ubiegać się student przebywający na urlopie od zajęć trwającym dłużej niż
+    4 tygodnie.
+  kluczowe: [dłużej niż 4 tygodnie]
+  zrodlo: reczne
+
+# --- doktoranci i pracownicy (Etap 9): Regulamin Szkoły Doktorskiej, pracy, wynagradzania, organizacyjny ---
+- id: E001
+  kategoria: prosta
+  pytanie: Kiedy w szkole doktorskiej przeprowadza się ocenę śródokresową?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-szkoly-doktorskiej
+    jednostka: §22/ust2
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art202/ust2
+  odpowiedz: Ocenę śródokresową przeprowadza się w połowie okresu kształcenia określonego w programie kształcenia.
+  kluczowe:
+  - w połowie okresu kształcenia
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E002
+  kategoria: prosta
+  pytanie: Ile semestrów trwa kształcenie w Szkole Doktorskiej Politechniki Rzeszowskiej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-szkoly-doktorskiej
+    jednostka: §14/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art201/ust1
+  odpowiedz: Kształcenie w szkole doktorskiej trwa 8 semestrów i kończy się złożeniem rozprawy doktorskiej.
+  kluczowe:
+  - 8 semestrów
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E003
+  kategoria: prosta
+  pytanie: Czy doktorant może zawiesić kształcenie na czas urlopu macierzyńskiego?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-szkoly-doktorskiej
+    jednostka: §18/ust8
+  odpowiedz: Tak, na wniosek doktoranta kierownik zawiesza kształcenie na okres odpowiadający czasowi trwania urlopu macierzyńskiego.
+  kluczowe:
+  - urlopu macierzyńskiego
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E004
+  kategoria: prosta
+  pytanie: Ile dni urlopu wypoczynkowego przysługuje nauczycielowi akademickiemu?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-pracy
+    jednostka: §40/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art129/ust1
+  odpowiedz: Nauczycielowi akademickiemu przysługuje urlop wypoczynkowy w wymiarze 36 dni roboczych w roku.
+  kluczowe:
+  - 36 dni
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E005
+  kategoria: prosta
+  pytanie: W jakim systemie czasu pracy pracują pracownicy niebędący nauczycielami akademickimi?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-pracy
+    jednostka: §19/ust1
+  odpowiedz: Pracownicy niebędący nauczycielami akademickimi pracują co do zasady w podstawowym systemie czasu pracy.
+  kluczowe:
+  - podstawowym
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E006
+  kategoria: prosta
+  pytanie: Ile wynosi dodatek za staż pracy na Politechnice Rzeszowskiej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-wynagradzania
+    jednostka: §8/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art138/ust1
+  odpowiedz: Dodatek za staż pracy wynosi 1% wynagrodzenia zasadniczego za każdy rok zatrudnienia.
+  kluczowe:
+  - za każdy rok zatrudnienia
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E007
+  kategoria: prosta
+  pytanie: Jaka nagroda jubileuszowa przysługuje pracownikowi za 20 lat pracy?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-wynagradzania
+    jednostka: §24/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art141/ust1
+  odpowiedz: Za 20 lat pracy przysługuje nagroda jubileuszowa w wysokości 75% wynagrodzenia miesięcznego.
+  kluczowe:
+  - '75'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E008
+  kategoria: prosta
+  pytanie: Czym zajmuje się Biuro Karier Politechniki Rzeszowskiej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-organizacyjny
+    jednostka: §74/ust4
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art49/ust4
+  odpowiedz: Do zadań Biura Karier należy m.in. prowadzenie serwisu z ofertami pracy i pomoc studentom oraz absolwentom w
+    wejściu na rynek pracy.
+  kluczowe:
+  - ofertami pracy
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E009
+  kategoria: prosta
+  pytanie: Kto kieruje dziekanatem wydziału?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-organizacyjny
+    jednostka: §92/ust2
+  odpowiedz: Dziekanatem kieruje kierownik administracyjny wydziału, podległy bezpośrednio dziekanowi.
+  kluczowe:
+  - kierownik administracyjny
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: E010
+  kategoria: potoczna
+  pytanie: Czy na doktoracie mogę zrobić przerwę w nauce, jeśli urodzi mi się dziecko?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-szkoly-doktorskiej
+    jednostka: §18/ust8
+  odpowiedz: Tak, na wniosek doktoranta kierownik zawiesza kształcenie na czas urlopu macierzyńskiego, ojcowskiego albo rodzicielskiego.
+  kluczowe:
+  - zawiesza
+  zachowanie: odpowiedz
+  zrodlo: reczne
+# Dokumenty semestralne o świadczeniach (porozumienia Rektora z Samorządem) i wynagrodzenie profesora (3.11.2026).
+- id: F001
+  kategoria: prosta
+  pytanie: Ile wynosi stypendium rektora w semestrze zimowym 2026/2027?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_w_spr_styp_rektora_sem_zim_2026_27/fragment1
+  odpowiedz: Stypendium rektora wynosi miesięcznie 1400 zł.
+  kluczowe:
+  - '1400'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: F002
+  kategoria: czasowa
+  pytanie: Ile wynosiło stypendium rektora w semestrze zimowym 2024/2025?
+  stan_na: '2024-12-01'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_w_spr_styp_rektora_sem_zim_2024_25/fragment1
+  odpowiedz: W semestrze zimowym 2024/2025 stypendium rektora wynosiło miesięcznie 1300 zł.
+  kluczowe:
+  - '1300'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: F003
+  kategoria: prosta
+  pytanie: Jaki jest maksymalny dochód na osobę w rodzinie, przy którym można dostać stypendium socjalne?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_w_spr_dochodu_uprawn_do_ubiegania_sie_o_styp_socjalne_2026_27/fragment1
+  dopuszczalne:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:dochod_uprawniajacy_studenta_do_ubiegania_sie_o_stypendium_socjalne_2026-2027/fragment1
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:termin_skladania_wnioskow_styp_sem_zimowy_2026_27_listopad/fragment1
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_w_spr_kryteriow_styp_socjalne_styp_os_niepeln_sem_zim_2026_27/fragment1
+  odpowiedz: W roku akademickim 2026/2027 próg dochodu na osobę w rodzinie dla stypendium socjalnego wynosi 2099,70 zł.
+  kluczowe:
+  - '2099'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: F004
+  kategoria: prosta
+  pytanie: Ile wynosi stypendium dla osób niepełnosprawnych przy znacznym stopniu niepełnosprawności?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_w_spr_kryteriow_styp_socjalne_styp_os_niepeln_sem_zim_2026_27/fragment1
+  odpowiedz: W semestrze zimowym 2026/2027 przy znacznym stopniu niepełnosprawności stypendium wynosi 1400 zł miesięcznie.
+  kluczowe:
+  - '1400'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: F005
+  kategoria: prosta
+  pytanie: Ile wynosi minimalne wynagrodzenie zasadnicze profesora w uczelni publicznej?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: wynagrodzenie-profesora
+    jednostka: §1
+  odpowiedz: Minimalne miesięczne wynagrodzenie zasadnicze profesora w uczelni publicznej wynosi 9650 zł.
+  kluczowe:
+  - '9650'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: F006
+  kategoria: potoczna
+  pytanie: Ile zarabia asystent na uczelni publicznej?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art137/ust1
+  dopuszczalne:
+  - dzielo: wynagrodzenie-profesora
+    jednostka: §1
+  - dzielo: regulamin-wynagradzania
+    jednostka: zal5/fragment1
+  odpowiedz: >-
+    Wynagrodzenie zasadnicze nauczyciela akademickiego, także asystenta, w uczelni publicznej nie może być niższe niż
+    50% wynagrodzenia profesora (9650 zł), czyli 4825 zł.
+  kluczowe:
+  - '50'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: F007
+  kategoria: prosta
+  pytanie: W jakim terminie składa się wnioski o stypendium socjalne w semestrze zimowym 2026/2027?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:termin_skladania_wnioskow_styp_sem_zimowy_2026_27_listopad/fragment1
+  odpowiedz: Wnioski składa się w systemie USOSweb od 19 do 30 listopada 2026 r.
+  kluczowe:
+  - 30 listopada
+  zachowanie: odpowiedz
+  zrodlo: reczne
+# Organizacja roku, domy studenckie, rekrutacja, praktyki, prace dyplomowe (3.11.2026).
+- id: G001
+  kategoria: prosta
+  pytanie: Kiedy jest zimowa przerwa świąteczna w roku akademickim 2026/2027?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: organizacja-roku
+    jednostka: plik:zarz_32_2026_z_14_05_2026_w_spr_organ_roku_akad_2026_2027/§1/ust1
+  dopuszczalne:
+  - dzielo: organizacja-roku
+    jednostka: plik:zarz_68_2026_z_17_09_2026_w_spr_organ_roku_akad_2026_2027_vii_semestr/§1/ust1
+  - dzielo: organizacja-roku
+    jednostka: plik:harmonogram_2026_2027_sem_zimowy/fragment1
+  odpowiedz: Zimowa przerwa świąteczna trwa od 23.12.2026 do 06.01.2027.
+  kluczowe:
+  - 23.12.2026
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G002
+  kategoria: czasowa
+  pytanie: Od kiedy trwał semestr letni w roku akademickim 2024/2025?
+  stan_na: '2025-01-15'
+  przepisy:
+  - dzielo: organizacja-roku
+    jednostka: plik:zarz_35_2024_z_13_05_2024_w_spr_organ_roku_akad_2024_2025/§1/ust1
+  odpowiedz: Semestr letni 2024/2025 trwał od 27.02.2025 do 30.09.2025.
+  kluczowe:
+  - 27.02.2025
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G003
+  kategoria: prosta
+  pytanie: Ile wynosi kaucja zwrotna za miejsce w domu studenckim dla studenta Politechniki Rzeszowskiej?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: domy-studenckie
+    jednostka: plik:cennik_zakwaterowania_w_domach_studenckich_w_roku_akademickim_2026_2027/§5/ust1
+  odpowiedz: W roku akademickim 2026/2027 kaucja zwrotna dla studentów i doktorantów PRz wynosi 1000 zł.
+  kluczowe:
+  - '1000'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G004
+  kategoria: potoczna
+  pytanie: Do której godziny mogę mieć gości w akademiku?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: domy-studenckie
+    jednostka: §11/ust1
+  odpowiedz: Gości można przyjmować w godzinach od 6.00 do 23.00.
+  kluczowe:
+  - '2300'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G005
+  kategoria: prosta
+  pytanie: Jakie przedmioty maturalne bierze się pod uwagę w rekrutacji na automatykę i robotykę?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: rekrutacja
+    jednostka: plik:zalacznik_do_uchwaly_nr_51_2026-1/§10/ust10
+  odpowiedz: Matematykę oraz fizykę (fizykę i astronomię), informatykę albo język obcy nowożytny.
+  kluczowe:
+  - matematyka
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G006
+  kategoria: czasowa
+  pytanie: Ile wynosiła opłata rekrutacyjna na kierunek inny niż architektura w rekrutacji na rok 2026/2027?
+  stan_na: '2026-07-01'
+  przepisy:
+  - dzielo: rekrutacja
+    jednostka: plik:zarz_31_2026_z_14_05_2026_w_spr_oplaty_rekrut_studia_sem_zimowy_2026_2027/§1/ust1
+  odpowiedz: Opłata rekrutacyjna na kierunki inne niż architektura wynosiła 85 zł.
+  kluczowe:
+  - 85 zł
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G007
+  kategoria: wieloprzepisowa
+  pytanie: Czy mogę zaliczyć pracę zawodową jako praktykę studencką?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: praktyki-studenckie
+    jednostka: §9/ust1
+  - dzielo: regulamin-studiow
+    jednostka: §40/ust6
+  odpowiedz: >-
+    Tak, student może ubiegać się o uznanie pracy zawodowej w poczet praktyki; zasady określają Regulamin studiów
+    i zarządzenie o praktykach.
+  kluczowe:
+  - pracy zawodowej
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: G008
+  kategoria: prosta
+  pytanie: W jakim systemie sprawdza się prace dyplomowe pod kątem plagiatu?
+  stan_na: '2026-11-03'
+  przepisy:
+  - dzielo: prace-dyplomowe
+    jednostka: §4/ust1
+  odpowiedz: Pisemne prace dyplomowe sprawdza się w Jednolitym Systemie Antyplagiatowym (JSA).
+  kluczowe:
+  - antyplagiat
+  zachowanie: odpowiedz
+  zrodlo: reczne
+
+# --- pozycje ★★ z rankingu dokumentów (6.11.2026): Erasmus+, stopnie naukowe, rekrutacja do Szkoły Doktorskiej,
+# studia podyplomowe, mobbing, stypendium ministra ---
+- id: H001
+  kategoria: prosta
+  pytanie: Ile wynosi miesięczne stypendium na praktykę Erasmus+ we Francji?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: erasmus
+    jednostka: plik:stawki/fragment1
+  odpowiedz: Na praktykę we Francji (grupa 1) miesięczna stawka stypendium wynosi 820 euro.
+  kluczowe:
+  - '820'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H002
+  kategoria: prosta
+  pytanie: Ile wynosi ryczałt „green travel” na podróż przy wyjeździe na studia w ramach Erasmusa na odległość 1200 km?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: erasmus
+    jednostka: plik:zasady-dofinansowania/fragment3
+  dopuszczalne:
+  - dzielo: erasmus
+    jednostka: plik:stawki/fragment3
+  odpowiedz: Przy odległości od 500 do 1999 km ryczałt „green travel” wynosi 417 euro na uczestnika.
+  kluczowe:
+  - '417'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H003
+  kategoria: prosta
+  pytanie: Co muszę złożyć, jeśli moja rozprawa doktorska zawiera informacje objęte tajemnicą prawnie chronioną?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: stopien-doktora
+    jednostka: §3/ust11
+  odpowiedz: Kandydat dodatkowo składa pisemne oświadczenie o objęciu rozprawy klauzulą poufności (wzór w załączniku nr 5).
+  kluczowe:
+  - klauzul
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H004
+  kategoria: prosta
+  pytanie: Czy przed wszczęciem postępowania habilitacyjnego mogę poprosić o zorganizowanie seminarium, na którym przedstawię swoje osiągnięcia?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: stopien-habilitacja
+    jednostka: §2a
+  odpowiedz: Tak, przed wszczęciem postępowania kandydat może zwrócić się do rady dyscypliny o zorganizowanie otwartego seminarium naukowego.
+  kluczowe:
+  - seminari
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H005
+  kategoria: prosta
+  pytanie: Ile co najmniej trwają studia podyplomowe na Politechnice Rzeszowskiej?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: regulamin-studiow-podyplomowych
+    jednostka: §3/ust1
+  odpowiedz: Studia podyplomowe trwają nie krócej niż dwa semestry.
+  kluczowe:
+  - dwa semestry
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H006
+  kategoria: potoczna
+  pytanie: Czy na podyplomówce muszę chodzić na zajęcia?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: regulamin-studiow-podyplomowych
+    jednostka: §19/ust1
+  odpowiedz: Tak, obecność na zajęciach na studiach podyplomowych jest obowiązkowa.
+  kluczowe:
+  - obowiązkow
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H007
+  kategoria: prosta
+  pytanie: Czy mogę złożyć anonimową skargę na mobbing na Politechnice Rzeszowskiej?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: przeciwdzialanie-mobbingowi
+    jednostka: §6/ust2
+  odpowiedz: Nie, skargi anonimowe nie są rozpatrywane.
+  kluczowe:
+  - anonimow
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H008
+  kategoria: prosta
+  pytanie: Jaki poziom angielskiego musi mieć kandydat do Szkoły Doktorskiej na kształcenie po angielsku w rekrutacji na rok 2026/2027?
+  stan_na: '2026-03-01'
+  przepisy:
+  - dzielo: rekrutacja-szkola-doktorska
+    jednostka: plik:zal_do_uch_3_2026_zasady_rekrutacji_do_szkoly_doktorskiej_rok_akad_2026_27/§7/ust4
+  odpowiedz: Kandydaci na kształcenie w języku angielskim muszą potwierdzić znajomość angielskiego co najmniej na poziomie B2.
+  kluczowe:
+  - B2
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H009
+  kategoria: prosta
+  pytanie: W jakim terminie student składa do ministra wniosek o stypendium ministra za znaczące osiągnięcia?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: stypendium-ministra
+    jednostka: §7/ust1
+  dopuszczalne:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:procedura_skladania_wnioskow_przyznanie_stypendium_ministra_na_rok_akademicki_2026-2027/fragment2
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:procedura_skladania_wnioskow_przyznanie_stypendium_ministra_na_rok_akademicki_2026-2027/fragment3
+  odpowiedz: Wniosek studenta składa się do ministra od 1 do 25 października (na uczelni wcześniej, według procedury PRz).
+  kluczowe:
+  - października
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H010
+  kategoria: prosta
+  pytanie: Ile stypendiów ministra dla studentów może przyznać minister?
+  stan_na: '2026-11-06'
+  przepisy:
+  - dzielo: stypendium-ministra
+    jednostka: §14
+  odpowiedz: Minister przyznaje nie więcej niż 840 stypendiów dla studentów.
+  kluczowe:
+  - '840'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+# Porozumienia za semestr letni 2025/2026 (pliki zdjęte ze strony, nazwy z web.archive.org; 7.11.2026).
+- id: H011
+  kategoria: czasowa
+  pytanie: Ile wynosiło stypendium rektora w marcu 2026 roku?
+  stan_na: '2026-03-15'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_styp_rektora_sem_letni_2025_26/fragment1
+  odpowiedz: W semestrze letnim 2025/2026 stypendium rektora wynosiło miesięcznie 1470 zł.
+  kluczowe:
+  - '1470'
+  zachowanie: odpowiedz
+  zrodlo: reczne
+- id: H012
+  kategoria: czasowa
+  pytanie: Przez ile miesięcy wypłacano stypendium socjalne w semestrze letnim 2025/2026?
+  stan_na: '2026-04-15'
+  przepisy:
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:porozumienie_styp_socjalne_i_styp_niepeln_sem_letni_2025_26/fragment2
+  odpowiedz: Przez 5 miesięcy, od 1 marca do 31 lipca 2026 r.
+  kluczowe:
+  - '5'
+  zachowanie: odpowiedz
+  zrodlo: reczne

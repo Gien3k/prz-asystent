@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Logowanie – Asystent regulaminów PRz</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234b8d'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='white'%3E%C2%A7%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="/static/fonts/atkinson-hyperlegible-next-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/atkinson-hyperlegible-next-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/literata-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/literata-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts/fonts.css">
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/login.css">
+  <script src="/static/login.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" class="icon-sprite" aria-hidden="true">
+    <symbol id="i-login" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l4-4-4-4M14 12H3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  </svg>
+
+  <div class="split-page">
+    <header class="page-head">
+      <span class="prz-logo" role="img" aria-label="Politechnika Rzeszowska im. Ignacego Łukasiewicza"></span>
+      <span class="page-product">Asystent regulaminów</span>
+    </header>
+
+    <main class="split">
+      <section class="split-copy" aria-labelledby="tytul">
+        <h1 class="headline" id="tytul">Zapytaj o studia na PRz. Odpowiedź dostaniesz razem z przepisem.</h1>
+        <p class="lead">Asystent przeszukuje regulaminy, zarządzenia, porozumienia i ustawę, a pod każdą odpowiedzią
+          pokazuje przepis w brzmieniu z dnia, o który pytasz.</p>
+        <div class="signin-error" id="blad" role="alert" hidden>
+          <svg class="icon"><use href="#i-alert"/></svg>
+          <p id="blad-tekst"></p>
+        </div>
+        <a class="signin-button" href="/logowanie">
+          <svg class="icon"><use href="#i-login"/></svg>
+          <span>Zaloguj się przez USOS<span class="signin-extra">, żeby zapytać</span></span>
+        </a>
+      </section>
+
+      <figure class="window" aria-label="Przykłady pytań i odpowiedzi asystenta">
+        <div class="demo-field" aria-hidden="true">
+          <span class="demo-typed" id="pole"></span>
+          <span class="demo-send" id="wyslij"><svg class="icon"><use href="#i-send"/></svg></span>
+        </div>
+        <div class="window-answer" id="odpowiedz" aria-hidden="true"></div>
+      </figure>
+    </main>
+  </div>
+
+  <section class="band" aria-labelledby="os-tytul">
+    <div class="band-inner">
+      <div class="band-copy">
+        <h2 id="os-tytul">Przepisy się zmieniają</h2>
+        <p>Asystent zna kolejne brzmienia dokumentów od 1 października 2019 r. i odpowiada według stanu prawnego z dnia,
+          który wybierzesz.</p>
+      </div>
+      <div class="band-line" id="os" data-start="2019-10-01" role="img"
+        aria-label="Oś czasu: dni, od których obowiązują nowe teksty dokumentów uczelni i zmiany ustawy, od 2019 roku do dziś">
+        <div class="band-track"></div>
+        <!-- znaczniki osi czasu -->
+        <span class="band-today" id="dzis"><span>dziś</span></span>
+        <p class="band-legend"><span><i></i>dokumenty uczelni</span><span><i></i>zmiany ustawy</span></p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

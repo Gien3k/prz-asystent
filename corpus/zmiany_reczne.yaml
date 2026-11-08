@@ -1,0 +1,61 @@
+# Zmiany z aktów zmieniających nanoszone ręcznie, gdy składanie brzmień ich nie rozumie (np. zmiana litery w punkcie
+# załącznika bez paragrafów). Klucz: id aktu zmieniającego z corpus/inventory.yaml.
+#   punkty: numery punktów wyliczenia zmian aktu, które zastępuje ten wpis (składanie ich pomija);
+#   zmiany: przepis z bazy, dosłowny fragment jego dotychczasowego brzmienia (odstępy bez znaczenia) i nowe brzmienie.
+# Budowa bazy (python -m prz_asystent.versions build) zgłasza wpis, którego fragmentu nie ma już w brzmieniu.
+
+zasady-oplat/zarz_65_2023_z_08_09_2023_zm_zarz_51_2021_z_dn_13_05_2023_w_spr_zasad_pob_oplat_za_uslugi_eduk:
+  # Zarządzenie 65/2023, § 1 pkt 17–19: oświadczenie z załącznika nr 1 (jego § 1 i § 2 są w bazie jako „zal/§1” i
+  # „zal/§2”, bo nagłówek załącznika jest w PDF zarządzenia 51/2021 na dole strony) i litera c) w pkt 1 ppkt 4
+  # załącznika nr 2. Brzmienie zgodne z tekstem jednolitym ogłoszonym w tym samym zarządzeniu.
+  punkty: [17, 18, 19]
+  zmiany:
+    - przepis: zal/§1
+      bylo: >-
+        3) zobowiązuję się do przestrzegania aktów prawnych, o których mowa powyżej w pkt 1 i 2, a także innych aktów
+        prawnych mających zastosowanie w związku z odbywaniem przeze mnie studiów na Politechnice Rzeszowskiej
+        im. Ignacego Łukasiewicza, zwanej dalej również „Uczelnią”, a w szczególności do terminowego wnoszenia
+        obowiązujących mnie opłat.
+      jest: >-
+        3) zobowiązuję się do przestrzegania aktów prawnych, o których mowa powyżej w pkt 1 i 2 oraz ich zmian, a także
+        innych aktów prawnych mających zastosowanie w związku z odbywaniem przeze mnie studiów na Politechnice
+        Rzeszowskiej im. Ignacego Łukasiewicza, zwanej dalej również „Uczelnią”, a w szczególności do terminowego
+        wnoszenia obowiązujących mnie opłat;
+    - przepis: zal/§2
+      bylo: >-
+        1) opłaty za usługi edukacyjne określone w zarządzeniu, o którym mowa w §1 pkt 2 nie mogą ulec zwiększeniu,
+        z wyłączeniem wysokości opłat za prowadzenie zajęć nieobjętych programem studiów;
+      jest: >-
+        1) Uczelnia może zwiększyć wysokości opłat za usługi edukacyjne określone w zarządzeniu, o którym mowa w § 1
+        pkt 2, raz w roku akademickim i nie więcej niż o wskaźnik cen towarów i usług konsumpcyjnych ogółem
+        w poprzednim roku kalendarzowym, ogłoszony przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 94
+        ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń
+        Społecznych (Dz. U. z 2023 r. poz. 1251 i 1429), łącznie nie więcej niż o 30% wysokości tych opłat;
+    - przepis: zal2/fragment1
+      bylo: sia - liczba semestrów studiów na i-tym kierunku prowadzonym w języku angielskim
+      jest: >-
+        sia - liczba semestrów studiów na i-tym kierunku prowadzonym w języku angielskim c) wysokość opłat ustalona
+        według wzoru określonego w pkt 1 ppkt 2 lit. a i b jest przeliczana na euro oraz dolary amerykańskie wg kursu
+        średniego NBP na dzień 31 grudnia poprzedniego roku kalendarzowego.
+
+zasady-oplat/zarz_36_2024_z_13_05_2024_zm_zarz_51_2021_z_dn_13_05_2021_w_spr_zasad_pob_oplat_za_uslugi_eduk:
+  # Zarządzenie 36/2024, § 1 pkt 2 i 3: litera a) w pkt 1 ppkt 3 (studia niestacjonarne) i ppkt 4 (studia w języku
+  # angielskim) załącznika nr 2. Wzór z ppkt 3 to ułamek kws/t (w PDF w trzech liniach). Nowe brzmienie lit. a)
+  # w ppkt 4 kończy się w akcie na samym wzorze, bez zamykającego cudzysłowu — przepisane bez zmian.
+  punkty: [2, 3]
+  zmiany:
+    - przepis: zal2/fragment1
+      bylo: >-
+        a) średnia stawka godzinowa 𝑘𝑤𝑛 dla poszczególnych wydziałów jest obliczana ze wzoru: 𝑘𝑤𝑛 = 𝑘𝑤𝑠 1,1 Przy
+        czym współczynnik 1,1 został ustalony na podstawie liczby godzin obliczeniowych na studiach stacjonarnych
+        w stosunku do liczby godzin obliczeniowych na studiach niestacjonarnych.
+      jest: >-
+        a) średnia stawka godzinowa 𝑘𝑤𝑛 dla poszczególnych wydziałów jest obliczana ze wzoru: 𝑘𝑤𝑛 = 𝑘𝑤𝑠 / 𝑡
+        t współczynnik z przedziału: 1,05 ≤ t ≤ 1,2 przy czym współczynnik t jest ustalany przez rektora i może być
+        inny dla każdego wydziału.
+    - przepis: zal2/fragment1
+      bylo: >-
+        a) średnia stawka godzinowa 𝑘𝑤𝑎 dla poszczególnych wydziałów jest obliczana ze wzoru: 𝑘𝑤𝑎 = 1,5 ∗ 𝑘𝑤𝑠 Przy
+        czym współczynnik 1,5 został ustalony na podstawie zasad rozliczania zajęć prowadzonych w języku angielskim.
+      jest: >-
+        a) średnia stawka godzinowa 𝑘𝑤𝑎 dla poszczególnych wydziałów jest obliczana ze wzoru: 𝑘𝑤𝑎 = 0,5 ∗ 𝑘𝑤𝑠

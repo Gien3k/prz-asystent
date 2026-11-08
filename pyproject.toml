@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prz-asystent"
+version = "0.1.0"
+description = "Asystent regulaminów Politechniki Rzeszowskiej na modelu Bielik, z obsługą wersji dokumentów"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "httpx>=0.27",
+    "numpy>=2.0",
+    "openai>=1.60",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "pypdfium2>=4.30",
+    "pyyaml>=6.0",
+    # Wyszukiwanie (Etap 6). PyTorch z obsługą karty instalujemy wcześniej z indeksu PyTorcha (README).
+    "torch>=2.7",
+    "sentence-transformers>=6.0",
+    "spacy>=3.8,<3.9",
+    "pl_core_news_lg @ https://github.com/explosion/spacy-models/releases/download/pl_core_news_lg-3.8.0/pl_core_news_lg-3.8.0-py3-none-any.whl#sha256=3bc7296cd4d67fa9ee0904b25401b0e9a9a772d5c4756edf54143a2ff4c9dcc0",
+    # API i aplikacja webowa (Etap 8)
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# Strona aplikacji (HTML, CSS, JavaScript, fonty z licencjami OFL).
+prz_asystent = ["api/static/*", "api/static/fonts/*", "api/static/img/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

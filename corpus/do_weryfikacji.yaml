@@ -1,0 +1,3 @@
+# Akty wykryte przez `python -m prz_asystent.corpus.watch`, których nie ma jeszcze w korpusie.
+# Po przejrzeniu zmień status na „dodany” albo „pominięty” (z krótkim uzasadnieniem w polu uwagi).
+[]

@@ -1,0 +1,1212 @@
+# Kandydaci wygenerowani przez: python -m prz_asystent.evaluation.generate
+# Przegląd i poprawki: eval/przeglad.yaml (nie edytuj tego pliku).
+- id: P001
+  kategoria: prosta
+  pytanie: Jakie są zasady ponownego przyjęcia na studia osoby, która zrezygnowała lub została skreślona przed zaliczeniem
+    pierwszego semestru?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §6/ust2
+  odpowiedz: Osoba, która zrezygnowała ze studiów lub została skreślona z listy studentów przed zaliczeniem pierwszego semestru,
+    może ponownie zostać przyjęta na studia na zasadach ogólnych obowiązujących podczas rekrutacji na studia wyższe.
+  kluczowe:
+  - ponowne przyjęcie
+  - skreślona z listy studentów
+  - nie uzyskawszy uprzednio zaliczenia pierwszego semestru
+  podzial: kontrola
+- id: P002
+  kategoria: prosta
+  pytanie: Co się dzieje, gdy podejrzewa się studenta o plagiat?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §14/ust5
+  odpowiedz: W przypadku podejrzenia plagiatu rektor na wniosek dziekana niezwłocznie poleca przeprowadzenie postępowania
+    wyjaśniającego.
+  kluczowe:
+  - rektor na wniosek dziekana niezwłocznie poleca przeprowadzenie postępowania wyjaśniającego
+  podzial: strojenie
+- id: P003
+  kategoria: prosta
+  pytanie: Co to jest praca dyplomowa i jakie umiejętności powinna prezentować?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §47/ust1
+  odpowiedz: Praca dyplomowa to samodzielne opracowanie zagadnienia naukowego, artystycznego lub praktycznego, które prezentuje
+    ogólną wiedzę i umiejętności studenta związane ze studiami na danym kierunku oraz umiejętności samodzielnego analizowania
+    i wnioskowania.
+  kluczowe:
+  - umiejętności samodzielnego analizowania i wnioskowania
+  podzial: strojenie
+- id: P004
+  kategoria: prosta
+  pytanie: Co się dzieje, jeśli student nie zda części egzaminu lub nie przystąpi do niej w wyznaczonym terminie?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §51/ust1
+  odpowiedz: W przypadku uzyskania oceny niedostatecznej lub nieprzystąpienia do części egzaminu, stosuje się odpowiednio
+    przepisy § 37 regulaminu studiów.
+  kluczowe:
+  - nieprzystąpienia do tej części egzaminu
+  - przepisy § 37 stosuje się odpowiednio
+  podzial: kontrola
+- id: P005
+  kategoria: prosta
+  pytanie: Jakie są warunki dopuszczenia do egzaminu dyplomowego na studiach, które nie wymagają realizacji pracy dyplomowej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §50/ust2
+  odpowiedz: Warunkiem dopuszczenia do egzaminu dyplomowego jest uzyskanie zaliczenia wszystkich zajęć objętych programem
+    studiów oraz wymaganej liczby punktów ECTS określonych w § 29 ust. 8, a także uregulowanie wszystkich zobowiązań wobec
+    Uczelni.
+  kluczowe:
+  - uzyskanie zaliczenia wszystkich zajęć objętych programem studiów
+  - uregulowanie wszystkich zobowiązań wobec Uczelni
+  podzial: strojenie
+- id: P006
+  kategoria: prosta
+  pytanie: Co grozi studentowi za nieusprawiedliwioną nieobecność na 3 kolejnych zajęciach tej samej formy?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §28/ust5
+  odpowiedz: Student może nie zaliczyć zajęć lub zostać skreślony z listy studentów.
+  kluczowe:
+  - może skutkować niezaliczeniem zajęć lub skreśleniem z listy studentów
+  podzial: kontrola
+- id: P007
+  kategoria: prosta
+  pytanie: Jakie warunki musi spełnić student, aby ubiegać się o uznanie pracy zawodowej w poczet praktyki?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §40a/ust3
+  odpowiedz: Student musi udokumentować doświadczenie zawodowe, które nie może być krótsze niż obowiązujący wymiar praktyki
+    i powinno być zdobyte w trakcie trwania studiów na danym kierunku, poziomie i profilu, licząc od dnia ich rozpoczęcia.
+  kluczowe:
+  - doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki
+  - doświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku, poziomie i profilu, licząc od
+    dnia ich rozpoczęcia
+  podzial: strojenie
+- id: P008
+  kategoria: prosta
+  pytanie: Kiedy osoba przyjęta na studia nabywa prawa studenta?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §10/ust1
+  odpowiedz: Osoba przyjęta na studia nabywa prawa studenta z chwilą złożenia ślubowania.
+  kluczowe:
+  - Osoba przyjęta na studia rozpoczyna studia i nabywa prawa studenta z chwilą złożenia ślubowania
+  - Ślubowanie składa również osoba wznawiana oraz przyjęta w drodze przeniesienia z innej uczelni, w tym zagranicznej
+  podzial: kontrola
+- id: P009
+  kategoria: prosta
+  pytanie: Czy wszystkie zajęcia na studiach prowadzonych w języku polskim mogą być prowadzone w języku obcym?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §5/ust2a
+  odpowiedz: Nie, wszystkie zajęcia na studiach prowadzonych w języku polskim nie mogą być prowadzone w języku obcym. Tylko
+    zajęcia obieralne lub zajęcia prowadzone równolegle w języku polskim mogą być prowadzone w języku obcym.
+  kluczowe:
+  - W przypadku, gdy program studiów jest prowadzony w języku polskim, w języku obcym mogą być prowadzone wyłącznie zajęcia
+    obieralne lub zajęcia prowadzone równolegle w języku polskim.
+  podzial: strojenie
+- id: P010
+  kategoria: prosta
+  pytanie: Czy uczelnia może korzystać z pracy dyplomowej studenta bez jego zgody i wynagrodzenia w celu sprawdzenia jej oryginalności?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §48/ust16
+  odpowiedz: Tak, uczelnia może korzystać bez wynagrodzenia i bez zgody autora z utworu stworzonego przez studenta w ramach
+    studiów, w celu sprawdzenia oryginalności pracy.
+  kluczowe:
+  - Uczelnia może korzystać bez wynagrodzenia
+  - bez konieczności uzyskania zgody autora
+  - wykonywania obowiązków związanych z odbywaniem studiów
+  - udostępniać utwór ministrowi właściwemu do spraw szkolnictwa wyższego i nauki
+  - sprawdzania z wykorzystaniem Jednolitego Systemu Antyplagiatowego
+  podzial: strojenie
+- id: P011
+  kategoria: prosta
+  pytanie: Jakie są główne cele kształcenia studentów na Politechnice Rzeszowskiej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §2/ust1
+  odpowiedz: Głównymi celami kształcenia studentów na Politechnice Rzeszowskiej są zdobywanie i uzupełnianie wiedzy, umiejętności
+    i kompetencji społecznych niezbędnych w pracy zawodowej oraz wychowywanie studentów w poczuciu odpowiedzialności za państwo
+    polskie, tradycję narodową, umacnianie zasad demokracji i poszanowanie praw człowieka.
+  kluczowe:
+  - kształcenie studentów
+  - wychowywanie studentów
+  - poszanowanie praw człowieka
+  podzial: kontrola
+- id: P012
+  kategoria: prosta
+  pytanie: W jakich sytuacjach dziekan lub rektor może zarządzić przeprowadzenie egzaminu komisyjnego?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §38/ust2
+  odpowiedz: Dziekan lub rektor może zarządzić przeprowadzenie egzaminu komisyjnego w uzasadnionych przypadkach, z własnej
+    inicjatywy lub na wniosek właściwego wydziałowego organu samorządu studenckiego.
+  kluczowe:
+  - uzasadnionych przypadkach
+  - dziekan lub rektor
+  - z własnej inicjatywy
+  - wniosek właściwego wydziałowego organu samorządu studenckiego
+  podzial: kontrola
+- id: P013
+  kategoria: prosta
+  pytanie: Czy rektor może odwołać członka komisji stypendialnej lub odwoławczej komisji stypendialnej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §17/ust10
+  odpowiedz: Tak, rektor może odwołać członka komisji stypendialnej lub odwoławczej komisji stypendialnej w uzasadnionych
+    przypadkach, z własnej inicjatywy lub na wniosek Samorządu Studenckiego PRz, po zasięgnięciu opinii Samorządu Studenckiego
+    PRz.
+  kluczowe:
+  - uzasadnionych przypadkach
+  - rektor
+  - członka komisji stypendialnej
+  - odwoławczej komisji stypendialnej
+  - z własnej inicjatywy
+  - Samorządu Studenckiego PRz
+  podzial: kontrola
+- id: P014
+  kategoria: prosta
+  pytanie: Czy student skierowany na powtarzanie zajęć może ubiegać się o stypendium rektora, jeśli realizuje te zajęcia w
+    roku akademickim, na podstawie którego ustalane jest prawo do stypendium?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §31/ust7
+  odpowiedz: Tak, student skierowany na powtarzanie zajęć może ubiegać się o stypendium rektora, jeśli za zgodą dziekana realizuje
+    te zajęcia w roku akademickim, na podstawie którego ustalane jest prawo do stypendium.
+  kluczowe:
+  - stypendium rektora
+  - student skierowany na powtarzanie zajęć
+  - za zgodą dziekana
+  podzial: strojenie
+- id: P015
+  kategoria: prosta
+  pytanie: Czy zmiana sytuacji materialnej studenta w trakcie semestru lub otrzymanie orzeczenia o niepełnosprawności uprawnia
+    do ubiegania się o stypendium socjalne lub stypendium dla osób niepełnosprawnych?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §12/ust4
+  odpowiedz: Tak, zmiana sytuacji materialnej studenta w trakcie semestru lub otrzymanie orzeczenia o niepełnosprawności uprawnia
+    do ubiegania się o stypendium socjalne lub stypendium dla osób niepełnosprawnych.
+  kluczowe:
+  - stypendium socjalne
+  - orzeczenie o niepełnosprawności
+  - stypendium dla osób niepełnosprawnych
+  podzial: strojenie
+- id: P016
+  kategoria: prosta
+  pytanie: Co się dzieje z wnioskiem o świadczenie, jeśli zawiera braki?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §13/ust5
+  odpowiedz: Wniosek pozostaje bez rozpoznania do czasu uzupełnienia wszystkich braków. Jeżeli braki zostaną uzupełnione w
+    terminie określonym w ust. 4, to dane świadczenie jest przyznawane od miesiąca złożenia wniosku.
+  kluczowe:
+  - wniosek pozostaje bez rozpoznania
+  - uzupełnienia wszystkich braków
+  podzial: strojenie
+- id: P017
+  kategoria: prosta
+  pytanie: Jakie dokumenty musi posiadać student, aby otrzymać stypendium dla osób niepełnosprawnych?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §29/ust1
+  odpowiedz: Student musi posiadać orzeczenie o niepełnosprawności, orzeczenie o stopniu niepełnosprawności lub orzeczenie
+    zgodne z art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz o zatrudnianiu
+    osób niepełnosprawnych.
+  kluczowe:
+  - orzeczenie o niepełnosprawności
+  - orzeczenie o stopniu niepełnosprawności
+  - art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz o zatrudnianiu osób
+    niepełnosprawnych
+  podzial: strojenie
+- id: P018
+  kategoria: prosta
+  pytanie: Jakie osiągnięcia sportowe są uznawane za kwalifikujące do świadczeń?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §33/ust9
+  odpowiedz: Osiągnięcia sportowe uznawane za kwalifikujące do świadczeń to m.in. udział w Igrzyskach Olimpijskich, Mistrzostwach
+    Świata, Mistrzostwach Polski, Akademickich Mistrzostwach Polski oraz innych zawodach rangi międzynarodowej lub krajowej.
+  kluczowe:
+  - udział w Igrzyskach Olimpijskich
+  - Mistrzostwach Świata
+  - zawody rangi międzynarodowej lub krajowej
+  podzial: kontrola
+- id: P019
+  kategoria: prosta
+  pytanie: Jakie warunki muszą spełniać osiągnięcia artystyczne, aby mogły być brane pod uwagę przy ubieganiu się o stypendium
+    rektora?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §33/ust7
+  odpowiedz: Osiągnięcia artystyczne muszą być związane z kierunkiem studiów, na którym student ubiega się o stypendium, realizowane
+    na zlecenie władz PRz lub związane z reprezentacją PRz.
+  kluczowe:
+  - związane z kierunkiem studiów
+  - realizowane na zlecenie władz PRz
+  - związane z reprezentacją PRz
+  podzial: strojenie
+- id: P020
+  kategoria: prosta
+  pytanie: Jak tworzona jest wstępna lista rankingowa na podstawie wniosków o stypendium?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §37/ust5
+  odpowiedz: Wstępna lista rankingowa jest tworzona na podstawie zweryfikowanych wniosków, uszeregowanych według uzyskanej
+    liczby punktów kwalifikacyjnych od najwyższej do najniższej. Lista zawiera tylko numer albumu i liczbę punktów.
+  kluczowe:
+  - zweryfikowanych przez rektora (komisję stypendialną) wniosków
+  - wstępna lista rankingowa
+  - uszeregowana według uzyskanej liczby punktów kwalifikacyjnych
+  - numer albumu i uzyskaną przez studenta liczbę punktów
+  podzial: kontrola
+- id: P021
+  kategoria: prosta
+  pytanie: Kiedy i kto może odbywać staż studencki na studiach drugiego stopnia?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §75/ust2
+  odpowiedz: Staż studencki odbywa się podczas jednego albo dwóch ostatnich semestrów studiów drugiego stopnia. O przyjęcie
+    na staż może wnioskować student, który ukończył studia pierwszego stopnia.
+  kluczowe:
+  - staż studencki odbywa się podczas jednego albo dwóch ostatnich semestrów studiów drugiego stopnia
+  - o przyjęcie na staż może wnioskować student, który ukończył studia pierwszego stopnia
+  podzial: strojenie
+- id: P022
+  kategoria: prosta
+  pytanie: Czy na Politechnice Rzeszowskiej mogą działać organizacje zrzeszające różne grupy osób związanych z uczelnią?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §13
+  odpowiedz: Tak, na Politechnice Rzeszowskiej mogą działać organizacje zrzeszające pracowników, studentów, doktorantów, absolwentów
+    oraz przyjaciół Uczelni, zgodnie z odrębnymi przepisami.
+  kluczowe:
+  - Na Uczelni mogą działać
+  - organizacje zrzeszające pracowników, studentów, doktorantów, absolwentów oraz przyjaciół Uczelni
+  - na zasadach określonych w odrębnych przepisach
+  podzial: strojenie
+- id: P023
+  kategoria: prosta
+  pytanie: Kto przeprowadza głosowanie tajne i jak jest wybierana komisja skrutacyjna?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §49/ust24
+  odpowiedz: Głosowanie tajne przeprowadza komisja skrutacyjna składająca się co najmniej z trzech członków organu kolegialnego,
+    wybranych przez ten organ w głosowaniu jawnym. Komisja może być powołana jednorazowo lub na czas oznaczony.
+  kluczowe:
+  - Głosownie tajne przeprowadza komisja skrutacyjna
+  - komisja skrutacyjna składająca się co najmniej z trzech członków
+  - wybranych przez ten organ w głosowaniu jawnym
+  - Komisja skrutacyjna może być powołana jednorazowo lub na czas oznaczony
+  podzial: strojenie
+- id: P024
+  kategoria: prosta
+  pytanie: Jaka jest misja Uczelni według statutu?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §4/ust2
+  odpowiedz: Misją Uczelni jest rozwój określonych dyscyplin naukowych poprzez prowadzenie badań na jak najwyższym poziomie,
+    kształcenie przy zachowaniu najwyższych standardów nauczania oraz kształtowanie cnót intelektualnych i obywatelskich studentów,
+    doktorantów, a także uczestników innych form kształcenia, oraz wpływ na otoczenie zewnętrzne Uczelni i przyczynianie się
+    do jego rozwoju, z wykorzystaniem osiągnięć naukowych i dydaktycznych.
+  kluczowe:
+  - rozwój określonych dyscyplin naukowych
+  - prowadzenie badań na jak najwyższym poziomie
+  - kształcenie przy zachowaniu najwyższych standardów nauczania
+  - kształtowanie cnót intelektualnych i obywatelskich
+  - wpływ na otoczenie zewnętrzne Uczelni
+  - przyczynianie się do jego rozwoju
+  podzial: strojenie
+- id: P025
+  kategoria: prosta
+  pytanie: Jak długo trwa kadencja rzeczników i kiedy się rozpoczyna?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §64/ust13
+  odpowiedz: Kadencja rzeczników trwa 4 lata i rozpoczyna się 1 stycznia roku następującego po roku, w którym rozpoczęła się
+    kadencja Rektora.
+  kluczowe:
+  - rozpoczyna się w dniu 1 stycznia roku następującego po roku, w którym rozpoczęła się kadencja Rektora
+  podzial: kontrola
+- id: P026
+  kategoria: prosta
+  pytanie: Od kiedy student może ubiegać się o zwolnienie z opłat za usługi edukacyjne w przypadku trudnej sytuacji materialnej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §26/ust1
+  odpowiedz: Student może ubiegać się o zwolnienie z opłat za usługi edukacyjne w przypadku trudnej sytuacji materialnej po
+    zaliczeniu pierwszego semestru studiów pierwszego albo drugiego stopnia.
+  kluczowe:
+  - po zaliczeniu pierwszego semestru
+  podzial: kontrola
+- id: P027
+  kategoria: prosta
+  pytanie: Jakie są zasady ustalania wysokości opłat za studia na Politechnice Rzeszowskiej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §5/ust2
+  odpowiedz: Wysokość opłat za studia nie może przekroczyć kosztów ponoszonych w zakresie niezbędnym do utworzenia i prowadzenia
+    studiów, z uwzględnieniem kosztów przygotowania i wdrażania strategii rozwoju Uczelni.
+  kluczowe:
+  - Wysokość opłat
+  - nie może przekroczyć kosztów
+  - utworzenia i prowadzenia studiów
+  - kosztów przygotowania i wdrażania strategii rozwoju Uczelni
+  podzial: strojenie
+- id: P028
+  kategoria: prosta
+  pytanie: Jakie opłaty pobiera uczelnia od studentów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §1/ust2
+  odpowiedz: Uczelnia pobiera opłaty za przeprowadzenie rekrutacji, potwierdzanie efektów uczenia się, wydanie legitymacji
+    studenckiej i jej duplikatu, wydanie dodatkowego odpisu dyplomu lub suplementu w języku obcym, wydanie duplikatu dyplomu
+    i suplementu oraz korzystanie z domów studenckich i stołówek studenckich.
+  kluczowe:
+  - przeprowadzenie rekrutacji
+  - wydanie legitymacji studenckiej oraz jej duplikatu
+  - wydanie dodatkowego odpisu dyplomu ukończenia studiów lub odpisu suplementu do dyplomu w języku obcym
+  - wydanie duplikatu dyplomu ukończenia studiów i suplementu do dyplomu
+  - korzystanie z domów studenckich i stołówek studenckich
+  podzial: kontrola
+- id: P029
+  kategoria: prosta
+  pytanie: Jak oblicza się wysokość opłat za powtarzanie przedmiotów na studiach?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: oplaty-powtarzanie
+    jednostka: §3/ust4
+  odpowiedz: Wysokość opłat za powtarzanie przedmiotów oblicza się na podstawie opłaty za semestr w cyklu kształcenia, w którym
+    osoba została przyjęta na studia, zgodnie z wzorem określonym w § 2 ust. 1.
+  kluczowe:
+  - wysokość opłat
+  - wzór określony w § 2 ust. 1
+  podzial: kontrola
+- id: P030
+  kategoria: prosta
+  pytanie: Kiedy można złożyć wniosek o umorzenie kredytu na studia medyczne?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art103d/ust5
+  odpowiedz: Wniosek o umorzenie kredytu na studia medyczne można złożyć nie wcześniej niż 30 dni przed dniem rozpoczęcia
+    spłaty kredytu.
+  kluczowe:
+  - 30 dni przed dniem rozpoczęcia spłaty kredytu
+  podzial: strojenie
+- id: P031
+  kategoria: prosta
+  pytanie: Jak składa się komisja dyscyplinarna i kto wchodzi w jej skład?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art311
+  odpowiedz: Komisja dyscyplinarna orzeka w składzie złożonym z przewodniczącego składu orzekającego, którym jest nauczyciel
+    akademicki, oraz w równej liczbie z nauczycieli akademickich i studentów.
+  kluczowe:
+  - Komisja dyscyplinarna orzeka w składzie złożonym z przewodniczącego składu orzekającego, którym jest nauczyciel akademicki,
+    oraz w równej liczbie z nauczycieli akademickich i studentów.
+  podzial: kontrola
+- id: P032
+  kategoria: prosta
+  pytanie: Czy uczelnia może prowadzić studia we współpracy z innymi podmiotami i jakie są zasady tej współpracy?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art61/ust1
+  odpowiedz: Tak, uczelnia może prowadzić studia we współpracy z organem nadającym uprawnienie do wykonywania zawodu, organem
+    przeprowadzającym postępowanie egzaminacyjne, organem samorządu zawodowego, organizacją gospodarczą lub organem rejestrowym.
+    Zasady współpracy określa umowa zawarta w formie pisemnej.
+  kluczowe:
+  - Uczelnia może prowadzić studia we współpracy z organem nadającym uprawnienie do wykonywania zawodu, organem przeprowadzającym
+    postępowanie egzaminacyjne w ramach uzyskiwania uprawnień do wykonywania zawodu, organem samorządu zawodowego, organizacją
+    gospodarczą lub organem rejestrowym. Zasady współpracy przy prowadzeniu studiów określa umowa zawarta w formie pisemnej.
+  podzial: strojenie
+- id: P033
+  kategoria: prosta
+  pytanie: Jak długo jest wypłacany kredyt studencki w ciągu roku akademickiego i w jakich okresach nie jest wypłacany?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art100/ust1
+  odpowiedz: Kredyt studencki jest wypłacany w miesięcznych transzach przez okres do 10 miesięcy roku akademickiego, z wyłączeniem
+    okresów urlopów od zajęć lub innych przerw udzielonych zgodnie z regulaminem studiów.
+  kluczowe:
+  - wypłacany w miesięcznych transzach
+  - okres do 10 miesięcy roku akademickiego
+  podzial: kontrola
+- id: P034
+  kategoria: prosta
+  pytanie: W jakim terminie kredytobiorca musi powiadomić bank o określonych okolicznościach i w jakiej formie?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art103b/ust4
+  odpowiedz: Kredytobiorca musi powiadomić bank o określonych okolicznościach w terminie 30 dni od ich zaistnienia, w formie
+    określonej w umowie.
+  kluczowe:
+  - 30 dni
+  - okoliczności
+  podzial: kontrola
+- id: P035
+  kategoria: prosta
+  pytanie: Co wpisuje się do księgi dyplomów ukończenia studiów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: rozporzadzenie-studia
+    jednostka: §19
+  odpowiedz: Do księgi dyplomów wpisuje się kolejny numer dyplomu, numer albumu, imiona i nazwisko studenta, rok urodzenia,
+    datę rozpoczęcia studiów, kierunek, poziom, profil i formę studiów, datę złożenia egzaminu dyplomowego oraz tytuł zawodowy.
+  kluczowe:
+  - kolejny, w ramach uczelni, numer dyplomu ukończenia studiów
+  - numer albumu
+  - imiona i nazwisko studenta
+  - rok urodzenia
+  - datę rozpoczęcia studiów
+  - kierunek, poziom, profil i formę studiów
+  - datę złożenia egzaminu dyplomowego
+  - tytuł zawodowy
+  podzial: kontrola
+- id: P036
+  kategoria: prosta
+  pytanie: Jak potwierdza się ważność legitymacji studenckiej co semestr?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: rozporzadzenie-studia
+    jednostka: §21/ust1
+  odpowiedz: Ważność legitymacji studenckiej potwierdza się co semestr poprzez wydanie certyfikatu studenta dla mLegitymacji
+    lub aktualizację danych w układzie scalonym i umieszczenie hologramu dla elektronicznej legitymacji studenckiej.
+  kluczowe:
+  - ważność legitymacji studenckiej potwierdza się co semestr
+  - wydanie certyfikatu studenta
+  podzial: kontrola
+- id: P037
+  kategoria: prosta
+  pytanie: Kiedy i jakie zmiany mogą być wprowadzane w programach studiów w trakcie cyklu kształcenia?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: rozporzadzenie-studia
+    jednostka: §7/ust5
+  odpowiedz: Zmiany w programach studiów mogą być wprowadzane z początkiem nowego cyklu kształcenia. W trakcie cyklu kształcenia
+    można wprowadzać zmiany w doborze treści kształcenia, uwzględniające najnowsze osiągnięcia naukowe, artystyczne lub zawodowe,
+    oraz zmiany konieczne do usunięcia nieprawidłowości stwierdzonych przez Polską Komisję Akredytacyjną lub dostosowania
+    programu do zmian w przepisach powszechnie obowiązujących.
+  kluczowe:
+  - Zmiany w programach studiów są wprowadzane z początkiem nowego cyklu kształcenia.
+  podzial: strojenie
+- id: C001
+  kategoria: czasowa
+  pytanie: Kto dokonuje zaliczenia zajęć i wpisu oceny końcowej do dokumentacji przebiegu studiów studenta?
+  stan_na: '2021-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §34/ust1
+  odpowiedz: Zaliczenia zajęć i wpisu oceny końcowej dokonuje koordynator zajęć lub upoważniony nauczyciel akademicki.
+  kluczowe:
+  - koordynator zajęć lub upoważniony nauczyciel akademicki
+  podzial: strojenie
+- id: C002
+  kategoria: czasowa
+  pytanie: Kto dokonuje zaliczenia zajęć i wpisu oceny końcowej do dokumentacji przebiegu studiów studenta?
+  stan_na: '2023-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §34/ust1
+  odpowiedz: Zaliczenia zajęć i wpisu oceny końcowej dokonuje koordynator zajęć.
+  kluczowe:
+  - koordynator zajęć
+  podzial: kontrola
+- id: C005
+  kategoria: czasowa
+  pytanie: Czy student innej uczelni realizujący część programu studiów na Politechnice Rzeszowskiej musi przestrzegać wszystkich
+    przepisów Regulaminu studiów Politechniki Rzeszowskiej, czy tylko tych dotyczących odbywanych przez niego studiów?
+  stan_na: '2023-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §1/ust3
+  odpowiedz: Student innej uczelni realizujący część programu studiów na Politechnice Rzeszowskiej obowiązany jest przestrzegać
+    tylko tych przepisów Regulaminu studiów Politechniki Rzeszowskiej, które dotyczą odbywanych przez niego studiów na Politechnice
+    Rzeszowskiej.
+  kluczowe:
+  - Studenta innej uczelni realizującego część programu studiów na Politechnice Rzeszowskiej obowiązują przepisy Regulaminu
+    w zakresie dotyczącym odbywanych przez niego studiów na Politechnice Rzeszowskiej.
+  podzial: strojenie
+- id: C006
+  kategoria: czasowa
+  pytanie: Czy student innej uczelni realizujący część programu studiów na Politechnice Rzeszowskiej musi przestrzegać wszystkich
+    przepisów Regulaminu studiów Politechniki Rzeszowskiej, czy tylko tych dotyczących odbywanych przez niego studiów?
+  stan_na: '2026-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §1/ust3
+  odpowiedz: Student innej uczelni realizujący część programu studiów na Politechnice Rzeszowskiej obowiązany jest przestrzegać
+    tych przepisów Regulaminu studiów Politechniki Rzeszowskiej, które dotyczą odbywanych przez niego studiów na Politechnice
+    Rzeszowskiej, z uwzględnieniem zasad regulujących wymianę międzynarodową lub krajową.
+  kluczowe:
+  - Postanowienia zdania poprzedniego stosuje się z uwzględnieniem zasad regulujących wymianę międzynarodową lub krajową.
+  podzial: strojenie
+- id: C009
+  kategoria: czasowa
+  pytanie: Czy dziekan wydziału przyjmującego musi zasięgnąć opinii koordynatora zajęć przed podjęciem decyzji o przeniesieniu
+    i uznaniu punktów ECTS?
+  stan_na: '2023-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §24/ust3
+  odpowiedz: Nie, dziekan nie musi zasięgać opinii koordynatora zajęć.
+  kluczowe:
+  - Decyzję o przeniesieniu i uznaniu punktów ECTS podejmuje dziekan wydziału przyjmującego na wniosek studenta po zapoznaniu
+    się z przedstawioną przez studenta dokumentacją z przebiegu studiów odbytych na innym kierunku studiów realizowanym na
+    PRz lub na innej uczelni.
+  podzial: strojenie
+- id: C010
+  kategoria: czasowa
+  pytanie: Czy dziekan wydziału przyjmującego musi zasięgnąć opinii koordynatora zajęć przed podjęciem decyzji o przeniesieniu
+    i uznaniu punktów ECTS?
+  stan_na: '2026-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §24/ust3
+  odpowiedz: Tak, dziekan może zasięgnąć opinii koordynatora zajęć.
+  kluczowe:
+  - Dziekan wydziału może się zwrócić o opinię do koordynatora zajęć.
+  podzial: strojenie
+- id: C013
+  kategoria: czasowa
+  pytanie: W jaki sposób dokumentowany jest przebieg studiów na Uczelni?
+  stan_na: '2021-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §32/ust1
+  odpowiedz: Przebieg studiów na Uczelni jest dokumentowany w protokołach zaliczenia zajęć sporządzanych w postaci wydruków
+    danych elektronicznych z USOS, kartach okresowych osiągnięć studenta sporządzanych w postaci wydruków danych elektronicznych
+    z USOS oraz w USOS.
+  kluczowe:
+  - protokołach zaliczenia zajęć sporządzanych w postaci wydruków danych elektronicznych z USOS
+  - kartach okresowych osiągnięć studenta sporządzanych w postaci wydruków danych elektronicznych z USOS
+  - USOS
+  podzial: strojenie
+- id: C014
+  kategoria: czasowa
+  pytanie: W jaki sposób dokumentowany jest przebieg studiów na Uczelni?
+  stan_na: '2023-10-21'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §32/ust1
+  odpowiedz: Przebieg studiów na Uczelni jest dokumentowany w kartach okresowych osiągnięć studenta sporządzanych w postaci
+    wydruków danych elektronicznych z USOS oraz elektronicznie w USOS.
+  kluczowe:
+  - kartach okresowych osiągnięć studenta sporządzanych w postaci wydruków danych elektronicznych z USOS
+  - elektronicznie w USOS
+  podzial: strojenie
+- id: C017
+  kategoria: czasowa
+  pytanie: Czy Rektor określa zakres obowiązków osób pełniących funkcje kierownicze w przypadku powołania lub odwołania?
+  stan_na: '2019-10-21'
+  przepisy:
+  - dzielo: statut
+    jednostka: §25/ust2
+  odpowiedz: Tak, Rektor określa zakres obowiązków osób pełniących funkcje kierownicze przy powołaniu i odwołaniu, z zastrzeżeniem
+    wskazanych przepisów.
+  kluczowe:
+  - Osoby pełniące funkcje kierownicze powołuje i odwołuje Rektor określając zakres ich obowiązków, z zastrzeżeniem § 16 ust.
+    5 i 7, § 17 ust. 5, § 24 ust. 5 oraz § 28 ust. 12 i 13.
+  podzial: strojenie
+- id: C018
+  kategoria: czasowa
+  pytanie: Czy Rektor określa zakres obowiązków osób pełniących funkcje kierownicze w przypadku powołania lub odwołania?
+  stan_na: '2021-05-21'
+  przepisy:
+  - dzielo: statut
+    jednostka: §25/ust2
+  odpowiedz: Tak, Rektor określa zakres obowiązków osób pełniących funkcje kierownicze przy powołaniu i odwołaniu, z zastrzeżeniem
+    wskazanych przepisów.
+  kluczowe:
+  - Osoby pełniące funkcje kierownicze powołuje i odwołuje Rektor, określając zakres ich obowiązków, z zastrzeżeniem § 16
+    ust. 7–9, § 17 ust. 5, § 24 ust. 5 oraz § 28 ust. 12.
+  podzial: kontrola
+- id: C021
+  kategoria: czasowa
+  pytanie: Jakie dodatkowe wymagania musi spełniać kandydat na rektora według nowej wersji przepisu?
+  stan_na: '2023-05-21'
+  przepisy:
+  - dzielo: statut
+    jednostka: §28/ust2
+  odpowiedz: Według wcześniejszej wersji przepisu, kandydat na rektora musi posiadać co najmniej stopień doktora habilitowanego
+    i nie ukończyć 67 roku życia do dnia rozpoczęcia kadencji oraz przestrzegać zasad etyki w nauce i pracy akademickiej.
+  kluczowe:
+  - Rektorem może zostać osoba posiadająca co najmniej stopień doktora habilitowanego
+  - która do dnia rozpoczęcia kadencji nie ukończyła 67 roku życia
+  - Od kandydata wymaga się przestrzegania zasad etyki w nauce i pracy akademickiej.
+  podzial: strojenie
+- id: C022
+  kategoria: czasowa
+  pytanie: Jakie dodatkowe wymagania musi spełniać kandydat na rektora według nowej wersji przepisu?
+  stan_na: '2025-04-21'
+  przepisy:
+  - dzielo: statut
+    jednostka: §28/ust2
+  odpowiedz: Według nowej wersji przepisu, kandydat na rektora musi spełniać wymagania określone w art. 20 ust. 1 pkt 1-7
+    ustawy Prawo o szkolnictwie wyższym i nauce oraz przestrzegać zasad etyki w nauce i pracy akademickiej.
+  kluczowe:
+  - Rektorem może zostać osoba posiadająca co najmniej stopień doktora habilitowanego oraz spełnia wymagania określone w art.
+    20 ust. 1 pkt 1-7 ustawy Prawo o szkolnictwie wyższym i nauce
+  - Od kandydata wymaga się przestrzegania zasad etyki w nauce i pracy akademickiej.
+  podzial: strojenie
+- id: C025
+  kategoria: czasowa
+  pytanie: Kiedy uznaje się, że student ukończył studia na kierunku farmacja?
+  stan_na: '2024-10-01'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art76/ust7
+  odpowiedz: Datą ukończenia studiów na kierunku farmacja jest data zaliczenia ostatniej wymaganej programem studiów praktyki.
+  kluczowe:
+  - w przypadku studiów na kierunkach farmacja i fizjoterapia – data zaliczenia ostatniej wymaganej programem studiów praktyki.
+  podzial: kontrola
+- id: C026
+  kategoria: czasowa
+  pytanie: Kiedy uznaje się, że student ukończył studia na kierunku farmacja?
+  stan_na: '2026-09-30'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art76/ust7
+  odpowiedz: Nie ma już osobnego przepisu dla kierunku farmacja – datą ukończenia studiów jest data złożenia egzaminu dyplomowego.
+  kluczowe:
+  - a w przypadku studiów na kierunkach lekarskim, lekarsko-dentystycznym i weterynarii – data złożenia ostatniego wymaganego
+    programem studiów egzaminu.
+  podzial: strojenie
+- id: C029
+  kategoria: czasowa
+  pytanie: Czy uwierzytelniane dokumenty wielostronicowe muszą być zszyte i opieczętowane w sposób uniemożliwiający wymianę
+    kart dokumentu?
+  stan_na: '2024-01-12'
+  przepisy:
+  - dzielo: rozporzadzenie-studia
+    jednostka: §27/ust2
+  odpowiedz: Tak, uwierzytelniane dokumenty wielostronicowe muszą być zszyte i opieczętowane w sposób uniemożliwiający wymianę
+    kart dokumentu.
+  kluczowe:
+  - Uwierzytelniane dokumenty wielostronicowe zszywa się i w miejscach zszycia opatruje pieczęcią urzędową uczelni, która
+    je wydała, w sposób uniemożliwiający wymianę kart dokumentu.
+  podzial: strojenie
+- id: C030
+  kategoria: czasowa
+  pytanie: Czy uwierzytelniane dokumenty wielostronicowe muszą być zszyte i opieczętowane w sposób uniemożliwiający wymianę
+    kart dokumentu?
+  stan_na: '2026-09-14'
+  przepisy:
+  - dzielo: rozporzadzenie-studia
+    jednostka: §27/ust2
+  odpowiedz: Tak, uwierzytelniane dokumenty wielostronicowe muszą być zszyte i opieczętowane w sposób uniemożliwiający wymianę
+    kart dokumentu.
+  kluczowe:
+  - Uwierzytelniane dokumenty wielostronicowe w postaci papierowej zszywa się i w miejscach zszycia opatruje się pieczęcią
+    urzędową uczelni, która je wydała, w sposób uniemożliwiający wymianę kart dokumentu.
+  podzial: kontrola
+- id: C033
+  kategoria: czasowa
+  pytanie: Czy Politechnika Rzeszowska pobiera opłaty za kształcenie cudzoziemców na studiach stacjonarnych w języku polskim?
+  stan_na: '2019-11-05'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §1/ust1
+  odpowiedz: Tak, Politechnika Rzeszowska pobiera opłaty za kształcenie cudzoziemców na studiach stacjonarnych w języku polskim,
+    z zastrzeżeniem ust. 5.
+  kluczowe:
+  - 5) kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, z zastrzeżeniem ust. 5.
+  podzial: strojenie
+- id: C034
+  kategoria: czasowa
+  pytanie: Czy Politechnika Rzeszowska pobiera opłaty za kształcenie cudzoziemców na studiach stacjonarnych w języku polskim?
+  stan_na: '2021-06-02'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §1/ust1
+  odpowiedz: Tak, Politechnika Rzeszowska pobiera opłaty za kształcenie cudzoziemców na studiach stacjonarnych w języku polskim.
+  kluczowe:
+  - 5) kształceniem cudzoziemców na studiach stacjonarnych w języku polskim.
+  podzial: strojenie
+- id: W001
+  kategoria: wieloprzepisowa
+  pytanie: Co się dzieje ze studentem, który nie złożył pracy dyplomowej w terminie określonym w regulaminie studiów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §49/ust3
+  - dzielo: regulamin-studiow
+    jednostka: §49/ust1
+  odpowiedz: Student, który nie złożył pracy dyplomowej w terminie określonym w regulaminie studiów, zostaje skreślony z listy
+    studentów z powodu niezłożenia pracy dyplomowej.
+  kluczowe:
+  - 3. Student, który nie złożył pracy lub nie zaliczył pracy dyplomowej w terminach określonych w ust. 1 lub 2 zostaje skreślony
+    z listy studentów z powodu niezłożenia pracy dyplomowej.
+  - 1. Student jest zobowiązany do złożenia pracy dyplomowej do końca sesji poprawkowej danego semestru.
+  podzial: kontrola
+- id: W002
+  kategoria: wieloprzepisowa
+  pytanie: Jak oblicza się ocenę końcową z pracy dyplomowej i jaka jest skala ocen na dyplomie ukończenia studiów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §48/ust13
+  - dzielo: regulamin-studiow
+    jednostka: §53/ust5
+  odpowiedz: 'Ocena końcowa z pracy dyplomowej jest średnią arytmetyczną oceny promotora i recenzenta, zgodnie z § 48 ust.
+    13 regulaminu studiów. Skala ocen na dyplomie ukończenia studiów jest określona w § 53 ust. 5 regulaminu studiów: dostateczny
+    3,0 (3,000–3,399), dostateczny plus 3,5 (3,400–3,799), dobry 4,0 (3,800–4,199), dobry plus 4,5 (4,200–4,599), bardzo dobry
+    5,0 (4,600–5,000).'
+  kluczowe:
+  - Ocenę końcową z pracy dyplomowej wpisuje dziekan. Ocena końcowa z pracy dyplomowej jest średnią arytmetyczną oceny promotora
+    i recenzenta. Przy ustalaniu oceny z pracy dyplomowej stosuje się skalę ocen określoną w § 53 ust. 5.
+  - 'Na dyplomie ukończenia studiów wyższych wpisuje się ocenę na podstawie ostatecznego wyniku studiów zgodnie z tabelą:
+    dostateczny 3,0 przy wyniku 3,000–3,399 plus dostateczny 3,5 przy wyniku 3,400–3,799 dobry 4,0 przy wyniku 3,800–4,199
+    plus dobry 4,5 przy wyniku 4,200–4,599 bardzo dobry 5,0 przy wyniku 4,600–5,000'
+  podzial: strojenie
+- id: W003
+  kategoria: wieloprzepisowa
+  pytanie: Czy osoba, która ukończyła studia pierwszego stopnia, może ubiegać się o stypendium socjalne, stypendium dla osób
+    niepełnosprawnych, zapomogę lub stypendium rektora po dniu 31 października roku, w którym ukończyła te studia?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §15
+  - dzielo: ustawa-pswin
+    jednostka: art86/ust1
+  odpowiedz: Nie, osoba, która ukończyła studia pierwszego stopnia, nie może ubiegać się o stypendium socjalne, stypendium
+    dla osób niepełnosprawnych, zapomogę lub stypendium rektora po dniu 31 października roku, w którym ukończyła te studia,
+    ponieważ zgodnie z przepisem A zachowuje prawa studenta tylko do tego dnia, z wyłączeniem prawa do świadczeń, o których
+    mowa w art. 86 ust. 1 pkt 1-4 ustawy.
+  kluczowe:
+  - Osoba, która ukończyła studia pierwszego stopnia, zachowuje prawa studenta do dnia 31 października roku, w którym ukończyła
+    te studia, z wyłączeniem prawa do świadczeń, o których mowa w art. 86 ust. 1 pkt 1-4 ustawy.
+  - '1. Student może ubiegać się o: 1) stypendium socjalne; 2) stypendium dla osób niepełnosprawnych; 3) zapomogę; 4) stypendium
+    rektora;'
+  podzial: strojenie
+- id: W004
+  kategoria: wieloprzepisowa
+  pytanie: Jakie są zasady zaliczania zajęć i semestrów w ramach Indywidualnej Organizacji Studiów (IOS) na Politechnice Rzeszowskiej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §21/ust9
+  - dzielo: regulamin-studiow
+    jednostka: §33/ust1
+  odpowiedz: Zaliczanie zajęć i semestrów w ramach IOS odbywa się na zasadach określonych w § 33-38 i § 41-42 regulaminu studiów,
+    co oznacza, że student musi zaliczyć wszystkie obowiązkowe zajęcia, w tym praktyki zawodowe, oraz zajęcia do wyboru określone
+    w programie studiów.
+  kluczowe:
+  - 9. Weryfikacja efektów uczenia się oraz zaliczenie poszczególnych zajęć i poszczególnych semestrów studiów wynikających
+    z IOS odbywa się na zasadach określonych w § 33-38 i § 41-42.
+  - 1. Student ma obowiązek zaliczenia w trakcie studiów wszystkich zajęć, w tym studenckich praktyk zawodowych, określonych
+    w programie studiów danego kierunku, poziomu i profilu oraz formy studiów jako obowiązkowe, a także zajęć do wyboru.
+  podzial: strojenie
+- id: W005
+  kategoria: wieloprzepisowa
+  pytanie: Jakie są warunki i procedura przeniesienia studenta z innej uczelni na Politechnikę Rzeszowską, w tym ustalenie
+    różnic programowych i semestru rozpoczęcia studiów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §23/ust10
+  - dzielo: regulamin-studiow
+    jednostka: §23/ust1
+  odpowiedz: Student może przenieść się z innej uczelni, w tym zagranicznej, na Politechnikę Rzeszowską, jeśli wypełnił wszystkie
+    obowiązki na poprzedniej uczelni i przedstawi potwierdzenie ich dopełnienia. Decyzję o przeniesieniu podejmuje rektor
+    po określeniu warunków przez dziekana przyjmującego, który ustala różnice programowe oraz semestr rozpoczęcia studiów
+    przez studenta.
+  kluczowe:
+  - Dziekan wydziału przyjmującego, wyrażając zgodę, o której mowa w ust. 1 i 2, określa jednocześnie semestr studiów, od
+    którego student rozpocznie studia, oraz ustala różnice programowe, a także sposób i termin ich uzupełnienia.
+  - Student może przenieść się z innej uczelni, w tym zagranicznej, zmienić kierunek studiów, zmienić specjalność w ramach
+    kierunku za pisemną zgodą dziekana przyjmującego, jeżeli wypełnił wszystkie obowiązki wynikające z przepisów obowiązujących
+    na uczelni lub na wydziale, który opuszcza i przedstawi potwierdzenie dopełnienia tych obowiązków. Decyzję w sprawie przeniesienia
+    z innej uczelni podejmuje rektor po wcześniejszym określeniu warunków przeniesienia w szczególności ustaleniu różnic programowych
+    przez dziekana przyjmującego. Warunki przeniesienia dziekan określa w formie pisemnej.
+  podzial: strojenie
+- id: W006
+  kategoria: wieloprzepisowa
+  pytanie: Co powinien zrobić student, jeśli nauczyciel akademicki nie ogłosi wyników zaliczenia lub egzaminu w wyznaczonym
+    terminie?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §33/ust6a
+  - dzielo: regulamin-studiow
+    jednostka: §33/ust6
+  odpowiedz: Student powinien zgłosić ten fakt prodziekanowi, a w przypadku gdy osobą przeprowadzającą zaliczenie lub egzamin
+    jest prodziekan lub dziekan, odpowiednio do dziekana lub prorektora ds. kształcenia.
+  kluczowe:
+  - W przypadku niedotrzymania przez nauczyciela akademickiego prowadzącego zajęcia lub przeprowadzającego egzamin terminów,
+    o których mowa w ust. 6 student może zgłosić ten fakt prodziekanowi, a w przypadku gdy osobą przeprowadzającą zaliczenie
+    lub egzamin jest prodziekan lub dziekan odpowiednio do dziekana lub prorektora ds. kształcenia.
+  - Wyniki zaliczeń i egzaminów nauczyciel akademicki prowadzący zajęcia lub przeprowadzający egzamin w trakcie semestru ogłasza
+    w ciągu 7 dni od dnia ich przeprowadzenia a w trakcie sesji egzaminacyjnej - w ciągu 3 dni od dnia ich przeprowadzenia.
+  podzial: kontrola
+- id: W007
+  kategoria: wieloprzepisowa
+  pytanie: Jakie warunki musi spełnić student, aby otrzymać stypendium rektora na podstawie osiągnięć w olimpiadach lub sporcie,
+    jeśli został przyjęty na studia w roku złożenia egzaminu maturalnego?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §39/ust1
+  - dzielo: regulamin-swiadczen
+    jednostka: §31/ust2
+  odpowiedz: Aby otrzymać stypendium rektora, student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego
+    musi być laureatem olimpiady międzynarodowej, laureatem lub finalistą olimpiady stopnia centralnego, albo medalistą co
+    najmniej współzawodnictwa sportowego o tytuł Mistrza Polski w danym sporcie.
+  kluczowe:
+  - Warunkiem otrzymania stypendium rektora na podstawie okoliczności, o których mowa w § 31 ust. 2, jest przyjęcie na studia
+    w roku złożenia egzaminu maturalnego.
+  - 'Stypendium rektora otrzymuje student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego, który jest:
+    1) laureatem olimpiady międzynarodowej albo laureatem lub finalistą olimpiady stopnia centralnego, o których mowa w przepisach
+    o systemie oświaty; 2) medalistą co najmniej współzawodnictwa sportowego o tytuł Mistrza Polski w danym sporcie, o którym
+    mowa w przepisach o sporcie.'
+  podzial: kontrola
+- id: W008
+  kategoria: wieloprzepisowa
+  pytanie: Jak długo przysługują świadczenia studentowi, który podjął jednolite studia magisterskie trwające 11 lub 12 semestrów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §6/ust5
+  - dzielo: regulamin-swiadczen
+    jednostka: §6/ust4
+  odpowiedz: Świadczenia przysługują przez łączny okres 14 semestrów (12 semestrów podstawowych plus 2 dodatkowe semestry
+    za jednolite studia magisterskie trwające 11 lub 12 semestrów).
+  kluczowe:
+  - 5. Łączny okres, o którym mowa w ust. 4, jest dłuższy o 2 semestry w przypadku, gdy student podjął jednolite studia magisterskie,
+    których czas trwania określony w przepisach prawa wynosi 11 albo 12 semestrów.
+  - '4. Łączny okres, przez który przysługują świadczenia, o których mowa w § 3 ust. 1 pkt 1–4 i § 5 ust. 1, wynosi 12 semestrów,
+    bez względu na ich pobieranie przez studenta, z zastrzeżeniem, że w ramach tego okresu świadczenia przysługują na studiach:
+    1) pierwszego stopnia – nie dłużej niż przez 9 semestrów; 2) drugiego stopnia – nie dłużej niż przez 7 semestrów.'
+  podzial: strojenie
+- id: W009
+  kategoria: wieloprzepisowa
+  pytanie: Czy student, który otrzymuje stypendium ministra za znaczące osiągnięcia naukowe lub artystyczne, może pobierać
+    inne świadczenia przez okres dłuższy niż 12 semestrów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §6/ust4
+  - dzielo: regulamin-swiadczen
+    jednostka: §5/ust1
+  odpowiedz: Nie, student nie może pobierać innych świadczeń przez okres dłuższy niż 12 semestrów, nawet jeśli otrzymuje stypendium
+    ministra za znaczące osiągnięcia naukowe lub artystyczne. Łączny okres, przez który przysługują świadczenia, wynosi 12
+    semestrów, bez względu na ich rodzaj.
+  kluczowe:
+  - Łączny okres, przez który przysługują świadczenia, o których mowa w § 3 ust. 1 pkt 1–4 i § 5 ust. 1, wynosi 12 semestrów,
+    bez względu na ich pobieranie przez studenta
+  - 'z zastrzeżeniem, że w ramach tego okresu świadczenia przysługują na studiach: 1) pierwszego stopnia – nie dłużej niż
+    przez 9 semestrów; 2) drugiego stopnia – nie dłużej niż przez 7 semestrów.'
+  - Student wykazujący się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami
+    sportowymi może otrzymać stypendium ministra właściwego do spraw szkolnictwa wyższego
+  podzial: strojenie
+- id: W010
+  kategoria: wieloprzepisowa
+  pytanie: Co się dzieje, gdy student złoży nieprawidłowo wypełniony lub niekompletny wniosek o przyznanie świadczenia i jakie
+    są konsekwencje nieusunięcia tych braków w wyznaczonym terminie?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §8/ust7
+  - dzielo: regulamin-swiadczen
+    jednostka: §13/ust4
+  odpowiedz: Jeśli student złoży nieprawidłowo wypełniony lub niekompletny wniosek o przyznanie świadczenia, rektor wzywa
+    go pisemnie do poprawienia wniosku lub usunięcia braków w terminie 7 dni od dnia otrzymania wezwania. W sprawach niecierpiących
+    zwłoki wezwanie może być dokonane telefonicznie lub za pomocą środków komunikacji elektronicznej. Nieusunięcie tych braków
+    w wyznaczonym terminie spowoduje pozostawienie wniosku bez rozpoznania.
+  kluczowe:
+  - 7. Ustalenie prawa do świadczeń studentowi, o którym mowa w ust. 5, następuje na zasadach określonych w niniejszym Regulaminie,
+    z uwzględnieniem § 12 ust. 5 i § 13 ust. 4-7.
+  - 4. W przypadku złożenia nieprawidłowo wypełnionego i/lub niekompletnego wniosku o przyznanie danego świadczenia rektor
+    wzywa pisemnie studenta ubiegającego się o świadczenie do poprawienia wniosku lub usunięcia braków w terminie 7 dni od
+    dnia otrzymania wezwania, z pouczeniem że nieusunięcie tych braków spowoduje pozostawienie wniosku bez rozpoznania. W
+    sprawach niecierpiących zwłoki wezwania można dokonać również telefonicznie, albo za pomocą środków komunikacji elektronicznej
+    na indywidualne studenckie konto pocztowe. Wzór wezwania określa załącznik nr 1 do niniejszego Regulaminu.
+  podzial: kontrola
+- id: W011
+  kategoria: wieloprzepisowa
+  pytanie: W jakich sytuacjach Rada Uczelni może wystąpić do Rektora o zmianę zarządzeń dotyczących gospodarki finansowej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §38/ust7
+  - dzielo: statut
+    jednostka: §38/ust5
+  odpowiedz: Rada Uczelni może wystąpić do Rektora o zmianę zarządzeń dotyczących gospodarki finansowej, jeśli są one niezgodne
+    z planem rzeczowo-finansowym lub naruszają przepisy prawa powszechnie obowiązującego.
+  kluczowe:
+  - Rada Uczelni występuje w trybie nadzoru do Rektora o zmianę zarządzeń, o których mowa w ust. 5, jeżeli są niezgodne z
+    planem rzeczowo-finansowym lub naruszają przepisy prawa powszechnie obowiązującego.
+  - Rada Uczelni sprawuje nadzór nad zarządzeniami Rektora dotyczącymi prowadzenia gospodarki finansowej w szczególności w
+    zakresie zgodności z planem rzeczowofinansowym.
+  podzial: strojenie
+- id: W012
+  kategoria: wieloprzepisowa
+  pytanie: Kto zatwierdza regulamin wyborów na Uczelni i jakie są zadania Uczelnianej Komisji Wyborczej?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §40/ust7
+  - dzielo: statut
+    jednostka: §40/ust5
+  odpowiedz: Regulamin wyborów na Uczelni wymaga zatwierdzenia przez Rektora. Do zadań Uczelnianej Komisji Wyborczej należy
+    m.in. ustalenie regulaminu wyborów, terminarza czynności wyborczych, utworzenie okręgów wyborczych, rozdział mandatów,
+    nadzór nad przebiegiem wyborów oraz stwierdzanie ważności wyborów.
+  kluczowe:
+  - Regulamin wyborów, o którym mowa w ust. 5 pkt 1, określający szczegółowe zasady przeprowadzania wyborów na Uczelni wymaga
+    zatwierdzenia przez Rektora.
+  - 'Do zadań Uczelnianej Komisji Wyborczej należy: 1) ustalenie regulaminu wyborów; 2) ustalenie terminarza czynności wyborczych;
+    3) utworzenie okręgów wyborczych w celu wyboru członków Kolegium Elektorów oraz członków Senatu; 4) rozdział mandatów
+    elektorskich na poszczególne okręgi wyborcze; 5) rozdział mandatów na poszczególne okręgi wyborcze w wyborach do Senatu;
+    6) sprawowanie nadzoru nad prawidłowym przebiegiem wyborów i prawidłowym zabezpieczeniem dokumentacji; 7) sprawowanie
+    nadzoru nad komisjami wyborczymi niższego szczebla i Kolegium Elektorów; 8) rozstrzyganie wątpliwości związanych z przebiegiem
+    wyborów; 9) ustalenie terminarza wyborów uzupełniających; 10) unieważnienie wyborów w przypadku stwierdzenia istotnych
+    nieprawidłowości w ich przebiegu; 11) stwierdzanie ważności wyborów i ogłaszanie wyników wyborów.'
+  podzial: strojenie
+- id: W013
+  kategoria: wieloprzepisowa
+  pytanie: Czy można zatrudnić na stanowisku profesora osobę, która uzyskała za granicą stopień naukowy lub tytuł zawodowy
+    nieuznany za równoważny z polskim, jeśli posiada znaczące osiągnięcia naukowe, artystyczne lub dydaktyczne?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: statut
+    jednostka: §53/ust7
+  - dzielo: statut
+    jednostka: §53/ust1
+  odpowiedz: Tak, można zatrudnić na stanowisku profesora osobę, która uzyskała za granicą stopień naukowy lub tytuł zawodowy
+    nieuznany za równoważny z polskim, jeśli posiada znaczące osiągnięcia naukowe, artystyczne lub dydaktyczne. Wniosek o
+    zatrudnienie w tym trybie opiniuje właściwa rada dyscypliny.
+  kluczowe:
+  - 7. Przy zatrudnianiu na stanowisku, o którym mowa w ust.1-4 osoby, która uzyskała za granicą stopień naukowy, stopień
+    w zakresie sztuki lub tytuł zawodowy, który nie został uznany za równoważny z odpowiednim polskim stopniem lub tytułem,
+    można odstąpić od określonych w ust. 1-4 wymagań w zakresie posiadania tytułu profesora, stopnia doktora lub tytułu zawodowego
+    magistra, magistra inżyniera albo równorzędnego, jeżeli zatrudniana osoba posiada znaczące osiągniecia naukowe, artystyczne
+    lub dydaktyczne.
+  - Wniosek o zatrudnienie w trybie, o którym mowa w zdaniu poprzednim, w tym w zakresie spełnienia wymogu posiadania znaczących
+    osiągnięć naukowych, artystycznych lub dydaktycznych opiniuje właściwa rada dyscypliny.
+  - 1. Na stanowisku profesora w grupie pracowników badawczo-dydaktycznych może być zatrudniona osoba posiadająca tytuł naukowy
+    profesora.
+  podzial: kontrola
+- id: W014
+  kategoria: wieloprzepisowa
+  pytanie: Czy osoba przyjęta na studia, która złożyła ślubowanie i zaakceptowała warunki odpłatności, ma prawo do zwrotu
+    opłaty w przypadku rezygnacji ze studiów lub innych określonych sytuacji?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §4/ust1
+  - dzielo: zasady-oplat
+    jednostka: zal1/tekst1
+  odpowiedz: Tak, osoba przyjęta na studia, która złożyła ślubowanie i zaakceptowała warunki odpłatności, ma prawo wnioskować
+    o zwrot wniesionej opłaty w całości lub w części w przypadku rezygnacji ze studiów, rezygnacji z realizacji zajęć nieobjętych
+    programem studiów, ostatecznego skreślenia z listy studentów lub korzystania z urlopu w trakcie semestru, na zasadach
+    określonych we właściwym zarządzeniu rektora.
+  kluczowe:
+  - Osoba przyjęta na studia składając ślubowanie potwierdza zapoznanie się z warunkami odpłatności za studia.
+  - Wzór oświadczenia o zapoznaniu się i akceptacji warunków odpłatności za studia na Politechnice Rzeszowskiej stanowi załącznik
+    nr 1 do niniejszego zarządzenia.
+  - ma prawo wnioskować o zwrot wniesionej opłaty w całości lub w części w przypadku rezygnacji ze studiów, rezygnacji z realizacji
+    zajęć nieobjętych programem studiów, ostatecznego skreślenia z listy studentów, korzystania z urlopu w trakcie semestru,
+    na zasadach określonych we właściwym zarządzeniu rektora.
+  podzial: kontrola
+- id: W015
+  kategoria: wieloprzepisowa
+  pytanie: Jakie dokumenty musi przedłożyć cudzoziemiec kontynuujący kształcenie, aby nie pobierano od niego opłat za studia?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: zasady-oplat
+    jednostka: §2/ust4
+  - dzielo: zasady-oplat
+    jednostka: §2/ust3
+  odpowiedz: Cudzoziemiec kontynuujący kształcenie musi przedłożyć aktualne dokumenty potwierdzające uprawnienie do nie wnoszenia
+    opłat oraz podpisać stosowne oświadczenie w dziekanacie wydziału nie później niż 7 dni przed rozpoczęciem zajęć w danym
+    semestrze.
+  kluczowe:
+  - Dokumenty, o których mowa w ust. 3 cudzoziemiec kontynuujący kształcenie przedkłada nie później niż w terminie 7 dni przed
+    rozpoczęciem zajęć w danym semestrze.
+  - Uczelnia nie pobiera opłat od cudzoziemców, o których mowa w ust. 2 pod warunkiem przedłożenia w dziekanacie wydziału
+    aktualnych dokumentów potwierdzających uprawnienie do nie wnoszenia opłat i podpisaniu stosownego oświadczenia.
+  podzial: strojenie
+- id: W016
+  kategoria: wieloprzepisowa
+  pytanie: Czy minister może przyznać nagrodę nauczycielowi akademickiemu zatrudnionemu w określonych typach uczelni za znaczące
+    osiągnięcia lub całokształt dorobku, i czy do tego procesu stosuje się przepisy Kodeksu postępowania administracyjnego?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art458/ust1
+  - dzielo: ustawa-pswin
+    jednostka: art362
+  odpowiedz: Tak, minister może przyznać nagrodę nauczycielowi akademickiemu zatrudnionemu w uczelni wojskowej, uczelni służb
+    państwowych, uczelni artystycznej, uczelni medycznej lub uczelni morskiej za znaczące osiągnięcia w zakresie działalności
+    naukowej, dydaktycznej, wdrożeniowej lub organizacyjnej albo za całokształt dorobku. Do przyznawania tych nagród nie stosuje
+    się przepisów Kodeksu postępowania administracyjnego.
+  kluczowe:
+  - Minister nadzorujący uczelnię może przyznać nauczycielowi akademickiemu zatrudnionemu w uczelni wojskowej, uczelni służb
+    państwowych, uczelni artystycznej, uczelni medycznej lub uczelni morskiej nagrodę, o której mowa w art. 362.
+  - Za znaczące osiągnięcia w zakresie działalności naukowej, dydaktycznej, wdrożeniowej lub organizacyjnej albo za całokształt
+    dorobku minister może przyznać nagrodę. Do przyznawania nagród nie stosuje się przepisów Kpa.
+  podzial: kontrola
+- id: W017
+  kategoria: wieloprzepisowa
+  pytanie: Jakie są konsekwencje dla uczelni, która stała się uczelnią zawodową, w kontekście dostosowania prowadzonego kształcenia
+    na studiach do wymagań ustawowych?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: ustawa-pswin
+    jednostka: art15/ust8
+  - dzielo: ustawa-pswin
+    jednostka: art14/ust1
+  odpowiedz: Uczelnia, która stała się uczelnią zawodową, musi dostosować prowadzone kształcenie na studiach do wymagań określonych
+    w art. 14 ust. 1 ustawy - Prawo o szkolnictwie wyższym i nauce, w terminie 12 miesięcy od dnia zaprzestania spełniania
+    warunku posiadania kategorii naukowej A+, A albo B+ w co najmniej 1 dyscyplinie naukowej albo artystycznej, albo od doręczenia
+    decyzji o zakwalifikowaniu do grupy uczelni zawodowych.
+  kluczowe:
+  - 8. Uczelnia, która stała się uczelnią zawodową, dostosowuje prowadzone kształcenie na studiach do wymagania określonego
+    w ust. 2, w terminie 12 miesięcy od dnia zaprzestania spełniania warunku, o którym mowa w art. 14 ust. 1, albo doręczenia
+    decyzji o zakwalifikowaniu do grupy uczelni zawodowych.
+  - 1. Uczelnia jest uczelnią akademicką, jeżeli prowadzi działalność naukową i posiada kategorię naukową A+, A albo B+ w
+    co najmniej 1 dyscyplinie naukowej albo artystycznej.
+  podzial: kontrola
+- id: K001
+  kategoria: potoczna
+  pytanie: Jakie warunki muszę spełnić, żeby dostać stypendium socjalne, jeśli mieszkam w DS-ie?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §28/ust2
+  odpowiedz: 'Aby otrzymać stypendium socjalne, musisz spełnić dwa warunki: 1) Twój dochód na osobę w rodzinie nie może przekraczać
+    kwoty określonej w ustawie o pomocy społecznej, 2) musisz mieszkać w DS-ie PRz, DS-ie innej uczelni lub innym obiekcie,
+    a dojazd z domu do PRz uniemożliwiałby lub utrudniał studiowanie.'
+  kluczowe:
+  - wysokość miesięcznego dochodu na osobę w rodzinie studenta nie przekracza kwoty określonej w art. 8 ust. 1 pkt 2 ustawy
+    z dnia 12 marca 2004 r. o pomocy społecznej
+  - 'student zamieszkuje: a) w domu studenckim PRz, b) w domu studenckim innej uczelni, c) w obiekcie innym niż dom studencki'
+  - dojazd studenta z miejsca stałego zamieszkania do PRz uniemożliwiałby lub w znacznym stopniu utrudniał studiowanie
+  podzial: kontrola
+  uwagi: „DS” = „dom studencki”
+- id: K002
+  kategoria: potoczna
+  pytanie: Kto może dostać stypendium rektorskie na pierwszym roku studiów?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §31/ust2
+  odpowiedz: Stypendium rektorskie może otrzymać student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego,
+    który jest laureatem olimpiady międzynarodowej, laureatem lub finalistą olimpiady stopnia centralnego, albo medalistą
+    co najmniej współzawodnictwa sportowego o tytuł Mistrza Polski.
+  kluczowe:
+  - Stypendium rektora
+  - pierwszy rok studiów
+  podzial: kontrola
+  uwagi: „rektorskie” = „stypendium rektora”
+- id: K003
+  kategoria: potoczna
+  pytanie: Czy mogę przenieść się z dziennych na zaoczne lub odwrotnie?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §23/ust2
+  odpowiedz: Tak, możesz przenieść się ze studiów stacjonarnych na niestacjonarne lub odwrotnie, jeśli uzyskasz pisemną zgodę
+    dziekana i wypełnisz wszystkie obowiązki na obecnych studiach.
+  kluczowe:
+  - przenieść się ze studiów stacjonarnych na studia niestacjonarne
+  - ze studiów niestacjonarnych na studia stacjonarne
+  - pisemnej zgody dziekana przyjmującego
+  - wypełnił wszystkie obowiązki wynikające z przepisów
+  podzial: strojenie
+  uwagi: „zaoczne” = „studia niestacjonarne”
+- id: K004
+  kategoria: potoczna
+  pytanie: Czy mogę dostać stypendium rektora, jeśli mam warun i realizuję go w bieżącym roku akademickim?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §31/ust7
+  odpowiedz: Tak, możesz ubiegać się o stypendium rektora, jeśli masz warun i realizujesz go w bieżącym roku akademickim za
+    zgodą dziekana.
+  kluczowe:
+  - stypendium rektora
+  podzial: strojenie
+  uwagi: „warun” = „powtarzanie zajęć”
+- id: K005
+  kategoria: potoczna
+  pytanie: Jak wygląda komis i kto w nim zasiada?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-studiow
+    jednostka: §38/ust3
+  odpowiedz: Egzamin komisyjny odbywa się przed komisją powołaną przez dziekana, w skład której wchodzi dziekan lub prodziekan
+    jako przewodniczący oraz dwóch członków wskazanych przez dziekana spośród nauczycieli akademickich będących specjalistami
+    z zakresu zajęć, z których odbywa się egzamin. W uzasadnionym przypadku dziekan może powołać dodatkowe osoby. Nauczyciel
+    akademicki, który wystawił kwestionowaną ocenę, uczestniczy jako obserwator bez prawa głosu.
+  kluczowe:
+  - Egzamin komisyjny odbywa się przed komisją powołaną przez dziekana.
+  - W skład komisji egzaminacyjnej wchodzi dziekan lub prodziekan jako przewodniczący oraz dwóch członków wskazanych przez
+    dziekana spośród nauczycieli akademickich będących specjalistami z zakresu zajęć, z których odbywa się egzamin komisyjny.
+  - W uzasadnionym przypadku dziekan może powołać w skład komisji dodatkowe osoby.
+  - W egzaminie komisyjnym bez prawa głosu, jako obserwator uczestniczy nauczyciel akademicki, który wystawił kwestionowaną
+    ocenę.
+  podzial: strojenie
+  uwagi: „komis” = „egzamin komisyjny”
+- id: K006
+  kategoria: potoczna
+  pytanie: Jakie są kryteria dochodowe, aby dostać socjal?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §25/ust1
+  odpowiedz: Aby otrzymać stypendium socjalne, miesięczny dochód na osobę w rodzinie studenta nie może przekraczać 45% minimalnego
+    wynagrodzenia za pracę ustalonego na rok poprzedzający rok akademicki.
+  kluczowe:
+  - 45% minimalnego wynagrodzenia za pracę
+  podzial: strojenie
+  uwagi: „socjal” = „stypendium socjalne”
+- id: K007
+  kategoria: potoczna
+  pytanie: Czy muszę coś złożyć, żeby potwierdzić, że nie mieszkam w akademiku?
+  stan_na: '2026-10-27'
+  przepisy:
+  - dzielo: regulamin-swiadczen
+    jednostka: §28/ust6
+  odpowiedz: Tak, musisz złożyć oświadczenie o miejscu zamieszkania, jeśli nie mieszkasz w akademiku.
+  kluczowe:
+  - W celu potwierdzenia faktu zamieszkania studenta w obiekcie innym niż dom studencki student jest obowiązany złożyć stosowne
+    oświadczenie o miejscu zamieszkania.
+  podzial: kontrola
+  uwagi: „akademik” = „dom studencki”

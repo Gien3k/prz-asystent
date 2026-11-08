@@ -1,0 +1,14 @@
+# Do obrazu trafia tylko kod i opis korpusu; dane i modele są montowane z serwera.
+.venv
+.git
+.env
+data
+models
+eval
+reports
+tests
+scripts
+deploy
+**/__pycache__
+**/*.egg-info
+.pytest_cache

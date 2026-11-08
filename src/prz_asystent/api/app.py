@@ -1,0 +1,295 @@
+"""API i aplikacja webowa asystenta.
+
+Uruchom z katalogu projektu (modele wyszukiwania wczytują się przy starcie, ok. 10–20 s):
+  .venv\\Scripts\\python.exe -I -m uvicorn prz_asystent.api.app:create_app --factory --port 8000
+
+Endpointy:
+  POST /api/pytanie            odpowiedź w JSON (czeka w kolejce)
+  POST /api/pytanie/strumien   to samo jako zdarzenia SSE: kolejka, etap, szkic, odpowiedz, blad, koniec
+  GET  /api/przepis            brzmienie przepisu na dzień
+  GET  /api/przepis/historia   kolejne brzmienia przepisu
+  GET  /api/os-czasu           dni, od których obowiązują nowe teksty dokumentów
+  GET  /api/stan               długość kolejki i model
+  GET  /dokumenty/{id}         lokalna kopia PDF dokumentu
+  GET  /logowanie, /logowanie/powrot, POST /wyloguj   logowanie kontem USOS (gdy LOGIN_REQUIRED=true)
+  GET  /api/rozmowy, GET|DELETE /api/rozmowy/{id}, DELETE /api/rozmowy   historia rozmów konta (przy logowaniu)
+
+Pytania podlegają limitowi z jednego adresu albo — przy logowaniu — konta (RATE_LIMIT na RATE_LIMIT_WINDOW_S sekund)
+i limitowi kolejki (QUEUE_LIMIT); zalogowana osoba ma w kolejce najwyżej jedno pytanie. Po przekroczeniu API odpowiada
+429 albo 503 z komunikatem po polsku i nagłówkiem Retry-After. Bez ważnej sesji API odpowiada 401, a strona główna
+pokazuje stronę logowania.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import json
+import logging
+import math
+import re
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+from datetime import date, timedelta
+from pathlib import Path
+from typing import Any
+
+from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse, HTMLResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, Field, field_validator
+
+from ..answering.assistant import Assistant
+from ..answering.question import Turn
+from ..config import Settings
+from ..corpus.sync import HISTORY_START
+from ..versions.store import DB_PATH
+from .auth import Login, Usos
+from .history import ID, History, new_id
+from .limits import RateLimiter, client_key, minutes
+from .logbook import Logbook
+from .views import TIMELINE_SLOT, Library, provision_at, provision_history, response_json, timeline, timeline_marks
+from .worker import Job, Worker
+
+STATIC_DIR = Path(__file__).parent / "static"
+log = logging.getLogger(__name__)
+_ASSET = re.compile(r'"(/static/[^"?]+\.(?:css|js))"')
+KEEPALIVE_S = 15  # komentarz SSE co tyle sekund, żeby pośrednicy nie zamykali czekającego połączenia
+
+
+class Static(StaticFiles):
+    """Pliki strony zawsze sprawdzane z serwerem (304, gdy bez zmian), żeby po aktualizacji nie został stary wygląd.
+    Wyjątki przeglądarka trzyma bez sprawdzania, także przy odświeżeniu (F5): arkusze i skrypty z odnośnika ze skrótem
+    treści („app.css?v=…”, nowa treść to nowy adres) i kroje pisma (nie zmieniają się; nowy krój to nowa nazwa pliku).
+    Bez tego przy każdym odświeżeniu tekst rysował się najpierw krojem zastępczym, a po chwili właściwym."""
+
+    def file_response(self, full_path: Any, stat_result: Any, scope: Any, *args: Any, **kwargs: Any) -> Any:
+        response = super().file_response(full_path, stat_result, scope, *args, **kwargs)
+        lasting = str(full_path).endswith(".woff2") or scope.get("query_string", b"").startswith(b"v=")
+        response.headers["Cache-Control"] = "public, max-age=31536000, immutable" if lasting else "no-cache"
+        return response
+
+
+def versioned_page(name: str) -> str:
+    """Strona z odnośnikami do CSS i JS opatrzonymi skrótem ich treści („app.css?v=…”): przeglądarka, która trzyma
+    stary arkusz w pamięci podręcznej, po aktualizacji pobierze nowy."""
+    html = (STATIC_DIR / name).read_text(encoding="utf-8")
+
+    def stamp(match: re.Match[str]) -> str:
+        path = STATIC_DIR / match.group(1).removeprefix("/static/")
+        version = hashlib.sha256(path.read_bytes()).hexdigest()[:10] if path.is_file() else "0"
+        return f'"{match.group(1)}?v={version}"'
+
+    return _ASSET.sub(stamp, html)
+
+
+class TurnIn(BaseModel):
+    pytanie: str = Field(max_length=1000)
+    rodzaj: str = "odpowiedz"
+    odpowiedz: str = Field("", max_length=4000)
+    dzien: date | None = None  # dzień stanu prawnego wybrany przy tym pytaniu
+
+
+class QuestionIn(BaseModel):
+    pytanie: str = Field(min_length=2, max_length=1000)
+    dzien: date | None = None
+    rocznik: str | None = Field(None, pattern=r"^\d{4}/\d{4}$")
+    historia: list[TurnIn] = Field(default_factory=list, max_length=10)
+    rozmowa: str | None = Field(None, pattern=ID.pattern)  # rozmowa w historii, do której dopisać wymianę
+
+    @field_validator("dzien")
+    @classmethod
+    def _within_history(cls, day: date | None) -> date | None:
+        if day is not None and not HISTORY_START <= day <= date.today() + timedelta(days=3 * 365):
+            raise ValueError(f"stan prawny jest dostępny od {HISTORY_START.isoformat()} do trzech lat naprzód")
+        return day
+
+
+def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logbook: Logbook | None = None,
+               settings: Settings | None = None, usos: Usos | None = None) -> FastAPI:
+    config = settings or Settings()
+    limiter = RateLimiter(config.rate_limit, config.rate_limit_window_s)
+    login = Login(config, usos) if config.login_required else None
+    # Historia jest przypisana do konta, więc działa tylko przy logowaniu (wspólny adres to nie jedna osoba).
+    chats = (History(config.history_db, config.history_days, config.history_limit, wal=config.history_wal)
+             if login else None)
+    active: dict[str, Job] = {}  # konto → jego pytanie w kolejce
+    # Strona logowania dostaje znaczniki osi czasu z bazy przy starcie (lifespan), więc oś nie starzeje się z kodem.
+    login_page = versioned_page("logowanie.html")
+    pages = {"index.html": versioned_page("index.html"), "logowanie.html": login_page}
+
+    @asynccontextmanager
+    async def lifespan(app: FastAPI) -> AsyncIterator[None]:
+        helper = assistant or Assistant()
+        library = Library(db_path, helper.searcher.catalog.short)
+        book = logbook or Logbook()
+
+        def answer(job: Job) -> dict[str, Any]:
+            response = helper.ask(job.question, job.day, job.cohort, history=job.history, progress=job.emit)
+            book.write(response)
+            data = response_json(response, library)
+            if chats is not None and job.owner and job.conversation:
+                try:
+                    saved = chats.append(job.owner, job.conversation, job.question,
+                                         job.day.isoformat() if job.day else None, data)
+                    if saved:  # także wcześniejsza rozmowa z tym samym pytaniem, którą ta odpowiedź zastąpiła
+                        data["rozmowa"] = saved
+                except Exception:  # odpowiedź jest ważniejsza niż jej zapis w historii
+                    log.exception("Nie udało się zapisać rozmowy w historii")
+            return data
+
+        app.state.assistant, app.state.library = helper, library
+        app.state.timeline = timeline(db_path, library.short)
+        pages["logowanie.html"] = login_page.replace(TIMELINE_SLOT, timeline_marks(app.state.timeline), 1)
+        app.state.worker = Worker(answer)
+        yield
+        app.state.worker.stop()
+        if login is not None:
+            await login.usos.close()
+
+    app = FastAPI(title="Asystent regulaminów PRz", lifespan=lifespan)
+
+    def account(request: Request) -> str:
+        """Klucz limitów: konto z sesji USOS albo — bez logowania — adres pytającego; bez sesji 401."""
+        if login is None:
+            return client_key(request, config.trust_forwarded_for)
+        found = login.account(request)
+        if found is None:
+            raise HTTPException(status_code=401, detail="Sesja wygasła. Zaloguj się ponownie.")
+        return found
+
+    def submit(body: QuestionIn, key: str) -> Job:
+        worker = app.state.worker
+        if worker.waiting >= config.queue_limit:
+            raise HTTPException(status_code=503, headers={"Retry-After": "60"},
+                                detail="W kolejce czeka teraz zbyt wiele pytań. Spróbuj ponownie za kilka minut.")
+        for done in [owner for owner, job in active.items() if not worker.holds(job)]:
+            del active[done]
+        # Wspólny adres (eduroam, akademik) nie oznacza jednej osoby, więc ta zasada dotyczy tylko kont.
+        if login is not None and key in active:
+            raise HTTPException(status_code=429, headers={"Retry-After": "30"},
+                                detail="Poprzednie pytanie jeszcze czeka w kolejce albo powstaje na nie odpowiedź. "
+                                       "Kolejne możesz zadać, gdy się zakończy.")
+        wait = limiter.wait(key)
+        if wait is not None:
+            whose = "na konto" if login is not None else "z tego adresu"
+            raise HTTPException(status_code=429, headers={"Retry-After": str(math.ceil(wait))},
+                                detail=f"Wyczerpano limit pytań {whose} ({config.rate_limit} w ciągu "
+                                       f"{round(config.rate_limit_window_s / 60)} min). Kolejne pytanie można zadać "
+                                       f"{minutes(wait)}.")
+        turns = [Turn(turn.pytanie, turn.rodzaj, turn.odpowiedz, turn.dzien) for turn in body.historia]
+        job = Job(body.pytanie.strip(), body.dzien, body.rocznik, turns, asyncio.get_running_loop())
+        if chats is not None:
+            # Nowa rozmowa albo cudza (identyfikator innego konta): zakładamy nową.
+            job.owner = key
+            job.conversation = body.rozmowa if body.rozmowa and chats.owner(body.rozmowa) in (None, key) \
+                else new_id()
+        worker.submit(job)
+        active[key] = job
+        return job
+
+    @app.post("/api/pytanie")
+    async def ask(body: QuestionIn, key: str = Depends(account)) -> dict[str, Any]:
+        job = submit(body, key)
+        try:
+            while True:
+                event, data = await job.events.get()
+                if event == "odpowiedz":
+                    return data
+                if event == "blad":
+                    raise HTTPException(status_code=500, detail=data["komunikat"])
+        finally:
+            app.state.worker.withdraw(job)
+
+    @app.post("/api/pytanie/strumien")
+    async def ask_stream(body: QuestionIn, key: str = Depends(account)) -> StreamingResponse:
+        job = submit(body, key)
+
+        async def events() -> AsyncIterator[str]:
+            try:
+                while True:
+                    try:
+                        event, data = await asyncio.wait_for(job.events.get(), timeout=KEEPALIVE_S)
+                    except TimeoutError:
+                        yield ": czekam\n\n"
+                        continue
+                    yield f"event: {event}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
+                    if event == "koniec":
+                        return
+            finally:  # także gdy przeglądarka zamknie połączenie: pytanie znika z kolejki
+                app.state.worker.withdraw(job)
+
+        return StreamingResponse(events(), media_type="text/event-stream",
+                                 headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+    @app.get("/api/przepis", dependencies=[Depends(account)])
+    async def provision(dzielo: str, jednostka: str, dzien: date | None = None) -> list[dict[str, Any]]:
+        found = provision_at(app.state.assistant.searcher.catalog, app.state.library, dzielo, jednostka,
+                             dzien or date.today())
+        if not found:
+            raise HTTPException(status_code=404, detail="Ten przepis nie obowiązuje w wybranym dniu.")
+        return found
+
+    @app.get("/api/przepis/historia", dependencies=[Depends(account)])
+    async def history(dzielo: str, jednostka: str) -> list[dict[str, Any]]:
+        return provision_history(app.state.assistant.searcher.catalog, app.state.library, dzielo, jednostka)
+
+    @app.get("/api/os-czasu", dependencies=[Depends(account)])
+    async def timeline_view() -> dict[str, Any]:
+        return {**app.state.timeline, "dzis": date.today().isoformat()}
+
+    @app.get("/api/stan")
+    async def status() -> dict[str, Any]:
+        return {"kolejka": app.state.worker.waiting, "model": app.state.assistant.llm.settings.llm_model,
+                "logowanie": login is not None, "historia": chats is not None,
+                "historia_dni": config.history_days}
+
+    def keeper(key: str = Depends(account)) -> tuple[History, str]:
+        if chats is None:
+            raise HTTPException(status_code=404, detail="Historia rozmów działa tylko po zalogowaniu.")
+        return chats, key
+
+    @app.get("/api/rozmowy")
+    async def conversations(owned: tuple[History, str] = Depends(keeper)) -> list[dict[str, str]]:
+        store, key = owned
+        return store.list(key)
+
+    @app.get("/api/rozmowy/{conversation}")
+    async def conversation(conversation: str, owned: tuple[History, str] = Depends(keeper)) -> dict[str, Any]:
+        store, key = owned
+        found = store.get(key, conversation)
+        if found is None:
+            raise HTTPException(status_code=404, detail="Nie ma takiej rozmowy w Twojej historii.")
+        return found
+
+    @app.delete("/api/rozmowy/{conversation}")
+    async def forget(conversation: str, owned: tuple[History, str] = Depends(keeper)) -> dict[str, int]:
+        store, key = owned
+        if not store.delete(key, conversation):
+            raise HTTPException(status_code=404, detail="Nie ma takiej rozmowy w Twojej historii.")
+        return {"usunieto": 1}
+
+    @app.delete("/api/rozmowy")
+    async def forget_all(owned: tuple[History, str] = Depends(keeper)) -> dict[str, int]:
+        store, key = owned
+        return {"usunieto": store.clear(key)}
+
+    @app.get("/dokumenty/{document:path}")
+    async def document(document: str, request: Request) -> FileResponse:
+        if login is not None and login.account(request) is None:  # odnośnik otwarty po wygaśnięciu sesji
+            raise HTTPException(status_code=303, headers={"Location": "/"})
+        path = app.state.library.pdf(document)
+        if path is None:
+            raise HTTPException(status_code=404, detail="Nie ma takiego dokumentu.")
+        return FileResponse(path, media_type="application/pdf",
+                            headers={"Content-Disposition": f"inline; filename=\"{path.name}\""})
+
+    @app.get("/", include_in_schema=False)
+    async def index(request: Request) -> HTMLResponse:
+        page = "index.html" if login is None or login.account(request) else "logowanie.html"
+        return HTMLResponse(pages[page], headers={"Cache-Control": "no-store"})
+
+    if login is not None:
+        app.include_router(login.router())
+    app.mount("/static", Static(directory=STATIC_DIR), name="static")
+    return app

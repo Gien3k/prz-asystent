@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Asystent regulaminów PRz</title>
+  <meta name="description" content="Odpowiedzi na pytania o studia na Politechnice Rzeszowskiej z cytatami z regulaminów, statutu i ustawy, według przepisów obowiązujących w wybranym dniu.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234b8d'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='white'%3E%C2%A7%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="/static/fonts/atkinson-hyperlegible-next-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/atkinson-hyperlegible-next-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/literata-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/literata-normal-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts/fonts.css">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" class="icon-sprite" aria-hidden="true">
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 4.5v15"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M10 11v6M14 11v6"/><path d="M6.5 7l.8 11.5a2 2 0 0 0 2 1.5h5.4a2 2 0 0 0 2-1.5L17.5 7"/><path d="M9.5 7V4.5h5V7"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 20H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3"/><path d="M16 16l4-4-4-4M20 12H9"/></symbol>
+  </svg>
+
+  <a class="skip" href="#pytanie">Przejdź do pola pytania</a>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="topbar-start">
+          <button type="button" class="icon-button" id="przelacz-historie" aria-controls="historia"
+            aria-expanded="false" aria-label="Historia rozmów" title="Historia rozmów" hidden>
+            <svg class="icon"><use href="#i-sidebar"/></svg>
+          </button>
+          <a class="brand" href="/">
+            <span class="prz-logo brand-logo" role="img" aria-label="Politechnika Rzeszowska"></span>
+            <span class="brand-name">Asystent regulaminów</span>
+          </a>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="button button-ghost" id="nowa" aria-label="Nowa rozmowa" hidden>
+            <svg class="icon"><use href="#i-plus"/></svg><span>Nowa rozmowa</span>
+          </button>
+          <div class="date-control">
+            <label for="dzien">Stan prawny na</label>
+            <input type="date" id="dzien" min="2019-10-01" required>
+            <button type="button" class="button button-ghost button-small" id="dzis">Dziś</button>
+          </div>
+          <form class="logout" id="wyloguj" method="post" action="/wyloguj" hidden>
+            <button type="submit" class="icon-button" aria-label="Wyloguj" title="Wyloguj">
+              <svg class="icon"><use href="#i-logout"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="timeline" id="os" hidden>
+        <div class="timeline-track"></div>
+      </div>
+    </header>
+
+    <div class="workspace" id="obszar">
+      <nav class="sidebar" id="historia" aria-labelledby="historia-tytul" hidden>
+        <h2 class="visually-hidden" id="historia-tytul">Historia rozmów</h2>
+        <div class="sidebar-head">
+          <button type="button" class="sidebar-new" id="nowa-rozmowa">
+            <svg class="icon"><use href="#i-plus"/></svg><span>Nowa rozmowa</span>
+          </button>
+        </div>
+        <div class="sidebar-list" id="rozmowy"></div>
+        <div class="sidebar-foot">
+          <button type="button" class="icon-button sidebar-clear" id="usun-historie" aria-label="Usuń całą historię"
+            title="Usuń całą historię">
+            <svg class="icon"><use href="#i-trash"/></svg>
+          </button>
+        </div>
+      </nav>
+
+      <div class="conversation">
+        <main class="thread" id="watek">
+          <div class="thread-inner">
+            <section class="welcome" id="wstep">
+              <h1>O co chcesz zapytać?</h1>
+              <p>Odpowiadam na pytania o studia, rekrutację, terminy sesji, opłaty, stypendia, akademiki, wyjazdy
+                w programie Erasmus+, szkołę doktorską, doktoraty i pracę na uczelni na podstawie regulaminów, zarządzeń,
+                statutu, porozumień o kwotach stypendiów i ustawy o szkolnictwie wyższym. Przy każdej
+                odpowiedzi znajdziesz brzmienie przepisów
+                i dokumenty źródłowe.
+                Datą w nagłówku sprawdzisz, jak przepisy brzmiały w dowolnym dniu od 1 października 2019 r.</p>
+              <ul class="suggestions" aria-label="Przykładowe pytania">
+                <li><button type="button" class="suggestion">Czy po pierwszym roku mogę wziąć urlop od zajęć bez podawania powodu?</button></li>
+                <li><button type="button" class="suggestion">Ile kosztuje semestr zaocznej informatyki pierwszego stopnia dla rocznika 2025/2026?</button></li>
+                <li><button type="button" class="suggestion">Jaką średnią trzeba mieć na dyplom z wyróżnieniem?</button></li>
+                <li><button type="button" class="suggestion">Co grozi za nieusprawiedliwione nieobecności na zajęciach?</button></li>
+              </ul>
+            </section>
+            <ol class="messages" id="rozmowa" aria-label="Rozmowa"></ol>
+          </div>
+        </main>
+
+        <form class="composer" id="formularz" novalidate>
+          <div class="composer-box">
+            <label class="visually-hidden" for="pytanie">Pytanie</label>
+            <textarea id="pytanie" rows="1" maxlength="1000" autocomplete="off"
+              placeholder="Zadaj pytanie o studia na PRz…"></textarea>
+            <button type="submit" class="send" id="zapytaj" aria-label="Wyślij pytanie" title="Wyślij pytanie (Enter)">
+              <svg class="icon"><use href="#i-send"/></svg>
+            </button>
+          </div>
+          <p class="composer-note">
+            <span id="status" role="status" aria-live="polite"></span>
+            <span>Odpowiedzi przygotowuje model językowy Bielik i mogą zawierać błędy. Wiążące jest brzmienie aktów prawnych.</span>
+          </p>
+        </form>
+      </div>
+
+      <aside class="panel" id="panel" hidden aria-labelledby="panel-tytul" tabindex="-1">
+        <div class="panel-head">
+          <div>
+            <h2 id="panel-tytul">Podstawa prawna</h2>
+            <p class="panel-sub" id="panel-podtytul"></p>
+          </div>
+          <button type="button" class="icon-button" id="zamknij" aria-label="Zamknij podstawę prawną" title="Zamknij (Esc)">
+            <svg class="icon"><use href="#i-close"/></svg>
+          </button>
+        </div>
+        <div class="panel-body" id="panel-tresc"></div>
+      </aside>
+      <div class="scrim" id="zaslona" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <dialog class="dialog" id="potwierdzenie" aria-labelledby="potwierdzenie-tytul">
+    <form method="dialog">
+      <h2 id="potwierdzenie-tytul">Usunąć całą historię?</h2>
+      <p>Wszystkie zapisane rozmowy znikną z serwera. Tego nie da się cofnąć.</p>
+      <p class="dialog-note">Historię widzisz tylko Ty. Rozmowy bez nowych pytań przez
+        <span id="historia-dni">90</span> dni i tak usuwamy automatycznie.</p>
+      <div class="dialog-actions">
+        <button type="submit" value="anuluj" class="button button-ghost">Anuluj</button>
+        <button type="submit" value="usun" class="button button-danger">Usuń historię</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

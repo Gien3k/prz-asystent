@@ -1,0 +1,38 @@
+# Sekrety i środowisko
+.env
+.venv/
+
+# Python
+__pycache__/
+build/
+*.egg-info/
+.pytest_cache/
+
+# Pliki modeli (pobierane przy wdrożeniu)
+models/
+
+# Zapisane odpowiedzi modelu (odtwarzalne, ale kosztowne do ponownego pobrania)
+data/cache/
+
+# Wyniki parsowania (odtwarzane poleceniem: python -m prz_asystent.structure parse)
+data/parsed/
+
+# Wyniki poszczególnych przebiegów ewaluacji (podsumowanie trafia do reports/ewaluacja-*.md)
+data/eval_runs/
+
+# Indeks wyszukiwania: lematy i wektory przepisów (odtwarzane przy pierwszym wyszukiwaniu)
+data/index/
+
+# Dziennik zapytań aplikacji (pytania użytkowników zostają na serwerze)
+data/logs/
+
+# Historia rozmów zalogowanych osób (dane osobowe: tylko na serwerze, nigdy w repozytorium)
+data/historia.sqlite*
+
+# Przełączniki wdrożenia na serwerze (HF_HUB_OFFLINE, HISTORY_WAL, LLM_GGUF): deploy/docker-compose.yml
+deploy/.env
+
+# Kopie dokumentów z BIP i baza wersji (decyzja 8.11.2026): na serwer razem z data/ (rsync), baza odtwarzana poleceniem
+# python -m prz_asystent.versions build. Część PDF-ów jest już tylko w web.archive.org: data/raw w kopii zapasowej.
+data/raw/
+data/korpus.sqlite

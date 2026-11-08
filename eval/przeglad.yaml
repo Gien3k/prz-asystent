@@ -1,0 +1,130 @@
+# Przegląd kandydatów z eval/kandydaci.yaml (Claude, 27.10.2026).
+# odrzucone: pytania zbyt ogólne, pary czasowe bez rzeczywistej różnicy w odpowiedzi, przepisy ustawy bez związku z PRz.
+# poprawki: krótkie, charakterystyczne fragmenty kluczowe zamiast całych zdań przepisu (odpowiedź poprawna, ale
+# sformułowana własnymi słowami, też ma je zawierać) oraz przeredagowane pytania.
+odrzucone:
+  - P011  # „cele kształcenia”: zbyt ogólne, student tak nie pyta
+  - P022  # organizacje na uczelni: odpowiedź oczywista
+  - C005  # § 1 ust. 3: różni się tylko zdaniem o wymianie międzynarodowej, odpowiedź taka sama
+  - C006
+  - C017  # Statut § 25 ust. 2: zmieniły się wyłącznie numery odesłań
+  - C018
+  - C025  # ustawa art. 76 ust. 7: farmacja i fizjoterapia, kierunki spoza PRz
+  - C026
+  - C029  # rozporządzenie § 27 ust. 2: dopisano tylko „w postaci papierowej”
+  - C030
+  - C033  # zasady opłat § 1 ust. 1: różnica tylko „z zastrzeżeniem ust. 5”
+  - C034
+  - W009  # błędna logika pytania (stypendium ministra a limit 12 semestrów)
+  - W016  # nagrody ministra dla uczelni wojskowych i medycznych: spoza PRz
+  - W017  # uczelnie zawodowe: spoza PRz
+poprawki:
+  P001: {kluczowe: [ponowne przyjęcie]}
+  P002: {kluczowe: [postępowania wyjaśniającego]}
+  P003: {kluczowe: [samodzielnego analizowania i wnioskowania]}
+  P004: {kluczowe: [§ 37]}
+  P005: {kluczowe: [zaliczenia wszystkich zajęć, zobowiązań wobec Uczelni]}
+  P006: {kluczowe: [niezaliczeniem zajęć, skreśleniem z listy studentów]}
+  P007: {kluczowe: [wymiar praktyki]}
+  P008: {kluczowe: [ślubowania]}
+  P009: {kluczowe: [zajęcia obieralne, równolegle w języku polskim]}
+  P010: {kluczowe: [bez wynagrodzenia, Jednolitego Systemu Antyplagiatowego]}
+  P012: {kluczowe: [uzasadnionych przypadkach, samorządu studenckiego]}
+  P013: {kluczowe: [uzasadnionych przypadkach]}
+  P014: {kluczowe: [za zgodą dziekana]}
+  P015: {kluczowe: [orzeczenie o niepełnosprawności]}
+  P016: {kluczowe: [bez rozpoznania]}
+  P017: {kluczowe: [orzeczenie o niepełnosprawności]}
+  P018: {kluczowe: [Igrzyskach Olimpijskich]}
+  P019: {kluczowe: [związane z kierunkiem studiów]}
+  P020: {kluczowe: [liczby punktów kwalifikacyjnych]}
+  P021: {kluczowe: [dwóch ostatnich semestrów]}
+  P023: {kluczowe: [trzech członków]}
+  P024: {kluczowe: [rozwój określonych dyscyplin naukowych]}
+  P025: {kluczowe: [1 stycznia]}
+  P026: {kluczowe: [po zaliczeniu pierwszego semestru]}
+  P027: {kluczowe: [nie może przekroczyć kosztów]}
+  P028: {kluczowe: [legitymacji studenckiej, domów studenckich]}
+  P029: {kluczowe: [cyklu kształcenia]}
+  P030: {kluczowe: [30 dni]}
+  P031: {kluczowe: [nauczycieli akademickich i studentów]}
+  P032: {kluczowe: [w formie pisemnej]}
+  P033: {kluczowe: [10 miesięcy]}
+  P034: {kluczowe: [30 dni]}
+  P035: {kluczowe: [numer albumu]}
+  P036: {kluczowe: [certyfikatu studenta]}
+  P037: {kluczowe: [z początkiem nowego cyklu kształcenia]}
+  C001: {kluczowe: [upoważniony nauczyciel akademicki]}
+  C002: {kluczowe: [koordynator zajęć]}
+  C009:
+    pytanie: Czy dziekan, decydując o uznaniu punktów ECTS z innego kierunku lub uczelni, może poprosić o opinię koordynatora zajęć?
+    odpowiedz: Według ówczesnego brzmienia dziekan decydował na wniosek studenta na podstawie dokumentacji przebiegu studiów; przepis nie przewidywał opinii koordynatora.
+    kluczowe: [na wniosek studenta]
+  C010:
+    pytanie: Czy dziekan, decydując o uznaniu punktów ECTS z innego kierunku lub uczelni, może poprosić o opinię koordynatora zajęć?
+    odpowiedz: Tak, dziekan wydziału może się zwrócić o opinię do koordynatora zajęć.
+    kluczowe: [opinię do koordynatora zajęć]
+  C013: {kluczowe: [protokołach zaliczenia zajęć]}
+  C014: {kluczowe: [elektronicznie w USOS]}
+  C021:
+    pytanie: Jakie wymagania musi spełniać kandydat na rektora Politechniki Rzeszowskiej?
+    kluczowe: [67 roku życia]
+  C022:
+    pytanie: Jakie wymagania musi spełniać kandydat na rektora Politechniki Rzeszowskiej?
+    kluczowe: [art. 20 ust. 1]
+  W001: {kluczowe: [skreślony z listy studentów, do końca sesji poprawkowej]}
+  W002: {kluczowe: [średnią arytmetyczną oceny promotora i recenzenta, '4,600–5,000']}
+  W003: {kluczowe: [31 października]}
+  W004: {kluczowe: [§ 33-38]}
+  W005: {kluczowe: [różnic programowych]}
+  W006: {kluczowe: [7 dni, prodziekanowi]}
+  W007: {kluczowe: [w roku złożenia egzaminu maturalnego, laureatem olimpiady]}
+  W008: {kluczowe: [2 semestry, 12 semestrów]}
+  W010: {kluczowe: [7 dni, bez rozpoznania]}
+  W011: {kluczowe: [planem rzeczowo-finansowym]}
+  W012: {kluczowe: [zatwierdzenia przez Rektora]}
+  W013: {kluczowe: [rada dyscypliny]}
+  W014: {kluczowe: [zwrot wniesionej opłaty]}
+  # W015: zarządzenie zmieniające z 2023 r. (naniesione w Etapie 4b) zmieniło termin na „7 dni przed dniem rozpoczęcia
+  # semestru”.
+  W015: {kluczowe: [7 dni przed dniem rozpoczęcia semestru], odpowiedz: 'Cudzoziemiec kontynuujący kształcenie
+    przedkłada w dziekanacie aktualne dokumenty potwierdzające uprawnienie do niewnoszenia opłat i podpisuje
+    oświadczenie, nie później niż 7 dni przed dniem rozpoczęcia semestru.'}
+  K001: {kluczowe: [domu studenckim PRz]}
+  K002: {kluczowe: [laureatem olimpiady]}
+  K003: {kluczowe: [pisemnej zgody dziekana]}
+  K004: {kluczowe: [za zgodą dziekana]}
+  K005: {kluczowe: [dziekan lub prodziekan jako przewodniczący]}
+  K006: {kluczowe: ['45% minimalnego wynagrodzenia']}
+  K007: {kluczowe: [oświadczenie o miejscu zamieszkania]}
+# Przepisy, które też trafnie odpowiadają na pytanie, choć nie są wzorcowe: liczą się do trafności cytatów, ale nie są
+# wymagane. Przegląd cytatów spoza wzorcowego paragrafu w odpowiedziach Bielika (Claude, Etap 7; tylko pytania
+# strojeniowe, kontrolne zostają bez zmian).
+# Etap C (8.11.2026): ustępy, które kontrola sąsiedniego ustępu (checks.neighbour_sources) dołączyła do podstawy, bo
+# zdanie odpowiedzi powtarza ich treść — sprawdzone ręcznie z tekstem przepisu (P001, P003, P015, P026, P028, W004,
+# E001). Wyjątek od zasady wyżej: w części kontrolnej (P001, P026, P028) to poprawka niepełnego wzorca, a nie
+# strojenie systemu — dopisujemy tylko przepis, który jest dosłownym źródłem zdania odpowiedzi; system się nie zmienia.
+dopuszczalne:
+  P001: [regulamin-studiow §6/ust1]  # kontrola; przyjęcie przez rekrutację według uchwały Senatu
+  P003: [ustawa-pswin art76/ust2, ustawa-pswin art76/ust3]  # definicja pracy dyplomowej; promotor ze stopniem doktora
+  P010: [ustawa-pswin art76/ust4]  # sprawdzanie pracy w Jednolitym Systemie Antyplagiatowym
+  P015: [regulamin-swiadczen §27, regulamin-swiadczen §12/ust3]  # ponowne ustalenie prawa do stypendium po zmianie
+  # sytuacji; prawo od miesiąca złożenia wniosku, bez wyrównania za poprzednie miesiące
+  P026: [zasady-oplat §26/ust2]  # kontrola; dokumenty potwierdzające trudną sytuację materialną
+  P028: [regulamin-studiow §9/ust3]  # kontrola; szczegółowe zasady i wysokość opłat w odrębnych przepisach
+  P017: [ustawa-pswin art89]  # stypendium dla osób niepełnosprawnych: wymagane orzeczenie
+  P023: [statut §45/ust4]  # wybór komisji skrutacyjnej
+  P027: [statut §70, regulamin-studiow §9]  # opłaty ustala Rektor na zasadach z ustawy
+  P032: [ustawa-pswin art60/ust1]  # studia wspólne z innymi podmiotami
+  C009: [regulamin-studiow §22/ust7, regulamin-studiow §34/ust2]  # uznawanie punktów ECTS przez dziekana
+  C013: [ustawa-pswin art74/ust1]
+  C014: [ustawa-pswin art74/ust1]
+  C021: [ustawa-pswin art24/ust1]  # ustawowe wymagania wobec kandydata na rektora
+  C022: [ustawa-pswin art24/ust1]
+  W003: [ustawa-pswin art109]  # prawa studenta do 31 października po ukończeniu studiów I stopnia
+  W004: [regulamin-studiow §20, regulamin-studiow §21/ust6]  # zasady IOS; IOS nie wydłuża studiów
+  W005: [regulamin-studiow §19/ust2]  # różnice programowe po przeniesieniu
+  K005: [regulamin-studiow §36/ust6]  # zaliczenie komisyjne
+  K006: [ustawa-pswin art87/ust2, regulamin-swiadczen §24/ust3]  # próg dochodowy i sposób liczenia dochodu
+  K101: [ustawa-pswin art85/ust1]  # prawo studenta do urlopu
+  E001: [regulamin-szkoly-doktorskiej §22/ust8]  # termin oceny śródokresowej ustala kierownik
