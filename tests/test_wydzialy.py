@@ -200,6 +200,18 @@ def test_form_from_another_matter_is_sent_back_and_removed():
     assert len(removed) == 1 and not form_problems("Złóż „Wniosek o urlop dziekański” w dziekanacie.", hint)
 
 
+def test_affirmative_answer_must_keep_consent_condition():
+    from prz_asystent.answering.checks import consent_problems
+
+    provision = ("7. O stypendium rektora może się ubiegać student skierowany na powtarzanie zajęć, który za zgodą "
+                 "dziekana realizuje powtarzane zajęcia w roku akademickim, na podstawie którego jest ustalane prawo.")
+    short = "Tak, może się ubiegać, zgodnie z § 31 ust. 7 regulaminu świadczeń [7]."
+    assert consent_problems(short, {7: provision}) == [
+        "przepis [7] stawia warunek „za zgodą dziekana” — odpowiedź twierdząca musi go podać, z odwołaniem [7]"]
+    assert not consent_problems("Tak, może, za zgodą dziekana [7].", {7: provision})
+    assert not consent_problems("Pracownicy pracują w systemie podstawowym [7].", {7: provision})
+
+
 def test_programme_and_course_aliases():
     programs = SimpleNamespace(names=["Automatyka i robotyka", "Informatyka", "Szkoła Doktorska", "Civil engineering",
                                       "Zarządzanie i inżynieria produkcji"])

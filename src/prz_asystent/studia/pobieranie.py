@@ -26,7 +26,7 @@ from pathlib import Path
 import httpx
 import yaml
 
-from .krk import BASE, SPIS_DIR, Plan, plan_rows
+from .krk import BASE, SPIS_DIR, Plan, plan_rows, programme_name
 
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 "
               "Safari/537.36")
@@ -169,7 +169,8 @@ def active_blocks(spis: dict[str, dict], faculties: Iterable[str] | None = None,
                 if block["S"] in seen or year not in active.get(block.get("stopien") or "", set()):
                     continue
                 seen.add(block["S"])
-                found.append(BlockRef(year, programme["W"], programme["K"], block["S"], programme["kierunek"],
+                found.append(BlockRef(year, programme["W"], programme["K"], block["S"],
+                                      programme_name(programme["kierunek"]),
                                       block.get("stopien"), block.get("forma"), block["blok"]))
     return found
 

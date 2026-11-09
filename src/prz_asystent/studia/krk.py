@@ -49,9 +49,14 @@ def faculties(page: str) -> list[tuple[str, str, str]]:
             if _param(query, "W") and not _param(query, "K")]
 
 
+def programme_name(name: str) -> str:
+    """Nazwa kierunku z wielkiej litery: KRK podaje kierunki WMT małą literą („zarządzanie i inżynieria produkcji”)."""
+    return name[:1].upper() + name[1:] if name else name
+
+
 def programmes(page: str) -> list[tuple[str, str, str]]:
-    """Strona wydziału: (zapytanie, kod kierunku K, nazwa); bez „powrót”."""
-    return [(query, _param(query, "K") or "", text(label)) for query, label in _LINK.findall(page)
+    """Strona wydziału: (zapytanie, kod kierunku K, nazwa z wielkiej litery); bez „powrót”."""
+    return [(query, _param(query, "K") or "", programme_name(text(label))) for query, label in _LINK.findall(page)
             if _param(query, "K") and not _param(query, "S")]
 
 

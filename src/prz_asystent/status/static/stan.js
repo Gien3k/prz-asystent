@@ -107,7 +107,9 @@ function renderActs(acts) {
       element("td", "muted", work.najnowszy_akt ? formatDate(work.najnowszy_akt) : "—"));
     have.append(row);
   }
-  $("#akty-mamy-summary").textContent = `Są w korpusie: ${acts.mamy_liczba} z ${acts.mamy.length} dzieł`;
+  // Dzieła korpusu z dokumentami (bez wykazu formularzy, który liczy się do aktów, ale jest w magazynie studiów).
+  const inCorpus = acts.mamy.filter((act) => act.status === "jest").length;
+  $("#akty-mamy-summary").textContent = `Są w korpusie: ${inCorpus} z ${acts.mamy.length} dzieł`;
 }
 
 function renderPrograms(programs) {
@@ -127,6 +129,12 @@ function renderPrograms(programs) {
   skipped.replaceChildren(...programs.pominiete.map((text) => element("li", null, text)));
   $("#pominiete-summary").textContent = `Pominięte pliki uchwał (skany bez tekstu): ${programs.pominiete.length}`;
   $("#pominiete-fold").hidden = !programs.pominiete.length;
+  const covered = programs.pokryte_z_krk || [];
+  $("#pokryte-krk").replaceChildren(...covered.map((text) => element("li", null, text)));
+  const skippedVariants = programs.cykle.reduce((sum, cycle) => sum + (cycle.pominiete_krk || 0), 0);
+  $("#krk-summary").textContent = `Pominięte (decyzja — pokryte z KRK): ${skippedVariants} wariantów bez danych ` +
+    `z uchwały z tekstem (skan albo uchwała spoza posiedzeń) przy komplecie planów i kart z KRK`;
+  $("#krk-fold").hidden = !covered.length;
 }
 
 const CYCLES = ["2023", "2024", "2025", "2026"];
@@ -140,10 +148,17 @@ function cycleCell(entry) {
     return cell;
   }
   const box = element("div", "cell");
+  const krk = entry.bip_pominiete || 0;  // warianty bez uchwały z tekstem, pokryte z KRK (decyzja)
   for (const [what, have, need] of [["plany", entry.bloki_pobrane, entry.bloki], ["karty", entry.karty_pobrane, entry.karty],
-    ["BIP", entry.bip_pobrane, entry.bip]]) {
+    ["BIP", entry.bip_pobrane, entry.bip - krk]]) {
     const line = element("div", "cell-line");
-    line.append(dot(statusOf(have, need)), element("span", "what", what), element("span", "count", `${number(have)}/${number(need)}`));
+    const mark = what === "BIP" && krk && !need ? dot("pominiete") : dot(statusOf(have, need));
+    line.append(mark, element("span", "what", what), element("span", "count", `${number(have)}/${number(need)}`));
+    if (what === "BIP" && krk) {
+      // Krótko, żeby nie zawijać wąskiej komórki; pełny opis w podpowiedzi.
+      line.querySelector(".count").textContent += ` +${krk}`;
+      line.title = `${krk} wariantów bez uchwały z tekstem — pokryte planami i kartami z KRK (decyzja)`;
+    }
     box.append(line);
   }
   cell.append(box);

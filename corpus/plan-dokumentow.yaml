@@ -55,8 +55,12 @@ akty:
 uchwaly_programowe:
   - cykl: "2026"
     posiedzenia: 30.04.2026 (21–24), 28.05.2026 (34–36), 30.06.2026 (46–50)
+    # Decyzja (9.11.2026): wariant bez danych z uchwały z tekstem (skan albo uchwała spoza tych posiedzeń) jest
+    # pominięty, gdy kierunek ma w tym cyklu komplet planów i kart z KRK — KRK jest głównym źródłem (decyzja 1).
+    pokryte_z_krk: true
 
-# D. Dokumenty wydziałowe: kategorie i sekcje stron wydziałów (null — brak sekcji pod typowym adresem, do ustalenia).
+# D. Dokumenty wydziałowe: kategorie i sekcje stron wydziałów (null — nieustalone; słownik z `pominiete` — sekcji nie ma
+# albo strona nie ma treści, sprawdzone ręcznie).
 kategorie:
   formularze: {nazwa: Formularze i wnioski, do_bazy: wykaz (tytuł i link)}
   praktyki: {nazwa: Praktyki, do_bazy: korpus z atrybutem wydziału}
@@ -77,8 +81,8 @@ wydzialy:
       praktyki: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
       praca_dyplomowa: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa
       egzamin_dyplomowy: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/weryfikacja-efektow-uczenia-sie
-      wybory: null
-      harmonogram: null
+      wybory: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
+      harmonogram: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
       dziekanat: https://wbisia.prz.edu.pl/wydzial/dziekanat
       rozklady: https://wbisia.prz.edu.pl/studenci/rozklady-zajec
   - skrot: WBMiL
@@ -90,7 +94,7 @@ wydzialy:
       praktyki: https://wbmil.prz.edu.pl/dla-studentow/praktyki-i-staze
       praca_dyplomowa: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa
       egzamin_dyplomowy: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie
-      wybory: null
+      wybory: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
       harmonogram: https://wbmil.prz.edu.pl/dla-studentow/egzaminy
       dziekanat: https://wbmil.prz.edu.pl/o-wydziale-/dziekanaty
       rozklady: https://wbmil.prz.edu.pl/dla-studentow/rozklady-zajec
@@ -104,7 +108,7 @@ wydzialy:
       praca_dyplomowa: https://wch.prz.edu.pl/studenci/prace-dyplomowe
       egzamin_dyplomowy: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy
       wybory: https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
-      harmonogram: null
+      harmonogram: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
       dziekanat: https://wch.prz.edu.pl/wydzial/dziekanat
       rozklady: https://wch.prz.edu.pl/studenci/plan-zajec
   - skrot: WEiI
@@ -132,7 +136,7 @@ wydzialy:
       egzamin_dyplomowy: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy
       wybory: {url: https://wmifs.prz.edu.pl/studenci/ogloszenia-dla-studentow/wybor-przedmiotow,
                pominiete: strona bez treści — tylko lista ogłoszeń (sprawdzone 9.11.2026)}
-      harmonogram: null
+      harmonogram: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
       dziekanat: https://wmifs.prz.edu.pl/wydzial/dziekanaty
       rozklady: https://wmifs.prz.edu.pl/studenci/rozklady-zajec
   - skrot: WMT
@@ -144,8 +148,8 @@ wydzialy:
       praktyki: https://wmt.prz.edu.pl/studenci/praktyki-i-staze
       praca_dyplomowa: https://wmt.prz.edu.pl/studenci/praca-dyplomowa
       egzamin_dyplomowy: https://wmt.prz.edu.pl/studenci/egzamin-dyplomowy
-      wybory: null
-      harmonogram: null
+      wybory: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
+      harmonogram: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
       dziekanat: https://wmt.prz.edu.pl/wydzial/dziekanaty
       rozklady: https://wmt.prz.edu.pl/studenci/rozklad-zajec
   - skrot: WZ
@@ -157,8 +161,8 @@ wydzialy:
       praktyki: https://wz.prz.edu.pl/studenci/praktyki-studenckie
       praca_dyplomowa: https://wz.prz.edu.pl/studenci/praca-dyplomowa
       egzamin_dyplomowy: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego
-      wybory: null
-      harmonogram: null
+      wybory: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
+      harmonogram: {url: null, pominiete: brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026)}
       dziekanat: https://wz.prz.edu.pl/wydzial/dziekanaty
       rozklady: https://wz.prz.edu.pl/studenci/rozklad-zajec
 

@@ -30,6 +30,11 @@ LEVEL_SHORT = {"pierwszego stopnia": "I", "drugiego stopnia": "II", "jednolite m
 FORM_SHORT = {"stacjonarne": "st", "niestacjonarne": "nst"}
 
 
+def programme_name(name: str) -> str:
+    """Nazwa kierunku z wielkiej litery (KRK podaje kierunki WMT małą literą: „zarządzanie i inżynieria produkcji”)."""
+    return name[:1].upper() + name[1:] if name else name
+
+
 def cycle_name(year: str) -> str:
     return f"{year}/{int(year) + 1}"
 
@@ -206,6 +211,9 @@ def _krk(plan: dict, studia: sqlite3.Connection | None, root: Path) -> dict:
     bip = _bip_programs(studia)
     # Programy z uchwał Senatu tylko dla cykli z planu (decyzja: z BIP bierzemy 2026/2027, starsze cykle — z KRK).
     bip_years = {str(item["cykl"]) for item in plan.get("uchwaly_programowe", [])}
+    # Cykle, w których wariant bez danych z uchwały (skan bez tekstu albo uchwała spoza posiedzeń z planu) jest
+    # pominięty, gdy kierunek ma w tym cyklu komplet planów i kart z KRK (decyzja 1: KRK głównym źródłem).
+    krk_years = {str(item["cykl"]) for item in plan.get("uchwaly_programowe", []) if item.get("pokryte_z_krk")}
     rows: dict[tuple[str, str], dict] = {}
     for year, data in spis.items():
         cycle = cycle_name(year)
@@ -214,7 +222,8 @@ def _krk(plan: dict, studia: sqlite3.Connection | None, root: Path) -> dict:
             faculty = aliases.get(programme["W"], programme["W"])
             key = (faculty, programme["K"])
             row = rows.setdefault(key, {"wydzial": faculty_short.get(faculty, faculty), "kod": faculty + programme["K"],
-                                        "kierunek": programme["kierunek"], "warianty": set(), "cykle": {}})
+                                        "kierunek": programme_name(programme["kierunek"]), "warianty": set(),
+                                        "cykle": {}})
             entry = row["cykle"].setdefault(year, {"bloki": 0, "bloki_pobrane": 0, "efekty_pobrane": 0,
                                                    "karty": set(), "warianty": set()})
             for block in programme["bloki"]:
@@ -240,10 +249,13 @@ def _krk(plan: dict, studia: sqlite3.Connection | None, root: Path) -> dict:
             cards_have = sum((card, cycle) in got["karty"] for card in entry["karty"])
             variants = sorted(entry["warianty"], key=str) if year in bip_years else []
             bip_have = sum((row["kod"], level, form, cycle) in bip for level, form in variants)
+            complete = entry["bloki_pobrane"] == entry["bloki"] and cards_have == cards
+            skipped = len(variants) - bip_have if year in krk_years and complete else 0
             cycles[year] = {"cykl": cycle, "bloki": entry["bloki"], "bloki_pobrane": entry["bloki_pobrane"],
                             "efekty_pobrane": entry["efekty_pobrane"], "karty": cards, "karty_pobrane": cards_have,
-                            "bip": len(variants), "bip_pobrane": bip_have}
-            for name in ("bloki", "bloki_pobrane", "efekty_pobrane", "karty", "karty_pobrane", "bip", "bip_pobrane"):
+                            "bip": len(variants), "bip_pobrane": bip_have, "bip_pominiete": skipped}
+            for name in ("bloki", "bloki_pobrane", "efekty_pobrane", "karty", "karty_pobrane", "bip", "bip_pobrane",
+                         "bip_pominiete"):
                 totals[name] += cycles[year][name]
         if not cycles:
             continue
@@ -255,7 +267,7 @@ def _krk(plan: dict, studia: sqlite3.Connection | None, root: Path) -> dict:
     return {"kierunki": result, "sumy": {"bloki": totals["bloki"], "bloki_pobrane": totals["bloki_pobrane"],
                                          "efekty_pobrane": totals["efekty_pobrane"], "karty": totals["karty"],
                                          "karty_pobrane": totals["karty_pobrane"], "bip": totals["bip"],
-                                         "bip_pobrane": totals["bip_pobrane"]},
+                                         "bip_pobrane": totals["bip_pobrane"], "bip_pominiete": totals["bip_pominiete"]},
             "spis": [{"cykl": cycle_name(year), "pobrano": data.get("pobrano")} for year, data in sorted(spis.items())],
             "magazyn": (root / STUDIA_DB).exists()}
 
@@ -276,15 +288,20 @@ def _resolutions(plan: dict, krk: dict, studia: sqlite3.Connection | None, root:
     if studia is not None and "zrodlo" in _tables(studia).get("programy", set()):
         counts = dict(studia.execute("select cykl, count(*) from programy where zrodlo like '%BIP%' group by cykl"))
     cycles = []
+    covered: list[str] = []
     for item in plan.get("uchwaly_programowe", []):
         year = str(item["cykl"])
         need = sum(row["cykle"].get(year, {}).get("bip", 0) for row in krk["kierunki"])
         have = sum(row["cykle"].get(year, {}).get("bip_pobrane", 0) for row in krk["kierunki"])
+        skipped = sum(row["cykle"].get(year, {}).get("bip_pominiete", 0) for row in krk["kierunki"])
+        covered += [f"{row['wydzial']} {row['kod']} {row['kierunek']} ({cycle_name(year)}): "
+                    f"{row['cykle'][year]['bip_pominiete']} z {row['cykle'][year]['bip']} wariantów"
+                    for row in krk["kierunki"] if row["cykle"].get(year, {}).get("bip_pominiete")]
         cycles.append({"cykl": cycle_name(year), "posiedzenia": item.get("posiedzenia", ""),
-                       "programy": counts.get(cycle_name(year), 0), "pokryte": have, "potrzebne": need,
-                       "status": status_of(have, need)})
+                       "programy": counts.get(cycle_name(year), 0), "pokryte": have, "potrzebne": need - skipped,
+                       "pominiete_krk": skipped, "status": status_of(have, need - skipped)})
     return {"cykle": cycles, "pokryte": sum(c["pokryte"] for c in cycles),
-            "potrzebne": sum(c["potrzebne"] for c in cycles), "pominiete": _skipped(root)}
+            "potrzebne": sum(c["potrzebne"] for c in cycles), "pominiete": _skipped(root), "pokryte_z_krk": covered}
 
 
 def _faculties(plan: dict, works: dict, corpus: sqlite3.Connection | None,

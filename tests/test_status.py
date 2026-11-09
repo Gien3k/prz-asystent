@@ -174,6 +174,25 @@ def test_state_counts_forms_topics_and_skipped_sections(tmp_path):
     assert state["krk"]["kierunki"][0]["zagadnienia"]
 
 
+def test_variants_without_resolution_covered_by_krk(tmp_path):
+    from prz_asystent.status.inventory import programme_name
+
+    root = project(tmp_path, studia=True)
+    plan = (root / "corpus" / "plan-dokumentow.yaml").read_text(encoding="utf-8")
+    plan = plan.replace('  - {cykl: "2026", posiedzenia: 30.06.2026}',
+                        '  - {cykl: "2026", posiedzenia: 30.06.2026, pokryte_z_krk: true}')
+    (root / "corpus" / "plan-dokumentow.yaml").write_text(plan, encoding="utf-8")
+    # 2026/2027: II stopień bez danych z uchwały; plany obu bloków są, a karty 1 i 2 — bez karty 3 (niepełne KRK).
+    assert collect(root, date(2026, 11, 8))["programy"]["cykle"][0]["potrzebne"] == 2
+    with sqlite3.connect(root / "data" / "studia.sqlite") as connection:
+        connection.execute("insert into karty values ('3', '2026/2027')")
+    state = collect(root, date(2026, 11, 8))
+    cycle = state["programy"]["cykle"][0]
+    assert (cycle["pokryte"], cycle["potrzebne"], cycle["pominiete_krk"], cycle["status"]) == (1, 1, 1, "jest")
+    assert state["programy"]["pokryte_z_krk"] == ["WEiI EF Informatyka (2026/2027): 1 z 2 wariantów"]
+    assert programme_name("zarządzanie i inżynieria produkcji") == "Zarządzanie i inżynieria produkcji"
+
+
 def test_status_app_serves_page_and_state(tmp_path):
     with TestClient(create_app(project(tmp_path))) as client:
         page = client.get("/")

@@ -138,6 +138,7 @@ def check(draft: Draft, listed: list[Source], context: str,
                   f"obowiązywać {day} r., i nie przedstawiaj ich jako obowiązujących" for day, group in future.items()]
     # Pytanie o jeden warunek („jaka średnia na dyplom z wyróżnieniem”), a przepis stawia kilka łącznie —
     # odpowiedź ma powiedzieć, że to nie jedyny warunek, i wymienić pozostałe. Samo polecenie Bielik pomijał.
+    to_repair += consent_problems(text, {number: by_number[number].hit.entry.text for number in citations})
     named: set[int] = set()  # przepisy, o których warunki już prosimy (kolejne kontrole ich nie powtarzają)
     # Przepis „spełni odpowiednio …” z punktem wskazanym dla sytuacji z pytania: o jego warunki prosi kontrola
     # wskazówki, a nie ogólne prośby o „istotę warunków” (te wskazywały pierwszy punkt, czyli inną sytuację).
@@ -356,6 +357,29 @@ def course_card_problems(text: str, hint: Hint) -> list[str]:
     z pamięci („student ma prawo do jednego terminu poprawkowego”)."""
     return [f"zdanie „{sentence[:120]}” podaje zasadę, której nie ma w karcie przedmiotu, bez odwołania do przepisu: "
             "usuń je albo powołaj się na przepis z listy z jego numerem" for sentence in _unsupported_rules(text, hint)]
+
+
+# Warunek zgody organu w przepisie („za zgodą dziekana”, „po uzyskaniu zgody rektora”) i zgoda w odpowiedzi
+# („za zgodą”, „zgoda dziekana”; nie „zgodnie z”).
+_CONSENT = re.compile(r"\b(?:za|po\s+uzyskaniu|po\s+wyrażeniu)\s+(?:uprzedniej\s+|pisemnej\s+)?zgod\w*\s+(?:\w+\s+)?"
+                      r"(?:dziekana|rektora|prorektora|promotora|kierownika|prowadzącego|rady|opiekuna)\w*",
+                      re.IGNORECASE)
+_CONSENT_GIVEN = re.compile(r"\bzgod(?:a|y|ą|zie|ę)\b|\bzgodzi\w*", re.IGNORECASE)
+_YES = re.compile(r"^\W*tak\b", re.IGNORECASE)
+
+
+def consent_problems(text: str, cited: dict[int, str]) -> list[str]:
+    """Odpowiedź twierdząca („Tak, …”) bez warunku zgody, który stawia cytowany przepis, jest za szeroka (ewaluacja:
+    P014 — „Tak, może ubiegać się o stypendium rektora…” bez „za zgodą dziekana” z § 31 ust. 7). Odpowiedzi
+    nietwierdzące pomijamy: tam zgoda bywa warunkiem innej sytuacji niż ta z pytania."""
+    if not _YES.match(text) or _CONSENT_GIVEN.search(text):
+        return []
+    for number, provision in cited.items():
+        found = _CONSENT.search(provision)
+        if found:
+            return [f"przepis [{number}] stawia warunek „{' '.join(found.group(0).split())}” — odpowiedź twierdząca "
+                    f"musi go podać, z odwołaniem [{number}]"]
+    return []
 
 
 # Nazwa formularza w cudzysłowie („Wniosek o …”, „Podanie o …”, „Oświadczenie …”).

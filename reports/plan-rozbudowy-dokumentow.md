@@ -215,7 +215,7 @@ w BIP (pominięte); wykaz formularzy jest w magazynie studiów. Strona „Stan d
 
 | Status | Cykl | Posiedzenia z uchwałami programowymi | Uwagi |
 |---|---|---|---|
-| ◐ | 2026/2027 | 30.04.2026 (21–24), 28.05.2026 (34–36), 30.06.2026 (46–50) | 50 programów w magazynie; 12 plików to skany (część WBMiL, WBIŚiA, WMT, WCh) — do pokrycia z KRK |
+| ◐ | 2026/2027 | 30.04.2026 (21–24), 28.05.2026 (34–36), 30.06.2026 (46–50) | 50 programów w magazynie; 38 wariantów bez uchwały z tekstem (12 plików to skany: część WBMiL, WBIŚiA, WMT, WCh) pominiętych — decyzja: pokryte z KRK, bo kierunek ma w cyklu komplet planów i kart; 9 wariantów WBMiL czeka na komplet kart |
 | ⬜ | 2025/2026 | 24.04.2025, 29.05.2025, 30.06.2025 | numery do spisania z BIP |
 | ⬜ | 2024/2025 | 25.04.2024 (10, 11), 23.05.2024 (14–18), 28.06.2024, 17.10.2024 (13) | tylko I stopień |
 | ⬜ | 2023/2024 | 30.03.2023 (15–17), 27.04.2023 (21–24), 25.05.2023 (29–40), 29.06.2023 (66–70), 21.12.2023 (82, 83) | tylko I stopień |
@@ -239,15 +239,15 @@ są potrzebne tylko z cykli 2025 i 2026. „Program BIP 2026/27” to obecny mag
 | WBIŚiA | Geodezja i planowanie przestrzenne | `BG` | I nst, I st, II nst, II st | 4 | 122 / 122 / 122 / 122 | ◐ II nst, II st | ✅ | ✅ | ✅ | ✅ |
 | WBIŚiA | Inżynieria środowiska | `BS` | I nst, I st, II nst, II st | 14 | 181 / 181 / 181 / 183 | ◐ I nst, I st | ✅ | ✅ | ✅ | ✅ |
 | WBIŚiA | Transport | `BTD` | I st | 2 | 59 / 61 / 60 / 60 | ⬜ | ✅ | ✅ | ✅ | ✅ |
-| WBMiL | Clean Energy | `MA` | II st | 2 | 29 / 29 / 29 / 29 | ⬜ | ✅ | ⬜ | ✅ | ⬜ |
-| WBMiL | Inżynieria mechaniczna | `MC` | I st | 4 | 74 / 74 / 74 / 74 | ⬜ | ✅ | ⬜ | ✅ | ✅ |
-| WBMiL | Inżynieria wzornictwa przemysłowego | `MW` | I st, II st | 3 | 89 / 70 / 70 / 70 | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| WBMiL | Inżynieria środków transportu | `MS` | I st, II st | 6 | 143 / 146 / 146 / 145 | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| WBMiL | Lotnictwo i kosmonautyka | `ML` | I st, II st | 11 | 263 / 263 / 247 / 247 | ⬜ | ✅ | ⬜ | ✅ | ✅ |
-| WBMiL | Mechanika i budowa maszyn | `MM` | I nst, I st, II nst, II st | 37 | 413 / 413 / 413 / 413 | ⬜ | ✅ | ⬜ | ✅ | ✅ |
-| WBMiL | Mechatronika | `ME` | I st, II st | 4 | 93 / 93 / 93 / 93 | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| WBMiL | Nowoczesne materiały lotnicze | `MN` | I st, II st | 2 | 68 / — / — / — | ⬜ | ✅ | ⬜ | ✅ | ⬜ |
-| WBMiL | Zarządzanie i inżynieria produkcji | `MP` | I nst, I st, II nst, II st | 16 | 294 / 276 / 274 / 274 | ✅ | ✅ | ⬜ | ✅ | ✅ |
+| WBMiL | Clean Energy | `MA` | II st | 2 | 29 / 29 / 29 / 29 | ⬜ | ✅ | ✅ | ✅ | ⬜ |
+| WBMiL | Inżynieria mechaniczna | `MC` | I st | 4 | 74 / 74 / 74 / 74 | ⬜ | ✅ | ◐ | ✅ | ✅ |
+| WBMiL | Inżynieria wzornictwa przemysłowego | `MW` | I st, II st | 3 | 89 / 70 / 70 / 70 | ✅ | ✅ | ◐ | ✅ | ✅ |
+| WBMiL | Inżynieria środków transportu | `MS` | I st, II st | 6 | 143 / 146 / 146 / 145 | ✅ | ✅ | ◐ | ✅ | ✅ |
+| WBMiL | Lotnictwo i kosmonautyka | `ML` | I st, II st | 11 | 263 / 263 / 247 / 247 | ⬜ | ✅ | ◐ | ✅ | ✅ |
+| WBMiL | Mechanika i budowa maszyn | `MM` | I nst, I st, II nst, II st | 37 | 413 / 413 / 413 / 413 | ⬜ | ✅ | ◐ | ✅ | ✅ |
+| WBMiL | Mechatronika | `ME` | I st, II st | 4 | 93 / 93 / 93 / 93 | ✅ | ✅ | ◐ | ✅ | ✅ |
+| WBMiL | Nowoczesne materiały lotnicze | `MN` | I st, II st | 2 | 68 / — / — / — | ⬜ | ✅ | ◐ | ✅ | ⬜ |
+| WBMiL | Zarządzanie i inżynieria produkcji | `MP` | I nst, I st, II nst, II st | 16 | 294 / 276 / 274 / 274 | ✅ | ✅ | ◐ | ✅ | ✅ |
 | WCh | Biotechnologia | `CH` | I st, II nst, II st | 10 | 183 / 182 / 182 / 182 | ⬜ | ✅ | ✅ | ✅ | ✅ |
 | WCh | Chemical Engineering and Technology | `CCE` | I st | 2 | 58 / 58 / 58 / 58 | ⬜ | ✅ | ✅ | ✅ | ⬜ |
 | WCh | Inżynieria chemiczna i procesowa | `CP` | I st | 3 | 63 / 62 / 62 / 62 | ⬜ | ✅ | ✅ | ✅ | ✅ |
@@ -265,13 +265,13 @@ są potrzebne tylko z cykli 2025 i 2026. „Program BIP 2026/27” to obecny mag
 | WMiFS | Inżynieria i analiza danych | `FDP` | I st, II st | 3 | 80 / 95 / 92 / 91 | ◐ I st | ✅ | ✅ | ✅ | ✅ |
 | WMiFS | Inżynieria w medycynie | `FI` | I st, II st | 2 | 69 / 75 / 91 / 99 | ◐ I st | ✅ | ✅ | ✅ | ✅ |
 | WMiFS | Matematyka | `FK` | I st, II st | 21 | 110 / 77 / 77 / 78 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| WZ | Bezpieczeństwo wewnętrzne | `ZB` | I nst, I st, II nst, II st | 19 | 288 / 288 / 290 / 290 | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| WZ | Finanse i rachunkowość | `ZF` | I nst, I st | 12 | 177 / 167 / 141 / 141 | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| WZ | Finanse i rachunkowość | `ZFP` | II nst, II st | 8 | 96 / 88 / 86 / 86 | ✅ | ✅ | ⬜ | ✅ | ✅ |
-| WZ | Inżynieria procesów biznesowych | `ZIZ` | I nst, I st | 6 | 165 / 165 / 163 / 163 | ⬜ | ✅ | ⬜ | ✅ | ⬜ |
-| WZ | Logistyka | `ZL` | I nst, I st, II nst, II st | 16 | 218 / 240 / 264 / 264 | ◐ II nst, II st | ✅ | ⬜ | ✅ | ✅ |
-| WZ | Modern Management | `ZME` | I st, II st | 6 | 47 / 47 / 47 / — | ⬜ | ✅ | ⬜ | ✅ | ✅ |
-| WZ | Zarządzanie | `ZZ` | I nst, I st, II nst, II st | 26 | 394 / 394 / 394 / 397 | ✅ | ✅ | ⬜ | ✅ | ✅ |
+| WZ | Bezpieczeństwo wewnętrzne | `ZB` | I nst, I st, II nst, II st | 19 | 288 / 288 / 290 / 290 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| WZ | Finanse i rachunkowość | `ZF` | I nst, I st | 12 | 177 / 167 / 141 / 141 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| WZ | Finanse i rachunkowość | `ZFP` | II nst, II st | 8 | 96 / 88 / 86 / 86 | ✅ | ✅ | ✅ | ✅ | ✅ |
+| WZ | Inżynieria procesów biznesowych | `ZIZ` | I nst, I st | 6 | 165 / 165 / 163 / 163 | ⬜ | ✅ | ✅ | ✅ | ⬜ |
+| WZ | Logistyka | `ZL` | I nst, I st, II nst, II st | 16 | 218 / 240 / 264 / 264 | ◐ II nst, II st | ✅ | ✅ | ✅ | ✅ |
+| WZ | Modern Management | `ZME` | I st, II st | 6 | 47 / 47 / 47 / — | ⬜ | ✅ | ✅ | ✅ | ✅ |
+| WZ | Zarządzanie | `ZZ` | I nst, I st, II nst, II st | 26 | 394 / 394 / 394 / 397 | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 Stan programów z BIP 2026/27: 14 kierunków w pełni (✅), 9 częściowo (◐) i 17 wcale (⬜). Wśród tych ostatnich są
 kierunki ze skanów (WCh, WMT, Lotnictwo i kosmonautyka, Mechanika i budowa maszyn) oraz kierunki, których uchwał
@@ -289,8 +289,7 @@ programy. Strony KRK „H”, „T” i „W” to aliasy wydziałów F i Z (te 
 
 ### D. Dokumenty wydziałowe
 
-Sekcje znalezione na stronach wydziałów 8.11.2026. Kreska oznacza, że wydział nie ma takiej sekcji pod typowym
-adresem i trzeba to sprawdzić ręcznie.
+Sekcje znalezione na stronach wydziałów 8.11.2026, sprawdzone ponownie 9.11.2026.
 
 | Kategoria | WEiI | WZ | WCh | WBIŚiA | WMiFS | WMT | WBMiL | Do bazy jako |
 |---|---|---|---|---|---|---|---|---|
@@ -298,16 +297,18 @@ adresem i trzeba to sprawdzić ręcznie.
 | praktyki (zasady wydziałowe i kierunkowe) | ✅ | ✅ | ✅ | ✅ (+ praktyka architektoniczna) | ✅ | ✅ | ✅ | korpus z atrybutem wydziału |
 | praca dyplomowa (procedury, wytyczne, szablony) | ✅ | ✅ | ✅ | ✅ (+ wytyczne Architektury) | ✅ | ✅ | ✅ | korpus albo informacja jednostki |
 | egzamin dyplomowy (procedura i wykaz zagadnień na kierunek) | ✅ inż. i mgr | ✅ zagadnienia | ✅ | ✅ | ✅ | ✅ | ✅ „zagadnienia do weryfikacji efektów” | osobna tabela: zagadnienia na kierunek |
-| wybory specjalności i przedmiotów (zasady, terminy) | pominięte¹ | — | ✅ | — | pominięte¹ | — | — | informacja jednostki |
-| harmonogram obron i terminy egzaminów | ✅ | — | — | — | — | — | ✅ „egzaminy” | informacja jednostki (bieżący semestr) |
+| wybory specjalności i przedmiotów (zasady, terminy) | pominięte¹ | pominięte² | ✅ | pominięte² | pominięte¹ | pominięte² | pominięte² | informacja jednostki |
+| harmonogram obron i terminy egzaminów | ✅ | pominięte² | pominięte² | pominięte² | pominięte² | pominięte² | ✅ „egzaminy” | informacja jednostki (bieżący semestr) |
 | dziekanat (godziny, kontakt), prodziekani | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | informacja jednostki |
 | rozkłady zajęć | link | link | link | link | link | link | link | tylko link (plan zajęć zmienia się co tydzień) |
 | ogłoszenia | pomijamy | | | | | | | — |
 
 ¹ Strona bez treści: tylko lista ogłoszeń o terminach wyborów (sprawdzone 9.11.2026).
+² Brak sekcji na stronie wydziału (menu „dla studentów” sprawdzone 9.11.2026).
 
 Stan 9.11.2026: 38 z 38 sekcji. Zamiast 30 sekcji z 8.11 jest 38, bo sprawdzenie stron wydziałów znalazło dziekanaty
-wszystkich 7 wydziałów oraz egzamin dyplomowy WZ, WCh i WBIŚiA. Dwie sekcje są pominięte (wybory WEiI i WMiFS).
+wszystkich 7 wydziałów oraz egzamin dyplomowy WZ, WCh i WBIŚiA. Pominiętych jest 11 sekcji: 2 strony bez treści
+(wybory WEiI i WMiFS) i 9, których wydziały nie mają. Strona „Stan danych” nie pokazuje już „sekcja nieustalona”.
 
 ### E. Integracje i słowniki
 
@@ -332,8 +333,8 @@ wszystkich 7 wydziałów oraz egzamin dyplomowy WZ, WCh i WBIŚiA. Dwie sekcje s
 1. **Magazyn studiów i plany z KRK dla czterech cykli** — zrobione 9.11.2026 (sekcja „Stan wdrożenia”).
 2. **Mapowanie USOS → KRK i wybór bloku w profilu** — zrobione 9.11.2026.
 3. **Karty przedmiotów** — parser, FTS5, karta „Karta przedmiotu” i pobieranie w locie zrobione; komplet kart
-   pobrany dla WEiI i WMiFS (9.11), a w Etapie H dla WCh, WMT i WBIŚiA. Pozostałe wydziały (WZ, WBMiL) — kolejnym
-   pobraniem albo w trakcie odpowiedzi.
+   pobrany dla WEiI i WMiFS (9.11), a w Etapie H dla WCh, WMT, WBIŚiA i WZ. WBMiL — pobieranie w toku
+   (`studia karty --wydzialy M`, wznawialne); brakującą kartę aplikacja pobiera też w trakcie odpowiedzi.
 4. **Dokumenty wydziałowe** — zrobione 9.11.2026 (Etap H): praktyki, dyplomowanie, egzamin dyplomowy, wybory,
    harmonogramy i dziekanaty 7 wydziałów w korpusie z atrybutem wydziału; wykaz formularzy (decyzja 3) i zagadnienia
    na egzamin dyplomowy w magazynie studiów.
@@ -380,12 +381,12 @@ Pobieranie przebiegło bez błędów (nagłówek przeglądarki, przerwa 1,5–4 
 
 | Element | Stan |
 |---|---|
-| Strona „Stan danych” | akty 42/42, sekcje wydziałów 38/38, integracje i pozycje spoza KRK 7/7, plany 968/968, efekty 968/968, karty 8718/18 154, programy z uchwał 50/97 |
+| Strona „Stan danych” | akty 42/42, sekcje wydziałów 38/38 (11 pominiętych z podanym powodem), integracje i pozycje spoza KRK 7/7, plany 968/968, efekty 968/968, karty 17 405/18 154 (brakuje tylko części WBMiL), programy z uchwał 50/59 (38 wariantów pominiętych — pokryte z KRK; 9 wariantów WBMiL czeka na karty) |
 | Wykaz formularzy | 319 pozycji 7 wydziałów i stron świadczeń, w tym 142 wzory ogólnouczelniane; karta „Formularze” w odpowiedzi |
 | Dokumenty wydziałowe | 29 dzieł (praktyki, dyplomowanie, egzamin dyplomowy, wybory, harmonogramy, dziekanaty), 96 dokumentów, 537 przepisów; osobna pula kandydatów i −6 pkt dla dokumentów innego wydziału albo przy nieznanym wydziale |
 | Zagadnienia na egzamin dyplomowy | 5028 zagadnień, 51 par (kierunek, stopień), 33 kierunki; pliki i strony wydziałów, moduł zagadnień dyplomowych KRK (tylko WEiI ma w nim treść) |
 | Efekty kierunkowe | 968 bloków, 37 396 efektów |
-| Karty przedmiotów | komplet dla WEiI, WMiFS, WCh, WMT i WBIŚiA: 8718 par (przedmiot, cykl); WZ (4570) i WBMiL (4866) — w trakcie odpowiedzi albo `studia karty --wydzialy WZ WBMiL` |
+| Karty przedmiotów | komplet dla WEiI, WMiFS, WCh, WMT, WBIŚiA i WZ: 13 288 par (przedmiot, cykl); WBMiL 4117 z 4866 — pobieranie w toku (`studia karty --wydzialy M`, wznawialne) |
 | Słownik kierunków i przedmiotów | `corpus/slownik.yaml`: 18 kierunków z nazwą potoczną, 19 skrótów i nazw jednoznacznych, 24 wzorce przedmiotów |
 | Cykle dydaktyczne USOS | 70 semestrów; bieżący semestr osoby z rocznika |
 | Szkoła Doktorska | program z uchwały Senatu nr 14/2023: 13 przedmiotów, 8 semestrów, 590 godz., 28 ECTS, 23 efekty; cykle 2023–2026 |
@@ -393,4 +394,5 @@ Pobieranie przebiegło bez błędów (nagłówek przeglądarki, przerwa 1,5–4 
 
 Ewaluacja: 15 pytań o przedmioty (`reports/ewaluacja-przedmioty.md`) — zachowanie, właściwa karta i fragmenty kluczowe
 po 100%; 142 pytania zbioru głównego — wyszukiwanie bez zmian (top 10 95%, MRR 0,86), odpowiedzi: wymagane przepisy
-90%, fragmenty kluczowe 92%, trafne cytaty 62%, zachowanie 99%, wersje 100%.
+90%, fragmenty kluczowe 93% (P014 z kontrolą warunku zgody; wzorce B006 i B011 zatwierdzone), trafne cytaty 62%,
+zachowanie 99%, wersje 100%.
