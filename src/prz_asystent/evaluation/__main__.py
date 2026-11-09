@@ -55,7 +55,15 @@ def main(argv: list[str] | None = None) -> int:
     run_parser.add_argument("--split", default="wszystkie", choices=["wszystkie", "strojenie", "kontrola"])
     courses = commands.add_parser("przedmioty", help="pytania o przedmioty (eval/przedmioty.yaml, magazyn studiów)")
     courses.add_argument("--sprawdz", action="store_true", help="tylko sprawdź dane wzorcowe z magazynem studiów")
+    audit = commands.add_parser("audyt", help="audyt 250+ scenariuszy rozmów End-to-End z Bielikiem")
+    audit.add_argument("--limit", type=int, default=None, help="najwyżej tyle scenariuszy w tym przebiegu")
+    audit.add_argument("--tylko", default=None, help="wyrażenie regularne identyfikatorów scenariuszy")
+    audit.add_argument("--raport", action="store_true", help="tylko raport z zapisanego przebiegu")
     args = parser.parse_args(argv)
+    if args.command == "audyt":
+        from .audyt import main as audit_main, report_only
+
+        return report_only() if args.raport else audit_main(args.limit, args.tylko)
     if args.command == "przedmioty":
         from .przedmioty import main as courses_main
 

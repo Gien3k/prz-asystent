@@ -264,7 +264,7 @@ const timeline = {
 
 // --- pytanie i odpowiedź (zdarzenia SSE z /api/pytanie/strumien) ---
 
-async function ask(question, { reply = false, cohort = null } = {}) {
+async function ask(question, { reply = false, cohort = null, choice = null } = {}) {
   question = question.trim();
   if (!question) return;
   if (state.busy) {
@@ -275,13 +275,17 @@ async function ask(question, { reply = false, cohort = null } = {}) {
   updateSend();
   welcome.hidden = true;
   newButton.hidden = false;
-  const turn = addTurn(reply ? `Rocznik: ${question}` : cohort ? `${question} (rocznik ${cohort})` : question);
+  const shown = choice ? `Wybór: ${choice}` : reply ? `Rocznik: ${question}` : cohort ? `${question} (rocznik ${cohort})`
+    : question;
+  const turn = addTurn(shown);
   const body = {
     pytanie: question, dzien: dayInput.value || todayIso(), historia: state.turns.slice(-4),
     rozmowa: state.conversation,
   };
   // Inny rocznik niż w profilu USOS (przyciski pod odpowiedzią): ma pierwszeństwo przed profilem.
   if (cohort) body.rocznik = cohort;
+  // Przycisk wyboru (dopytanie, przełączenie wariantu): pełne pytanie bez przepisywania z rozmowy.
+  if (choice) body.wybor = true;
   turn.day = body.dzien; // dzień zmieniony przed kolejnym pytaniem ma pierwszeństwo przed okresem z rozmowy
   try {
     const response = await fetch("/api/pytanie/strumien", {
@@ -360,13 +364,16 @@ function handle(turn, question, event, data, reply) {
     turn.reasoning.stream(data.tekst); // szkic tylko w rozumowaniu: w odpowiedzi stoi wyłącznie wersja po kontrolach
   } else if (event === "odpowiedz") {
     renderAnswer(turn, data, { animate: !calm.matches });
-    state.turns.push({ pytanie: question, rodzaj: data.rodzaj, odpowiedz: data.tekst, dzien: turn.day });
+    // W historii rozmowy pytanie tak, jak je zrozumiał asystent: kolejne pytania („a w semestrze letnim?”, wybór
+    // pod dopytaniem) uzupełnia pełne brzmienie, a nie skrót osoby pytającej.
+    state.turns.push({ pytanie: data.pytanie_rozumiane || question, rodzaj: data.rodzaj, odpowiedz: data.tekst,
+      dzien: turn.day });
     if (data.rozmowa) {
       state.conversation = data.rozmowa;
       chats.load(); // nowa rozmowa na liście albo przesunięta na górę
     }
-    announce(data.rodzaj === "dopytanie" ? "Potrzebny rok rozpoczęcia studiów: wybierz go pod odpowiedzią." :
-      "Odpowiedź gotowa.");
+    announce(data.rodzaj !== "dopytanie" ? "Odpowiedź gotowa." : (data.wybory || []).length
+      ? "Potrzebny wybór: przyciski są pod odpowiedzią." : "Potrzebny rok rozpoczęcia studiów: wybierz go pod odpowiedzią.");
   } else if (event === "blad") {
     showFailure(turn, data.komunikat, question, reply);
   }
@@ -663,8 +670,13 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
   }
   const pinned = nearBottom();
 
-  if (data.rodzaj === "odmowa") turn.text.append(element("p", "scope", SCOPE));
-  if (data.rodzaj === "dopytanie") turn.body.append(cohortReplies());
+  // Opis zakresu asystenta tylko przy odmowie bez danych z magazynu studiów (karty programu, przedmiotu, prowadzących,
+  // formularzy, zagadnień odpowiadają same).
+  const dataCards = data.program || (data.karty_przedmiotow || []).length || data.formularze || data.zagadnienia
+    || data.prowadzacy;
+  if (data.rodzaj === "odmowa" && !dataCards) turn.text.append(element("p", "scope", SCOPE));
+  if ((data.wybory || []).length) turn.body.append(choiceReplies(data));
+  else if (data.rodzaj === "dopytanie") turn.body.append(cohortReplies());
   if (data.rocznik_z_profilu && data.rocznik && data.rodzaj === "odpowiedz") {
     turn.body.append(profileCohortReplies(data));
   }
@@ -1297,6 +1309,23 @@ function previewTable(preview) {
   return box;
 }
 
+// Przyciski wyboru pod dopytaniem (wydział, stopień, semestr, specjalność, osoba, przedmiot) albo pod odpowiedzią
+// (przełączenie wariantu): każdy wysyła pełne pytanie z wyborem.
+function choiceReplies(data) {
+  const box = element("div", "replies replies-choice");
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", data.rodzaj === "dopytanie" ? "Wybierz, o co chodzi" : "Inny wariant");
+  // Pod odpowiedzią: przełączenie specjalności, formy albo wariantu kierunku.
+  if (data.rodzaj !== "dopytanie") box.append(element("span", "replies-label", "Pokaż dla:"));
+  for (const choice of data.wybory) {
+    const button = element("button", "reply reply-choice", choice.etykieta);
+    button.type = "button";
+    button.addEventListener("click", () => ask(choice.pytanie, { choice: choice.etykieta }));
+    box.append(button);
+  }
+  return box;
+}
+
 function cohortReplies() {
   // Roczniki liczone od wybranego dnia stanu prawnego: rok akademicki zaczyna się 1 października.
   const [dayYear, dayMonth] = (dayInput.value || todayIso()).split("-").map(Number);
@@ -1743,10 +1772,12 @@ async function openConversation(id) {
   let previous = null;
   for (const stored of data.tury) {
     const answer = stored.odpowiedz;
-    const turn = addTurn(previous === "dopytanie" ? `Rocznik: ${stored.pytanie}` : stored.pytanie);
+    const cycle = /^\d{4}\/\d{4}$/.test(stored.pytanie.trim());
+    const turn = addTurn(previous === "dopytanie" && cycle ? `Rocznik: ${stored.pytanie}` : stored.pytanie);
     turn.day = stored.dzien;
     renderAnswer(turn, answer);
-    state.turns.push({ pytanie: stored.pytanie, rodzaj: answer.rodzaj, odpowiedz: answer.tekst, dzien: stored.dzien });
+    state.turns.push({ pytanie: answer.pytanie_rozumiane || stored.pytanie, rodzaj: answer.rodzaj,
+      odpowiedz: answer.tekst, dzien: stored.dzien });
     previous = answer.rodzaj;
   }
   // Wybór rocznika ma sens tylko pod ostatnią odpowiedzią.

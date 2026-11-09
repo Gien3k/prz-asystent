@@ -81,6 +81,9 @@ class Turn:
     day: date | None = None  # dzień stanu prawnego wybrany w aplikacji przy tym pytaniu
 
 
+STEP_DEADLINE = 12.0  # analiza pytania i przepisanie w rozmowie: dłużej — bez nich (API potrafiło stać ponad minutę)
+
+
 def standalone(llm: LLMClient, question: str, history: list[Turn], new_day: bool = False) -> str:
     """Pytanie uzupełniające („A ile to kosztuje?”) przepisane na samodzielne na podstawie dwóch ostatnich wymian;
     `new_day`: osoba pytająca zmieniła dzień stanu prawnego, więc okresy z rozmowy nie przechodzą do pytania."""
@@ -88,7 +91,7 @@ def standalone(llm: LLMClient, question: str, history: list[Turn], new_day: bool
     rewritten = llm.structured(
         [{"role": "system", "content": FOLLOW_UP_PROMPT + (NEW_DAY_NOTE if new_day else "")},
          {"role": "user", "content": f"Rozmowa:\n{talk}\n\nNowe pytanie: {question}"}],
-        Standalone, max_tokens=200,
+        Standalone, max_tokens=200, deadline=STEP_DEADLINE,
     ).pytanie.strip()
     return rewritten or question
 
@@ -120,7 +123,7 @@ class QuestionInfo:
 def analyze(llm: LLMClient, question: str, today: date) -> QuestionInfo:
     analysis = llm.structured(
         [{"role": "system", "content": ANALYSIS_PROMPT}, {"role": "user", "content": f"Pytanie: {question}"}],
-        Analysis, max_tokens=600,
+        Analysis, max_tokens=600, deadline=STEP_DEADLINE,
     )
     return interpret(analysis, question, today)
 

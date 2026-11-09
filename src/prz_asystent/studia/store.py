@@ -384,6 +384,7 @@ class Studia:
         self.terms: list[TermRow] = []
         self.faculty_of: dict[str, str] = {}  # kod kierunku KRK → skrót wydziału
         self._people: list[tuple[str, str, str]] | None = None
+        self._coverage: dict[str, tuple[int, int]] | None = None
         self._lock = threading.Lock()
         if not path.exists():
             return
@@ -587,6 +588,48 @@ class Studia:
             return None
         number = ids.index(current.id) - ids.index(first) + 1
         return number if number >= 1 else None
+
+    def term_of_year(self, day: date, kind: str) -> tuple[str, str] | None:
+        """Semestr „Z” (zimowy) albo „L” (letni) roku akademickiego trwającego w dniu `day`: (id, nazwa), np.
+        („2026/27-L”, „semestr letni 2026/27”) — także gdy kalendarz USOS nie ma go jeszcze w magazynie."""
+        current = self.current_term(day)
+        if current is not None and re.match(r"\d{4}/\d{2}-[ZL]$", current.id):
+            year = current.id[:7]
+        else:
+            first = day.year if day.month >= 10 else day.year - 1
+            year = f"{first}/{str(first + 1)[2:]}"
+        return f"{year}-{kind}", f"semestr {'zimowy' if kind == 'Z' else 'letni'} {year}"
+
+    @staticmethod
+    def semester_at(cycle: str | None, term: str, summer: bool = False) -> int | None:
+        """Numer semestru studiów rocznika `cycle` w semestrze kalendarza `term` („2026/27-L”): liczony arytmetycznie
+        (dwa semestry na rok akademicki). `summer`: studia od semestru letniego cyklu."""
+        if not cycle or not re.match(r"\d{4}", cycle) or not re.match(r"\d{4}/\d{2}-[ZL]$", term):
+            return None
+        index = int(term[:4]) * 2 + (term[-1] == "L") - (int(cycle[:4]) * 2 + summer) + 1
+        return index if index >= 1 else None
+
+    def card_coverage(self) -> dict[str, tuple[int, int]]:
+        """Pokrycie kart przedmiotów na wydział: skrót → (pobrane, wszystkie (przedmiot, cykl) z planów)."""
+        if self._coverage is None:
+            found: dict[str, list[int]] = {}
+            if self.path.exists():
+                db = _connect(self.path)
+                try:
+                    for short, total, have in db.execute(
+                            "SELECT kk.wydzial, COUNT(DISTINCT p.mk || '|' || p.cykl), "
+                            "COUNT(DISTINCT CASE WHEN k.mk IS NOT NULL THEN p.mk || '|' || p.cykl END) FROM plan p "
+                            "JOIN bloki b ON b.blok = p.blok AND b.cykl = p.cykl JOIN programy pr ON pr.id = b.program "
+                            "JOIN kierunki kk ON kk.kod = pr.kierunek LEFT JOIN karty k ON k.mk = p.mk AND k.cykl = p.cykl "
+                            "WHERE p.mk IS NOT NULL GROUP BY kk.wydzial"):
+                        if short:
+                            found[short] = [have, total]
+                except sqlite3.Error:
+                    found = {}
+                finally:
+                    db.close()
+            self._coverage = {short: (have, total) for short, (have, total) in found.items()}
+        return self._coverage
 
     # --- koordynatorzy i prowadzący (tabela `prowadzacy` z kart)
 

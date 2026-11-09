@@ -114,7 +114,8 @@ def semester_request(question: str) -> tuple[bool, int | None]:
         return True, number
     # „co mam na 2 semestrze?”, „co jest na 3 semestrze?”, „jestem na 2 semestrze”, „chodzi o 2 semestr”.
     if number and (asks_course_list(question) or re.search(
-            r"\bjestem\s+na\b|\bchodzi\s+(?:mi\s+)?o\b|\bco\s+(?:mam|będę\s+mie\w*|jest|będzie|są|się\s+dzieje)\b",
+            r"\bjestem\s+na\b|\bjest\s+na\b|\bchodzi\s+(?:mi\s+)?o\b"
+            r"|\bco\s+(?:mam|ma|mają|masz|będę\s+mie\w*|będzie\s+mie\w*|jest|będzie|są|się\s+dzieje)\b",
             question, re.IGNORECASE)):
         return True, number
     if _MINE.search(question) and not _WHOLE.search(question) and not _ADMISSION.search(question):
@@ -132,6 +133,89 @@ def follow_up_semester(question: str, previous: list[str]) -> tuple[str, int] | 
         if semester_correction(asked) is not None:
             continue  # wcześniejsza korekta („ja jestem na 2 semestrze”) — pytanie jest dalej
         return (with_semester(asked, number), number) if asks_semester_list(asked) else None
+    return None
+
+
+# Kontynuacja po liście zajęć semestru: „a z czego mam egzamin?”, „które kończą się egzaminem?”, „z jakich
+# przedmiotów są egzaminy?”.
+_EXAM_FOLLOW = re.compile(r"^\W*(?:a|i|oraz|no)?\s*(?:z\s+(?:czego|jakich|których)|któr\w*|jaki\w*|co)\b[^?]{0,40}?"
+                          r"\begzamin\w*", re.IGNORECASE)
+EXAM_TAIL = " — z których przedmiotów jest egzamin?"
+
+
+def follow_up_exams(question: str, previous: list[str]) -> str | None:
+    """„A z czego mam egzamin?” po pytaniu o zajęcia semestru: to samo pytanie (pełna lista semestru z formą
+    zaliczenia) z dopiskiem o egzaminach."""
+    if len(question.split()) > 10 or not _EXAM_FOLLOW.search(question):
+        return None
+    for asked in reversed(previous[-3:]):
+        if asks_semester_list(asked):
+            base = asked.split(EXAM_TAIL)[0].rstrip(" ?.")
+            return base + EXAM_TAIL
+    return None
+
+
+_ORDINAL_REF = re.compile(r"\b(pierwsz|drug|trzec|czwart|piąt|szóst|siódm|ósm|dziewiąt|dziesiąt|ostatni)\w*"
+                          r"(?:\s+(?:z\s+nich|z\s+listy|przedmiot\w*|pozycj\w*))?", re.IGNORECASE)
+_ORDINAL_NUMBER = {"pierwsz": 1, "drug": 2, "trzec": 3, "czwart": 4, "piąt": 5, "szóst": 6, "siódm": 7, "ósm": 8,
+                   "dziewiąt": 9, "dziesiąt": 10, "ostatni": -1}
+_REFERENCE = re.compile(r"\b(?:ten|tego|tym|ta|tej|tą)\b\s+\w*\s*(?:przedmiot\w*|pozycj\w*)|\bz\s+nich\b|\bz\s+listy\b",
+                        re.IGNORECASE)
+_PRONOUN = re.compile(r"\b(?:go|niego|ten\s+przedmiot|tego\s+przedmiotu|ten|tego|z\s+niego|jego)\b", re.IGNORECASE)
+_FEE_WORDS = re.compile(r"\bzapłac\w*|\bpłac\w*|\bkoszt\w*|\bopłat\w*|\bile\s+(?:to\s+)?będzie\b", re.IGNORECASE)
+_QUOTED_COURSE = re.compile(r"przedmio\w*:?\s*[„\"]([^”\"]{3,120})[”\"]", re.IGNORECASE)
+
+
+def ordinal_reference(question: str) -> int | None:
+    """Numer pozycji z listy w pytaniu („ten trzeci przedmiot”, „drugi z nich”, „ostatni”); None — bez odwołania."""
+    if not _REFERENCE.search(question) and not re.search(r"\bprzedmiot\w*\b", question, re.IGNORECASE):
+        return None
+    match = _ORDINAL_REF.search(question)
+    if not match:
+        return None
+    return next((number for stem, number in _ORDINAL_NUMBER.items() if match.group(1).lower().startswith(stem)), None)
+
+
+def nth_course(answer: str, courses: list[CourseRow], number: int) -> CourseRow | None:
+    """Przedmiot z pozycji `number` w poprzedniej odpowiedzi: kolejność pierwszych wzmianek nazw przedmiotów listy
+    w jej tekście (bez wzmianek — kolejność listy z karty); -1 — ostatni."""
+    lowered = answer.lower()
+    unique: dict[str, CourseRow] = {}
+    for course in courses:
+        unique.setdefault(course.name, course)
+    mentioned = sorted((position, course) for course in unique.values()
+                       if (position := lowered.find(course.name.lower())) >= 0) if answer else []
+    order = [course for _, course in mentioned] or list(unique.values())
+    if not order:
+        return None
+    index = len(order) - 1 if number == -1 else number - 1
+    return order[index] if 0 <= index < len(order) else None
+
+
+def course_question(question: str, name: str, programme: str | None = None) -> str:
+    """Pytanie o przedmiot wskazany w rozmowie („a kto prowadzi ten trzeci przedmiot?” → „Kto prowadzi przedmiot
+    „Statystyka wielowymiarowa”?”)."""
+    where = f" na kierunku {programme}" if programme else ""
+    if re.search(r"\bkto\b|\bprowadz\w*|\bkoordyn\w*|\buczy\b", question, re.IGNORECASE):
+        return f"Kto prowadzi przedmiot „{name}”{where}?"
+    if _FEE_WORDS.search(question) or re.search(r"\bpowtarza\w*|\bnie\s+zdam\b|\bobl\w*", question, re.IGNORECASE):
+        return f"Ile zapłacę za powtarzanie przedmiotu „{name}”{where}?"
+    if re.search(r"\bzalicz\w*|\bzda\w*|\begzamin\w*|\bkolokw\w*", question, re.IGNORECASE):
+        return f"Jak zaliczyć przedmiot „{name}”{where}?"
+    if re.search(r"\bliteratur\w*|\bksiąż\w*|\bpodręcz\w*", question, re.IGNORECASE):
+        return f"Jaka jest literatura do przedmiotu „{name}”{where}?"
+    return f"{question.strip().rstrip(' ?.')} (przedmiot „{name}”{where})?"
+
+
+def follow_up_pronoun_course(question: str, previous: list[str]) -> str | None:
+    """„Ile zapłacę, jak go nie zdam i będę powtarzać?” po pytaniu o przedmiot wskazany w cudzysłowie: pytanie o ten
+    przedmiot."""
+    if len(question.split()) > 14 or not _PRONOUN.search(question):
+        return None
+    for asked in reversed(previous[-2:]):
+        if match := _QUOTED_COURSE.search(asked):
+            programme = re.search(r"„[^”]+”\s+na\s+kierunku\s+([^?]+)\?", asked)
+            return course_question(question, match.group(1), programme.group(1).strip() if programme else None)
     return None
 
 
@@ -166,6 +250,23 @@ def current_semester(found: Studies, programs: Programs, day: date) -> tuple[int
     return number, "kalendarz"
 
 
+def cohort_on_semester(found: Studies, programs: Programs, semester: int, day: date) -> str | None:
+    """Rocznik, który w dniu `day` jest na semestrze `semester` (pytanie o zajęcia innej osoby z numerem semestru, bez
+    rocznika): najpierw dokładnie ten semestr, potem najbliższy; przy remisie — nowszy cykl."""
+    if not hasattr(programs, "semester_of"):
+        return None
+    rows = programs_for(replace(found, cycle=None), programs)
+    best: tuple[int, str] | None = None
+    for row in rows:
+        number = programs.semester_of(row.cycle, day, summer=row.summer_start)
+        if number is None or (row.plan_semesters and semester > row.plan_semesters):
+            continue
+        score = abs(number - semester)
+        if best is None or (score, -int(row.cycle[:4])) < (best[0], -int(best[1][:4])):
+            best = (score, row.cycle)
+    return best[1] if best is not None else None
+
+
 @dataclass
 class ProgramCard:
     program: ProgramRow
@@ -195,6 +296,14 @@ def program_card(question: str, programs: Programs, found: Studies,
             return None
         found, assumed = replace(found, cycle=cycles[-1]), True
     rows = programs_for(found, programs)
+    if not rows and found.cycle and not found.from_profile:
+        # Inny kierunek niż w profilu bez programu w roczniku z profilu (np. kierunek uruchomiony później): najbliższy
+        # cykl w magazynie, wyraźnie zaznaczony na karcie.
+        cycles = sorted({row.cycle for row in programs_for(replace(found, cycle=None), programs)},
+                        key=lambda cycle: (abs(int(cycle[:4]) - int(found.cycle[:4])), -int(cycle[:4])))
+        if cycles:
+            found, assumed = replace(found, cycle=cycles[0]), True
+            rows = programs_for(found, programs)
     if not rows:
         return None
     # Bez formy w pytaniu i profilu — studia stacjonarne (każdy kierunek je ma); bez stopnia — pierwszy znaleziony.
@@ -249,7 +358,8 @@ def semester_text(card: ProgramCard) -> str:
         text += (f" Przedmioty wspólne semestru {card.semester} (każda specjalność; wymień wszystkie): "
                  + ("; ".join(course_text(course) for course in common) or "brak") + ". Przedmioty specjalności "
                  "(osoba ma tylko te ze swojej specjalności, której nie znamy — nie pisz, że ma je wszystkie; wymień "
-                 "je według specjalności albo poproś o wybór specjalności w „Twoje studia”; bez sumy godzin i ECTS): "
+                 "przedmioty wspólne, a o specjalność dopytaj — przyciski wyboru specjalności są pod odpowiedzią, "
+                 "można ją też ustawić w „Twoje studia”; bez sumy godzin i ECTS): "
                  + "; ".join(f"{name}: " + ", ".join(f"„{course.name}”" for course in courses)
                              for name, courses in by_speciality.items()) + ".")
     else:
@@ -268,6 +378,50 @@ def semester_text(card: ProgramCard) -> str:
         text += (f" Przedmioty do wyboru w semestrze {card.semester} (osoba realizuje jeden wariant, nie wszystkie; "
                  f"opisz je jako opcje do wyboru, nie jako zajęcia, które osoba ma na pewno): " + "; ".join(parts) + ".")
     return text
+
+
+def programme_rivals(row: ProgramRow, names: list[str], asked: list[str]) -> list[str]:
+    """Kierunki, którym odpowiedź nie może przypisać zajęć z karty programu `row`: wszystkie inne niż on, bez kierunków
+    z pytania i bez nazw pasujących do bloków (specjalności) albo przedmiotów tego programu („Automatyzacja i robotyka
+    procesów technologicznych” na MiBM to specjalność, nie kierunek „Automatyka i robotyka”)."""
+    from ..programs.match import name_pattern
+    from ..studia.store import key
+
+    # Nazwa wydziału („Wydział Budownictwa, Inżynierii Środowiska i Architektury”) też nie jest wzmianką o kierunku.
+    texts = [row.name, row.faculty or "", *row.blocks.values(), *{course.name for course in row.courses}]
+    named = {key(name) for name in asked}
+    found = []
+    for name in names:
+        if key(name) == key(row.name) or key(name) in named:
+            continue
+        pattern = re.compile(rf"\b{name_pattern(name)}\b", re.IGNORECASE)
+        if not any(pattern.search(text) for text in texts):
+            found.append(name)
+    return found
+
+
+def program_summary(card: ProgramCard, exams: bool = False) -> str:
+    """Odpowiedź bez modelu z danych karty „Program studiów” (gdy tekst modelu był odmową, pomijał przedmioty albo
+    przypisywał zajęcia innemu kierunkowi); `exams` — pytanie o egzaminy semestru."""
+    row = card.program
+    head = f"Kierunek {row.name}, studia {row.level}, {row.form}, cykl kształcenia {row.cycle} ({row.faculty})"
+    if card.semester and card.courses and exams:
+        with_exam = [course.name for course in card.courses if course.assessment == "egzamin"]
+        names = ", ".join(f"„{name}”" for name in with_exam) or "żaden przedmiot obowiązkowy"
+        return (f"{head}: na {card.semester}. semestrze egzaminem kończą się: {names}; pozostałe przedmioty — "
+                "zaliczeniem. Forma zaliczenia każdego przedmiotu jest w tabeli „Program studiów” poniżej.")
+    if card.semester and card.courses:
+        common = [course for course in card.courses if not course.block] or card.courses
+        names = ", ".join(f"„{course.name}”" for course in common)
+        text = f"{head}: na {card.semester}. semestrze w planie są {names}."
+        if len(common) < len(card.courses):
+            text += " Pozostałe przedmioty zależą od specjalności."
+        if card.options:
+            text += " W semestrze są też przedmioty do wyboru (jeden wariant w miejsce pozycji planu)."
+        return text + " Pełna lista z godzinami, punktami ECTS i formą zaliczenia jest w tabeli „Program studiów” poniżej."
+    if card.semester_unknown:
+        return f"{head}. Podaj numer semestru, żeby zobaczyć listę zajęć."
+    return f"{head}. Dane programu są w tabeli „Program studiów” poniżej."
 
 
 def program_text(card: ProgramCard) -> str:

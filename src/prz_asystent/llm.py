@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import time
 from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -71,9 +72,11 @@ class LLMClient:
         max_tokens: int = 1024,
         response_format: dict[str, Any] | None = None,
         on_text: Callable[[str], None] | None = None,
+        timeout: float | None = None,
     ) -> Completion:
         """Odpowiedź modelu. Z `on_text` odpowiedź płynie strumieniem: `on_text` dostaje cały dotychczasowy tekst
-        po każdym fragmencie (odpowiedź z pamięci podręcznej — od razu w całości)."""
+        po każdym fragmencie (odpowiedź z pamięci podręcznej — od razu w całości). `timeout`: najdłuższy czas tej
+        odpowiedzi w sekundach (bez ponowień) — po nim LLMError."""
         request: dict[str, Any] = {
             "model": self.settings.llm_model,
             "messages": messages,
@@ -90,7 +93,17 @@ class LLMClient:
                 on_text(completion.text)
             return completion
 
-        completion = self._create(request) if on_text is None else self._stream(request, on_text)
+        if timeout is not None and timeout <= 0:
+            raise LLMError("przekroczony czas odpowiedzi modelu")
+        try:
+            completion = (self._create(request, timeout) if on_text is None
+                          else self._stream(request, on_text, timeout))
+        except LLMError:
+            raise
+        except Exception as error:
+            if timeout is not None and "timeout" in type(error).__name__.lower() + str(error).lower():
+                raise LLMError(f"przekroczony czas odpowiedzi modelu ({timeout:.0f} s)") from error
+            raise
         self.usage.calls += 1
         self.usage.prompt_tokens += completion.prompt_tokens or 0
         self.usage.completion_tokens += completion.completion_tokens or 0
@@ -99,8 +112,14 @@ class LLMClient:
             cache_file.write_text(json.dumps(asdict(completion), ensure_ascii=False), encoding="utf-8")
         return completion
 
-    def _create(self, request: dict[str, Any]) -> Completion:
-        response = self._client.chat.completions.create(**request)
+    def _client_for(self, timeout: float | None) -> Any:
+        """Klient z limitem czasu tej odpowiedzi i bez ponowień (ponowienie po przekroczeniu czasu go podwaja)."""
+        if timeout is None or not hasattr(self._client, "with_options"):
+            return self._client
+        return self._client.with_options(timeout=timeout, max_retries=0)
+
+    def _create(self, request: dict[str, Any], timeout: float | None = None) -> Completion:
+        response = self._client_for(timeout).chat.completions.create(**request)
         usage = response.usage
         choice = response.choices[0]
         return Completion(
@@ -110,10 +129,18 @@ class LLMClient:
             finish_reason=getattr(choice, "finish_reason", None),
         )
 
-    def _stream(self, request: dict[str, Any], on_text: Callable[[str], None]) -> Completion:
+    def _stream(self, request: dict[str, Any], on_text: Callable[[str], None],
+                timeout: float | None = None) -> Completion:
         text, usage, finish_reason = "", None, None
-        chunks = self._client.chat.completions.create(**request, stream=True, stream_options={"include_usage": True})
+        started = time.perf_counter()
+        chunks = self._client_for(timeout).chat.completions.create(**request, stream=True,
+                                                                    stream_options={"include_usage": True})
         for chunk in chunks:
+            if timeout is not None and time.perf_counter() - started > timeout:
+                close = getattr(chunks, "close", None)
+                if close is not None:
+                    close()
+                raise LLMError(f"przekroczony czas odpowiedzi modelu ({timeout:.0f} s)")
             usage = getattr(chunk, "usage", None) or usage
             for choice in chunk.choices or []:
                 if choice.delta and choice.delta.content:
@@ -132,19 +159,22 @@ class LLMClient:
 
     def structured(
         self, messages: list[Message], schema: type[T], *, max_tokens: int = 1024, attempts: int = 2,
-        on_text: Callable[[str], None] | None = None,
+        on_text: Callable[[str], None] | None = None, deadline: float | None = None,
     ) -> T:
         """Zwraca odpowiedź modelu jako obiekt `schema`; przy błędnym JSON-ie prosi model o poprawkę.
-        `on_text` dostaje surowy JSON na bieżąco (tylko pierwsza próba płynie strumieniem)."""
+        `on_text` dostaje surowy JSON na bieżąco (tylko pierwsza próba płynie strumieniem). `deadline`: najdłuższy
+        czas wszystkich prób w sekundach — po nim LLMError (odpowiedź zastępcza po stronie wywołującego)."""
         messages = _with_schema_instruction(messages, schema)
         response_format = _response_format(schema, self.settings.llm_json_mode)
         error: ValueError | None = None
+        started = time.perf_counter()
         for attempt in range(attempts):
             # Ponowienie z temperaturą 0 powtarza tę samą odpowiedź (także pętlę pustych linii w JSON-ie), więc
             # kolejne próby dostają odrobinę losowości.
+            left = None if deadline is None else deadline - (time.perf_counter() - started)
             completion = self.chat(
                 messages, temperature=0.0 if attempt == 0 else RETRY_TEMPERATURE, max_tokens=max_tokens,
-                response_format=response_format, on_text=on_text if attempt == 0 else None,
+                response_format=response_format, on_text=on_text if attempt == 0 else None, timeout=left,
             )
             try:
                 return schema.model_validate(extract_json(completion.text))

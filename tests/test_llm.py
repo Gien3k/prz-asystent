@@ -179,3 +179,37 @@ def test_structured_retry_breaks_whitespace_loop():
     assert "w tej kolejności" in completions.calls[1]["messages"][-1]["content"]
     assert all(m["role"] != "assistant" for m in completions.calls[1]["messages"])
     assert "response_format" not in completions.calls[1]
+
+
+class APITimeoutError(Exception):
+    """Jak `openai.APITimeoutError`: klient przerwał odpowiedź po czasie."""
+
+
+class TimedOpenAI:
+    """Klient z `with_options`: zapamiętuje limit czasu i ponowienia; odpowiedź po czasie — APITimeoutError."""
+
+    def __init__(self, slow: bool) -> None:
+        self.slow = slow
+        self.options: list[dict] = []
+        self.chat = SimpleNamespace(completions=self)
+
+    def with_options(self, **options):
+        self.options.append(options)
+        return self
+
+    def create(self, **kwargs):
+        if self.slow:
+            raise APITimeoutError("Request timed out.")
+        message = SimpleNamespace(content='{"numer": "28/2026", "rok": 2024}')
+        return SimpleNamespace(choices=[SimpleNamespace(message=message)], usage=None)
+
+
+def test_deadline_limits_answer_without_retries():
+    settings = Settings(_env_file=None, llm_api_key="test", llm_cache_dir=None)
+    fast = TimedOpenAI(slow=False)
+    assert LLMClient(settings, client=fast).structured([{"role": "user", "content": "Akt?"}], Akt,
+                                                       deadline=15).rok == 2024
+    assert fast.options and fast.options[0]["max_retries"] == 0 and 0 < fast.options[0]["timeout"] <= 15
+    slow = TimedOpenAI(slow=True)
+    with pytest.raises(LLMError, match="czas"):
+        LLMClient(settings, client=slow).structured([{"role": "user", "content": "Akt?"}], Akt, deadline=15)

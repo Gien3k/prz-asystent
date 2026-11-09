@@ -99,6 +99,10 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         "prowadzacy": teachers_json(response.teachers) if getattr(response, "teachers", None) else None,
         "rocznik_z_profilu": bool(getattr(response, "cohort_from_profile", False)),
         "profil": getattr(response, "profile", None),
+        # Przyciski wyboru: dopytanie (wydział, stopień, semestr, osoba, przedmiot) albo przełączenie wariantu pod
+        # odpowiedzią; `pytanie` — pełne pytanie wysyłane po kliknięciu (z polem `wybor`).
+        "wybory": [{"etykieta": choice.label, "pytanie": choice.question}
+                   for choice in getattr(response, "choices", None) or []],
     }
 
 

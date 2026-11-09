@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 from pathlib import Path
 
@@ -54,6 +54,7 @@ class Studies:
     code: str | None = None  # kierunek w KRK (wydział + kierunek, np. EF) — z mapowania id USOS
     block: str | None = None  # blok (specjalność, S z KRK) wybrany w profilu
     start: str | None = None  # semestr rozpoczęcia z USOS: „Z” (październik) albo „L” (luty, marzec)
+    from_profile: bool = False  # kierunek z profilu osoby pytającej (pytanie go nie zmienia)
 
 
 def _stem(word: str) -> str:
@@ -66,21 +67,135 @@ def name_pattern(name: str) -> str:
     return r"\s+".join(_stem(word) for word in re.findall(r"\w+", name))
 
 
+# Inna osoba niż pytająca („mój współlokator z MiBM”, „koleżanka studiuje na budownictwie”) — także z literówką
+# („wspólokator”). Członkowie rodziny i „ktoś” tylko razem ze słowami o studiach (pytanie o dochód męża przy
+# stypendium socjalnym dotyczy osoby pytającej).
+PERSON = (r"(?:wsp[oó][lł]{1,2}okator\w*|współmieszka\w*|kole(?:g(?!ium)\w*|żank\w*|dz\w*)|znajom(?:y|a|ego|ej|ym|ych"
+          r"|i|emu)\b|przyjaci\w*|ziom\w*|dziewczyn\w*|chłopa(?:k|ka|kiem|kowi)\b|kuzyn\w*|partner(?:a|ka|ki|ce|owi"
+          r"|em|ką)?\b|brat(?:a|u|em|owi)?\b|siostr\w*|syn(?:a|owi|em)?\b|cór(?:ka|ki|ce|kę|ką)\b|mąż\b|męża\b"
+          r"|żon(?:a|y|ie|ę|ą)\b|ktoś\b|kogoś\b|komuś\b)")
+_PERSON = re.compile(rf"\b{PERSON}", re.IGNORECASE)
+_STUDY_WORDS = re.compile(r"\bzaj[eę]ci\w*|\bprzedmio\w*|\bplan\w*\s+(?:zaj|stud)|\bsemestr\w*|\bkierun\w*|\bstudiuj\w*"
+                          r"|\bstudi(?:a|ów|ach)\b|\begzamin\w*|\bprowadz\w*|\bwykład\w*|\bćwicze\w*|\blaborat\w*"
+                          r"|\bprogram\w*\s+studiów|\bjest\s+na\s+\w+|\b(?:ma|mają)\s+(?:teraz\s+)?zaj", re.IGNORECASE)
+
+
+def other_person(question: str) -> bool:
+    """Pytanie o studia innej osoby niż pytająca („jakie zajęcia ma mój współlokator z MiBM?”) — profil studiów
+    osoby pytającej (USOS) jej nie dotyczy."""
+    return bool(_PERSON.search(question)) and bool(_STUDY_WORDS.search(question))
+
+
 # Kierunek w pytaniu tylko ze wskazówką: „na informatyce”, „kierunek matematyka”, „studiuję zarządzanie”,
-# „informatyka I stopnia”, „ile trwa informatyka” — „powtarzanie matematyki” to przedmiot, nie kierunek.
+# „informatyka I stopnia”, „ile trwa informatyka”, „współlokator z mechaniki i budowy maszyn”, „jestem z budownictwa”
+# — „powtarzanie matematyki” to przedmiot, nie kierunek.
 _FORM_WORD = r"(?:(?:zaoczn|dzienn|stacjonarn|niestacjonarn)\w*\s+)?"
-_BEFORE = (rf"(?:\bna\s+(?:kierunku\s+)?{_FORM_WORD}|\bkierun\w*\s+|\bstudiuj\w*\s+(?:na\s+)?{_FORM_WORD}"
-           r"|\btrwa(?:ją)?\s+(?:studia\s+(?:na\s+)?)?)")
+_STRONG = (rf"\bkierun\w*\s+(?:studiów\s+)?|\bstudiuj\w*\s+(?:na\s+)?{_FORM_WORD}"
+           rf"|\b{PERSON}[\s,]+(?:[^\W\d_]+[\s,]+){{0,3}}?(?:z|ze|na|od|w|we)\s+(?:kierunku\s+)?{_FORM_WORD}"
+           rf"|\b(?:jestem|jest|są|jesteś|byłe?m|była?m?)\s+(?:teraz\s+)?(?:z|ze|na)\s+(?:kierunku\s+)?{_FORM_WORD}"
+           rf"|\bstudent(?:ka|ki|ce|ów|ach|om|ami|em|a|owi)?\s+(?:z|ze|na)\s+(?:kierunku\s+)?{_FORM_WORD}")
+_BEFORE = (rf"(?:\bna\s+(?:kierunku\s+)?{_FORM_WORD}|{_STRONG}|\btrwa(?:ją)?\s+(?:studia\s+(?:na\s+)?)?"
+           rf"|\b(?:z|ze|dla)\s+kierunku\s+|\bprogram(?:u|ie|em|y|ów)?\s+(?:studiów\s+)?(?:na\s+|dla\s+)?"
+           rf"(?:kierunku\s+)?|\bplan(?:u|ie|em|y|ów)?\s+(?:zajęć\s+|studiów\s+)?(?:na\s+|dla\s+|z\s+)?(?:kierunku\s+)?"
+           rf"|\bstudi(?:a|ów|ach)\s+(?:na\s+)?{_FORM_WORD})")
 _AFTER = r"(?=\s+(?:I|II|pierwsz\w+|drug\w+)\s+stopni|\s+(?:stacjonarn|niestacjonarn|zaoczn|dzienn))"
+# „z mechaniki i budowy maszyn” bez innej wskazówki — tylko nazwy wielowyrazowe i nie po słowach o zajęciach
+# („egzamin z inżynierii materiałowej” to przedmiot).
+_COURSE_BEFORE = re.compile(r"\b(?:egzamin\w*|zaliczen\w*|zaliczy\w*|kolokw\w*|ocen\w*|wykład\w*|ćwicze\w*|laborat\w*"
+                            r"|projekt\w*|przedmio\w*|kurs\w*|zajęci\w*|zajęć|lekcj\w*|sprawdzian\w*|test\w*|kartkówk\w*"
+                            r"|poprawk\w*|warun\w*|powtarza\w*|materiał\w*|notatk\w*|książ\w*|podręcz\w*)\s*$",
+                            re.IGNORECASE)
+
+
+def _content_words(name: str) -> int:
+    return len([word for word in re.findall(r"\w+", name) if len(word) > 2])
 
 
 def _mentions(name: str) -> list[re.Pattern[str]]:
-    """Wzmianki o kierunku: nazwa z KRK i nazwy potoczne ze słownika — po „na”, „kierunek”, „studiuję” albo przed
-    stopniem i formą — oraz skróty i nazwy jednoznaczne same w sobie („AiR”, „w szkole doktorskiej”)."""
-    contextual, direct, _ = _aliases()
+    """Wzmianki o kierunku: nazwa z KRK i nazwy potoczne ze słownika — po „na”, „kierunek”, „studiuję”, po słowach
+    o innej osobie („współlokator z”) albo przed stopniem i formą — oraz skróty i nazwy jednoznaczne same w sobie
+    („AiR”, „w szkole doktorskiej”)."""
+    return _compiled_mentions(name, GLOSSARY_PATH.resolve())
+
+
+@lru_cache(maxsize=512)
+def _compiled_mentions(name: str, path: Path) -> list[re.Pattern[str]]:
+    contextual, direct, _ = _load_aliases(path)
     pattern = "(?:" + "|".join([name_pattern(name)] + contextual.get(key(name), [])) + ")"
     return [re.compile(rf"{_BEFORE}{pattern}\b", re.IGNORECASE), re.compile(rf"\b{pattern}{_AFTER}", re.IGNORECASE),
             *direct.get(key(name), [])]
+
+
+def _bare_mention(name: str, question: str) -> bool:
+    """Nazwa wielowyrazowa po „z”, „ze”, „dla”, „o” („współlokator z mechaniki i budowy maszyn”, „plan dla inżynierii
+    i analizy danych”) — nie po słowach o zajęciach („egzamin z inżynierii materiałowej”)."""
+    if _content_words(name) < 2:
+        return False
+    for match in _bare_pattern(name).finditer(question):
+        if not _COURSE_BEFORE.search(question[: match.start()]):
+            return True
+    return False
+
+
+@lru_cache(maxsize=256)
+def _bare_pattern(name: str) -> re.Pattern[str]:
+    return re.compile(rf"\b(?:z|ze|dla|o|od)\s+({name_pattern(name)})\b", re.IGNORECASE)
+
+
+def _fold(text: str) -> str:
+    return text.lower().translate(str.maketrans("ąćęłńóśźż", "acelnoszz"))
+
+
+def _near(word: str, stem: str) -> bool:
+    """Wyraz z literówką pasuje do rdzenia nazwy: jedna zamiana, brak, nadmiar albo przestawienie liter (rdzenie od
+    6 liter, ta sama pierwsza litera) — „inforamtyce” do „informat”, „budownitwie” do „budowni”."""
+    word, stem = _fold(word), _fold(stem)
+    if len(stem) < 6 or not word or word[0] != stem[0]:
+        return False
+    head = word[: len(stem) + 1]
+    for size in (len(stem) - 1, len(stem), len(stem) + 1):
+        part = head[:size]
+        if part == stem:
+            return True
+        if abs(len(part) - len(stem)) <= 1 and _distance(part, stem) <= 1:
+            return True
+    return False
+
+
+def _distance(first: str, second: str) -> int:
+    """Odległość edycyjna z przestawieniem sąsiednich liter (Damerau–Levenshtein, wariant ograniczony)."""
+    rows = [[0] * (len(second) + 1) for _ in range(len(first) + 1)]
+    for i in range(len(first) + 1):
+        rows[i][0] = i
+    for j in range(len(second) + 1):
+        rows[0][j] = j
+    for i in range(1, len(first) + 1):
+        for j in range(1, len(second) + 1):
+            cost = 0 if first[i - 1] == second[j - 1] else 1
+            rows[i][j] = min(rows[i - 1][j] + 1, rows[i][j - 1] + 1, rows[i - 1][j - 1] + cost)
+            if i > 1 and j > 1 and first[i - 1] == second[j - 2] and first[i - 2] == second[j - 1]:
+                rows[i][j] = min(rows[i][j], rows[i - 2][j - 2] + 1)
+    return rows[-1][-1]
+
+
+_STRONG_CONTEXT = re.compile(rf"(?:{_STRONG}|\bna\s+kierunku\s+{_FORM_WORD})", re.IGNORECASE)
+
+
+def _fuzzy_mention(name: str, question: str) -> bool:
+    """Nazwa kierunku z literówką po wyraźnej wskazówce („na kierunku inforamtyka”, „współlokator z budownitwa”):
+    każdy wyraz nazwy (poza spójnikami) pasuje do kolejnego wyrazu pytania z co najwyżej jedną literówką."""
+    words = [word.lower() for word in re.findall(r"\w+", name)]
+    stems = [word[: max(4, len(word) - 3)] if len(word) > 4 else word for word in words]
+    if not any(len(stem) >= 6 for stem in stems):
+        return False
+    for context in _STRONG_CONTEXT.finditer(question):
+        following = re.findall(r"\w+", question[context.end():])[: len(words)]
+        if len(following) < len(words):
+            continue
+        if all(_near(word, stem) if len(stem) >= 6 else _fold(word).startswith(_fold(stem))
+               for word, stem in zip(following, stems)):
+            return True
+    return False
 
 
 _ROMAN = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5"}
@@ -117,9 +232,12 @@ def mentioned_programs(question: str, programs: Programs) -> list[str]:
     """Nazwy kierunków z magazynu wskazane w pytaniu (najdłuższe nazwy najpierw, bez nazw zawartych w dłuższych)."""
     found: list[str] = []
     for name in programs.names:
-        if any(pattern.search(question) for pattern in _mentions(name)):
+        if any(pattern.search(question) for pattern in _mentions(name)) or _bare_mention(name, question):
             if not any(key(name) in key(longer) for longer in found):
                 found.append(name)
+    if not found:
+        # Literówka w nazwie po wyraźnej wskazówce („współlokator z budownitwa”, „na kierunku inforamtyka”).
+        found = [name for name in programs.names if _fuzzy_mention(name, question)][:1]
     return found
 
 
@@ -169,16 +287,51 @@ _FACULTY_SHORT = re.compile(r"\b(?:WEiI|WZ|WCh|WBIŚiA|WMiFS|WMT|WBMiL)\b")
 
 def studies(question: str, programs: Programs, profile: Studies | None = None,
             cycle: str | None = None) -> Studies:
-    """Studia z pytania, uzupełnione profilem: pytanie ma pierwszeństwo (kierunek, stopień, forma, cykl)."""
-    profile = profile or Studies()
+    """Studia z pytania, uzupełnione profilem: pytanie ma pierwszeństwo (kierunek, stopień, forma, cykl). Pytanie
+    o inną osobę („mój współlokator z MiBM”) — bez profilu osoby pytającej. Specjalność z pytania („(specjalność:
+    Pilotaż)”, wybór pod odpowiedzią) ma pierwszeństwo przed specjalnością z profilu."""
+    found = _studies(question, programs, Studies() if other_person(question) else (profile or Studies()), cycle)
+    if found.name and hasattr(programs, "find"):
+        rows = programs.find(found.name, found.level, found.form, found.cycle, code=found.code)
+        if (block := asked_speciality(question, rows)) is not None:
+            found = replace(found, block=block)
+    return found
+
+
+def speciality_core(name: str) -> str:
+    """Nazwa specjalności bez oznaczenia z KRK: „AA - Inżynieria systemów informatycznych” → „Inżynieria systemów
+    informatycznych”, „BT 1. Zarządzanie finansami” → „Zarządzanie finansami”."""
+    return re.sub(r"^[A-ZĄĆĘŁŃÓŚŹŻ]{1,4}(?:\s*\d+)?\s*[-–.:]\s*", "", name).strip() or name
+
+
+def asked_speciality(question: str, rows: list[ProgramRow]) -> str | None:
+    """Specjalność (S z KRK) nazwana w pytaniu: „specjalność: Pilotaż”, „na specjalności inżynieria systemów
+    informatycznych”; jednowyrazowa nazwa tylko po słowie „specjalność”."""
+    marked = re.search(r"\bspecjalnoś\w*\s*:?\s*[„\"]?(.+?)[”\"]?\s*(?:\)|$|[,;?])", question, re.IGNORECASE)
+    for row in rows:
+        for ident, name in sorted(row.specialities.items(), key=lambda item: -len(item[1])):
+            core = speciality_core(name)
+            if marked and key(marked.group(1)) in (key(core), key(name)):
+                return ident
+            if _content_words(core) >= 2 and re.search(rf"\b{name_pattern(core)}\b", question, re.IGNORECASE):
+                return ident
+            if marked and re.search(rf"\b{name_pattern(core)}\b", marked.group(1), re.IGNORECASE):
+                return ident
+    return None
+
+
+def _studies(question: str, programs: Programs, profile: Studies, cycle: str | None) -> Studies:
     names = mentioned_programs(question, programs)
     # Id programu z USOS wskazuje kierunek w KRK wprost (nazwa z USOS bywa inna: „Informatyka, st. I-go stopnia”).
     mapped = programs.programme_of_usos(profile.usos) if profile.usos else None
     own_name = next((row.name for row in programs.rows if row.code == mapped[0]), profile.name) if mapped \
         else profile.name
     # Pytanie wymienia kierunek osoby („jakie mam zajęcia na infie?”) — dalej jej profil: specjalność, semestr.
+    asked_faculty = _FACULTY_SHORT.search(question)
+    own_faculty = getattr(programs, "faculty_of", {}).get(mapped[0]) if mapped else None
     own = bool(names) and bool(own_name) and key(names[0]) == key(own_name) \
-        and asked_level(question) in (None, mapped[1] if mapped else profile.level)
+        and asked_level(question) in (None, mapped[1] if mapped else profile.level) \
+        and (asked_faculty is None or own_faculty is None or asked_faculty.group(0) == own_faculty)
     name = names[0] if names else profile.name
     from_profile = not names or own
     code = level = form = None
@@ -197,7 +350,8 @@ def studies(question: str, programs: Programs, profile: Studies | None = None,
                    usos=profile.usos if from_profile else None,
                    code=code,
                    block=profile.block if from_profile else None,
-                   start=profile.start if from_profile and (not cycle or cycle == profile.cycle) else None)
+                   start=profile.start if from_profile and (not cycle or cycle == profile.cycle) else None,
+                   from_profile=from_profile and bool(profile.name or profile.usos))
 
 
 def same_faculty(row: ProgramRow, faculty: str, programs: Programs) -> bool:
@@ -261,7 +415,7 @@ def best_programme(question: str, rows: list[ProgramRow], match: Callable[[Progr
 
 
 def matching_courses(question: str, program: ProgramRow, exclude: str | None = None,
-                     block: str | None = None) -> list[CourseRow]:
+                     block: str | None = None, single_limit: int | None = MAX_SINGLE) -> list[CourseRow]:
     """Przedmioty programu, których nazwy mają najwięcej wspólnych wyrazów z pytaniem (rdzenie 5 liter): „Ile zapłacę
     za powtarzanie matematyki?” na informatyce → „Analiza matematyczna i algebra liniowa”, „Matematyka dyskretna”.
     Wzmianka o kierunku `exclude` („na matematyce”) się nie liczy, a numer z pytania („Analiza matematyczna 1”)
@@ -288,7 +442,7 @@ def matching_courses(question: str, program: ProgramRow, exclude: str | None = N
         # Jeden wspólny wyraz („matematyki”): wszystkie takie przedmioty, a gdy jest ich więcej niż MAX_SINGLE —
         # żadnego (lepiej zapytać o nazwę niż zgadywać).
         chosen = [course for score, course in scored if score[0] == 1]
-        if len({course.name for course in chosen}) > MAX_SINGLE:
+        if single_limit is not None and len({course.name for course in chosen}) > single_limit:
             return []
     numbered = [course for course in chosen if numbers & _numbers(course.name)]
     chosen = numbered or chosen

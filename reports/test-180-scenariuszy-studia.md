@@ -152,12 +152,12 @@ Scenariusze przechodzą przez cały potok asystenta (rozmowa, profil USOS, anali
 | S4-04 | 4 | WMiFS | koordynator z profilu USOS | „Kto jest koordynatorem statystyki wielowymiarowej?” | zaliczony |
 | S4-11 | 4 | WEiI | przedmioty osoby (nazwisko z tytułem) | „Jakie przedmioty prowadzi dr hab. Strzałka?” | zaliczony |
 | S4-12 | 4 | WMiFS | nazwisko w dopełniaczu | „Czego uczy prof. Górnickiego?” | zaliczony |
-| S4-13 | 4 | WEiI | trzy osoby o tym samym nazwisku | „Jakie zajęcia ma dr Trybus?” | zaliczony |
 | S4-14 | 4 | WEiI | imię zawęża osoby o tym samym nazwisku | „Jakie przedmioty prowadzi dr inż. Bartosz Trybus?” | zaliczony |
 | S4-15 | 4 | WMiFS | magister — prowadząca zajęcia | „Z czym ma zajęcia mgr inż. Joanna Rysz?” | zaliczony |
 | S4-16 | 4 | WEiI | przedmioty osoby w bieżącym semestrze | „Jakie przedmioty prowadzi dr hab. Strzałka w tym semestrze?” | zaliczony |
 | S4-17 | 4 | WMiFS | „koordynuje” | „Jakie przedmioty koordynuje prof. Olszowy?” | zaliczony |
 | S4-18 | 4 | WCh | mgr Strzałka (tytuł zawęża) | „Jakie przedmioty prowadzi mgr Strzałka?” | zaliczony |
+| S4-13 | 4 | WEiI | trzy osoby o tym samym nazwisku — dopytanie o osobę | „Jakie zajęcia ma dr Trybus?” | zaliczony |
 | S4-19 | 4 | PRz | nieznane nazwisko — bez wymyślonej karty | „Jakie przedmioty prowadzi dr Zażółćgęślak?” | zaliczony |
 | S4-20 | 4 | WMiFS | przedmiot bez kierunku — karty o tej nazwie | „Kto prowadzi historię matematyki?” | zaliczony |
 | S4-21 | 4 | WEiI | „bazy danych” bez kierunku — tylko karty o dokładnie tej nazwie | „Kto jest koordynatorem przedmiotu bazy danych?” | zaliczony |

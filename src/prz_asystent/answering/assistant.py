@@ -15,7 +15,7 @@ from __future__ import annotations
 import re
 import time
 from collections.abc import Callable
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, timedelta
 from pathlib import Path
 from typing import Any, Literal
@@ -26,21 +26,27 @@ from ..retrieval.encoders import Reranker
 from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
 from . import hints
-from .checks import (PERIOD_TAG, Checked, Metadata, check, missing_amounts, semester_missing, strip_course_rules,
-                     strip_foreign_forms, warnings)
-from .people import TeachersCard, course_teachers_card, teachers_card, teachers_data, teachers_hint
+from .checks import (PERIOD_TAG, PROGRAMME_CONFLICT, SEMESTER_LIST, Checked, Metadata, check, missing_amounts,
+                     semester_missing, strip_course_rules, strip_foreign_forms, warnings)
+from .clarify import (Choice, Clarification, course_clarification, form_choices, intent_clarification,
+                      person_clarification, semester_clarification, speciality_choices, variant_clarification,
+                      variant_switches)
+from .people import (TeachersCard, asked_names, asks_person_courses, course_teachers_card, follow_up_teacher,
+                     teacher_phrase, teachers_card, teachers_data, teachers_hint, teachers_summary)
 from .prompt import (ComparisonDraft, Draft, Source, answer_messages, card_titles, covered, partial_string,
                      people_heading, sources)
 from ..profile import Profile
-from ..programs.match import studies
+from ..programs.match import mentioned_programs, other_person, programs_for, studies
 from ..studia.store import Studia, krk_fetcher
 from . import fees
 from .question import (Period, QuestionInfo, Turn, analyze, cohort_of, compare, comparison_periods, comparison_topic,
                        adds_topic, polish_date, said, standalone)
 from .faculty import (FormsCard, TopicsCard, faculty_of, forms_card, forms_data, forms_hint, missing_form,
                       programme_code, topics_card, topics_data, topics_hint)
-from .studies import (ProgramCard, asks_course_list, asks_program, current_semester, follow_up_semester,
-                      program_card, program_text, semester_request)
+from .studies import (EXAM_TAIL, ProgramCard, asks_course_list, asks_program, cohort_on_semester, course_question,
+                      current_semester, follow_up_exams, follow_up_pronoun_course, follow_up_semester, nth_course,
+                      ordinal_reference, program_card, program_summary, program_text, programme_rivals,
+                      semester_request)
 from .subjects import Subjects, asks_course, subject_cards, subject_hint, subject_text
 
 Progress = Callable[[str, dict[str, Any]], None]  # (zdarzenie, dane): etap, szkic odpowiedzi
@@ -53,6 +59,12 @@ COHORT_QUESTION = (
 NO_BASIS = "W dokumentach uczelni dostępnych w systemie nie ma odpowiedzi na to pytanie."
 FAILURE = "Nie udało się przygotować odpowiedzi. Spróbuj zadać pytanie jeszcze raz, krócej albo innymi słowami."
 VERIFIED_HITS = 5  # ile najlepszych wyników ocenia weryfikator przed odpowiedzią
+DATA_SOURCES = 6  # przepisy dla modelu przy odpowiedzi z karty danych (lista semestru, prowadzący, przedmiot)
+# Odpowiedź z danych studiów albo z wyliczenia opłaty: cała odpowiedź do ANSWER_BUDGET s (szkic i poprawka modelu
+# dostają resztę, co najmniej MIN_DEADLINE s), potem tekst z danych karty — odpowiedź nie czeka minutę na API.
+ANSWER_BUDGET = 22.0
+MIN_DEADLINE = 8.0
+REPAIR_MIN = 7.0  # tyle sekund co najmniej musi zostać, żeby prosić model o poprawkę
 PERIOD_LEADS = 1  # najlepszy wynik wyszukiwania każdego porównywanego okresu wskazany modelowi (drugi — np. dochód
 # uprawniający do stypendium socjalnego przy pytaniu o stypendium rektora — sprowadzał odpowiedź na inne świadczenia)
 # Rok kalendarzowy w pytaniu („w 2026 roku”) wyznacza dzień stanu prawnego (analiza pytania), a weryfikator ocenia
@@ -62,7 +74,8 @@ _YEAR = re.compile(r"\s*\b(?:(?:w|na|za|od|do)\s+)?(?:roku\s+)?(?<![/\d])(?:19|2
                    re.IGNORECASE)
 # Odmowa z zasady 3 polecenia („w dokumentach uczelni … nie ma odpowiedzi”) i jej warianty.
 _REFUSAL = re.compile(r"nie ma (?:odpowiedzi|informacji|przepis)|nie zawieraj|nie określaj|nie rozstrzygaj|"
-                      r"nie odpowiadaj|nie dotycz|brak (?:informacji|przepis|odpowiedzi)|nie (?:znaleziono|znalaz)",
+                      r"nie odpowiadaj|nie dotycz|brak (?:informacji|przepis|odpowiedzi)|nie (?:znaleziono|znalaz)"
+                      r"|nie (?:można|da się) (?:określić|ustalić|podać|wskazać|stwierdzić)",
                       re.IGNORECASE)
 Kind = Literal["odpowiedz", "odmowa", "dopytanie", "blad"]
 
@@ -113,6 +126,7 @@ class Response:
     topics: TopicsCard | None = None  # karta „Zagadnienia na egzamin dyplomowy” (strony wydziałów i KRK)
     cohort_from_profile: bool = False  # rocznik z profilu studiów (USOS), a nie z pytania
     profile: str | None = None  # opis profilu użytego w odpowiedzi
+    choices: list[Choice] = field(default_factory=list)  # przyciski wyboru (dopytanie albo przełączenie wariantu)
 
 
 class Assistant:
@@ -136,11 +150,13 @@ class Assistant:
 
     def ask(self, question: str, day: date | None = None, cohort: str | None = None,
             history: list[Turn] | None = None, progress: Progress | None = None,
-            profile: Profile | None = None) -> Response:
+            profile: Profile | None = None, chosen: bool = False) -> Response:
         """Odpowiedź na pytanie według stanu prawnego na `day` (domyślnie dziś). `history`: wcześniejsze wymiany
         w rozmowie; `progress(zdarzenie, dane)`: kolejne etapy i szkic odpowiedzi dla aplikacji; `profile`: profil
-        studiów z USOS (rocznik, kierunek, rola) — ostatni w kolejności po pytaniu i wyborze w aplikacji."""
+        studiów z USOS (rocznik, kierunek, rola) — ostatni w kolejności po pytaniu i wyborze w aplikacji; `chosen`:
+        pytanie z przycisku wyboru pod odpowiedzią (pełne pytanie — bez przepisywania z rozmowy)."""
         profile = profile if profile is not None and profile.wlaczony else None
+        started = time.perf_counter()
         clock = Clock()
         report = progress or (lambda event, data: None)
         selected = day or date.today()
@@ -154,8 +170,13 @@ class Assistant:
         # Okresy porównania z własnych słów osoby pytającej („teraz a rok wcześniej”, „w 2024 i 2025 roku”) — liczone
         # od dnia wybranego w aplikacji; przepisanie pytania w rozmowie ich nie zmienia.
         own = comparison_periods(question, selected)
-        if history:
+        previous = [turn.question for turn in history] if history else []
+        if history and not chosen:
             last = history[-1]
+            if last.kind != "dopytanie" and (unclear := intent_clarification(
+                    question, _last_teacher(previous), self.programs)):
+                # „a u mojego współlokatora na mechanice?” po pytaniu o prowadzącego: dwie interpretacje do wyboru.
+                return self._clarified(unclear, question, question, selected, cohort, clock)
             if last.kind == "dopytanie":
                 # Odpowiedź na pytanie o rocznik („2024/2025”) uzupełnia poprzednie pytanie.
                 cohort = cohort or cohort_of(question, selected)
@@ -168,12 +189,32 @@ class Assistant:
                 # „Ja jestem na 2 semestrze” po pytaniu o zajęcia semestru: to samo pytanie dla podanego semestru
                 # (bez przepisywania przez model — jego wersja bywała pytaniem o przedmioty o podobnych nazwach).
                 asked, rewritten = follow[0], True
+            elif exams := follow_up_exams(question, previous):
+                # „A z czego mam egzamin?” po liście zajęć semestru: ta sama lista z formą zaliczenia.
+                asked, rewritten = exams, True
+            elif teacher_follow := follow_up_teacher(question, previous, self.programs):
+                # „to tylko tyle?”, „a w semestrze letnim co prowadzi?” po pytaniu o prowadzącego: ta sama osoba,
+                # nowy zakres — tryb „Prowadzący” bez przepisywania przez model.
+                asked, rewritten = teacher_follow, True
+            elif (number := ordinal_reference(question)) is not None and (
+                    picked := self._picked_course(history, question, number, profile, selected)):
+                # „A kto prowadzi ten trzeci przedmiot?” po liście zajęć semestru: przedmiot z tej pozycji odpowiedzi.
+                asked, rewritten = picked, True
+            elif pronoun := follow_up_pronoun_course(question, previous):
+                # „Ile zapłacę, jak go nie zdam?” po pytaniu o przedmiot z rozmowy: pytanie o ten przedmiot.
+                asked, rewritten = pronoun, True
+            elif self_contained(question, self.programs):
+                # Nowy temat z własnym kierunkiem albo osobą („A jakie ma zajęcia mój współlokator z MiBM 2 semestr
+                # studia magisterskie?”): bez przepisywania — model doklejał nazwisko prowadzącego z rozmowy.
+                pass
             else:
                 try:
                     asked = standalone(self.llm, question, history, new_day)
                     rewritten = asked != question
                 except LLMError as error:
                     problems.append(f"uzupełnienie pytania z rozmowy nie powiodło się: {error}")
+                if rewritten and borrowed_person(asked, question):
+                    asked, rewritten = question, False  # pytanie o plan zajęć bez osoby z wcześniejszej rozmowy
                 changed = rewritten and own and comparison_periods(asked, selected) != own
                 if changed and not adds_topic(asked, question):
                     # Przepisanie zmieniło tylko porównywane okresy („w 2024 i 2025 roku” → „w roku akademickim
@@ -196,6 +237,14 @@ class Assistant:
             notes.append(f"Pytanie rozumiane jako: „{asked}”.")
         clock.lap("analiza")
         day, cohort = info.day or selected, cohort or info.cohort
+        explicit_cycle = bool(cohort)  # rocznik z pytania albo wybrany w aplikacji (nie z profilu)
+        logged = profile is not None
+        # Pytanie o inną osobę („mój współlokator z MiBM”): profil osoby pytającej (kierunek, stopień, forma, rocznik,
+        # semestr, specjalność) w ogóle nie wchodzi do odpowiedzi.
+        if other_person(asked) and profile is not None:
+            profile = None
+            notes.append("Pytanie dotyczy innej osoby — bez Twojego profilu studiów (USOS): kierunek, stopień, forma, "
+                         "rocznik i semestr tylko z pytania.")
         cohort_from_profile = False
         if not cohort and profile is not None and profile.cycle:
             # Rocznik z profilu USOS: najniższe pierwszeństwo (po pytaniu i wyborze w aplikacji).
@@ -215,19 +264,49 @@ class Assistant:
         teachers: TeachersCard | None = None
         if fee is None:
             teachers = teachers_card(asked, self.programs, found_studies, day)
+        if teachers is not None and (who := person_clarification(asked, teachers.ambiguous)):
+            return self._clarified(who, question, asked, day, cohort, clock, notes)
         # „Jakie mam przedmioty w tym semestrze?”, „jakie zajęcia są na 2 semestrze?” — pełna lista semestru: numer
         # z pytania, a bez niego bieżący semestr z profilu (USOS, „Twoje studia”) albo z rocznika i kalendarza USOS.
         semester, semester_source = None, None
         wants_semester, asked_number = semester_request(asked) if teachers is None else (False, None)
+        # „Jakie przedmioty prowadzi dr X?” to pytanie o osobę, nie o listę przedmiotów programu.
+        listing = (asks_program(asked) or asks_course_list(asked)) and teachers is None
+        if found_studies.name and not found_studies.from_profile and fee is None and teachers is None:
+            # Kierunek spoza profilu (inna osoba, inny kierunek, brak profilu): wariantu (wydział, stopień) nie
+            # zgadujemy ani nie bierzemy z profilu — dopytanie z przyciskami.
+            # Lista zajęć semestru albo przedmiotów — dopytanie; pytanie o parametr kierunku albo o przedmiot —
+            # odpowiedź dla wariantu przyjętego domyślnie z przełącznikami pod nią (variant_switches).
+            if wants_semester or asks_course_list(asked):
+                variant = variant_clarification(asked, found_studies, self.programs, profile_used=logged)
+                if variant is not None:
+                    return self._clarified(variant, question, asked, day, cohort, clock, notes)
+            if wants_semester and not asked_number and not explicit_cycle:
+                rows = programs_for(found_studies, self.programs)
+                row = next((row for row in rows if row.form == "stacjonarne"), rows[0]) if rows else None
+                if row is not None and (which := semester_clarification(asked, row)):
+                    return self._clarified(which, question, asked, day, cohort, clock, notes)
+        derived_cycle = False
+        if wants_semester and asked_number and found_studies.name and not found_studies.cycle:
+            # Semestr bez rocznika (inna osoba, brak profilu): rocznik, który jest teraz na tym semestrze.
+            if on := cohort_on_semester(found_studies, self.programs, asked_number, day):
+                found_studies, derived_cycle = replace(found_studies, cycle=on), True
+                notes.append(f"Rocznik {on} — ten rocznik jest teraz na {asked_number}. semestrze albo najbliżej niego "
+                             "(pytanie nie podaje rocznika).")
         if wants_semester and found_studies.name:
             semester, semester_source = ((asked_number, "pytanie") if asked_number
                                          else current_semester(found_studies, self.programs, day))
-        # „Jakie przedmioty prowadzi dr X?” to pytanie o osobę, nie o listę przedmiotów programu.
-        listing = (asks_program(asked) or asks_course_list(asked)) and teachers is None
         if listing or (fee is not None and fee.program is not None) or wants_semester:
             card = program_card(asked, self.programs, found_studies,
                                 [course for course, _ in fee.courses] if fee is not None and fee.courses else None,
                                 semester=semester, semester_list=wants_semester, semester_source=semester_source)
+            if card is not None and derived_cycle:
+                card.assumed_cycle = True  # rocznik wyliczony, nie podany — karta i model to zaznaczają
+        if card is not None and card.semester_unknown and (which := semester_clarification(asked, card.program)):
+            # Semestru osoby nie da się ustalić (brak rocznika albo studia poza planem): przyciski z semestrami.
+            which.text = ("Nie mogę ustalić Twojego bieżącego semestru (brak rocznika albo studia poza planem). "
+                          + which.text.split("? ", 1)[-1] + " Wybierz semestr albo ustaw go w „Twoje studia”.")
+            return self._clarified(which, question, asked, day, cohort, clock, notes, program=card)
         forms = (forms_card(asked, self.programs, faculty, programme_code(found_studies, self.programs),
                             found_studies.level) if fee is None and teachers is None else None)
         topics = topics_card(asked, self.programs, found_studies) if fee is None and teachers is None else None
@@ -238,6 +317,9 @@ class Assistant:
         if fee is None and forms is None and topics is None and not wants_semester and not listed_courses \
                 and teachers is None and asks_course(asked):
             subjects = subject_cards(asked, self.programs, found_studies)
+            if subjects is not None and subjects.ambiguous and subjects.program is not None and (
+                    which := course_clarification(asked, subjects.ambiguous, subjects.program.name)):
+                return self._clarified(which, question, asked, day, cohort, clock, notes)
         if teachers is None and subjects is None and fee is None and forms is None and topics is None \
                 and not wants_semester and not found_studies.name:
             # „Kto prowadzi historię matematyki?” bez kierunku w pytaniu i profilu: karty o tej nazwie z kierunków.
@@ -260,15 +342,34 @@ class Assistant:
             response.seconds = clock.laps
             return response
         report("etap", {"nazwa": "wyszukiwanie", "dzien": polish_date(day), "okresy": len(info.periods)})
-        result, by_period = self._search(asked, info, day, cohort, profile.group if profile is not None else None,
-                                         faculty)
+        # Rocznik wyliczony z semestru innej osoby — także dla przepisów zależnych od cyklu.
+        searched_cohort = cohort or (found_studies.cycle if derived_cycle else None)
+        result, by_period = self._search(asked, info, day, searched_cohort,
+                                         profile.group if profile is not None else None, faculty)
         clock.lap("wyszukiwanie")
         response = Response("odpowiedz", "", question, day, cohort, asked=asked, notes=notes + info.notes,
                             problems=problems, search=result, periods=info.periods, steps=steps, program=card,
                             subjects=subjects, forms=forms, topics=topics, teachers=teachers, fee=fee,
                             cohort_from_profile=cohort_from_profile,
                             profile=profile.describe() if profile is not None else None)
-        if result.needs_cohort:
+        if card is not None and card.semester and card.plan is not None:
+            # Lista semestru bez wybranej specjalności — przyciski specjalności; forma przyjęta domyślnie (kierunek
+            # spoza profilu) — przełącznik formy.
+            if not card.plan.complete and not card.block:
+                response.choices += speciality_choices(asked, card.program)
+            if not found_studies.from_profile:
+                response.choices += form_choices(asked, found_studies, self.programs, card.program)
+        elif found_studies.name and not found_studies.from_profile and fee is None and teachers is None:
+            # Program przyjęty domyślnie (pytanie o parametr kierunku albo o przedmiot bez wydziału czy stopnia):
+            # przełączniki na pozostałe warianty kierunku.
+            shown = card.program if card is not None else (subjects.cards[0].program if subjects is not None
+                                                           and subjects.cards else None)
+            if shown is not None:
+                response.choices += variant_switches(asked, found_studies, self.programs, shown)
+        # Odpowiedź z danych studiów (plan semestru, karta przedmiotu, prowadzący, formularze, zagadnienia) nie czeka
+        # na rocznik: przepisy zależne od cyklu (np. opłaty) nie są jej treścią — dopytanie tylko przy opłatach.
+        data_answer = fee is None and any(item is not None for item in (card, subjects, forms, topics, teachers))
+        if result.needs_cohort and not data_answer:
             step("wyszukiwanie", "Wyszukiwanie przepisów", [
                 "Przepisy różnią się zależnie od cyklu kształcenia, a pytanie go nie podaje — potrzebny rocznik."])
             text = fees.fee_question(fee) if fee is not None and fees.asks_amount(asked) else COHORT_QUESTION
@@ -277,7 +378,13 @@ class Assistant:
         self._add_income_table(asked, result, day)
         if fee is not None:
             self._add_fee_rules(fee, result, day)
-        listed = sources(result, self.searcher.catalog.titles)
+        # Odpowiedź z karty danych (lista zajęć semestru, prowadzący, karta przedmiotu, zagadnienia): model dostaje
+        # tylko kilka najlepszych przepisów — 38–77 przepisów obok karty wydłużało odpowiedź ponad 25 s.
+        from_card = fee is None and (teachers is not None or subjects is not None or topics is not None
+                                     or (card is not None and (card.semester is not None or card.semester_unknown)))
+        listed = sources(replace(result, hits=result.hits[:DATA_SOURCES],
+                                 context=[hit for hit in result.context if hit.required]) if from_card else result,
+                         self.searcher.catalog.titles)
         response.sources = listed
         groups = getattr(self.searcher, "groups", None)  # grupy osób dzieł (corpus/grupy.yaml)
         targeted = (hints.targeted(asked, listed, result, groups.of_work if groups else {}) if not info.periods
@@ -287,7 +394,10 @@ class Assistant:
         current = None
         if mine is not None and not mine.semester and mine.cycle:
             current = current_semester(studies("", self.programs, mine), self.programs, day)[0]
-        targeted += _study_hints(profile, fee, card, listed, subjects, current)
+        # Inne kierunki niż kierunek karty: odpowiedź nie może im przypisać zajęć z karty (kontrola sprzeczności).
+        rivals = (programme_rivals(card.program, self.programs.names, mentioned_programs(asked, self.programs))
+                  if card is not None else [])
+        targeted += _study_hints(profile, fee, card, listed, subjects, current, rivals, exams=EXAM_TAIL in asked)
         targeted += _faculty_hints(forms, topics, listed, faculty)
         if teachers is not None:
             targeted.append(teachers_hint(teachers))
@@ -334,12 +444,23 @@ class Assistant:
             context += " " + forms_data(forms)
         if topics is not None:
             context += " " + topics_data(topics)
+        # Odpowiedź z danych studiów albo wyliczenia opłaty ma limit czasu: po nim — tekst z danych karty (bez modelu).
+        fallback = _fallback_text(card, teachers, subjects, forms, topics, fee)
+        deadline = max(MIN_DEADLINE, ANSWER_BUDGET - (time.perf_counter() - started)) if fallback else None
         try:
             messages = answer_messages(asked, day, cohort, listed, info.periods, leads,
                                        [hint.text for hint in targeted])
             draft, checked = self._draft(messages, listed, context, progress,
-                                         ComparisonDraft if info.periods else Draft, step, leads, targeted)
+                                         ComparisonDraft if info.periods else Draft, step, leads, targeted,
+                                         deadline=deadline)
         except LLMError as error:
+            if fallback:
+                response.text, response.seconds = fallback, clock.laps
+                response.problems.append(f"odpowiedź modelu nie zmieściła się w czasie ({error}) — tekst z danych "
+                                         "karty")
+                step("kontrola", "Odpowiedź z danych", ["Model nie odpowiedział w wyznaczonym czasie — odpowiedź "
+                                                        "z danych karty poniżej."])
+                return response
             response.kind, response.text, response.seconds = "blad", FAILURE, clock.laps
             response.problems.append(f"odpowiedź modelu nie powiodła się: {error}")
             return response
@@ -358,13 +479,23 @@ class Assistant:
                 checked.notes.append("dopisano wyliczenie opłaty pominięte w odpowiedzi modelu")
                 checked.to_repair = [problem for problem in checked.to_repair
                                      if not problem.startswith("podaj kwotę wyliczoną")]
-            elif hint.kind == "program" and hint.expected and card is not None and semester_missing(checked.text, hint):
-                # Model pominął część przedmiotów semestru także po poprawce: pełna lista jest w tabeli karty.
-                checked.text = (checked.text.rstrip() + f" Pełna lista przedmiotów obowiązkowych semestru {card.semester} "
-                                f"({len(card.courses)} przedmiotów) jest w tabeli „Program studiów” poniżej.")
-                checked.notes.append("dopisano odesłanie do pełnej listy przedmiotów semestru")
+            elif hint.kind == "program" and hint.expected and card is not None and (
+                    missing := semester_missing(checked.text, hint)):
+                if len(missing) * 2 >= len(hint.expected):
+                    # Odpowiedź pomija co najmniej połowę przedmiotów wspólnych semestru (np. odsyła do programu
+                    # studiów zamiast je wymienić): zamiast niej lista z danych karty — bez drugiej odpowiedzi modelu.
+                    checked.text = program_summary(card, exams=EXAM_TAIL in asked)
+                    checked.citations = {}
+                    checked.notes.append(f"odpowiedź modelu pomijała {len(missing)} z {len(hint.expected)} przedmiotów "
+                                         "semestru — tekst z danych karty")
+                else:
+                    # Model pominął część przedmiotów semestru: pełna lista jest w tabeli karty.
+                    checked.text = (checked.text.rstrip() + f" Pełna lista przedmiotów obowiązkowych semestru "
+                                    f"{card.semester} ({len(card.courses)} przedmiotów) jest w tabeli „Program studiów” "
+                                    "poniżej.")
+                    checked.notes.append("dopisano odesłanie do pełnej listy przedmiotów semestru")
                 checked.to_repair = [problem for problem in checked.to_repair
-                                     if not problem.startswith("wymień wszystkie przedmioty obowiązkowe")]
+                                     if not problem.startswith(SEMESTER_LIST)]
             elif hint.kind == "formularz" and forms is not None:
                 # Formularz spoza wykazu, który przetrwał poprawkę („wniosek o dopuszczenie do obrony” przy pytaniu
                 # o urlop), wypada; bez nazwy z wykazu — nazwa na końcu (link na karcie „Formularze”).
@@ -379,6 +510,14 @@ class Assistant:
                     checked.notes.append("dopisano nazwę formularza pominiętą w odpowiedzi modelu")
                     checked.to_repair = [problem for problem in checked.to_repair
                                          if not problem.startswith("podaj dokładną nazwę formularza")]
+        if card is not None and any(problem.startswith(PROGRAMME_CONFLICT) for problem in checked.to_repair):
+            # Błąd krytyczny: odpowiedź przypisuje zajęcia z karty innemu kierunkowi także po poprawce — zamiast niej
+            # odpowiedź z danych karty (bez modelu).
+            checked.text = program_summary(card)
+            checked.notes.append("zablokowano odpowiedź modelu ze sprzeczną nazwą kierunku — tekst z danych karty")
+            checked.to_repair = [problem for problem in checked.to_repair if not problem.startswith(PROGRAMME_CONFLICT)
+                                 and not problem.startswith(SEMESTER_LIST)]
+            checked.citations = {}
         by_number = {source.number: source for source in listed}
         response.citations = [Citation(by_number[number], quote) for number, quote in checked.citations.items()]
         response.problems += checked.to_repair + checked.notes
@@ -386,11 +525,16 @@ class Assistant:
         # z potwierdzonym cytatem). Odmową jest dopiero „brak” bez cytatów albo z tekstem odmowy.
         refused = draft.podstawa == "brak" and (not response.citations or _REFUSAL.search(checked.text))
         data_cards = any(item is not None for item in (card, subjects, forms, topics, teachers))
-        if data_cards and not response.citations and not _REFUSAL.search(checked.text):
-            # Odpowiedź z danych programu studiów albo karty przedmiotu (osobne karty w aplikacji), bez przepisu.
+        if data_cards and not response.citations:
+            # Odpowiedź z danych magazynu studiów (osobne karty w aplikacji), bez przepisu — nigdy odmowa (aplikacja
+            # dopisywała do niej opis zakresu asystenta). Tekst modelu, który mimo kart odmawia („przepisy nie
+            # zawierają informacji…”), zastępuje odpowiedź z danych karty.
             refused = False
             response.text = checked.text
-        elif refused or not response.citations:
+            if _REFUSAL.search(_first_sentence(checked.text)) and (summary := _card_summary(card, teachers)):
+                response.text = summary
+                response.problems.append("odpowiedź modelu była odmową mimo danych na karcie — tekst z danych karty")
+        elif (refused or not response.citations) and not data_cards:
             response.kind, response.text, response.citations = "odmowa", checked.text.strip() or NO_BASIS, []
         else:
             response.text = checked.text
@@ -407,31 +551,76 @@ class Assistant:
         response.seconds = clock.laps
         return response
 
+    def _picked_course(self, history: list[Turn], question: str, number: int, profile: Profile | None,
+                       day: date) -> str | None:
+        """Pytanie o przedmiot z pozycji `number` listy zajęć semestru z ostatnich wymian (kolejność jak w odpowiedzi)."""
+        for turn in reversed(history[-3:]):
+            if turn.kind == "dopytanie" or not semester_request(turn.question)[0]:
+                continue
+            own = None if other_person(turn.question) or profile is None or not profile.wlaczony else profile
+            found = studies(turn.question, self.programs, own.studies() if own is not None else None,
+                            own.cycle if own is not None else None)
+            if not found.name:
+                return None
+            wanted = semester_request(turn.question)[1]
+            semester = wanted or current_semester(found, self.programs, day)[0]
+            card = program_card(turn.question, self.programs, found, semester=semester, semester_list=True)
+            if card is None or not card.semester:
+                return None
+            course = nth_course(turn.answer, card.courses + card.options, number)
+            if course is None:
+                return None
+            return course_question(question, course.name, None if found.from_profile else card.program.name)
+        return None
+
+    def _clarified(self, clarification: Clarification, question: str, asked: str, day: date, cohort: str | None,
+                   clock: Clock, notes: list[str] | None = None, program: ProgramCard | None = None) -> Response:
+        """Dopytanie z przyciskami wyboru (bez wyszukiwania i odpowiedzi modelu)."""
+        notes = list(notes or [])
+        if asked != question and not any(note.startswith("Pytanie rozumiane") for note in notes):
+            notes.append(f"Pytanie rozumiane jako: „{asked}”.")
+        steps = [Step("analiza", "Analiza pytania", notes + [f"Brakuje parametru, od którego zależy odpowiedź "
+                                                             f"({clarification.reason}) — dopytanie zamiast zgadywania."])]
+        response = Response("dopytanie", clarification.text, question, day, cohort, asked=asked, notes=notes,
+                            steps=steps, program=program, choices=clarification.choices)
+        response.seconds = clock.laps
+        return response
+
     def _draft(self, messages: list[dict[str, str]], listed: list[Source], context: str,
                progress: Progress | None = None, schema: type[Draft] = Draft,
                step: Callable[..., None] | None = None,
                leads: list[tuple[Period, list[Source]]] | None = None,
-               targeted: list[hints.Hint] | None = None) -> tuple[Draft, Checked]:
+               targeted: list[hints.Hint] | None = None, deadline: float | None = None) -> tuple[Draft, Checked]:
         """Odpowiedź modelu po kontrolach; przy problemach jedna prośba o poprawkę (zostaje lepsza wersja).
         Z `progress` pierwsza wersja płynie na bieżąco jako szkic dla aplikacji; `step` zapisuje kroki rozumowania
-        (szkic przed sprawdzeniem, wynik kontroli, poprawka)."""
+        (szkic przed sprawdzeniem, wynik kontroli, poprawka). `deadline`: czas na szkic i poprawkę w sekundach (szkic
+        po czasie — LLMError; na poprawkę za mało czasu — zostaje szkic)."""
         step = step or (lambda *args, **kwargs: None)
+        started = time.perf_counter()
+        options = {"deadline": deadline} if deadline is not None else {}
         draft = self.llm.structured(messages, schema, max_tokens=1600,
-                                    on_text=_draft_stream(progress) if progress else None)
+                                    on_text=_draft_stream(progress) if progress else None, **options)
         step("szkic", "Szkic odpowiedzi", [], _MARKERS.sub("", PERIOD_TAG.sub("", draft.odpowiedz)).strip())
         if progress:
             progress("etap", {"nazwa": "sprawdzanie"})
         checked = check(draft, listed, context, leads, targeted)
         step("kontrola", "Sprawdzenie cytatów i liczb", _check_details(checked, listed))
         for _ in range(self.repairs):
-            if not checked.to_repair:
+            # Same braki na liście zajęć semestru nie warte drugiej odpowiedzi modelu (kilkanaście sekund): pełną listę
+            # pokazuje tabela karty, a odpowiedź dostaje do niej odesłanie (pętla wskazówek w `ask`).
+            if not [problem for problem in checked.to_repair if not problem.startswith(SEMESTER_LIST)]:
+                break
+            left = None if deadline is None else deadline - (time.perf_counter() - started)
+            if left is not None and left < REPAIR_MIN:
+                step("poprawka", "Poprawka", ["Bez prośby o poprawkę — za mało czasu na drugą odpowiedź modelu."])
                 break
             if progress:
                 progress("etap", {"nazwa": "poprawka"})
             retry = [*messages, {"role": "assistant", "content": draft.model_dump_json()},
                      {"role": "user", "content": _repair_request(checked)}]
             try:
-                repaired = self.llm.structured(retry, schema, max_tokens=1600)
+                repaired = self.llm.structured(retry, schema, max_tokens=1600,
+                                               **({"deadline": left} if left is not None else {}))
             except LLMError:
                 step("poprawka", "Poprawka", ["Prośba o poprawkę nie powiodła się — została pierwsza wersja."])
                 break
@@ -593,6 +782,82 @@ def prefer_shared_work(merged: SearchResult, parts: list[SearchResult]) -> Searc
 _CYCLE_TEXT = re.compile(r"(?:rocznik\w*\s+|cykl\w*\s+)?(?:19|20)\d{2}\s*/\s*(?:19|20)?\d{2}", re.IGNORECASE)
 
 
+def _last_teacher(previous: list[str]) -> str | None:
+    """Prowadzący z ostatnich dwóch pytań rozmowy („dr Kowalik”) — gdy rozmowa dotyczyła osoby."""
+    for asked in reversed(previous[-2:]):
+        if asks_person_courses(asked) and (phrase := teacher_phrase(asked)):
+            return phrase
+    return None
+
+
+# Nawiązanie do rozmowy („tego przedmiotu”, „z nich”, „go”) — pytanie nie jest samodzielne.
+_ANAPHORA = re.compile(r"\b(?:tego|tej|temu|tym|ten|ta|tą|te|tych|nich|niego|niej|nim|go|ją|jego|jej|ich|to|tam|tak)\b",
+                       re.IGNORECASE)
+_PLAN_INTENT = re.compile(r"\bzaj[eę]ci\w*|\bzajęć\b|\bprzedmio\w*|\bplan\w*|\bsemestr\w*|\bprowadz\w*|\begzamin\w*"
+                          r"|\bile\b|\bjak\w*\b|\bczy\b|\bkiedy\b|\bkto\b|\bco\b|\bgdzie\b", re.IGNORECASE)
+
+
+def self_contained(question: str, programs: Studia) -> bool:
+    """Pytanie w rozmowie z własnym tematem — kierunkiem albo inną osobą — i bez nawiązań do wcześniejszych wymian
+    („A jakie ma zajęcia w tym semestrze mój współlokator z mechaniki i budowy maszyn 2 semestr studia
+    magisterskie?”): odpowiadamy na nie w brzmieniu osoby pytającej."""
+    if len(question.split()) < 6 or not _PLAN_INTENT.search(question):
+        return False
+    plain = re.sub(r"\bw\s+tym\s+(?:semestrze|roku)\b|\bna\s+tym\s+semestrze\b", " ", question, flags=re.IGNORECASE)
+    if _ANAPHORA.search(plain):
+        return False
+    return bool(other_person(question) or mentioned_programs(question, programs))
+
+
+def borrowed_person(rewritten: str, question: str) -> bool:
+    """Przepisanie dokleiło osobę z rozmowy (nazwisko prowadzącego) do pytania o plan zajęć kierunku albo innej osoby."""
+    plan = semester_request(question)[0] or asks_course_list(question) or other_person(question)
+    if not plan:
+        return False
+    own = {name.lower() for name in asked_names(question)}
+    return any(name.lower() not in own for name in asked_names(rewritten))
+
+
+def _first_sentence(text: str) -> str:
+    return re.split(r"(?<=[.!?])\s+", text.strip(), maxsplit=1)[0] if text else ""
+
+
+def _fallback_text(card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
+                   forms: FormsCard | None, topics: TopicsCard | None, fee: fees.FeeCase | None) -> str | None:
+    """Odpowiedź z danych bez modelu (model nie odpowiedział w czasie): wyliczenie opłaty, prowadzący, plan semestru,
+    karta przedmiotu, zagadnienia albo formularz; None — pytanie bez takich danych (czekamy na model)."""
+    if fee is not None and fee.expected:
+        return (f"Wyliczenie opłaty za powtarzanie: {'; '.join(fees.calculation(fee))}. Opłatę ustala się jako liczbę "
+                "godzin zajęć × stawkę godzinową z zał. 4 do zarządzenia o wysokości opłat (§ 16 zasad pobierania "
+                "opłat); decyzję wydaje dziekan.")
+    if fee is not None:
+        return None
+    if teachers is not None and (teachers.people or teachers.courses):
+        return teachers_summary(teachers)
+    if card is not None and (card.semester or card.semester_unknown):
+        return program_summary(card)
+    if subjects is not None and subjects.cards:
+        item = subjects.cards[0]
+        return (f"Dane przedmiotu „{item.course.name}” ({item.program.name}, semestr {item.course.semester}, "
+                f"{item.course.ects:g} ECTS, {item.course.assessment}) — koordynator, prowadzący i zasady zaliczenia "
+                "z karty przedmiotu KRK — są na karcie przedmiotu poniżej.")
+    if topics is not None and topics.topics:
+        return f"Zagadnienia na egzamin dyplomowy ({len(topics.topics)}) są na karcie poniżej, z linkami do źródeł."
+    if forms is not None and forms.forms:
+        return (f"Formularz: „{forms.forms[0].title}” — do pobrania ze strony wydziału (link na karcie „Formularze” "
+                "poniżej).")
+    return None
+
+
+def _card_summary(card: ProgramCard | None, teachers: TeachersCard | None) -> str | None:
+    """Odpowiedź z danych karty, gdy model mimo kart odmówił."""
+    if teachers is not None and (teachers.people or teachers.courses):
+        return teachers_summary(teachers)
+    if card is not None:
+        return program_summary(card)
+    return None
+
+
 def _glossary_work(result: SearchResult, titles: dict[str, str], top: int = 3) -> bool:
     """Co najmniej 2 z `top` najlepszych wyników pochodzą z dzieła, którego tytuł zawiera rozwinięcie określenia
     potocznego z pytania (corpus/slownik.yaml)."""
@@ -632,7 +897,8 @@ def _faculty_hints(forms: FormsCard | None, topics: TopicsCard | None, listed: l
 
 def _study_hints(profile: Profile | None, fee: fees.FeeCase | None, card: ProgramCard | None,
                  listed: list[Source], subjects: Subjects | None = None,
-                 semester: int | None = None) -> list[hints.Hint]:
+                 semester: int | None = None, rivals: list[str] | None = None,
+                 exams: bool = False) -> list[hints.Hint]:
     """Wskazówki z profilu studiów, wyliczenia opłaty i programu studiów — tylko gdy są (pytania ewaluacji bez profilu
     mają wiadomość bez zmian). `semester`: bieżący semestr z rocznika i kalendarza USOS, gdy profil go nie podaje."""
     found: list[hints.Hint] = []
@@ -667,10 +933,12 @@ def _study_hints(profile: Profile | None, fee: fees.FeeCase | None, card: Progra
         options = [option.name[len(slot):].strip(" -–:") if (slot := card.plan.slot(option)) else option.name
                    for option in card.options] if semester else []
         found.append(hints.Hint("program", program_text(card), 0, lead=card.program.profile or "",
-                                # bez wybranej specjalności — tylko przedmioty wspólne (specjalności osobno)
-                                expected=[course.name for course in card.courses if not course.block]
+                                # bez wybranej specjalności — tylko przedmioty wspólne (specjalności osobno); pytanie
+                                # o egzaminy („a z czego mam egzamin?”) — tylko przedmioty kończące się egzaminem
+                                expected=[course.name for course in card.courses if not course.block
+                                          and (not exams or course.assessment == "egzamin")]
                                 if semester else [],
-                                avoid=options))
+                                avoid=options, programme=card.program.name, rivals=list(rivals or [])))
     if subjects is not None:
         found.append(subject_hint(subjects))
     return found

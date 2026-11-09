@@ -1307,6 +1307,16 @@ button {
   align-items: center;
 }
 
+/* Przyciski wyboru pod dopytaniem: dłuższe podpisy (wariant studiów, osoba, przedmiot) zawijają się w przycisku. */
+.reply-choice {
+  max-width: 100%;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  border-radius: 14px;
+  font-variant-numeric: normal;
+}
+
 .replies-label {
   font-size: var(--text-sm);
   color: var(--ink-soft);

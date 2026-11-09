@@ -191,11 +191,22 @@ http://127.0.0.1:8003. Port zmienia zmienna `STAN_PORT`.
 # audyt planów studiów: 212 scenariuszy na magazynie studiów i katalogu przepisów (bez modelu; raport
 # reports/test-180-scenariuszy-studia.md); w pytest jako tests/test_scenariuszy_studia.py
 .\.venv\Scripts\python.exe -I tests/test_scenariuszy_studia.py
+# audyt rozmów End-to-End z Bielikiem: 252 scenariusze (101 rozmów wieloturowych, dopytanie z przyciskami);
+# przebieg data/eval_runs/audyt-RRRR-MM-DD.jsonl (wznawialny), raport reports/audyt-250-scenariuszy-e2e.md;
+# --tylko "R2-0[1-4]$" — wybrane scenariusze, --raport — sam raport z zapisanego przebiegu; bez modelu (atrapy):
+# pytest tests/test_audyt_250.py
+.\.venv\Scripts\python.exe -I -m prz_asystent.evaluation audyt
 ```
 
 Scenariusze audytu przechodzą przez cały potok asystenta (rozmowa, profil USOS, karty danych, kontrole) z atrapą
 modelu i wyszukiwania; wzorce liczy SQL na tabelach magazynu. Bez `data/studia.sqlite` i `data/korpus.sqlite` są
-pominięte.
+pominięte. Audyt z Bielikiem ładuje modele wyszukiwania, więc na czas przebiegu zatrzymaj kontener aplikacji
+(`docker stop prz-asystent-dev-app-1`); czasy tur są mierzone bez pamięci podręcznej odpowiedzi modelu.
+
+Gdy pytanie jest niejednoznaczne albo brakuje parametru, od którego zależy odpowiedź (kierunek na dwóch wydziałach,
+stopień albo semestr innej osoby, specjalność, kilka osób o tym samym nazwisku, kilka przedmiotów pasujących do słowa
+z pytania, dwuznaczna kontynuacja rozmowy), asystent dopytuje z przyciskami wyboru (`answering/clarify.py`, pole
+`wybory` w odpowiedzi API, `wybor: true` w pytaniu z przycisku) zamiast zgadywać albo brać dane z profilu USOS.
 
 ## Wyszukiwanie
 

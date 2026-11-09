@@ -245,7 +245,8 @@ def semester_case(ident: str, faculty: str, title: str, kierunek: str, code: str
     if electives is None:
         electives = ELECTIVES.get((code, level, cycle), ELECTIVES.get((code, level), []))
     blocks = base + ([spec] if spec else (specs or []))
-    expect = {"kind": "odpowiedz", "semester": expected}
+    # Semestru nie da się ustalić — dopytanie z przyciskami semestrów (karta programu bez listy przedmiotów).
+    expect = {"kind": "dopytanie" if expected == "nieznany" else "odpowiedz", "semester": expected}
     if isinstance(expected, int):
         expect["plan"] = plan(code, level, form, cycle, blocks, electives)
     if source:
@@ -514,8 +515,6 @@ def build() -> None:
          {"person": "Strzałka", "first": "Dominik", "people": 1}),
         ("S4-12", "WMiFS", "nazwisko w dopełniaczu", "Czego uczy prof. Górnickiego?",
          {"person": "Górnicki", "first": "Jarosław", "people": 1}),
-        ("S4-13", "WEiI", "trzy osoby o tym samym nazwisku", "Jakie zajęcia ma dr Trybus?",
-         {"person": "Trybus", "people_min": 2}),
         ("S4-14", "WEiI", "imię zawęża osoby o tym samym nazwisku", "Jakie przedmioty prowadzi dr inż. Bartosz Trybus?",
          {"person": "Trybus", "first": "Bartosz", "people": 1}),
         ("S4-15", "WMiFS", "magister — prowadząca zajęcia", "Z czym ma zajęcia mgr inż. Joanna Rysz?",
@@ -529,6 +528,9 @@ def build() -> None:
     ]
     for ident, faculty, title, question, expect in people:
         add(Case(ident, 4, faculty, title, [question], expect={"teachers": expect, "none": ["program", "subjects"]}))
+    # Kilka osób o tym samym nazwisku bez imienia w pytaniu — dopytanie z przyciskami osób (nie zgadywanie).
+    add(Case("S4-13", 4, "WEiI", "trzy osoby o tym samym nazwisku — dopytanie o osobę", ["Jakie zajęcia ma dr Trybus?"],
+             expect={"kind": "dopytanie", "choices_min": 2, "none": ["program", "subjects"]}))
     add(Case("S4-19", 4, "PRz", "nieznane nazwisko — bez wymyślonej karty", ["Jakie przedmioty prowadzi dr Zażółćgęślak?"],
              expect={"none": ["teachers"]}))
     for ident, faculty, title, question, course in (
@@ -797,6 +799,8 @@ def verify(case: Case, response, helper: Assistant) -> list[str]:
     for name in expect.get("none", []):
         if getattr(response, name, None) is not None:
             fail(f"niepotrzebna karta „{name}”")
+    if "choices_min" in expect and len(response.choices) < expect["choices_min"]:
+        fail(f"{len(response.choices)} przycisków wyboru, oczekiwane co najmniej {expect['choices_min']}")
     if "semester" in expect:
         wanted = expect["semester"]
         if card is None:

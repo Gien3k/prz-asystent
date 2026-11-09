@@ -318,6 +318,7 @@ def hint_problems(text: str, hints: list[Hint], citations: dict[int, str | None]
                 problems.append(f"program studiów z pytania ma profil {hint.lead}: nie podawaj zasad ani wymagań "
                                 f"dla innego profilu studiów — usuń to zdanie albo napisz, że dotyczy innego profilu")
         if hint.kind == "program":
+            problems += programme_problems(text, hint)
             problems += semester_problems(text, hint)
         elif hint.kind == "przedmiot":
             problems += course_card_problems(text, hint)
@@ -405,6 +406,39 @@ def semester_missing(text: str, hint: Hint) -> list[str]:
     return [name for name in hint.expected if any(absent(stem) for stem in _course_key(name))]
 
 
+PROGRAMME_CONFLICT = "odpowiedź przypisuje dane innemu kierunkowi"  # początek problemu (błąd krytyczny)
+SEMESTER_LIST = "wymień wszystkie przedmioty obowiązkowe"  # początek problemu: braki na liście zajęć semestru
+_PROGRAMME_CONTEXT = (r"(?:\bkierun\w*\s+(?:studiów\s+)?[„\"]?|\bna\s+(?:kierunku\s+)?[„\"]?|\bstudi\w*\s+(?:na\s+)?[„\"]?"
+                      r"|\bdla\s+(?:kierunku\s+)?[„\"]?|\bz\s+kierunku\s+[„\"]?)")
+
+
+def programme_conflicts(text: str, hint: Hint) -> list[str]:
+    """Kierunki inne niż kierunek karty „Program studiów”, które odpowiedź wymienia jako kierunek tych zajęć
+    („przedmioty dla kierunku Mechanika i budowa maszyn”, gdy dane dotyczą Inżynierii i analizy danych). Nazwy
+    wielowyrazowe liczą się w każdym miejscu, jednowyrazowe — po „kierunek”, „na”, „studia”, „dla”."""
+    from ..programs.match import name_pattern
+
+    if not hint.programme or not hint.rivals:
+        return []
+    found = []
+    for rival in hint.rivals:
+        pattern = name_pattern(rival)
+        multi = len([word for word in re.findall(r"\w+", rival) if len(word) > 2]) >= 2
+        if re.search(rf"{_PROGRAMME_CONTEXT}{pattern}\b", text, re.IGNORECASE) or (
+                multi and re.search(rf"\b{pattern}\b", text, re.IGNORECASE)):
+            found.append(rival)
+    return found
+
+
+def programme_problems(text: str, hint: Hint) -> list[str]:
+    wrong = programme_conflicts(text, hint)
+    if not wrong:
+        return []
+    return [f"{PROGRAMME_CONFLICT} ({', '.join(f'„{name}”' for name in wrong)}), a dane z karty „Program studiów” "
+            f"dotyczą kierunku „{hint.programme}”: podaj nazwę kierunku z danych i nie przypisuj tych zajęć innemu "
+            "kierunkowi"]
+
+
 def semester_problems(text: str, hint: Hint) -> list[str]:
     """Lista zajęć semestru: wszystkie przedmioty obowiązkowe z danych programu, a warianty do wyboru jako opcje
     (bez nich odpowiedź „masz zajęcia: Historia matematyki” myliła wariant do wyboru z planem)."""
@@ -413,7 +447,7 @@ def semester_problems(text: str, hint: Hint) -> list[str]:
     problems = []
     missing = semester_missing(text, hint)
     if missing:
-        problems.append("wymień wszystkie przedmioty obowiązkowe semestru z danych programu — brakuje: "
+        problems.append(f"{SEMESTER_LIST} semestru z danych programu — brakuje: "
                         + ", ".join(f"„{name}”" for name in missing))
     stems = _stems_of(text)
     options = [label for label in hint.avoid if _course_key(label) and not _course_key(label) - stems]
@@ -920,7 +954,7 @@ def markers(text: str) -> list[int]:
     return [int(number) for match in _MARKER.finditer(text) for number in re.split(r"\s*[,;]\s*", match.group(1))]
 
 
-_ENUMERATOR = re.compile(r"(?<![\d,.])(\d{1,2})\.\s+(?=\S)")
+_ENUMERATOR = re.compile(r"(?<![\d,.(])(\d{1,2})[.)]\s+(?=\S)")  # „1. …”, „1) …” — numeracja listy
 
 
 def without_list_numbers(text: str) -> str:

@@ -92,6 +92,55 @@ class Subjects:
     intents: list[str] = field(default_factory=list)
     searched: bool = False  # pytanie przekrojowe (wyszukiwanie w kartach programu)
     program: ProgramRow | None = None
+    ambiguous: list[tuple[str, int]] = field(default_factory=list)  # kilka różnych przedmiotów pasuje (nazwa, semestr)
+
+
+# Przedmiot wybrany przyciskiem pod dopytaniem: „(przedmiot: „Matematyka dyskretna”)”.
+_CHOSEN = re.compile(r"\bprzedmio\w*:?\s*[„\"]([^”\"]+)[”\"]", re.IGNORECASE)
+MAX_AMBIGUOUS = 8
+
+
+def _base(name: str) -> str:
+    """Nazwa bez numeru części („Fizyka 2”, „Analiza matematyczna II” → „fizyka”, „analiza matematyczna”)."""
+    return re.sub(r"\s+(?:\d+|I{1,3}|IV|V|VI)$", "", name.strip()).lower()
+
+
+def _covered(question: str, course: CourseRow, exclude: str | None) -> bool:
+    """Wszystkie wyrazy nazwy przedmiotu (od 3 liter, bez numerów) są w pytaniu — pytanie wskazuje ten przedmiot."""
+    asked = {word[:5] for word in _content_words(question, exclude)}
+    asked |= {word for word in re.findall(r"\b[A-ZĄĆĘŁŃÓŚŹŻ]{2,4}\b", question)}  # skróty („AI”, „IoT”)
+    own = {word[:5] for word in re.findall(r"[^\W\d_]{3,}", course.name.lower())} - {"oraz", "dla", "the", "and"}
+    acronyms = set(re.findall(r"\b[A-ZĄĆĘŁŃÓŚŹŻ][A-Za-z]{0,3}[A-Z]\b|\b[A-Z]{2}\b", course.name))
+    return bool(own) and acronyms <= asked and all(any(word.startswith(other) or other.startswith(word)
+                                                       for other in asked if len(other) >= 3) for word in own)
+
+
+def ambiguous_courses(question: str, program: ProgramRow, block: str | None, exclude: str | None) -> list[CourseRow]:
+    """Różne przedmioty programu pasujące do pytania, z których żadnego pytanie nie wskazuje w całości („jak zaliczyć
+    matematykę?” na informatyce: „Analiza matematyczna i algebra liniowa”, „Matematyka dyskretna”); części jednego
+    przedmiotu („Fizyka 1”, „Fizyka 2”) to nie niejednoznaczność. Puste — pytanie wskazuje jeden przedmiot."""
+    own = program.courses_in(block)
+    expanded = expand_course_aliases(without_program(question, exclude), own)
+    candidates = matching_courses(question, replace(program, courses=own), exclude=exclude, single_limit=None)
+    if not candidates or numbered_match(question, candidates):
+        return []
+    # Kandydat zawiera wszystkie słowa treści pytania („historię architektury” — „Historia architektury polskiej”),
+    # a nie tylko jedno ogólne („rysunek techniczny” — „Czynnik ludzki w technice” to nie wybór, tylko brak przedmiotu).
+    asked = {word[:5] for word in _content_words(expanded, exclude)}
+    candidates = [course for course in candidates
+                  if all(any(word.startswith(stem) or stem.startswith(word)
+                             for word in {own_word[:5] for own_word in re.findall(r"[^\W\d_]{3,}", course.name.lower())})
+                         for stem in asked)]
+    if not candidates:
+        return []
+    covered = [course for course in candidates if _covered(expanded, course, exclude)]
+    chosen = covered or candidates
+    if len({_base(course.name) for course in chosen}) < 2:
+        return []
+    unique: dict[str, CourseRow] = {}
+    for course in sorted(chosen, key=lambda course: (course.semester, course.name)):
+        unique.setdefault(course.name, course)
+    return list(unique.values())[:MAX_AMBIGUOUS]
 
 
 def _content_words(question: str, exclude: str | None) -> list[str]:
@@ -144,6 +193,15 @@ def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = Tr
         return [course for course in matching_courses(question, replace(candidate, courses=own), exclude=found.name)
                 if _strong(expanded, course, found.name)]
 
+    if chosen := _CHOSEN.search(question):
+        # Przedmiot wybrany przyciskiem — dokładnie ta nazwa z planu.
+        wanted = chosen.group(1).strip().lower()
+        picked = [course for course in courses if course.name.lower() == wanted]
+        if picked:
+            for course in picked[:1]:
+                card = store.card(course.mk, program.cycle, course.card_format, fetch=fetch) if course.mk else None
+                result.cards.append(SubjectCard(program, course, card, sections))
+            return result
     matched = strong_matches(program)
     if not found.level and not numbered_match(question, matched):
         # Bez stopnia w pytaniu: program kierunku, w którego planie jest przedmiot („fizyka 1 na MiBM” — I stopień,
@@ -152,6 +210,10 @@ def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = Tr
         if best is not None and (not matched or numbered_match(question, best[1])):
             program, matched = best
             result.program = program
+    if many := ambiguous_courses(question, program, found.block, found.name):
+        # Kilka różnych przedmiotów pasuje do słowa z pytania: dopytanie zamiast zgadywania (answering/clarify.py).
+        result.ambiguous = [(course.name, course.semester) for course in many]
+        return result
     if not matched:
         return None
     unique: dict[str, CourseRow] = {}

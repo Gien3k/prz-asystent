@@ -40,6 +40,8 @@ class Hint:
     allowed: list[str] = field(default_factory=list)  # kwoty, które odpowiedź może podać (wyliczenie opłaty, stawki)
     ects: bool = False  # pytanie liczy w punktach ECTS (opłata od nich nie zależy)
     basis: str = ""  # same dane wskazówki bez polecenia dla modelu (karta przedmiotu: kontrola zasad bez podstawy)
+    programme: str = ""  # kierunek karty „Program studiów” (kontrola sprzeczności nazwy kierunku w odpowiedzi)
+    rivals: list[str] = field(default_factory=list)  # inne kierunki, którym odpowiedź nie może przypisać tych danych
 
 
 # Sytuacja z pytania i jej opis w przepisach. Pytanie: wyrażenie na treści pytania; przepis: na treści klauzuli

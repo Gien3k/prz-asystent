@@ -20,7 +20,7 @@ from ..retrieval.catalog import Catalog, Entry
 
 # Pytanie o opłatę za powtarzanie: słowo powtarzania (albo warunku, niezaliczenia) i słowo opłaty. Bez „warunki”
 # i „złożenia”: same te wyrazy nie mówią o powtarzaniu ani o złotówkach.
-_REPEAT = re.compile(r"\bpowtarza\w*|\bpowtórz\w*|\bwarun(?:ek|ku|kiem)?\s+z\b|\bwarun\b|\bniezdan\w*|\bnie\s+zda\w*"
+_REPEAT = re.compile(r"\bpowtarza\w*|\bpowtórz\w*|\bpowtór(?:k|ek)\w*|\bwarun(?:ek|ku|kiem)?\s+z\b|\bwarun\b|\bniezdan\w*|\bnie\s+zda\w*"
                      r"|\bniezalicz\w*|\bnie\s+zalicz\w*|\bdług\w*\s+(?:ECTS|dopuszczaln\w*)", re.IGNORECASE)
 _FEE = re.compile(r"\bopłat\w*|\bzapłac\w*|\bpłac\w*|\bkoszt\w*|\bzł\b|\bzłotych\b", re.IGNORECASE)
 # Pytanie o kwotę („ile zapłacę”, „jaki koszt”), a nie o sposób liczenia („jak oblicza się opłatę”).

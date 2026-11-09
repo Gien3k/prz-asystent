@@ -141,6 +141,7 @@ class QuestionIn(BaseModel):
     rocznik: str | None = Field(None, pattern=r"^\d{4}/\d{4}$")
     historia: list[TurnIn] = Field(default_factory=list, max_length=10)
     rozmowa: str | None = Field(None, pattern=ID.pattern)  # rozmowa w historii, do której dopisać wymianę
+    wybor: bool = False  # pytanie z przycisku wyboru pod odpowiedzią (pełne pytanie, bez przepisywania z rozmowy)
 
     @field_validator("dzien")
     @classmethod
@@ -171,7 +172,9 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
 
         def answer(job: Job) -> dict[str, Any]:
             # Profil studiów (USOS) tylko, gdy jest: asystenci bez tego argumentu (testy) działają jak wcześniej.
-            extra = {"profile": job.profile} if job.profile is not None else {}
+            extra: dict[str, Any] = {"profile": job.profile} if job.profile is not None else {}
+            if job.chosen:
+                extra["chosen"] = True
             response = helper.ask(job.question, job.day, job.cohort, history=job.history, progress=job.emit, **extra)
             book.write(response)
             data = response_json(response, library)
@@ -230,6 +233,7 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
         turns = [Turn(turn.pytanie, turn.rodzaj, turn.odpowiedz, turn.dzien) for turn in body.historia]
         job = Job(body.pytanie.strip(), body.dzien, body.rocznik, turns, asyncio.get_running_loop())
         job.profile = profile
+        job.chosen = body.wybor
         if chats is not None:
             # Nowa rozmowa albo cudza (identyfikator innego konta): zakładamy nową.
             job.owner = key
