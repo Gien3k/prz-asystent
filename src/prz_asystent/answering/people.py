@@ -26,7 +26,8 @@ from .hints import Hint
 # „zajęcia dr X”, „kim jest dr X i co prowadzi”.
 _PERSON_ASK = re.compile(r"\b(?:jakie|które|co|czego|z\s+czym|jakich|ile)\b[^?]{0,60}?\b(?:prowadzi|uczy|wykłada"
                          r"|koordynuje|ma\s+zajęcia|ma\s+przedmiot)\w*|\b(?:zajęcia|przedmioty|kursy)\s+(?:z\s+|u\s+)?"
-                         r"(?:dr|prof|mgr|doc)\b|\b(?:jakie|które)\s+(?:zajęcia|przedmioty)\s+(?:ma|prowadzi|uczy)\b",
+                         r"(?:dr|prof|mgr|doc)\b|\b(?:jakie|które)\s+(?:zajęcia|przedmioty)\s+(?:ma|prowadzi|uczy)\b"
+                         r"|\bkonsultacj\w*|\bdyżur\w*",
                          re.IGNORECASE)
 # „Kto prowadzi …?”, „kto jest koordynatorem …?”, „kto uczy …?”
 _WHO = re.compile(r"\bkto\s+(?:prowadzi|uczy|wykłada|ma\s+zajęcia|jest\s+koordynator\w*|koordynuje)"
@@ -53,6 +54,8 @@ class Taught:
     semesters: list[int] = field(default_factory=list)
     cycles: list[str] = field(default_factory=list)
     mine: bool = False  # na kierunku osoby pytającej
+    mk: str | None = None  # karta przedmiotu (najnowszy cykl) — otwierana kliknięciem w aplikacji
+    cycle: str | None = None
     now: bool = False  # w bieżącym semestrze kalendarza któregoś rocznika (semestr planu = semestr rocznika)
 
 
@@ -86,6 +89,7 @@ class TeachersCard:
     in_terms: dict[str, dict[str, int]] = field(default_factory=dict)  # osoba → {semestr kalendarza: liczba}
     coverage: list[str] = field(default_factory=list)  # wydziały z niepełnymi kartami („WBMiL: 4471 z 4866”)
     ambiguous: list[tuple[str, str, str]] = field(default_factory=list)  # kilka osób o nazwisku z pytania
+    consultations: list[str] = field(default_factory=list)  # godziny konsultacji albo strona z nimi (z kart)
 
 
 def asks_person_courses(question: str) -> bool:
@@ -294,7 +298,7 @@ def teachers_card(question: str, store: Studia, found: Studies | None = None,
         taught: dict[str, Taught] = {}
         counted: dict[str, set[str]] = {name: set() for _, name in terms.values()}
         for mk, cycle, role, semester, name in store.taught_by(first, last):
-            item = taught.setdefault(course_key(name), Taught(name))
+            item = taught.setdefault(course_key(name), Taught(name, mk=mk, cycle=cycle))
             if item.name != name and _arabic(name) == name:
                 item.name = name  # z kilku zapisów — nazwa z kart z numerem arabskim i bez oznaczenia wariantu
             if role not in item.roles:
@@ -329,6 +333,8 @@ def teachers_card(question: str, store: Studia, found: Studies | None = None,
         card.people.append(PersonCourses(f"{first} {last}", full, courses[:MAX_COURSES], len(courses)))
         card.totals[full] = len(taught)
         card.in_terms[full] = {label: len(names) for label, names in counted.items()}
+    if len(people) == 1 and hasattr(store, "consultations"):
+        card.consultations = store.consultations(*people[0][:2])
     if hasattr(store, "card_coverage"):
         card.coverage = [f"{short}: {have} z {total}" for short, (have, total) in sorted(store.card_coverage().items())
                          if total and have < total]

@@ -36,7 +36,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
-from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
@@ -51,7 +51,8 @@ from .auth import PROFILE_COOKIE, Login, Usos
 from .history import ID, History, new_id
 from .limits import RateLimiter, client_key, minutes
 from .logbook import Logbook
-from .views import (TIMELINE_SLOT, Library, card_preview, provision_at, provision_history, response_json, timeline,
+from .views import (TIMELINE_SLOT, Library, card_preview, cards_json, provision_at, provision_history, response_json,
+                    subject_json, teacher_json, timeline,
                     timeline_marks)
 from .worker import Job, Worker
 
@@ -175,7 +176,11 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
             extra: dict[str, Any] = {"profile": job.profile} if job.profile is not None else {}
             if job.chosen:
                 extra["chosen"] = True
-            response = helper.ask(job.question, job.day, job.cohort, history=job.history, progress=job.emit, **extra)
+            def emit(event: str, data: dict[str, Any]) -> None:
+                # Karty danych (obiekt odpowiedzi) wysyłamy od razu jako JSON — zanim model napisze tekst.
+                job.emit(event, cards_json(data["odpowiedz"]) if event == "karty" else data)
+
+            response = helper.ask(job.question, job.day, job.cohort, history=job.history, progress=emit, **extra)
             book.write(response)
             data = response_json(response, library)
             if chats is not None and job.owner and job.conversation:
@@ -294,6 +299,24 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
     @app.get("/api/os-czasu", dependencies=[Depends(account)])
     async def timeline_view() -> dict[str, Any]:
         return {**app.state.timeline, "dzis": date.today().isoformat()}
+
+    @app.get("/api/przedmiot")
+    async def subject_view(mk: str = Query(pattern=r"^\d{1,9}$"), cykl: str = Query("", pattern=r"^(\d{4}/\d{4})?$"),
+                           key: str = Depends(account)) -> dict[str, Any]:
+        """Karta przedmiotu po kodzie z KRK (kliknięcie w tabeli planu, prowadzącego albo zagadnień)."""
+        found = await asyncio.to_thread(subject_json, app.state.assistant.programs, mk, cykl)
+        if found is None:
+            raise HTTPException(status_code=404, detail="Nie ma takiego przedmiotu w planach studiów.")
+        return found
+
+    @app.get("/api/prowadzacy")
+    async def teacher_view(osoba: str = Query(min_length=3, max_length=120), dzien: date | None = None,
+                           key: str = Depends(account)) -> dict[str, Any]:
+        """Profil prowadzącego: przedmioty w bieżącym semestrze, wszystkie przedmioty, konsultacje z kart."""
+        found = await asyncio.to_thread(teacher_json, app.state.assistant.programs, osoba, dzien or date.today())
+        if found is None:
+            raise HTTPException(status_code=404, detail="Nie ma takiej osoby w kartach przedmiotów.")
+        return found
 
     @app.get("/api/profil", dependencies=[Depends(account)])
     async def profile_view(request: Request) -> dict[str, Any] | None:

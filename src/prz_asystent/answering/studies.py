@@ -344,7 +344,12 @@ _SOURCES = {"pytanie": "podany w pytaniu", "profil": "z profilu (USOS albo „Tw
             "kalendarz": "wyliczony z rocznika i kalendarza semestrów USOS"}
 
 
-def semester_text(card: ProgramCard) -> str:
+BRIEF_NOTE = (" Pod odpowiedzią jest tabela z godzinami, punktami ECTS i formą zaliczenia każdego przedmiotu: NIE "
+              "wypisuj tych liczb przy przedmiotach i nie powtarzaj pełnej metryczki (wydział, forma, cykl) — wystarczy "
+              "kierunek i semestr. Odpowiedz w 2–4 zdaniach.")
+
+
+def semester_text(card: ProgramCard, brief: bool = False) -> str:
     """Pełna lista zajęć semestru dla modelu: obowiązkowe z sumą godzin i ECTS, warianty do wyboru osobno; bez
     wybranej specjalności — przedmioty wspólne osobno od przedmiotów poszczególnych specjalności."""
     source = _SOURCES.get(card.semester_source or "", "")
@@ -363,8 +368,9 @@ def semester_text(card: ProgramCard) -> str:
                  + "; ".join(f"{name}: " + ", ".join(f"„{course.name}”" for course in courses)
                              for name, courses in by_speciality.items()) + ".")
     else:
-        text += (f" Przedmioty obowiązkowe semestru {card.semester} — pełna lista z planu (wymień wszystkie): "
-                 + ("; ".join(course_text(course) for course in card.courses) or "brak w planie") + ".")
+        listed = ("; ".join(f"„{course.name}” ({course.assessment})" if brief else course_text(course)
+                            for course in card.courses) or "brak w planie")
+        text += f" Przedmioty obowiązkowe semestru {card.semester} — pełna lista z planu (wymień wszystkie): {listed}."
         if card.plan is not None and card.courses and card.plan.complete:
             text += f" Razem: {card.plan.hours} godz., {card.plan.ects:g} ECTS (bez wariantów do wyboru)."
     if card.options:
@@ -424,8 +430,9 @@ def program_summary(card: ProgramCard, exams: bool = False) -> str:
     return f"{head}. Dane programu są w tabeli „Program studiów” poniżej."
 
 
-def program_text(card: ProgramCard) -> str:
-    """Wskazówka dla modelu z danymi programu (liczby z niej może podać odpowiedź)."""
+def program_text(card: ProgramCard, brief: bool = False) -> str:
+    """Wskazówka dla modelu z danymi programu (liczby z niej może podać odpowiedź). `brief`: lista semestru bez godzin
+    i ECTS przedmiotów (są w tabeli karty) — wersja dla modelu; pełna służy kontroli liczb."""
     row = card.program
     parts = [f"{row.semesters} semestrów" if row.semesters else "", f"{row.ects} ECTS" if row.ects else "",
              f"{row.hours} godzin zajęć" if row.hours else "", f"tytuł zawodowy: {row.title}" if row.title else ""]
@@ -449,7 +456,7 @@ def program_text(card: ProgramCard) -> str:
         text += (" Specjalność osoby nie jest znana — przedmioty specjalności mają w nawiasie nazwę bloku; osoba może "
                  "wybrać specjalność w „Twoje studia”.")
     if card.semester:
-        text += semester_text(card)
+        text += semester_text(card, brief) + (BRIEF_NOTE if brief else "")
     elif card.semester_unknown:
         text += (" Pytanie dotyczy zajęć bieżącego semestru, ale semestru osoby nie da się ustalić (brak rocznika albo "
                  "studia poza planem): poproś o numer semestru albo o ustawienie semestru w „Twoje studia” i nie "

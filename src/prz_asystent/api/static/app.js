@@ -362,8 +362,14 @@ function handle(turn, question, event, data, reply) {
     turn.reasoning.step(data);
   } else if (event === "szkic") {
     turn.reasoning.stream(data.tekst); // szkic tylko w rozumowaniu: w odpowiedzi stoi wyłącznie wersja po kontrolach
+  } else if (event === "karty") {
+    turn.early?.remove();
+    turn.early = element("div", "early-cards");
+    appendDataCards(turn.early, data);
+    turn.body.append(turn.early);
   } else if (event === "odpowiedz") {
-    renderAnswer(turn, data, { animate: !calm.matches });
+    turn.early?.remove();
+    renderAnswer(turn, data, { animate: !calm.matches && !data.natychmiastowa });
     // W historii rozmowy pytanie tak, jak je zrozumiał asystent: kolejne pytania („a w semestrze letnim?”, wybór
     // pod dopytaniem) uzupełnia pełne brzmienie, a nie skrót osoby pytającej.
     state.turns.push({ pytanie: data.pytanie_rozumiane || question, rodzaj: data.rodzaj, odpowiedz: data.tekst,
@@ -630,7 +636,7 @@ function renderInline(node, text, onReference) {
   const pattern = /\[(\d+(?:\s*,\s*\d+)*)\]/;
   let match;
   while ((match = pattern.exec(rest))) {
-    node.append(document.createTextNode(rest.slice(0, match.index)));
+    appendEmphasis(node, rest.slice(0, match.index));
     if (onReference) {
       for (const number of match[1].split(/\s*,\s*/)) {
         const button = element("button", "ref", number);
@@ -642,7 +648,24 @@ function renderInline(node, text, onReference) {
     }
     rest = rest.slice(match.index + match[0].length);
   }
-  node.append(document.createTextNode(rest));
+  appendEmphasis(node, rest);
+}
+
+// Kwoty, daty, godziny i punkty ECTS wyróżnione w tekście odpowiedzi (sama prezentacja — treść bez zmian).
+const EMPHASIS = new RegExp([
+  String.raw`\d[\d  ]*(?:,\d+)?\s*(?:zł|złotych|PLN|%)(?![\wąćęłńóśźż])`,
+  String.raw`\d{1,2}\s+(?:stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)(?:\s+\d{4}(?:\s*r\.)?)?`,
+  String.raw`\d{1,2}\.\d{2}\.\d{4}`,
+  String.raw`\d+(?:,\d+)?\s*(?:godz\.|godzin\w*|ECTS|dni|tygodni\w*|miesi[ąę]c\w*|semestr(?:y|ów)\b)`,
+].join("|"), "g");
+
+function appendEmphasis(node, text) {
+  let last = 0;
+  for (const match of text.matchAll(EMPHASIS)) {
+    node.append(document.createTextNode(text.slice(last, match.index)), element("strong", "fact", match[0]));
+    last = match.index + match[0].length;
+  }
+  node.append(document.createTextNode(text.slice(last)));
 }
 
 // Odpowiedź z kartami podstawy prawnej. Rozumowanie (etapy, szkic, kontrola) zostaje zwinięte nad nią, a w samej
@@ -699,6 +722,11 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
     data.podstawa.forEach((source, index) => {
       const item = element("li");
       const card = citationCard(turn.id, source);
+      // Kolejny ustęp tego samego paragrafu: karta przylega do poprzedniej (jedna grupa „§ 31 ust. 2–4”).
+      const previous = index ? data.podstawa[index - 1] : null;
+      if (previous && paragraphOf(previous) && paragraphOf(previous) === paragraphOf(source)) {
+        item.classList.add("citation-joined");
+      }
       if (animate) {
         card.classList.add("citation-enter"); // wejście kart jedna po drugiej, potem zaznaczenie od lewej
         card.style.setProperty("--i", String(index));
@@ -710,15 +738,144 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
     section.append(title, list);
     turn.body.append(section);
   }
+  if ((data.zobacz_tez || []).length) {
+    // Przepisy poboczne (dalekie w wynikach wyszukiwania): zwinięte, poza podstawą prawną.
+    const more = element("details", "related");
+    more.append(element("summary", null, `Zobacz też (${data.zobacz_tez.length})`));
+    const list = element("ul", "related-list");
+    for (const source of data.zobacz_tez) {
+      const item = element("li");
+      item.append(element("strong", null, source.naglowek));
+      if (source.cytat) item.append(element("span", "related-quote", ` — „${source.cytat}”`));
+      list.append(item);
+    }
+    more.append(list);
+    turn.body.append(more);
+  }
 
-  if (data.program) turn.body.append(programCard(data.program));
-  for (const subject of data.karty_przedmiotow || []) turn.body.append(subjectCard(subject));
-  if (data.formularze) turn.body.append(formsCard(data.formularze));
-  if (data.zagadnienia) turn.body.append(topicsCard(data.zagadnienia));
-  if (data.prowadzacy) turn.body.append(teachersCard(data.prowadzacy));
+  appendDataCards(turn.body, data);
+  if ((data.sugestie || []).length && data.rodzaj === "odpowiedz") turn.body.append(suggestionReplies(data));
 
   if (data.rodzaj === "odpowiedz") turn.body.append(answerActions(data));
   if (animate && pinned) scrollToBottom();
+}
+
+function appendDataCards(target, data) {
+  if (data.program) target.append(programCard(data.program));
+  for (const subject of data.karty_przedmiotow || []) target.append(subjectCard(subject));
+  if (data.formularze) target.append(formsCard(data.formularze));
+  if (data.zagadnienia) target.append(topicsCard(data.zagadnienia));
+  if (data.prowadzacy) target.append(teachersCard(data.prowadzacy));
+}
+
+// „§ 31” z „§31/ust2” — paragraf (albo artykuł) przepisu w dokumencie; bez paragrafu — null.
+function paragraphOf(source) {
+  const part = (source.jednostka || "").split("/").find((piece) => /^(?:§|art)/.test(piece));
+  return part ? `${source.dzielo}|${source.jednostka.split(part)[0]}${part}` : null;
+}
+
+// Podpowiedzi kolejnych pytań z kart danych: każda wysyła pełne pytanie (jak przycisk wyboru).
+function suggestionReplies(data) {
+  const box = element("div", "replies replies-suggest");
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", "Podpowiedzi kolejnych pytań");
+  box.append(element("span", "replies-label", "Zapytaj dalej:"));
+  for (const choice of data.sugestie) {
+    const button = element("button", "reply reply-choice", choice.etykieta);
+    button.type = "button";
+    button.addEventListener("click", () => ask(choice.pytanie, { choice: choice.etykieta }));
+    box.append(button);
+  }
+  return box;
+}
+
+// Nazwa przedmiotu jako przycisk otwierający kartę przedmiotu w panelu bocznym (bez pytania do modelu).
+function courseButton(label, mk, cycle) {
+  if (!mk || !cycle) return document.createTextNode(label);
+  const button = element("button", "cell-link", label);
+  button.type = "button";
+  button.title = "Pokaż kartę przedmiotu";
+  button.addEventListener("click", () => openSubjectByCode(mk, cycle, button));
+  return button;
+}
+
+async function openSubjectByCode(mk, cycle, opener) {
+  opener.disabled = true;
+  try {
+    const query = cycle === "najnowszy" ? "" : `&cykl=${encodeURIComponent(cycle)}`;
+    const response = await fetch(`/api/przedmiot?mk=${encodeURIComponent(mk)}${query}`);
+    if (expired(response)) return;
+    if (!response.ok) {
+      announce("Nie udało się otworzyć karty tego przedmiotu.");
+      return;
+    }
+    const subject = await response.json();
+    openSubjectPanel({ ...subject, pokazane: subject.sekcje.map((part) => part.klucz) }, opener);
+  } catch {
+    announce("Brak połączenia z serwerem. Spróbuj ponownie.");
+  } finally {
+    opener.disabled = false;
+  }
+}
+
+// Profil prowadzącego w panelu bocznym: konsultacje z kart, przedmioty w bieżącym semestrze i wszystkie.
+async function openTeacherPanel(name, opener) {
+  let data;
+  try {
+    const day = dayInput.value || todayIso();
+    const response = await fetch(`/api/prowadzacy?osoba=${encodeURIComponent(name)}&dzien=${day}`);
+    if (expired(response)) return;
+    if (!response.ok) {
+      announce("W kartach przedmiotów nie ma jednoznacznie takiej osoby.");
+      return;
+    }
+    data = await response.json();
+  } catch {
+    announce("Brak połączenia z serwerem. Spróbuj ponownie.");
+    return;
+  }
+  const article = element("article", "source subject-source");
+  const head = element("div", "source-head");
+  head.append(element("p", "source-doc", "Koordynator albo prowadzący z kart przedmiotów KRK"),
+    element("h3", "source-unit", data.pelna));
+  article.append(head);
+  const block = (title, build) => {
+    const part = element("section", "subject-section");
+    part.dataset.active = "true";
+    part.append(element("h4", "subject-heading", title));
+    build(part);
+    article.append(part);
+  };
+  block("Konsultacje", (part) => {
+    if (!data.konsultacje.length) {
+      part.append(element("p", "source-text", "Karty przedmiotów tej osoby nie podają godzin konsultacji — aktualne " +
+        "terminy są na stronie katedry albo w USOS."));
+      return;
+    }
+    for (const line of data.konsultacje) {
+      const row = element("p", "source-text");
+      if (/^https?:\/\/\S+$/.test(line.trim())) row.append(link(line.trim(), "external", "Strona z terminami konsultacji"));
+      else row.textContent = line;
+      part.append(row);
+    }
+  });
+  const courses = (items) => (part) => {
+    if (!items.length) {
+      part.append(element("p", "source-text", "Brak przedmiotów w planach studiów."));
+      return;
+    }
+    const list = element("ul", "plain-list");
+    for (const item of items) {
+      const row = element("li");
+      row.append(courseButton(item.nazwa, item.mk, item.cykl),
+        document.createTextNode(item.kierunki.length ? ` — ${item.kierunki.join("; ")}` : ""));
+      list.append(row);
+    }
+    part.append(list);
+  };
+  block(`Przedmioty: ${data.semestr || "bieżący semestr"} (${data.teraz.length})`, courses(data.teraz));
+  block(`Wszystkie przedmioty w kartach (${data.wszystkie.length})`, courses(data.wszystkie));
+  showInPanel(article, "Prowadzący", data.pelna, opener);
 }
 
 // Karta „Program studiów” (magazyn programów z uchwał Senatu, nie przepis): parametry programu, przedmioty z pytania
@@ -773,14 +930,23 @@ function programCard(program) {
     const thead = element("thead");
     thead.append(head);
     const body = element("tbody");
+    const labels = ["Sem.", "Godz.", "W", "Ć", "L", "P", "ECTS"];
     const courseRow = (course, label) => {
       const row = element("tr");
-      const name = element("th", "table-text", label);
+      row.dataset.exam = String(course.zaliczenie === "egzamin");
+      const name = element("th", "table-text");
       name.scope = "row";
+      name.append(courseButton(label, course.mk, program.cykl));
       row.append(name);
-      for (const value of [course.semestr, course.godziny, course.wyklad, course.cwiczenia, course.laboratorium,
-        course.projekt, String(course.ects).replace(".", ",")]) row.append(element("td", null, String(value)));
-      row.append(element("td", "table-text", course.zaliczenie));
+      [course.semestr, course.godziny, course.wyklad, course.cwiczenia, course.laboratorium, course.projekt,
+        String(course.ects).replace(".", ",")].forEach((value, index) => {
+        const cell = element("td", null, String(value));
+        cell.dataset.label = labels[index];
+        row.append(cell);
+      });
+      const assessment = element("td", "table-text", course.zaliczenie);
+      assessment.dataset.label = "Zaliczenie";
+      row.append(assessment);
       return row;
     };
     for (const course of program.przedmioty) {
@@ -797,6 +963,22 @@ function programCard(program) {
       body.append(total);
     }
     table.append(thead, body);
+    const exams = program.przedmioty.filter((course) => course.zaliczenie === "egzamin").length;
+    if (program.semestr_biezacy && exams && exams < program.przedmioty.length) {
+      // Filtr „Tylko egzaminy”: chowa wiersze z zaliczeniem i wiersz sumy.
+      const toggle = element("button", "chip chip-toggle", `Tylko egzaminy (${exams})`);
+      toggle.type = "button";
+      toggle.setAttribute("aria-pressed", "false");
+      toggle.addEventListener("click", () => {
+        const on = toggle.getAttribute("aria-pressed") !== "true";
+        toggle.setAttribute("aria-pressed", String(on));
+        table.dataset.filter = on ? "egzaminy" : "";
+      });
+      const tools = element("div", "subject-actions table-tools");
+      tools.append(toggle);
+      card.append(tools);
+    }
+    if (program.semestr_biezacy) table.classList.add("table-stack"); // na telefonie wiersze jako karty
     const box = element("div", "card-preview");
     box.append(table);
     card.append(box);
@@ -861,7 +1043,18 @@ function subjectCard(subject) {
   fact("Zaliczenie", subject.zaliczenie);
   if (subject.blok) fact("Blok", subject.blok);
   fact("Jednostka", subject.jednostka);
-  fact("Koordynator", subject.koordynator);
+  if (subject.koordynator) {
+    const people = element("dd");
+    subject.koordynator.split(/,\s*(?=(?:prof|dr|mgr|doc|inż)\b)/).forEach((person, index) => {
+      if (index) people.append(document.createTextNode(", "));
+      const button = element("button", "cell-link", person.trim());
+      button.type = "button";
+      button.title = "Pokaż przedmioty i konsultacje";
+      button.addEventListener("click", () => openTeacherPanel(person.trim(), button));
+      people.append(button);
+    });
+    facts.append(element("dt", null, "Koordynator"), people);
+  }
   card.append(facts);
   if (subject.fragment) card.append(element("p", "program-note", `Fragment karty: ${subject.fragment}`));
   if (!subject.karta) {
@@ -921,7 +1114,11 @@ function topicsCard(data) {
   const details = element("details", "topics-list");
   details.append(element("summary", null, "Pokaż listę zagadnień"));
   for (const group of data.grupy) {
-    if (group.naglowek) details.append(element("h4", "subject-heading", group.naglowek));
+    if (group.naglowek) {
+      const heading = element("h4", "subject-heading");
+      heading.append(courseButton(group.naglowek, group.mk, "najnowszy"));
+      details.append(heading);
+    }
     const list = element("ol", null);
     for (const text of group.zagadnienia) list.append(element("li", null, text));
     details.append(list);
@@ -943,7 +1140,15 @@ function teachersCard(data) {
   for (const person of data.osoby) {
     const card = element("div", "program-card");
     card.append(element("p", "program-name", person.pelna),
-      element("p", "program-meta", `${person.przedmioty.length} przedmiotów z kart w KRK (koordynator albo prowadzący).`));
+      element("p", "program-meta", `Przedmioty z kart w KRK: ${person.przedmioty.length}` +
+        `${data.zakres ? ` (${data.zakres})` : ""} — koordynator albo prowadzący.`));
+    if (data.osoby.length === 1 && (data.konsultacje || []).length) {
+      const first = data.konsultacje[0].trim();
+      const note = element("p", "program-note", "Konsultacje: ");
+      if (/^https?:\/\/\S+$/.test(first)) note.append(link(first, "external", "strona z terminami"));
+      else note.append(document.createTextNode(first));
+      card.append(note);
+    }
     const table = element("table", "card-table program-table");
     const head = element("tr");
     for (const name of ["Przedmiot", "Rola", "Kierunek", "Sem."]) {
@@ -956,8 +1161,9 @@ function teachersCard(data) {
     const body = element("tbody");
     for (const item of person.przedmioty) {
       const row = element("tr");
-      const name = element("th", "table-text", item.nazwa);
+      const name = element("th", "table-text");
       name.scope = "row";
+      name.append(courseButton(item.nazwa, item.mk, item.cykl));
       row.append(name, element("td", "table-text", item.role.join(", ")),
         element("td", "table-text", item.kierunki.join("; ") || "—"),
         element("td", null, item.semestry.join(", ") || "—"));
@@ -996,17 +1202,65 @@ function openSubjectPanel(subject, opener) {
     block.dataset.active = String(subject.pokazane.includes(part.klucz));
     block.append(element("h4", "subject-heading", part.nazwa));
     const body = element("div", "source-text");
-    for (const line of part.tekst.split("\n")) body.append(element("p", null, line));
+    if (part.klucz === "literatura" && (subject.literatura || []).some((item) => item.url)) {
+      // Pozycje literatury jako lista z wyszukiwaniem tytułu i autora w katalogu Biblioteki PRz.
+      let list = null;
+      for (const item of subject.literatura) {
+        if (item.naglowek) {
+          body.append(element("p", "literature-group", item.naglowek));
+          list = null;
+          continue;
+        }
+        if (!list) {
+          list = element("ul", "literature-list");
+          body.append(list);
+        }
+        const row = element("li");
+        const details = [item.autor, item.wydawca, item.rok].filter(Boolean).join(", ");
+        row.append(element("strong", null, item.tytul), document.createTextNode(details ? ` — ${details} ` : " "));
+        const find = element("a", "literature-link", "Szukaj w Bibliotece PRz");
+        find.href = item.url;
+        find.target = "_blank";
+        find.rel = "noopener";
+        row.append(find);
+        list.append(row);
+      }
+    } else if (part.klucz === "prowadzacy") {
+      // Osoby z karty: nazwisko otwiera profil prowadzącego (przedmioty i konsultacje).
+      for (const line of part.tekst.split("\n")) {
+        const row = element("p");
+        const person = /((?:(?:prof|dr|mgr|doc|hab|inż|PRz)\.?\s+)+[A-ZĄĆĘŁŃÓŚŹŻ][\wąćęłńóśźż-]+(?:\s+[A-ZĄĆĘŁŃÓŚŹŻ][\wąćęłńóśźż-]+)+)/.exec(line);
+        if (person) {
+          const button = element("button", "cell-link", person[1]);
+          button.type = "button";
+          button.addEventListener("click", () => openTeacherPanel(person[1], button));
+          row.append(document.createTextNode(line.slice(0, person.index)), button,
+            document.createTextNode(line.slice(person.index + person[1].length)));
+        } else {
+          row.textContent = line;
+        }
+        body.append(row);
+      }
+    } else {
+      for (const line of part.tekst.split("\n")) body.append(element("p", null, line));
+    }
     block.append(body);
     article.append(block);
     if (!first && block.dataset.active === "true") first = block;
   }
+  const actions = element("div", "subject-actions");
+  actions.append(link(subject.url, "external", "Karta w KRK"));
+  article.append(actions);
+  showInPanel(article, "Karta przedmiotu", `${subject.nazwa} — karta z KRK`, opener, first);
+}
+
+function showInPanel(article, title, subtitle, opener, first = null) {
   panelBody.replaceChildren(article);
-  $("#panel-tytul").textContent = "Karta przedmiotu";
-  panelSubtitle.textContent = `${subject.nazwa} — karta z KRK`;
+  $("#panel-tytul").textContent = title;
+  panelSubtitle.textContent = subtitle;
   state.panelFor = null; // następne „Podstawa prawna” narysuje przepisy od nowa
   for (const card of document.querySelectorAll(".citation[aria-current='true']")) card.setAttribute("aria-current", "false");
-  state.opener = opener || null;
+  state.opener = state.opener && panel.contains(opener) ? state.opener : opener || null; // powrót do karty w rozmowie
   panel.hidden = false;
   workspace.dataset.panel = "open";
   requestAnimationFrame(() => {

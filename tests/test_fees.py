@@ -165,7 +165,7 @@ def test_assistant_uses_profile_cycle_and_computed_fee(tmp_path):
     draft = Draft(przepisy=[Evidence(nr=1, cytat="iloczynu liczby godzin powtarzanych zajęć")], podstawa="pelna",
                   odpowiedz="Za powtarzanie baz danych zapłacisz 60 godz. × 27 zł = 1620 zł [1].")
     helper = fee_assistant([Analysis(), draft], tmp_path)
-    response = helper.ask("Ile zapłacę za powtarzanie baz danych?", DAY, profile=profile)
+    response = helper.ask("Ile zapłacę za powtarzanie baz danych?", DAY, profile=profile, instant=False)
     assert response.kind == "odpowiedz" and response.cohort == "2026/2027" and response.cohort_from_profile
     assert not [problem for problem in response.problems if "liczby" in problem or "kwot" in problem]
     prompt = helper.llm.messages[-1][1]["content"]
@@ -180,7 +180,7 @@ def test_assistant_appends_computed_fee_the_model_left_out(tmp_path):
     vague = Draft(przepisy=[Evidence(nr=1, cytat="iloczynu liczby godzin powtarzanych zajęć")], podstawa="pelna",
                   odpowiedz="Opłata to liczba godzin przedmiotu × stawka wydziału [1].")
     helper = fee_assistant([Analysis(), vague, vague], tmp_path)
-    response = helper.ask("Ile zapłacę za powtarzanie baz danych?", DAY, profile=profile)
+    response = helper.ask("Ile zapłacę za powtarzanie baz danych?", DAY, profile=profile, instant=False)
     assert response.text.endswith("[1]. Wyliczenie systemu: „Bazy danych” (semestr 4): 60 godz. (wykład 30, "
                                   "laboratorium 15, projekt/seminarium 15) × 27 zł = 1620 zł.")
     assert not [problem for problem in response.problems if problem.startswith("podaj kwotę")]
@@ -193,7 +193,7 @@ def test_fee_answer_without_any_provision_is_sent_back_for_citations(tmp_path):
     cited = Draft(przepisy=[Evidence(nr=1, cytat="iloczynu liczby godzin powtarzanych zajęć")], podstawa="pelna",
                   odpowiedz="Za powtarzanie baz danych zapłacisz 60 godz. × 27 zł = 1620 zł [1].")
     helper = fee_assistant([Analysis(), bare, cited], tmp_path)
-    response = helper.ask("Ile zapłacę za powtarzanie baz danych?", DAY, profile=profile)
+    response = helper.ask("Ile zapłacę za powtarzanie baz danych?", DAY, profile=profile, instant=False)
     assert "powołaj się na przepisy wyliczenia" in helper.llm.messages[-1][-1]["content"]
     assert response.kind == "odpowiedz" and response.citations and response.text.endswith("1620 zł [1].")
 

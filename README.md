@@ -203,6 +203,11 @@ modelu i wyszukiwania; wzorce liczy SQL na tabelach magazynu. Bez `data/studia.s
 pominięte. Audyt z Bielikiem ładuje modele wyszukiwania, więc na czas przebiegu zatrzymaj kontener aplikacji
 (`docker stop prz-asystent-dev-app-1`); czasy tur są mierzone bez pamięci podręcznej odpowiedzi modelu.
 
+Pytania proste o dane studiów (lista zajęć semestru, przedmioty i konsultacje prowadzącego, zagadnienia, formularz,
+opłata za powtarzanie) dostają odpowiedź natychmiastową złożoną w kodzie (`answering/instant.py`, pole `natychmiastowa`),
+bez modelu. Karty przedmiotów i profile prowadzących otwiera też API: `/api/przedmiot?mk=…&cykl=…` i
+`/api/prowadzacy?osoba=…`. Przepisy poboczne odpowiedzi są w polu `zobacz_tez`, podpowiedzi kolejnych pytań w `sugestie`.
+
 Gdy pytanie jest niejednoznaczne albo brakuje parametru, od którego zależy odpowiedź (kierunek na dwóch wydziałach,
 stopień albo semestr innej osoby, specjalność, kilka osób o tym samym nazwisku, kilka przedmiotów pasujących do słowa
 z pytania, dwuznaczna kontynuacja rozmowy), asystent dopytuje z przyciskami wyboru (`answering/clarify.py`, pole

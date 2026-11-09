@@ -6,13 +6,13 @@ Zbiór: `eval\pytania.yaml`, część: wszystkie, data: 2026-11-09. Raport gener
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | bez_odpowiedzi | 6 | — | — | 100% | — | — | — | — | 100% | — | 0.6 |
 | czasowa | 14 | 100% | 0.90 | 93% | 82% | 93% | 100% | 100% | 100% | 100% | 1.4 |
-| potoczna | 20 | 92% | 0.75 | 100% | 45% | 76% | 90% | 88% | 95% | 100% | 0.8 |
-| prosta | 75 | 96% | 0.87 | 99% | 61% | 75% | 93% | 93% | 100% | 100% | 0.9 |
-| rocznik | 7 | 100% | 0.92 | 100% | 92% | 92% | 100% | 100% | 100% | 100% | 0.6 |
-| wieloprzepisowa | 20 | 85% | 0.83 | 100% | 60% | 79% | 70% | 92% | 100% | 100% | 0.6 |
-| **razem** | 142 | 94% | 0.85 | 99% | 62% | 78% | 90% | 93% | 99% | 100% | 0.9 |
+| potoczna | 20 | 92% | 0.75 | 100% | 58% | 85% | 90% | 88% | 95% | 100% | 0.9 |
+| prosta | 75 | 96% | 0.87 | 99% | 74% | 88% | 93% | 93% | 100% | 100% | 0.9 |
+| rocznik | 7 | 100% | 0.92 | 100% | 92% | 92% | 100% | 100% | 100% | 100% | 0.7 |
+| wieloprzepisowa | 20 | 85% | 0.83 | 100% | 68% | 85% | 70% | 92% | 100% | 100% | 0.6 |
+| **razem** | 142 | 94% | 0.85 | 99% | 72% | 87% | 90% | 93% | 99% | 100% | 0.9 |
 
-Czas odpowiedzi: 95% pytań w ciągu 1.3 s, najdłużej 23.4 s (odpowiedzi z pamięci podręcznej modelu liczą się jako natychmiastowe).
+Czas odpowiedzi: 95% pytań w ciągu 1.6 s, najdłużej 23.1 s (odpowiedzi z pamięci podręcznej modelu liczą się jako natychmiastowe).
 
 Pytania, dla których żaden wzorcowy przepis nie trafił do top 10:
 

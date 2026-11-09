@@ -665,6 +665,29 @@ class Studia:
         finally:
             db.close()
 
+    def consultations(self, first: str, last: str) -> list[str]:
+        """Konsultacje osoby z kart, których jest jedynym koordynatorem (godziny albo strona z terminami), od
+        najnowszego cyklu; bez takich kart — z kart wspólnych, gdy adres strony zawiera jej nazwisko."""
+        if not self.path.exists():
+            return []
+        name = f"%{first} {last}"
+        plain = last.lower().translate(str.maketrans("ąćęłńóśźż", "acelnoszz"))
+        db = _connect(self.path)
+        try:
+            own = [row[0] for row in db.execute(
+                "SELECT konsultacje FROM karty WHERE koordynator LIKE ? AND koordynator NOT LIKE '%,%' AND "
+                "TRIM(COALESCE(konsultacje, '')) <> '' GROUP BY konsultacje ORDER BY MAX(cykl) DESC, COUNT(*) DESC "
+                "LIMIT 3", (name,))]
+            if own:
+                return own
+            return [row[0] for row in db.execute(
+                "SELECT konsultacje FROM karty WHERE koordynator LIKE ? AND LOWER(konsultacje) LIKE ? GROUP BY "
+                "konsultacje ORDER BY MAX(cykl) DESC LIMIT 2", (name + "%", f"%{plain}%"))]
+        except sqlite3.Error:
+            return []
+        finally:
+            db.close()
+
     def programmes_of(self, mk: str, cycle: str) -> list[ProgramRow]:
         """Programy, w których planie jest przedmiot (mk) w cyklu."""
         return [row for row in self.rows if row.cycle == cycle and any(course.mk == mk for course in row.courses)]

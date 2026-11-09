@@ -23,6 +23,9 @@
   przepisy:
   - dzielo: regulamin-studiow
     jednostka: §14/ust5
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art312/ust3
   odpowiedz: W przypadku podejrzenia plagiatu rektor na wniosek dziekana niezwłocznie poleca przeprowadzenie postępowania
     wyjaśniającego.
   kluczowe:
@@ -103,6 +106,9 @@
   przepisy:
   - dzielo: regulamin-studiow
     jednostka: §10/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art83
   odpowiedz: Osoba przyjęta na studia nabywa prawa studenta z chwilą złożenia ślubowania.
   kluczowe:
   - ślubowania
@@ -114,6 +120,9 @@
   przepisy:
   - dzielo: regulamin-studiow
     jednostka: §5/ust2a
+  dopuszczalne:
+  - dzielo: statut
+    jednostka: §69/ust8
   odpowiedz: Nie, wszystkie zajęcia na studiach prowadzonych w języku polskim nie mogą być prowadzone w języku obcym. Tylko
     zajęcia obieralne lub zajęcia prowadzone równolegle w języku polskim mogą być prowadzone w języku obcym.
   kluczowe:
@@ -338,6 +347,12 @@
     jednostka: §70
   - dzielo: regulamin-studiow
     jednostka: §9
+  - dzielo: ustawa-pswin
+    jednostka: art80/ust1
+  - dzielo: ustawa-pswin
+    jednostka: art80/ust2
+  - dzielo: ustawa-pswin
+    jednostka: art80/ust3
   odpowiedz: Wysokość opłat za studia nie może przekroczyć kosztów ponoszonych w zakresie niezbędnym do utworzenia i prowadzenia
     studiów, z uwzględnieniem kosztów przygotowania i wdrażania strategii rozwoju Uczelni.
   kluczowe:
@@ -367,6 +382,9 @@
   przepisy:
   - dzielo: oplaty-powtarzanie
     jednostka: §3/ust4
+  dopuszczalne:
+  - dzielo: zasady-oplat
+    jednostka: §16
   odpowiedz: Wysokość opłat za powtarzanie przedmiotów oblicza się na podstawie opłaty za semestr w cyklu kształcenia, w którym
     osoba została przyjęta na studia, zgodnie z wzorem określonym w § 2 ust. 1.
   kluczowe:
@@ -391,6 +409,11 @@
   przepisy:
   - dzielo: ustawa-pswin
     jednostka: art311
+  dopuszczalne:
+  - dzielo: statut
+    jednostka: §78/ust6
+  - dzielo: statut
+    jednostka: §78/ust9
   odpowiedz: Komisja dyscyplinarna orzeka w składzie złożonym z przewodniczącego składu orzekającego, którym jest nauczyciel
     akademicki, oraz w równej liczbie z nauczycieli akademickich i studentów.
   kluczowe:
@@ -455,6 +478,9 @@
   przepisy:
   - dzielo: rozporzadzenie-studia
     jednostka: §21/ust1
+  dopuszczalne:
+  - dzielo: regulamin-studiow
+    jednostka: §10/ust3
   odpowiedz: Ważność legitymacji studenckiej potwierdza się co semestr poprzez wydanie certyfikatu studenta dla mLegitymacji
     lub aktualizację danych w układzie scalonym i umieszczenie hologramu dla elektronicznej legitymacji studenckiej.
   kluczowe:
@@ -467,6 +493,11 @@
   przepisy:
   - dzielo: rozporzadzenie-studia
     jednostka: §7/ust5
+  dopuszczalne:
+  - dzielo: zasady-programow
+    jednostka: §11/ust3
+  - dzielo: zasady-programow
+    jednostka: §11/ust5
   odpowiedz: Zmiany w programach studiów mogą być wprowadzane z początkiem nowego cyklu kształcenia. W trakcie cyklu kształcenia
     można wprowadzać zmiany w doborze treści kształcenia, uwzględniające najnowsze osiągnięcia naukowe, artystyczne lub zawodowe,
     oraz zmiany konieczne do usunięcia nieprawidłowości stwierdzonych przez Polską Komisję Akredytacyjną lub dostosowania
@@ -705,6 +736,9 @@
     jednostka: §39/ust1
   - dzielo: regulamin-swiadczen
     jednostka: §31/ust2
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art91/ust2
   odpowiedz: Aby otrzymać stypendium rektora, student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego
     musi być laureatem olimpiady międzynarodowej, laureatem lub finalistą olimpiady stopnia centralnego, albo medalistą co
     najmniej współzawodnictwa sportowego o tytuł Mistrza Polski w danym sporcie.
@@ -784,6 +818,9 @@
     jednostka: §53/ust7
   - dzielo: statut
     jednostka: §53/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art116/ust2a
   odpowiedz: Tak, można zatrudnić na stanowisku profesora osobę, która uzyskała za granicą stopień naukowy lub tytuł zawodowy
     nieuznany za równoważny z polskim, jeśli posiada znaczące osiągnięcia naukowe, artystyczne lub dydaktyczne. Wniosek o
     zatrudnienie w tym trybie opiniuje właściwa rada dyscypliny.
@@ -842,6 +879,9 @@
   przepisy:
   - dzielo: regulamin-swiadczen
     jednostka: §31/ust2
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art91/ust2
   odpowiedz: Stypendium rektorskie może otrzymać student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego,
     który jest laureatem olimpiady międzynarodowej, laureatem lub finalistą olimpiady stopnia centralnego, albo medalistą
     co najmniej współzawodnictwa sportowego o tytuł Mistrza Polski.
@@ -905,6 +945,8 @@
     jednostka: art87/ust2
   - dzielo: regulamin-swiadczen
     jednostka: §24/ust3
+  - dzielo: swiadczenia-ustalenia
+    jednostka: plik:dochod_uprawniajacy_studenta_do_ubiegania_sie_o_stypendium_socjalne_2026-2027/fragment1
   odpowiedz: Aby otrzymać stypendium socjalne, miesięczny dochód na osobę w rodzinie studenta nie może przekraczać 45% minimalnego
     wynagrodzenia za pracę ustalonego na rok poprzedzający rok akademicki.
   kluczowe:
@@ -1254,6 +1296,8 @@
   dopuszczalne:
   - dzielo: regulamin-szkoly-doktorskiej
     jednostka: §22/ust8
+  - dzielo: ustawa-pswin
+    jednostka: art202/ust2
   odpowiedz: Ocenę śródokresową przeprowadza się w połowie okresu kształcenia określonego w programie kształcenia.
   kluczowe:
   - w połowie okresu kształcenia
@@ -1266,6 +1310,9 @@
   przepisy:
   - dzielo: regulamin-szkoly-doktorskiej
     jednostka: §14/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art201/ust1
   odpowiedz: Kształcenie w szkole doktorskiej trwa 8 semestrów i kończy się złożeniem rozprawy doktorskiej.
   kluczowe:
   - 8 semestrów
@@ -1278,6 +1325,9 @@
   przepisy:
   - dzielo: regulamin-szkoly-doktorskiej
     jednostka: §18/ust8
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art204/ust3
   odpowiedz: Tak, na wniosek doktoranta kierownik zawiesza kształcenie na okres odpowiadający czasowi trwania urlopu macierzyńskiego.
   kluczowe:
   - urlopu macierzyńskiego
@@ -1290,6 +1340,9 @@
   przepisy:
   - dzielo: regulamin-pracy
     jednostka: §40/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art129/ust1
   odpowiedz: Nauczycielowi akademickiemu przysługuje urlop wypoczynkowy w wymiarze 36 dni roboczych w roku.
   kluczowe:
   - 36 dni
@@ -1326,6 +1379,9 @@
   przepisy:
   - dzielo: regulamin-wynagradzania
     jednostka: §24/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art141/ust1
   odpowiedz: Za 20 lat pracy przysługuje nagroda jubileuszowa w wysokości 75% wynagrodzenia miesięcznego.
   kluczowe:
   - '75'
@@ -1338,6 +1394,9 @@
   przepisy:
   - dzielo: regulamin-organizacyjny
     jednostka: §74/ust4
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art49/ust4
   odpowiedz: Do zadań Biura Karier należy m.in. prowadzenie serwisu z ofertami pracy i pomoc studentom oraz absolwentom w
     wejściu na rynek pracy.
   kluczowe:
@@ -1363,6 +1422,9 @@
   przepisy:
   - dzielo: regulamin-szkoly-doktorskiej
     jednostka: §18/ust8
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art204/ust3
   odpowiedz: Tak, na wniosek doktoranta kierownik zawiesza kształcenie na czas urlopu macierzyńskiego, ojcowskiego albo rodzicielskiego.
   kluczowe:
   - zawiesza
@@ -1399,6 +1461,11 @@
   przepisy:
   - dzielo: swiadczenia-ustalenia
     jednostka: plik:porozumienie_w_spr_dochodu_uprawn_do_ubiegania_sie_o_styp_socjalne_2026_27/fragment1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art87/ust2
+  - dzielo: regulamin-swiadczen
+    jednostka: §25/ust1
   odpowiedz: W roku akademickim 2026/2027 próg dochodu na osobę w rodzinie dla stypendium socjalnego wynosi 2099,70 zł.
   kluczowe:
   - '2099'
@@ -1435,6 +1502,11 @@
   przepisy:
   - dzielo: ustawa-pswin
     jednostka: art137/ust1
+  dopuszczalne:
+  - dzielo: wynagrodzenie-profesora
+    jednostka: §1
+  - dzielo: regulamin-wynagradzania
+    jednostka: zal5/fragment1
   odpowiedz: Wynagrodzenie zasadnicze nauczyciela akademickiego, także asystenta, w uczelni publicznej nie może być niższe
     niż 50% wynagrodzenia profesora (9650 zł), czyli 4825 zł.
   kluczowe:
@@ -1541,6 +1613,8 @@
     jednostka: §40a/ust2
   - dzielo: regulamin-studiow
     jednostka: §40a/ust3
+  - dzielo: ustawa-pswin
+    jednostka: art67/ust7
   odpowiedz: Tak, student może ubiegać się o uznanie pracy zawodowej w poczet praktyki; zasady określają Regulamin studiów
     i zarządzenie o praktykach.
   kluczowe:
@@ -1554,6 +1628,11 @@
   przepisy:
   - dzielo: prace-dyplomowe
     jednostka: §4/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art76/ust4
+  - dzielo: regulamin-studiow
+    jednostka: §47/ust2
   odpowiedz: Pisemne prace dyplomowe sprawdza się w Jednolitym Systemie Antyplagiatowym (JSA).
   kluczowe:
   - antyplagiat
@@ -1590,6 +1669,9 @@
   przepisy:
   - dzielo: stopien-doktora
     jednostka: §3/ust11
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art188/ust2
   odpowiedz: Kandydat dodatkowo składa pisemne oświadczenie o objęciu rozprawy klauzulą poufności (wzór w załączniku nr 5).
   kluczowe:
   - klauzul
@@ -1616,6 +1698,9 @@
   przepisy:
   - dzielo: regulamin-studiow-podyplomowych
     jednostka: §3/ust1
+  dopuszczalne:
+  - dzielo: ustawa-pswin
+    jednostka: art160/ust1
   odpowiedz: Studia podyplomowe trwają nie krócej niż dwa semestry.
   kluczowe:
   - dwa semestry
@@ -1868,6 +1953,9 @@
   przepisy:
   - dzielo: regulamin-studiow
     jednostka: §48/ust6
+  dopuszczalne:
+  - dzielo: regulamin-szkoly-doktorskiej
+    jednostka: §13/ust1
   odpowiedz: Tak, zmiana promotora pracy dyplomowej jest możliwa za zgodą dziekana; doktorant składa wniosek o zmianę promotora
     do rady dyscypliny.
   kluczowe:

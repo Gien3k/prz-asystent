@@ -180,7 +180,7 @@ def test_topics_card_and_answer_with_form_name(tmp_path):
                        db_path=tmp_path / "brak.sqlite", settings=Settings(_env_file=None, search_verifier=None),
                        metadata=Metadata({}, {}))
     helper.programs = store
-    response = helper.ask("Skąd pobrać wniosek o urlop dziekański na WEiI?", DAY)
+    response = helper.ask("Skąd pobrać wniosek o urlop dziekański na WEiI?", DAY, instant=False)
     assert response.kind == "odpowiedz" and response.forms.faculty == "WEiI"
     assert response.text.endswith("Formularz: „Wniosek o urlop dziekański” — do pobrania na stronie WEiI (link poniżej).")
     assert "Wykaz formularzy" in helper.llm.messages[-1][1]["content"]

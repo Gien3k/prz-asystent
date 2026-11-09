@@ -26,6 +26,7 @@ from ..retrieval.encoders import Reranker
 from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
 from . import hints
+from . import instant as quick
 from .checks import (PERIOD_TAG, PROGRAMME_CONFLICT, SEMESTER_LIST, Checked, Metadata, check, missing_amounts,
                      semester_missing, strip_course_rules, strip_foreign_forms, warnings)
 from .clarify import (Choice, Clarification, course_clarification, form_choices, intent_clarification,
@@ -127,6 +128,9 @@ class Response:
     cohort_from_profile: bool = False  # rocznik z profilu studiów (USOS), a nie z pytania
     profile: str | None = None  # opis profilu użytego w odpowiedzi
     choices: list[Choice] = field(default_factory=list)  # przyciski wyboru (dopytanie albo przełączenie wariantu)
+    suggestions: list[Choice] = field(default_factory=list)  # podpowiedzi kolejnych pytań (z kart danych)
+    related: list[Citation] = field(default_factory=list)  # przepisy poboczne („Zobacz też”), poza podstawą prawną
+    instant: bool = False  # odpowiedź złożona w kodzie z danych kart (bez analizy pytania i odpowiedzi modelu)
 
 
 class Assistant:
@@ -150,11 +154,12 @@ class Assistant:
 
     def ask(self, question: str, day: date | None = None, cohort: str | None = None,
             history: list[Turn] | None = None, progress: Progress | None = None,
-            profile: Profile | None = None, chosen: bool = False) -> Response:
+            profile: Profile | None = None, chosen: bool = False, instant: bool = True) -> Response:
         """Odpowiedź na pytanie według stanu prawnego na `day` (domyślnie dziś). `history`: wcześniejsze wymiany
         w rozmowie; `progress(zdarzenie, dane)`: kolejne etapy i szkic odpowiedzi dla aplikacji; `profile`: profil
         studiów z USOS (rocznik, kierunek, rola) — ostatni w kolejności po pytaniu i wyborze w aplikacji; `chosen`:
         pytanie z przycisku wyboru pod odpowiedzią (pełne pytanie — bez przepisywania z rozmowy)."""
+        given = (day, cohort, profile)  # argumenty wywołania (ponowienie bez odpowiedzi natychmiastowej)
         profile = profile if profile is not None and profile.wlaczony else None
         started = time.perf_counter()
         clock = Clock()
@@ -222,8 +227,15 @@ class Assistant:
                     # z rozmowy („stypendium” → „stypendium rektora”), zostaje przepisane — okresy i tak z jej słów.
                     asked, rewritten = question, False
         report("etap", {"nazwa": "analiza"})
+        # Pytanie proste o dane studiów (lista semestru, prowadzący, zagadnienia, formularz, opłata z planu): bez
+        # analizy przez model; gdy karta danych nie odpowie sama, całość powtarzamy zwykłą drogą (`instant=False`).
+        fast = instant and not own and not concept_pair(asked) and quick.candidate(asked)
+
+        def slow() -> Response:
+            return self.ask(question, given[0], given[1], history, progress, given[2], chosen, instant=False)
+
         try:
-            info = analyze(self.llm, asked, selected)
+            info = QuestionInfo(cohort=quick.cycle_in(asked)) if fast else analyze(self.llm, asked, selected)
             if new_day and rewritten and info.moment and not said(info.moment, question):
                 # Model mimo polecenia przeniósł okres z rozmowy: odpowiadamy na pytanie w brzmieniu osoby pytającej.
                 asked = question
@@ -341,11 +353,26 @@ class Assistant:
                                 fee=fee)
             response.seconds = clock.laps
             return response
+        # Metryczka programu raz w rozmowie: poprzednia odpowiedź dotyczyła już tego kierunku.
+        repeat = bool(history) and card is not None and card.program.name in (history[-1].answer or "")
+        ready = None
+        if fast:
+            ready = (quick.instant(asked, card, teachers, subjects, forms, topics, repeat) if fee is None else None)
+            if ready is None and not (fee is not None and fee.expected and fee.rate):
+                return slow()
+        elif any(item is not None for item in (card, subjects, forms, topics, teachers)):
+            # Karty danych od razu do aplikacji — zanim model napisze tekst.
+            report("karty", {"odpowiedz": Response("odpowiedz", "", question, day, cohort, asked=asked, program=card,
+                                                   subjects=subjects, forms=forms, topics=topics, teachers=teachers)})
         report("etap", {"nazwa": "wyszukiwanie", "dzien": polish_date(day), "okresy": len(info.periods)})
         # Rocznik wyliczony z semestru innej osoby — także dla przepisów zależnych od cyklu.
         searched_cohort = cohort or (found_studies.cycle if derived_cycle else None)
-        result, by_period = self._search(asked, info, day, searched_cohort,
-                                         profile.group if profile is not None else None, faculty)
+        if ready is not None:  # odpowiedź z samych danych: bez wyszukiwania przepisów
+            result, by_period = SearchResult(asked, day, searched_cohort, [], [], [], [], [], None, {},
+                                             faculty=faculty), []
+        else:
+            result, by_period = self._search(asked, info, day, searched_cohort,
+                                             profile.group if profile is not None else None, faculty)
         clock.lap("wyszukiwanie")
         response = Response("odpowiedz", "", question, day, cohort, asked=asked, notes=notes + info.notes,
                             problems=problems, search=result, periods=info.periods, steps=steps, program=card,
@@ -366,6 +393,12 @@ class Assistant:
                                                            and subjects.cards else None)
             if shown is not None:
                 response.choices += variant_switches(asked, found_studies, self.programs, shown)
+        response.suggestions = quick.suggestions(asked, card, teachers, subjects, own=found_studies.from_profile)
+        if ready is not None:
+            step("wyszukiwanie", "Odpowiedź z danych", ["Pytanie o dane z magazynu studiów — odpowiedź złożona z karty "
+                                                        "poniżej, bez modelu językowego."])
+            response.text, response.instant, response.seconds = ready, True, clock.laps
+            return response
         # Odpowiedź z danych studiów (plan semestru, karta przedmiotu, prowadzący, formularze, zagadnienia) nie czeka
         # na rocznik: przepisy zależne od cyklu (np. opłaty) nie są jej treścią — dopytanie tylko przy opłatach.
         data_answer = fee is None and any(item is not None for item in (card, subjects, forms, topics, teachers))
@@ -386,6 +419,19 @@ class Assistant:
                                  context=[hit for hit in result.context if hit.required]) if from_card else result,
                          self.searcher.catalog.titles)
         response.sources = listed
+        if fast:  # opłata za powtarzanie wyliczona z planu i stawki: tekst i przepisy z kodu
+            made = quick.fee_answer(fee, listed) if fee is not None else None
+            if made is None:
+                return slow()
+            by_listed = {source.number: source for source in listed}
+            response.text, response.instant = made[0], True
+            response.citations = [Citation(by_listed[number], None) for number in made[1]]
+            response.warnings = warnings([c.source for c in response.citations], day, cohort, self.metadata,
+                                         self.searcher.catalog)
+            step("wyszukiwanie", "Wyliczenie opłaty", ["Kwota wyliczona z planu studiów i stawki godzinowej — bez "
+                                                       "modelu językowego."])
+            response.seconds = clock.laps
+            return response
         groups = getattr(self.searcher, "groups", None)  # grupy osób dzieł (corpus/grupy.yaml)
         targeted = (hints.targeted(asked, listed, result, groups.of_work if groups else {}) if not info.periods
                     else [])
@@ -445,7 +491,7 @@ class Assistant:
         if topics is not None:
             context += " " + topics_data(topics)
         # Odpowiedź z danych studiów albo wyliczenia opłaty ma limit czasu: po nim — tekst z danych karty (bez modelu).
-        fallback = _fallback_text(card, teachers, subjects, forms, topics, fee)
+        fallback = _fallback_text(card, teachers, subjects, forms, topics, fee, asked, repeat)
         deadline = max(MIN_DEADLINE, ANSWER_BUDGET - (time.perf_counter() - started)) if fallback else None
         try:
             messages = answer_messages(asked, day, cohort, listed, info.periods, leads,
@@ -548,6 +594,7 @@ class Assistant:
                 response.warnings.append("Kierunku z pytania nie ma w cytowanej tabeli opłat na tym poziomie albo w tej "
                                          "formie studiów — kwota w odpowiedzi może dotyczyć innego kierunku. Sprawdź "
                                          "tabelę w podstawie prawnej.")
+        response.citations, response.related = split_related(response.citations, result.hits + result.context)
         response.seconds = clock.laps
         return response
 
@@ -822,8 +869,36 @@ def _first_sentence(text: str) -> str:
     return re.split(r"(?<=[.!?])\s+", text.strip(), maxsplit=1)[0] if text else ""
 
 
+FAR_RANK = 20  # przepis cytowany z tak dalekiej pozycji wyszukiwania jest poboczny
+FAR_GAP = 15  # przy co najmniej 3 cytatach: ostatni w rankingu, o tyle pozycji za najlepszym, jest poboczny
+
+
+def related_indexes(ranks: list[int]) -> set[int]:
+    """Które cytaty (indeksy) są poboczne — „Zobacz też” zamiast podstawy prawnej — według pozycji cytowanych
+    przepisów w wynikach wyszukiwania. Reguła dobrana na zapisanym przebiegu ewaluacji tak, żeby nie odciąć żadnego
+    wymaganego przepisu: pozycja co najmniej FAR_RANK albo — przy co najmniej 3 cytatach — ostatni z nich, gdy jest
+    ponad FAR_GAP pozycji za najlepszym. Najlepszy cytat zawsze zostaje."""
+    if len(ranks) < 2:
+        return set()
+    best, worst = min(ranks), max(ranks)
+    far = {index for index, rank in enumerate(ranks) if rank >= FAR_RANK and rank != best}
+    if len(ranks) >= 3 and worst > best + FAR_GAP:
+        far.add(ranks.index(worst))
+    return far
+
+
+def split_related(citations: list[Citation], hits: list[Hit]) -> tuple[list[Citation], list[Citation]]:
+    """(podstawa prawna, przepisy poboczne) — kolejność bez zmian."""
+    order = {_wording(hit): position for position, hit in enumerate(hits)}
+    ranks = [order.get(_wording(citation.source.hit), len(hits)) for citation in citations]
+    far = related_indexes(ranks)
+    return ([c for index, c in enumerate(citations) if index not in far],
+            [c for index, c in enumerate(citations) if index in far])
+
+
 def _fallback_text(card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
-                   forms: FormsCard | None, topics: TopicsCard | None, fee: fees.FeeCase | None) -> str | None:
+                   forms: FormsCard | None, topics: TopicsCard | None, fee: fees.FeeCase | None,
+                   asked: str = "", repeat: bool = False) -> str | None:
     """Odpowiedź z danych bez modelu (model nie odpowiedział w czasie): wyliczenie opłaty, prowadzący, plan semestru,
     karta przedmiotu, zagadnienia albo formularz; None — pytanie bez takich danych (czekamy na model)."""
     if fee is not None and fee.expected:
@@ -832,9 +907,9 @@ def _fallback_text(card: ProgramCard | None, teachers: TeachersCard | None, subj
                 "opłat); decyzję wydaje dziekan.")
     if fee is not None:
         return None
-    if teachers is not None and (teachers.people or teachers.courses):
-        return teachers_summary(teachers)
-    if card is not None and (card.semester or card.semester_unknown):
+    if text := quick.fallback(card, teachers, None, None, None, asked, repeat):
+        return text  # zdanie wprowadzające i lista, jak w odpowiedzi natychmiastowej
+    if card is not None and card.semester_unknown:
         return program_summary(card)
     if subjects is not None and subjects.cards:
         item = subjects.cards[0]
@@ -932,7 +1007,7 @@ def _study_hints(profile: Profile | None, fee: fees.FeeCase | None, card: Progra
         semester = card.semester is not None and card.plan is not None
         options = [option.name[len(slot):].strip(" -–:") if (slot := card.plan.slot(option)) else option.name
                    for option in card.options] if semester else []
-        found.append(hints.Hint("program", program_text(card), 0, lead=card.program.profile or "",
+        found.append(hints.Hint("program", program_text(card, brief=semester), 0, lead=card.program.profile or "",
                                 # bez wybranej specjalności — tylko przedmioty wspólne (specjalności osobno); pytanie
                                 # o egzaminy („a z czego mam egzamin?”) — tylko przedmioty kończące się egzaminem
                                 expected=[course.name for course in card.courses if not course.block

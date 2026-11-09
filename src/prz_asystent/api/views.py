@@ -67,7 +67,8 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
     shown = {citation.source.number: place for place, citation in enumerate(response.citations, start=1)}
     text = _MARKER.sub(lambda match: "[" + ", ".join(str(shown.get(int(number), number))
                                                      for number in re.split(r"\s*,\s*", match.group(1))) + "]",
-                       polish_quotes(response.text))
+                       structured(polish_quotes(response.text)))
+    related = getattr(response, "related", None) or []
     asked = response.asked or response.question
     return {
         "rodzaj": response.kind,
@@ -87,7 +88,14 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         "podstawa": [source_json(citation.source, library, citation.quote, shown[citation.source.number],
                                  answer=f"{asked}\n{text}")
                      for citation in response.citations],
+        # Przepisy poboczne (dalekie w wynikach wyszukiwania): zwinięta sekcja „Zobacz też” pod podstawą prawną.
+        "zobacz_tez": [source_json(citation.source, library, citation.quote, len(shown) + place)
+                       for place, citation in enumerate(related, start=1)],
         "czas": response.seconds,
+        "natychmiastowa": bool(getattr(response, "instant", False)),
+        # Podpowiedzi kolejnych pytań z kart danych (pełne pytania, wysyłane z polem `wybor`).
+        "sugestie": [{"etykieta": choice.label, "pytanie": choice.question}
+                     for choice in getattr(response, "suggestions", None) or []],
         # Karta „Program studiów” (magazyn programów, nie przepis) i rocznik z profilu USOS (z przyciskami zmiany).
         "program": program_json(response.program) if getattr(response, "program", None) else None,
         # Karty przedmiotów z KRK (plan i karta przedmiotu, nie przepis) — osobne karty i panel z sekcjami.
@@ -103,6 +111,44 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         # odpowiedzią; `pytanie` — pełne pytanie wysyłane po kliknięciu (z polem `wybor`).
         "wybory": [{"etykieta": choice.label, "pytanie": choice.question}
                    for choice in getattr(response, "choices", None) or []],
+    }
+
+
+_NUMBERED = re.compile(r"(?<![\w(])(\d{1,2})[.)]\s+(?=[„\"'A-ZĄĆĘŁŃÓŚŹŻ])")
+
+
+def structured(text: str) -> str:
+    """Wyliczenie wciśnięte w jedno zdanie („…: 1) A, 2) B, 3) C.”) rozbite na linie listy — aplikacja rysuje je jako
+    listę. Tylko ciąg numerów od 1 (co najmniej 3 pozycje) w akapicie bez własnych linii listy."""
+    paragraphs = []
+    for paragraph in text.split("\n\n"):
+        marks = list(_NUMBERED.finditer(paragraph))
+        numbers = [int(mark.group(1)) for mark in marks]
+        if "\n" in paragraph or len(marks) < 3 or numbers != list(range(1, len(marks) + 1)):
+            paragraphs.append(paragraph)
+            continue
+        lead = paragraph[: marks[0].start()].rstrip()
+        items = []
+        for index, mark in enumerate(marks):
+            end = marks[index + 1].start() if index + 1 < len(marks) else len(paragraph)
+            items.append(paragraph[mark.end():end].strip())
+        # Zdanie po ostatniej pozycji („Pełna lista jest w tabeli…”) wraca do zwykłego akapitu.
+        last, _, tail = items[-1].partition(". ")
+        if tail:
+            items[-1] = last + "."
+        lines = [f"{number}. {item.rstrip(' ,;')}" for number, item in enumerate(items, start=1)]
+        paragraphs.append((lead + "\n" if lead else "") + "\n".join(lines) + ("\n\n" + tail.strip() if tail else ""))
+    return "\n\n".join(paragraphs)
+
+
+def cards_json(response: Any) -> dict[str, Any]:
+    """Same karty danych (zdarzenie „karty” strumienia: aplikacja pokazuje je, zanim model napisze tekst)."""
+    return {
+        "program": program_json(response.program) if response.program else None,
+        "karty_przedmiotow": subjects_json(response.subjects) if response.subjects else [],
+        "formularze": forms_json(response.forms) if response.forms else None,
+        "zagadnienia": topics_json(response.topics) if response.topics else None,
+        "prowadzacy": teachers_json(response.teachers) if response.teachers else None,
     }
 
 
@@ -133,7 +179,8 @@ def program_json(card: Any) -> dict[str, Any]:
 def _course_json(course: Any) -> dict[str, Any]:
     return {"nazwa": course.name, "semestr": course.semester, "godziny": course.hours, "wyklad": course.lecture,
             "cwiczenia": course.exercises, "laboratorium": course.laboratory, "projekt": course.project,
-            "ects": course.ects, "zaliczenie": course.assessment, "blok": course.block}
+            "ects": course.ects, "zaliczenie": course.assessment, "blok": course.block,
+            "mk": getattr(course, "mk", None)}
 
 
 def forms_json(card: Any) -> dict[str, Any]:
@@ -158,8 +205,11 @@ def teachers_json(card: Any) -> dict[str, Any]:
     return {
         "osoby": [{"nazwa": person.name, "pelna": person.full,
                    "przedmioty": [{"nazwa": item.name, "role": item.roles, "kierunki": item.programmes[:3],
-                                   "semestry": sorted(item.semesters), "cykle": sorted(item.cycles)}
+                                   "semestry": sorted(item.semesters), "cykle": sorted(item.cycles),
+                                   "mk": getattr(item, "mk", None), "cykl": getattr(item, "cycle", None)}
                                   for item in person.courses]} for person in card.people],
+        "konsultacje": list(getattr(card, "consultations", None) or []),
+        "zakres": getattr(card, "term", None),
         "przedmioty": [{"nazwa": course.name, "kierunek": course.programme, "cykl": course.cycle,
                         "koordynatorzy": course.coordinators, "prowadzacy": course.teachers}
                        for course in card.courses],
@@ -172,7 +222,7 @@ def topics_json(card: Any) -> dict[str, Any]:
     for topic in card.topics:
         label = " — ".join(part for part in (topic.block, topic.section) if part) or None
         if not groups or groups[-1]["naglowek"] != label:
-            groups.append({"naglowek": label, "zagadnienia": []})
+            groups.append({"naglowek": label, "zagadnienia": [], "mk": topic.mk})
         groups[-1]["zagadnienia"].append(topic.text)
     return {"kierunek": card.programme, "kod": card.code, "stopien": card.level, "blok": card.block,
             "liczba": len(card.topics), "zrodla": [{"tytul": title, "url": url} for title, url in card.sources],
@@ -190,6 +240,7 @@ def subjects_json(subjects: Any) -> list[dict[str, Any]]:
         course, program, card = item.course, item.program, item.card
         sections = card.sections if card is not None else {}
         found.append({
+            "mk": course.mk, "literatura": literature(sections.get("literatura", "")),
             "nazwa": course.name, "kierunek": program.name, "stopien": program.level, "forma": program.form,
             "cykl": program.cycle, "semestr": course.semester, "godziny": course.hours, "wyklad": course.lecture,
             "cwiczenia": course.exercises, "laboratorium": course.laboratory, "projekt": course.project,
@@ -580,3 +631,65 @@ def timeline_marks(data: dict[str, Any]) -> str:
 
 def _within(unit: str, wanted: str) -> bool:
     return unit == wanted or unit.startswith(wanted + "/")
+
+
+CATALOG = "https://katalog.prz.edu.pl/F/?func=find-b&find_code=WRD&request="
+_BOOK = re.compile(r"^\s*\d+\s*\|\s*(.+)$")
+
+
+def literature(text: str) -> list[dict[str, Any]]:
+    """Sekcja „literatura” karty jako lista: nagłówki grup („Literatura do samodzielnego studiowania”) i pozycje
+    (autor, tytuł, wydawnictwo, rok) z linkiem wyszukiwania tytułu i autora w katalogu Biblioteki PRz."""
+    from urllib.parse import quote_plus
+
+    found: list[dict[str, Any]] = []
+    for line in text.splitlines():
+        match = _BOOK.match(line)
+        if not match:
+            if line.strip() and "|" not in line and not line.startswith("Wykaz literatury"):
+                found.append({"naglowek": line.strip()})
+            continue
+        parts = [part.strip(" .-") for part in match.group(1).split("|")]
+        author, title = (parts + ["", ""])[:2]
+        if not title:
+            author, title = "", author
+        if not title:
+            continue
+        surname = re.sub(r"\s*\(.*?\)", "", author).split(",")[0].split()[-1] if author.split() else ""
+        query = " ".join(part for part in (re.sub(r"[^\w\s-]", " ", title)[:80], surname) if part)
+        found.append({"autor": author, "tytul": title, "wydawca": parts[2] if len(parts) > 2 else "",
+                      "rok": parts[3] if len(parts) > 3 else "", "url": CATALOG + quote_plus(query)})
+    return found
+
+
+def subject_json(store: Any, mk: str, cycle: str) -> dict[str, Any] | None:
+    """Karta przedmiotu po kodzie (kliknięcie w wiersz planu albo tabeli prowadzącego): dane z planu programu,
+    w którym jest przedmiot, i sekcje karty z magazynu (brakującą kartę magazyn pobiera z KRK, gdy to włączone)."""
+    from ..answering.subjects import SubjectCard, Subjects
+
+    if not cycle:  # bez cyklu (zagadnienia dyplomowe): najnowszy cykl, w którego planie jest przedmiot
+        cycle = max((row.cycle for row in store.rows if any(course.mk == mk for course in row.courses)), default="")
+    programs = store.programmes_of(mk, cycle)
+    if not programs:
+        return None
+    program = next((row for row in programs if row.form == "stacjonarne"), programs[0])
+    course = next(course for course in program.courses if course.mk == mk)
+    card = store.card(mk, cycle, course.card_format)
+    sections = ["cel", "ocenianie", "prowadzacy", "tresci", "literatura", "wymagania"]
+    return subjects_json(Subjects(cards=[SubjectCard(program, course, card, sections)], program=program))[0]
+
+
+def teacher_json(store: Any, name: str, day: date) -> dict[str, Any] | None:
+    """Profil prowadzącego (kliknięcie w nazwisko na karcie przedmiotu): przedmioty w bieżącym semestrze, wszystkie
+    przedmioty i konsultacje z kart."""
+    from ..answering.people import teachers_card
+
+    now = teachers_card(f"Jakie przedmioty prowadzi {name} w tym semestrze?", store, None, day)
+    if now is None or len(now.people) != 1:
+        return None
+    every = teachers_card(f"Jakie przedmioty prowadzi {now.people[0].full}?", store, None, day)
+    data = teachers_json(now)
+    person = data["osoby"][0]
+    return {"nazwa": person["nazwa"], "pelna": person["pelna"], "semestr": now.term, "teraz": person["przedmioty"],
+            "wszystkie": teachers_json(every)["osoby"][0]["przedmioty"] if every and every.people else [],
+            "konsultacje": data["konsultacje"]}

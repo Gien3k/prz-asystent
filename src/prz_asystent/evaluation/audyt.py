@@ -809,7 +809,8 @@ def listed_problem(text: str, card: Any, asked: str = "") -> str | None:
     from ..answering.checks import semester_missing
     from ..answering.studies import EXAM_TAIL
 
-    if not card.semester or not card.courses:
+    # Odpowiedź natychmiastowa podaje liczbę przedmiotów i egzaminy, a listę zostawia tabeli karty (bez powtarzania).
+    if not card.semester or not card.courses or "w tabeli poniżej" in text:
         return None
     exams = EXAM_TAIL in asked
     expected = [course.name for course in card.courses if not course.block

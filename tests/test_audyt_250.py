@@ -79,8 +79,8 @@ def test_odpowiedz_z_danych_gdy_model_nie_zdazy() -> None:
 
     helper = assistant()
     helper.llm = SlowLLM(helper.llm)
-    teachers = helper.ask("Jakie przedmioty prowadzi dr Paszkiewicz w tym semestrze?", DAY)
+    teachers = helper.ask("Jakie przedmioty prowadzi dr Paszkiewicz w tym semestrze?", DAY, instant=False)
     assert teachers.kind == "odpowiedz" and teachers.text.startswith("dr inż. Andrzej Paszkiewicz prowadzi w semestrze")
-    plan = helper.ask("Jakie mam zajęcia w tym semestrze?", DAY, profile=make_profile(PROFILE_FDP))
-    assert plan.kind == "odpowiedz" and "na 2. semestrze w planie są" in plan.text
+    plan = helper.ask("Jakie mam zajęcia w tym semestrze?", DAY, profile=make_profile(PROFILE_FDP), instant=False)
+    assert plan.kind == "odpowiedz" and "2. semestr: w planie jest 11 przedmiotów" in plan.text
     assert any("nie zmieściła się w czasie" in problem for problem in plan.problems)

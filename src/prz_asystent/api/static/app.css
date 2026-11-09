@@ -2372,3 +2372,161 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+/* Etap 1 rozwoju: wyróżnienia w tekście, klikalne przedmioty, filtr egzaminów, „Zobacz też”, podpowiedzi. */
+.answer-text .fact {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cell-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.cell-link:hover,
+.cell-link:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.cell-link:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.table-tools {
+  margin: 0;
+}
+
+.chip-toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.program-table[data-filter="egzaminy"] tr[data-exam="false"],
+.program-table[data-filter="egzaminy"] tr.table-total {
+  display: none;
+}
+
+.citation-joined {
+  margin-top: -0.35rem;
+}
+
+.citation-joined .citation {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top-style: dashed;
+}
+
+.related {
+  margin-top: 0.6rem;
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.related summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.related-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.related-quote {
+  font-style: italic;
+}
+
+.replies-suggest {
+  align-items: center;
+}
+
+.early-cards {
+  opacity: 0.92;
+}
+
+.literature-group {
+  font-weight: 700;
+  margin: 0.6rem 0 0.2rem;
+}
+
+.literature-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.literature-link {
+  white-space: nowrap;
+  color: var(--accent);
+}
+
+/* Plan semestru na telefonie: każdy przedmiot jako karta (nazwa, pod nią godziny, ECTS i forma zaliczenia). */
+@media (max-width: 640px) {
+  .table-stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table-stack,
+  .table-stack tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .table-stack tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.8rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .table-stack th[scope="row"] {
+    flex: 1 0 100%;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+  }
+
+  .table-stack td {
+    padding: 0;
+    border: 0;
+    font-size: var(--text-sm);
+    color: var(--ink-soft);
+  }
+
+  .table-stack td::before {
+    content: attr(data-label) " ";
+    font-weight: 700;
+  }
+
+  .table-stack td:empty,
+  .table-stack td[data-label="W"],
+  .table-stack td[data-label="Ć"],
+  .table-stack td[data-label="L"],
+  .table-stack td[data-label="P"],
+  .table-stack td[data-label="Sem."] {
+    display: none;
+  }
+
+  .table-stack tr.table-total td:not(:empty)::before {
+    content: "";
+  }
+}

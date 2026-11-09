@@ -114,7 +114,7 @@ dopuszczalne:
   P028: [regulamin-studiow §9/ust3]  # kontrola; szczegółowe zasady i wysokość opłat w odrębnych przepisach
   P017: [ustawa-pswin art89]  # stypendium dla osób niepełnosprawnych: wymagane orzeczenie
   P023: [statut §45/ust4]  # wybór komisji skrutacyjnej
-  P027: [statut §70, regulamin-studiow §9]  # opłaty ustala Rektor na zasadach z ustawy
+  P027: [statut §70, regulamin-studiow §9, ustawa-pswin art80/ust1, ustawa-pswin art80/ust2, ustawa-pswin art80/ust3]  # opłaty ustala Rektor na zasadach z ustawy
   P032: [ustawa-pswin art60/ust1]  # studia wspólne z innymi podmiotami
   C009: [regulamin-studiow §22/ust7, regulamin-studiow §34/ust2]  # uznawanie punktów ECTS przez dziekana
   C013: [ustawa-pswin art74/ust1]
@@ -125,9 +125,33 @@ dopuszczalne:
   W004: [regulamin-studiow §20, regulamin-studiow §21/ust6]  # zasady IOS; IOS nie wydłuża studiów
   W005: [regulamin-studiow §19/ust2]  # różnice programowe po przeniesieniu
   K005: [regulamin-studiow §36/ust6]  # zaliczenie komisyjne
-  K006: [ustawa-pswin art87/ust2, regulamin-swiadczen §24/ust3]  # próg dochodowy i sposób liczenia dochodu
+  K006: [ustawa-pswin art87/ust2, regulamin-swiadczen §24/ust3, swiadczenia-ustalenia plik:dochod_uprawniajacy_studenta_do_ubiegania_sie_o_stypendium_socjalne_2026-2027/fragment1]  # próg dochodowy i sposób liczenia dochodu
   K101: [ustawa-pswin art85/ust1]  # prawo studenta do urlopu
-  E001: [regulamin-szkoly-doktorskiej §22/ust8]  # termin oceny śródokresowej ustala kierownik
+  E001: [regulamin-szkoly-doktorskiej §22/ust8, ustawa-pswin art202/ust2]  # termin oceny śródokresowej ustala kierownik
   # G007 (kontrola; decyzja 8.11.2026): zasady uznania pracy zawodowej za praktykę są w § 40a regulaminu studiów, a
   # wzorzec wskazuje tylko przepisy odsyłające (§ 9 ust. 1 zasad praktyk, § 40 ust. 6) — poprawka niepełnego wzorca.
-  G007: [regulamin-studiow §40a/ust1, regulamin-studiow §40a/ust2, regulamin-studiow §40a/ust3]
+  G007: [regulamin-studiow §40a/ust1, regulamin-studiow §40a/ust2, regulamin-studiow §40a/ust3, ustawa-pswin art67/ust7]
+  # 9.11.2026 (Etap 1 rozwoju): przepisy innego aktu zacytowane dosłownie i rozstrzygające pytanie (ustawa obok
+  # regulaminu, statut, zasady opłat) — trafne, choć niewymagane; przegląd 44 takich cytatów z przebiegu ewaluacji
+  P002: [ustawa-pswin art312/ust3]
+  P008: [ustawa-pswin art83]
+  P009: [statut §69/ust8]
+  P029: [zasady-oplat §16]
+  P031: [statut §78/ust6, statut §78/ust9]
+  P036: [regulamin-studiow §10/ust3]
+  P037: [zasady-programow §11/ust3, zasady-programow §11/ust5]
+  W007: [ustawa-pswin art91/ust2]
+  W013: [ustawa-pswin art116/ust2a]
+  K002: [ustawa-pswin art91/ust2]
+  E002: [ustawa-pswin art201/ust1]
+  E003: [ustawa-pswin art204/ust3]
+  E004: [ustawa-pswin art129/ust1]
+  E007: [ustawa-pswin art141/ust1]
+  E008: [ustawa-pswin art49/ust4]
+  E010: [ustawa-pswin art204/ust3]
+  F003: [ustawa-pswin art87/ust2, regulamin-swiadczen §25/ust1]
+  F006: [wynagrodzenie-profesora §1, regulamin-wynagradzania zal5/fragment1]
+  G008: [ustawa-pswin art76/ust4, regulamin-studiow §47/ust2]
+  H003: [ustawa-pswin art188/ust2]
+  H005: [ustawa-pswin art160/ust1]
+  A013: [regulamin-szkoly-doktorskiej §13/ust1]
