@@ -766,7 +766,223 @@ function appendDataCards(target, data) {
   if (data.formularze) target.append(formsCard(data.formularze));
   if (data.zagadnienia) target.append(topicsCard(data.zagadnienia));
   if (data.prowadzacy) target.append(teachersCard(data.prowadzacy));
+  if (data.narzedzie) target.append(toolCard(data.narzedzie));
 }
+
+// --- narzędzia z danych (bez modelu): kalkulator „jeśli nie zdam”, treści kształcenia, porównanie specjalności
+
+const zl = (value) => `${value.toLocaleString("pl-PL", { maximumFractionDigits: 2 })} zł`;
+const ects = (value) => String(value).replace(".", ",");
+
+function toolCard(data) {
+  if (data.rodzaj === "kalkulator") return calculatorCard(data);
+  if (data.rodzaj === "tresci") return contentCard(data);
+  return compareCard(data);
+}
+
+// Kalkulator: zaznaczone przedmioty → dług ECTS wobec limitu, opłata za powtarzanie, przedmioty kontynuowane (na żywo).
+function calculatorCard(data) {
+  const section = element("section", "citations program tool calculator");
+  section.append(element("h3", "citations-title", "Kalkulator: co, jeśli nie zdam?"));
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", `${data.semestr}. semestr — ${data.program}`),
+    element("p", "program-meta", `Zaznacz przedmioty, których możesz nie zaliczyć. Limit długu dopuszczalnego: ` +
+      `${data.limit} ECTS w semestrze (regulamin studiów, § 42 ust. 2)` +
+      `${data.stawka ? `; stawka za powtarzanie: ${zl(data.stawka)} za godzinę (${data.wydzial}, cykl ${data.cykl})` : ""}.`));
+  if (data.bez_specjalnosci) {
+    card.append(element("p", "program-note", "Bez wybranej specjalności lista obejmuje przedmioty wszystkich " +
+      "specjalności — wybierz swoją w „Twoje studia”."));
+  }
+  const list = element("ul", "calc-list");
+  const result = element("div", "calc-result");
+  result.setAttribute("role", "status");
+  result.setAttribute("aria-live", "polite");
+  const boxes = [];
+  const update = () => {
+    const picked = data.przedmioty.filter((item, index) => boxes[index].checked);
+    const debt = picked.reduce((sum, item) => sum + item.ects, 0);
+    const within = debt <= data.limit;
+    const blocked = picked.filter((item) => item.kontynuacja);
+    result.replaceChildren();
+    result.dataset.state = !picked.length ? "empty" : within && !blocked.length ? "ok" : "warn";
+    if (!picked.length) {
+      result.append(element("p", null, "Nic nie zaznaczono."));
+      return;
+    }
+    const meter = element("div", "calc-meter");
+    const fill = element("span");
+    fill.style.width = `${Math.min(100, (debt / data.limit) * 100)}%`;
+    meter.append(fill);
+    result.append(element("p", "calc-debt", `Dług: ${ects(debt)} z ${data.limit} ECTS`), meter,
+      element("p", null, within
+        ? "Mieścisz się w limicie długu dopuszczalnego — możliwy wpis na kolejny semestr z długiem (wpis warunkowy)."
+        : `Przekraczasz limit ${data.limit} ECTS — ryzyko powtarzania semestru albo skreślenia; decyzję podejmuje dziekan.`));
+    for (const item of blocked) {
+      result.append(element("p", "calc-warning", `Uwaga: „${item.nazwa}” jest kontynuowany w następnym semestrze ` +
+        `(„${item.kontynuacja}”) — dług nie może wynikać z takich zajęć (§ 42 ust. 3).`));
+    }
+    if (picked.every((item) => item.oplata !== null)) {
+      const total = picked.reduce((sum, item) => sum + item.oplata, 0);
+      result.append(element("p", "calc-fee", `Opłata za powtarzanie: ${zl(total)}` +
+        (picked.length > 3 ? ` (${picked.reduce((sum, item) => sum + item.godziny, 0)} godz. × ${zl(data.stawka)})` :
+          picked.length > 1 ? ` (${picked.map((item) => `${item.godziny} godz. × ${zl(data.stawka)}`).join(" + ")})` :
+          ` (${picked[0].godziny} godz. × ${zl(data.stawka)})`)));
+    } else {
+      result.append(element("p", "calc-fee", "Opłatę za powtarzanie na tych studiach ustala dziekan (zasady opłat, § 16)."));
+    }
+  };
+  data.przedmioty.forEach((item) => {
+    const row = element("li", "calc-item");
+    const label = element("label");
+    const box = element("input");
+    box.type = "checkbox";
+    box.checked = item.wybrany;
+    box.addEventListener("change", update);
+    boxes.push(box);
+    label.append(box, element("span", "calc-name", item.blok ? `${item.nazwa} (${item.blok})` : item.nazwa));
+    row.append(label, element("span", "calc-facts", `${ects(item.ects)} ECTS · ${item.godziny} godz.` +
+      `${item.oplata !== null ? ` · ${zl(item.oplata)}` : ""}${item.zaliczenie === "egzamin" ? " · egzamin" : ""}`));
+    list.append(row);
+  });
+  card.append(list, result);
+  if (data.formularze.length) {
+    const actions = element("div", "subject-actions");
+    for (const form of data.formularze) actions.append(link(form.url, "external", `${form.tytul} (${form.format.toUpperCase()})`));
+    card.append(element("p", "program-note", `Wnioski (${data.wydzial}):`), actions);
+  }
+  update();
+  section.append(card);
+  return section;
+}
+
+// Treści kształcenia: przedmioty z fragmentem karty (klik otwiera kartę) albo kierunki z przykładowymi przedmiotami.
+function contentCard(data) {
+  const section = element("section", "citations program tool content");
+  section.append(element("h3", "citations-title", "Treści kształcenia"));
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", `Temat: ${data.temat}`), element("p", "program-meta", `Zakres: ${data.zakres}.`));
+  const list = element("ul", "content-list");
+  const course = (item, extra) => {
+    const row = element("li", "content-item");
+    const head = element("p", "content-head");
+    head.append(courseButton(item.nazwa, item.mk, item.cykl));
+    if (extra) head.append(element("span", "content-meta", ` ${extra}`));
+    row.append(head);
+    if (item.fragment) row.append(element("p", "content-snippet", `„${item.fragment}”`));
+    return row;
+  };
+  for (const item of data.wyniki) {
+    list.append(course(item, `— semestr ${item.semestr}, ${ects(item.ects)} ECTS, ${item.zaliczenie}` +
+      `${item.koordynator ? `, ${item.koordynator}` : ""}`));
+  }
+  for (const programme of data.kierunki) {
+    const group = element("li", "content-item");
+    group.append(element("p", "content-programme", `${programme.kierunek}${programme.wydzial ? ` · ${programme.wydzial}` : ""} — ` +
+      `przedmiotów: ${programme.liczba}`));
+    const inner = element("ul", "content-list");
+    for (const item of programme.przedmioty) inner.append(course(item, ""));
+    group.append(inner);
+    list.append(group);
+  }
+  card.append(list);
+  section.append(card);
+  return section;
+}
+
+// Porównanie: specjalności obok siebie (tylko przedmioty różniące) albo warianty przedmiotów do wyboru.
+function compareCard(data) {
+  const section = element("section", "citations program tool compare");
+  section.append(element("h3", "citations-title", data.tryb === "do_wyboru" ? "Przedmioty do wyboru" : "Porównanie specjalności"));
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", data.program));
+  if (data.tryb === "do_wyboru") {
+    for (const group of data.grupy) {
+      card.append(element("p", "program-note", `${group.semestr}. semestr — w miejsce pozycji „${group.miejsce}” (jeden wariant):`));
+      const grid = element("div", "compare-grid");
+      for (const item of group.warianty) {
+        const column = element("article", "compare-column");
+        const name = element("h4", "compare-name");
+        name.append(courseButton(item.etykieta, item.mk, item.cykl));
+        column.append(name, element("p", "compare-facts", `${item.godziny} godz. · ${ects(item.ects)} ECTS · ${item.zaliczenie}`));
+        if (item.koordynator) column.append(element("p", "compare-people", item.koordynator));
+        if (item.cel) column.append(element("p", "compare-goal", item.cel));
+        grid.append(column);
+      }
+      card.append(grid);
+    }
+  } else {
+    card.append(element("p", "program-meta", "Tylko przedmioty, którymi specjalności się różnią (bez przedmiotów wspólnych)."));
+    const grid = element("div", "compare-grid");
+    for (const column of data.kolumny) {
+      const box = element("article", "compare-column");
+      box.append(element("h4", "compare-name", column.nazwa),
+        element("p", "compare-facts", `${column.liczba} przedm. · ${column.egzaminy} egz. · ${ects(column.ects)} ECTS · ${column.godziny} godz.`));
+      if (column.osoby.length) box.append(element("p", "compare-people", `Koordynatorzy: ${column.osoby.join(", ")}`));
+      if (column.zagadnienia) box.append(element("p", "compare-people", `Zagadnienia dyplomowe specjalności: ${column.zagadnienia}`));
+      const details = element("details", "compare-courses");
+      details.append(element("summary", null, "Przedmioty specjalności"));
+      const list = element("ul", "plain-list");
+      for (const item of column.przedmioty) {
+        const row = element("li");
+        row.append(courseButton(item.nazwa, item.mk, data.cykl),
+          document.createTextNode(` — sem. ${item.semestr}, ${ects(item.ects)} ECTS${item.zaliczenie === "egzamin" ? ", egzamin" : ""}`));
+        list.append(row);
+      }
+      details.append(list);
+      box.append(details);
+      grid.append(box);
+    }
+    card.append(grid);
+  }
+  section.append(card);
+  return section;
+}
+
+// --- pulpit startowy według roli i kierunku z profilu (`/api/pulpit`)
+
+const pulpit = {
+  async load() {
+    try {
+      const response = await fetch(`/api/pulpit?dzien=${dayInput.value || todayIso()}`);
+      this.render(response.ok ? await response.json() : null);
+    } catch {
+      this.render(null);
+    }
+  },
+
+  render(data) {
+    const box = $("#pulpit");
+    const personal = Boolean(data && (data.kafelki.length || data.zacheta));
+    box.hidden = !personal;
+    $("#przyklady").hidden = Boolean(data && data.kafelki.length);
+    box.replaceChildren();
+    if (!personal) return;
+    if (data.naglowek) box.append(element("p", "pulpit-title", data.naglowek));
+    if (data.podsumowanie) box.append(element("p", "pulpit-summary", data.podsumowanie));
+    if (data.zacheta) box.append(element("p", "pulpit-note", data.zacheta));
+    const tiles = element("ul", "pulpit-tiles");
+    for (const tile of data.kafelki) {
+      const item = element("li");
+      const button = element("button", "suggestion pulpit-tile", tile.etykieta);
+      button.type = "button";
+      button.addEventListener("click", () => {
+        if (tile.pytanie) {
+          ask(tile.pytanie);
+          return;
+        }
+        // Szablon do uzupełnienia (np. nazwisko prowadzącego): trafia do pola pytania z zaznaczonym miejscem.
+        field.value = tile.wpisz;
+        field.dispatchEvent(new Event("input"));
+        field.focus();
+        const gap = tile.wpisz.indexOf("…");
+        if (gap >= 0) field.setSelectionRange(gap, gap + 1);
+      });
+      item.append(button);
+      tiles.append(item);
+    }
+    box.append(tiles);
+  },
+};
 
 // „§ 31” z „§31/ust2” — paragraf (albo artykuł) przepisu w dokumencie; bez paragrafu — null.
 function paragraphOf(source) {
@@ -1104,26 +1320,129 @@ function formsCard(data) {
   return section;
 }
 
-// Karta „Zagadnienia na egzamin dyplomowy” (strony wydziałów i KRK, nie przepis): źródła i lista w zwijanej sekcji.
+// Karta „Zagadnienia na egzamin dyplomowy” jako trener obrony: losowanie zestawu 3 pytań, status „Umiem” / „Do
+// powtórki” (pamięć przeglądarki — tylko wygoda), pasek postępu, filtr i wyszukiwarka; przy zagadnieniu przedmioty
+// kierunku, z których pochodzi (klik otwiera kartę z treściami i literaturą).
 function topicsCard(data) {
   const section = element("section", "citations program topics");
-  const title = element("h3", "citations-title", "Zagadnienia na egzamin dyplomowy");
+  const title = element("h3", "citations-title", "Trener obrony — zagadnienia na egzamin dyplomowy");
   const card = element("div", "program-card");
   card.append(element("p", "program-name", `${capitalize(data.kierunek)}${data.stopien ? `, studia ${data.stopien}` : ""}`),
     element("p", "program-meta", `${data.liczba} zagadnień${data.blok ? `, blok ${data.blok}` : ""}.`));
+  const storageKey = `asystent.trener.${data.kod}.${data.stopien || ""}`;
+  let known = {};
+  try {
+    known = JSON.parse(localStorage.getItem(storageKey) || "{}");
+  } catch {
+    known = {}; // bez pamięci przeglądarki trener działa, tylko nie pamięta statusów
+  }
+  const save = () => {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(known));
+    } catch {
+      // tryb prywatny albo zablokowana pamięć: statusy zostają do zamknięcia karty
+    }
+  };
+  const items = [];
+  const progress = element("p", "trainer-progress");
+  const bar = element("div", "calc-meter trainer-meter");
+  const fill = element("span");
+  bar.append(fill);
+  const tools = element("div", "subject-actions trainer-tools");
+  const draw = element("button", "chip", "Wylosuj zestaw 3 pytań");
+  draw.type = "button";
+  const onlyTodo = element("button", "chip chip-toggle", "Tylko: do powtórki");
+  onlyTodo.type = "button";
+  onlyTodo.setAttribute("aria-pressed", "false");
+  const all = element("button", "chip", "Pokaż wszystkie");
+  all.type = "button";
+  const search = element("input", "trainer-search");
+  search.type = "search";
+  search.placeholder = "Szukaj w zagadnieniach…";
+  search.setAttribute("aria-label", "Szukaj w zagadnieniach");
+  tools.append(draw, onlyTodo, all, search);
+  const drawn = element("ol", "trainer-drawn");
+  drawn.hidden = true;
   const details = element("details", "topics-list");
-  details.append(element("summary", null, "Pokaż listę zagadnień"));
+  details.open = true;
+  details.append(element("summary", null, "Lista zagadnień"));
+  let chosen = null; // wylosowany zestaw (indeksy)
+  const refresh = () => {
+    const done = items.filter((item) => known[item.key] === "umiem").length;
+    progress.textContent = `Opanowano ${done} z ${items.length} zagadnień`;
+    fill.style.width = `${items.length ? (done / items.length) * 100 : 0}%`;
+    const phrase = search.value.trim().toLowerCase();
+    const todo = onlyTodo.getAttribute("aria-pressed") === "true";
+    for (const item of items) {
+      item.node.dataset.status = known[item.key] || "";
+      item.node.hidden = Boolean((chosen && !chosen.includes(item.index)) || (todo && known[item.key] !== "powtorka")
+        || (phrase && !item.text.toLowerCase().includes(phrase)));
+    }
+    for (const group of details.querySelectorAll(".trainer-group")) {
+      group.hidden = ![...group.querySelectorAll("li")].some((node) => !node.hidden);
+    }
+  };
+  let index = 0;
   for (const group of data.grupy) {
+    const wrap = element("div", "trainer-group");
     if (group.naglowek) {
       const heading = element("h4", "subject-heading");
       heading.append(courseButton(group.naglowek, group.mk, "najnowszy"));
-      details.append(heading);
+      wrap.append(heading);
     }
     const list = element("ol", null);
-    for (const text of group.zagadnienia) list.append(element("li", null, text));
-    details.append(list);
+    group.zagadnienia.forEach((text, place) => {
+      const node = element("li", "trainer-item");
+      const item = { index, text, node, key: `${index}:${text.slice(0, 40)}` };
+      index += 1;
+      node.append(element("p", "trainer-text", text));
+      const row = element("div", "trainer-row");
+      for (const [status, label] of [["umiem", "Umiem"], ["powtorka", "Do powtórki"]]) {
+        const button = element("button", `chip trainer-status trainer-${status}`, label);
+        button.type = "button";
+        button.addEventListener("click", () => {
+          if (known[item.key] === status) delete known[item.key];
+          else known[item.key] = status;
+          save();
+          refresh();
+        });
+        row.append(button);
+      }
+      const courses = (group.przedmioty || [])[place] || [];
+      if (courses.length) {
+        row.append(element("span", "replies-label", "Z przedmiotu:"));
+        for (const course of courses) row.append(courseButton(`${course.nazwa} (sem. ${course.semestr})`, course.mk, course.cykl));
+      }
+      node.append(row);
+      items.push(item);
+      list.append(node);
+    });
+    wrap.append(list);
+    details.append(wrap);
   }
-  card.append(details);
+  draw.addEventListener("click", () => {
+    const pool = items.map((item) => item.index);
+    chosen = [];
+    while (chosen.length < Math.min(3, pool.length)) {
+      const pick = pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
+      chosen.push(pick);
+    }
+    details.open = true;
+    refresh();
+  });
+  all.addEventListener("click", () => {
+    chosen = null;
+    search.value = "";
+    onlyTodo.setAttribute("aria-pressed", "false");
+    refresh();
+  });
+  onlyTodo.addEventListener("click", () => {
+    onlyTodo.setAttribute("aria-pressed", String(onlyTodo.getAttribute("aria-pressed") !== "true"));
+    refresh();
+  });
+  search.addEventListener("input", refresh);
+  refresh();
+  card.append(progress, bar, tools, details);
   const actions = element("div", "subject-actions");
   for (const source of data.zrodla) actions.append(link(source.url, "external", source.tytul));
   card.append(actions);
@@ -1315,6 +1634,7 @@ const profile = {
 
   render() {
     profileButton.hidden = !this.data;
+    pulpit.load(); // pulpit startowy zależy od roli, kierunku i semestru z profilu
     if (!this.data) return;
     $("#profil-skrot").textContent = this.label();
     const list = $("#profil-programy");

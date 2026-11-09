@@ -2530,3 +2530,250 @@ button {
     content: "";
   }
 }
+
+/* Etap 2 rozwoju: pulpit startowy, kalkulator, treści kształcenia, porównanie specjalności, trener obrony. */
+.pulpit {
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.pulpit-title {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.pulpit-summary {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.pulpit-note {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.pulpit-tiles {
+  list-style: none;
+  margin: 0.3rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.calc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.calc-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.calc-item label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.calc-item input {
+  margin-top: 0.3rem;
+  accent-color: var(--accent);
+}
+
+.calc-facts {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.calc-result {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--rule-strong);
+}
+
+.calc-result p {
+  margin: 0;
+}
+
+.calc-result[data-state="ok"] {
+  border-color: #2e9e6b;
+}
+
+.calc-result[data-state="warn"] {
+  border-color: #d9822b;
+}
+
+.calc-debt,
+.calc-fee {
+  font-weight: 700;
+}
+
+.calc-warning {
+  color: #d9822b;
+}
+
+.calc-meter {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--rule);
+  overflow: hidden;
+}
+
+.calc-meter span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.calc-result[data-state="warn"] .calc-meter span {
+  background: #d9822b;
+}
+
+.content-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.content-head,
+.content-snippet,
+.content-programme {
+  margin: 0;
+}
+
+.content-meta,
+.content-snippet {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.content-programme {
+  font-weight: 700;
+}
+
+.content-item .content-list {
+  margin: 0.4rem 0 0 0.9rem;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.compare-column {
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 0.75rem 0.85rem;
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+  min-width: 0;
+}
+
+.compare-name {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.compare-facts,
+.compare-people,
+.compare-goal {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.compare-facts {
+  color: inherit;
+  font-weight: 700;
+}
+
+.compare-courses summary {
+  cursor: pointer;
+  font-size: var(--text-sm);
+}
+
+.trainer-progress {
+  margin: 0;
+  font-weight: 700;
+}
+
+.trainer-tools {
+  align-items: center;
+}
+
+.trainer-search {
+  flex: 1 1 12rem;
+  min-width: 0;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+.trainer-item {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.trainer-text {
+  margin: 0 0 0.35rem;
+}
+
+.trainer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.6rem;
+  align-items: center;
+  font-size: var(--text-sm);
+}
+
+.trainer-status {
+  padding: 0.15rem 0.6rem;
+}
+
+.trainer-item[data-status="umiem"] .trainer-umiem {
+  border-color: #2e9e6b;
+  color: #2e9e6b;
+}
+
+.trainer-item[data-status="powtorka"] .trainer-powtorka {
+  border-color: #d9822b;
+  color: #d9822b;
+}
+
+.trainer-item[data-status="umiem"] .trainer-text {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+  .pulpit-tiles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .calc-facts {
+    padding-left: 1.8rem;
+  }
+}

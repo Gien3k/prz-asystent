@@ -89,6 +89,8 @@ FORM_TRIGGER = re.compile(
     r"|\bdo\s+pobrania|\bjak\s+(?:napisać|wypełnić)\s+(?:wniosek|podanie|pismo)|\bna\s+jakim\s+(?:druku|formularzu)"
     r"|\bco\s+(?:mam|trzeba|należy|muszę)\s+(?:złożyć|wypełnić|napisać)", re.IGNORECASE)
 MAX_FORMS = 6
+ALL_FORMS = 40  # wykaz wszystkich formularzy wydziału
+_ALL_FORMS = re.compile(r"\bwnioski\b|\bformularze\b|\bdruki\b|\bwszystkie\b", re.IGNORECASE)
 
 
 def matters(path: Path = CONFIG_PATH) -> dict[str, dict[str, str]]:
@@ -132,6 +134,12 @@ def forms_card(question: str, store: Studia, faculty: str | None, programme: str
     if not FORM_TRIGGER.search(question):
         return None
     wanted = asked_matters(question)
+    if not wanted and faculty and _ALL_FORMS.search(question):
+        # „Wnioski do dziekanatu mojego wydziału” (kafelek pulpitu): wszystkie formularze ze strony wydziału.
+        rows = [row for row in store.forms(faculty) if row.faculty == faculty]
+        pages = {short: item.get("sekcje", {}).get("formularze") for short, item in faculties().items()
+                 if item.get("sekcje", {}).get("formularze")}
+        return FormsCard(["wnioski i formularze wydziału"], faculty, rows[:ALL_FORMS], pages) if rows else None
     if not wanted:
         return None
     rows = store.forms(faculty, wanted)
@@ -219,6 +227,7 @@ class TopicsCard:
     level: str | None
     topics: list[TopicRow] = field(default_factory=list)
     block: str | None = None
+    links: dict[int, list[dict]] = field(default_factory=dict)  # indeks zagadnienia → przedmioty kierunku (trener)
 
     @property
     def sources(self) -> list[tuple[str, str]]:
@@ -249,7 +258,14 @@ def topics_card(question: str, store: Studia, found: Studies) -> TopicsCard | No
             if block_name:
                 own = [topic for topic in topics if not topic.block or _same_block(topic.block, block_name)]
                 topics = own or topics
-            return TopicsCard(rows[0].name, code, level, topics, block_name)
+            from .tools import linked_topics
+
+            every = store.topics(code, level)
+            positions = {(topic.text, topic.block, topic.section): index for index, topic in enumerate(every)}
+            found_links = linked_topics(store, code, level)
+            links = {place: found_links[index] for place, topic in enumerate(topics)
+                     if (index := positions.get((topic.text, topic.block, topic.section))) in found_links}
+            return TopicsCard(rows[0].name, code, level, topics, block_name, links)
     return None
 
 

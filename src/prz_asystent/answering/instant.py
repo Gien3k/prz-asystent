@@ -198,6 +198,8 @@ def forms_answer(card: FormsCard) -> str | None:
     where = f"ze strony {card.faculty}" if card.faculty else "ze stron wydziałów"
     lines = [f"- {form.title} ({form.format})" for form in card.forms[:LIST_LIMIT]]
     word = "Formularz" if len(lines) == 1 else "Formularze"
+    if len(card.forms) > len(lines):
+        where += f" (pierwsze {len(lines)} z {len(card.forms)})"
     return f"{word} do pobrania {where}:\n" + "\n".join(lines) + "\n\nLinki do plików są na karcie „Formularze” poniżej."
 
 

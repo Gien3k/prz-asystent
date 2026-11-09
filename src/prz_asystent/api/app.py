@@ -300,6 +300,15 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
     async def timeline_view() -> dict[str, Any]:
         return {**app.state.timeline, "dzis": date.today().isoformat()}
 
+    @app.get("/api/pulpit")
+    async def dashboard_view(request: Request, dzien: date | None = None,
+                             key: str = Depends(account)) -> dict[str, Any]:
+        """Pulpit startowy według roli i kierunku z profilu (podsumowanie semestru, kafelki akcji)."""
+        from ..answering.tools import dashboard
+
+        return await asyncio.to_thread(dashboard, profile_of(request), app.state.assistant.programs,
+                                       dzien or date.today())
+
     @app.get("/api/przedmiot")
     async def subject_view(mk: str = Query(pattern=r"^\d{1,9}$"), cykl: str = Query("", pattern=r"^(\d{4}/\d{4})?$"),
                            key: str = Depends(account)) -> dict[str, Any]:

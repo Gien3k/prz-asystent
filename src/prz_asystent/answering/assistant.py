@@ -27,6 +27,7 @@ from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_quer
 from ..versions.store import DB_PATH
 from . import hints
 from . import instant as quick
+from . import tools
 from .checks import (PERIOD_TAG, PROGRAMME_CONFLICT, SEMESTER_LIST, Checked, Metadata, check, missing_amounts,
                      semester_missing, strip_course_rules, strip_foreign_forms, warnings)
 from .clarify import (Choice, Clarification, course_clarification, form_choices, intent_clarification,
@@ -131,6 +132,7 @@ class Response:
     suggestions: list[Choice] = field(default_factory=list)  # podpowiedzi kolejnych pytań (z kart danych)
     related: list[Citation] = field(default_factory=list)  # przepisy poboczne („Zobacz też”), poza podstawą prawną
     instant: bool = False  # odpowiedź złożona w kodzie z danych kart (bez analizy pytania i odpowiedzi modelu)
+    tool: dict[str, Any] | None = None  # karta narzędzia: kalkulator, treści kształcenia, porównanie (answering/tools)
 
 
 class Assistant:
@@ -229,7 +231,9 @@ class Assistant:
         report("etap", {"nazwa": "analiza"})
         # Pytanie proste o dane studiów (lista semestru, prowadzący, zagadnienia, formularz, opłata z planu): bez
         # analizy przez model; gdy karta danych nie odpowie sama, całość powtarzamy zwykłą drogą (`instant=False`).
-        fast = instant and not own and not concept_pair(asked) and quick.candidate(asked)
+        wants_tool = instant and not own and (tools.asks_fail(asked) or tools.asks_compare(asked)
+                                              or tools.asks_content(asked))
+        fast = instant and not own and not concept_pair(asked) and (quick.candidate(asked) or wants_tool)
 
         def slow() -> Response:
             return self.ask(question, given[0], given[1], history, progress, given[2], chosen, instant=False)
@@ -267,6 +271,26 @@ class Assistant:
         # Wydział osoby pytającej (pytanie, kierunek, profil): dokumenty innych wydziałów schodzą niżej w wynikach,
         # a formularze są z jego strony.
         faculty = faculty_of(asked, found_studies, self.programs)
+        if wants_tool and (made := tools.answer(asked, self.programs, self.searcher.catalog, found_studies, day)):
+            # Kalkulator „jeśli nie zdam”, treści kształcenia, porównanie specjalności: karta i tekst z danych.
+            listed = [Source(number, Hit(entry, 0.0, "narzędzie", required=True),
+                             self.searcher.catalog.titles.get(entry.work, entry.work))
+                      for number, entry in enumerate(made.entries, start=1)]
+            response = Response("odpowiedz", made.text, question, day, cohort, asked=asked, notes=notes + info.notes,
+                                problems=problems, sources=listed, tool=made.data, instant=True,
+                                citations=[Citation(source, None) for source in listed],
+                                cohort_from_profile=cohort_from_profile,
+                                profile=profile.describe() if profile is not None else None,
+                                steps=[Step("analiza", "Odpowiedź z danych", ["Narzędzie z danych studiów i przepisów — "
+                                                                              "bez modelu językowego."])])
+            if made.data["rodzaj"] == "tresci" and found_studies.name:
+                response.subjects = subject_cards(asked, self.programs, found_studies, fetch=False)
+            if listed:
+                response.warnings = warnings(listed, day, cohort, self.metadata, self.searcher.catalog)
+            response.seconds = clock.laps
+            return response
+        if wants_tool and not quick.candidate(asked):
+            return slow()  # narzędzie nie ma danych dla tego pytania — zwykła droga (z analizą pytania)
         fee: fees.FeeCase | None = None
         if fees.asks_repeat_fee(asked):
             fee = fees.fee_case(asked, self.searcher.catalog, self.programs, found_studies)

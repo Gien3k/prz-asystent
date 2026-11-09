@@ -22,6 +22,16 @@ import sys
 from . import krk, pobieranie
 
 
+def link_topics() -> int:
+    """Tabela `zagadnienia_powiazania`: zagadnienia dyplomowe powiązane z przedmiotami planu kierunku i stopnia."""
+    from ..answering.tools import save_links
+    from .store import Studia
+
+    linked, total = save_links(Studia())
+    print(f"Zagadnienia powiązane z przedmiotami: {linked} z {total}.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="Magazyn studiów: plany i karty przedmiotów z KRK.")
@@ -44,6 +54,7 @@ def main(argv: list[str] | None = None) -> int:
     outcomes.add_argument("--wydzialy", nargs="*", default=None, help="kody wydziałów w KRK albo skróty")
     outcomes.add_argument("--limit", type=int, default=None, help="najwyżej tyle nowych pobrań")
     commands.add_parser("buduj", help="zbuduj data/studia.sqlite z pobranych plików")
+    commands.add_parser("powiazania", help="powiąż zagadnienia dyplomowe z przedmiotami kierunków (trener obrony)")
     show = commands.add_parser("pokaz", help="programy, bloki i przedmioty kierunku")
     show.add_argument("kierunek")
     args = parser.parse_args(argv)
@@ -105,10 +116,12 @@ def main(argv: list[str] | None = None) -> int:
         from .usos import build_mapping
 
         return build_mapping()
+    if args.command == "powiazania":
+        return link_topics()
     if args.command == "buduj":
         from .budowa import build
 
-        return build()
+        return build() or link_topics()
     from .budowa import show_programme
 
     return show_programme(args.kierunek)

@@ -12,19 +12,19 @@ Zbiór: `eval/przedmioty.yaml` (28 pytań), data: 2026-11-09. Raport generuje `p
 
 | Pytanie | Zakres | Rodzaj | Karta | Kluczowe | Usunięte zasady | Czas |
 |---|---|---|---|---|---|---|
-| S001: Kto jest koordynatorem przedmiotu Bazy danych na informatyce I stopnia? | koordynator | odpowiedz | tak | 100% | 0 | 2.1 s |
+| S001: Kto jest koordynatorem przedmiotu Bazy danych na informatyce I stopnia? | koordynator | odpowiedz | tak | 100% | 0 | 1.9 s |
 | S002: Jak zaliczyć bazy danych? | warunki zaliczenia (profil USOS) | odpowiedz | tak | 100% | 0 | 1.9 s |
 | S003: Ile punktów ECTS ma przedmiot Algorytmy i struktury danych na informatyce I stopnia? | ECTS | odpowiedz | tak | 100% | 0 | 1.2 s |
-| S004: Czy z systemów operacyjnych jest egzamin? | egzamin czy zaliczenie (skrót „SO” — słownik) | odpowiedz | tak | 100% | 0 | 0.5 s |
-| S005: Jaka jest literatura do analizy matematycznej 1 na matematyce I stopnia? | literatura | odpowiedz | tak | 100% | 0 | 1.3 s |
-| S006: Jakie są wymagania wstępne do algebry liniowej na matematyce I stopnia? | wymagania wstępne | odpowiedz | tak | 100% | 0 | 1.0 s |
+| S004: Czy z systemów operacyjnych jest egzamin? | egzamin czy zaliczenie (skrót „SO” — słownik) | odpowiedz | tak | 100% | 0 | 0.4 s |
+| S005: Jaka jest literatura do analizy matematycznej 1 na matematyce I stopnia? | literatura | odpowiedz | tak | 100% | 0 | 1.4 s |
+| S006: Jakie są wymagania wstępne do algebry liniowej na matematyce I stopnia? | wymagania wstępne | odpowiedz | tak | 100% | 0 | 0.8 s |
 | S007: Ile godzin ma mechanika budowli na budownictwie I stopnia i w którym semestrze jest? | godziny i semestr | odpowiedz | tak | 100% | 0 | 0.7 s |
 | S008: Jak zaliczyć chemię fizyczną na technologii chemicznej I stopnia? | warunki zaliczenia (WCh, karta pobrana w Etapie H) | odpowiedz | tak | 100% | 0 | 1.8 s |
-| S009: Kto prowadzi mikrobiologię ogólną na biotechnologii I stopnia? | koordynator i prowadzący (WCh) | odpowiedz | tak | 100% | 0 | 0.9 s |
-| S010: Jak zaliczyć mechanikę budowli? | kierunek anglojęzyczny — pytanie po polsku, karta po angielsku | odpowiedz | tak | 100% | 0 | 1.4 s |
-| S011: Na którym przedmiocie na informatyce I stopnia uczymy się o sieciach neuronowych? | wyszukiwanie w kartach (FTS5) | odpowiedz | tak | 100% | 0 | 1.7 s |
+| S009: Kto prowadzi mikrobiologię ogólną na biotechnologii I stopnia? | koordynator i prowadzący (WCh) | odpowiedz | tak | 100% | 0 | 1.0 s |
+| S010: Jak zaliczyć mechanikę budowli? | kierunek anglojęzyczny — pytanie po polsku, karta po angielsku | odpowiedz | tak | 100% | 0 | 1.6 s |
+| S011: Na którym przedmiocie na informatyce I stopnia uczymy się o sieciach neuronowych? | wyszukiwanie w kartach (FTS5) | odpowiedz | tak | 100% | 0 | 1.2 s |
 | S012: Ile punktów ECTS ma teoria obwodów na elektrotechnice I stopnia i czy kończy się egzaminem? | ECTS i forma zaliczenia | odpowiedz | tak | 100% | 0 | 0.6 s |
-| S013: Kto prowadzi bazki na infie I stopnia? | nazwy potoczne kierunku i przedmiotu (słownik) | odpowiedz | tak | 100% | 0 | 0.6 s |
+| S013: Kto prowadzi bazki na infie I stopnia? | nazwy potoczne kierunku i przedmiotu (słownik) | odpowiedz | tak | 100% | 0 | 0.7 s |
 | S014: Jakie mam przedmioty w tym semestrze? | bieżący semestr z rocznika i kalendarza USOS (semestr 5) | odpowiedz | tak | 100% | 0 | 0.0 s |
 | S015: Jakie przedmioty są w programie Szkoły Doktorskiej? | program Szkoły Doktorskiej (uchwała Senatu) | odpowiedz | tak | 100% | 0 | 0.4 s |
 | S016: jakie zajęcia mam w tym semestrze? | II stopień od semestru letniego (cykl 2025/2026 → semestr 2 w listopadzie 2026), warianty do wyboru | odpowiedz | tak | 100% | 0 | 0.0 s |
@@ -38,5 +38,5 @@ Zbiór: `eval/przedmioty.yaml` (28 pytań), data: 2026-11-09. Raport generuje `p
 | S024: jakie zajęcia mam w tym semestrze? | semestr z profilu (etap USOS albo wybór w „Twoje studia”) ma pierwszeństwo przed kalendarzem | odpowiedz | tak | 100% | 0 | 0.0 s |
 | S025: Jakie przedmioty prowadzi dr hab. Strzałka? | przedmioty osoby z kart (nazwisko, tytuł zawęża osoby o tym samym nazwisku) | odpowiedz | tak | 100% | 0 | 0.3 s |
 | S026: Kto prowadzi historię matematyki? | prowadzący przedmiotu bez kierunku w pytaniu i profilu | odpowiedz | tak | 100% | 0 | 0.6 s |
-| S027: Kto jest koordynatorem statystyki wielowymiarowej? | koordynator przedmiotu z profilu (karta przedmiotu) | odpowiedz | tak | 100% | 0 | 0.5 s |
+| S027: Kto jest koordynatorem statystyki wielowymiarowej? | koordynator przedmiotu z profilu (karta przedmiotu) | odpowiedz | tak | 100% | 0 | 0.6 s |
 | S028: Czego uczy prof. Górnickiego? | nazwisko w dopełniaczu | odpowiedz | tak | 100% | 0 | 0.1 s |

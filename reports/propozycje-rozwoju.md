@@ -172,3 +172,17 @@ opłat i stypendiów od ostatniej wizyty albo od początku semestru, z porównan
 1. Szybkie i pewne: #1, #3, #4, #12, #13, #14, #15, #10.
 2. Wymagające jednego przebiegu ewaluacji: #2, #5, #8 (+ #9), #11.
 3. Funkcje wyróżniające: #19, #20, #23, potem #21 i #22.
+
+## Stan wdrożenia (9.11.2026)
+
+- **Etap 1 — wdrożone:** #1, #2 (w kodzie, bez zmiany polecenia części prawnej), #3, #4, #5, #6, #8 + #9 („Zobacz też” i
+  grupy ustępów; reguła bez straty wymaganych przepisów), #10, #12, #13, #14, #16, #26. Ewaluacja 142 pytań: trafne
+  cytaty 62% → 72% (ten sam paragraf 78% → 87%), wymagane przepisy 90% i fragmenty kluczowe 93% bez spadku; pytania
+  o dane w 0,01–0,3 s.
+- **Etap 2 — wdrożone:** #18 + #27 (pulpit według roli), #19 (kalkulator), #20 (trener obrony; 4473 zagadnienia
+  powiązane z przedmiotami zamiast 107), #23 (treści kształcenia), #24 (porównanie specjalności i przedmiotów do wyboru).
+- **Odrzucone:** #7, #11, #15, #17, #21, #22, #25, #28.
+- **Znane ograniczenia:** pulpit pracownika nie zna nazwiska (nie przechowujemy danych osobowych z USOS) — kafelek
+  podstawia szablon pytania; 17% zagadnień nie ma pewnego przedmiotu i zostaje bez podpowiedzi; przedmiot
+  „kontynuowany” rozpoznajemy po numerze części i wymaganiach wstępnych kart — program w formie graficznej (§ 42 ust. 4)
+  może wskazywać więcej; statusy trenera są w pamięci przeglądarki (jedno urządzenie).

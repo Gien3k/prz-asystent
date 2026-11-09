@@ -93,6 +93,8 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
                        for place, citation in enumerate(related, start=1)],
         "czas": response.seconds,
         "natychmiastowa": bool(getattr(response, "instant", False)),
+        # Karta narzędzia (kalkulator „jeśli nie zdam”, treści kształcenia, porównanie specjalności).
+        "narzedzie": getattr(response, "tool", None),
         # Podpowiedzi kolejnych pytań z kart danych (pełne pytania, wysyłane z polem `wybor`).
         "sugestie": [{"etykieta": choice.label, "pytanie": choice.question}
                      for choice in getattr(response, "suggestions", None) or []],
@@ -219,11 +221,14 @@ def teachers_json(card: Any) -> dict[str, Any]:
 def topics_json(card: Any) -> dict[str, Any]:
     """Karta „Zagadnienia na egzamin dyplomowy”: kierunek, stopień, źródła i pełna lista (grupy: blok, przedmiot)."""
     groups: list[dict[str, Any]] = []
-    for topic in card.topics:
+    links = getattr(card, "links", None) or {}
+    for index, topic in enumerate(card.topics):
         label = " — ".join(part for part in (topic.block, topic.section) if part) or None
         if not groups or groups[-1]["naglowek"] != label:
             groups.append({"naglowek": label, "zagadnienia": [], "mk": topic.mk})
         groups[-1]["zagadnienia"].append(topic.text)
+        # Trener obrony: przedmioty kierunku, z których pochodzi zagadnienie (klik otwiera kartę z treściami i literaturą).
+        groups[-1].setdefault("przedmioty", []).append(links.get(index, []))
     return {"kierunek": card.programme, "kod": card.code, "stopien": card.level, "blok": card.block,
             "liczba": len(card.topics), "zrodla": [{"tytul": title, "url": url} for title, url in card.sources],
             "grupy": groups}
