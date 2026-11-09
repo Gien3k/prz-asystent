@@ -81,7 +81,9 @@ na końcu status pozycji w `corpus/do_weryfikacji.yaml` zmienia się na „dodan
 Magazyn studiów `data/studia.sqlite` leży poza indeksem wyszukiwania przepisów. Zawiera:
 - kierunki;
 - programy (kierunek, stopień, forma, cykl);
-- bloki (specjalności);
+- bloki z KRK z rodzajem ustalanym przy wczytaniu (`studia/bloki.py`): plan wspólny, specjalność (pełny plan albo
+  dodatek do planu wspólnego), grupa przedmiotów do wyboru („Podgrupa modułów wybieralnych”, „Zajęcia wybieralne 5.1”,
+  „Język obcy”) albo blok pominięty (część pełnego planu, blok roboczy, pusty);
 - plany studiów i karty przedmiotów z publicznego KRK (`krk.prz.edu.pl/plany.pl` i `karta.pl`) dla roczników, które
   teraz studiują (cykle w `corpus/plan-dokumentow.yaml`);
 - część 1 programów z uchwał Senatu dla 2026/2027 (semestry, ECTS, tytuł, praktyka, link do uchwały);
@@ -90,7 +92,10 @@ Magazyn studiów `data/studia.sqlite` leży poza indeksem wyszukiwania przepisó
 - wykaz formularzy ze stron „do pobrania” wydziałów i stron świadczeń (tytuł, wydział, sprawa, link do pliku; bez treści
   formularzy) i zagadnienia na egzamin dyplomowy (pliki i strony wydziałów, moduł zagadnień dyplomowych KRK) —
   źródła w `corpus/wydzialy.yaml`;
-- semestry z kalendarza USOS (`services/terms`): bieżący semestr osoby z rocznika;
+- semestry z kalendarza USOS (`services/terms`): bieżący semestr osoby z rocznika — studia II stopnia o nieparzystej
+  liczbie semestrów zaczynają się w semestrze letnim (cykl 2025/2026 → luty 2026), a etap i data przyjęcia z USOS
+  mają pierwszeństwo;
+- koordynatorów i prowadzących z kart (tabela `prowadzacy`: rola, osoba z tytułem, imię, nazwisko, semestr);
 - program kształcenia Szkoły Doktorskiej z uchwały Senatu (kod `SD`; KRK nie ma Szkoły Doktorskiej).
 
 Nazwy potoczne kierunków i przedmiotów („na infie”, „AiR”, „ZIP”, „analiza 1”, „bazki”) są w `corpus/slownik.yaml`
@@ -137,14 +142,20 @@ W odpowiedziach magazyn daje:
   w panelu bocznym i linkiem do KRK;
 - kartę „Formularze” (pytania „jaki wniosek złożyć”, „skąd pobrać podanie”) z formularzem wydziału osoby;
 - kartę „Zagadnienia na egzamin dyplomowy” dla kierunku i stopnia;
-- przedmioty bieżącego semestru („jakie mam przedmioty w tym semestrze?”).
+- pełną listę przedmiotów semestru („jakie mam zajęcia w tym semestrze?”, „jakie przedmioty są na 2 semestrze?”,
+  korekta w rozmowie: „jestem na 2 semestrze”, „a na pierwszym?”): przedmioty obowiązkowe planu wspólnego
+  i specjalności z sumą godzin i ECTS, a warianty z grup do wyboru osobno, z pozycją planu, którą zastępują;
+- kartę „Prowadzący”: przedmioty osoby („jakie przedmioty prowadzi dr Strzałka?”, nazwisko w odmianie) i osoby
+  prowadzące przedmiot, gdy pytanie i profil nie wskazują kierunku („kto prowadzi historię matematyki?”).
 
 Dokumenty wydziałowe (praktyki, dyplomowanie, egzamin dyplomowy, wybory specjalności, harmonogramy obron, dziekanaty)
 są w korpusie przepisów jako dzieła z polem `wydzial` w `corpus/sources.yaml`. Dokumenty innego wydziału niż wydział
 z pytania albo profilu — i wszystkie, gdy wydział nie jest znany — mają osobną, małą pulę kandydatów i tracą punkty
 w rankingu (`retrieval/search.py`).
 
-Profil z USOS wskazuje kierunek po id programu. Blok (specjalność) osoba wybiera w panelu „Twoje studia”.
+Profil z USOS wskazuje kierunek po id programu, a etap (`stages`) i data przyjęcia — semestr. W panelu „Twoje studia”
+osoba wybiera specjalność (tylko prawdziwe specjalności; kierunek bez specjalności ma informację o planie wspólnym)
+i jednym kliknięciem semestr (domyślnie wyliczony).
 
 ## Stan danych
 
@@ -177,7 +188,14 @@ http://127.0.0.1:8003. Port zmienia zmienna `STAN_PORT`.
 .\.venv\Scripts\python.exe -I -m prz_asystent.evaluation run --system wyszukiwanie --split kontrola
 # pytania o przedmioty (eval/przedmioty.yaml; raport reports/ewaluacja-przedmioty.md); --sprawdz: tylko dane wzorcowe
 .\.venv\Scripts\python.exe -I -m prz_asystent.evaluation przedmioty
+# audyt planów studiów: 212 scenariuszy na magazynie studiów i katalogu przepisów (bez modelu; raport
+# reports/test-180-scenariuszy-studia.md); w pytest jako tests/test_scenariuszy_studia.py
+.\.venv\Scripts\python.exe -I tests/test_scenariuszy_studia.py
 ```
+
+Scenariusze audytu przechodzą przez cały potok asystenta (rozmowa, profil USOS, karty danych, kontrole) z atrapą
+modelu i wyszukiwania; wzorce liczy SQL na tabelach magazynu. Bez `data/studia.sqlite` i `data/korpus.sqlite` są
+pominięte.
 
 ## Wyszukiwanie
 

@@ -26,6 +26,7 @@ _FEE = re.compile(r"\bopłat\w*|\bzapłac\w*|\bpłac\w*|\bkoszt\w*|\bzł\b|\bzł
 # Pytanie o kwotę („ile zapłacę”, „jaki koszt”), a nie o sposób liczenia („jak oblicza się opłatę”).
 _AMOUNT = re.compile(r"\bile\b|\bkwot\w*|\bjaki\w*\s+koszt|\bkosztuj\w*|\bzapłac\w*", re.IGNORECASE)
 _ECTS = re.compile(r"\bECTS\b|\bpunkt\w*\s+ECTS", re.IGNORECASE)
+_HOURS = re.compile(r"\b(\d{1,3})\s*(?:godz\w*|h)\b", re.IGNORECASE)  # „30 godzin wykładów”, „45 h”
 _RATE = re.compile(r"(Wydział\s+[^\d]+?)\s+(\d+,\d{2})")
 _UNIVERSITY = re.compile(r"STAWKA GODZINOWA UCZELNIANA\s+(\d+,\d{2})", re.IGNORECASE)
 OLD_CYCLES = ("2019/2020", "2020/2021")
@@ -109,6 +110,7 @@ class FeeCase:
     program: ProgramRow | None = None
     courses: list[tuple[CourseRow, float]] = field(default_factory=list)  # przedmiot i jego opłata
     ects_in_question: bool = False
+    asked_hours: int | None = None  # liczba godzin podana w pytaniu („30 godzin wykładów”)
     text: str = ""
     allowed: set[str] = field(default_factory=set)  # kwoty, które odpowiedź może podać (wyliczenie, stawki)
     expected: list[str] = field(default_factory=list)  # kwoty, które odpowiedź musi podać
@@ -148,8 +150,9 @@ def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies
     form = asked_form(question) or found.form  # forma z pytania ma pierwszeństwo przed profilem
     if form != found.form:
         found = replace(found, form=form)
+    hours = _HOURS.search(question)
     case = FeeCase(found.cycle, form, asked_faculty(question) or found.faculty,
-                   ects_in_question=bool(_ECTS.search(question)))
+                   ects_in_question=bool(_ECTS.search(question)), asked_hours=int(hours.group(1)) if hours else None)
     candidates = programs_for(found, programs)
     if not case.faculty and found.name:
         # Wydział kierunku nie zależy od cyklu: także z programu innego cyklu niż cykl osoby pytającej.
@@ -158,15 +161,17 @@ def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies
         case.faculty = case.faculty or candidates[0].faculty
         if not form and len({program.form for program in candidates}) == 1:
             case.form = form = candidates[0].form
+    stationary = form in (None, "stacjonarne")
     if found.cycle and found.cycle not in OLD_CYCLES:
         case.rates = rates(catalog, found.cycle)
-        case.rate = case.rates.of(case.faculty) if case.rates else None
-    stationary = form in (None, "stacjonarne")
+        # Zał. 4 podaje stawki tylko dla studiów stacjonarnych: na niestacjonarnych kwotę ustala dziekan.
+        case.rate = case.rates.of(case.faculty) if case.rates and stationary else None
     if case.rate and stationary:
         for program in candidates if found.cycle else []:
             if program.form != "stacjonarne":
                 continue
-            for course in matching_courses(question, program, exclude=found.name):
+            # Specjalność z profilu: bez przedmiotów o tej nazwie z innych specjalności (inne godziny).
+            for course in matching_courses(question, program, exclude=found.name, block=found.block):
                 case.courses.append((course, course.hours * case.rate))
                 case.program = program
     if not found.cycle:
@@ -210,6 +215,13 @@ def _describe(case: FeeCase, found: Studies) -> tuple[str, set[str], list[str]]:
         if case.rate is not None:
             allowed.add(money(case.rate))
             lines.append(f"Stawka godzinowa: {case.faculty} — {money(case.rate)} zł za godzinę ({stated}).")
+            if case.asked_hours:
+                # Pytanie podaje liczbę powtarzanych godzin (np. same wykłady): ta kwota jest odpowiedzią.
+                amount = money(case.asked_hours * case.rate)
+                allowed |= {str(case.asked_hours), amount}
+                expected.append(amount)
+                lines.append(f"Pytanie podaje liczbę powtarzanych godzin: {case.asked_hours} godz. × "
+                             f"{money(case.rate)} zł = {amount} zł — podaj tę kwotę.")
             if case.courses:
                 rate = case.rate
                 lines += calculation(case)
@@ -218,7 +230,8 @@ def _describe(case: FeeCase, found: Studies) -> tuple[str, set[str], list[str]]:
                     for hours in (course.lecture, course.exercises, course.laboratory, course.project):
                         if hours:
                             allowed |= {str(hours), money(hours * rate)}
-                expected = [money(fee) for _, fee in case.courses]
+                # Godziny z pytania (część zajęć) mają pierwszeństwo: kwoty całych przedmiotów są wtedy tylko dozwolone.
+                expected = expected or [money(fee) for _, fee in case.courses]
                 lines.append(f"Godziny z programu studiów: {case.program.name}, {case.program.level}, "
                              f"{case.program.form}, cykl {case.program.cycle} ({case.program.resolution}). Gdy "
                              "powtarza się tylko część zajęć (np. same ćwiczenia), liczy się godziny tej części × "

@@ -25,7 +25,7 @@ from .prompt import Source
 # profil — opis profilu studiów z USOS; oplata — wyliczenie opłaty za powtarzanie (answering/fees.py); program — dane
 # z magazynu programów (answering/studies.py).
 Kind = Literal["wyjatek", "odpowiednio", "grupy", "dochod", "profil", "oplata", "program", "przedmiot",
-               "formularz", "zagadnienia", "wydzial"]
+               "formularz", "zagadnienia", "wydzial", "prowadzacy"]
 
 
 @dataclass

@@ -357,10 +357,12 @@ def show_programme(name: str) -> int:
         return 1
     for row in found:
         print(f"## {row.name} ({row.code}), {row.level}, {row.form}, cykl {row.cycle} — {row.faculty}; {row.resolution}")
-        print(f"   semestry {row.semesters}, ECTS {row.ects}, godziny {row.hours}, tytuł {row.title}; bloki: "
-              f"{', '.join(row.blocks.values())}")
+        kinds = ", ".join(f"{name} ({row.kinds.get(ident) or 'bez rodzaju'})" for ident, name in row.blocks.items())
+        print(f"   semestry {row.semesters} (z planu {row.plan_semesters}, start "
+              f"{'lato' if row.summer_start else 'zima'}), ECTS {row.ects}, godziny {row.hours}, tytuł {row.title}; "
+              f"bloki: {kinds}")
         for course in row.courses[:400]:
-            block = f" [{course.block}]" if course.block else ""
+            block = f" [{course.block}]" if course.block else (" [do wyboru]" if course.choice else "")
             print(f"   {course.semester}. {course.name} (mk {course.mk}): {course.hours} godz. (W {course.lecture}, "
                   f"C {course.exercises}, L {course.laboratory}, P {course.project}), {course.ects:g} ECTS, "
                   f"{course.assessment}{block}")

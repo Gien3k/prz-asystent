@@ -18,6 +18,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from . import bloki, osoby
 from .karta import Card, parse_card
 
 log = logging.getLogger(__name__)
@@ -45,6 +46,9 @@ CREATE TABLE karty (mk TEXT, cykl TEXT, zrodlo_cykl TEXT, nazwa TEXT, jednostka 
                     jezyk TEXT, koordynator TEXT, konsultacje TEXT, prowadzacy TEXT, tytul TEXT, url TEXT,
                     pobrano TEXT, PRIMARY KEY (mk, cykl));
 CREATE TABLE karty_sekcje (mk TEXT, cykl TEXT, sekcja TEXT, tekst TEXT, PRIMARY KEY (mk, cykl, sekcja));
+CREATE TABLE prowadzacy (mk TEXT, cykl TEXT, rola TEXT, osoba TEXT, imie TEXT, nazwisko TEXT, semestr INTEGER);
+CREATE INDEX prowadzacy_mk ON prowadzacy (mk, cykl);
+CREATE INDEX prowadzacy_nazwisko ON prowadzacy (nazwisko);
 CREATE VIRTUAL TABLE karty_fts USING fts5(mk UNINDEXED, cykl UNINDEXED, sekcja UNINDEXED, nazwa, tekst,
                                           tokenize = 'unicode61 remove_diacritics 2');
 CREATE TABLE efekty_kierunkowe (blok TEXT, cykl TEXT, symbol TEXT, tresc TEXT, prk TEXT);
@@ -96,6 +100,33 @@ class CourseRow:
     unit: str | None = None
     blocks: tuple[str, ...] = ()
     card_format: str | None = None
+    choice: bool = False  # wariant z grupy przedmiotów do wyboru (nie ma go w planie wspólnym ani specjalności)
+
+
+@dataclass
+class SemesterPlan:
+    """Przedmioty semestru w planie osoby: obowiązkowe (plan wspólny i specjalność, z pozycjami „Przedmiot wybieralny
+    II” itp.) i warianty do wyboru z grup wybieralnych — osoba realizuje jeden wariant w miejsce pozycji planu."""
+
+    semester: int
+    courses: list[CourseRow] = field(default_factory=list)
+    options: list[CourseRow] = field(default_factory=list)
+    complete: bool = True  # jedna ścieżka planu (bez specjalności albo z wybraną) — suma godzin i ECTS ma sens
+
+    @property
+    def hours(self) -> int:
+        return sum(course.hours for course in self.courses)
+
+    @property
+    def ects(self) -> float:
+        return sum(course.ects for course in self.courses)
+
+    def slot(self, option: CourseRow) -> str | None:
+        """Pozycja planu, w miejsce której wybiera się wariant: „Przedmiot wybieralny II - Historia matematyki” →
+        „Przedmiot wybieralny II”, „Język obcy - lektorat z języka angielskiego I” → „Język obcy”."""
+        names = sorted({course.name for course in self.courses}, key=len, reverse=True)
+        return next((name for name in names if option.name.lower().startswith(name.lower())
+                     and option.name[len(name):len(name) + 3].strip()[:1] in ("-", ":", "–", ".")), None)
 
 
 @dataclass
@@ -118,14 +149,84 @@ class ProgramRow:
     url: str
     courses: list[CourseRow] = field(default_factory=list)
     code: str = ""  # kod kierunku w KRK (wydział + kierunek, np. EF)
-    blocks: dict[str, str] = field(default_factory=dict)  # S → nazwa bloku
+    blocks: dict[str, str] = field(default_factory=dict)  # S → nazwa bloku (wszystkie bloki ze spisu KRK)
     source: str = ""
+    kinds: dict[str, str] = field(default_factory=dict)  # S → rodzaj bloku (studia.bloki)
+    aliases: dict[str, str] = field(default_factory=dict)  # S bloku-duplikatu → S specjalności o tej samej nazwie
+
+    @property
+    def specialities(self) -> dict[str, str]:
+        """Specjalności do wyboru (S → nazwa); puste — kierunek bez specjalności (jeden plan wspólny)."""
+        return {ident: self.blocks[ident] for ident, kind in self.kinds.items() if kind == bloki.SPECIALITY}
+
+    @property
+    def base(self) -> set[str]:
+        """Bloki planu wspólnego (przedmioty obowiązkowe każdej osoby na kierunku)."""
+        return {ident for ident, kind in self.kinds.items() if kind == bloki.PLAN}
+
+    @property
+    def base_name(self) -> str | None:
+        return next((self.blocks[ident] for ident in sorted(self.base)), None)
+
+    @property
+    def electives(self) -> set[str]:
+        return {ident for ident, kind in self.kinds.items() if kind == bloki.ELECTIVE}
+
+    def speciality(self, block: str | None) -> str | None:
+        """Specjalność osoby z wybranego bloku (duplikat w spisie KRK — ta sama specjalność); inny blok — żadna."""
+        block = self.aliases.get(block or "", block)
+        return block if block in self.specialities else None
+
+    def main_blocks(self, block: str | None) -> set[str] | None:
+        """Bloki z przedmiotami obowiązkowymi osoby: plan wspólny i jej specjalność; bez wybranej specjalności —
+        wszystkie specjalności (przedmioty specjalności mają wtedy nazwę bloku). None — program bez rodzajów bloków
+        (wszystkie przedmioty obowiązkowe)."""
+        if not self.kinds:
+            return None
+        chosen = self.speciality(block)
+        return self.base | ({chosen} if chosen else set(self.specialities))
+
+    def is_main(self, course: CourseRow, main: set[str] | None) -> bool:
+        return main is None or not course.blocks or bool(set(course.blocks) & main)
+
+    @property
+    def plan_semesters(self) -> int | None:
+        """Liczba semestrów z planu (plan wspólny i specjalności, bez grup wyboru i bloków roboczych)."""
+        main = self.main_blocks(None)
+        found = [course.semester for course in self.courses if self.is_main(course, main)]
+        return max(found) if found else self.semesters
+
+    @property
+    def summer_start(self) -> bool:
+        """Studia zaczynają się w semestrze letnim: II stopień o nieparzystej liczbie semestrów (3 semestry po
+        7-semestralnych studiach inżynierskich) — cykl Y/(Y+1) startuje w lutym roku Y+1."""
+        semesters = self.plan_semesters
+        return self.level == "drugiego stopnia" and bool(semesters) and semesters % 2 == 1
 
     def courses_in(self, block: str | None) -> list[CourseRow]:
-        """Przedmioty bloku (specjalności) osoby: wspólne i z tego bloku; bez bloku — wszystkie."""
-        if not block or block not in self.blocks:
+        """Przedmioty programu dla osoby z blokiem `block`: bez przedmiotów wyłącznie innych specjalności (plan wspólny,
+        warianty do wyboru i bloki robocze zostają — wyszukiwanie przedmiotu po nazwie); bez specjalności —
+        wszystkie."""
+        chosen = self.speciality(block)
+        if not chosen:
             return self.courses
-        return [course for course in self.courses if not course.blocks or block in course.blocks]
+        others = set(self.specialities) - {chosen}
+        mine = self.base | self.electives | {chosen}
+        return [course for course in self.courses
+                if set(course.blocks) & mine or not set(course.blocks) & others]
+
+    def semester_plan(self, block: str | None, semester: int) -> SemesterPlan:
+        """Pełna lista przedmiotów semestru osoby: obowiązkowe z planu wspólnego i specjalności oraz warianty do
+        wyboru (bez powtórzeń nazw i bez wariantów, które są już w planie obowiązkowym)."""
+        main = self.main_blocks(block)
+        courses = [course for course in self.courses if course.semester == semester and self.is_main(course, main)]
+        names = {course.name for course in courses}
+        options: dict[str, CourseRow] = {}
+        for course in self.courses:
+            if course.semester == semester and course.choice and course.name not in names:
+                options.setdefault(course.name, course)
+        complete = bool(self.speciality(block)) or len(self.specialities) < 2
+        return SemesterPlan(semester, courses, list(options.values()), complete)
 
 
 @dataclass
@@ -206,6 +307,21 @@ class Hit:
     rank: float
 
 
+def _label(program: ProgramRow) -> None:
+    """Przedmioty specjalności dostają nazwy swoich specjalności (gdy jest kilka do wyboru), a warianty z grup
+    wybieralnych — znacznik `choice`."""
+    specialities = program.specialities
+    base = program.base
+    main = base | set(specialities)
+    for course in program.courses:
+        blocks = set(course.blocks)
+        own = [ident for ident in course.blocks if ident in specialities]
+        course.block = (", ".join(specialities[ident] for ident in own)
+                        if len(specialities) > 1 and own and len(set(own)) < len(specialities) and not blocks & base
+                        else None)
+        course.choice = bool(program.kinds) and not blocks & main and bool(blocks & program.electives)
+
+
 def _connect(path: Path, write: bool = False) -> sqlite3.Connection:
     if write:
         return sqlite3.connect(path, timeout=10)
@@ -224,6 +340,10 @@ def insert_card(db: sqlite3.Connection, mk: str, cycle: str, source: str, card: 
     """Karta (mk, cykl) z treścią z cyklu `source`; sekcje i indeks pełnotekstowy zapisujemy raz dla źródła."""
     db.execute("INSERT OR REPLACE INTO karty VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                card_row_values(mk, cycle, source, card, card_format, fetched))
+    db.execute("DELETE FROM prowadzacy WHERE mk = ? AND cykl = ?", (mk, cycle))
+    for found in osoby.coordinators(card.coordinator) + osoby.teachers(card.teachers):
+        db.execute("INSERT INTO prowadzacy VALUES (?, ?, ?, ?, ?, ?, ?)",
+                   (mk, cycle, found.role, found.full, found.first, found.last, found.semester))
     if not sections:
         return
     db.execute("DELETE FROM karty_sekcje WHERE mk = ? AND cykl = ?", (mk, source))
@@ -263,6 +383,7 @@ class Studia:
         self.usos: dict[str, tuple[str, str | None, str | None]] = {}
         self.terms: list[TermRow] = []
         self.faculty_of: dict[str, str] = {}  # kod kierunku KRK → skrót wydziału
+        self._people: list[tuple[str, str, str]] | None = None
         self._lock = threading.Lock()
         if not path.exists():
             return
@@ -288,12 +409,16 @@ class Studia:
                 by_id[program].blocks[block] = name
                 block_program[(block, cycle)] = program
         courses: dict[tuple[int, str, int, int, float], CourseRow] = {}
+        stats: dict[tuple[int, str], list[float]] = {}  # (program, S) → [suma ECTS, liczba wierszy planu]
         for (block, cycle, semester, mk, name, unit, lecture, exercises, laboratory, project, hours, ects, exam,
              card_format) in db.execute("SELECT blok, cykl, semestr, mk, nazwa, jednostka, godziny_w, godziny_c, "
                                         "godziny_l, godziny_p, godziny, ects, egzamin, format FROM plan ORDER BY rowid"):
             program = block_program.get((block, cycle))
             if program is None:
                 continue
+            totals = stats.setdefault((program, block), [0.0, 0])
+            totals[0] += ects or 0.0
+            totals[1] += 1
             ident = (program, mk or name, semester, hours, ects)
             course = courses.get(ident)
             if course is None:
@@ -304,10 +429,11 @@ class Studia:
             if block not in course.blocks:
                 course.blocks += (block,)
         for program in by_id.values():
-            if len(program.blocks) > 1:
-                for course in program.courses:
-                    if len(course.blocks) < len(program.blocks):
-                        course.block = ", ".join(program.blocks[block] for block in course.blocks)
+            if program.blocks:
+                found = bloki.classify([bloki.BlockInfo(ident, name, *stats.get((program.id, ident), (0.0, 0)))
+                                        for ident, name in program.blocks.items()])
+                program.kinds, program.aliases = found.kinds, found.aliases
+            _label(program)
             program.courses.sort(key=lambda course: (course.semester, course.name))
         self.rows = list(by_id.values())
         self.usos = {ident: (code, level, form) for ident, code, level, form in
@@ -447,18 +573,58 @@ class Studia:
         started = [term for term in self.terms if term.start <= day]
         return started[-1] if started else None
 
-    def semester_of(self, cycle: str | None, day: date) -> int | None:
+    def semester_of(self, cycle: str | None, day: date, summer: bool = False) -> int | None:
         """Numer bieżącego semestru studiów rocznika `cycle` („2024/2025” → semestr 5 w semestrze zimowym 2026/27):
-        liczba semestrów kalendarza USOS od semestru zimowego roku rozpoczęcia do trwającego."""
+        liczba semestrów kalendarza USOS od pierwszego semestru cyklu do trwającego. `summer`: studia zaczynają się
+        w semestrze letnim cyklu (II stopień po studiach inżynierskich: cykl 2025/2026 → luty 2026, więc w listopadzie
+        2026 r. semestr 2). None — studia jeszcze się nie zaczęły albo brak kalendarza."""
         current = self.current_term(day)
         if not cycle or current is None or not re.match(r"\d{4}", cycle):
             return None
-        first = f"{cycle[:4]}/{str(int(cycle[:4]) + 1)[2:]}-Z"
+        first = f"{cycle[:4]}/{str(int(cycle[:4]) + 1)[2:]}-{'L' if summer else 'Z'}"
         ids = [term.id for term in self.terms]
         if first not in ids or current.id not in ids:
             return None
         number = ids.index(current.id) - ids.index(first) + 1
         return number if number >= 1 else None
+
+    # --- koordynatorzy i prowadzący (tabela `prowadzacy` z kart)
+
+    def people(self) -> list[tuple[str, str, str]]:
+        """Osoby z kart: (imię, nazwisko, osoba z tytułem — najczęstszy zapis), raz na imię i nazwisko."""
+        if self._people is None:
+            found: dict[tuple[str, str], dict[str, int]] = {}
+            if self.path.exists():
+                db = _connect(self.path)
+                try:
+                    for first, last, full, count in db.execute(
+                            "SELECT imie, nazwisko, osoba, COUNT(*) FROM prowadzacy GROUP BY imie, nazwisko, osoba"):
+                        found.setdefault((first, last), {})[full] = count
+                except sqlite3.Error:
+                    found = {}
+                finally:
+                    db.close()
+            self._people = [(first, last, max(names, key=names.get)) for (first, last), names in found.items()]
+        return self._people
+
+    def taught_by(self, first: str, last: str) -> list[tuple[str, str, str, int | None, str]]:
+        """Zajęcia osoby: (mk, cykl, rola, semestr, nazwa przedmiotu z karty), najnowsze cykle najpierw."""
+        if not self.path.exists():
+            return []
+        db = _connect(self.path)
+        try:
+            return list(db.execute(
+                "SELECT p.mk, p.cykl, p.rola, p.semestr, k.nazwa FROM prowadzacy p JOIN karty k "
+                "ON k.mk = p.mk AND k.cykl = p.cykl WHERE p.imie = ? AND p.nazwisko = ? ORDER BY p.cykl DESC, k.nazwa",
+                (first, last)))
+        except sqlite3.Error:
+            return []
+        finally:
+            db.close()
+
+    def programmes_of(self, mk: str, cycle: str) -> list[ProgramRow]:
+        """Programy, w których planie jest przedmiot (mk) w cyklu."""
+        return [row for row in self.rows if row.cycle == cycle and any(course.mk == mk for course in row.courses)]
 
     # --- formularze, zagadnienia, efekty kierunkowe
 

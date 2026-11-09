@@ -31,6 +31,7 @@ import math
 import re
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from dataclasses import replace
 from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
@@ -98,26 +99,40 @@ class ProfileIn(BaseModel):
     cykl: str | None = Field(None, pattern=r"^(\d{4}/\d{4})?$")  # pusty — powrót do rocznika z USOS
     wlaczony: bool | None = None
     blok: str | None = Field(None, pattern=r"^\d{0,8}$")  # identyfikator bloku (S) z KRK; pusty — bez bloku
+    semestr: int | None = Field(None, ge=0, le=12)  # semestr osoby; 0 — wyliczony (USOS albo kalendarz)
 
 
-def profile_json(profile: Profile, store: Any = None) -> dict[str, Any]:
-    """Profil dla widoku „Twoje studia”: programy z USOS, wybrany, rocznik (wyliczony albo poprawiony) i bloki
-    (specjalności) programu w tym cyklu z magazynu studiów — do wyboru bloku."""
+def profile_json(profile: Profile, store: Any = None, day: date | None = None) -> dict[str, Any]:
+    """Profil dla widoku „Twoje studia”: programy z USOS, wybrany, rocznik (wyliczony albo poprawiony), specjalności
+    programu w tym cyklu z magazynu studiów (bez grup przedmiotów do wyboru i części planu), nazwa planu wspólnego
+    kierunku bez specjalności, liczba semestrów i semestr wyliczony (etap z USOS albo rocznik i kalendarz USOS)."""
     blocks: dict[str, str] = {}
+    plan = semesters = computed = source = None
     studies = profile.studies() if profile.wlaczony else None
     if store is not None and studies is not None:
         try:
+            from ..answering.studies import current_semester
             from ..programs.match import studies as resolve
 
             found = resolve("", store, studies)
             if found.name:
                 rows = store.find(found.name, found.level, found.form, found.cycle, code=found.code)
                 for row in rows:
-                    blocks.update(row.blocks)
+                    blocks.update(row.specialities)
+                row = next((row for row in rows if row.form == "stacjonarne"), rows[0]) if rows else None
+                if row is not None:
+                    plan = None if len(row.specialities) > 1 else row.base_name
+                    semesters = row.plan_semesters
+                # Semestr bez wyboru osoby: etap z USOS (rocznik z USOS) albo z rocznika i kalendarza.
+                programme = profile.programme
+                usos = programme.semestr if programme is not None and not profile.cycle_override else None
+                computed, source = current_semester(replace(found, semester=usos), store, day or date.today())
+                source = {"profil": "USOS", "kalendarz": "kalendarz"}.get(source or "")
         except Exception:  # widok profilu nie może zależeć od magazynu
-            blocks = {}
+            blocks, plan, semesters, computed, source = {}, None, None, None, None
     return {**profile.to_dict(), "rocznik": profile.cycle, "opis": profile.describe(),
-            "bloki": [{"id": ident, "nazwa": name} for ident, name in sorted(blocks.items(), key=lambda item: item[1])]}
+            "bloki": [{"id": ident, "nazwa": name} for ident, name in sorted(blocks.items(), key=lambda item: item[1])],
+            "plan_wspolny": plan, "semestry": semesters, "semestr_wyliczony": computed, "semestr_zrodlo": source}
 
 
 class QuestionIn(BaseModel):
@@ -290,7 +305,7 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
             raise HTTPException(status_code=404, detail="Brak profilu studiów — zaloguj się z dostępem do danych "
                                                         "o studiach w USOS.")
         changed = found.changed(body.wybrany, body.cykl, body.wlaczony, clear_cycle=body.cykl == "",
-                                block=body.blok or None, clear_block=body.blok == "")
+                                block=body.blok or None, clear_block=body.blok == "", semester=body.semestr)
         response = JSONResponse(profile_json(changed, getattr(app.state.assistant, "programs", None)))
         response.set_cookie(PROFILE_COOKIE, login.profiles.issue(changed), max_age=login.sessions.max_age,
                             httponly=True, samesite="lax", secure=login._secure(request))

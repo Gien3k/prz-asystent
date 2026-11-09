@@ -95,6 +95,8 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         # Wykaz formularzy (strony wydziałów) i zagadnienia na egzamin dyplomowy — osobne karty, nie przepisy.
         "formularze": forms_json(response.forms) if getattr(response, "forms", None) else None,
         "zagadnienia": topics_json(response.topics) if getattr(response, "topics", None) else None,
+        # Koordynatorzy i prowadzący z kart KRK (pytanie o osobę albo o przedmiot bez kierunku) — osobna karta.
+        "prowadzacy": teachers_json(response.teachers) if getattr(response, "teachers", None) else None,
         "rocznik_z_profilu": bool(getattr(response, "cohort_from_profile", False)),
         "profil": getattr(response, "profile", None),
     }
@@ -110,11 +112,24 @@ def program_json(card: Any) -> dict[str, Any]:
         if (row.practice_hours or row.practice_ects or row.practice_semester) else None,
         "uchwala": row.resolution, "url": row.url, "cykl_przyjety": card.assumed_cycle,
         "semestr_biezacy": getattr(card, "semester", None),
-        "przedmioty": [{"nazwa": course.name, "semestr": course.semester, "godziny": course.hours,
-                        "wyklad": course.lecture, "cwiczenia": course.exercises, "laboratorium": course.laboratory,
-                        "projekt": course.project, "ects": course.ects, "zaliczenie": course.assessment,
-                        "blok": course.block} for course in card.courses],
+        # Skąd numer semestru: pytanie | profil | kalendarz; bez semestru przy pytaniu o zajęcia semestru — prośba
+        # o ustawienie semestru w „Twoje studia”.
+        "semestr_zrodlo": getattr(card, "semester_source", None),
+        "semestr_nieznany": bool(getattr(card, "semester_unknown", False)),
+        "specjalnosc": row.blocks.get(card.block) if getattr(card, "block", None) else None,
+        "przedmioty": [_course_json(course) for course in card.courses],
+        # Warianty do wyboru w semestrze (osoba realizuje jeden) — osobno, bez sumowania godzin i ECTS.
+        "do_wyboru": [{**_course_json(option), "miejsce": plan.slot(option) if plan is not None else None}
+                      for option in getattr(card, "options", []) for plan in [getattr(card, "plan", None)]],
+        "razem": {"godziny": card.plan.hours, "ects": card.plan.ects}
+        if getattr(card, "plan", None) is not None and card.courses and card.plan.complete else None,
     }
+
+
+def _course_json(course: Any) -> dict[str, Any]:
+    return {"nazwa": course.name, "semestr": course.semester, "godziny": course.hours, "wyklad": course.lecture,
+            "cwiczenia": course.exercises, "laboratorium": course.laboratory, "projekt": course.project,
+            "ects": course.ects, "zaliczenie": course.assessment, "blok": course.block}
 
 
 def forms_json(card: Any) -> dict[str, Any]:
@@ -131,6 +146,19 @@ def forms_json(card: Any) -> dict[str, Any]:
                        for form in card.forms],
         # Bez wydziału osoby pytającej — strony „do pobrania” wszystkich wydziałów.
         "strony": [] if card.faculty else [{"wydzial": short, "url": url} for short, url in card.pages.items()],
+    }
+
+
+def teachers_json(card: Any) -> dict[str, Any]:
+    """Karta „Prowadzący”: osoby z przedmiotami (rola, kierunki, semestry) albo przedmioty z koordynatorami."""
+    return {
+        "osoby": [{"nazwa": person.name, "pelna": person.full,
+                   "przedmioty": [{"nazwa": item.name, "role": item.roles, "kierunki": item.programmes[:3],
+                                   "semestry": sorted(item.semesters), "cykle": sorted(item.cycles)}
+                                  for item in person.courses]} for person in card.people],
+        "przedmioty": [{"nazwa": course.name, "kierunek": course.programme, "cykl": course.cycle,
+                        "koordynatorzy": course.coordinators, "prowadzacy": course.teachers}
+                       for course in card.courses],
     }
 
 

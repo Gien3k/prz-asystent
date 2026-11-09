@@ -13,6 +13,7 @@ import sqlite3
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date
+import difflib
 from difflib import SequenceMatcher
 from itertools import combinations
 from pathlib import Path
@@ -115,8 +116,8 @@ def check(draft: Draft, listed: list[Source], context: str,
     cited_text = " ".join(f"{by_number[n].hit.entry.text} {validity(by_number[n].hit)}"
                           for n in citations) + " " + context
     known = numbers(cited_text)
-    to_repair += [f"liczby {value} nie ma w cytowanych przepisach" for value in numbers(text) - known
-                  if _checked_number(value)]
+    to_repair += [f"liczby {value} nie ma w cytowanych przepisach" for value in numbers(without_list_numbers(text))
+                  - known if _checked_number(value)]
     # Formy z `neutral_forms` (obie formy, bezosobowe) nie wymagają poprawki; pozostałe („byłem”, „Pan”) — tak.
     to_repair += [f"forma zdradzająca płeć: „{match.group(0)}” — przepisz to zdanie bezosobowo (np. „po ukończeniu "
                   "studiów”, „osoba, która ukończyła”, „można”, „należy”)"
@@ -316,6 +317,8 @@ def hint_problems(text: str, hints: list[Hint], citations: dict[int, str | None]
             if other and re.search(rf"\bprofil\w*\s+{other}", text, re.IGNORECASE):
                 problems.append(f"program studiów z pytania ma profil {hint.lead}: nie podawaj zasad ani wymagań "
                                 f"dla innego profilu studiów — usuń to zdanie albo napisz, że dotyczy innego profilu")
+        if hint.kind == "program":
+            problems += semester_problems(text, hint)
         elif hint.kind == "przedmiot":
             problems += course_card_problems(text, hint)
         elif hint.kind == "formularz":
@@ -380,6 +383,44 @@ def consent_problems(text: str, cited: dict[int, str]) -> list[str]:
             return [f"przepis [{number}] stawia warunek „{' '.join(found.group(0).split())}” — odpowiedź twierdząca "
                     f"musi go podać, z odwołaniem [{number}]"]
     return []
+
+
+def _course_key(name: str) -> set[str]:
+    return {word[:5] for word in re.findall(r"\w{4,}", name.lower())}
+
+
+_CHOICE = re.compile(r"\bwyb[oó]r\w*|\bwybier\w*|\bwybra\w*|\bwybieraln\w*|\bobieraln\w*|\bjed(?:en|n\w+)\s+z\b",
+                     re.IGNORECASE)
+
+
+def semester_missing(text: str, hint: Hint) -> list[str]:
+    """Przedmioty obowiązkowe semestru (wskazówka „program” z listą semestru), których odpowiedź nie wymienia —
+    porównanie rdzeni wyrazów, więc odmiana („Statystykę wielowymiarową”) nie przeszkadza."""
+    stems = _stems_of(text)
+
+    def absent(stem: str) -> bool:
+        # Literówka w KRK („Zjęcia wybieralne 2”) — model pisze poprawnie („Zajęcia”): rdzeń podobny wystarczy.
+        return stem not in stems and not difflib.get_close_matches(stem, stems, n=1, cutoff=0.75)
+
+    return [name for name in hint.expected if any(absent(stem) for stem in _course_key(name))]
+
+
+def semester_problems(text: str, hint: Hint) -> list[str]:
+    """Lista zajęć semestru: wszystkie przedmioty obowiązkowe z danych programu, a warianty do wyboru jako opcje
+    (bez nich odpowiedź „masz zajęcia: Historia matematyki” myliła wariant do wyboru z planem)."""
+    if not hint.expected:
+        return []
+    problems = []
+    missing = semester_missing(text, hint)
+    if missing:
+        problems.append("wymień wszystkie przedmioty obowiązkowe semestru z danych programu — brakuje: "
+                        + ", ".join(f"„{name}”" for name in missing))
+    stems = _stems_of(text)
+    options = [label for label in hint.avoid if _course_key(label) and not _course_key(label) - stems]
+    if options and not _CHOICE.search(text):
+        problems.append("przedmioty " + ", ".join(f"„{label}”" for label in options) + " to warianty do wyboru (osoba "
+                        "realizuje jeden z nich): napisz to wprost i nie wymieniaj ich jako zajęć obowiązkowych")
+    return problems
 
 
 # Nazwa formularza w cudzysłowie („Wniosek o …”, „Podanie o …”, „Oświadczenie …”).
@@ -877,6 +918,21 @@ def contains(text: str, quote: str, exact: bool = False) -> bool:
 
 def markers(text: str) -> list[int]:
     return [int(number) for match in _MARKER.finditer(text) for number in re.split(r"\s*[,;]\s*", match.group(1))]
+
+
+_ENUMERATOR = re.compile(r"(?<![\d,.])(\d{1,2})\.\s+(?=\S)")
+
+
+def without_list_numbers(text: str) -> str:
+    """Tekst bez numeracji listy („1. Analiza…, 2. …, 10. …”): tylko pełny ciąg od 1 — pojedyncza liczba na końcu
+    zdania („wynosi 15. Następnie…”) zostaje do sprawdzenia."""
+    found = {int(match.group(1)) for match in _ENUMERATOR.finditer(text)}
+    run = set()
+    while len(run) + 1 in found:
+        run.add(len(run) + 1)
+    if len(run) < 2:
+        return text
+    return _ENUMERATOR.sub(lambda match: " " if int(match.group(1)) in run else match.group(0), text)
 
 
 def numbers(text: str) -> set[str]:

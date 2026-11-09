@@ -14,7 +14,7 @@ from fastapi.testclient import TestClient
 from prz_asystent.api.app import create_app
 from prz_asystent.api.auth import PROFILE_COOKIE, ProfileCookies, Usos, signature
 from prz_asystent.config import Settings
-from prz_asystent.profile import Profile, Programme, cycle_of, from_usos, kierunek, role_of
+from prz_asystent.profile import Profile, Programme, cycle_of, from_usos, kierunek, role_of, start_of
 from test_api import FakeAssistant, database
 from test_auth import TOKEN_SECRETS, USOS
 
@@ -28,8 +28,10 @@ def test_profile_from_recorded_usos_responses():
     assert [programme.kierunek for programme in profile.programy] == ["Informatyka", "Matematyka"]
     informatics, mathematics = profile.programy
     assert informatics == Programme("Informatyka", "Wydział Elektrotechniki i Informatyki", "pierwszego stopnia",
-                                    "stacjonarne", "2024/2025", 5, kod="E-INF-S1")  # id programu z USOS
+                                    "stacjonarne", "2024/2025", 5, kod="E-INF-S1",  # id programu z USOS
+                                    start="Z")  # przyjęcie we wrześniu — studia od października
     assert mathematics.forma == "niestacjonarne" and mathematics.cykl == "2024/2025"  # przyjęcie w lutym 2025
+    assert mathematics.start == "L"  # studia od semestru letniego
     assert profile.wybrany == 1 and profile.cycle == "2024/2025"
     assert profile.group == "studenci"
     studies = profile.changed(chosen=0).studies()
@@ -40,6 +42,7 @@ def test_profile_from_recorded_usos_responses():
 def test_cycle_role_and_name_rules():
     assert cycle_of("2024-09-20") == "2024/2025" and cycle_of("2025-02-15") == "2024/2025"
     assert cycle_of("2025-07-01") == "2025/2026" and cycle_of(None) is None and cycle_of("bzdura") is None
+    assert start_of("2026-02-20") == "L" and start_of("2025-09-25") == "Z" and start_of(None) is None
     assert role_of({"phd_student_status": 2, "student_status": 2}) == "doktorant"
     assert role_of({"student_status": 1, "staff_status": 2}) == "pracownik"
     assert role_of({"student_status": 0, "staff_status": 0}) is None

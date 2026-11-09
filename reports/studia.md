@@ -2,13 +2,13 @@
 
 Raport generuje `python -m prz_asystent.studia buduj` (2026-11-09). Baza: `data/studia.sqlite` — poza indeksem wyszukiwania przepisów. Źródła: publiczny KRK (plany i karty przedmiotów, cykle aktywne), część 1 programów z uchwał Senatu dla 2026/2027 (BIP), słownik programów USOS.
 
-Programy (kierunek, stopień, forma, cykl): 289, w tym z danymi z uchwał Senatu: 50. Karty (przedmiot, cykl): 17405, z czego 10820 wspólnych ze starszym albo nowszym cyklem (deduplikacja). Sekcje kart: 72336. Programy USOS przypisane do kierunków KRK: 99.
+Programy (kierunek, stopień, forma, cykl): 289, w tym z danymi z uchwał Senatu: 50. Karty (przedmiot, cykl): 17759, z czego 11013 wspólnych ze starszym albo nowszym cyklem (deduplikacja). Sekcje kart: 74104. Programy USOS przypisane do kierunków KRK: 99.
 
 | Wydział | Programy | Bloki w cyklach | Wiersze planów | Karty potrzebne (przedmiot, cykl) | Karty w magazynie |
 |---|---|---|---|---|---|
 | PRz | 4 | 4 | 112 | 52 | 52 |
 | WBIŚiA | 56 | 118 | 4576 | 2487 | 2487 |
-| WBMiL | 60 | 264 | 12655 | 4866 | 4117 |
+| WBMiL | 60 | 264 | 12655 | 4866 | 4471 |
 | WCh | 34 | 88 | 3900 | 1816 | 1816 |
 | WEiI | 40 | 104 | 5251 | 2488 | 2488 |
 | WMT | 20 | 56 | 1436 | 1069 | 1069 |

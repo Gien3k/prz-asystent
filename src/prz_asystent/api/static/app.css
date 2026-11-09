@@ -209,6 +209,9 @@ button {
   height: 100dvh;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
+  /* Kolumna nie rośnie do szerokości napisu bez zawijania (przycisk „Twoje studia” z kierunkiem, rocznikiem i
+     semestrem na telefonie). */
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .topbar {
@@ -322,6 +325,7 @@ button {
 /* „Twoje studia”: profil z USOS (kierunek, rocznik) — przycisk z krótkim opisem i panel pod nim. */
 .profile-control {
   position: relative;
+  min-width: 0;
 }
 
 .profile-control:has(> .profile-button[hidden]) {
@@ -333,6 +337,7 @@ button {
 }
 
 .profile-button span {
+  min-width: 0; /* w przycisku flex napis zwęża się z wielokropkiem (długi kierunek z rocznikiem i semestrem) */
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1197,6 +1202,12 @@ button {
   font-size: 0.72rem;
   font-weight: 700;
   color: var(--ink-soft);
+}
+
+/* Suma przedmiotów obowiązkowych semestru (karta „Program studiów”). */
+.card-table tr.table-total > * {
+  font-weight: 700;
+  border-top: 1px solid var(--rule-strong);
 }
 
 .card-table tr[data-marked="true"] > * {

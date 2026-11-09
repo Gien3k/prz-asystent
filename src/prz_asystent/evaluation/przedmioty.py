@@ -32,11 +32,14 @@ class CourseQuestion(BaseModel):
     stan_na: date = date(2026, 11, 9)
     rocznik: str | None = None  # rocznik wybrany w aplikacji (bez profilu)
     profil: dict | None = None  # profil studiów z USOS
-    karta: str  # nazwa przedmiotu na karcie „Karta przedmiotu” albo „program”
-    przedmiot: str | None = None  # przy karcie „program”: przedmiot, który ma być na liście
+    karta: str  # nazwa przedmiotu na karcie „Karta przedmiotu”, „program” albo „prowadzacy”
+    przedmiot: str | None = None  # przy karcie „program” i „prowadzacy”: przedmiot, który ma być na liście
     kluczowe: list[str] = []
     zakres: str = ""
     zachowanie: str = "odpowiedz"
+    historia: list[str] = []  # wcześniejsze pytania w rozmowie (zadawane po kolei przed tym pytaniem)
+    semestr: int | None = None  # semestr, którego przedmioty ma pokazać karta „Program studiów”
+    do_wyboru: list[str] = []  # warianty, które mają być na karcie jako przedmioty do wyboru (nie obowiązkowe)
 
 
 def load(path: Path = QUESTIONS_PATH) -> list[CourseQuestion]:
@@ -55,7 +58,7 @@ def check(questions: list[CourseQuestion]) -> list[str]:
     problems = []
     names = {course.name for row in store.rows for course in row.courses}
     for question in questions:
-        wanted = question.przedmiot if question.karta == "program" else question.karta
+        wanted = question.przedmiot if question.karta in ("program", "prowadzacy") else question.karta
         if wanted not in names:
             problems.append(f"{question.id}: przedmiotu „{wanted}” nie ma w planach magazynu")
             continue
@@ -68,6 +71,8 @@ def check(questions: list[CourseQuestion]) -> list[str]:
                 card = store.card(course.mk, row.cycle, fetch=False) if course.mk else None
                 if card is not None:
                     texts += [card.coordinator or "", *card.teachers, *card.sections.values()]
+        if question.karta == "program" and question.semestr is not None:
+            texts += sorted(names)  # lista semestru: fragmenty kluczowe to nazwy innych przedmiotów tego semestru
         joined = _norm(" ".join(texts))
         for keyword in question.kluczowe:
             if _norm(keyword) not in joined:
@@ -82,31 +87,52 @@ def _profile(data: dict | None):
         return None
     return Profile("student", [Programme(data["kierunek"], data.get("wydzial"), data.get("stopien"),
                                          data.get("forma"), data.get("cykl"), data.get("semestr"), data.get("kod"),
-                                         data.get("blok"))])
+                                         data.get("blok"), data.get("start"))])
 
 
 def run(questions: list[CourseQuestion]) -> int:
     from ..answering.assistant import Assistant
-    from ..api.views import program_json, subjects_json
+    from ..answering.question import Turn
+    from ..api.views import program_json, subjects_json, teachers_json
 
     assistant = Assistant()
     rows = []
     for question in questions:
+        profile = _profile(question.profil)
+        history: list[Turn] = []
+        for earlier in question.historia:  # rozmowa: wcześniejsze pytania z odpowiedziami asystenta
+            before = assistant.ask(earlier, question.stan_na, cohort=question.rocznik, profile=profile,
+                                   history=list(history))
+            history.append(Turn(earlier, before.kind, before.text, question.stan_na))
         start = time.perf_counter()
-        response = assistant.ask(question.pytanie, question.stan_na, cohort=question.rocznik,
-                                 profile=_profile(question.profil))
+        response = assistant.ask(question.pytanie, question.stan_na, cohort=question.rocznik, profile=profile,
+                                 history=history or None)
         seconds = time.perf_counter() - start
         cards = subjects_json(response.subjects) if response.subjects else []
         program = program_json(response.program) if response.program else None
+        teachers = teachers_json(response.teachers) if getattr(response, "teachers", None) else None
         shown_cards = [f"{card['nazwa']} semestr {card['semestr']} {card['ects']:g} ECTS {card['zaliczenie']} "
                        f"{card['koordynator'] or ''} {' '.join(card['prowadzacy'])}" for card in cards]
         if program:
             shown_cards += [f"{course['nazwa']} semestr {course['semestr']} {course['godziny']} godz. "
                             f"{course['ects']:g} ECTS {course['zaliczenie']}" for course in program["przedmioty"]]
+        if teachers:
+            shown_cards += [f"{person['pelna']} " + " ".join(item["nazwa"] for item in person["przedmioty"])
+                            for person in teachers["osoby"]]
+            shown_cards += [f"{course['nazwa']} {' '.join(course['koordynatorzy'])} {' '.join(course['prowadzacy'])}"
+                            for course in teachers["przedmioty"]]
         shown = _norm(" ".join([response.text, *shown_cards]))
         listed = {course["nazwa"] for course in program["przedmioty"]} if program else set()
+        options = {course["nazwa"] for course in program["do_wyboru"]} if program else set()
         if question.karta == "program":
-            card_ok = question.przedmiot in listed
+            # Przedmiot na liście, właściwy semestr, a warianty do wyboru osobno (nie wśród obowiązkowych).
+            card_ok = (question.przedmiot in listed
+                       and (question.semestr is None or program["semestr_biezacy"] == question.semestr)
+                       and all(name in options and name not in listed for name in question.do_wyboru))
+        elif question.karta == "prowadzacy":
+            names = ({item["nazwa"] for person in teachers["osoby"] for item in person["przedmioty"]}
+                     | {course["nazwa"] for course in teachers["przedmioty"]}) if teachers else set()
+            card_ok = question.przedmiot in names
         else:
             # Przedmiot na karcie „Karta przedmiotu” albo w tabeli przedmiotów karty „Program studiów” (pytanie
             # o godziny i semestr) — osoba widzi jego dane obok odpowiedzi.
@@ -132,6 +158,8 @@ def run(questions: list[CourseQuestion]) -> int:
                                    "karty": [card["nazwa"] for card in (subjects_json(response.subjects)
                                                                         if response.subjects else [])],
                                    "program": response.program.program.name if response.program else None,
+                                   "semestr": response.program.semester if response.program else None,
+                                   "pytanie_rozumiane": response.asked,
                                    "niezgodnosci": response.problems}, ensure_ascii=False) + "\n")
     REPORT_PATH.write_text(_report(rows), encoding="utf-8")
     summary = _summary([scores for _, _, scores in rows])

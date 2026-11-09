@@ -12,7 +12,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field, replace
 
-from ..programs.match import Studies, expand_course_aliases, matching_courses, programs_for, without_program
+from ..programs.match import (Studies, best_programme, expand_course_aliases, matching_courses, numbered_match,
+                              programs_for, without_program)
 from .hints import Hint
 from ..studia.karta import SECTION_NAMES
 from ..studia.store import CardRow, CourseRow, Hit, ProgramRow, Studia
@@ -136,11 +137,21 @@ def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = Tr
                                                 ["cel", "tresci"], hit.snippet))
         result.searched = True
         return result if result.cards else None
-    view = replace(program, courses=courses)
-    # Nazwy potoczne ze słownika („bazki”, „AiSD”) zamienione na nazwy z planu — także do kontroli pewności.
-    expanded = expand_course_aliases(without_program(question, found.name), courses)
-    matched = [course for course in matching_courses(question, view, exclude=found.name)
-               if _strong(expanded, course, found.name)]
+    def strong_matches(candidate: ProgramRow) -> list[CourseRow]:
+        own = candidate.courses_in(found.block)
+        # Nazwy potoczne ze słownika („bazki”, „AiSD”) zamienione na nazwy z planu — także do kontroli pewności.
+        expanded = expand_course_aliases(without_program(question, found.name), own)
+        return [course for course in matching_courses(question, replace(candidate, courses=own), exclude=found.name)
+                if _strong(expanded, course, found.name)]
+
+    matched = strong_matches(program)
+    if not found.level and not numbered_match(question, matched):
+        # Bez stopnia w pytaniu: program kierunku, w którego planie jest przedmiot („fizyka 1 na MiBM” — I stopień,
+        # a nie II z „Fizyką współczesną”).
+        best = best_programme(question, programs_for(found, store), strong_matches)
+        if best is not None and (not matched or numbered_match(question, best[1])):
+            program, matched = best
+            result.program = program
     if not matched:
         return None
     unique: dict[str, CourseRow] = {}

@@ -100,3 +100,107 @@
   przedmiot: Seminarium doktoranckie
   kluczowe: [Seminarium doktoranckie]
   zakres: program Szkoły Doktorskiej (uchwała Senatu)
+# Plan semestru (9.11.2026): bieżący semestr studiów II stopnia od lata, korekta semestru w rozmowie, pełna lista
+# przedmiotów obowiązkowych i warianty do wyboru osobno, specjalności (pełne plany i dodatki), prowadzący z kart.
+- id: S016
+  pytanie: jakie zajęcia mam w tym semestrze?
+  profil: {kierunek: Inżynieria i analiza danych, wydzial: Wydział Matematyki i Fizyki Stosowanej, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026}
+  karta: program
+  przedmiot: Statystyka wielowymiarowa
+  semestr: 2
+  do_wyboru: [Przedmiot wybieralny II - Historia matematyki]
+  kluczowe: [Statystyk, Python]
+  zakres: II stopień od semestru letniego (cykl 2025/2026 → semestr 2 w listopadzie 2026), warianty do wyboru
+- id: S017
+  historia: ['jakie zajęcia mam w tym semestrze?']
+  pytanie: ja jestem na 2 semestrze
+  profil: {kierunek: Inżynieria i analiza danych, wydzial: Wydział Matematyki i Fizyki Stosowanej, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026}
+  karta: program
+  przedmiot: Analizy statystyczne
+  semestr: 2
+  do_wyboru: [Przedmiot wybieralny II - Historia idei i odkryć naukowych]
+  kluczowe: [Analizy statystyczne, Drzewa decyzyjne]
+  zakres: korekta semestru w rozmowie — pełna lista, nie przedmioty o podobnych nazwach
+- id: S018
+  historia: ['jakie zajęcia mam w tym semestrze?', 'ja jestem na 2 semestrze']
+  pytanie: a na pierwszym?
+  profil: {kierunek: Inżynieria i analiza danych, wydzial: Wydział Matematyki i Fizyki Stosowanej, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026}
+  karta: program
+  przedmiot: Metody matematyki dyskretnej w analizie danych
+  semestr: 1
+  do_wyboru: [Przedmiot wybieralny I - Techniki wirtualnej rzeczywistości]
+  kluczowe: [Informatyka kwantowa]
+  zakres: druga korekta semestru w rozmowie („a na pierwszym?”)
+- id: S019
+  pytanie: Jakie mam przedmioty w tym semestrze?
+  profil: {kierunek: Informatyka, wydzial: Wydział Elektrotechniki i Informatyki, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026, kod: EF-DU, blok: '77'}
+  karta: program
+  przedmiot: Uczenie maszynowe w języku Python
+  semestr: 2
+  kluczowe: [Big Data]
+  zakres: II stopień od lata ze specjalnością (pełny plan specjalności)
+- id: S020
+  pytanie: jakie zajęcia mam w tym semestrze?
+  profil: {kierunek: Zarządzanie, wydzial: Wydział Zarządzania, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026, kod: ZZ-DU/07}
+  karta: program
+  przedmiot: Seminarium dyplomowe I
+  semestr: 3
+  kluczowe: [Seminarium dyplomowe]
+  zakres: II stopień 4-semestralny od października (semestr 3), bez wybranej specjalności
+- id: S021
+  pytanie: Jakie mam zajęcia w tym semestrze?
+  profil: {kierunek: Bezpieczeństwo wewnętrzne, wydzial: Wydział Zarządzania, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2024/2025, blok: '1059'}
+  karta: program
+  przedmiot: Infrastruktura krytyczna w transporcie
+  semestr: 5
+  kluczowe: [transport]
+  zakres: plan wspólny i dodatek specjalnościowy (Przedmioty wspólne + Zarządzanie bezpieczeństwem transportu)
+- id: S022
+  pytanie: Jakie przedmioty są na 3 semestrze informatyki I stopnia?
+  rocznik: 2024/2025
+  karta: program
+  przedmiot: Systemy operacyjne
+  semestr: 3
+  kluczowe: [Systemy operacyjne, Grafika komputerowa]
+  zakres: numer semestru w pytaniu, bez profilu
+- id: S023
+  pytanie: Jakie zajęcia są na 3 semestrze?
+  profil: {kierunek: Matematyka, wydzial: Wydział Matematyki i Fizyki Stosowanej, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2026/2027}
+  karta: program
+  przedmiot: Teoria miary
+  semestr: 3
+  do_wyboru: [Język obcy - lektorat z języka angielskiego 2]
+  kluczowe: [Teoria miary, Analiza matematyczna 3]
+  zakres: grupy wybieralne (języki, zajęcia wybieralne) jako warianty do wyboru
+- id: S024
+  pytanie: jakie zajęcia mam w tym semestrze?
+  profil: {kierunek: Inżynieria i analiza danych, wydzial: Wydział Matematyki i Fizyki Stosowanej, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026, semestr: 3}
+  karta: program
+  przedmiot: Analiza danych finansowych
+  semestr: 3
+  kluczowe: [Analiza danych finansowych]
+  zakres: semestr z profilu (etap USOS albo wybór w „Twoje studia”) ma pierwszeństwo przed kalendarzem
+- id: S025
+  pytanie: Jakie przedmioty prowadzi dr hab. Strzałka?
+  karta: prowadzacy
+  przedmiot: Przedmiot wybieralny II - Historia idei i odkryć naukowych
+  kluczowe: [Strzałka]
+  zakres: przedmioty osoby z kart (nazwisko, tytuł zawęża osoby o tym samym nazwisku)
+- id: S026
+  pytanie: Kto prowadzi historię matematyki?
+  karta: prowadzacy
+  przedmiot: Przedmiot wybieralny II - Historia matematyki
+  kluczowe: [Górnicki]
+  zakres: prowadzący przedmiotu bez kierunku w pytaniu i profilu
+- id: S027
+  pytanie: Kto jest koordynatorem statystyki wielowymiarowej?
+  profil: {kierunek: Inżynieria i analiza danych, wydzial: Wydział Matematyki i Fizyki Stosowanej, stopien: drugiego stopnia, forma: stacjonarne, cykl: 2025/2026}
+  karta: Statystyka wielowymiarowa
+  kluczowe: [Olszowy]
+  zakres: koordynator przedmiotu z profilu (karta przedmiotu)
+- id: S028
+  pytanie: Czego uczy prof. Górnickiego?
+  karta: prowadzacy
+  przedmiot: Seminarium dyplomowe
+  kluczowe: [Górnicki]
+  zakres: nazwisko w dopełniaczu

@@ -703,6 +703,7 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
   for (const subject of data.karty_przedmiotow || []) turn.body.append(subjectCard(subject));
   if (data.formularze) turn.body.append(formsCard(data.formularze));
   if (data.zagadnienia) turn.body.append(topicsCard(data.zagadnienia));
+  if (data.prowadzacy) turn.body.append(teachersCard(data.prowadzacy));
 
   if (data.rodzaj === "odpowiedz") turn.body.append(answerActions(data));
   if (animate && pinned) scrollToBottom();
@@ -720,8 +721,19 @@ function programCard(program) {
     card.append(element("p", "program-note", `Pytanie nie podaje rocznika — pokazany program dla cyklu ${program.cykl}.`));
   }
   if (program.semestr_biezacy) {
-    card.append(element("p", "program-note", `Przedmioty Twojego bieżącego semestru: ${program.semestr_biezacy}.`));
+    const origin = {
+      pytanie: `Przedmioty semestru ${program.semestr_biezacy}.`,
+      profil: `Przedmioty Twojego semestru: ${program.semestr_biezacy} (z profilu — zmienisz go w „Twoje studia”).`,
+      kalendarz: `Przedmioty Twojego bieżącego semestru: ${program.semestr_biezacy} (wyliczony z rocznika i ` +
+        "kalendarza semestrów — popraw go w „Twoje studia”, jeśli jest inny).",
+    }[program.semestr_zrodlo] || `Przedmioty semestru ${program.semestr_biezacy}.`;
+    card.append(element("p", "program-note", origin));
   }
+  if (program.semestr_nieznany) {
+    card.append(element("p", "program-note", "Nie znam Twojego semestru — ustaw go w „Twoje studia” albo podaj " +
+      "w pytaniu (np. „jakie zajęcia są na 2 semestrze?”)."));
+  }
+  if (program.specjalnosc) card.append(element("p", "program-note", `Specjalność: ${program.specjalnosc}.`));
   const facts = element("dl", "program-facts");
   const fact = (label, value) => {
     if (value === null || value === undefined || value === "") return;
@@ -749,14 +761,57 @@ function programCard(program) {
     const thead = element("thead");
     thead.append(head);
     const body = element("tbody");
-    for (const course of program.przedmioty) {
+    const courseRow = (course, label) => {
       const row = element("tr");
-      const name = element("th", "table-text", course.blok ? `${course.nazwa} (${course.blok})` : course.nazwa);
+      const name = element("th", "table-text", label);
       name.scope = "row";
       row.append(name);
       for (const value of [course.semestr, course.godziny, course.wyklad, course.cwiczenia, course.laboratorium,
         course.projekt, String(course.ects).replace(".", ",")]) row.append(element("td", null, String(value)));
       row.append(element("td", "table-text", course.zaliczenie));
+      return row;
+    };
+    for (const course of program.przedmioty) {
+      body.append(courseRow(course, course.blok ? `${course.nazwa} (${course.blok})` : course.nazwa));
+    }
+    if (program.razem) {
+      // Suma przedmiotów obowiązkowych (pozycja „Przedmiot wybieralny” liczy się raz, bez wariantów do wyboru).
+      const total = element("tr", "table-total");
+      const label = element("th", "table-text", "Razem (bez wariantów do wyboru)");
+      label.scope = "row";
+      total.append(label, element("td"), element("td", null, String(program.razem.godziny)));
+      for (let index = 0; index < 4; index += 1) total.append(element("td"));
+      total.append(element("td", null, String(program.razem.ects).replace(".", ",")), element("td"));
+      body.append(total);
+    }
+    table.append(thead, body);
+    const box = element("div", "card-preview");
+    box.append(table);
+    card.append(box);
+  }
+  if ((program.do_wyboru || []).length) {
+    // Warianty z grup wybieralnych: osoba realizuje jeden wariant w miejsce pozycji planu („Przedmiot wybieralny II”).
+    card.append(element("p", "program-note", `Do wyboru w semestrze ${program.semestr_biezacy} — realizujesz jeden ` +
+      "wariant w miejsce pozycji z planu (godzin i ECTS wariantów nie dodajemy do sumy):"));
+    const table = element("table", "card-table program-table program-options");
+    const head = element("tr");
+    for (const name of ["Wariant do wyboru", "Godz.", "ECTS", "Zaliczenie"]) {
+      const cell = element("th", name === "Wariant do wyboru" || name === "Zaliczenie" ? "table-text" : null, name);
+      cell.scope = "col";
+      head.append(cell);
+    }
+    const thead = element("thead");
+    thead.append(head);
+    const body = element("tbody");
+    for (const option of program.do_wyboru) {
+      const row = element("tr");
+      const label = option.miejsce
+        ? `${option.nazwa.slice(option.miejsce.length).replace(/^[\s:–-]+/, "")} (w miejsce: ${option.miejsce})`
+        : option.nazwa;
+      const name = element("th", "table-text", `[do wyboru] ${label}`);
+      name.scope = "row";
+      row.append(name, element("td", null, String(option.godziny)),
+        element("td", null, String(option.ects).replace(".", ",")), element("td", "table-text", option.zaliczenie));
       body.append(row);
     }
     table.append(thead, body);
@@ -867,6 +922,56 @@ function topicsCard(data) {
   return section;
 }
 
+// Karta „Prowadzący” (osoby z kart przedmiotów KRK, nie przepis): przedmioty osoby z rolą, kierunkami i semestrami
+// albo — przy pytaniu o przedmiot bez kierunku — koordynator i prowadzący na kolejnych kierunkach.
+function teachersCard(data) {
+  const section = element("section", "citations program teachers");
+  const title = element("h3", "citations-title", "Prowadzący");
+  section.append(title);
+  for (const person of data.osoby) {
+    const card = element("div", "program-card");
+    card.append(element("p", "program-name", person.pelna),
+      element("p", "program-meta", `${person.przedmioty.length} przedmiotów z kart w KRK (koordynator albo prowadzący).`));
+    const table = element("table", "card-table program-table");
+    const head = element("tr");
+    for (const name of ["Przedmiot", "Rola", "Kierunek", "Sem."]) {
+      const cell = element("th", name === "Sem." ? null : "table-text", name);
+      cell.scope = "col";
+      head.append(cell);
+    }
+    const thead = element("thead");
+    thead.append(head);
+    const body = element("tbody");
+    for (const item of person.przedmioty) {
+      const row = element("tr");
+      const name = element("th", "table-text", item.nazwa);
+      name.scope = "row";
+      row.append(name, element("td", "table-text", item.role.join(", ")),
+        element("td", "table-text", item.kierunki.join("; ") || "—"),
+        element("td", null, item.semestry.join(", ") || "—"));
+      body.append(row);
+    }
+    table.append(thead, body);
+    const box = element("div", "card-preview");
+    box.append(table);
+    card.append(box);
+    section.append(card);
+  }
+  if (data.przedmioty.length) {
+    const card = element("div", "program-card");
+    card.append(element("p", "program-meta", "Pytanie nie podaje kierunku — przedmioty o tej nazwie na kierunkach:"));
+    const list = element("ul", "plain-list");
+    for (const course of data.przedmioty) {
+      const people = [course.koordynatorzy.length ? `koordynator: ${course.koordynatorzy.join(", ")}` : null,
+        course.prowadzacy.length ? `prowadzący: ${course.prowadzacy.join("; ")}` : null].filter(Boolean).join("; ");
+      list.append(element("li", null, `${course.nazwa} — ${course.kierunek}, cykl ${course.cykl}: ${people || "karta nie podaje osób"}.`));
+    }
+    card.append(list);
+    section.append(card);
+  }
+  return section;
+}
+
 function openSubjectPanel(subject, opener) {
   const article = element("article", "source subject-source");
   const head = element("div", "source-head");
@@ -937,7 +1042,9 @@ const profile = {
   label() {
     const programme = this.data.programy[this.data.wybrany];
     if (!this.data.wlaczony) return "Twoje studia (wyłączone)";
-    return programme ? `${programme.kierunek}${this.data.rocznik ? `, ${this.data.rocznik}` : ""}` : "Twoje studia";
+    const semester = this.data.semestr || this.data.semestr_wyliczony;
+    return programme ? `${programme.kierunek}${this.data.rocznik ? `, ${this.data.rocznik}` : ""}` +
+      `${semester ? `, sem. ${semester}` : ""}` : "Twoje studia";
   },
 
   render() {
@@ -971,12 +1078,30 @@ const profile = {
       select.append(option);
     }
     select.value = this.data.cykl || "";
-    // Blok (specjalność) z planu w KRK: lista dla wybranego kierunku i rocznika; pusty — wszystkie przedmioty.
+    // Semestr: wyliczony (etap z USOS albo rocznik i kalendarz semestrów) albo wybrany jednym kliknięciem 1..N.
+    const semesterField = $("#profil-semestr-pole");
+    const semesterSelect = $("#profil-semestr");
+    semesterSelect.replaceChildren();
+    const computed = this.data.semestr_wyliczony;
+    const auto = element("option", null, computed
+      ? `${computed} (wyliczony${this.data.semestr_zrodlo === "USOS" ? " z USOS" : ""})` : "nieznany (wybierz)");
+    auto.value = "";
+    semesterSelect.append(auto);
+    const count = Math.max(this.data.semestry || 0, this.data.semestr || 0, computed || 0);
+    for (let number = 1; number <= count; number += 1) {
+      const option = element("option", null, String(number));
+      option.value = String(number);
+      semesterSelect.append(option);
+    }
+    semesterSelect.value = this.data.semestr ? String(this.data.semestr) : "";
+    semesterField.hidden = count === 0;
+    // Specjalność z planu w KRK: tylko prawdziwe specjalności (bez grup przedmiotów do wyboru); kierunek bez
+    // specjalności — informacja o planie wspólnym zamiast wyboru.
     const blocks = this.data.bloki || [];
     const blockField = $("#profil-blok-pole");
     const blockSelect = $("#profil-blok");
     blockSelect.replaceChildren();
-    const all = element("option", null, "nie wybrano (wszystkie przedmioty)");
+    const all = element("option", null, "nie wybrano (przedmioty wszystkich specjalności)");
     all.value = "";
     blockSelect.append(all);
     for (const block of blocks) {
@@ -986,6 +1111,9 @@ const profile = {
     }
     blockSelect.value = blocks.some((block) => block.id === programme.blok) ? programme.blok : "";
     blockField.hidden = blocks.length < 2;
+    const plan = $("#profil-plan");
+    plan.textContent = this.data.plan_wspolny ? `Kierunek bez specjalności — plan wspólny: ${this.data.plan_wspolny}.` : "";
+    plan.hidden = blocks.length >= 2 || !this.data.plan_wspolny;
     $("#profil-wlaczony").checked = this.data.wlaczony;
   },
 
@@ -1016,6 +1144,7 @@ profileButton.addEventListener("click", () => profile.toggle(profilePanel.hidden
 $("#profil-rocznik").addEventListener("change", (event) => profile.save({ cykl: event.target.value }));
 $("#profil-wlaczony").addEventListener("change", (event) => profile.save({ wlaczony: event.target.checked }));
 $("#profil-blok").addEventListener("change", (event) => profile.save({ blok: event.target.value }));
+$("#profil-semestr").addEventListener("change", (event) => profile.save({ semestr: Number(event.target.value) || 0 }));
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !profilePanel.hidden) {
     profile.toggle(false);

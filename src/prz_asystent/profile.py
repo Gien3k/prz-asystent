@@ -31,6 +31,7 @@ class Programme:
     semestr: int | None = None
     kod: str | None = None  # id programu w USOS (np. „EF-DI”) — klucz do kierunku w KRK
     blok: str | None = None  # blok (specjalność) wybrany w „Twoje studia” (identyfikator S z KRK)
+    start: str | None = None  # semestr rozpoczęcia z daty przyjęcia w USOS: „Z” (październik) albo „L” (luty, marzec)
 
 
 @dataclass
@@ -40,6 +41,7 @@ class Profile:
     wybrany: int = 0  # indeks programu, którego dotyczą pytania
     cykl: str | None = None  # rocznik poprawiony przez osobę (zamiast wyliczonego z daty przyjęcia)
     wlaczony: bool = True  # czy używać profilu w odpowiedziach
+    semestr: int | None = None  # semestr ustawiony przez osobę w „Twoje studia” (zamiast wyliczonego)
 
     @property
     def programme(self) -> Programme | None:
@@ -64,9 +66,19 @@ class Profile:
         programme = self.programme
         if not self.wlaczony or programme is None:
             return None
+        # Rocznik poprawiony przez osobę: etap z USOS i semestr rozpoczęcia dotyczą rocznika z USOS.
+        usos = not self.cycle_override
         return Studies(name=programme.kierunek, level=programme.stopien, form=programme.forma, cycle=self.cycle,
-                       faculty=programme.wydzial, semester=programme.semestr, usos=programme.kod,
-                       block=programme.blok)
+                       faculty=programme.wydzial, semester=self.semester, usos=programme.kod,
+                       block=programme.blok, start=programme.start if usos else None)
+
+    @property
+    def semester(self) -> int | None:
+        """Semestr osoby: ustawiony w „Twoje studia”, a bez tego — etap z USOS (gdy rocznik jest z USOS)."""
+        programme = self.programme
+        if self.semestr:
+            return self.semestr
+        return programme.semestr if programme is not None and not self.cycle_override else None
 
     def describe(self) -> str:
         """Opis do wiadomości dla modelu: „student, Informatyka, studia pierwszego stopnia, stacjonarne, Wydział …,
@@ -77,7 +89,7 @@ class Profile:
             parts += [programme.kierunek, f"studia {programme.stopien}" if programme.stopien else "",
                       programme.forma or "", programme.wydzial or "",
                       f"cykl kształcenia {self.cycle}" if self.cycle else "",
-                      f"semestr {programme.semestr}" if programme.semestr else ""]
+                      f"semestr {self.semester}" if self.semester else ""]
         return ", ".join(part for part in parts if part)
 
     def to_dict(self) -> dict[str, Any]:
@@ -91,26 +103,45 @@ class Profile:
         role = data.get("rola") if data.get("rola") in ROLES else None
         chosen = data.get("wybrany") if isinstance(data.get("wybrany"), int) else 0
         cycle = data.get("cykl") if isinstance(data.get("cykl"), str) and _CYCLE.match(data["cykl"]) else None
+        semester = data.get("semestr") if isinstance(data.get("semestr"), int) and 1 <= data["semestr"] <= 12 else None
         return cls(role, programmes, chosen if 0 <= chosen < max(len(programmes), 1) else 0, cycle,
-                   bool(data.get("wlaczony", True)))
+                   bool(data.get("wlaczony", True)), semester)
 
     def changed(self, chosen: int | None = None, cycle: str | None = None, enabled: bool | None = None,
-                clear_cycle: bool = False, block: str | None = None, clear_block: bool = False) -> Profile:
-        """Profil po zmianie w widoku „Twoje studia” (wybrany kierunek, poprawiony rocznik, blok, włączenie)."""
+                clear_cycle: bool = False, block: str | None = None, clear_block: bool = False,
+                semester: int | None = None) -> Profile:
+        """Profil po zmianie w widoku „Twoje studia” (wybrany kierunek, poprawiony rocznik, blok, semestr, włączenie).
+        `semester`: 0 — powrót do semestru wyliczonego (USOS albo kalendarz)."""
         updated = replace(self, programy=[replace(programme) for programme in self.programy])
         if chosen is not None and 0 <= chosen < len(self.programy):
             updated.wybrany = chosen
             updated.cykl = None  # poprawka rocznika dotyczyła poprzedniego kierunku
+            updated.semestr = None
         if clear_cycle:
             updated.cykl = None
+            updated.semestr = None
         elif cycle is not None and _CYCLE.match(cycle):
+            if cycle != self.cykl:
+                updated.semestr = None  # semestr ustawiony dla innego rocznika
             updated.cykl = cycle
+        if semester is not None and 0 <= semester <= 12:
+            updated.semestr = semester or None
         if enabled is not None:
             updated.wlaczony = enabled
         current = updated.programme
         if current is not None and (clear_block or block is not None):
             current.blok = None if clear_block else block
         return updated
+
+
+def start_of(admission: str | None) -> str | None:
+    """Semestr rozpoczęcia studiów z daty przyjęcia: od stycznia do czerwca — letni („L”: nabór na studia II stopnia
+    od lutego albo marca), od lipca — zimowy („Z”: październik)."""
+    try:
+        day = date.fromisoformat((admission or "")[:10])
+    except ValueError:
+        return None
+    return "L" if day.month <= 6 else "Z"
 
 
 def cycle_of(admission: str | None) -> str | None:
@@ -153,12 +184,15 @@ def _form(value: str | None) -> str | None:
 def _semester(stages: Any) -> int | None:
     """Ostatni etap programu z numerem semestru („semestr 5”, „5 semestr”, „rok 3, semestr 5”); None — nie wiadomo."""
     found = None
+    roman = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
     for stage in stages if isinstance(stages, list) else []:
         name = _pl(stage.get("name") if isinstance(stage, dict) else None) or (
             _pl((stage.get("stage") or {}).get("name")) if isinstance(stage, dict) else None) or ""
-        match = re.search(r"semestr\w*\s*(\d{1,2})|(\d{1,2})\s*\.?\s*semestr", name, re.IGNORECASE)
+        match = re.search(r"\bsem(?:estr\w*|\.)?\s*(\d{1,2}|[IVX]{1,4})\b|\b(\d{1,2}|[IVX]{1,4})\s*\.?\s*semestr",
+                          name, re.IGNORECASE)
         if match:
-            found = int(match.group(1) or match.group(2))
+            value = match.group(1) or match.group(2)
+            found = int(value) if value.isdigit() else roman.get(value.upper(), found)
     return found
 
 
@@ -194,6 +228,7 @@ def from_usos(user: dict[str, Any], student_programmes: list[dict[str, Any]],
             cykl=cycle_of(item.get("admission_date")),
             semestr=_semester(item.get("stages")),
             kod=programme_id or None,
+            start=start_of(item.get("admission_date")),
         ))
         if item.get("is_primary") and primary is None:
             primary = len(found) - 1

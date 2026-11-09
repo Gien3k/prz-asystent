@@ -9,9 +9,10 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field, replace
+from datetime import date
 
-from ..programs.match import Studies, matching_courses, programs_for
-from ..studia.store import CourseRow, ProgramRow, Studia as Programs
+from ..programs.match import Studies, best_programme, matching_courses, numbered_match, programs_for
+from ..studia.store import CourseRow, ProgramRow, SemesterPlan, Studia as Programs
 
 # Pytanie o parametr programu: liczba godzin, ECTS, semestrów, wymiar praktyki, czas trwania studiów, plan studiów.
 _PROGRAM = re.compile(r"\bile\s+(?:godzin|semestr\w*|punkt\w*|ECTS|trwa\w*)|\bliczb\w+\s+(?:godzin|semestr\w*|punkt\w*)"
@@ -19,7 +20,8 @@ _PROGRAM = re.compile(r"\bile\s+(?:godzin|semestr\w*|punkt\w*|ECTS|trwa\w*)|\bli
                       r"|\bplan\w*\s+studiów|\bw\s+którym\s+semestrze|\btytuł\w*\s+zawodow\w*|\bgodzin\w*\s+ma\b",
                       re.IGNORECASE)
 MAX_COURSES = 6
-MAX_SEMESTER = 16  # przedmioty bieżącego semestru („jakie mam przedmioty w tym semestrze?”)
+MAX_SEMESTER = 45  # przedmioty semestru („jakie mam przedmioty w tym semestrze?”) — pełna lista (bez specjalności: wszystkich)
+MAX_OPTIONS = 24  # warianty do wyboru w semestrze
 # Pytanie o bieżący semestr osoby: przedmioty „w tym semestrze”, „teraz”.
 _CURRENT = re.compile(r"\b(?:w|na|o)\s+(?:tym|bieżącym|obecnym|aktualnym|tegorocznym)\s+semestr\w*|\bteraz\s+mam\b"
                       r"|\bmam\s+teraz\b|\bco\s+mam\s+w\s+tym\s+semestrze|\bktóry\s+(?:to\s+)?(?:mam\s+)?semestr",
@@ -50,18 +52,140 @@ def asks_course_list(question: str) -> bool:
     return bool(_LIST.search(question)) and not _ADMISSION.search(question)
 
 
+_ORDINALS = {"pierwsz": 1, "drug": 2, "trzec": 3, "czwart": 4, "piąt": 5, "szóst": 6, "siódm": 7, "ósm": 8,
+             "dziewiąt": 9, "dziesiąt": 10}
+_ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
+_ORDINAL = r"(pierwsz|drug|trzec|czwart|piąt|szóst|siódm|ósm|dziewiąt|dziesiąt)\w*"
+_NUMBER = r"(\d{1,2}|(?-i:[IVX]{1,4}))"
+# Numer semestru w pytaniu: „na 2 semestrze”, „2. semestr”, „2-gim semestrze”, „semestr II”, „w semestrze 3”,
+# „na drugim semestrze”.
+_SEMESTER_NUMBER = re.compile(rf"\b{_NUMBER}\s*\.?\s*(?:-\s*[a-ząęó]{{1,4}}\s+)?semestr\w*"
+                              rf"|\bsemestr\w*\s+(?:nr\s+)?{_NUMBER}\b|\b{_ORDINAL}\s+semestr\w*", re.IGNORECASE)
+# Krótka korekta semestru w rozmowie: „ja jestem na 2 semestrze”, „chodzi o 2 semestr”, „a na pierwszym?”,
+# „a dla 3?”, „mam drugi semestr”.
+_CORRECTION = re.compile(rf"^\W*(?:a\s+|ale\s+|nie,?\s+)?(?:ja\s+)?(?:jestem\s+(?:teraz\s+)?(?:na|w)\s+|chodzi\s+(?:mi\s+)?o\s+"
+                         rf"|mam\s+|(?:na|w|dla|o)\s+)?(?:{_NUMBER}\s*\.?\s*(?:-\s*[a-ząęó]{{1,4}})?|{_ORDINAL})"
+                         rf"(?:\s+semestr\w*)?(?:\s+(?:semestr\w*|teraz|obecnie))?\W*$", re.IGNORECASE)
+# Pytanie o własne zajęcia bez wskazania semestru („jakie mam zajęcia?”) — zajęcia bieżącego semestru.
+_MINE = re.compile(r"\bjakie\s+(?:mam\s+(?:teraz\s+)?(?:zaj[eę]ci\w*|przedmio\w*)|(?:zaj[eę]ci\w*|przedmio\w*)\s+"
+                   r"(?:teraz\s+)?mam)\b", re.IGNORECASE)
+_WHOLE = re.compile(r"\bw\s+(?:całym\s+)?programie|\bna\s+(?:całych\s+)?studiach|\bwszystkie|\bprzez\s+całe", re.IGNORECASE)
+
+
+def _number(match: re.Match[str]) -> int | None:
+    for value in match.groups():
+        if not value:
+            continue
+        if value.isdigit():
+            return int(value)
+        if value.upper() in _ROMAN and value == value.upper():
+            return _ROMAN[value]
+        stem = next((key for key in _ORDINALS if value.lower().startswith(key)), None)
+        if stem:
+            return _ORDINALS[stem]
+    return None
+
+
+def asked_semester(question: str) -> int | None:
+    """Numer semestru podany w pytaniu („na 2 semestrze”, „semestr II”, „drugim semestrze”); None — nie podaje."""
+    match = _SEMESTER_NUMBER.search(question)
+    number = _number(match) if match else None
+    return number if number and 1 <= number <= 12 else None
+
+
+def semester_correction(question: str) -> int | None:
+    """Krótka wiadomość, która tylko podaje albo poprawia semestr („jestem na 2 semestrze”, „a na pierwszym?”)."""
+    match = _CORRECTION.match(question.strip())
+    number = _number(match) if match else None
+    return number if number and 1 <= number <= 12 else None
+
+
+def asks_semester_list(question: str) -> bool:
+    return semester_request(question)[0]
+
+
+def semester_request(question: str) -> tuple[bool, int | None]:
+    """(czy pytanie o zajęcia semestru, numer semestru z pytania — None: bieżący semestr osoby). Pytanie o listę
+    zajęć z numerem semestru („jakie zajęcia są na 2 semestrze?”) i o własne zajęcia („jakie mam zajęcia w tym
+    semestrze?”, „jakie mam przedmioty?”) daje pełną listę semestru — nigdy dopasowanie pojedynczych przedmiotów po
+    słowach pytania."""
+    number = asked_semester(question)
+    if asks_current_semester(question):
+        return True, number
+    # „co mam na 2 semestrze?”, „co jest na 3 semestrze?”, „jestem na 2 semestrze”, „chodzi o 2 semestr”.
+    if number and (asks_course_list(question) or re.search(
+            r"\bjestem\s+na\b|\bchodzi\s+(?:mi\s+)?o\b|\bco\s+(?:mam|będę\s+mie\w*|jest|będzie|są|się\s+dzieje)\b",
+            question, re.IGNORECASE)):
+        return True, number
+    if _MINE.search(question) and not _WHOLE.search(question) and not _ADMISSION.search(question):
+        return True, None
+    return False, None
+
+
+def follow_up_semester(question: str, previous: list[str]) -> tuple[str, int] | None:
+    """Korekta semestru w rozmowie: (pytanie o zajęcia semestru, nowy semestr) — gdy nowa wiadomość tylko podaje
+    semestr, a wcześniejsze pytanie (albo pytanie sprzed wcześniejszych korekt) pytało o zajęcia semestru."""
+    number = semester_correction(question)
+    if number is None:
+        return None
+    for asked in reversed(previous[-4:]):
+        if semester_correction(asked) is not None:
+            continue  # wcześniejsza korekta („ja jestem na 2 semestrze”) — pytanie jest dalej
+        return (with_semester(asked, number), number) if asks_semester_list(asked) else None
+    return None
+
+
+def with_semester(question: str, number: int) -> str:
+    """Pytanie o zajęcia z podanym semestrem: „Jakie zajęcia mam w tym semestrze?” → „Jakie zajęcia mam na 2.
+    semestrze?”."""
+    replaced = _CURRENT.sub(f"na {number}. semestrze", question, count=1)
+    if replaced != question:
+        return replaced
+    replaced = _SEMESTER_NUMBER.sub(f"{number}. semestrze", question, count=1)
+    if replaced != question:
+        return replaced
+    return f"{question.rstrip(' ?.')} na {number}. semestrze?"
+
+
+def current_semester(found: Studies, programs: Programs, day: date) -> tuple[int | None, str | None]:
+    """Bieżący semestr osoby i jego źródło: semestr z profilu (ustawiony w „Twoje studia” albo etap z USOS), a bez
+    niego — z rocznika i kalendarza semestrów USOS. Studia II stopnia o nieparzystej liczbie semestrów zaczynają się
+    w semestrze letnim (data przyjęcia z USOS ma pierwszeństwo). Semestr spoza planu (studia jeszcze się nie zaczęły
+    albo już skończyły) — None."""
+    if found.semester:
+        return found.semester, "profil"
+    if not found.cycle or not hasattr(programs, "semester_of"):
+        return None, None
+    rows = programs_for(found, programs)
+    row = next((row for row in rows if row.form == "stacjonarne"), rows[0]) if rows else None
+    summer = found.start == "L" if found.start else bool(row is not None and row.summer_start)
+    number = programs.semester_of(found.cycle, day, summer=summer)
+    limit = row.plan_semesters if row is not None else None
+    if number is None or (limit and number > limit):
+        return None, None
+    return number, "kalendarz"
+
+
 @dataclass
 class ProgramCard:
     program: ProgramRow
     courses: list[CourseRow] = field(default_factory=list)
     assumed_cycle: bool = False  # cykl nieznany — najnowszy w magazynie
-    semester: int | None = None  # bieżący semestr osoby (przedmioty tego semestru)
+    semester: int | None = None  # semestr osoby albo z pytania (pełna lista przedmiotów tego semestru)
+    options: list[CourseRow] = field(default_factory=list)  # warianty do wyboru w tym semestrze
+    plan: SemesterPlan | None = None
+    semester_source: str | None = None  # pytanie | profil | kalendarz
+    semester_unknown: bool = False  # pytanie o zajęcia semestru, ale semestru nie da się ustalić
+    block: str | None = None  # specjalność osoby (S), gdy wybrana
 
 
 def program_card(question: str, programs: Programs, found: Studies,
-                 courses: list[CourseRow] | None = None, semester: int | None = None) -> ProgramCard | None:
+                 courses: list[CourseRow] | None = None, semester: int | None = None,
+                 semester_list: bool = False, semester_source: str | None = None) -> ProgramCard | None:
     """Program z magazynu dla studiów z pytania albo profilu. Bez cyklu (brak profilu, pytanie go nie podaje) —
-    najnowszy cykl w magazynie, wyraźnie podany na karcie; bez kierunku — nic."""
+    najnowszy cykl w magazynie, wyraźnie podany na karcie; bez kierunku — nic. `semester_list`: pytanie o zajęcia
+    semestru — pełna lista semestru (`semester`), a bez numeru semestru żadna (nigdy przedmioty dopasowane po słowach
+    pytania)."""
     if not found.name:
         return None
     assumed = False
@@ -76,9 +200,19 @@ def program_card(question: str, programs: Programs, found: Studies,
     # Bez formy w pytaniu i profilu — studia stacjonarne (każdy kierunek je ma); bez stopnia — pierwszy znaleziony.
     row = next((row for row in rows if row.form == "stacjonarne"), rows[0])
     if semester:
-        current = [course for course in row.courses_in(found.block) if course.semester == semester]
-        return ProgramCard(row, current[:MAX_SEMESTER], assumed, semester)
+        plan = row.semester_plan(found.block, semester)
+        return ProgramCard(row, plan.courses[:MAX_SEMESTER], assumed, semester, plan.options[:MAX_OPTIONS], plan,
+                           semester_source, block=row.speciality(found.block))
+    if semester_list:
+        return ProgramCard(row, [], assumed, semester_unknown=True, block=row.speciality(found.block))
     chosen = courses if courses is not None else matching_courses(question, row, exclude=found.name)
+    if courses is None and not found.level and len(rows) > 1 and not numbered_match(question, chosen):
+        # Bez stopnia w pytaniu: program kierunku, w którego planie jest przedmiot z pytania („fizyka 1 na LiK” —
+        # na I stopniu, a nie na II, który ma tylko „Fizykę współczesną”).
+        best = best_programme(question, rows, lambda candidate: matching_courses(question, candidate,
+                                                                                exclude=found.name))
+        if best is not None and (not chosen or numbered_match(question, best[1])):
+            row, chosen = best
     if not chosen and asks_course_list(question):
         unique: dict[str, CourseRow] = {}
         for course in row.courses_in(found.block):
@@ -95,6 +229,45 @@ def course_text(course: CourseRow) -> str:
     block = f", blok: {course.block}" if course.block else ""
     return (f"„{course.name}” — semestr {course.semester}, {course.hours} godz. ({', '.join(forms) or 'bez godzin'}), "
             f"{course.ects:g} ECTS, {course.assessment}{block}")
+
+
+_SOURCES = {"pytanie": "podany w pytaniu", "profil": "z profilu (USOS albo „Twoje studia”)",
+            "kalendarz": "wyliczony z rocznika i kalendarza semestrów USOS"}
+
+
+def semester_text(card: ProgramCard) -> str:
+    """Pełna lista zajęć semestru dla modelu: obowiązkowe z sumą godzin i ECTS, warianty do wyboru osobno; bez
+    wybranej specjalności — przedmioty wspólne osobno od przedmiotów poszczególnych specjalności."""
+    source = _SOURCES.get(card.semester_source or "", "")
+    text = f" Semestr {card.semester}" + (f" ({source})" if source else "") + "."
+    common = [course for course in card.courses if not course.block]
+    if card.plan is not None and not card.plan.complete and len(common) < len(card.courses):
+        by_speciality: dict[str, list[CourseRow]] = {}
+        for course in card.courses:
+            if course.block:
+                by_speciality.setdefault(course.block, []).append(course)
+        text += (f" Przedmioty wspólne semestru {card.semester} (każda specjalność; wymień wszystkie): "
+                 + ("; ".join(course_text(course) for course in common) or "brak") + ". Przedmioty specjalności "
+                 "(osoba ma tylko te ze swojej specjalności, której nie znamy — nie pisz, że ma je wszystkie; wymień "
+                 "je według specjalności albo poproś o wybór specjalności w „Twoje studia”; bez sumy godzin i ECTS): "
+                 + "; ".join(f"{name}: " + ", ".join(f"„{course.name}”" for course in courses)
+                             for name, courses in by_speciality.items()) + ".")
+    else:
+        text += (f" Przedmioty obowiązkowe semestru {card.semester} — pełna lista z planu (wymień wszystkie): "
+                 + ("; ".join(course_text(course) for course in card.courses) or "brak w planie") + ".")
+        if card.plan is not None and card.courses and card.plan.complete:
+            text += f" Razem: {card.plan.hours} godz., {card.plan.ects:g} ECTS (bez wariantów do wyboru)."
+    if card.options:
+        groups: dict[str, list[str]] = {}
+        for option in card.options:
+            slot = card.plan.slot(option) if card.plan is not None else None
+            label = option.name[len(slot):].strip(" -–:") if slot else option.name
+            groups.setdefault(slot or "", []).append(f"„{label}” ({option.hours} godz., {option.ects:g} ECTS)")
+        parts = [f"w miejsce pozycji „{slot}” — jeden z: {', '.join(names)}" if slot else ", ".join(names)
+                 for slot, names in groups.items()]
+        text += (f" Przedmioty do wyboru w semestrze {card.semester} (osoba realizuje jeden wariant, nie wszystkie; "
+                 f"opisz je jako opcje do wyboru, nie jako zajęcia, które osoba ma na pewno): " + "; ".join(parts) + ".")
+    return text
 
 
 def program_text(card: ProgramCard) -> str:
@@ -116,10 +289,17 @@ def program_text(card: ProgramCard) -> str:
     if card.assumed_cycle:
         text += (f" Pytanie nie podaje rocznika — to program dla cyklu {row.cycle}; napisz, że dla innego rocznika "
                  "program może się różnić.")
+    if card.block:
+        text += f" Specjalność osoby: {row.blocks.get(card.block, card.block)}."
+    elif len(row.specialities) > 1:
+        text += (" Specjalność osoby nie jest znana — przedmioty specjalności mają w nawiasie nazwę bloku; osoba może "
+                 "wybrać specjalność w „Twoje studia”.")
     if card.semester:
-        text += (f" Bieżący semestr osoby: {card.semester} (z profilu USOS albo z rocznika i kalendarza semestrów "
-                 f"USOS). Przedmioty semestru {card.semester}: " + ("; ".join(course_text(course) for course in
-                                                                     card.courses) or "brak w planie") + ".")
+        text += semester_text(card)
+    elif card.semester_unknown:
+        text += (" Pytanie dotyczy zajęć bieżącego semestru, ale semestru osoby nie da się ustalić (brak rocznika albo "
+                 "studia poza planem): poproś o numer semestru albo o ustawienie semestru w „Twoje studia” i nie "
+                 "wymieniaj przedmiotów.")
     elif card.courses:
         text += " Przedmioty z pytania: " + "; ".join(course_text(course) for course in card.courses) + "."
     if row.code == "SD":

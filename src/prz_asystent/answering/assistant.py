@@ -26,8 +26,9 @@ from ..retrieval.encoders import Reranker
 from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
 from . import hints
-from .checks import (PERIOD_TAG, Checked, Metadata, check, missing_amounts, strip_course_rules, strip_foreign_forms,
-                     warnings)
+from .checks import (PERIOD_TAG, Checked, Metadata, check, missing_amounts, semester_missing, strip_course_rules,
+                     strip_foreign_forms, warnings)
+from .people import TeachersCard, course_teachers_card, teachers_card, teachers_data, teachers_hint
 from .prompt import (ComparisonDraft, Draft, Source, answer_messages, card_titles, covered, partial_string,
                      people_heading, sources)
 from ..profile import Profile
@@ -38,8 +39,8 @@ from .question import (Period, QuestionInfo, Turn, analyze, cohort_of, compare, 
                        adds_topic, polish_date, said, standalone)
 from .faculty import (FormsCard, TopicsCard, faculty_of, forms_card, forms_data, forms_hint, missing_form,
                       programme_code, topics_card, topics_data, topics_hint)
-from .studies import (ProgramCard, asks_course_list, asks_current_semester, asks_program, program_card,
-                      program_text)
+from .studies import (ProgramCard, asks_course_list, asks_program, current_semester, follow_up_semester,
+                      program_card, program_text, semester_request)
 from .subjects import Subjects, asks_course, subject_cards, subject_hint, subject_text
 
 Progress = Callable[[str, dict[str, Any]], None]  # (zdarzenie, dane): etap, szkic odpowiedzi
@@ -106,6 +107,8 @@ class Response:
     steps: list[Step] = field(default_factory=list)  # rozumowanie dla aplikacji
     program: ProgramCard | None = None  # karta „Program studiów” (magazyn programów, nie przepis)
     subjects: Subjects | None = None  # karty „Karta przedmiotu” (KRK, nie przepis)
+    teachers: TeachersCard | None = None  # karta „Prowadzący” (osoby z kart przedmiotów KRK, nie przepis)
+    fee: fees.FeeCase | None = None  # wyliczenie opłaty za powtarzanie (stawka, godziny z planu, kwoty)
     forms: FormsCard | None = None  # karta „Formularze” (wykaz ze stron wydziałów, nie przepis)
     topics: TopicsCard | None = None  # karta „Zagadnienia na egzamin dyplomowy” (strony wydziałów i KRK)
     cohort_from_profile: bool = False  # rocznik z profilu studiów (USOS), a nie z pytania
@@ -161,6 +164,10 @@ class Assistant:
                 extra = _CYCLE_TEXT.sub("", question).strip(" ,.;")
                 asked = (f"{last.question} ({question})" if extra else last.question) if cohort \
                     else f"{last.question} {question}"
+            elif follow := follow_up_semester(question, [turn.question for turn in history]):
+                # „Ja jestem na 2 semestrze” po pytaniu o zajęcia semestru: to samo pytanie dla podanego semestru
+                # (bez przepisywania przez model — jego wersja bywała pytaniem o przedmioty o podobnych nazwach).
+                asked, rewritten = follow[0], True
             else:
                 try:
                     asked = standalone(self.llm, question, history, new_day)
@@ -203,25 +210,38 @@ class Assistant:
         if fees.asks_repeat_fee(asked):
             fee = fees.fee_case(asked, self.searcher.catalog, self.programs, found_studies)
         card: ProgramCard | None = None
-        # „Jakie mam przedmioty w tym semestrze?” — bieżący semestr z profilu USOS albo z rocznika i kalendarza USOS.
-        semester = None
-        if asks_current_semester(asked) and found_studies.cycle:
-            semester = found_studies.semester or self.programs.semester_of(found_studies.cycle, day)
-        listing = asks_program(asked) or asks_course_list(asked)
-        if listing or (fee is not None and fee.program is not None) or semester:
+        # „Jakie przedmioty prowadzi dr Strzałka (w tym semestrze)?” — osoba z kart przedmiotów: przed listą semestru
+        # osoby pytającej („w tym semestrze” dotyczy wtedy zajęć prowadzącego) i przed dopasowaniem przedmiotu po nazwie.
+        teachers: TeachersCard | None = None
+        if fee is None:
+            teachers = teachers_card(asked, self.programs, found_studies, day)
+        # „Jakie mam przedmioty w tym semestrze?”, „jakie zajęcia są na 2 semestrze?” — pełna lista semestru: numer
+        # z pytania, a bez niego bieżący semestr z profilu (USOS, „Twoje studia”) albo z rocznika i kalendarza USOS.
+        semester, semester_source = None, None
+        wants_semester, asked_number = semester_request(asked) if teachers is None else (False, None)
+        if wants_semester and found_studies.name:
+            semester, semester_source = ((asked_number, "pytanie") if asked_number
+                                         else current_semester(found_studies, self.programs, day))
+        # „Jakie przedmioty prowadzi dr X?” to pytanie o osobę, nie o listę przedmiotów programu.
+        listing = (asks_program(asked) or asks_course_list(asked)) and teachers is None
+        if listing or (fee is not None and fee.program is not None) or wants_semester:
             card = program_card(asked, self.programs, found_studies,
                                 [course for course, _ in fee.courses] if fee is not None and fee.courses else None,
-                                semester=semester)
+                                semester=semester, semester_list=wants_semester, semester_source=semester_source)
         forms = (forms_card(asked, self.programs, faculty, programme_code(found_studies, self.programs),
-                            found_studies.level) if fee is None else None)
-        topics = topics_card(asked, self.programs, found_studies) if fee is None else None
+                            found_studies.level) if fee is None and teachers is None else None)
+        topics = topics_card(asked, self.programs, found_studies) if fee is None and teachers is None else None
         subjects: Subjects | None = None
         # Lista przedmiotów programu na karcie („jakie przedmioty są w programie…”) wyklucza wyszukiwanie w kartach:
         # dwie wskazówki naraz (lista i „który przedmiot uczy…”) kończyły się odpowiedzią w stylu odmowy.
         listed_courses = card is not None and bool(card.courses) and asks_course_list(asked)
-        if fee is None and forms is None and topics is None and semester is None and not listed_courses \
-                and asks_course(asked):
+        if fee is None and forms is None and topics is None and not wants_semester and not listed_courses \
+                and teachers is None and asks_course(asked):
             subjects = subject_cards(asked, self.programs, found_studies)
+        if teachers is None and subjects is None and fee is None and forms is None and topics is None \
+                and not wants_semester and not found_studies.name:
+            # „Kto prowadzi historię matematyki?” bez kierunku w pytaniu i profilu: karty o tej nazwie z kierunków.
+            teachers = course_teachers_card(asked, self.programs, found_studies)
         if not info.periods and self.decompose and (pair := concept_pair(asked)):
             info.subquestions = []  # zamiast podziału z analizy: każde z porównywanych pojęć osobno
             info.notes.append(f"Porównanie pojęć: „{pair[0]}” i „{pair[1]}” — każde wyszukuję osobno.")
@@ -235,7 +255,8 @@ class Assistant:
         if fee is not None and fees.asks_amount(asked) and not fee.cycle:
             # Pytanie o kwotę za powtarzanie bez rocznika: dopytanie o wszystko, czego brakuje, za jednym razem.
             response = Response("dopytanie", fees.fee_question(fee), question, day, cohort, asked=asked,
-                                notes=notes + info.notes, problems=problems, steps=steps, periods=info.periods)
+                                notes=notes + info.notes, problems=problems, steps=steps, periods=info.periods,
+                                fee=fee)
             response.seconds = clock.laps
             return response
         report("etap", {"nazwa": "wyszukiwanie", "dzien": polish_date(day), "okresy": len(info.periods)})
@@ -244,7 +265,7 @@ class Assistant:
         clock.lap("wyszukiwanie")
         response = Response("odpowiedz", "", question, day, cohort, asked=asked, notes=notes + info.notes,
                             problems=problems, search=result, periods=info.periods, steps=steps, program=card,
-                            subjects=subjects, forms=forms, topics=topics,
+                            subjects=subjects, forms=forms, topics=topics, teachers=teachers, fee=fee,
                             cohort_from_profile=cohort_from_profile,
                             profile=profile.describe() if profile is not None else None)
         if result.needs_cohort:
@@ -261,12 +282,15 @@ class Assistant:
         groups = getattr(self.searcher, "groups", None)  # grupy osób dzieł (corpus/grupy.yaml)
         targeted = (hints.targeted(asked, listed, result, groups.of_work if groups else {}) if not info.periods
                     else [])
-        # Profil bez etapu z USOS: bieżący semestr z rocznika i kalendarza semestrów (cykle dydaktyczne USOS).
+        # Profil bez semestru (etapu z USOS ani wyboru w „Twoje studia”): bieżący semestr z rocznika i kalendarza
+        # semestrów USOS, z semestrem rozpoczęcia (studia II stopnia od lutego).
         current = None
-        if profile is not None and profile.programme is not None and not profile.programme.semestr and profile.cycle:
-            current = self.programs.semester_of(profile.cycle, day) if hasattr(self.programs, "semester_of") else None
+        if mine is not None and not mine.semester and mine.cycle:
+            current = current_semester(studies("", self.programs, mine), self.programs, day)[0]
         targeted += _study_hints(profile, fee, card, listed, subjects, current)
         targeted += _faculty_hints(forms, topics, listed, faculty)
+        if teachers is not None:
+            targeted.append(teachers_hint(teachers))
         leads = _period_leads(info.periods, by_period, listed)
         if self.verifier is not None and result.hits:
             passages = [self.searcher.passage(hit.entry) for hit in result.hits[:VERIFIED_HITS]]
@@ -280,7 +304,7 @@ class Assistant:
             # najlepszych wyników oznacza pytanie o opłaty, więc o braku podstawy decyduje wtedy model.
             fee_table = any(hit.entry.cycle for hit in result.hits[:VERIFIED_HITS])
             # Wyliczenie opłaty i karta programu same odpowiadają na pytanie — bez odmowy przed modelem.
-            computed = any(item is not None for item in (fee, card, subjects, forms, topics))
+            computed = any(item is not None for item in (fee, card, subjects, forms, topics, teachers))
             # Słowo potoczne ze słownika („obiegówka”) zamienione na nazwę z tytułu aktu, z którego są najlepsze wyniki
             # („Elektroniczna karta obiegowa …”): wyszukiwanie trafiło w temat, a weryfikator zaniża ocenę takich par.
             named = _glossary_work(result, self.searcher.catalog.titles)
@@ -304,6 +328,8 @@ class Assistant:
             context += " " + program_text(card)
         if subjects is not None:
             context += " " + subject_text(subjects)
+        if teachers is not None:
+            context += " " + teachers_data(teachers)
         if forms is not None:
             context += " " + forms_data(forms)
         if topics is not None:
@@ -332,6 +358,13 @@ class Assistant:
                 checked.notes.append("dopisano wyliczenie opłaty pominięte w odpowiedzi modelu")
                 checked.to_repair = [problem for problem in checked.to_repair
                                      if not problem.startswith("podaj kwotę wyliczoną")]
+            elif hint.kind == "program" and hint.expected and card is not None and semester_missing(checked.text, hint):
+                # Model pominął część przedmiotów semestru także po poprawce: pełna lista jest w tabeli karty.
+                checked.text = (checked.text.rstrip() + f" Pełna lista przedmiotów obowiązkowych semestru {card.semester} "
+                                f"({len(card.courses)} przedmiotów) jest w tabeli „Program studiów” poniżej.")
+                checked.notes.append("dopisano odesłanie do pełnej listy przedmiotów semestru")
+                checked.to_repair = [problem for problem in checked.to_repair
+                                     if not problem.startswith("wymień wszystkie przedmioty obowiązkowe")]
             elif hint.kind == "formularz" and forms is not None:
                 # Formularz spoza wykazu, który przetrwał poprawkę („wniosek o dopuszczenie do obrony” przy pytaniu
                 # o urlop), wypada; bez nazwy z wykazu — nazwa na końcu (link na karcie „Formularze”).
@@ -352,7 +385,7 @@ class Assistant:
         # Model myli czasem „podstawa: brak” z odpowiedzią przeczącą („Nie, skargi anonimowe nie są rozpatrywane” —
         # z potwierdzonym cytatem). Odmową jest dopiero „brak” bez cytatów albo z tekstem odmowy.
         refused = draft.podstawa == "brak" and (not response.citations or _REFUSAL.search(checked.text))
-        data_cards = any(item is not None for item in (card, subjects, forms, topics))
+        data_cards = any(item is not None for item in (card, subjects, forms, topics, teachers))
         if data_cards and not response.citations and not _REFUSAL.search(checked.text):
             # Odpowiedź z danych programu studiów albo karty przedmiotu (osobne karty w aplikacji), bez przepisu.
             refused = False
@@ -628,7 +661,16 @@ def _study_hints(profile: Profile | None, fee: fees.FeeCase | None, card: Progra
         found.append(hints.Hint("oplata", text, table, expected=list(fee.expected), allowed=sorted(fee.allowed),
                                 ects=fee.ects_in_question))
     if card is not None:
-        found.append(hints.Hint("program", program_text(card), 0, lead=card.program.profile or ""))
+        # Lista zajęć semestru: kontrola, czy odpowiedź wymienia wszystkie przedmioty obowiązkowe (`expected`) i opisuje
+        # warianty do wyboru jako opcje (`avoid` — ich nazwy bez pozycji planu: „Historia matematyki”).
+        semester = card.semester is not None and card.plan is not None
+        options = [option.name[len(slot):].strip(" -–:") if (slot := card.plan.slot(option)) else option.name
+                   for option in card.options] if semester else []
+        found.append(hints.Hint("program", program_text(card), 0, lead=card.program.profile or "",
+                                # bez wybranej specjalności — tylko przedmioty wspólne (specjalności osobno)
+                                expected=[course.name for course in card.courses if not course.block]
+                                if semester else [],
+                                avoid=options))
     if subjects is not None:
         found.append(subject_hint(subjects))
     return found
