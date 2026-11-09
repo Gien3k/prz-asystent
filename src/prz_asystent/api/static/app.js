@@ -264,7 +264,7 @@ const timeline = {
 
 // --- pytanie i odpowiedź (zdarzenia SSE z /api/pytanie/strumien) ---
 
-async function ask(question, { reply = false } = {}) {
+async function ask(question, { reply = false, cohort = null } = {}) {
   question = question.trim();
   if (!question) return;
   if (state.busy) {
@@ -275,11 +275,13 @@ async function ask(question, { reply = false } = {}) {
   updateSend();
   welcome.hidden = true;
   newButton.hidden = false;
-  const turn = addTurn(reply ? `Rocznik: ${question}` : question);
+  const turn = addTurn(reply ? `Rocznik: ${question}` : cohort ? `${question} (rocznik ${cohort})` : question);
   const body = {
     pytanie: question, dzien: dayInput.value || todayIso(), historia: state.turns.slice(-4),
     rozmowa: state.conversation,
   };
+  // Inny rocznik niż w profilu USOS (przyciski pod odpowiedzią): ma pierwszeństwo przed profilem.
+  if (cohort) body.rocznik = cohort;
   turn.day = body.dzien; // dzień zmieniony przed kolejnym pytaniem ma pierwszeństwo przed okresem z rozmowy
   try {
     const response = await fetch("/api/pytanie/strumien", {
@@ -663,6 +665,9 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
 
   if (data.rodzaj === "odmowa") turn.text.append(element("p", "scope", SCOPE));
   if (data.rodzaj === "dopytanie") turn.body.append(cohortReplies());
+  if (data.rocznik_z_profilu && data.rocznik && data.rodzaj === "odpowiedz") {
+    turn.body.append(profileCohortReplies(data));
+  }
 
   if (data.ostrzezenia.length) {
     const box = element("div", "callout callout-warning");
@@ -694,9 +699,273 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
     turn.body.append(section);
   }
 
+  if (data.program) turn.body.append(programCard(data.program));
+  for (const subject of data.karty_przedmiotow || []) turn.body.append(subjectCard(subject));
+
   if (data.rodzaj === "odpowiedz") turn.body.append(answerActions(data));
   if (animate && pinned) scrollToBottom();
 }
+
+// Karta „Program studiów” (magazyn programów z uchwał Senatu, nie przepis): parametry programu, przedmioty z pytania
+// i odnośnik do uchwały w BIP.
+function programCard(program) {
+  const section = element("section", "citations program");
+  const title = element("h3", "citations-title", "Program studiów");
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", `${capitalize(program.kierunek)}, studia ${program.stopien}, ${program.forma}`),
+    element("p", "program-meta", `Cykl kształcenia ${program.cykl}. ${program.wydzial}.`));
+  if (program.cykl_przyjety) {
+    card.append(element("p", "program-note", `Pytanie nie podaje rocznika — pokazany program dla cyklu ${program.cykl}.`));
+  }
+  const facts = element("dl", "program-facts");
+  const fact = (label, value) => {
+    if (value === null || value === undefined || value === "") return;
+    facts.append(element("dt", null, label), element("dd", null, String(value)));
+  };
+  fact("Semestry", program.semestry);
+  fact("Punkty ECTS", program.ects);
+  fact("Godziny zajęć", program.godziny);
+  fact("Tytuł zawodowy", program.tytul);
+  if (program.praktyka) {
+    const parts = [program.praktyka.godziny ? `${program.praktyka.godziny} godz.` : null,
+      program.praktyka.ects ? `${String(program.praktyka.ects).replace(".", ",").replace(/,0$/, "")} ECTS` : null,
+      program.praktyka.semestr ? `semestr ${program.praktyka.semestr}` : null].filter(Boolean);
+    fact("Praktyka zawodowa", parts.join(", "));
+  }
+  card.append(facts);
+  if (program.przedmioty.length) {
+    const table = element("table", "card-table program-table");
+    const head = element("tr");
+    for (const name of ["Przedmiot", "Sem.", "Godz.", "W", "Ć", "L", "P", "ECTS", "Zaliczenie"]) {
+      const cell = element("th", name === "Przedmiot" || name === "Zaliczenie" ? "table-text" : null, name);
+      cell.scope = "col";
+      head.append(cell);
+    }
+    const thead = element("thead");
+    thead.append(head);
+    const body = element("tbody");
+    for (const course of program.przedmioty) {
+      const row = element("tr");
+      const name = element("th", "table-text", course.blok ? `${course.nazwa} (${course.blok})` : course.nazwa);
+      name.scope = "row";
+      row.append(name);
+      for (const value of [course.semestr, course.godziny, course.wyklad, course.cwiczenia, course.laboratorium,
+        course.projekt, String(course.ects).replace(".", ",")]) row.append(element("td", null, String(value)));
+      row.append(element("td", "table-text", course.zaliczenie));
+      body.append(row);
+    }
+    table.append(thead, body);
+    const box = element("div", "card-preview");
+    box.append(table);
+    card.append(box);
+  }
+  const link = element("a", "program-link", `${capitalize(program.uchwala)} (BIP)`);
+  link.href = program.url;
+  link.target = "_blank";
+  link.rel = "noopener";
+  card.append(link);
+  section.append(title, card);
+  return section;
+}
+
+// Karta „Karta przedmiotu” (plan i karta przedmiotu z KRK, nie przepis): dane z planu, koordynator, fragment
+// z wyszukiwania; „Pokaż kartę” otwiera sekcje karty w panelu bocznym.
+function subjectCard(subject) {
+  const section = element("section", "citations program subject");
+  const title = element("h3", "citations-title", "Karta przedmiotu");
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", subject.nazwa),
+    element("p", "program-meta", `${capitalize(subject.kierunek)}, studia ${subject.stopien}, ${subject.forma}. ` +
+      `Cykl kształcenia ${subject.cykl}, semestr ${subject.semestr}.`));
+  const facts = element("dl", "program-facts");
+  const fact = (label, value) => {
+    if (value === null || value === undefined || value === "") return;
+    facts.append(element("dt", null, label), element("dd", null, String(value)));
+  };
+  const forms = [["W", subject.wyklad], ["Ć", subject.cwiczenia], ["L", subject.laboratorium], ["P", subject.projekt]]
+    .filter(([, hours]) => hours).map(([label, hours]) => `${label} ${hours}`).join(", ");
+  fact("Godziny", `${subject.godziny}${forms ? ` (${forms})` : ""}`);
+  fact("Punkty ECTS", String(subject.ects).replace(".", ","));
+  fact("Zaliczenie", subject.zaliczenie);
+  if (subject.blok) fact("Blok", subject.blok);
+  fact("Jednostka", subject.jednostka);
+  fact("Koordynator", subject.koordynator);
+  card.append(facts);
+  if (subject.fragment) card.append(element("p", "program-note", `Fragment karty: ${subject.fragment}`));
+  if (!subject.karta) {
+    card.append(element("p", "program-note", "Karty tego przedmiotu nie udało się pobrać — szczegóły w KRK."));
+  }
+  const actions = element("div", "subject-actions");
+  if (subject.karta && subject.sekcje.length) {
+    const open = element("button", "chip", "Pokaż kartę");
+    open.type = "button";
+    open.addEventListener("click", () => openSubjectPanel(subject, open));
+    actions.append(open);
+  }
+  actions.append(link(subject.url, "external", "Karta w KRK"));
+  card.append(actions);
+  section.append(title, card);
+  return section;
+}
+
+function openSubjectPanel(subject, opener) {
+  const article = element("article", "source subject-source");
+  const head = element("div", "source-head");
+  head.append(element("p", "source-doc", `${capitalize(subject.kierunek)}, ${subject.stopien}, ${subject.forma}, ` +
+    `cykl ${subject.cykl}`), element("h3", "source-unit", subject.nazwa));
+  article.append(head);
+  let first = null;
+  for (const part of subject.sekcje) {
+    const block = element("section", "subject-section");
+    block.dataset.active = String(subject.pokazane.includes(part.klucz));
+    block.append(element("h4", "subject-heading", part.nazwa));
+    const body = element("div", "source-text");
+    for (const line of part.tekst.split("\n")) body.append(element("p", null, line));
+    block.append(body);
+    article.append(block);
+    if (!first && block.dataset.active === "true") first = block;
+  }
+  panelBody.replaceChildren(article);
+  $("#panel-tytul").textContent = "Karta przedmiotu";
+  panelSubtitle.textContent = `${subject.nazwa} — karta z KRK`;
+  state.panelFor = null; // następne „Podstawa prawna” narysuje przepisy od nowa
+  for (const card of document.querySelectorAll(".citation[aria-current='true']")) card.setAttribute("aria-current", "false");
+  state.opener = opener || null;
+  panel.hidden = false;
+  workspace.dataset.panel = "open";
+  requestAnimationFrame(() => {
+    panelBody.scrollTop = 0;
+    first?.scrollIntoView({ block: "start", behavior: "smooth" });
+    panel.focus({ preventScroll: true });
+  });
+}
+
+// Odpowiedź z rocznikiem z profilu USOS: informacja i przyciski innego rocznika (to samo pytanie jeszcze raz).
+function profileCohortReplies(data) {
+  const box = element("div", "replies replies-profile");
+  box.setAttribute("role", "group");
+  box.setAttribute("aria-label", "Inny rocznik");
+  box.append(element("span", "replies-label", `Rocznik ${data.rocznik} z Twojego profilu USOS. Inny:`));
+  const first = Number(data.rocznik.slice(0, 4));
+  for (const year of [first + 1, first - 1, first - 2].filter((value) => value <= new Date().getFullYear())) {
+    const cycle = `${year}/${year + 1}`;
+    const button = element("button", "reply", cycle);
+    button.type = "button";
+    button.addEventListener("click", () => ask(data.pytanie, { cohort: cycle }));
+    box.append(button);
+  }
+  return box;
+}
+
+// --- profil studiów z USOS („Twoje studia”) ---
+
+const profileButton = $("#profil-przycisk");
+const profilePanel = $("#profil-panel");
+
+const profile = {
+  data: null,
+
+  async load() {
+    try {
+      const response = await fetch("/api/profil");
+      this.data = response.ok ? await response.json() : null;
+    } catch {
+      this.data = null;
+    }
+    this.render();
+  },
+
+  label() {
+    const programme = this.data.programy[this.data.wybrany];
+    if (!this.data.wlaczony) return "Twoje studia (wyłączone)";
+    return programme ? `${programme.kierunek}${this.data.rocznik ? `, ${this.data.rocznik}` : ""}` : "Twoje studia";
+  },
+
+  render() {
+    profileButton.hidden = !this.data;
+    if (!this.data) return;
+    $("#profil-skrot").textContent = this.label();
+    const list = $("#profil-programy");
+    list.querySelectorAll("label").forEach((label) => label.remove());
+    this.data.programy.forEach((programme, index) => {
+      const label = element("label", "profile-option");
+      const input = element("input");
+      input.type = "radio";
+      input.name = "profil-program";
+      input.checked = index === this.data.wybrany;
+      input.addEventListener("change", () => this.save({ wybrany: index }));
+      const details = [programme.stopien && `studia ${programme.stopien}`, programme.forma, programme.wydzial]
+        .filter(Boolean).join(", ");
+      label.append(input, element("span", null, programme.kierunek), element("small", null, details));
+      list.append(label);
+    });
+    const select = $("#profil-rocznik");
+    select.replaceChildren();
+    const programme = this.data.programy[this.data.wybrany] || {};
+    const fromUsos = element("option", null, programme.cykl ? `${programme.cykl} (z USOS)` : "nieznany (z USOS)");
+    fromUsos.value = "";
+    select.append(fromUsos);
+    const year = new Date().getFullYear();
+    for (let first = year; first > year - 8; first -= 1) {
+      const option = element("option", null, `${first}/${first + 1}`);
+      option.value = `${first}/${first + 1}`;
+      select.append(option);
+    }
+    select.value = this.data.cykl || "";
+    // Blok (specjalność) z planu w KRK: lista dla wybranego kierunku i rocznika; pusty — wszystkie przedmioty.
+    const blocks = this.data.bloki || [];
+    const blockField = $("#profil-blok-pole");
+    const blockSelect = $("#profil-blok");
+    blockSelect.replaceChildren();
+    const all = element("option", null, "nie wybrano (wszystkie przedmioty)");
+    all.value = "";
+    blockSelect.append(all);
+    for (const block of blocks) {
+      const option = element("option", null, block.nazwa);
+      option.value = block.id;
+      blockSelect.append(option);
+    }
+    blockSelect.value = blocks.some((block) => block.id === programme.blok) ? programme.blok : "";
+    blockField.hidden = blocks.length < 2;
+    $("#profil-wlaczony").checked = this.data.wlaczony;
+  },
+
+  async save(changes) {
+    try {
+      const response = await fetch("/api/profil", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(changes),
+      });
+      if (expired(response)) return;
+      if (response.ok) {
+        this.data = await response.json();
+        announce("Zapisano: " + this.label());
+      }
+    } catch {
+      announce("Nie udało się zapisać zmiany profilu.");
+    }
+    this.render();
+  },
+
+  toggle(open) {
+    profilePanel.hidden = !open;
+    profileButton.setAttribute("aria-expanded", String(open));
+    if (open) profilePanel.querySelector("input, select")?.focus();
+  },
+};
+
+profileButton.addEventListener("click", () => profile.toggle(profilePanel.hidden));
+$("#profil-rocznik").addEventListener("change", (event) => profile.save({ cykl: event.target.value }));
+$("#profil-wlaczony").addEventListener("change", (event) => profile.save({ wlaczony: event.target.checked }));
+$("#profil-blok").addEventListener("change", (event) => profile.save({ blok: event.target.value }));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !profilePanel.hidden) {
+    profile.toggle(false);
+    profileButton.focus();
+  }
+});
+document.addEventListener("click", (event) => {
+  if (!profilePanel.hidden && !event.target.closest(".profile-control")) profile.toggle(false);
+});
 
 // --- płynne pisanie odpowiedzi (jak w oknie przykładu na stronie logowania) ---
 
@@ -900,6 +1169,7 @@ function showFailure(turn, message, question, reply) {
 function openPanel(answerId, number, opener) {
   const data = state.answers.get(answerId);
   if (!data) return;
+  $("#panel-tytul").textContent = "Podstawa prawna";
   if (state.panelFor !== answerId) {
     panelBody.replaceChildren(...data.podstawa.map((source) => renderSource(source)));
     panelBody.scrollTop = 0;
@@ -1489,6 +1759,7 @@ updateSend();
 timeline.load();
 fetch("/api/stan").then((response) => response.json()).then((status) => {
   $("#wyloguj").hidden = !status.logowanie;
+  if (status.logowanie) profile.load();
   if (status.historia) {
     chats.enabled = true;
     $("#historia-dni").textContent = String(status.historia_dni);

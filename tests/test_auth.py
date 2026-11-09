@@ -106,8 +106,11 @@ def test_login_with_usos_opens_the_assistant(tmp_path):
         test_client.post("/wyloguj", follow_redirects=False)
         assert "Zaloguj się przez USOS" in test_client.get("/").text
 
-    assert [method for method, _ in calls] == ["oauth/request_token", "oauth/access_token", "users/user"]
+    # Ten USOS nie zna progs/student (np. osoba bez zakresu `studies`): logowanie działa bez profilu studiów.
+    assert [method for method, _ in calls] == ["oauth/request_token", "oauth/access_token", "users/user",
+                                               "users/user", "progs/student"]
     assert calls[0][1]["oauth_callback"] == "http://testserver/logowanie/powrot"
+    assert calls[0][1]["scopes"] == "studies"
     assert calls[1][1]["oauth_verifier"] == "1234" and calls[2][1]["fields"] == "id"
 
 

@@ -42,6 +42,9 @@ Raport generuje `python -m prz_asystent.versions build`; baza: `data/korpus.sqli
 | [Wsparcie osób z niepełnosprawnościami na Politechnice Rzeszowskiej — regulamin wykorzystania dotacji i regulamin wypożyczalni urządzeń specjalistycznych (Biuro ds. Osób z Niepełnosprawnościami)](#bon) | 2 | 0 | 38 | 100% z 9 | 0 | 4 | 0 |
 | [Odpowiedzialność dyscyplinarna studentów i doktorantów Politechniki Rzeszowskiej — komisje dyscyplinarne, rzecznik dyscyplinarny i mediator (uchwały Senatu i zarządzenia Rektora)](#dyscyplinarne) | 0 | 0 | 19 | 100% z 2 | 0 | 0 | 0 |
 | [Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (wyciąg — ubezpieczenie zdrowotne studentów i doktorantów)](#ubezpieczenie-zdrowotne) | 1 | 0 | 8 | 50% z 2 | 0 | 0 | 0 |
+| [Elektroniczna karta obiegowa studenta Politechniki Rzeszowskiej (zarządzenie Rektora nr 108/2021)](#karta-obiegowa) | 1 | 0 | 9 | 100% z 1 | 0 | 0 | 0 |
+| [Organizacja potwierdzania efektów uczenia się na Politechnice Rzeszowskiej — dostosowanie do ustawy Prawo o szkolnictwie wyższym i nauce (uchwała Senatu nr 51/2019)](#potwierdzanie-efektow) | 1 | 0 | 48 | 100% z 12 | 0 | 1 | 0 |
+| [Zasady ustalania programu studiów oraz tworzenia i znoszenia studiów na określonym kierunku, poziomie i profilu na Politechnice Rzeszowskiej (uchwała Senatu nr 29/2025)](#zasady-programow) | 1 | 0 | 72 | 100% z 16 | 0 | 1 | 1 |
 
 <a id="regulamin-studiow"></a>
 
@@ -710,3 +713,27 @@ Nierozwiązane odesłania (obecne brzmienie, do 8):
 Nierozwiązane odesłania (obecne brzmienie, do 8):
 
 - art. 3 ust. 2 pkt 1: „ust. 1” → `art3/ust1`
+
+<a id="karta-obiegowa"></a>
+
+## Elektroniczna karta obiegowa studenta Politechniki Rzeszowskiej (zarządzenie Rektora nr 108/2021)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+| 2021-11-17 | — | `karta-obiegowa/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz` | — |
+
+<a id="potwierdzanie-efektow"></a>
+
+## Organizacja potwierdzania efektów uczenia się na Politechnice Rzeszowskiej — dostosowanie do ustawy Prawo o szkolnictwie wyższym i nauce (uchwała Senatu nr 51/2019)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+| 2019-06-27 | — | `potwierdzanie-efektow/51_uchwala_w_sprawie_potwierdzenia_efektow_uczenia_sie` | — |
+
+<a id="zasady-programow"></a>
+
+## Zasady ustalania programu studiów oraz tworzenia i znoszenia studiów na określonym kierunku, poziomie i profilu na Politechnice Rzeszowskiej (uchwała Senatu nr 29/2025)
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+| 2025-04-24 | — | `zasady-programow/uchwala_nr_29_2025` | — |

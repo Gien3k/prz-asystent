@@ -30,6 +30,7 @@ Raport generuje `python -m prz_asystent.structure parse`; wynik: `data/parsed/`.
 | `statut/zalacznik_do_uchwaly_nr_16_2025` | tekst_jednolity | tekst | 103 (§ 1–103) | 473 | 100.0% | 0 |
 | `statut/49_uchwala_w_sprawie_statutu_27062019_r` | akt_bazowy | tekst | 3 (§ 1–3) | 3 | 100.0% | 0 |
 | `statut/statut_politechniki_rzeszowskiej_im_ignacego_lukasiewicza` | tekst | tekst | 102 (§ 1–102) | 457 | 100.0% | 0 |
+| `potwierdzanie-efektow/51_uchwala_w_sprawie_potwierdzenia_efektow_uczenia_sie` | akt_bazowy | tekst, zal1, zal2 | 13 (§ 1–13) | 48 | 100.0% | 0 |
 | `wysokosc-oplat/zarz_43_2026_z_29_05_2026_w_spr_wysok_oplat_za_uslugi_eduk_2026_2027` | akt_bazowy | tekst, zal, zal1, zal2, zal3, zal4 | 3 (§ 1–3) | 11 | 100.0% | 0 |
 | `wysokosc-oplat/zarz_35_2025_z_16_05_2025_w_spr_wysok_oplat_za_uslugi_eduk_2025_2026` | akt_bazowy | tekst, zal, zal1, zal2, zal3, zal4 | 3 (§ 1–3) | 11 | 100.0% | 0 |
 | `wysokosc-oplat/zarz_44_2024_z_dnia_23_05_2024_w_spr_wysok_oplat_za_uslugi_edu_2024_25` | akt_bazowy | tekst, zal, zal1, zal2, zal3, zal4 | 3 (§ 1–3) | 11 | 100.0% | 0 |
@@ -215,3 +216,5 @@ Raport generuje `python -m prz_asystent.structure parse`; wynik: `data/parsed/`.
 | `dyscyplinarne/zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor` | zalacznik | tekst, zal | 3 (§ 1–3) | 4 | 100.0% | 0 |
 | `dyscyplinarne/zarzadzenie_nr_105_rektora_prz_z_30_10_2024_w_spr_powol_mediatora_prz` | zalacznik | tekst, zal | 3 (§ 1–3) | 5 | 100.0% | 0 |
 | `ubezpieczenie-zdrowotne/DU-2004-2135-U` | tekst_ujednolicony | tekst, czesc | 408 (art. 1–195) | 8 | 0.4% | 0 |
+| `zasady-programow/uchwala_nr_29_2025` | akt_bazowy | tekst | 15 (§ 1–15) | 72 | 100.0% | 0 |
+| `karta-obiegowa/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz` | akt_bazowy | tekst, zal | 4 (§ 1–4) | 9 | 100.0% | 0 |

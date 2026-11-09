@@ -22,7 +22,9 @@ from ..retrieval.query import STUDENTS
 from ..retrieval.search import SearchResult
 from .prompt import Source
 
-Kind = Literal["wyjatek", "odpowiednio", "grupy", "dochod"]
+# profil — opis profilu studiów z USOS; oplata — wyliczenie opłaty za powtarzanie (answering/fees.py); program — dane
+# z magazynu programów (answering/studies.py).
+Kind = Literal["wyjatek", "odpowiednio", "grupy", "dochod", "profil", "oplata", "program", "przedmiot"]
 
 
 @dataclass
@@ -34,6 +36,9 @@ class Hint:
     avoid: list[str] = field(default_factory=list)  # czego nie podawać jako warunku (pozostałe punkty)
     lead: str = ""  # wstęp przepisu z wyliczeniem (kontrola pokrycia punktów)
     numbers: list[int] = field(default_factory=list)  # pozostałe przepisy wskazówki (grupy: przepis dla doktorantów)
+    allowed: list[str] = field(default_factory=list)  # kwoty, które odpowiedź może podać (wyliczenie opłaty, stawki)
+    ects: bool = False  # pytanie liczy w punktach ECTS (opłata od nich nie zależy)
+    basis: str = ""  # same dane wskazówki bez polecenia dla modelu (karta przedmiotu: kontrola zasad bez podstawy)
 
 
 # Sytuacja z pytania i jej opis w przepisach. Pytanie: wyrażenie na treści pytania; przepis: na treści klauzuli

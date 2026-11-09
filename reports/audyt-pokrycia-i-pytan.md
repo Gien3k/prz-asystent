@@ -433,3 +433,57 @@ studiów) czekają.
 
 Na 15 nowych pytaniach wymagane przepisy, fragmenty kluczowe i zachowanie mają po 100%. Szczegóły: `PLAN.md`,
 Etap 9, wpis „Etap E”.
+
+## Stan wdrożenia (Etap F, 8.11.2026)
+
+Decyzje 4 i 5 zostały rozstrzygnięte. Profil studiów z USOS i magazyn programów są wdrożone osobno, przed Etapem 10.
+Skany WCh i WMT zostały pominięte, bez OCR.
+
+**Profil (sekcja 2.3, kroki 1–3):**
+- **zgoda:** zakres `studies` jest opcjonalny. Bez zgody albo pod `/logowanie?studia=0` logowanie działa jak dotąd;
+- **dane:** profil to rola, kierunek, wydział, stopień, forma, cykl (z `admission_date`) i semestr;
+- **przechowywanie:** podpisane ciasteczko, bez numeru albumu, ocen i zapisu w `historia.sqlite`;
+- **przełącznik „Twoje studia”:** pozwala wybrać program, poprawić cykl albo wyłączyć profil;
+- **odpowiedzi:**
+  - rola zawęża grupę aktów;
+  - cykl z profilu zastępuje dopytanie o rocznik (z notką nad odpowiedzią i przyciskami zmiany rocznika);
+  - rocznik, kierunek i forma z pytania mają pierwszeństwo.
+
+**Magazyn programów (krok 4):**
+- **zawartość:** tabele `programs` i `courses` w `data/korpus.sqlite`, poza indeksem;
+- **źródła:** uchwały Senatu z 30.04, 28.05 i 30.06.2026 (cykl 2026/2027) dały 50 programów i 4339 zajęć:
+
+  | Wydział | Programy |
+  |---|---|
+  | WZ | 16 |
+  | WEiI | 13 |
+  | WBMiL | 10 |
+  | WBIŚiA | 8 |
+  | WMiFS | 4 |
+  | WCh | 1 |
+
+- **pominięte:** 12 skanów bez warstwy tekstowej;
+- **kontrola:** ręcznie sprawdzone 3 programy WEiI i 4 programy WMiFS (`reports/programy.md`);
+- **odpowiedzi:** karta „Program studiów” z odnośnikiem do uchwały pojawia się tylko przy pytaniach o parametry programu.
+
+**Obliczenia (4.4a, krok 5):**
+- **zasada:** opłata za powtarzanie to liczba godzin × stawka wydziału dla cyklu (§ 16, zał. 4); ECTS nie wpływa na kwotę;
+- **wyliczenie:** kod liczy kwotę, gdy przedmiot jest w magazynie; inaczej odpowiedź podaje stawkę i wzór;
+- **dopytanie:** jedno, o wszystkie brakujące dane naraz;
+- **cykle 2019/2020 i 2020/2021:** proporcja z zarządzenia 81/2021;
+- **kontrola liczb:** `checks.fee_problems`.
+
+Kategoria testowa „obliczenie” w ewaluacji jeszcze nie powstała. Na razie wyliczenia sprawdzają testy jednostkowe:
+- Bazy danych na Informatyce: 60 × 27 = 1620 zł;
+- Analiza matematyczna 1 na Matematyce: 120 × 29 = 3480 zł;
+- stawka 23 zł dla cyklu 2024/2025.
+
+**Pytania kontrolne:**
+
+| # | Przed | Po |
+|---|---|---|
+| 3 | dopytanie o cykl, potem brak wydziału i godzin | z profilem: kwota liczona z godzin programu × stawka; bez profilu: jedno dopytanie o wszystkie dane |
+| 17 | (Etap E) student i doktorant osobno | z profilem studenta tylko § 48 ust. 6 regulaminu studiów |
+
+**Ewaluacja:** we wszystkich 142 pytaniach żadna miara się nie zmieniła. P029 podaje teraz obie zasady liczenia
+opłaty. Szczegóły: `PLAN.md`, Etap 9, wpis „Etap F”.

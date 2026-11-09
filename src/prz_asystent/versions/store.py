@@ -647,6 +647,7 @@ def _act_key(document: Document) -> str:
 
 def write(db_path: Path, documents: list[Document], versions: dict[str, WorkVersions]) -> sqlite3.Connection:
     db_path.parent.mkdir(parents=True, exist_ok=True)
+    # Programy studiów, plany i karty przedmiotów są w osobnym magazynie (data/studia.sqlite, prz_asystent.studia).
     db_path.unlink(missing_ok=True)
     db = sqlite3.connect(db_path)
     db.executescript(SCHEMA)

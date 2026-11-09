@@ -4,6 +4,7 @@
 # Uruchomienie (z katalogu deploy/):  docker compose -f docker-compose.dev.yml up -d --build
 # Zatrzymanie:                         docker compose -f docker-compose.dev.yml down
 # Strona: http://127.0.0.1:8001
+# Stan danych (co jest pobrane, a czego brakuje; bez modeli, tylko odczyt): http://127.0.0.1:8003
 name: prz-asystent-dev
 
 services:
@@ -28,3 +29,18 @@ services:
             - driver: nvidia
               count: 1
               capabilities: [gpu]
+
+  # Strona „Stan danych”: liczy na żywo z plików projektu (korpus, magazyn programów, spis KRK, plan
+  # corpus/plan-dokumentow.yaml). Ten sam obraz co aplikacja, bez karty graficznej i bez .env; katalogi tylko do odczytu.
+  stan:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: prz-asystent-app
+    command: ["python", "-I", "-m", "prz_asystent.status", "--host", "0.0.0.0", "--port", "8000"]
+    volumes:
+      - ../data:/app/data:ro
+      - ../corpus:/app/corpus:ro
+      - ../reports:/app/reports:ro
+    ports:
+      - "127.0.0.1:${STAN_PORT:-8003}:8000"

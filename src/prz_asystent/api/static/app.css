@@ -319,6 +319,114 @@ button {
   background: var(--surface-2);
 }
 
+/* „Twoje studia”: profil z USOS (kierunek, rocznik) — przycisk z krótkim opisem i panel pod nim. */
+.profile-control {
+  position: relative;
+}
+
+.profile-control:has(> .profile-button[hidden]) {
+  display: none; /* bez profilu (bez logowania albo bez zgody na dane o studiach) — także bez pustego wiersza */
+}
+
+.profile-button {
+  max-width: 16rem;
+}
+
+.profile-button span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-panel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 30;
+  width: min(22rem, calc(100vw - 2rem));
+  display: grid;
+  gap: 0.85rem;
+  padding: 1rem 1.1rem 1.1rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.profile-panel[hidden] {
+  display: none;
+}
+
+.profile-title {
+  margin: 0;
+  font-size: var(--text-md);
+}
+
+.profile-note {
+  margin: -0.4rem 0 0;
+  font-size: var(--text-xs);
+  color: var(--ink-faint);
+}
+
+.profile-programmes {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.profile-programmes legend,
+.profile-field {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.profile-option {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.55rem;
+  align-items: baseline;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.profile-option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.profile-option small {
+  grid-column: 2;
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+}
+
+.profile-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.profile-field select {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.profile-toggle {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: var(--text-sm);
+}
+
 /* Oś czasu: dni, od których obowiązują nowe teksty aktów; igła pokazuje wybrany dzień. */
 
 .timeline {
@@ -1184,6 +1292,88 @@ button {
   color: var(--accent);
 }
 
+.replies-profile {
+  align-items: center;
+}
+
+.replies-label {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+/* Karta „Program studiów” (dane z uchwały Senatu, nie przepis). */
+.program-card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.program-name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.program-meta,
+.program-note {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.program-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2rem 1rem;
+  margin: 0.2rem 0 0;
+  font-size: var(--text-sm);
+}
+
+.program-facts dt {
+  color: var(--ink-faint);
+}
+
+.program-facts dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.program-link {
+  font-size: var(--text-sm);
+  justify-self: start;
+}
+
+/* Karta „Karta przedmiotu” (KRK) i jej sekcje w panelu bocznym. */
+.subject-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.subject-section {
+  margin-top: 0.9rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid transparent;
+}
+
+.subject-section[data-active="true"] {
+  border-left-color: var(--accent);
+}
+
+.subject-heading {
+  margin: 0 0 0.3rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.subject-section .source-text p {
+  margin: 0 0 0.25rem;
+}
+
 /* --- pole pytania --- */
 
 .composer {
@@ -2027,6 +2217,24 @@ button {
   .date-control {
     width: 100%;
     order: 1;
+  }
+
+  /* Profil studiów w trzecim wierszu, panel na całą szerokość pod nim. */
+  .profile-control {
+    width: 100%;
+    order: 2;
+  }
+
+  .profile-button {
+    max-width: none;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .profile-panel {
+    left: 0;
+    right: 0;
+    width: auto;
   }
 
 

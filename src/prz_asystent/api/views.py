@@ -88,7 +88,56 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
                                  answer=f"{asked}\n{text}")
                      for citation in response.citations],
         "czas": response.seconds,
+        # Karta „Program studiów” (magazyn programów, nie przepis) i rocznik z profilu USOS (z przyciskami zmiany).
+        "program": program_json(response.program) if getattr(response, "program", None) else None,
+        # Karty przedmiotów z KRK (plan i karta przedmiotu, nie przepis) — osobne karty i panel z sekcjami.
+        "karty_przedmiotow": subjects_json(response.subjects) if getattr(response, "subjects", None) else [],
+        "rocznik_z_profilu": bool(getattr(response, "cohort_from_profile", False)),
+        "profil": getattr(response, "profile", None),
     }
+
+
+def program_json(card: Any) -> dict[str, Any]:
+    """Karta „Program studiów”: parametry programu, przedmioty z pytania i uchwała Senatu z odnośnikiem do BIP."""
+    row = card.program
+    return {
+        "kierunek": row.name, "stopien": row.level, "forma": row.form, "cykl": row.cycle, "wydzial": row.faculty,
+        "profil": row.profile, "semestry": row.semesters, "ects": row.ects, "godziny": row.hours, "tytul": row.title,
+        "praktyka": {"godziny": row.practice_hours, "ects": row.practice_ects, "semestr": row.practice_semester}
+        if (row.practice_hours or row.practice_ects or row.practice_semester) else None,
+        "uchwala": row.resolution, "url": row.url, "cykl_przyjety": card.assumed_cycle,
+        "przedmioty": [{"nazwa": course.name, "semestr": course.semester, "godziny": course.hours,
+                        "wyklad": course.lecture, "cwiczenia": course.exercises, "laboratorium": course.laboratory,
+                        "projekt": course.project, "ects": course.ects, "zaliczenie": course.assessment,
+                        "blok": course.block} for course in card.courses],
+    }
+
+
+def subjects_json(subjects: Any) -> list[dict[str, Any]]:
+    """Karty „Karta przedmiotu”: dane z planu (semestr, godziny, ECTS, zaliczenie), koordynator i prowadzący, sekcje
+    karty (do panelu bocznego) i odnośnik do karty w KRK."""
+    from ..studia.karta import SECTION_NAMES
+    from ..studia.store import card_url
+
+    found = []
+    for item in subjects.cards:
+        course, program, card = item.course, item.program, item.card
+        sections = card.sections if card is not None else {}
+        found.append({
+            "nazwa": course.name, "kierunek": program.name, "stopien": program.level, "forma": program.form,
+            "cykl": program.cycle, "semestr": course.semester, "godziny": course.hours, "wyklad": course.lecture,
+            "cwiczenia": course.exercises, "laboratorium": course.laboratory, "projekt": course.project,
+            "ects": course.ects, "zaliczenie": course.assessment, "blok": course.block,
+            "jednostka": card.unit if card else None, "koordynator": card.coordinator if card else None,
+            "prowadzacy": card.teachers if card else [],
+            "url": card.url if card else (card_url(course.mk, program.cycle, course.card_format) if course.mk
+                                          else program.url),
+            "karta": card is not None, "fragment": item.snippet,
+            "pokazane": [key for key in item.sections if key in sections],
+            "sekcje": [{"klucz": key, "nazwa": name, "tekst": sections[key]}
+                       for key, name in SECTION_NAMES.items() if key in sections and key != "informacje"],
+        })
+    return found
 
 
 _STRAIGHT_QUOTES = (re.compile(r"(?<![\w„])'([^'\n]{1,80}?)'(?!\w)"), re.compile(r'(?<![\w„])"([^"\n]{1,120}?)"(?!\w)'))

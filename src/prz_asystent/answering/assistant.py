@@ -26,11 +26,17 @@ from ..retrieval.encoders import Reranker
 from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
 from . import hints
-from .checks import PERIOD_TAG, Checked, Metadata, check, warnings
+from .checks import PERIOD_TAG, Checked, Metadata, check, missing_amounts, strip_course_rules, warnings
 from .prompt import (ComparisonDraft, Draft, Source, answer_messages, card_titles, covered, partial_string,
                      people_heading, sources)
+from ..profile import Profile
+from ..programs.match import studies
+from ..studia.store import Studia, krk_fetcher
+from . import fees
 from .question import (Period, QuestionInfo, Turn, analyze, cohort_of, compare, comparison_periods, comparison_topic,
                        adds_topic, polish_date, said, standalone)
+from .studies import ProgramCard, asks_program, program_card, program_text
+from .subjects import Subjects, asks_course, subject_cards, subject_hint, subject_text
 
 Progress = Callable[[str, dict[str, Any]], None]  # (zdarzenie, dane): etap, szkic odpowiedzi
 
@@ -94,6 +100,10 @@ class Response:
     seconds: dict[str, float] = field(default_factory=dict)
     periods: list[Period] = field(default_factory=list)  # pytanie porównujące okresy
     steps: list[Step] = field(default_factory=list)  # rozumowanie dla aplikacji
+    program: ProgramCard | None = None  # karta „Program studiów” (magazyn programów, nie przepis)
+    subjects: Subjects | None = None  # karty „Karta przedmiotu” (KRK, nie przepis)
+    cohort_from_profile: bool = False  # rocznik z profilu studiów (USOS), a nie z pytania
+    profile: str | None = None  # opis profilu użytego w odpowiedzi
 
 
 class Assistant:
@@ -109,11 +119,19 @@ class Assistant:
         self.verifier = (Reranker(settings.search_verifier, settings.models_dir, settings.search_verifier_device)
                          if settings.search_verifier else None)
         self.refusal_threshold = settings.refusal_threshold
+        # Magazyn studiów: programy, plany i karty przedmiotów z KRK (poza indeksem wyszukiwania przepisów); brakującą
+        # kartę przedmiotu pobiera w trakcie odpowiedzi.
+        # Z inną bazą korpusu (testy, ewaluacja na kopii) — magazyn studiów obok niej.
+        studia_db = settings.studia_db if db_path == DB_PATH else db_path.with_name(settings.studia_db.name)
+        self.programs = Studia(studia_db, fetch=krk_fetcher() if settings.krk_on_demand else None)
 
     def ask(self, question: str, day: date | None = None, cohort: str | None = None,
-            history: list[Turn] | None = None, progress: Progress | None = None) -> Response:
+            history: list[Turn] | None = None, progress: Progress | None = None,
+            profile: Profile | None = None) -> Response:
         """Odpowiedź na pytanie według stanu prawnego na `day` (domyślnie dziś). `history`: wcześniejsze wymiany
-        w rozmowie; `progress(zdarzenie, dane)`: kolejne etapy i szkic odpowiedzi dla aplikacji."""
+        w rozmowie; `progress(zdarzenie, dane)`: kolejne etapy i szkic odpowiedzi dla aplikacji; `profile`: profil
+        studiów z USOS (rocznik, kierunek, rola) — ostatni w kolejności po pytaniu i wyborze w aplikacji."""
+        profile = profile if profile is not None and profile.wlaczony else None
         clock = Clock()
         report = progress or (lambda event, data: None)
         selected = day or date.today()
@@ -132,7 +150,11 @@ class Assistant:
             if last.kind == "dopytanie":
                 # Odpowiedź na pytanie o rocznik („2024/2025”) uzupełnia poprzednie pytanie.
                 cohort = cohort or cohort_of(question, selected)
-                asked = last.question if cohort else f"{last.question} {question}"
+                # Odpowiedź z czymś więcej niż rocznik („2024/2025, WEiI, bazy danych” — dopytanie o opłatę za
+                # powtarzanie) dopisujemy do pytania; sam rocznik — pytanie bez zmian.
+                extra = _CYCLE_TEXT.sub("", question).strip(" ,.;")
+                asked = (f"{last.question} ({question})" if extra else last.question) if cohort \
+                    else f"{last.question} {question}"
             else:
                 try:
                     asked = standalone(self.llm, question, history, new_day)
@@ -161,6 +183,23 @@ class Assistant:
             notes.append(f"Pytanie rozumiane jako: „{asked}”.")
         clock.lap("analiza")
         day, cohort = info.day or selected, cohort or info.cohort
+        cohort_from_profile = False
+        if not cohort and profile is not None and profile.cycle:
+            # Rocznik z profilu USOS: najniższe pierwszeństwo (po pytaniu i wyborze w aplikacji).
+            cohort, cohort_from_profile = profile.cycle, True
+            notes.append(f"Rocznik (cykl kształcenia) {cohort} — z Twojego profilu studiów (USOS).")
+        mine = profile.studies() if profile is not None else None
+        fee: fees.FeeCase | None = None
+        if fees.asks_repeat_fee(asked):
+            fee = fees.fee_case(asked, self.searcher.catalog, self.programs, studies(asked, self.programs, mine, cohort))
+        card: ProgramCard | None = None
+        if asks_program(asked) or (fee is not None and fee.program is not None):
+            found = studies(asked, self.programs, mine, cohort)
+            card = program_card(asked, self.programs, found,
+                                [course for course, _ in fee.courses] if fee is not None and fee.courses else None)
+        subjects: Subjects | None = None
+        if fee is None and asks_course(asked):
+            subjects = subject_cards(asked, self.programs, studies(asked, self.programs, mine, cohort))
         if not info.periods and self.decompose and (pair := concept_pair(asked)):
             info.subquestions = []  # zamiast podziału z analizy: każde z porównywanych pojęć osobno
             info.notes.append(f"Porównanie pojęć: „{pair[0]}” i „{pair[1]}” — każde wyszukuję osobno.")
@@ -171,22 +210,35 @@ class Assistant:
             report("krok", steps[-1].data())
 
         step("analiza", "Analiza pytania", _analysis_details(notes + info.notes, info, day, cohort, problems))
+        if fee is not None and fees.asks_amount(asked) and not fee.cycle:
+            # Pytanie o kwotę za powtarzanie bez rocznika: dopytanie o wszystko, czego brakuje, za jednym razem.
+            response = Response("dopytanie", fees.fee_question(fee), question, day, cohort, asked=asked,
+                                notes=notes + info.notes, problems=problems, steps=steps, periods=info.periods)
+            response.seconds = clock.laps
+            return response
         report("etap", {"nazwa": "wyszukiwanie", "dzien": polish_date(day), "okresy": len(info.periods)})
-        result, by_period = self._search(asked, info, day, cohort)
+        result, by_period = self._search(asked, info, day, cohort, profile.group if profile is not None else None)
         clock.lap("wyszukiwanie")
         response = Response("odpowiedz", "", question, day, cohort, asked=asked, notes=notes + info.notes,
-                            problems=problems, search=result, periods=info.periods, steps=steps)
+                            problems=problems, search=result, periods=info.periods, steps=steps, program=card,
+                            subjects=subjects,
+                            cohort_from_profile=cohort_from_profile,
+                            profile=profile.describe() if profile is not None else None)
         if result.needs_cohort:
             step("wyszukiwanie", "Wyszukiwanie przepisów", [
                 "Przepisy różnią się zależnie od cyklu kształcenia, a pytanie go nie podaje — potrzebny rocznik."])
-            response.kind, response.text, response.seconds = "dopytanie", COHORT_QUESTION, clock.laps
+            text = fees.fee_question(fee) if fee is not None and fees.asks_amount(asked) else COHORT_QUESTION
+            response.kind, response.text, response.seconds = "dopytanie", text, clock.laps
             return response
         self._add_income_table(asked, result, day)
+        if fee is not None:
+            self._add_fee_rules(fee, result, day)
         listed = sources(result, self.searcher.catalog.titles)
         response.sources = listed
         groups = getattr(self.searcher, "groups", None)  # grupy osób dzieł (corpus/grupy.yaml)
         targeted = (hints.targeted(asked, listed, result, groups.of_work if groups else {}) if not info.periods
                     else [])
+        targeted += _study_hints(profile, fee, card, listed, subjects)
         leads = _period_leads(info.periods, by_period, listed)
         if self.verifier is not None and result.hits:
             passages = [self.searcher.passage(hit.entry) for hit in result.hits[:VERIFIED_HITS]]
@@ -199,7 +251,12 @@ class Assistant:
             # Weryfikator zaniża ocenę długich tabel liczb: tabela opłat dla rocznika osoby pytającej wśród
             # najlepszych wyników oznacza pytanie o opłaty, więc o braku podstawy decyduje wtedy model.
             fee_table = any(hit.entry.cycle for hit in result.hits[:VERIFIED_HITS])
-            if response.relevance < self.refusal_threshold and not fee_table:  # nic nie dotyczy pytania
+            # Wyliczenie opłaty i karta programu same odpowiadają na pytanie — bez odmowy przed modelem.
+            computed = fee is not None or card is not None or subjects is not None
+            # Słowo potoczne ze słownika („obiegówka”) zamienione na nazwę z tytułu aktu, z którego są najlepsze wyniki
+            # („Elektroniczna karta obiegowa …”): wyszukiwanie trafiło w temat, a weryfikator zaniża ocenę takich par.
+            named = _glossary_work(result, self.searcher.catalog.titles)
+            if response.relevance < self.refusal_threshold and not fee_table and not computed and not named:
                 step("wyszukiwanie", "Wyszukiwanie przepisów", self._search_details(listed, leads, info, response.relevance)
                      + ["Żaden z najlepiej dopasowanych przepisów nie dotyczy pytania — bez odpowiedzi modelu."])
                 response.kind, response.text, response.seconds = "odmowa", NO_BASIS, clock.laps
@@ -210,6 +267,15 @@ class Assistant:
         context = " ".join([asked, polish_date(day), cohort or "", *(
             f"{period.label} {polish_date(period.start)} {polish_date(period.end - timedelta(days=1))}"
             for period in info.periods)])
+        # Liczby wyliczone w kodzie (opłata, stawki) i z programu studiów: odpowiedź może je podać, choć nie ma ich
+        # w treści cytowanych przepisów.
+        if fee is not None:
+            # Średniki: ze spacjami „45 630 945” to dla kontroli jedna liczba z separatorem tysięcy (45630945).
+            context += " " + "; ".join(sorted(fee.allowed))
+        if card is not None:
+            context += " " + program_text(card)
+        if subjects is not None:
+            context += " " + subject_text(subjects)
         try:
             messages = answer_messages(asked, day, cohort, listed, info.periods, leads,
                                        [hint.text for hint in targeted])
@@ -220,13 +286,31 @@ class Assistant:
             response.problems.append(f"odpowiedź modelu nie powiodła się: {error}")
             return response
         clock.lap("odpowiedz")
+        for hint in targeted:
+            if hint.kind == "przedmiot":
+                # Zasada regulaminowa bez podstawy, która przetrwała poprawkę („jeden termin poprawkowy”), wypada.
+                checked.text, removed = strip_course_rules(checked.text, hint)
+                checked.notes += [f"usunięto zdanie bez podstawy w karcie przedmiotu: „{sentence}”"
+                                  for sentence in removed]
+                checked.to_repair = [problem for problem in checked.to_repair
+                                     if not any(sentence[:40] in problem for sentence in removed)]
+            elif hint.kind == "oplata" and fee is not None and missing_amounts(checked.text, hint):
+                # Model pominął wyliczoną kwotę także po poprawce: wyliczenie systemu na końcu odpowiedzi.
+                checked.text = checked.text.rstrip() + f" Wyliczenie systemu: {'; '.join(fees.calculation(fee))}."
+                checked.notes.append("dopisano wyliczenie opłaty pominięte w odpowiedzi modelu")
+                checked.to_repair = [problem for problem in checked.to_repair
+                                     if not problem.startswith("podaj kwotę wyliczoną")]
         by_number = {source.number: source for source in listed}
         response.citations = [Citation(by_number[number], quote) for number, quote in checked.citations.items()]
         response.problems += checked.to_repair + checked.notes
         # Model myli czasem „podstawa: brak” z odpowiedzią przeczącą („Nie, skargi anonimowe nie są rozpatrywane” —
         # z potwierdzonym cytatem). Odmową jest dopiero „brak” bez cytatów albo z tekstem odmowy.
         refused = draft.podstawa == "brak" and (not response.citations or _REFUSAL.search(checked.text))
-        if refused or not response.citations:
+        if (card is not None or subjects is not None) and not response.citations                 and not _REFUSAL.search(checked.text):
+            # Odpowiedź z danych programu studiów albo karty przedmiotu (osobne karty w aplikacji), bez przepisu.
+            refused = False
+            response.text = checked.text
+        elif refused or not response.citations:
             response.kind, response.text, response.citations = "odmowa", checked.text.strip() or NO_BASIS, []
         else:
             response.text = checked.text
@@ -297,26 +381,44 @@ class Assistant:
             latest = max(tables, key=lambda entry: entry.valid_from or date.min)
             result.context.append(Hit(latest, 0.0, "tabela progów dochodu", required=True))
 
-    def _search(self, question: str, info: QuestionInfo, day: date,
-                cohort: str | None) -> tuple[SearchResult, list[list[Hit]]]:
-        """Wyniki wyszukiwania i — przy pytaniu porównawczym — najlepsze wyniki każdego okresu (po kolei)."""
+    def _search(self, question: str, info: QuestionInfo, day: date, cohort: str | None,
+                group: str | None = None) -> tuple[SearchResult, list[list[Hit]]]:
+        """Wyniki wyszukiwania i — przy pytaniu porównawczym — najlepsze wyniki każdego okresu (po kolei). `group`:
+        grupa osób z profilu studiów (gdy pytanie jej nie wskazuje)."""
         config = self.searcher.config
+
+        def search(text: str, when: date) -> SearchResult:
+            if group is None:
+                return self.searcher.search(text, when, cohort)
+            return self.searcher.search(text, when, cohort, group=group)
+
         if info.periods:
             # Pytanie porównawcze: każdy okres osobno (od ostatniego, który jest dniem odpowiedzi), wyniki przeplatane.
-            found = [self.searcher.search(question, period.day, cohort) for period in reversed(info.periods)]
+            found = [search(question, period.day) for period in reversed(info.periods)]
             merged = merge(found[0], found[1:], config.top_k, config.context_chars)
             return merged, [result.hits[:PERIOD_LEADS] for result in reversed(found)]
-        result = self.searcher.search(question, day, cohort)
+        result = search(question, day)
         if self.decompose and (pair := concept_pair(question)):
             # „Czym różni się urlop zdrowotny od urlopu nieuwarunkowanego?”: każde pojęcie osobno, a przepisy aktu,
             # w którym są oba (regulamin studiów § 46), na początek — nie urlop pracownika z regulaminu pracy.
-            parts = [self.searcher.search(concept, day, cohort) for concept in pair]
+            parts = [search(concept, day) for concept in pair]
             merged = merge(result, parts, config.top_k, config.context_chars)
             return prefer_shared_work(merged, parts), []
         if not self.decompose or not info.subquestions:
             return result, []
-        return merge(result, [self.searcher.search(sub, day, cohort) for sub in info.subquestions],
+        return merge(result, [search(sub, day) for sub in info.subquestions],
                      config.top_k, config.context_chars), []
+
+    def _add_fee_rules(self, fee: fees.FeeCase, result: SearchResult, day: date) -> None:
+        """Pytanie o opłatę za powtarzanie: § 16 i § 18a ust. 1 zasad pobierania opłat oraz zał. 4 ze stawkami cyklu
+        trafiają do przepisów dla modelu (wyliczenie się na nie powołuje)."""
+        catalog = self.searcher.catalog
+        have = {hit.entry.provision for hit in result.hits + result.context}
+        old = not fee.cycle or fee.cycle in fees.OLD_CYCLES
+        wanted = fees.rule_entries(catalog, catalog.in_force(day), old) + ([fee.rates.entry] if fee.rates else [])
+        for entry in wanted:
+            if entry.provision not in have:
+                result.context.append(Hit(entry, 0.0, "wyliczenie opłaty", required=True))
 
     def _search_details(self, listed: list[Source], leads: list[tuple[Period, list[Source]]], info: QuestionInfo,
                         relevance: float | None) -> list[str]:
@@ -407,6 +509,53 @@ def prefer_shared_work(merged: SearchResult, parts: list[SearchResult]) -> Searc
     best = max(shared, key=lambda work: sum(max(hit.score for hit in top if hit.entry.work == work) for top in tops))
     merged.hits.sort(key=lambda hit: hit.entry.work != best)
     return merged
+
+
+_CYCLE_TEXT = re.compile(r"(?:rocznik\w*\s+|cykl\w*\s+)?(?:19|20)\d{2}\s*/\s*(?:19|20)?\d{2}", re.IGNORECASE)
+
+
+def _glossary_work(result: SearchResult, titles: dict[str, str], top: int = 3) -> bool:
+    """Co najmniej 2 z `top` najlepszych wyników pochodzą z dzieła, którego tytuł zawiera rozwinięcie określenia
+    potocznego z pytania (corpus/slownik.yaml)."""
+    terms = [term.lower() for term in result.expansions if len(term) >= 6]
+    if not terms:
+        return False
+    matching = [hit for hit in result.hits[:top]
+                if any(term in (titles.get(hit.entry.work) or "").lower() for term in terms)]
+    return len(matching) >= 2
+
+
+def _study_hints(profile: Profile | None, fee: fees.FeeCase | None, card: ProgramCard | None,
+                 listed: list[Source], subjects: Subjects | None = None) -> list[hints.Hint]:
+    """Wskazówki z profilu studiów, wyliczenia opłaty i programu studiów — tylko gdy są (pytania ewaluacji bez profilu
+    mają wiadomość bez zmian)."""
+    found: list[hints.Hint] = []
+    if profile is not None and profile.describe():
+        found.append(hints.Hint("profil", f"Osoba pytająca (profil studiów z USOS): {profile.describe()}. Uwzględnij "
+                                          "to, jeśli pytanie samo nie podaje innego kierunku, stopnia czy rocznika.", 0))
+    if fee is not None:
+        table = next((source.number for source in listed if fee.rates is not None
+                      and source.hit.entry.provision == fee.rates.entry.provision), 0)
+        # Numery przepisów, na które powołuje się wyliczenie: bez nich model cytował przepisy o czymś innym.
+        rule = next((source.number for source in listed if source.hit.entry.work == "zasady-oplat"
+                     and source.hit.entry.unit == "§16"), 0)
+        dean = next((source.number for source in listed if source.hit.entry.work == "zasady-oplat"
+                     and source.hit.entry.unit == "§18a/ust1"), 0)
+        old = next((source.number for source in listed if source.hit.entry.work == "oplaty-powtarzanie"
+                    and source.hit.entry.unit == "§2/ust1"), 0) if not fee.cycle or fee.cycle in fees.OLD_CYCLES else 0
+        refs = "; ".join(label for label, number in (("zasada — § 16 zasad pobierania opłat", rule),
+                                                     ("stawki — zał. 4", table), ("dziekan — § 18a ust. 1", dean),
+                                                     ("cykle 2019/2020 i 2020/2021 — § 2 ust. 1 zasad ustalania opłat "
+                                                      "za powtarzanie zajęć", old))
+                         if number for label in [f"{label} [{number}]"])
+        text = fee.text + (f" Powołaj się na: {refs}." if refs else "")
+        found.append(hints.Hint("oplata", text, table, expected=list(fee.expected), allowed=sorted(fee.allowed),
+                                ects=fee.ects_in_question))
+    if card is not None:
+        found.append(hints.Hint("program", program_text(card), 0, lead=card.program.profile or ""))
+    if subjects is not None:
+        found.append(subject_hint(subjects))
+    return found
 
 
 def _draft_stream(report: Progress) -> Callable[[str], None]:

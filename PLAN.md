@@ -11,10 +11,10 @@ Plan zaakceptowany 27.10.2026. Ten plik jest bieżącym źródłem prawdy o zakr
 | 3 | Ekstrakcja tekstu i parser struktury | zrobione (raport: `reports/struktura.md`, 0 ostrzeżeń, pokrycie 100%) |
 | 4 | Wersje i powiązania przepisów | zrobione (4a: baza `data/korpus.sqlite`, raport `reports/wersje.md`; 4b: brzmienia składane z aktów zmieniających, 31.10.2026) |
 | 5 | Zbiór testowy i ewaluacja | zrobione (90 pytań w `eval/pytania.yaml`, raport `reports/ewaluacja.md`) |
-| 6 | Wyszukiwanie | zrobione (raport `reports/wyszukiwanie.md`; właściwy przepis w top 10: 97% na pytaniach kontrolnych, 0 przepisów nieobowiązujących); ostatnia ewaluacja 8.11.2026 po Etapie E (142 pytania, `reports/ewaluacja-wyszukiwanie.md`): top 10 95% (kontrolne 97%; na 127 dotychczasowych pytaniach bez zmian, 97%), MRR 0,86, 0 przepisów nieobowiązujących |
-| 7 | Odpowiedzi | zrobione (raport `reports/ewaluacja-odpowiedzi.md`; na pytaniach kontrolnych: 100% właściwego zachowania, 85% wymaganych przepisów zacytowanych, 96% trafnych cytatów po przeglądzie, 31 z 33 odpowiedzi merytorycznie poprawnych); ostatnia ewaluacja 8.11.2026 po Etapie E (142 pytania): zachowanie 99% (B012), wymagane przepisy 90% (kontrolne 87%), trafne cytaty 61%, fragmenty kluczowe 91%, cytaty we właściwej wersji 100% |
+| 6 | Wyszukiwanie | zrobione (raport `reports/wyszukiwanie.md`; właściwy przepis w top 10: 97% na pytaniach kontrolnych, 0 przepisów nieobowiązujących); ostatnia ewaluacja 8.11.2026 po Etapie F (142 pytania, `reports/ewaluacja-wyszukiwanie.md`; bez zmian względem Etapu E): top 10 95% (kontrolne 97%; na 127 dotychczasowych pytaniach bez zmian, 97%), MRR 0,86, 0 przepisów nieobowiązujących |
+| 7 | Odpowiedzi | zrobione (raport `reports/ewaluacja-odpowiedzi.md`; na pytaniach kontrolnych: 100% właściwego zachowania, 85% wymaganych przepisów zacytowanych, 96% trafnych cytatów po przeglądzie, 31 z 33 odpowiedzi merytorycznie poprawnych); ostatnia ewaluacja 8.11.2026 po Etapie F (142 pytania; miary bez zmian względem Etapu E): zachowanie 99% (B012), wymagane przepisy 90% (kontrolne 87%), trafne cytaty 61%, fragmenty kluczowe 91%, cytaty we właściwej wersji 100% |
 | 8 | API i aplikacja webowa (MVP) | zrobione (FastAPI z kolejką i SSE, własna strona; obraz Dockera i usługa `app` do sprawdzenia na serwerze w Etapie 10) |
-| 9 | Rozszerzenia: korpus, aktualizacje, zabezpieczenia | zrobione: nowe regulaminy, wykrywanie nowych aktów, limit pytań, logowanie kontem USOS PRz, historia ustawy i rozporządzenia składana z aktów zmieniających z ELI, porównania lat i semestrów, rozumowanie zwinięte nad odpowiedzią; Etap E po audycie pokrycia: biblioteka, CJO, CSA, Rzecznik Praw Studentów, BON, sprawy dyscyplinarne, wyciąg z ustawy o ubezpieczeniu zdrowotnym, grupy osób i wskazówki celowane |
+| 9 | Rozszerzenia: korpus, aktualizacje, zabezpieczenia | zrobione: nowe regulaminy, wykrywanie nowych aktów, limit pytań, logowanie kontem USOS PRz, historia ustawy i rozporządzenia składana z aktów zmieniających z ELI, porównania lat i semestrów, rozumowanie zwinięte nad odpowiedzią; Etap E po audycie pokrycia: biblioteka, CJO, CSA, Rzecznik Praw Studentów, BON, sprawy dyscyplinarne, wyciąg z ustawy o ubezpieczeniu zdrowotnym, grupy osób i wskazówki celowane; Etap F: profil studiów z USOS (zakres `studies`), magazyn programów studiów z uchwał Senatu (50 programów, poza indeksem) i opłaty za powtarzanie liczone w kodzie; Etap G: magazyn studiów `data/studia.sqlite` z planami i kartami przedmiotów z publicznego KRK, mapowanie USOS → KRK, blok w profilu, karta „Karta przedmiotu”, akty o karcie obiegowej, potwierdzaniu efektów i zasadach programów |
 | 10 | Wdrożenie na serwerze i podmiana na lokalny model | do zrobienia |
 | 11 | Dokumentacja | do zrobienia |
 
@@ -37,7 +37,8 @@ System odpowiada na pytania o akty prawne Politechniki Rzeszowskiej (PRz) i przy
 | Korpus startowy | Wszystkie wersje od 1.10.2019: Regulamin studiów, Regulamin świadczeń dla studentów (z załącznikami i formularzami), Statut, zarządzenia o opłatach (zasady, opłaty za powtarzanie zajęć, wysokość opłat dla każdego cyklu kształcenia). Z prawa powszechnego: ustawa Prawo o szkolnictwie wyższym i nauce (6 tekstów jednolitych, tekst ujednolicony i zmiany późniejsze niż ostatni tekst jednolity) oraz rozporządzenie ministra w sprawie studiów. |
 | Poprawność danych | Nie ma eksperta domenowego. Pracę przejmują automatyczne kontrole, a właściciel projektu przegląda tylko pozycje oznaczone jako rozbieżne. |
 | Data odniesienia | W aplikacji wybór „stan prawny na dzień”, domyślnie dziś. Data podana w pytaniu ma pierwszeństwo, a system o tym informuje. |
-| Rocznik | System dopytuje, gdy przepis przejściowy różnicuje sytuację według roku rozpoczęcia studiów. |
+| Rocznik | System dopytuje, gdy przepis przejściowy różnicuje sytuację według roku rozpoczęcia studiów. Gdy osoba zgodziła się na zakres `studies` przy logowaniu USOS, rocznik pochodzi z jej profilu studiów (z notką nad odpowiedzią). Rocznik podany w pytaniu zawsze ma pierwszeństwo (Etap F). |
+| Programy studiów | Plany i karty przedmiotów pochodzą z publicznego modułu KRK (`krk.prz.edu.pl/plany.pl`, `karta.pl`), a część 1 programów 2026/2027 z uchwał Senatu w BIP. Wszystko jest w osobnym magazynie `data/studia.sqlite`, poza indeksem przepisów, i trafia do odpowiedzi jako karty „Program studiów” i „Karta przedmiotu”. Migawka jest jednorazowa, a brakującą kartę aplikacja pobiera przy pytaniu (Etapy F i G). |
 | Zakres w czasie | Od 1.10.2019. Akty przyjęte, ale jeszcze nieobowiązujące, są pokazywane z adnotacją. |
 | Model | W trakcie budowy Bielik-11B-v3.0-Instruct przez API; docelowo ten sam model lokalnie (GGUF Q8_0, kontekst 16 tys. tokenów). |
 | Zasoby serwera | Ok. 17 GB VRAM. Usługę włącza się i wyłącza ręcznie; przy starcie sprawdzana jest wolna pamięć karty. |
@@ -522,6 +523,159 @@ Etap jest podzielony, żeby szybciej dojść do działającej aplikacji:
     - część strojeniowa: 90% → 92%;
     - 15 nowych pytań: wymagane przepisy, fragmenty kluczowe i zachowanie po 100%, trafne cytaty 66%;
   - testy 256 (14 nowych, `tests/test_coverage_stage.py`); kontener deweloperski przebudowany.
+- **Etap F: profil studiów z USOS, programy studiów i opłaty za powtarzanie (8.11.2026; audyt, sekcja 2 i punkt 4.4a):**
+  - **profil z USOS API** (`profile.py`, `api/auth.py`):
+    - `oauth/request_token` prosi o zakres `studies` (`USOS_SCOPES`, domyślnie `studies`); `/logowanie?studia=0` loguje bez zakresu;
+    - gdy osoba nie da zgody albo `progs/student` zwróci błąd, logowanie działa jak dotąd, tylko bez profilu;
+    - po powrocie z CAS aplikacja odczytuje:
+      - `users/user` — statusy studenta, pracownika i doktoranta, z których wynika rola;
+      - `progs/student` z `active_only` — aktywne programy, `is_primary` wybiera domyślny;
+      - `progs/programme` — nazwę, wydział, formę i poziom;
+    - z tych danych powstaje najwyżej 4 programy: kierunek, wydział, stopień, forma, cykl i semestr z `stages`. Cykl wynika z `admission_date`: od lipca rok/rok+1, wcześniej (rok−1)/rok;
+    - profil jest w podpisanym ciasteczku `profil` (JSON i HMAC kluczem `SESSION_SECRET`):
+      - bez numeru albumu i ocen;
+      - bez zapisu w `historia.sqlite`;
+      - wylogowanie go usuwa;
+    - `GET /api/profil` i `POST /api/profil` obsługują wybór programu, poprawę cyklu i wyłączenie profilu;
+    - w nagłówku jest dyskretny przełącznik „Twoje studia”: panel z programami, polem cyklu i wyłącznikiem;
+  - **profil w odpowiedzi:**
+    - rola wskazuje grupę osób (`corpus/grupy.yaml`), gdy pytanie jej nie podaje;
+    - cykl z profilu zastępuje dopytanie o rocznik:
+      - nad odpowiedzią notka „Rocznik (cykl kształcenia) … — z Twojego profilu studiów (USOS)”;
+      - pod odpowiedzią przyciski zmiany rocznika;
+    - forma studiów z profilu trafia do opłat;
+    - rocznik, kierunek i forma podane w pytaniu zawsze mają pierwszeństwo;
+  - **magazyn programów studiów** (`prz_asystent/programs`, źródła w `corpus/programy.yaml`, raport `reports/programy.md`):
+    - tabele `programs` i `courses` są w `data/korpus.sqlite`, ale poza BM25 i wektorami; `versions build` je zachowuje;
+    - obsługa: `python -I -m prz_asystent.programs pobierz|buduj|pokaz`;
+    - parser czyta trzy części programu:
+      - część 1 — semestry, ECTS, godziny, tytuł zawodowy, profil;
+      - praktykę zawodową;
+      - plan studiów, w którym wiersz zajęć wchodzi tylko wtedy, gdy W+C+L+P = suma; obsługuje bloki tematyczne i przedmioty do wyboru;
+    - wczytane uchwały Senatu z 30.04, 28.05 i 30.06.2026 (cykl 2026/2027) dały 50 programów i 4339 zajęć:
+
+      | Wydział | Programy |
+      |---|---|
+      | WZ | 16 |
+      | WEiI | 13 |
+      | WBMiL | 10 |
+      | WBIŚiA | 8 |
+      | WMiFS | 4 |
+      | WCh | 1 |
+
+    - 12 plików to skany bez warstwy tekstowej, więc zostały pominięte: uchwały 21 i 22, 34 zał. 6, 35 zał. 4 i 5, 36 (WMT) oraz 46 zał. 1–6 (WCh);
+    - ręczna kontrola z tekstem PDF objęła 3 programy WEiI i wszystkie 4 WMiFS; wszystkie są zgodne (lista `weryfikacja` w `corpus/programy.yaml`);
+    - magazyn odpytuje się tylko przy pytaniu o parametr programu (godziny, semestry, ECTS, praktyka, plan, tytuł), po kluczu kierunek, stopień, forma, cykl:
+      - kierunek pochodzi z pytania albo profilu;
+      - bez cyklu bierze się najnowszy, z adnotacją;
+      - dane idą do modelu jako wskazówka, nie jako przepis;
+      - aplikacja pokazuje osobną kartę „Program studiów” z odnośnikiem do uchwały w BIP;
+    - kontrola pilnuje, żeby odpowiedź nie przypisała kierunkowi wymagań innego profilu (ogólnoakademicki albo praktyczny); bez niej model dopisywał „co najmniej 6 miesięcy praktyk” z profilu praktycznego;
+  - **opłata za powtarzanie zajęć** (`answering/fees.py`, punkt 4.4a):
+    - zasada: liczba godzin × stawka godzinowa wydziału dla cyklu (zasady pobierania opłat § 16, zał. 4 zarządzenia o wysokości opłat);
+    - ECTS nie wpływa na kwotę, a indywidualną opłatę ustala dziekan (§ 18a ust. 1);
+    - stawki odczytuje się z zał. 4 dla cyklu, np. w 2026/2027: WEiI 27 zł, WMiFS 29 zł, WZ 20 zł; w 2024/2025 i 2025/2026: WEiI 23 zł;
+    - cykle 2019/2020 i 2020/2021 mają inną regułę; studia niestacjonarne nie mają opublikowanej stawki godzinowej;
+    - gdy przedmiot z pytania jest w magazynie (program stacjonarny tego samego cyklu), Python liczy kwotę, np. Bazy danych na Informatyce: 60 × 27 = 1620 zł; inaczej odpowiedź podaje stawkę i wzór;
+    - pytanie o kwotę bez cyklu (bez profilu) kończy się jednym dopytaniem o wszystkie brakujące dane;
+    - pytanie o sposób liczenia bez cyklu dostaje obie zasady: § 16 oraz proporcję z zarządzenia 81/2021 (§ 1 i § 2 ust. 1) dla przyjętych w latach 2019/2020 i 2020/2021;
+    - § 16, § 18a ust. 1 i zał. 4 zawsze są w kontekście, a wskazówka podaje ich numery do cytowania;
+    - kontrola `checks.fee_problems` prosi o poprawkę, gdy:
+      - brakuje wyliczonej kwoty;
+      - pada kwota w złotych spoza stawek, wyników i dozwolonych kwot;
+      - opłata jest liczona od ECTS;
+  - **sprawdzone z Bielikiem:**
+    - matematyka z profilem Informatyki: dwa przedmioty, 2025 zł i 1620 zł, cytaty zał. 4, § 16 i § 18a;
+    - 2 przedmioty po 5 ECTS bez profilu: jedno dopytanie o wszystkie dane; odpowiedź „2024/2025, WEiI” daje stawkę 23 zł i informację, że ECTS nie ma znaczenia;
+    - semestr studiów niestacjonarnych z profilu (Elektrotechnika 2024/2025): 3750 zł;
+    - Informatyka niestacjonarna: 8 semestrów, karta programu bez cytowania przepisów;
+    - praktyka z profilu: 160 godz. w semestrze 5;
+    - promotor z profilem studenta: tylko § 48 ust. 6 regulaminu studiów;
+  - **pierwsze logowanie prawdziwym kontem:** profil nie powstał, bo `progs/programme` odrzucał pole `faculty` bez podpól (400, „You must to use a subfield selector in your 'stats' field”). Poprawki:
+    - pola są teraz z podpolami: `faculty[id|name]`, `programme[id|description]`; selektory sprawdzone na usosapps.prz.edu.pl;
+    - błąd szczegółów jednego programu nie przekreśla profilu, bo kierunek i forma pochodzą wtedy z opisu w `progs/student`;
+    - dziennik podaje metodę, kod i komunikat USOS;
+    - atrapa USOS w testach odrzuca `faculty` bez podpól tak samo jak prawdziwy serwer;
+  - testy 281 (25 nowych):
+    - `tests/test_profile.py` używa nagranych odpowiedzi USOS API z `tests/data/usos_profil.json`; dane są fikcyjne, w kształcie z dokumentacji;
+    - `tests/test_programs.py` sprawdza WEiI i WMiFS na prawdziwym magazynie;
+    - `tests/test_fees.py`;
+  - ewaluacja (142 pytania): wyszukiwanie i odpowiedzi bez zmiany żadnej miary w żadnym pytaniu:
+
+    | Miara | Wynik |
+    |---|---|
+    | top 10 | 95% |
+    | MRR | 0,86 |
+    | wymagane przepisy | 90% |
+    | fragmenty kluczowe | 91% |
+    | trafne cytaty | 61% |
+    | zachowanie | 99% |
+    | wersje | 100% |
+
+    - pytania bez profilu i bez kierunku z magazynu nie dostają nowych wskazówek, więc ich prompty się nie zmieniły;
+    - zmieniła się tylko treść P029 (jak oblicza się opłatę za powtarzanie). Wcześniej odpowiedź podawała samą proporcję z zarządzenia 81/2021. Teraz podaje:
+      - § 16: liczba godzin × stawka;
+      - § 18a ust. 1: kwotę określa dziekan;
+      - § 2 ust. 1 zarządzenia 81/2021: proporcja dla przyjętych w latach 2019/2020 i 2020/2021;
+    - miary P029 się nie zmieniły, bo wzorzec to § 3 ust. 4.
+- **Etap G: magazyn studiów, plany i karty przedmiotów z KRK, brakujące akty (9.11.2026; `reports/plan-rozbudowy-dokumentow.md`, decyzje 1–5):**
+  - **decyzje:**
+    1. Plany wszystkich 40 kierunków w aktywnych cyklach pochodzą z KRK (I stopień 2023–2026, II stopień 2025–2026). Uchwał programowych z lat 2023–2025 nie pobieramy; dla 2026/2027 zostaje część 1 z uchwał.
+    2. Nazwiska koordynatorów i prowadzących z publicznych kart KRK zapisujemy i pokazujemy.
+    3. Formularze wchodzą tylko jako wykaz.
+    4. Bez okresowego odświeżania: jednorazowa migawka, deduplikacja kart, priorytet bieżących semestrów, pobieranie karty w locie, nagłówek przeglądarki, przerwa 1,5–4 s, wznawianie.
+    5. Bez studiów podyplomowych; Szkoła Doktorska na koniec.
+  - **akty (sekcja A planu):**
+    - zarządzenie Rektora nr 108/2021 o elektronicznej karcie obiegowej (plik na stronie WEiI „do pobrania”), 9 przepisów;
+    - uchwała Senatu nr 51/2019 o potwierdzaniu efektów uczenia się, 48 przepisów (data w `overrides.yaml`: `effective_from`);
+    - uchwała Senatu nr 29/2025 o zasadach ustalania programów, 72 przepisy;
+    - zarządzeń 122/2020 i 19/2023 nie ma w BIP, bo BIP nie publikuje zarządzeń Rektora — oznaczone jako pominięte;
+    - pytanie kontrolne 20 („Jak rozliczyć obiegówkę po obronie?”) ma odpowiedź z cytatami § 1 i § 2 zarządzenia 108/2021. Weryfikator (bge-reranker) oceniał te przepisy poniżej progu (−4,6, a nawet dla brzmienia z aktu −2,6), więc dostał wyjątek: gdy rozwinięcie określenia potocznego ze słownika jest w tytule dzieła, z którego są co najmniej 2 z 3 najlepszych wyników, o odmowie decyduje model;
+  - **magazyn studiów `data/studia.sqlite` (pakiet `prz_asystent.studia`):**
+    - tabele: `wydzialy`, `kierunki`, `programy`, `bloki`, `plan`, `karty`, `karty_sekcje`, FTS5 `karty_fts`, `efekty_kierunkowe`, `usos_programy`;
+    - zastępuje tabele `programs` i `courses` w `korpus.sqlite`, które zostały usunięte razem z zachowywaniem ich przy `versions build`;
+    - `programs buduj` zapisuje teraz część 1 programów z uchwał do `data/raw/programy/programy.json`;
+    - pobieranie: `studia spis | plany | karty --wydzialy … | usos | buduj | pokaz`; surowe strony w `data/raw/krk`, więc budowa jest powtarzalna;
+    - parsery: wiersz planu (11 komórek, sumy bloku) i karta przedmiotu (oba formaty KRK, kilku koordynatorów, sekcje z tabelami jako wiersze „a | b”);
+    - plany: 968 bloków wszystkich 7 wydziałów w 289 programach (kierunek, stopień, forma, cykl); 50 programów 2026/2027 ma też dane z części 1 uchwał (BIP);
+    - kontrola godzin uchwała–KRK (`reports/studia.md`): różnice w 12 programach, bo w KRK suma bloku obejmuje tylko jego przedmioty (np. blok specjalności bez przedmiotów wspólnych). W odpowiedzi liczby programu pochodzą z uchwały, a przedmioty z KRK;
+    - karty: komplet dla WEiI i WMiFS: 3346 par (przedmiot, cykl) z 1636 stron, 17 971 sekcji. Karty pozostałych wydziałów (14 808 par) aplikacja pobiera w trakcie odpowiedzi albo później przez `studia karty --wydzialy …`;
+    - deduplikacja: 3346 potrzebnych par (karta, cykl) WEiI i WMiFS wymagało 1636 pobrań, czyli o 52% mniej (szacunek zakładał ok. 75%);
+  - **USOS i profil:**
+    - słownik programów USOS: 99 ze 103 programów przypisanych do kierunków KRK (pozostałe 4 to studia podyplomowe);
+    - kod KRK z początku id, a gdy USOS ma własny kod (`FS-DI` to Inżynieria i analiza danych, w KRK `FDP`; `FIM`, `ZBP`, `ZMM`, `ZP`, `BT`), dopasowanie po nazwie na tym samym wydziale;
+    - profil zapisuje id programu i wybrany blok; panel „Twoje studia” ma listę bloków kierunku i rocznika;
+  - **odpowiedzi:**
+    - karta „Program studiów” i opłata za powtarzanie biorą przedmioty z planu KRK dla każdego aktywnego cyklu, więc godziny są też dla 2023–2025 i dla kierunków ze skanów w BIP;
+    - pytania o przedmiot (zaliczenie, egzamin, literatura, koordynator, prowadzący, wymagania, treści, nakład pracy) dostają kartę „Karta przedmiotu” z linkiem do KRK i sekcjami w panelu bocznym; model dostaje wybrane sekcje jako wskazówkę;
+    - pytania przekrojowe („na którym przedmiocie są sieci neuronowe”) przeszukują FTS5 w kartach programu osoby, najpierw ze wszystkimi wyrazami, potem z dowolnym;
+    - brakującą kartę aplikacja pobiera z KRK w trakcie odpowiedzi i zapisuje na stałe (`KRK_ON_DEMAND`);
+    - nowa kontrola `checks.course_card_problems`: zdanie z zasadą regulaminową (poprawka, termin, sesja, wgląd) bez odwołania do przepisu i bez podstawy w karcie wraca do poprawki;
+  - **sprawdzone z Bielikiem na żywo** (10 pytań):
+    - obiegówka: cytaty z § 1 i § 2 zarządzenia 108/2021;
+    - „Jak zaliczyć bazy danych?” (profil Informatyka 2024/2025): semestr 4, sposób oceniania i koordynator z karty;
+    - koordynator Sieci komputerowych 1: dwie osoby i prowadzący z semestru 4;
+    - literatura Analizy matematycznej 1 (Matematyka 2026/2027);
+    - „na którym przedmiocie są sieci neuronowe”: Rekurencyjne sieci neuronowe i transformery (blok AI, semestr 6);
+    - egzamin z metod numerycznych;
+    - pytanie regulaminowe z profilem: bez karty przedmiotu;
+    - opłata, Architektura 2024/2025: projektowanie urbanistyczne 1, 45 godz. × 21 zł = 945 zł;
+    - opłata, Technologia chemiczna 2024/2025 (blok 185): chemia analityczna, 90 godz. × 23 zł = 2070 zł;
+    - opłata z kierunkiem i przedmiotem w pytaniu, ale bez cyklu: dopytanie tylko o cykl;
+  - **poprawki po sprawdzeniu:**
+    - kontrola zasad bez podstawy porównywała odpowiedź z całą wskazówką, a jej polecenie wymienia „poprawki” i „wgląd”, więc nic nie wyłapywała. Teraz porównuje z samymi danymi karty (`Hint.basis`). Zdania o sesji i „jednym terminie poprawkowym”, które przetrwały poprawkę, są usuwane;
+    - kwotę wyliczoną w kodzie, którą model pominął także po poprawce, system dopisuje na końcu („Wyliczenie systemu: …”);
+    - odpowiedź o opłacie bez żadnego przepisu przechodziła z profilem dzięki karcie programu. Teraz dostaje prośbę o przepisy wyliczenia (§ 16 i tabela stawek);
+    - błąd kontroli liczb: dozwolone kwoty dopisane do kontekstu spacjami sklejały się w jedną liczbę z separatorem tysięcy („45 630 945”). Teraz są rozdzielone średnikami;
+  - **strona „Stan danych”** (port 8003, usługa `stan` w `docker-compose.dev.yml`):
+    - czyta programy z uchwał oraz pobrane plany i karty z magazynu studiów; pozycje pominięte (decyzje) nie liczą się do potrzeb;
+    - plan bloku liczy się jako pobrany, gdy blok jest w tabeli `bloki`, bo 18 bloków jest w KRK pustych;
+    - stan 9.11.2026: akty 41/42 (brakuje wykazu formularzy, krok 4), programy z uchwał 50/97, plany 968/968, karty 3346/18 154;
+  - testy: 295 (nowe `tests/test_studia.py`; opłaty dla Architektury i WCh z planów KRK; dopisanie pominiętej kwoty; prośba o przepisy wyliczenia; usuwanie zasad bez podstawy z wskazówką z polecenia);
+  - ewaluacja wszystkich 142 pytań, porównanie z Etapem F:
+    - wyszukiwanie bez zmian: top 10 95%, MRR 0,86; w C013 zamienione dwa sąsiednie ustępy art. 74 w pierwszej trójce, a wzorzec zostaje na pierwszym miejscu;
+    - odpowiedzi: wymagane 90%, kluczowe 93% (było 91%: P014, P037), trafne 61%, zachowanie 99%, wersje 100%;
+    - dłuższy średni czas (1,7 s zamiast 0,8 s) to nowe zapytania do modelu, bez pamięci podręcznej: nowe akty zmieniły listę przepisów w części pytań.
 
 ### Etap 10. Wdrożenie na serwerze i podmiana na lokalny model
 

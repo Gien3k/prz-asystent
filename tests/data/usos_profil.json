@@ -1,0 +1,26 @@
+{
+  "_opis": "Odpowiedzi USOS API PRz dla testów bez sieci: pola i kształt według publicznej dokumentacji (services/apiref, 8.11.2026) — users/user, progs/student (zakres studies), progs/programme. Dane fikcyjne.",
+  "users/user": {"id": "424242", "student_status": 2, "staff_status": 0, "phd_student_status": 0},
+  "progs/student": [
+    {"id": "9001", "programme": {"id": "E-INF-S1", "description": {"pl": "Informatyka, studia stacjonarne pierwszego stopnia", "en": "Computer Science"}},
+     "status": "active", "admission_date": "2024-09-20", "is_primary": false,
+     "stages": [{"id": "S1", "name": {"pl": "semestr 1"}}, {"id": "S3", "name": {"pl": "semestr 3"}}, {"id": "S5", "name": {"pl": "rok 3, semestr 5"}}]},
+    {"id": "9002", "programme": {"id": "F-MAT-N1", "description": {"pl": "matematyka – niestacjonarne I stopnia", "en": "Mathematics"}},
+     "status": "active", "admission_date": "2025-02-15", "is_primary": true, "stages": []},
+    {"id": "9003", "programme": {"id": "Z-ZAR-S1", "description": {"pl": "Zarządzanie", "en": "Management"}},
+     "status": "cancelled", "admission_date": "2023-09-25", "is_primary": false, "stages": []}
+  ],
+  "progs/programme": {
+    "E-INF-S1": {"id": "E-INF-S1", "name": {"pl": "Informatyka, studia stacjonarne pierwszego stopnia", "en": "Computer Science"},
+                 "faculty": {"id": "E", "name": {"pl": "Wydział Elektrotechniki i Informatyki", "en": "Faculty of Electrical and Computer Engineering"}},
+                 "mode_of_studies": {"pl": "stacjonarne", "en": "full-time"}, "level_of_studies": {"pl": "pierwszego stopnia", "en": "first cycle"},
+                 "level": "first_cycle"},
+    "F-MAT-N1": {"id": "F-MAT-N1", "name": {"pl": "matematyka – niestacjonarne I stopnia", "en": "Mathematics"},
+                 "faculty": {"id": "F", "name": {"pl": "Wydział Matematyki i Fizyki Stosowanej", "en": "Faculty of Mathematics and Applied Physics"}},
+                 "mode_of_studies": {"pl": "niestacjonarne", "en": "part-time"}, "level_of_studies": {"pl": "pierwszego stopnia", "en": "first cycle"},
+                 "level": "first_cycle"},
+    "Z-ZAR-S1": {"id": "Z-ZAR-S1", "name": {"pl": "Zarządzanie", "en": "Management"},
+                 "faculty": {"id": "Z", "name": {"pl": "Wydział Zarządzania", "en": "Faculty of Management"}},
+                 "mode_of_studies": {"pl": "stacjonarne", "en": "full-time"}, "level": "first_cycle"}
+  }
+}

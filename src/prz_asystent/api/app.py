@@ -36,7 +36,7 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import Depends, FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, HTMLResponse, StreamingResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
@@ -45,7 +45,8 @@ from ..answering.question import Turn
 from ..config import Settings
 from ..corpus.sync import HISTORY_START
 from ..versions.store import DB_PATH
-from .auth import Login, Usos
+from ..profile import Profile
+from .auth import PROFILE_COOKIE, Login, Usos
 from .history import ID, History, new_id
 from .limits import RateLimiter, client_key, minutes
 from .logbook import Logbook
@@ -92,6 +93,33 @@ class TurnIn(BaseModel):
     dzien: date | None = None  # dzień stanu prawnego wybrany przy tym pytaniu
 
 
+class ProfileIn(BaseModel):
+    wybrany: int | None = Field(None, ge=0, le=10)
+    cykl: str | None = Field(None, pattern=r"^(\d{4}/\d{4})?$")  # pusty — powrót do rocznika z USOS
+    wlaczony: bool | None = None
+    blok: str | None = Field(None, pattern=r"^\d{0,8}$")  # identyfikator bloku (S) z KRK; pusty — bez bloku
+
+
+def profile_json(profile: Profile, store: Any = None) -> dict[str, Any]:
+    """Profil dla widoku „Twoje studia”: programy z USOS, wybrany, rocznik (wyliczony albo poprawiony) i bloki
+    (specjalności) programu w tym cyklu z magazynu studiów — do wyboru bloku."""
+    blocks: dict[str, str] = {}
+    studies = profile.studies() if profile.wlaczony else None
+    if store is not None and studies is not None:
+        try:
+            from ..programs.match import studies as resolve
+
+            found = resolve("", store, studies)
+            if found.name:
+                rows = store.find(found.name, found.level, found.form, found.cycle, code=found.code)
+                for row in rows:
+                    blocks.update(row.blocks)
+        except Exception:  # widok profilu nie może zależeć od magazynu
+            blocks = {}
+    return {**profile.to_dict(), "rocznik": profile.cycle, "opis": profile.describe(),
+            "bloki": [{"id": ident, "nazwa": name} for ident, name in sorted(blocks.items(), key=lambda item: item[1])]}
+
+
 class QuestionIn(BaseModel):
     pytanie: str = Field(min_length=2, max_length=1000)
     dzien: date | None = None
@@ -127,7 +155,9 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
         book = logbook or Logbook()
 
         def answer(job: Job) -> dict[str, Any]:
-            response = helper.ask(job.question, job.day, job.cohort, history=job.history, progress=job.emit)
+            # Profil studiów (USOS) tylko, gdy jest: asystenci bez tego argumentu (testy) działają jak wcześniej.
+            extra = {"profile": job.profile} if job.profile is not None else {}
+            response = helper.ask(job.question, job.day, job.cohort, history=job.history, progress=job.emit, **extra)
             book.write(response)
             data = response_json(response, library)
             if chats is not None and job.owner and job.conversation:
@@ -160,7 +190,10 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
             raise HTTPException(status_code=401, detail="Sesja wygasła. Zaloguj się ponownie.")
         return found
 
-    def submit(body: QuestionIn, key: str) -> Job:
+    def profile_of(request: Request) -> Profile | None:
+        return login.profile(request) if login is not None else None
+
+    def submit(body: QuestionIn, key: str, profile: Profile | None = None) -> Job:
         worker = app.state.worker
         if worker.waiting >= config.queue_limit:
             raise HTTPException(status_code=503, headers={"Retry-After": "60"},
@@ -181,6 +214,7 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
                                        f"{minutes(wait)}.")
         turns = [Turn(turn.pytanie, turn.rodzaj, turn.odpowiedz, turn.dzien) for turn in body.historia]
         job = Job(body.pytanie.strip(), body.dzien, body.rocznik, turns, asyncio.get_running_loop())
+        job.profile = profile
         if chats is not None:
             # Nowa rozmowa albo cudza (identyfikator innego konta): zakładamy nową.
             job.owner = key
@@ -191,8 +225,8 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
         return job
 
     @app.post("/api/pytanie")
-    async def ask(body: QuestionIn, key: str = Depends(account)) -> dict[str, Any]:
-        job = submit(body, key)
+    async def ask(body: QuestionIn, request: Request, key: str = Depends(account)) -> dict[str, Any]:
+        job = submit(body, key, profile_of(request))
         try:
             while True:
                 event, data = await job.events.get()
@@ -204,8 +238,8 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
             app.state.worker.withdraw(job)
 
     @app.post("/api/pytanie/strumien")
-    async def ask_stream(body: QuestionIn, key: str = Depends(account)) -> StreamingResponse:
-        job = submit(body, key)
+    async def ask_stream(body: QuestionIn, request: Request, key: str = Depends(account)) -> StreamingResponse:
+        job = submit(body, key, profile_of(request))
 
         async def events() -> AsyncIterator[str]:
             try:
@@ -241,6 +275,26 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
     @app.get("/api/os-czasu", dependencies=[Depends(account)])
     async def timeline_view() -> dict[str, Any]:
         return {**app.state.timeline, "dzis": date.today().isoformat()}
+
+    @app.get("/api/profil", dependencies=[Depends(account)])
+    async def profile_view(request: Request) -> dict[str, Any] | None:
+        """Profil studiów z USOS (widok „Twoje studia”); null — bez logowania albo bez zgody na zakres `studies`."""
+        found = profile_of(request)
+        return profile_json(found, getattr(app.state.assistant, "programs", None)) if found else None
+
+    @app.post("/api/profil", dependencies=[Depends(account)])
+    async def profile_change(body: ProfileIn, request: Request) -> JSONResponse:
+        """Wybór kierunku, poprawka rocznika albo wyłączenie profilu; lista programów z USOS się nie zmienia."""
+        found = profile_of(request)
+        if found is None:
+            raise HTTPException(status_code=404, detail="Brak profilu studiów — zaloguj się z dostępem do danych "
+                                                        "o studiach w USOS.")
+        changed = found.changed(body.wybrany, body.cykl, body.wlaczony, clear_cycle=body.cykl == "",
+                                block=body.blok or None, clear_block=body.blok == "")
+        response = JSONResponse(profile_json(changed, getattr(app.state.assistant, "programs", None)))
+        response.set_cookie(PROFILE_COOKIE, login.profiles.issue(changed), max_age=login.sessions.max_age,
+                            httponly=True, samesite="lax", secure=login._secure(request))
+        return response
 
     @app.get("/api/stan")
     async def status() -> dict[str, Any]:

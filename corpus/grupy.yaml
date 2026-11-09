@@ -5,13 +5,14 @@ dziela:
   studenci: [regulamin-studiow, regulamin-swiadczen, zasady-oplat, oplaty-powtarzanie, wysokosc-oplat,
              swiadczenia-ustalenia, stypendium-wlasny-fundusz, stypendium-ministra, organizacja-roku, rekrutacja,
              praktyki-studenckie, prace-dyplomowe, samorzad-studencki, erasmus, centrum-jezykow-obcych,
-             cjo-lektoraty, csa-wychowanie-fizyczne, rzecznik-praw-studentow]
+             cjo-lektoraty, csa-wychowanie-fizyczne, rzecznik-praw-studentow, karta-obiegowa,
+             potwierdzanie-efektow]
   doktoranci: [regulamin-szkoly-doktorskiej, rekrutacja-szkola-doktorska, stopien-doktora]
   podyplomowe: [regulamin-studiow-podyplomowych]
   pracownicy: [regulamin-pracy, regulamin-wynagradzania, wynagrodzenie-profesora, stopien-habilitacja]
   wspolne: [statut, ustawa-pswin, rozporzadzenie-studia, domy-studenckie, regulamin-organizacyjny,
             ksztalcenie-na-odleglosc, przeciwdzialanie-mobbingowi, biblioteka, bon, prawa-autorskie, dyscyplinarne,
-            ubezpieczenie-zdrowotne]
+            ubezpieczenie-zdrowotne, zasady-programow]
 
 # Wyrażenia regularne (bez rozróżniania wielkości liter): słowa pytania, które wskazują grupę osoby pytającej
 # albo sprawy. Pytanie bez żadnego z nich traktujemy jak pytanie studenta, ale bez obniżania przepisów pracowników.

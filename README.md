@@ -76,6 +76,73 @@ na końcu status pozycji w `corpus/do_weryfikacji.yaml` zmienia się na „dodan
 .\.venv\Scripts\python.exe -I -m prz_asystent.versions historia regulamin-studiow "§ 54 ust. 3"
 ```
 
+## Programy studiów, plany i karty przedmiotów
+
+Magazyn studiów `data/studia.sqlite` leży poza indeksem wyszukiwania przepisów. Zawiera:
+- kierunki;
+- programy (kierunek, stopień, forma, cykl);
+- bloki (specjalności);
+- plany studiów i karty przedmiotów z publicznego KRK (`krk.prz.edu.pl/plany.pl` i `karta.pl`) dla roczników, które
+  teraz studiują (cykle w `corpus/plan-dokumentow.yaml`);
+- część 1 programów z uchwał Senatu dla 2026/2027 (semestry, ECTS, tytuł, praktyka, link do uchwały);
+- słownik programów USOS (id programu → kierunek KRK).
+
+Programy i plany odczytuje się po kluczu. Karty przeszukuje się pełnotekstowo (SQLite FTS5), tylko w obrębie programu
+osoby. Kartę, której nie ma w magazynie, aplikacja pobiera w trakcie odpowiedzi i zapisuje na stałe (`KRK_ON_DEMAND`).
+
+Pobieranie jest jednorazowe, bez harmonogramu odświeżania:
+- jedno zapytanie naraz, z losową przerwą 1,5–4 s;
+- z nagłówkiem User-Agent przeglądarki (`KRK_USER_AGENT` go zmienia);
+- wznawialne: pliki już pobrane do `data/raw/krk` są pomijane, więc można je uruchamiać po jednym wydziale (kody KRK:
+  B, C, E, F, K, M, Z).
+
+Karty mają deduplikację między cyklami. Przedmiot o tym samym kodzie, który w starszym cyklu ma w planie te same
+parametry (nazwa, godziny, ECTS, egzamin), korzysta z karty pobranej dla nowszego cyklu.
+
+```powershell
+# spis KRK (wydziały, kierunki, bloki, kody kart) → data/raw/krk/spis-<rok>.json
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia spis
+# strony planów aktywnych roczników (wszystkie wydziały albo wybrane)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia plany --wydzialy E F
+# karty przedmiotów z planów wybranych wydziałów (najpierw przedmioty z bieżących semestrów)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia karty --wydzialy E F
+# słownik programów USOS → kierunki KRK (metody publiczne USOS API)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia usos
+# część 1 programów z uchwał Senatu (corpus/programy.yaml) → data/raw/programy/programy.json, raport reports/programy.md
+.\.venv\Scripts\python.exe -I -m prz_asystent.programs pobierz
+.\.venv\Scripts\python.exe -I -m prz_asystent.programs buduj
+# magazyn data/studia.sqlite z pobranych plików (raport: reports/studia.md) i podgląd kierunku
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia buduj
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia pokaz informatyka
+```
+
+W odpowiedziach magazyn daje:
+- kartę „Program studiów” (pytania o semestry, ECTS, godziny, praktykę);
+- godziny do opłaty za powtarzanie zajęć;
+- kartę „Karta przedmiotu” (zaliczenie, egzamin, literatura, koordynator i prowadzący, wymagania, treści) z sekcjami
+  w panelu bocznym i linkiem do KRK.
+
+Profil z USOS wskazuje kierunek po id programu. Blok (specjalność) osoba wybiera w panelu „Twoje studia”.
+
+## Stan danych
+
+Osobna strona pokazuje, co asystent ma już pobrane, a czego brakuje do planu rozbudowy
+(`corpus/plan-dokumentow.yaml`, opis w `reports/plan-rozbudowy-dokumentow.md`). Stan liczy się na żywo przy każdym
+odświeżeniu z tych źródeł:
+- korpusu prawnego;
+- spisu KRK;
+- magazynu studiów `data/studia.sqlite` (plany, karty, programy z uchwał).
+
+Strona nie ładuje modeli, nie wymaga logowania i tylko czyta pliki. Historii rozmów nie czyta.
+
+```powershell
+# lokalnie: http://127.0.0.1:8003
+.\.venv\Scripts\python.exe -I -m prz_asystent.status
+```
+
+W kontenerach deweloperskich działa jako usługa `stan` (`deploy/docker-compose.dev.yml`) pod adresem
+http://127.0.0.1:8003. Port zmienia zmienna `STAN_PORT`.
+
 ## Pytania testowe i ewaluacja
 
 ```powershell
@@ -134,8 +201,13 @@ za serwerem pośredniczącym `TRUST_FORWARDED_FOR=true`, opis w `.env.example`).
 
 Najważniejsze endpointy: `POST /api/pytanie` (odpowiedź w JSON), `POST /api/pytanie/strumien` (zdarzenia SSE:
 `kolejka`, `etap`, `szkic`, `odpowiedz`, `blad`, `koniec`), `GET /api/przepis`, `GET /api/przepis/historia`,
-`GET /api/os-czasu`. Treść żądania: `{"pytanie": "…", "dzien": "2026-10-27", "historia": [{"pytanie": "…",
+`GET /api/os-czasu`, `GET` i `POST /api/profil` (profil „Twoje studia”). Treść żądania: `{"pytanie": "…", "dzien": "2026-10-27", "historia": [{"pytanie": "…",
 "rodzaj": "dopytanie"}]}`. Dziennik zapytań (bez danych identyfikujących) trafia do `data/logs`.
+
+Przy logowaniu kontem USOS aplikacja prosi o zgodę na zakres `studies` (`USOS_SCOPES`). Po zgodzie profil studiów
+(rola, kierunek, wydział, stopień, forma, cykl) trafia do podpisanego ciasteczka. Bez zgody albo pod
+`/logowanie?studia=0` logowanie działa bez profilu. Z profilu korzystają rocznik w odpowiedzi, karta „Program studiów”
+i wyliczenie opłaty za powtarzanie zajęć. Dane z pytania zawsze mają pierwszeństwo.
 
 Na serwerze całość (Bielik i aplikacja) startuje i zatrzymuje się jednym poleceniem z katalogu `deploy/`:
 `docker compose up -d --build` i `docker compose down` (szczegóły wdrożenia: Etap 10).

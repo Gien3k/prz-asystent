@@ -2114,6 +2114,29 @@
   text_layer: true
   path: data/raw/bip/akty-prawne_uchwaly-senatu_2019_27062019/statut_politechniki_rzeszowskiej_im_ignacego_lukasiewicza.pdf
   sha256: 613dff86dba66c8972042bf600556c5dfecbeba9c46fed765857fba1fd017265
+- id: potwierdzanie-efektow/51_uchwala_w_sprawie_potwierdzenia_efektow_uczenia_sie
+  work: potwierdzanie-efektow
+  source: bip
+  origin: /akty-prawne/uchwaly-senatu/2019/27062019
+  filename: 51_uchwala_w_sprawie_potwierdzenia_efektow_uczenia_sie.pdf
+  labels:
+  - Uchwała nr 51/2019
+  - Uchwała w sprawie dostosowania organizacji potwierdzania efektów uczenia się do wymagań określonych w ustawie Prawo o
+    szkolnictwie wyższym i nauce
+  role: akt_bazowy
+  act_kind: uchwała
+  act_number: 51/2019
+  act_date: '2019-06-27'
+  effective_clauses:
+  - wchodzi w życie z dniem podjęcia
+  effective_from: '2019-06-27'
+  pages: 14
+  text_layer: true
+  path: data/raw/bip/akty-prawne_uchwaly-senatu_2019_27062019/51_uchwala_w_sprawie_potwierdzenia_efektow_uczenia_sie.pdf
+  sha256: f05269c6c274201a704e0c8aeae49ecbe440277b3c8cec1153663b9525e750a8
+  note: Plik na stronie posiedzenia Senatu nie ma daty w opisie; uchwała z 27 czerwca 2019 r. wchodzi w życie z dniem podjęcia
+    (§ końcowy). Później nie była zmieniana (stan BIP z 9.11.2026).
+  verified: true
 - id: statut/uchwala_nr_13_2021
   work: statut
   source: bip
@@ -7718,3 +7741,47 @@
   path: data/raw/eli/DU_2004_2135/D20042135Lj.pdf
   sha256: bbd8951df737ba966210b64ed317b2ba4e246f1e02a4dc7b9f9e1b6bb5335ba5
   note: 'wyciąg: tekst ujednolicony Kancelarii Sejmu, stan na 2026-10-27, bez wcześniejszych brzmień'
+- id: zasady-programow/uchwala_nr_29_2025
+  work: zasady-programow
+  source: bip
+  origin: /akty-prawne/uchwaly-senatu/2025/24042025-r
+  filename: uchwala_nr_29_2025.pdf
+  labels:
+  - Uchwała Senatu nr 29/2025
+  - w sprawie zasad ustalania programu studiów oraz tworzenia i znoszenia studiów na określonym kierunku, poziomie i profilu
+    na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza
+  role: akt_bazowy
+  act_kind: uchwała
+  act_number: 29/2025
+  organ: Senat
+  act_date: '2025-04-24'
+  effective_clauses:
+  - wchodzi w życie z dniem podjęcia i ma zastosowanie do programów studiów ustalanych dla cykli kształcenia rozpoczynających
+    się od roku akademickiego 2025/2026
+  effective_from: '2025-04-24'
+  pages: 13
+  text_layer: true
+  path: data/raw/bip/akty-prawne_uchwaly-senatu_2025_24042025-r/uchwala_nr_29_2025.pdf
+  sha256: dafa2a05d85e97bdc14ccb5126ce2beeaa909b7a773af1feb0e6d0ec982854ff
+- id: karta-obiegowa/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz
+  work: karta-obiegowa
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/do-pobrania
+  filename: zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz.pdf
+  labels:
+  - zarządzenie Rektora nr 108/2021 z dnia 17 listopada 2021
+  - 'W naszej uczelni obowiązuje elektroniczna karta obiegowa ( ). Elektroniczną obiegówkę wystawia pracownik dziekanatu.
+    Stan wypełnienia obiegówki można sprawdzić po zalogowaniu się na stronie USOSWeb (Zakładka: "DLA WSZYSTKICH" -> "MOJE
+    OBIEGÓWKI").'
+  role: akt_bazowy
+  act_kind: zarządzenie
+  act_number: 108/2021
+  organ: Rektor
+  act_date: '2021-11-17'
+  effective_clauses:
+  - wchodzi w życie z dniem podpisania
+  effective_from: '2021-11-17'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_do-pobrania/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz.pdf
+  sha256: 644f01580d79eda11b9ae2d14db5b7adb5a001e2c61405ebabed9d842db43ff2

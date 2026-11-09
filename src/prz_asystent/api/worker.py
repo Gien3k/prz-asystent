@@ -30,6 +30,7 @@ class Job:
     events: asyncio.Queue = field(default_factory=asyncio.Queue)
     owner: str | None = None  # konto, do którego historii trafi wymiana
     conversation: str | None = None  # rozmowa w historii (brak: aplikacja bez logowania)
+    profile: Any = None  # profil studiów z USOS (prz_asystent.profile.Profile) albo None
 
     def emit(self, event: str, data: dict[str, Any]) -> None:
         """Zdarzenie dla przeglądarki; bezpieczne z wątku roboczego."""

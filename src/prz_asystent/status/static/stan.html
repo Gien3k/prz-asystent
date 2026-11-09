@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stan danych — asystent regulaminów PRz</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23234b8d'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='white'%3E%C2%A7%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/fonts/fonts.css">
+  <link rel="stylesheet" href="/static/stan.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <h1>Stan danych</h1>
+        <p class="lead">Co asystent ma już pobrane, a czego jeszcze brakuje do planu rozbudowy. Liczone na żywo z plików
+          projektu przy każdym odświeżeniu.</p>
+      </div>
+      <div class="top-actions">
+        <p class="stamp" id="stamp" aria-live="polite">Liczę…</p>
+        <button type="button" id="refresh" class="button">Odśwież</button>
+      </div>
+    </div>
+    <nav class="sections" aria-label="Sekcje">
+      <a href="#akty">A. Akty</a>
+      <a href="#programy">B. Programy z BIP</a>
+      <a href="#kierunki">C. Kierunki w KRK</a>
+      <a href="#wydzialy">D. Wydziały</a>
+      <a href="#integracje">E–F. Integracje</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ledger" aria-labelledby="ledger-title">
+      <h2 id="ledger-title" class="visually-hidden">Podsumowanie</h2>
+      <ol id="ledger" class="ledger-list"></ol>
+      <p class="legend">
+        <span><i class="dot jest"></i>jest</span>
+        <span><i class="dot czesciowo"></i>częściowo</span>
+        <span><i class="dot brak"></i>brak</span>
+        <span><i class="dot nieznane"></i>sekcja nieustalona</span>
+        <span><i class="dot link"></i>tylko link (nie pobieramy)</span>
+        <span><i class="dot pominiete"></i>pominięte (decyzja)</span>
+      </p>
+    </section>
+
+    <section id="akty" class="block">
+      <h2>A. Akty ogólnouczelniane</h2>
+      <p class="note" id="akty-note"></p>
+      <h3>Do dodania</h3>
+      <div class="table-wrap"><table id="akty-brak">
+        <thead><tr><th scope="col">Stan</th><th scope="col">Akt</th><th scope="col">Po co</th><th scope="col">Źródło</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <details class="fold">
+        <summary id="akty-mamy-summary">Są w korpusie</summary>
+        <div class="table-wrap"><table id="akty-mamy">
+          <thead><tr><th scope="col">Stan</th><th scope="col">Dzieło</th><th scope="col" class="num">Dokumenty</th>
+            <th scope="col" class="num">Przepisy obowiązujące</th><th scope="col">Najnowszy akt</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </details>
+    </section>
+
+    <section id="programy" class="block">
+      <h2>B. Programy studiów z uchwał Senatu (BIP)</h2>
+      <p class="note">Część 1 programów i podstawa prawna z uchwał Senatu — tylko dla cyklu 2026/2027 (starsze cykle
+        mają plany z KRK). „Pokrycie” to warianty kierunków (stopień i forma) ze spisu KRK z danymi z uchwały.</p>
+      <div class="table-wrap"><table id="programy-cykle">
+        <thead><tr><th scope="col">Stan</th><th scope="col">Cykl</th><th scope="col">Posiedzenia Senatu</th>
+          <th scope="col" class="num">Programy w magazynie</th><th scope="col">Pokrycie wariantów</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <details class="fold" id="pominiete-fold">
+        <summary id="pominiete-summary">Pominięte pliki</summary>
+        <ul id="pominiete" class="plain-list"></ul>
+      </details>
+    </section>
+
+    <section id="kierunki" class="block">
+      <h2>C. Kierunki w KRK: plany, karty przedmiotów, programy</h2>
+      <p class="note" id="krk-note"></p>
+      <div class="filters" role="group" aria-label="Filtr kierunków">
+        <div class="chips" id="chips"></div>
+        <label class="search"><span class="visually-hidden">Szukaj kierunku</span>
+          <input type="search" id="search" placeholder="Szukaj kierunku" autocomplete="off"></label>
+      </div>
+      <div class="table-wrap matrix-wrap"><table id="matrix" class="matrix">
+        <thead><tr>
+          <th scope="col">Kierunek</th><th scope="col">Stopnie i formy</th>
+          <th scope="col" class="cycle-head">2023/24</th><th scope="col" class="cycle-head">2024/25</th>
+          <th scope="col" class="cycle-head">2025/26</th><th scope="col" class="cycle-head">2026/27</th>
+          <th scope="col">Zagadnienia dyplomowe</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p class="note small">W komórce cyklu: plany bloków, karty przedmiotów i programy z BIP (pobrane / potrzebne).
+        Kreska — w tym cyklu nie studiuje żaden rocznik tego kierunku.</p>
+    </section>
+
+    <section id="wydzialy" class="block">
+      <h2>D. Dokumenty wydziałowe</h2>
+      <p class="note">Sekcje stron wydziałów dla studentów. Pozycja jest pobrana, gdy w <code>corpus/sources.yaml</code>
+        jest dzieło z polami <code>wydzial</code> i <code>kategoria</code> i ma dokumenty w korpusie.</p>
+      <div class="table-wrap"><table id="wydzialy-grid" class="grid">
+        <thead></thead>
+        <tbody></tbody>
+      </table></div>
+    </section>
+
+    <section id="integracje" class="block">
+      <h2>E. Integracje i słowniki</h2>
+      <ul id="integracje-list" class="status-list"></ul>
+      <h2 class="sub">F. Poza modułem planów KRK</h2>
+      <ul id="poza-list" class="status-list"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Plan: <code>corpus/plan-dokumentow.yaml</code>. Opis i uzasadnienie:
+      <code>reports/plan-rozbudowy-dokumentow.md</code>. Spis KRK:
+      <code>python -I -m prz_asystent.studia spis</code>, magazyn: <code>python -I -m prz_asystent.studia buduj</code>.</p>
+  </footer>
+  <script src="/static/stan.js"></script>
+</body>
+</html>

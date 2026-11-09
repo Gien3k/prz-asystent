@@ -220,6 +220,13 @@ def check(draft: Draft, listed: list[Source], context: str,
         # pytanym poziomie studiów ma kreskę. `context` zaczyna się od pytania.
         to_repair += course_problems(context, text, cited)
         text = attach_markers(text, cited, citations, [period for period, _ in periods or []], context)
+    else:
+        # Odpowiedź o opłacie z profilem studiów przechodziła bez przepisów (karta programu), więc bez podstawy
+        # prawnej: wyliczenie sprawdzamy i tak, a o przepisy wyliczenia prosimy.
+        fee = [hint for hint in hints or [] if hint.kind == "oplata"]
+        to_repair += hint_problems(text, fee, citations)
+        to_repair += [f"powołaj się na przepisy wyliczenia: stawka godzinowa z tabeli [{hint.number}] i zasada "
+                      "liczenia opłaty — numery przepisów podaje wskazówka przy pytaniu" for hint in fee if hint.number]
     return Checked(text, dict(sorted(citations.items())), to_repair, notes)
 
 
@@ -299,6 +306,17 @@ def hint_problems(text: str, hints: list[Hint], citations: dict[int, str | None]
                 problems.append(f"pytanie nie wskazuje, czy chodzi o studenta, czy doktoranta, a przepisy [{hint.number}] "
                                 f"i {marks} regulują to osobno: odpowiedz krótko osobno dla studentów i dla doktorantów, "
                                 "z numerami przepisów")
+        elif hint.kind == "oplata":
+            problems += fee_problems(text, hint)
+        elif hint.kind == "program" and hint.lead:
+            # Kierunek ma w programie swój profil; przepisy o drugim profilu (np. praktyki co najmniej 6 miesięcy na
+            # profilu praktycznym) go nie dotyczą.
+            other = {"ogólnoakademicki": "praktyczn", "praktyczny": "ogólnoakademick"}.get(hint.lead)
+            if other and re.search(rf"\bprofil\w*\s+{other}", text, re.IGNORECASE):
+                problems.append(f"program studiów z pytania ma profil {hint.lead}: nie podawaj zasad ani wymagań "
+                                f"dla innego profilu studiów — usuń to zdanie albo napisz, że dotyczy innego profilu")
+        elif hint.kind == "przedmiot":
+            problems += course_card_problems(text, hint)
         elif hint.kind == "dochod":
             # Kwota i przedział są w tabeli progów: bez odwołania do niej liczby nie mają podstawy (dokument
             # „Dochód uprawniający…” podaje tylko próg, a model cytował go przy kwocie z tabeli).
@@ -307,6 +325,74 @@ def hint_problems(text: str, hints: list[Hint], citations: dict[int, str | None]
                 problems.append(f"podaj kwotę wyliczoną z tabeli progów w przepisie [{hint.number}]: "
                                 f"{' / '.join(hint.expected)} zł (wskazówka przy pytaniu), z odwołaniem [{hint.number}]"
                                 f"{quote}")
+    return problems
+
+
+# Zasady z regulaminu studiów, których karta przedmiotu zwykle nie podaje („jeden termin poprawkowy”, „wgląd do pracy
+# w ciągu 3 dni”): w odpowiedzi opartej na karcie tylko z odwołaniem do przepisu z listy.
+_RULES = re.compile(r"\bpoprawk\w*|\bpoprawkow\w*|\btermin\w*\s+(?:zasadnicz|poprawk|egzamin)\w*|\bwgląd\w*|\bsesj\w*"
+                    r"|\bkomisyjn\w*|\bregulamin\w*|\bdwóch\s+terminów|\bdrugi\w*\s+termin\w*", re.IGNORECASE)
+_SENTENCES = re.compile(r"[^.!?\n]+[.!?]?")
+
+
+def _unsupported_rules(text: str, hint: Hint) -> list[str]:
+    """Zdania z zasadą regulaminową (poprawka, termin, sesja, wgląd) bez odwołania do przepisu i bez podstawy
+    w karcie przedmiotu (`basis`: same dane karty; polecenie we wskazówce wymienia „poprawki” i „wgląd”)."""
+    card = (hint.basis or hint.text).lower()
+    found = []
+    for sentence in _SENTENCES.findall(text):
+        if _MARKER.search(sentence):
+            continue
+        rule = _RULES.search(sentence)
+        if rule and rule.group(0).lower()[:6] not in card:
+            found.append(" ".join(sentence.split()))
+    return found
+
+
+def course_card_problems(text: str, hint: Hint) -> list[str]:
+    """Odpowiedź z karty przedmiotu (answering/subjects.py): zasada regulaminowa bez podstawy — model dopisywał je
+    z pamięci („student ma prawo do jednego terminu poprawkowego”)."""
+    return [f"zdanie „{sentence[:120]}” podaje zasadę, której nie ma w karcie przedmiotu, bez odwołania do przepisu: "
+            "usuń je albo powołaj się na przepis z listy z jego numerem" for sentence in _unsupported_rules(text, hint)]
+
+
+def strip_course_rules(text: str, hint: Hint) -> tuple[str, list[str]]:
+    """Odpowiedź bez zdań z zasadą regulaminową bez podstawy (po poprawce, gdy model ich nie usunął)."""
+    removed = _unsupported_rules(text, hint)
+    for sentence in removed:
+        text = re.sub(r"\s*" + re.escape(sentence).replace(r"\ ", r"\s+"), "", text, count=1)
+    return text.strip(), removed
+
+
+# Kwota w złotych w odpowiedzi („1620 zł”, „1 620,00 zł”, „27 zł za godzinę”).
+_MONEY = re.compile(r"(\d{1,3}(?:[  ]\d{3})+|\d+)(?:[,.](\d{1,2}))?\s*(?:zł|złotych|PLN)\b", re.IGNORECASE)
+# Opłata liczona od punktów ECTS („5 ECTS × …”, „za każdy punkt ECTS”, „… zł za punkt”).
+_PER_ECTS = re.compile(r"\bECTS\s*[×x*]|[×x*]\s*\d+\s*(?:punkt\w*\s+)?ECTS|\bza\s+(?:każdy\s+|1\s+)?punkt\w*(?:\s+ECTS)?\b"
+                       r"|zł\w*\s+za\s+(?:każdy\s+)?punkt", re.IGNORECASE)
+
+
+def missing_amounts(text: str, hint: Hint) -> list[str]:
+    """Kwoty wyliczone w kodzie (answering/fees.py), których odpowiedź nie podaje."""
+    found = numbers(text)
+    return [value for value in hint.expected if _canonical(value) not in found]
+
+
+def fee_problems(text: str, hint: Hint) -> list[str]:
+    """Kontrola liczb w odpowiedzi o opłatę za powtarzanie (wyliczenie w answering/fees.py): wyliczone kwoty muszą
+    paść, inne kwoty w złotych nie mogą (poza stawkami i kwotami z wyliczenia), a opłata nie może zależeć od ECTS."""
+    problems = []
+    found = {_canonical((amount + ("," + cents if cents else "")).replace(" ", "").replace(" ", ""))
+             for amount, cents in _MONEY.findall(text)}
+    allowed = set(map(_canonical, hint.allowed))
+    if missing_amounts(text, hint):
+        problems.append("podaj kwotę wyliczoną we wskazówce przy pytaniu (liczba godzin × stawka godzinowa): "
+                        + ", ".join(f"{value} zł" for value in hint.expected))
+    if allowed and (other := sorted(found - allowed)):
+        problems.append(f"kwoty {', '.join(f'{value} zł' for value in other)} nie wynikają z wyliczenia opłaty "
+                        "(liczba godzin × stawka godzinowa ze wskazówki przy pytaniu): podaj tylko kwoty z wyliczenia")
+    if _PER_ECTS.search(text):
+        problems.append("opłata za powtarzanie zajęć nie zależy od punktów ECTS (zasady pobierania opłat, § 16): "
+                        "nie licz jej od ECTS — tylko liczba godzin × stawka godzinowa")
     return problems
 
 

@@ -182,6 +182,20 @@ works:
     # pkt 3, art. 66 ust. 2), składka i prawo do świadczeń po studiach (art. 67), początek i koniec obowiązku
     # (art. 73 pkt 4), zgłoszenie przez uczelnię (art. 75 ust. 4). Art. 86 ust. 1 pkt 6 jest dziś uchylony.
     units: [art3/ust2/pkt1, art5/pkt3, art66/ust1/pkt20, art66/ust2, art67/ust1, art67/ust5, art73/pkt4, art75/ust4]
+  # Rozbudowa: akty z sekcji A planu (reports/plan-rozbudowy-dokumentow.md). Zarządzeń 122/2020 (USZJK) i 19/2023
+  # (przechowywanie prac) nie ma w BIP — BIP nie publikuje zarządzeń Rektora — więc ich nie dodajemy.
+  karta-obiegowa:
+    title: Elektroniczna karta obiegowa studenta Politechniki Rzeszowskiej (zarządzenie Rektora nr 108/2021)
+    short: Elektroniczna karta obiegowa  # w aplikacji
+    versioning: czas
+  potwierdzanie-efektow:
+    title: Organizacja potwierdzania efektów uczenia się na Politechnice Rzeszowskiej — dostosowanie do ustawy Prawo o szkolnictwie wyższym i nauce (uchwała Senatu nr 51/2019)
+    short: Potwierdzanie efektów uczenia się  # w aplikacji
+    versioning: czas
+  zasady-programow:
+    title: Zasady ustalania programu studiów oraz tworzenia i znoszenia studiów na określonym kierunku, poziomie i profilu na Politechnice Rzeszowskiej (uchwała Senatu nr 29/2025)
+    short: Zasady tworzenia programów studiów  # w aplikacji
+    versioning: czas
 
 bip_pages:
   - path: /akty-prawne/regulaminy/regulaminy-studiow
@@ -211,6 +225,17 @@ bip_pages:
     rules:
       - match: 49_uchwala|statut_politechniki
         work: statut
+      # Potwierdzanie efektów uczenia się (uchwała 51/2019) — sama uchwała z zasadami, bez zmian do dziś.
+      - match: ^51_uchwala_w_sprawie_potwierdzenia
+        work: potwierdzanie-efektow
+        role: akt_bazowy
+    skip_unmatched: true
+  # Zasady projektowania programów studiów (uchwała 29/2025).
+  - path: /akty-prawne/uchwaly-senatu/2025/24042025-r
+    rules:
+      - match: ^uchwala_nr_29_2025
+        work: zasady-programow
+        role: akt_bazowy
     skip_unmatched: true
   - path: /akty-prawne/uchwaly-senatu/2021/29042021
     rules:
@@ -595,6 +620,14 @@ bip_pages:
       - match: ^zarzadzenie_nr_105_rektora
         work: dyscyplinarne
         role: zalacznik
+    skip_unmatched: true
+  # Elektroniczna karta obiegowa (zarządzenie Rektora nr 108/2021): plik ogólnouczelniany na stronie WEiI „do pobrania”
+  # (formularze wydziału z tej strony wejdą osobno, jako wykaz).
+  - url: https://weii.prz.edu.pl/studenci/do-pobrania
+    rules:
+      - match: ^zarzadzenie_nr_108_rektora
+        work: karta-obiegowa
+        role: akt_bazowy
     skip_unmatched: true
 
 eli_acts:

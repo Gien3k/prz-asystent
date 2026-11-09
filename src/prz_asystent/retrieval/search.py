@@ -158,7 +158,8 @@ class Searcher:
         if name is not None:
             self.reranker = Reranker(name, self.models_dir, self.device)
 
-    def search(self, question: str, day: date, cohort: str | None = None) -> SearchResult:
+    def search(self, question: str, day: date, cohort: str | None = None, group: str | None = None) -> SearchResult:
+        """`group`: grupa osób z profilu studiów (USOS) — gdy pytanie samo nie wskazuje grupy."""
         config, clock = self.config, Clock()
         expansions = self.glossary.expand(question) if config.glossary else []
         query = expanded_query(question, expansions)
@@ -192,7 +193,7 @@ class Searcher:
         candidates = list(dict.fromkeys(index for index in suggested + fused if index not in forced))
         candidates = candidates[: config.candidates + len(suggested)]
         scores: dict[int, float] = {}
-        asked = self.groups.asked(question) if config.groups else set()
+        asked = (self.groups.asked(question) or ({group} if group else set())) if config.groups else set()
         rival_indices: list[int] = []
         if self.reranker is not None and candidates:
             passages = [self.passage(self.catalog.entries[index]) for index in candidates]

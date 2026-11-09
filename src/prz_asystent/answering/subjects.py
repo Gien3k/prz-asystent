@@ -1,0 +1,216 @@
+"""Karta „Karta przedmiotu”: pytania o przedmiot z planu studiów — zaliczenie i ocenianie, egzamin, literatura,
+koordynator i prowadzący, wymagania wstępne, treści, efekty, nakład pracy — oraz pytania przekrojowe („na którym
+przedmiocie są sieci neuronowe?”).
+
+Program bierzemy z pytania albo profilu (z blokiem/specjalnością), przedmiot dopasowujemy po nazwie w planie, a kartę
+czytamy z magazynu studiów (albo pobieramy w locie z KRK). Karta to nie przepis: model dostaje jej sekcje jako
+wskazówkę, a aplikacja pokazuje osobną kartę z odnośnikiem do KRK.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field, replace
+
+from ..programs.match import Studies, matching_courses, programs_for, without_program
+from .hints import Hint
+from ..studia.karta import SECTION_NAMES
+from ..studia.store import CardRow, CourseRow, Hit, ProgramRow, Studia
+
+# Co pytanie chce wiedzieć o przedmiocie → sekcje karty (pierwsza pasująca grupa wygrywa kolejnością w tekście).
+INTENTS: list[tuple[str, re.Pattern[str], tuple[str, ...]]] = [
+    ("prowadzący", re.compile(r"\bkoordynator\w*|\bprowadz(?:i|ą|ący|ącego|ącym|ąca|ące)\b|\bwykładow\w*"
+                              r"|\bkto\s+(?:uczy|wykłada|prowadzi|ma\s+zajęcia)|\bkonsultacj\w*", re.I),
+     ("prowadzacy",)),
+    ("literatura", re.compile(r"\bliteratur\w*|\bpodręcznik\w*|\blektur\w*|\bksiąż\w*|\bbibliografi\w*", re.I),
+     ("literatura",)),
+    ("wymagania", re.compile(r"\bwymagani\w*\s+wstępn\w*|\bco\s+trzeba\s+(?:umieć|znać)\s+przed", re.I), ("wymagania",)),
+    ("efekty", re.compile(r"\befekt\w*\s+uczenia", re.I), ("efekty",)),
+    ("nakład", re.compile(r"\bnakład\w*\s+pracy|\bile\s+(?:czasu|godzin)\s+(?:nauki|pracy\s+własnej)", re.I),
+     ("naklad",)),
+    ("treści", re.compile(r"\btreści\b|\btemat\w*|\bczego\s+(?:się\s+)?uczy|\bo\s+czym\s+(?:jest|są)|\bczym\s+się\s+"
+                          r"zajmuj|\bco\s+(?:jest|będzie)\s+na\b|\bzakres\w*\s+materiał", re.I), ("tresci", "cel")),
+    ("zaliczenie", re.compile(r"\bzalicz\w*|\bzdać\b|\bzda(?:m|ję|nie)\b|\bocen\w*|\bkolokwi\w*|\begzamin\w*"
+                              r"|\bwarunk\w*\s+zaliczeni|\bpunktacj\w*|\bobecnoś\w*|\bmateriał\w*\s+pomocnicz", re.I),
+     ("ocenianie", "zadania")),
+]
+DEFAULT_SECTIONS = ("cel", "ocenianie", "prowadzacy")
+# Pytanie przekrojowe: który przedmiot uczy danej rzeczy (wyszukiwanie w kartach programu).
+_WHICH = re.compile(r"\bna\s+(?:jakim|którym|jakich|których)\s+przedmio\w*|\b(?:jaki|który|które|jakie)\s+przedmio\w*"
+                    r"|\bw\s+ramach\s+(?:jakiego|którego)\s+przedmiotu", re.I)
+_TRIGGER = re.compile(r"\bprzedmio\w*|\bkart\w*\s+przedmiotu|\bsylabus\w*|\bzajęci\w*\s+z\b", re.I)
+# Słowa pytania o przedmiot, które nie są nazwą ani treścią przedmiotu.
+_ASKING = {"przed", "zajęć", "zajęc", "koord", "prowa", "wykła", "konsu", "liter", "podrę", "lektu", "książ", "bibli",
+           "wymag", "wstęp", "efekt", "uczen", "nakła", "pracy", "treśc", "temat", "uczy", "czego", "czym", "zajmu",
+           "zalic", "zdać", "ocena", "oceny", "ocen", "kolok", "egzam", "warun", "punkt", "obecn", "mater", "pomoc",
+           "karta", "karty", "sylab", "jakim", "który", "którym", "jakie", "jaki", "które", "ramac", "kto", "jest",
+           "będzi", "trzeb", "umieć", "znać", "musz", "mogę", "można", "chcę", "zakre", "którą", "jaką", "studi",
+           "kieru", "semes", "godzi", "ects", "dużo", "ile"}
+MAX_CARDS = 2
+SECTION_LIMIT = 1600
+
+
+def asks_course(question: str) -> bool:
+    """Pytanie o przedmiot: o jego zaliczenie, prowadzącego, literaturę, treści… albo który przedmiot czegoś uczy."""
+    return bool(_WHICH.search(question) or _TRIGGER.search(question)
+                or any(pattern.search(question) for _, pattern, _ in INTENTS))
+
+
+def wanted_sections(question: str) -> tuple[list[str], list[str]]:
+    """(sekcje karty, nazwy intencji) dla pytania; bez wskazówki — cel, ocenianie i prowadzący."""
+    found: list[tuple[int, str, tuple[str, ...]]] = []
+    for name, pattern, sections in INTENTS:
+        match = pattern.search(question)
+        if match:
+            found.append((match.start(), name, sections))
+    if not found:
+        return list(DEFAULT_SECTIONS), []
+    sections: list[str] = []
+    for _, _, keys in sorted(found):
+        sections += [key for key in keys if key not in sections]
+    return sections, [name for _, name, _ in sorted(found)]
+
+
+@dataclass
+class SubjectCard:
+    """Przedmiot z planu i jego karta (albo brak karty — wtedy same dane z planu)."""
+
+    program: ProgramRow
+    course: CourseRow
+    card: CardRow | None
+    sections: list[str]
+    snippet: str | None = None  # fragment z wyszukiwania (pytanie przekrojowe)
+
+
+@dataclass
+class Subjects:
+    cards: list[SubjectCard] = field(default_factory=list)
+    intents: list[str] = field(default_factory=list)
+    searched: bool = False  # pytanie przekrojowe (wyszukiwanie w kartach programu)
+    program: ProgramRow | None = None
+
+
+def _content_words(question: str, exclude: str | None) -> list[str]:
+    text = without_program(question, exclude)
+    words = []
+    for word in re.findall(r"[^\W\d_]{4,}", text.lower()):
+        if word[:5] in _ASKING or word in _ASKING or word[:4] in _ASKING:
+            continue
+        words.append(word)
+    return words
+
+
+def _program(store: Studia, found: Studies) -> ProgramRow | None:
+    rows = programs_for(found, store)
+    if not rows:
+        return None
+    return next((row for row in rows if row.form == "stacjonarne"), rows[0])
+
+
+def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = True) -> Subjects | None:
+    """Karty przedmiotów dla pytania; None, gdy pytanie nie dotyczy przedmiotu z programu."""
+    if not asks_course(question) or not found.name:
+        return None
+    if not found.cycle:
+        cycles = sorted({row.cycle for row in store.find(found.name, code=found.code)})
+        if not cycles:
+            return None
+        found = replace(found, cycle=cycles[-1])
+    program = _program(store, found)
+    if program is None:
+        return None
+    sections, intents = wanted_sections(question)
+    courses = program.courses_in(found.block)
+    result = Subjects(intents=intents, program=program)
+    if _WHICH.search(question):
+        words = _content_words(question, found.name)
+        hits: list[Hit] = store.search(words, courses, program.cycle, limit=3) if words else []
+        by_mk = {course.mk: course for course in courses if course.mk}
+        for hit in hits:
+            course = by_mk.get(hit.mk)
+            if course is not None:
+                result.cards.append(SubjectCard(program, course, store.card(hit.mk, program.cycle, fetch=False),
+                                                ["cel", "tresci"], hit.snippet))
+        result.searched = True
+        return result if result.cards else None
+    view = replace(program, courses=courses)
+    matched = [course for course in matching_courses(question, view, exclude=found.name)
+               if _strong(question, course, found.name)]
+    if not matched:
+        return None
+    unique: dict[str, CourseRow] = {}
+    for course in matched:
+        unique.setdefault(course.mk or course.name, course)
+    for course in list(unique.values())[:MAX_CARDS]:
+        card = store.card(course.mk, program.cycle, course.card_format, fetch=fetch) if course.mk else None
+        result.cards.append(SubjectCard(program, course, card, sections))
+    return result
+
+
+def _strong(question: str, course: CourseRow, exclude: str | None) -> bool:
+    """Dopasowanie po nazwie wystarczająco pewne na kartę: co najmniej połowa wyrazów nazwy przedmiotu w pytaniu
+    albo dwa wspólne wyrazy (pojedyncze słowa intencji — „egzamin”, „prowadzący” — się nie liczą)."""
+    asked = {word[:5] for word in _content_words(question, exclude)}
+    own = {word[:5] for word in re.findall(r"[^\W\d_]{3,}", course.name.lower()) if len(word) >= 3}
+    own -= {"oraz", "dla", "the", "and"}
+    if not own:
+        return False
+    common = {word for word in own if any(word.startswith(other) or other.startswith(word) for other in asked
+                                          if len(other) >= 3)}
+    return len(common) >= 2 or len(common) / len(own) >= 0.5
+
+
+def _hours(course: CourseRow) -> str:
+    parts = [f"{label} {hours}" for label, hours in (("wykład", course.lecture), ("ćwiczenia", course.exercises),
+                                                       ("laboratorium", course.laboratory),
+                                                       ("projekt/seminarium", course.project)) if hours]
+    return f"{course.hours} godz. ({', '.join(parts) or 'bez godzin'})"
+
+
+SUBJECT_INSTRUCTION = (
+    "Jeśli te dane odpowiadają na pytanie, oprzyj na nich odpowiedź (nazwiska, formy zaliczenia, tytuły książek, "
+    "semestr z planu studiów — dokładnie jak w karcie) i nie dopisuj przepisów z listy, które o nich nie mówią. Nie "
+    "dodawaj zasad z regulaminu studiów (terminy egzaminów, poprawki, wgląd do prac), których nie ma w karcie — chyba "
+    "że cytujesz je z przepisu z listy z jego numerem. Gdy odpowiedź wynika tylko z karty, zostaw listę przepisów "
+    "pustą, a podstawę oznacz jako pełną.")
+
+
+def subject_text(subjects: Subjects) -> str:
+    """Wskazówka dla modelu: dane z planu i wybrane sekcje kart (bez numeru przepisu) i polecenie, jak ich użyć."""
+    return subject_data(subjects) + "\n" + SUBJECT_INSTRUCTION
+
+
+def subject_hint(subjects: Subjects) -> Hint:
+    """Wskazówka „przedmiot”: kontrola zasad regulaminowych porównuje odpowiedź z samymi danymi karty — polecenie
+    wymienia „poprawki” i „wgląd do prac”, więc z nim każda taka zasada wyglądałaby na podaną w karcie."""
+    return Hint("przedmiot", subject_text(subjects), 0, basis=subject_data(subjects))
+
+
+def subject_data(subjects: Subjects) -> str:
+    """Dane z planu studiów i wybrane sekcje kart przedmiotów."""
+    lines = ["Dane z karty przedmiotu w KRK (to nie przepis z listy: nie wskazuj ich numerem przepisu; aplikacja pokaże "
+             "osobną kartę „Karta przedmiotu” z odnośnikiem do KRK)."]
+    if subjects.searched:
+        lines.append("Pytanie: który przedmiot programu tego dotyczy — wyniki wyszukiwania w kartach przedmiotów "
+                     "programu osoby (najlepiej pasujące najpierw):")
+    for item in subjects.cards:
+        course, program, card = item.course, item.program, item.card
+        lines.append(f"„{course.name}” — {program.name}, studia {program.level}, {program.form}, cykl {program.cycle}; "
+                     f"w planie studiów: semestr {course.semester}, {_hours(course)}, {course.ects:g} ECTS, "
+                     f"{course.assessment}" + (f", blok: {course.block}" if course.block else "") + ".")
+        if card is None:
+            lines.append("Karty tego przedmiotu nie udało się pobrać z KRK — podaj dane z planu i napisz, że "
+                         "szczegóły (zaliczenie, literatura, prowadzący) są w karcie przedmiotu w KRK.")
+            continue
+        if card.unit:
+            lines.append(f"Jednostka prowadząca: {card.unit}.")
+        if item.snippet:
+            lines.append(f"Dopasowany fragment karty: {item.snippet}")
+        for section in item.sections:
+            text = card.sections.get(section)
+            if not text:
+                continue
+            if len(text) > SECTION_LIMIT:
+                text = text[:SECTION_LIMIT].rsplit("\n", 1)[0] + "\n…"
+            lines.append(f"[{SECTION_NAMES.get(section, section)}]\n{text}")
+    return "\n".join(lines)

@@ -1,0 +1,32 @@
+# Programy studiów — magazyn strukturalny (tabele `programs` i `courses` w data/korpus.sqlite), POZA indeksem
+# wyszukiwania przepisów: efekty uczenia się i treści programowe zalałyby wyniki dla wszystkich pytań (audyt pokrycia,
+# sekcja 2). Z programu bierzemy tylko część 1 („Podstawowe informacje o kierunku”), praktyki i plan studiów.
+# Pobieranie i budowa: python -m prz_asystent.programs pobierz | buduj | pokaz.
+#
+# Każde posiedzenie Senatu: strona BIP i numery uchwał „w sprawie ustalenia programów studiów” (cykl kształcenia
+# z opisu uchwały). Program z uchwały późniejszej (np. 49/2026 zmieniająca 24/2026) zastępuje wcześniejszy dla tego
+# samego kierunku, stopnia i cyklu. Programy studiów podyplomowych (25–27/2026) pomijamy.
+posiedzenia:
+  - path: /akty-prawne/uchwaly-senatu/2026/30042026-r
+    # 21 i 22/2026 (nowoczesne materiały lotnicze): załączniki to skany bez tekstu.
+    uchwaly: [21, 22, 23, 24]
+    # Uchwała 23/2026 nie podaje wydziału; inżynierię wzornictwa przemysłowego (I stopnia) prowadzi Wydział Budowy
+    # Maszyn i Lotnictwa (uchwała 35/2026).
+    wydzialy: {23: Wydział Budowy Maszyn i Lotnictwa}
+  - path: /akty-prawne/uchwaly-senatu/2026/28-maja-2026-r
+    uchwaly: [34, 35, 36]
+  - path: /akty-prawne/uchwaly-senatu/2026/30062026
+    # 46/2026 (Wydział Chemiczny): załączniki 1–6 to skany bez warstwy tekstowej (ok. 58 MB) — budowa je pomija;
+    # załącznik 7 (technologia chemiczna, II stopień) ma tekst.
+    uchwaly: [46, 47, 48, 49, 50]
+
+# Ręczna kontrola z tekstem PDF (8.11.2026): część 1 (semestry, ECTS, godziny, tytuł), praktyka i wiersze wykazu zajęć
+# (pierwszy przedmiot każdego semestru, przedmiot z bloku albo do wyboru) — w raporcie reports/programy.md.
+weryfikacja:
+  - "Informatyka, I st., stacjonarne (47/2026): 7 sem., 210 ECTS, 2650 godz., inżynier, praktyka 160 godz. / 6 ECTS / sem. 5; Analiza matematyczna i algebra liniowa 30+45 = 75 godz., 6 ECTS, egzamin; Algorytmy i struktury danych 30+15+15 = 60; Bazy danych 30+15+15 = 60 — zgodne"
+  - "Elektrotechnika, I st., niestacjonarne (47/2026): 8 sem., 1630 godz.; Fizyczne podstawy techniki 1 15+10 = 25 godz., 5 ECTS; Elektroenergetyka 15+15+15 = 45, egzamin — zgodne z częścią niestacjonarną"
+  - "Automatyka i robotyka, II st. (47/2026): 3 sem., 90 ECTS, 1145 godz. z praktyką, praktyka 360 godz. / 18 ECTS / sem. 1 i 3; Automatyka przemysłowa - projekt 75 godz. w sem. 1 (6 ECTS) i 2 (5 ECTS) — zgodne"
+  - "Inżynieria i analiza danych, I st. (48/2026): 7 sem., 210 ECTS, 3395 godz. z praktyką (2675 zajęć + 720 praktyki), 20 ECTS praktyki w sem. 7 — zgodne"
+  - "Inżynieria w medycynie, I st. (48/2026): 7 sem., 2690 godz.; program nie podaje wymiaru praktyki w godzinach — 4 ECTS z wiersza „Praktyka zawodowa” (sem. 7); Fizyka I 45+45+15 = 105 godz., 8 ECTS — zgodne"
+  - "Matematyka, I st. (48/2026): 6 sem., 180 ECTS, 2265 godz., licencjat, praktyka 120 godz. / 4 ECTS / sem. 5; Analiza matematyczna 1 60+60 = 120 godz., 9 ECTS, egzamin — zgodne"
+  - "Matematyka, II st. (48/2026): 4 sem., 120 ECTS, 1500 godz., magister; Analiza funkcjonalna 30+30 = 60, 5 ECTS; Analiza ekonomiczno-finansowa (sem. 4) 30+30 = 60, 5 ECTS — zgodne"

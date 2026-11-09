@@ -36,3 +36,7 @@ deploy/.env
 # python -m prz_asystent.versions build. Część PDF-ów jest już tylko w web.archive.org: data/raw w kopii zapasowej.
 data/raw/
 data/korpus.sqlite
+
+# Magazyn studiów (plany i karty z KRK): odtwarzany z data/raw/krk poleceniem python -m prz_asystent.studia buduj;
+# karty pobrane w trakcie odpowiedzi trafiają też do data/raw/krk/karty
+data/studia.sqlite*

@@ -1,0 +1,189 @@
+# Plan rozbudowy danych — lista do odhaczania (opis i uzasadnienie: reports/plan-rozbudowy-dokumentow.md).
+# Plik edytowany ręcznie. Strona „Stan danych” (python -I -m prz_asystent.status, port 8003) porównuje go przy każdym
+# odświeżeniu ze stanem projektu:
+#   - akty: pozycja z `dzielo` (id z corpus/sources.yaml) jest „pobrana”, gdy dzieło ma dokumenty w data/korpus.sqlite;
+#   - programy z uchwał Senatu: programy z danymi z uchwał w magazynie studiów (data/studia.sqlite, `programy`)
+#     a warianty kierunków ze spisu KRK — tylko dla cykli z `uchwaly_programowe`;
+#   - kierunki, plany, karty, efekty: spis KRK (data/raw/krk/spis-<rok>.json, `python -I -m prz_asystent.studia
+#     spis`) a magazyn studiów data/studia.sqlite (tabele `plan`, `karty`, `efekty_kierunkowe`, `zagadnienia`);
+#   - dokumenty wydziałowe: dzieła z polami `wydzial` (skrót, np. WEiI) i `kategoria` (klucz z `kategorie`) w
+#     corpus/sources.yaml;
+#   - integracje i pozycje spoza KRK: `status` wpisany ręcznie (zrobione / czesciowo / brak / pominiete).
+# Pozycja z `pominiete: true` (albo statusem „pominiete”) to świadoma decyzja — nie wchodzi do liczby potrzebnych.
+
+# Rok rozpoczęcia cyklu → roczniki, które studiują w roku akademickim 2026/2027.
+cykle_aktywne:
+  pierwszego stopnia: ["2023", "2024", "2025", "2026"]
+  drugiego stopnia: ["2025", "2026"]
+  jednolite magisterskie: ["2022", "2023", "2024", "2025", "2026"]
+
+# Strony-aliasy wydziałów w KRK (te same bloki pod innym kodem): H → F, T i W → Z.
+krk_aliasy: {H: F, T: Z, W: Z}
+
+# A. Akty ogólnouczelniane, których brakuje w korpusie (znalezione 8.11.2026).
+akty:
+  - nazwa: Zarządzenie Rektora nr 108/2021 — elektroniczna karta obiegowa
+    dzielo: karta-obiegowa
+    po_co: pytanie kontrolne 20 z audytu („obiegówka”) kończyło się odmową
+    zrodlo: https://weii.prz.edu.pl/studenci/do-pobrania
+  - nazwa: Uchwała Senatu nr 51/2019 — potwierdzanie efektów uczenia się
+    dzielo: potwierdzanie-efektow
+    po_co: uznawanie efektów zdobytych poza studiami
+    zrodlo: https://bip.prz.edu.pl
+  - nazwa: Uchwała Senatu nr 29/2025 — zasady tworzenia programów studiów
+    dzielo: zasady-programow
+    po_co: konstrukcja programu (ECTS za praktyki, przedmioty do wyboru)
+    zrodlo: https://bip.prz.edu.pl
+  - nazwa: Zarządzenie Rektora nr 122/2020 — Uczelniany System Zapewniania Jakości Kształcenia
+    dzielo: jakosc-ksztalcenia
+    po_co: ankiety, hospitacje, weryfikacja efektów (raczej dla pracowników)
+    zrodlo: brak w BIP (BIP nie publikuje zarządzeń Rektora; 9.11.2026)
+    pominiete: true
+  - nazwa: Zarządzenie Rektora nr 19/2023 — przechowywanie prac etapowych
+    dzielo: przechowywanie-prac
+    po_co: „jak długo uczelnia przechowuje moje kolokwium”
+    zrodlo: brak w BIP (BIP nie publikuje zarządzeń Rektora; 9.11.2026)
+    pominiete: true
+  - nazwa: Wykaz formularzy ogólnouczelnianych (IOS, zwolnienie z opłat do Rektora)
+    dzielo: formularze-uczelniane
+    po_co: pytania „jaki wniosek złożyć”
+    zrodlo: strony wydziałów i Działu Nauczania
+
+# B. Uchwały Senatu z programami studiów (BIP). Decyzja (9.11.2026): plany wszystkich aktywnych cykli bierzemy z KRK,
+# a uchwał z lat 2023–2025 nie pobieramy; dla 2026/2027 zostaje powiązanie z uchwałami, które już są (część 1).
+uchwaly_programowe:
+  - cykl: "2026"
+    posiedzenia: 30.04.2026 (21–24), 28.05.2026 (34–36), 30.06.2026 (46–50)
+
+# D. Dokumenty wydziałowe: kategorie i sekcje stron wydziałów (null — brak sekcji pod typowym adresem, do ustalenia).
+kategorie:
+  formularze: {nazwa: Formularze i wnioski, do_bazy: wykaz (tytuł i link)}
+  praktyki: {nazwa: Praktyki, do_bazy: korpus z atrybutem wydziału}
+  praca_dyplomowa: {nazwa: Praca dyplomowa, do_bazy: korpus albo informacja jednostki}
+  egzamin_dyplomowy: {nazwa: Egzamin dyplomowy i zagadnienia, do_bazy: zagadnienia na kierunek}
+  wybory: {nazwa: Wybory specjalności i przedmiotów, do_bazy: informacja jednostki}
+  harmonogram: {nazwa: Harmonogram obron i egzaminów, do_bazy: informacja jednostki (bieżący semestr)}
+  dziekanat: {nazwa: Dziekanat, do_bazy: informacja jednostki}
+  rozklady: {nazwa: Rozkłady zajęć, do_bazy: tylko link, tylko_link: true}
+
+wydzialy:
+  - skrot: WBIŚiA
+    krk: B
+    nazwa: Wydział Budownictwa, Inżynierii Środowiska i Architektury
+    strona: https://wbisia.prz.edu.pl/studenci
+    sekcje:
+      formularze: https://wbisia.prz.edu.pl/studenci/dokumenty-do-pobrania
+      praktyki: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+      praca_dyplomowa: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa
+      egzamin_dyplomowy: null
+      wybory: null
+      harmonogram: null
+      dziekanat: null
+      rozklady: https://wbisia.prz.edu.pl/studenci/rozklady-zajec
+  - skrot: WBMiL
+    krk: M
+    nazwa: Wydział Budowy Maszyn i Lotnictwa
+    strona: https://wbmil.prz.edu.pl/dla-studentow
+    sekcje:
+      formularze: https://wbmil.prz.edu.pl/dla-studentow/dokumenty-do-pobrania
+      praktyki: https://wbmil.prz.edu.pl/dla-studentow/praktyki-i-staze
+      praca_dyplomowa: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa
+      egzamin_dyplomowy: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie
+      wybory: null
+      harmonogram: https://wbmil.prz.edu.pl/dla-studentow/egzaminy
+      dziekanat: null
+      rozklady: https://wbmil.prz.edu.pl/dla-studentow/rozklady-zajec
+  - skrot: WCh
+    krk: C
+    nazwa: Wydział Chemiczny
+    strona: https://wch.prz.edu.pl/studenci
+    sekcje:
+      formularze: https://wch.prz.edu.pl/studenci/dokumenty-do-pobrania
+      praktyki: https://wch.prz.edu.pl/studenci/praktyki-studenckie
+      praca_dyplomowa: https://wch.prz.edu.pl/studenci/prace-dyplomowe
+      egzamin_dyplomowy: null
+      wybory: https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
+      harmonogram: null
+      dziekanat: null
+      rozklady: https://wch.prz.edu.pl/studenci/plan-zajec
+  - skrot: WEiI
+    krk: E
+    nazwa: Wydział Elektrotechniki i Informatyki
+    strona: https://weii.prz.edu.pl/studenci
+    sekcje:
+      formularze: https://weii.prz.edu.pl/studenci/do-pobrania
+      praktyki: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+      praca_dyplomowa: https://weii.prz.edu.pl/studenci/praca-dyplomowa
+      egzamin_dyplomowy: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski
+      wybory: https://weii.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
+      harmonogram: https://weii.prz.edu.pl/studenci/praca-dyplomowa/harmonogram-obron
+      dziekanat: https://weii.prz.edu.pl/wydzial/dziekanat
+      rozklady: https://weii.prz.edu.pl/studenci/rozklady-zajec
+  - skrot: WMiFS
+    krk: F
+    nazwa: Wydział Matematyki i Fizyki Stosowanej
+    strona: https://wmifs.prz.edu.pl/studenci
+    sekcje:
+      formularze: https://wmifs.prz.edu.pl/studenci/dokumenty-do-pobrania
+      praktyki: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie
+      praca_dyplomowa: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa
+      egzamin_dyplomowy: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy
+      wybory: null
+      harmonogram: null
+      dziekanat: null
+      rozklady: https://wmifs.prz.edu.pl/studenci/rozklady-zajec
+  - skrot: WMT
+    krk: K
+    nazwa: Wydział Mechaniczno-Technologiczny
+    strona: https://wmt.prz.edu.pl/studenci
+    sekcje:
+      formularze: https://wmt.prz.edu.pl/studenci/dokumenty-do-pobrania
+      praktyki: https://wmt.prz.edu.pl/studenci/praktyki-i-staze
+      praca_dyplomowa: https://wmt.prz.edu.pl/studenci/praca-dyplomowa
+      egzamin_dyplomowy: https://wmt.prz.edu.pl/studenci/egzamin-dyplomowy
+      wybory: null
+      harmonogram: null
+      dziekanat: null
+      rozklady: https://wmt.prz.edu.pl/studenci/rozklad-zajec
+  - skrot: WZ
+    krk: Z
+    nazwa: Wydział Zarządzania
+    strona: https://wz.prz.edu.pl/studenci
+    sekcje:
+      formularze: https://wz.prz.edu.pl/studenci/do-pobrania
+      praktyki: https://wz.prz.edu.pl/studenci/praktyki-studenckie
+      praca_dyplomowa: https://wz.prz.edu.pl/studenci/praca-dyplomowa
+      egzamin_dyplomowy: null
+      wybory: null
+      harmonogram: null
+      dziekanat: null
+      rozklady: https://wz.prz.edu.pl/studenci/rozklad-zajec
+
+# E. Integracje i słowniki.
+integracje:
+  - nazwa: Profil USOS (zakres studies) — kierunek, wydział, stopień, forma, cykl, semestr
+    status: zrobione
+    uwagi: działa od 8.11.2026
+  - nazwa: Mapowanie id programu USOS na kierunek KRK (EF-DI → E/F, stacjonarne, I stopień)
+    status: zrobione
+    uwagi: 99 ze 103 programów USOS (pozostałe 4 to studia podyplomowe); kody spoza KRK (FS, FIM, ZBP…) po nazwie
+  - nazwa: Wybór bloku (specjalności) w panelu „Twoje studia”
+    status: zrobione
+    uwagi: lista bloków z KRK dla kierunku i rocznika osoby; przedmioty spoza bloku nie są dopasowywane
+  - nazwa: Słownik nazw kierunków i przedmiotów z pytań („infa”, „ZIP”, „analiza 1”)
+    status: czesciowo
+    uwagi: corpus/slownik.yaml ma pojęcia z regulaminów, nie nazwy kierunków
+  - nazwa: Cykle dydaktyczne z USOS (terms) — daty semestrów
+    status: brak
+
+# F. Poza modułem planów KRK.
+poza_krk:
+  - nazwa: Szkoła Doktorska — program kształcenia i plan
+    status: brak
+    uwagi: na koniec, po kierunkach (decyzja 9.11.2026); KRK nie ma planów SD, uchwały Senatu w BIP
+  - nazwa: Kierunki anglojęzyczne (Civil engineering, Chemical Engineering and Technology, Clean Energy, Modern Management)
+    status: brak
+    uwagi: są w spisie KRK; asystent odpowiada po polsku
+  - nazwa: Studia podyplomowe — programy
+    status: pominiete
+    uwagi: decyzja 9.11.2026 — programów studiów podyplomowych nie dodajemy

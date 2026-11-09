@@ -52,6 +52,9 @@ class Settings(BaseSettings):
     usos_base_url: str = "https://usosapps.prz.edu.pl"
     usos_consumer_key: SecretStr = SecretStr("")
     usos_consumer_secret: SecretStr = SecretStr("")
+    # Zakresy (scopes) przy logowaniu: `studies` daje profil „Twoje studia” (kierunek, wydział, stopień, forma,
+    # rocznik). Pusty — logowanie jak wcześniej, bez profilu; osoba może też wybrać /logowanie?studia=0.
+    usos_scopes: str = "studies"
     # Klucz podpisu ciasteczek sesji (bez niego sesje wygasają przy ponownym uruchomieniu) i ważność sesji.
     session_secret: SecretStr = SecretStr("")
     session_days: float = 7.0
@@ -61,6 +64,10 @@ class Settings(BaseSettings):
     # Historia rozmów zalogowanych osób (tylko przy logowaniu): osobna baza, rozmowy nieruszane dłużej niż
     # HISTORY_DAYS dni są usuwane, na konto najwyżej HISTORY_LIMIT rozmów.
     history_db: Path = Path("data/historia.sqlite")
+    # Magazyn studiów (programy, plany i karty przedmiotów z KRK) i pobieranie brakującej karty w trakcie odpowiedzi.
+    studia_db: Path = Path("data/studia.sqlite")
+    krk_on_demand: bool = True
+    krk_user_agent: str = ""  # pusty — nagłówek przeglądarki (studia/pobieranie.py: BROWSER_UA)
     history_days: int = 90
     history_limit: int = 200
     # Tryb WAL bazy historii (zapis nie blokuje odczytów). Włączany na serwerze, gdzie data/ leży na dysku Linuxa
