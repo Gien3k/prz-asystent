@@ -965,12 +965,18 @@
   zrodlo: reczne
   podzial: kontrola
 - id: B006
-  kategoria: bez_odpowiedzi
+  kategoria: prosta
   pytanie: Kto jest teraz dziekanem Wydziału Elektrotechniki i Informatyki?
   stan_na: '2026-10-27'
-  zachowanie: odmowa
+  przepisy:
+  - dzielo: dziekanat-weii
+    jednostka: plik:wladze/fragment1
+  odpowiedz: Dziekanem WEiI (kadencja 2024–2028) jest dr hab. inż. Roman Zajdel, prof. PRz.
+  kluczowe:
+  - Zajdel
   zrodlo: reczne
   podzial: strojenie
+  uwagi: 'poprawione 9.11.2026: strony władz i dziekanatów wydziałów są już w korpusie (Etap H; wcześniej oczekiwana odmowa)'
 - id: B007
   kategoria: potoczna
   pytanie: Czy z legitymacją PRz mam zniżkę na bilety komunikacji miejskiej w Rzeszowie?
@@ -1013,12 +1019,18 @@
   podzial: kontrola
   uwagi: 'poprawione 6.11.2026: zasady i stawki Erasmusa są już w korpusie (wcześniej oczekiwana odmowa)'
 - id: B011
-  kategoria: bez_odpowiedzi
+  kategoria: prosta
   pytanie: W którym budynku jest dziekanat Wydziału Zarządzania?
   stan_na: '2026-10-27'
-  zachowanie: odmowa
+  przepisy:
+  - dzielo: dziekanat-wz
+    jednostka: plik:dziekanaty/fragment1
+  odpowiedz: Dziekanat Wydziału Zarządzania jest w budynku S.
+  kluczowe:
+  - bud. S
   zrodlo: reczne
   podzial: kontrola
+  uwagi: 'poprawione 9.11.2026: strony dziekanatów wydziałów są już w korpusie (Etap H; wcześniej oczekiwana odmowa)'
 - id: B012
   kategoria: potoczna
   pytanie: Czy studenci mogą za darmo korzystać z uczelnianej siłowni?

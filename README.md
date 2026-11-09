@@ -85,7 +85,16 @@ Magazyn studiów `data/studia.sqlite` leży poza indeksem wyszukiwania przepisó
 - plany studiów i karty przedmiotów z publicznego KRK (`krk.prz.edu.pl/plany.pl` i `karta.pl`) dla roczników, które
   teraz studiują (cykle w `corpus/plan-dokumentow.yaml`);
 - część 1 programów z uchwał Senatu dla 2026/2027 (semestry, ECTS, tytuł, praktyka, link do uchwały);
-- słownik programów USOS (id programu → kierunek KRK).
+- słownik programów USOS (id programu → kierunek KRK);
+- efekty kierunkowe bloków (KRK, strona „Efekty uczenia się”);
+- wykaz formularzy ze stron „do pobrania” wydziałów i stron świadczeń (tytuł, wydział, sprawa, link do pliku; bez treści
+  formularzy) i zagadnienia na egzamin dyplomowy (pliki i strony wydziałów, moduł zagadnień dyplomowych KRK) —
+  źródła w `corpus/wydzialy.yaml`;
+- semestry z kalendarza USOS (`services/terms`): bieżący semestr osoby z rocznika;
+- program kształcenia Szkoły Doktorskiej z uchwały Senatu (kod `SD`; KRK nie ma Szkoły Doktorskiej).
+
+Nazwy potoczne kierunków i przedmiotów („na infie”, „AiR”, „ZIP”, „analiza 1”, „bazki”) są w `corpus/slownik.yaml`
+(sekcje `kierunki`, `kierunki_wprost`, `przedmioty`).
 
 Programy i plany odczytuje się po kluczu. Karty przeszukuje się pełnotekstowo (SQLite FTS5), tylko w obrębie programu
 osoby. Kartę, której nie ma w magazynie, aplikacja pobiera w trakcie odpowiedzi i zapisuje na stałe (`KRK_ON_DEMAND`).
@@ -104,10 +113,15 @@ parametry (nazwa, godziny, ECTS, egzamin), korzysta z karty pobranej dla nowszeg
 .\.venv\Scripts\python.exe -I -m prz_asystent.studia spis
 # strony planów aktywnych roczników (wszystkie wydziały albo wybrane)
 .\.venv\Scripts\python.exe -I -m prz_asystent.studia plany --wydzialy E F
-# karty przedmiotów z planów wybranych wydziałów (najpierw przedmioty z bieżących semestrów)
-.\.venv\Scripts\python.exe -I -m prz_asystent.studia karty --wydzialy E F
-# słownik programów USOS → kierunki KRK (metody publiczne USOS API)
+# karty przedmiotów z planów wybranych wydziałów (kody KRK albo skróty; najpierw przedmioty z bieżących semestrów)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia karty --wydzialy WCh WMT B
+# efekty kierunkowe bloków (jedna strona na blok i cykl)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia efekty
+# formularze, zagadnienia na egzamin dyplomowy i program Szkoły Doktorskiej (strony wydziałów, BIP, KRK D=T)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia wydzialy
+# słownik programów USOS → kierunki KRK i semestry z kalendarza USOS (metody publiczne USOS API)
 .\.venv\Scripts\python.exe -I -m prz_asystent.studia usos
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia terminy
 # część 1 programów z uchwał Senatu (corpus/programy.yaml) → data/raw/programy/programy.json, raport reports/programy.md
 .\.venv\Scripts\python.exe -I -m prz_asystent.programs pobierz
 .\.venv\Scripts\python.exe -I -m prz_asystent.programs buduj
@@ -120,7 +134,15 @@ W odpowiedziach magazyn daje:
 - kartę „Program studiów” (pytania o semestry, ECTS, godziny, praktykę);
 - godziny do opłaty za powtarzanie zajęć;
 - kartę „Karta przedmiotu” (zaliczenie, egzamin, literatura, koordynator i prowadzący, wymagania, treści) z sekcjami
-  w panelu bocznym i linkiem do KRK.
+  w panelu bocznym i linkiem do KRK;
+- kartę „Formularze” (pytania „jaki wniosek złożyć”, „skąd pobrać podanie”) z formularzem wydziału osoby;
+- kartę „Zagadnienia na egzamin dyplomowy” dla kierunku i stopnia;
+- przedmioty bieżącego semestru („jakie mam przedmioty w tym semestrze?”).
+
+Dokumenty wydziałowe (praktyki, dyplomowanie, egzamin dyplomowy, wybory specjalności, harmonogramy obron, dziekanaty)
+są w korpusie przepisów jako dzieła z polem `wydzial` w `corpus/sources.yaml`. Dokumenty innego wydziału niż wydział
+z pytania albo profilu — i wszystkie, gdy wydział nie jest znany — mają osobną, małą pulę kandydatów i tracą punkty
+w rankingu (`retrieval/search.py`).
 
 Profil z USOS wskazuje kierunek po id programu. Blok (specjalność) osoba wybiera w panelu „Twoje studia”.
 
@@ -153,6 +175,8 @@ http://127.0.0.1:8003. Port zmienia zmienna `STAN_PORT`.
 # ocena systemu (raport: reports/ewaluacja-<system>.md)
 .\.venv\Scripts\python.exe -I -m prz_asystent.evaluation run --system bm25-naiwny
 .\.venv\Scripts\python.exe -I -m prz_asystent.evaluation run --system wyszukiwanie --split kontrola
+# pytania o przedmioty (eval/przedmioty.yaml; raport reports/ewaluacja-przedmioty.md); --sprawdz: tylko dane wzorcowe
+.\.venv\Scripts\python.exe -I -m prz_asystent.evaluation przedmioty
 ```
 
 ## Wyszukiwanie

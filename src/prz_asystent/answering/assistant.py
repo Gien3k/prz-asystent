@@ -26,7 +26,8 @@ from ..retrieval.encoders import Reranker
 from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_query
 from ..versions.store import DB_PATH
 from . import hints
-from .checks import PERIOD_TAG, Checked, Metadata, check, missing_amounts, strip_course_rules, warnings
+from .checks import (PERIOD_TAG, Checked, Metadata, check, missing_amounts, strip_course_rules, strip_foreign_forms,
+                     warnings)
 from .prompt import (ComparisonDraft, Draft, Source, answer_messages, card_titles, covered, partial_string,
                      people_heading, sources)
 from ..profile import Profile
@@ -35,7 +36,10 @@ from ..studia.store import Studia, krk_fetcher
 from . import fees
 from .question import (Period, QuestionInfo, Turn, analyze, cohort_of, compare, comparison_periods, comparison_topic,
                        adds_topic, polish_date, said, standalone)
-from .studies import ProgramCard, asks_program, program_card, program_text
+from .faculty import (FormsCard, TopicsCard, faculty_of, forms_card, forms_data, forms_hint, missing_form,
+                      programme_code, topics_card, topics_data, topics_hint)
+from .studies import (ProgramCard, asks_course_list, asks_current_semester, asks_program, program_card,
+                      program_text)
 from .subjects import Subjects, asks_course, subject_cards, subject_hint, subject_text
 
 Progress = Callable[[str, dict[str, Any]], None]  # (zdarzenie, dane): etap, szkic odpowiedzi
@@ -102,6 +106,8 @@ class Response:
     steps: list[Step] = field(default_factory=list)  # rozumowanie dla aplikacji
     program: ProgramCard | None = None  # karta „Program studiów” (magazyn programów, nie przepis)
     subjects: Subjects | None = None  # karty „Karta przedmiotu” (KRK, nie przepis)
+    forms: FormsCard | None = None  # karta „Formularze” (wykaz ze stron wydziałów, nie przepis)
+    topics: TopicsCard | None = None  # karta „Zagadnienia na egzamin dyplomowy” (strony wydziałów i KRK)
     cohort_from_profile: bool = False  # rocznik z profilu studiów (USOS), a nie z pytania
     profile: str | None = None  # opis profilu użytego w odpowiedzi
 
@@ -189,17 +195,33 @@ class Assistant:
             cohort, cohort_from_profile = profile.cycle, True
             notes.append(f"Rocznik (cykl kształcenia) {cohort} — z Twojego profilu studiów (USOS).")
         mine = profile.studies() if profile is not None else None
+        found_studies = studies(asked, self.programs, mine, cohort)
+        # Wydział osoby pytającej (pytanie, kierunek, profil): dokumenty innych wydziałów schodzą niżej w wynikach,
+        # a formularze są z jego strony.
+        faculty = faculty_of(asked, found_studies, self.programs)
         fee: fees.FeeCase | None = None
         if fees.asks_repeat_fee(asked):
-            fee = fees.fee_case(asked, self.searcher.catalog, self.programs, studies(asked, self.programs, mine, cohort))
+            fee = fees.fee_case(asked, self.searcher.catalog, self.programs, found_studies)
         card: ProgramCard | None = None
-        if asks_program(asked) or (fee is not None and fee.program is not None):
-            found = studies(asked, self.programs, mine, cohort)
-            card = program_card(asked, self.programs, found,
-                                [course for course, _ in fee.courses] if fee is not None and fee.courses else None)
+        # „Jakie mam przedmioty w tym semestrze?” — bieżący semestr z profilu USOS albo z rocznika i kalendarza USOS.
+        semester = None
+        if asks_current_semester(asked) and found_studies.cycle:
+            semester = found_studies.semester or self.programs.semester_of(found_studies.cycle, day)
+        listing = asks_program(asked) or asks_course_list(asked)
+        if listing or (fee is not None and fee.program is not None) or semester:
+            card = program_card(asked, self.programs, found_studies,
+                                [course for course, _ in fee.courses] if fee is not None and fee.courses else None,
+                                semester=semester)
+        forms = (forms_card(asked, self.programs, faculty, programme_code(found_studies, self.programs),
+                            found_studies.level) if fee is None else None)
+        topics = topics_card(asked, self.programs, found_studies) if fee is None else None
         subjects: Subjects | None = None
-        if fee is None and asks_course(asked):
-            subjects = subject_cards(asked, self.programs, studies(asked, self.programs, mine, cohort))
+        # Lista przedmiotów programu na karcie („jakie przedmioty są w programie…”) wyklucza wyszukiwanie w kartach:
+        # dwie wskazówki naraz (lista i „który przedmiot uczy…”) kończyły się odpowiedzią w stylu odmowy.
+        listed_courses = card is not None and bool(card.courses) and asks_course_list(asked)
+        if fee is None and forms is None and topics is None and semester is None and not listed_courses \
+                and asks_course(asked):
+            subjects = subject_cards(asked, self.programs, found_studies)
         if not info.periods and self.decompose and (pair := concept_pair(asked)):
             info.subquestions = []  # zamiast podziału z analizy: każde z porównywanych pojęć osobno
             info.notes.append(f"Porównanie pojęć: „{pair[0]}” i „{pair[1]}” — każde wyszukuję osobno.")
@@ -217,11 +239,12 @@ class Assistant:
             response.seconds = clock.laps
             return response
         report("etap", {"nazwa": "wyszukiwanie", "dzien": polish_date(day), "okresy": len(info.periods)})
-        result, by_period = self._search(asked, info, day, cohort, profile.group if profile is not None else None)
+        result, by_period = self._search(asked, info, day, cohort, profile.group if profile is not None else None,
+                                         faculty)
         clock.lap("wyszukiwanie")
         response = Response("odpowiedz", "", question, day, cohort, asked=asked, notes=notes + info.notes,
                             problems=problems, search=result, periods=info.periods, steps=steps, program=card,
-                            subjects=subjects,
+                            subjects=subjects, forms=forms, topics=topics,
                             cohort_from_profile=cohort_from_profile,
                             profile=profile.describe() if profile is not None else None)
         if result.needs_cohort:
@@ -238,7 +261,12 @@ class Assistant:
         groups = getattr(self.searcher, "groups", None)  # grupy osób dzieł (corpus/grupy.yaml)
         targeted = (hints.targeted(asked, listed, result, groups.of_work if groups else {}) if not info.periods
                     else [])
-        targeted += _study_hints(profile, fee, card, listed, subjects)
+        # Profil bez etapu z USOS: bieżący semestr z rocznika i kalendarza semestrów (cykle dydaktyczne USOS).
+        current = None
+        if profile is not None and profile.programme is not None and not profile.programme.semestr and profile.cycle:
+            current = self.programs.semester_of(profile.cycle, day) if hasattr(self.programs, "semester_of") else None
+        targeted += _study_hints(profile, fee, card, listed, subjects, current)
+        targeted += _faculty_hints(forms, topics, listed, faculty)
         leads = _period_leads(info.periods, by_period, listed)
         if self.verifier is not None and result.hits:
             passages = [self.searcher.passage(hit.entry) for hit in result.hits[:VERIFIED_HITS]]
@@ -252,7 +280,7 @@ class Assistant:
             # najlepszych wyników oznacza pytanie o opłaty, więc o braku podstawy decyduje wtedy model.
             fee_table = any(hit.entry.cycle for hit in result.hits[:VERIFIED_HITS])
             # Wyliczenie opłaty i karta programu same odpowiadają na pytanie — bez odmowy przed modelem.
-            computed = fee is not None or card is not None or subjects is not None
+            computed = any(item is not None for item in (fee, card, subjects, forms, topics))
             # Słowo potoczne ze słownika („obiegówka”) zamienione na nazwę z tytułu aktu, z którego są najlepsze wyniki
             # („Elektroniczna karta obiegowa …”): wyszukiwanie trafiło w temat, a weryfikator zaniża ocenę takich par.
             named = _glossary_work(result, self.searcher.catalog.titles)
@@ -276,6 +304,10 @@ class Assistant:
             context += " " + program_text(card)
         if subjects is not None:
             context += " " + subject_text(subjects)
+        if forms is not None:
+            context += " " + forms_data(forms)
+        if topics is not None:
+            context += " " + topics_data(topics)
         try:
             messages = answer_messages(asked, day, cohort, listed, info.periods, leads,
                                        [hint.text for hint in targeted])
@@ -300,13 +332,28 @@ class Assistant:
                 checked.notes.append("dopisano wyliczenie opłaty pominięte w odpowiedzi modelu")
                 checked.to_repair = [problem for problem in checked.to_repair
                                      if not problem.startswith("podaj kwotę wyliczoną")]
+            elif hint.kind == "formularz" and forms is not None:
+                # Formularz spoza wykazu, który przetrwał poprawkę („wniosek o dopuszczenie do obrony” przy pytaniu
+                # o urlop), wypada; bez nazwy z wykazu — nazwa na końcu (link na karcie „Formularze”).
+                checked.text, removed = strip_foreign_forms(checked.text, hint)
+                checked.notes += [f"usunięto zdanie z formularzem spoza wykazu: „{sentence}”" for sentence in removed]
+                checked.to_repair = [problem for problem in checked.to_repair
+                                     if "inny formularz niż w wykazie" not in problem]
+                if title := missing_form(checked.text, forms):
+                    where = (f"na stronie {forms.faculty}" if forms.faculty
+                             else "na stronie „do pobrania” Twojego wydziału")
+                    checked.text = checked.text.rstrip() + f" Formularz: „{title}” — do pobrania {where} (link poniżej)."
+                    checked.notes.append("dopisano nazwę formularza pominiętą w odpowiedzi modelu")
+                    checked.to_repair = [problem for problem in checked.to_repair
+                                         if not problem.startswith("podaj dokładną nazwę formularza")]
         by_number = {source.number: source for source in listed}
         response.citations = [Citation(by_number[number], quote) for number, quote in checked.citations.items()]
         response.problems += checked.to_repair + checked.notes
         # Model myli czasem „podstawa: brak” z odpowiedzią przeczącą („Nie, skargi anonimowe nie są rozpatrywane” —
         # z potwierdzonym cytatem). Odmową jest dopiero „brak” bez cytatów albo z tekstem odmowy.
         refused = draft.podstawa == "brak" and (not response.citations or _REFUSAL.search(checked.text))
-        if (card is not None or subjects is not None) and not response.citations                 and not _REFUSAL.search(checked.text):
+        data_cards = any(item is not None for item in (card, subjects, forms, topics))
+        if data_cards and not response.citations and not _REFUSAL.search(checked.text):
             # Odpowiedź z danych programu studiów albo karty przedmiotu (osobne karty w aplikacji), bez przepisu.
             refused = False
             response.text = checked.text
@@ -382,15 +429,14 @@ class Assistant:
             result.context.append(Hit(latest, 0.0, "tabela progów dochodu", required=True))
 
     def _search(self, question: str, info: QuestionInfo, day: date, cohort: str | None,
-                group: str | None = None) -> tuple[SearchResult, list[list[Hit]]]:
+                group: str | None = None, faculty: str | None = None) -> tuple[SearchResult, list[list[Hit]]]:
         """Wyniki wyszukiwania i — przy pytaniu porównawczym — najlepsze wyniki każdego okresu (po kolei). `group`:
-        grupa osób z profilu studiów (gdy pytanie jej nie wskazuje)."""
+        grupa osób z profilu studiów (gdy pytanie jej nie wskazuje); `faculty`: wydział osoby pytającej."""
         config = self.searcher.config
+        options = {name: value for name, value in (("group", group), ("faculty", faculty)) if value is not None}
 
         def search(text: str, when: date) -> SearchResult:
-            if group is None:
-                return self.searcher.search(text, when, cohort)
-            return self.searcher.search(text, when, cohort, group=group)
+            return self.searcher.search(text, when, cohort, **options)
 
         if info.periods:
             # Pytanie porównawcze: każdy okres osobno (od ostatniego, który jest dniem odpowiedzi), wyniki przeplatane.
@@ -474,7 +520,7 @@ def merge(main: SearchResult, parts: list[SearchResult], top_k: int, context_cha
         main.references, hits, context, main.cohort_hits + [h for part in parts for h in part.cohort_hits],
         max(scores) if scores else None,
         {name: round(sum(r.seconds.get(name, 0.0) for r in [main, *parts]), 3) for name in main.seconds},
-        main.groups, [hit for hit in main.rivals if _wording(hit) in chosen],
+        main.groups, [hit for hit in main.rivals if _wording(hit) in chosen], main.faculty,
     )
 
 
@@ -525,14 +571,44 @@ def _glossary_work(result: SearchResult, titles: dict[str, str], top: int = 3) -
     return len(matching) >= 2
 
 
+def _faculty_hints(forms: FormsCard | None, topics: TopicsCard | None, listed: list[Source],
+                   faculty: str | None) -> list[hints.Hint]:
+    """Wskazówki z danych wydziałów: wykaz formularzy, zagadnienia na egzamin dyplomowy i — gdy wśród przepisów są
+    dokumenty wydziałowe — zastrzeżenie, że to zasady tylko tego wydziału."""
+    from ..retrieval.search import work_faculties
+
+    found: list[hints.Hint] = []
+    if forms is not None:
+        found.append(forms_hint(forms))
+    if topics is not None:
+        found.append(topics_hint(topics))
+    of_work = work_faculties()
+    by_faculty: dict[str, list[int]] = {}
+    for source in listed:
+        owner = of_work.get(source.hit.entry.work)
+        if owner:
+            by_faculty.setdefault(owner, []).append(source.number)
+    for owner, numbers in by_faculty.items():
+        refs = ", ".join(f"[{number}]" for number in numbers)
+        mine = " (wydział osoby pytającej)" if owner == faculty else ""
+        found.append(hints.Hint("wydzial", f"Przepisy {refs} pochodzą ze stron wydziału {owner}{mine} i dotyczą tylko "
+                                           f"jego studentów — gdy na nich opierasz odpowiedź, napisz, że to zasady "
+                                           f"{owner}; na innych wydziałach mogą być inne.", numbers[0], numbers=numbers))
+    return found
+
+
 def _study_hints(profile: Profile | None, fee: fees.FeeCase | None, card: ProgramCard | None,
-                 listed: list[Source], subjects: Subjects | None = None) -> list[hints.Hint]:
+                 listed: list[Source], subjects: Subjects | None = None,
+                 semester: int | None = None) -> list[hints.Hint]:
     """Wskazówki z profilu studiów, wyliczenia opłaty i programu studiów — tylko gdy są (pytania ewaluacji bez profilu
-    mają wiadomość bez zmian)."""
+    mają wiadomość bez zmian). `semester`: bieżący semestr z rocznika i kalendarza USOS, gdy profil go nie podaje."""
     found: list[hints.Hint] = []
     if profile is not None and profile.describe():
-        found.append(hints.Hint("profil", f"Osoba pytająca (profil studiów z USOS): {profile.describe()}. Uwzględnij "
-                                          "to, jeśli pytanie samo nie podaje innego kierunku, stopnia czy rocznika.", 0))
+        current = (f" Bieżący semestr studiów (z rocznika i kalendarza semestrów USOS): {semester}."
+                   if semester else "")
+        found.append(hints.Hint("profil", f"Osoba pytająca (profil studiów z USOS): {profile.describe()}.{current} "
+                                          "Uwzględnij to, jeśli pytanie samo nie podaje innego kierunku, stopnia czy "
+                                          "rocznika.", 0))
     if fee is not None:
         table = next((source.number for source in listed if fee.rates is not None
                       and source.hit.entry.provision == fee.rates.entry.provision), 0)

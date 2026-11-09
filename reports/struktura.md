@@ -150,6 +150,13 @@ Raport generuje `python -m prz_asystent.structure parse`; wynik: `data/parsed/`.
 | `rekrutacja/uchwala_senatu_nr_29_2024_zasady_rekrutacji_2025_2026` | zalacznik | akt, tekst | akt: 2 (§ 1–2); 32 (§ 1–32) | 169 | 100.0% | 0 |
 | `rekrutacja/uchwala_nr_62_2025-1` | zalacznik | tekst | 3 (§ 1–3) | 10 | 100.0% | 0 |
 | `praktyki-studenckie/zarzadzenie_nr_39_rektora_prz_z_07_04_2021_w_spr_zasad_organizacji_i_zwalniania_z_praktyk` | akt_bazowy | tekst, zal, zal1, zal2, zal3, zal4, zal5, zal6, zal7, zal8 | 16 (§ 1–16); zal3: 6 (§ 1–6) | 86 | 100.0% | 0 |
+| `praktyki-weii/praktyki-studenckie` | zalacznik | tekst |  | 7 | 100.0% | 0 |
+| `praktyki-weii/praktyki_krk_weii_procedura` | zalacznik | tekst |  | 28 | 100.0% | 0 |
+| `praktyki-weii/rpp_automatyka_i_robotyka` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `praktyki-weii/rpp_elektronika_i_telekomunikacja` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `praktyki-weii/rpp_elektrotechnika` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `praktyki-weii/rpp_informatyka` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `praktyki-weii/rpp__elektromobilnosc` | zalacznik | tekst |  | 4 | 100.0% | 0 |
 | `prace-dyplomowe/zarzadzenie_nr_4_rektora_prz_z_12_01_2021_w_spr_zasad_i_trybu_wykon_oraz_archiw_prac_dypl_na_prz` | akt_bazowy | tekst, zal, zal1, zal2 | 10 (§ 1–10) | 33 | 100.0% | 0 |
 | `stopien-doktora/zalacznik_nr_3_do_uchwaly_nr_33_2026` | tekst_jednolity | tekst, zal1, czesc, zal2, zal3, zal4, zal5 | 17 (§ 1–16) | 101 | 100.0% | 0 |
 | `stopien-habilitacja/zalacznik_nr_4_do_uchwaly_nr_33_2026` | tekst_jednolity | tekst | 12 (§ 1–11) | 55 | 99.7% | 0 |
@@ -218,3 +225,95 @@ Raport generuje `python -m prz_asystent.structure parse`; wynik: `data/parsed/`.
 | `ubezpieczenie-zdrowotne/DU-2004-2135-U` | tekst_ujednolicony | tekst, czesc | 408 (art. 1–195) | 8 | 0.4% | 0 |
 | `zasady-programow/uchwala_nr_29_2025` | akt_bazowy | tekst | 15 (§ 1–15) | 72 | 100.0% | 0 |
 | `karta-obiegowa/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz` | akt_bazowy | tekst, zal | 4 (§ 1–4) | 9 | 100.0% | 0 |
+| `dyplom-weii/informacje-ogolne--procedury-i-instrukcje` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dyplom-weii/2026_01_30_procedura_postepowanie_z_praca_genal_na_www_final` | zalacznik | tekst, zal1, zal2 | 11 (§ 1–11) | 45 | 100.0% | 0 |
+| `dyplom-weii/jak-napisac-prace-dyplomowa` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dyplom-weii/najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dyplom-weii/przygotowanie-i-odbior-dyplomu` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dyplom-weii/wybor-tematow-prac-dyplomowych` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-weii/egzamin-inzynierski` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-weii/egzamin-magisterski` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-weii/terminy-wgladu-do-prac-egzaminacyjnych` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `harmonogram-weii/harmonogram-obron` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dziekanat-weii/dziekanat` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dziekanat-weii/prodziekani-ds-ksztalcenia---dyzury` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dziekanat-weii/wladze` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `praktyki-wz/bezpieczenstwo-wewnetrzne-i-st` | zalacznik | tekst |  | 10 | 100.0% | 0 |
+| `praktyki-wz/bezpieczenstwo-wewnetrzne-ii-st` | zalacznik | tekst |  | 9 | 100.0% | 0 |
+| `praktyki-wz/finanse-i-rachunkowosc-i-st` | zalacznik | tekst |  | 10 | 100.0% | 0 |
+| `praktyki-wz/finanse-i-rachunkowosc-ii-st` | zalacznik | tekst |  | 10 | 100.0% | 0 |
+| `praktyki-wz/inzynieria-procesow-biznesowych` | zalacznik | tekst |  | 9 | 100.0% | 0 |
+| `praktyki-wz/procedura_praktyk_wz` | zalacznik | tekst |  | 18 | 100.0% | 0 |
+| `praktyki-wz/logistyka` | zalacznik | tekst |  | 12 | 100.0% | 0 |
+| `praktyki-wz/procedura_organizacji_pz` | zalacznik | tekst |  | 18 | 100.0% | 0 |
+| `praktyki-wz/procedura---zarzadzanie` | zalacznik | tekst |  | 12 | 100.0% | 0 |
+| `dyplom-wz/procedura-dyplomowania-wz` | zalacznik | tekst | 20 (§ 1–20) | 20 | 96.4% | 0 |
+| `dyplom-wz/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dziekanat-wz/dziekanaty` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dziekanat-wz/wladze-wydzialu` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `praktyki-wch/praktyki-studenckie` | zalacznik | tekst |  | 6 | 100.0% | 0 |
+| `praktyki-wch/_3__ramowy__program__praktyki` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `dyplom-wch/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027` | zalacznik | tekst |  | 8 | 100.0% | 0 |
+| `dyplom-wch/wybor-tematow-prac-dyplomowych` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-wch/obrona-pracy-dyplomowej` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `egzamin-dyplomowy-wch/studia-i-go-stopnia` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-wch/2023_03_15_weryfikacja_efektow` | zalacznik | tekst | 10 (§ 1–10) | 17 | 100.0% | 0 |
+| `egzamin-dyplomowy-wch/studia-ii-go-stopnia` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `wybory-wch/wybory-specjalnosci-i-przedmiotow` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `wybory-wch/regulamin_wyboru_specjalnosci_17_04_2023-1` | zalacznik | tekst | 2 (§ 1–2) | 9 | 100.0% | 0 |
+| `dziekanat-wch/dziekanat` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `praktyki-wbisia/praktyki-studenckie` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `praktyki-wbisia/program_bbdi_-_iii_rok` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `praktyki-wbisia/program_bbzi_-_iii_rok` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `praktyki-wbisia/program_praktyk_bn_-_iii_rok` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `praktyki-wbisia/program_bsdi_-_iii_rok` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `praktyki-wbisia/program_bszi_-_iii_rok` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `praktyki-wbisia/semestralna-praktyka-zawodowa-architektoniczna` | zalacznik | tekst |  | 9 | 100.0% | 0 |
+| `praktyki-wbisia/2142_system_studenckich_praktyk_zawodowych_zala` | zalacznik | tekst |  | 7 | 100.0% | 0 |
+| `dyplom-wbisia/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego` | zalacznik | tekst |  | 5 | 100.0% | 0 |
+| `dyplom-wbisia/procedura-zlozenia-pracy-dyplomowej` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dyplom-wbisia/wybor-tematow-prac-dyplomowych` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dyplom-wbisia/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dyplom-wbisia/wytyczne-dotyczace-formatu-pracy-dyplomowej` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dyplom-wbisia/zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dyplom-wbisia/dyplom-inzynierski-wytyczne` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `dyplom-wbisia/dyplom-magisterski-wytyczne` | zalacznik | tekst |  | 5 | 100.0% | 0 |
+| `egzamin-dyplomowy-wbisia/wytyczne-dotyczace-egzaminu-dyplomowego` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-wbisia/weryfikacja-efektow-uczenia-sie` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dziekanat-wbisia/studia-stacjonarne` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dziekanat-wbisia/studia-niestacjonarne` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dziekanat-wbisia/administracja` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dziekanat-wbisia/wladze-wydzialu` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-wmifs/egzamin-dyplomowy---procedura` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `egzamin-dyplomowy-wmifs/egzamin-dyplomowy-zdalny---procedura` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `egzamin-dyplomowy-wmifs/egzamin-dyplomowy---informacje-i-dokumenty` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dziekanat-wmifs/dziekanaty` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dziekanat-wmifs/wladze-wydzialu` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `praktyki-wmt/praktyki-i-staze` | zalacznik | tekst |  | 4 | 100.0% | 0 |
+| `praktyki-wmt/ramowy_program_praktyk-doc` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dyplom-wmt/projekt-dyplomowy` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-wmt/egzamin-dyplomowy` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dziekanat-wmt/dziekanaty` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dziekanat-wmt/wladze-wydzialu` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `dyplom-wbmil/praca-dyplomowa` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dyplom-wbmil/wytyczne_do_pracy_dyplomowej_08-04-2025` | zalacznik | tekst |  | 22 | 100.0% | 0 |
+| `harmonogram-wbmil/egzaminy` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dziekanat-wbmil/dziekanaty` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dziekanat-wbmil/wladze-wydzialu` | zalacznik | tekst |  | 1 | 100.0% | 0 |
+| `egzamin-dyplomowy-weii/2025_12_17_procedura_egzaminu_dyplomowego_na_studiach_inzynierskich` | zalacznik | tekst | 7 (§ 1–7) | 31 | 100.0% | 0 |
+| `dyplom-wz/wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_2025-doc` | zalacznik | tekst |  | 29 | 100.0% | 0 |
+| `dyplom-wz/wymogi_pisania_prac_inzynierskich_2026-doc` | zalacznik | tekst |  | 20 | 100.0% | 0 |
+| `praktyki-wmifs/dokumenty-inzynieria_i_analiza_danych_i_stopien-1-doc` | zalacznik | tekst | 6 (§ 1–6) | 6 | 100.0% | 0 |
+| `praktyki-wmifs/dokumenty-inzynieria_i_analiza_danych_ii_stopien-1-doc` | zalacznik | tekst | 6 (§ 1–6) | 6 | 100.0% | 0 |
+| `praktyki-wmifs/dokumenty-inzynieria_w_medycynie_2026-doc` | zalacznik | tekst | 5 (§ 1–6) | 5 | 100.0% | 1 |
+| `praktyki-wmifs/2024_dokumenty-matematyka-komplet-doc` | zalacznik | tekst | 5 (§ 1–6) | 5 | 100.0% | 1 |
+| `dyplom-wmifs/wkzjk_procedura__postepowania_z_praca_dyplomowa` | zalacznik | tekst |  | 9 | 100.0% | 0 |
+| `dyplom-wmifs/zasady_wyboru_promotorow_iiad_wmifs_2023_2024` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+| `dyplom-wmifs/procedura_dyplomowania_wmifs_iwm` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `dyplom-wmifs/procedura_dyplomowania_wmifs_mat-1` | zalacznik | tekst |  | 3 | 100.0% | 0 |
+| `praktyki-wbmil/ramowy_program_praktyk` | zalacznik | tekst |  | 2 | 100.0% | 0 |
+
+## Ostrzeżenia
+
+- `praktyki-wmifs/dokumenty-inzynieria_w_medycynie_2026-doc`: tekst: po § 1 jest § 3
+- `praktyki-wmifs/2024_dokumenty-matematyka-komplet-doc`: tekst: po § 1 jest § 3

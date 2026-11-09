@@ -16,6 +16,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
+from typing import Any
 
 from .karta import Card, parse_card
 
@@ -47,6 +48,13 @@ CREATE TABLE karty_sekcje (mk TEXT, cykl TEXT, sekcja TEXT, tekst TEXT, PRIMARY 
 CREATE VIRTUAL TABLE karty_fts USING fts5(mk UNINDEXED, cykl UNINDEXED, sekcja UNINDEXED, nazwa, tekst,
                                           tokenize = 'unicode61 remove_diacritics 2');
 CREATE TABLE efekty_kierunkowe (blok TEXT, cykl TEXT, symbol TEXT, tresc TEXT, prk TEXT);
+CREATE INDEX efekty_blok ON efekty_kierunkowe (blok, cykl);
+CREATE TABLE formularze (wydzial TEXT, tytul TEXT, sprawa TEXT, kategoria TEXT, plik TEXT, format TEXT, url TEXT,
+                         strona TEXT, kierunek TEXT, stopien TEXT, uczelniany INTEGER);
+CREATE TABLE zagadnienia (kierunek TEXT, stopien TEXT, blok TEXT, sekcja TEXT, numer INTEGER, tresc TEXT, wydzial TEXT,
+                          tytul TEXT, url TEXT, strona TEXT, zrodlo TEXT, mk TEXT);
+CREATE INDEX zagadnienia_kierunek ON zagadnienia (kierunek, stopien);
+CREATE TABLE terminy (id TEXT PRIMARY KEY, nazwa TEXT, od TEXT, koniec_zajec TEXT, koniec TEXT);
 CREATE TABLE usos_programy (id TEXT PRIMARY KEY, nazwa TEXT, kierunek TEXT, stopien TEXT, forma TEXT, wydzial TEXT,
                             uwagi TEXT);
 """
@@ -143,6 +151,52 @@ class CardRow:
 
 
 @dataclass
+class FormRow:
+    """Formularz z wykazu (decyzja 3): tytuł, wydział (skrót albo „PRz”), kategoria sprawy i link do pliku."""
+
+    faculty: str
+    title: str
+    matter: str
+    kind: str
+    filename: str
+    format: str
+    url: str
+    page: str
+    programme: str | None
+    level: str | None
+    shared: bool
+
+
+@dataclass
+class TopicRow:
+    """Zagadnienie na egzamin dyplomowy: kierunek (kod KRK), stopień, blok, sekcja (przedmiot), treść i źródło."""
+
+    programme: str
+    level: str | None
+    block: str | None
+    section: str | None
+    number: int
+    text: str
+    faculty: str
+    title: str
+    url: str | None
+    page: str
+    source: str
+    mk: str | None
+
+
+@dataclass
+class TermRow:
+    """Semestr z kalendarza USOS („2026/27-Z”): początek, koniec zajęć i koniec rozliczenia."""
+
+    id: str
+    name: str
+    start: date
+    classes_end: date
+    end: date
+
+
+@dataclass
 class Hit:
     mk: str
     cycle: str
@@ -207,6 +261,8 @@ class Studia:
         self.raw_dir = raw_dir
         self.rows: list[ProgramRow] = []
         self.usos: dict[str, tuple[str, str | None, str | None]] = {}
+        self.terms: list[TermRow] = []
+        self.faculty_of: dict[str, str] = {}  # kod kierunku KRK → skrót wydziału
         self._lock = threading.Lock()
         if not path.exists():
             return
@@ -256,6 +312,13 @@ class Studia:
         self.rows = list(by_id.values())
         self.usos = {ident: (code, level, form) for ident, code, level, form in
                      db.execute("SELECT id, kierunek, stopien, forma FROM usos_programy WHERE kierunek IS NOT NULL")}
+        self.faculty_of = dict(db.execute("SELECT kod, wydzial FROM kierunki"))
+        tables = {row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
+        if "terminy" in tables:
+            self.terms = [TermRow(ident, name, date.fromisoformat(start), date.fromisoformat(classes),
+                                  date.fromisoformat(end))
+                          for ident, name, start, classes, end in
+                          db.execute("SELECT id, nazwa, od, koniec_zajec, koniec FROM terminy ORDER BY od")]
 
     # --- programy (ten sam interfejs co dawny magazyn z korpus.sqlite)
 
@@ -291,8 +354,8 @@ class Studia:
     def card(self, mk: str, cycle: str, card_format: str | None = None, fetch: bool = True) -> CardRow | None:
         """Karta przedmiotu z magazynu; gdy jej brak, a pobieranie w locie jest włączone — z KRK (i zapis na stałe)."""
         found = self._read_card(mk, cycle)
-        if found is not None or not fetch or self.fetch is None or not self.path.exists():
-            return found
+        if found is not None or not fetch or self.fetch is None or not self.path.exists() or not mk.isdigit():
+            return found  # przedmioty spoza KRK (np. Szkoła Doktorska z uchwały Senatu) nie mają strony w KRK
         with self._lock:
             found = self._read_card(mk, cycle)
             if found is not None:
@@ -375,3 +438,91 @@ class Studia:
             seen.add(mk)
             hits.append(Hit(mk, cycle, section, name, snippet, rank))
         return hits[:limit]
+
+    # --- kalendarz (cykle dydaktyczne USOS)
+
+    def current_term(self, day: date) -> TermRow | None:
+        """Semestr trwający w dniu `day`: ostatni rozpoczęty (po końcu zajęć letnich — do października — nadal
+        letni, bo trwa jego rozliczenie)."""
+        started = [term for term in self.terms if term.start <= day]
+        return started[-1] if started else None
+
+    def semester_of(self, cycle: str | None, day: date) -> int | None:
+        """Numer bieżącego semestru studiów rocznika `cycle` („2024/2025” → semestr 5 w semestrze zimowym 2026/27):
+        liczba semestrów kalendarza USOS od semestru zimowego roku rozpoczęcia do trwającego."""
+        current = self.current_term(day)
+        if not cycle or current is None or not re.match(r"\d{4}", cycle):
+            return None
+        first = f"{cycle[:4]}/{str(int(cycle[:4]) + 1)[2:]}-Z"
+        ids = [term.id for term in self.terms]
+        if first not in ids or current.id not in ids:
+            return None
+        number = ids.index(current.id) - ids.index(first) + 1
+        return number if number >= 1 else None
+
+    # --- formularze, zagadnienia, efekty kierunkowe
+
+    def forms(self, faculty: str | None = None, matters: list[str] | None = None) -> list[FormRow]:
+        """Formularze wydziału (skrót) i ogólnouczelniane (PRz) dla spraw; bez wydziału — wzory ogólnouczelniane
+        (jeden na tytuł i sprawę)."""
+        if not self.path.exists():
+            return []
+        db = _connect(self.path)
+        try:
+            query = ("SELECT wydzial, tytul, sprawa, kategoria, plik, format, url, strona, kierunek, stopien, "
+                     "uczelniany FROM formularze WHERE 1 = 1")
+            values: list[Any] = []
+            if matters:
+                query += f" AND sprawa IN ({', '.join('?' * len(matters))})"
+                values += matters
+            if faculty:
+                query += " AND (wydzial = ? OR wydzial = 'PRz')"
+                values.append(faculty)
+            rows = [FormRow(*row[:10], bool(row[10])) for row in db.execute(query + " ORDER BY rowid", values)]
+        except sqlite3.Error:
+            return []
+        finally:
+            db.close()
+        if faculty:
+            return rows
+        shared, seen = [], set()
+        for row in rows:
+            # Ten sam wzór pod różnymi tytułami na stronach wydziałów („Wniosek o urlop”, „… urlop dziekański”).
+            template = re.sub(r"(?:[_-](?:\d{1,6}|[a-z]))+$", "", re.sub(r"^(?:\d{1,2}_)+", "",
+                                                                          Path(row.filename).stem.lower())).strip("_-")
+            keys = {template, f"{row.matter}:{row.title.lower()}"}
+            if (row.shared or row.faculty == "PRz") and not keys & seen:
+                seen |= keys
+                shared.append(row)
+        return shared
+
+    def topics(self, code: str, level: str | None = None) -> list[TopicRow]:
+        """Zagadnienia na egzamin dyplomowy kierunku (kod KRK) na stopniu (albo bez podanego stopnia w źródle)."""
+        if not self.path.exists():
+            return []
+        db = _connect(self.path)
+        try:
+            query = ("SELECT kierunek, stopien, blok, sekcja, numer, tresc, wydzial, tytul, url, strona, zrodlo, mk "
+                     "FROM zagadnienia WHERE kierunek = ?")
+            values: list[Any] = [code]
+            if level:
+                query += " AND (stopien = ? OR stopien IS NULL)"
+                values.append(level)
+            return [TopicRow(*row) for row in db.execute(query + " ORDER BY rowid", values)]
+        except sqlite3.Error:
+            return []
+        finally:
+            db.close()
+
+    def outcomes(self, block: str, cycle: str) -> list[tuple[str, str, str]]:
+        """Efekty kierunkowe bloku w cyklu: (symbol, treść, odniesienia do PRK)."""
+        if not self.path.exists():
+            return []
+        db = _connect(self.path)
+        try:
+            return list(db.execute("SELECT symbol, tresc, prk FROM efekty_kierunkowe WHERE blok = ? AND cykl = ? "
+                                   "ORDER BY rowid", (block, cycle)))
+        except sqlite3.Error:
+            return []
+        finally:
+            db.close()

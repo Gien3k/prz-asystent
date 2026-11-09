@@ -193,6 +193,28 @@ def plan_rows(page: str) -> Plan:
                 _header(page, "Forma studiów"), _header(page, "Blok tematyczny"), rows, total_hours, total_ects)
 
 
+@dataclass
+class Outcome:
+    """Efekt kierunkowy bloku (strona „Efekty uczenia się” planu, EFK=T): symbol, treść i odniesienia do PRK."""
+
+    symbol: str
+    text: str
+    prk: str
+
+
+def outcomes(page: str) -> list[Outcome]:
+    """Tabela efektów kierunkowych (`table_efekty`): wiersze Symbol | Treść | Odniesienia do PRK."""
+    table = page[page.find("table_efekty"):] if "table_efekty" in page else ""
+    found = []
+    for chunk in re.split(r"<tr[^>]*>", table)[1:]:
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", chunk.split("</tr>", 1)[0], re.DOTALL)
+        if len(cells) >= 3 and text(cells[0]):
+            found.append(Outcome(text(cells[0]), text(cells[1]), ", ".join(text(link) for link in
+                                                                         re.findall(r"<a[^>]*>(.*?)</a>", cells[2]))
+                                 or text(cells[2])))
+    return found
+
+
 def save(data: dict, directory: Path = SPIS_DIR) -> Path:
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / f"spis-{data['cykl']}.json"

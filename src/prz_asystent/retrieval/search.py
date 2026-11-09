@@ -34,11 +34,27 @@ from .lemmas import Lemmatizer
 from .query import DOCTORAL, STUDENTS, Glossary, Groups, UnitReference, unit_references
 
 INDEX_DIR = Path("data/index")
+SOURCES_PATH = Path("corpus/sources.yaml")
+
+
+def work_faculties(path: Path = SOURCES_PATH) -> dict[str, str]:
+    """Dzieła wydziałowe (pole `wydzial` w corpus/sources.yaml): dzieło → skrót wydziału."""
+    import yaml
+
+    if not path.exists():
+        return {}
+    works = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("works") or {}
+    return {work: spec["wydzial"] for work, spec in works.items() if isinstance(spec, dict) and spec.get("wydzial")}
 # Przepisy dzieł innej grupy osób niż grupa z pytania (corpus/grupy.yaml) tracą tyle punktów oceny rerankera
 # (trafne przepisy mają ok. 10 pkt, a przepis Szkoły Doktorskiej o zmianie promotora wyprzedzał przepis regulaminu
 # studiów o 0,4 pkt). Przepis Szkoły Doktorskiej najwyżej o RIVAL_MARGIN niżej od najlepszego przepisu dla studentów
 # (przed obniżeniem — wśród trzech pierwszych) przy pytaniu bez wskazania grupy: sprawa dotyczy obu grup.
 GROUP_PENALTY = 3.0
+# Dokumenty wydziałowe (dzieła z polem `wydzial` w corpus/sources.yaml) innego wydziału niż wydział z pytania albo
+# profilu — i wszystkie, gdy wydział nie jest znany (pytanie ogólnouczelniane) — tracą tyle samo punktów: zasady jednego
+# wydziału nie mogą wyprzedzić przepisów uczelni ani zasad wydziału osoby pytającej.
+FACULTY_PENALTY = 6.0  # 3 pkt (jak grupy osób) nie wystarczały: strony praktyk WZ wyprzedzały przepisy (P007)
+FACULTY_CANDIDATES = 10  # tyle dokumentów innego wydziału (albo wydziałowych bez znanego wydziału) ocenia reranker
 RIVAL_MARGIN = 1.5
 RIVAL_TOP = 3
 
@@ -88,6 +104,7 @@ class SearchResult:
     # Przepisy Szkoły Doktorskiej równie trafne jak przepisy dla studentów, gdy pytanie nie wskazuje grupy: odpowiedź
     # ma rozróżnić obie grupy.
     rivals: list[Hit] = field(default_factory=list)
+    faculty: str | None = None  # wydział osoby pytającej (skrót), którego dokumenty nie tracą punktów
 
     @property
     def needs_cohort(self) -> bool:
@@ -114,6 +131,9 @@ class Searcher:
         self.narrow = self._narrow_scopes()
         self.groups = Groups.load()
         self.entry_group = [self.groups.of_work.get(entry.work, "wspolne") for entry in self.catalog.entries]
+        faculty_of = work_faculties()
+        self.entry_faculty = [faculty_of.get(entry.work) for entry in self.catalog.entries]
+        self.faculty_codes = np.array([code or "" for code in self.entry_faculty])
         self.embedder: Embedder | None = None
         self.reranker: Reranker | None = None
         self.use_embedder(self.config.embedder)
@@ -158,8 +178,10 @@ class Searcher:
         if name is not None:
             self.reranker = Reranker(name, self.models_dir, self.device)
 
-    def search(self, question: str, day: date, cohort: str | None = None, group: str | None = None) -> SearchResult:
-        """`group`: grupa osób z profilu studiów (USOS) — gdy pytanie samo nie wskazuje grupy."""
+    def search(self, question: str, day: date, cohort: str | None = None, group: str | None = None,
+               faculty: str | None = None) -> SearchResult:
+        """`group`: grupa osób z profilu studiów (USOS) — gdy pytanie samo nie wskazuje grupy; `faculty`: wydział
+        osoby pytającej (z pytania albo profilu) — dokumenty innych wydziałów schodzą niżej."""
         config, clock = self.config, Clock()
         expansions = self.glossary.expand(question) if config.glossary else []
         query = expanded_query(question, expansions)
@@ -174,24 +196,34 @@ class Searcher:
         pool = allowed | upcoming | cohort_only
         clock.lap("analiza")
 
+        # Dokumenty innego wydziału (albo wszystkie wydziałowe, gdy wydział nie jest znany) mają osobne rankingi i małą
+        # pulę kandydatów: kilkaset stron wydziałów o praktykach i dyplomowaniu spychało przepisy regulaminu studiów
+        # poza pierwszą setkę BM25 i embeddingów („Czy mogę zmienić promotora?” bez § 48 ust. 6).
+        foreign = (self.faculty_codes != "") & (self.faculty_codes != (faculty or "")) if config.groups \
+            else np.zeros(len(pool), dtype=bool)
         rankings: dict[str, list[int]] = {}
+        own_rankings: list[list[int]] = []
         if config.bm25:
             lexical = self.bm25.scores(self.lemmatizer(query))[self.entry_doc]
-            rankings["bm25"] = _top(lexical, pool & (lexical > 0), config.depth)
+            rankings["bm25"] = _top(lexical, pool & ~foreign & (lexical > 0), config.depth)
+            own_rankings.append(_top(lexical, pool & foreign & (lexical > 0), config.depth))
             clock.lap("bm25")
         if self.embedder is not None:
             window_scores = self.window_vectors @ self.embedder.queries([query])[0]
             doc_scores = np.full(len(self.docs), -1.0, dtype=np.float32)
             np.maximum.at(doc_scores, self.window_doc, window_scores)
-            rankings["embeddingi"] = _top(doc_scores[self.entry_doc], pool, config.depth)
+            rankings["embeddingi"] = _top(doc_scores[self.entry_doc], pool & ~foreign, config.depth)
+            own_rankings.append(_top(doc_scores[self.entry_doc], pool & foreign, config.depth))
             clock.lap("embeddingi")
         fused = rrf(rankings.values(), config.rrf_k)
+        faculty_fused = rrf(own_rankings, config.rrf_k)[:FACULTY_CANDIDATES] if foreign.any() else []
 
         references = unit_references(question) if config.direct else []
         forced, suggested = self._resolve(references, pool)
         # Przepisy wskazane numerem bez nazwy dokumentu zawsze trafiają do rerankera, obok najlepszych z RRF.
         candidates = list(dict.fromkeys(index for index in suggested + fused if index not in forced))
         candidates = candidates[: config.candidates + len(suggested)]
+        candidates += [index for index in faculty_fused if index not in forced and index not in candidates]
         scores: dict[int, float] = {}
         asked = (self.groups.asked(question) or ({group} if group else set())) if config.groups else set()
         rival_indices: list[int] = []
@@ -203,6 +235,8 @@ class Searcher:
                 rival_indices = self._rivals(candidates, scores, asked)
                 demoted = self.groups.demoted(asked)
                 adjusted = {index: scores[index] - (GROUP_PENALTY if self.entry_group[index] in demoted else 0.0)
+                            - (FACULTY_PENALTY if self.entry_faculty[index] and self.entry_faculty[index] != faculty
+                               else 0.0)
                             for index in candidates}
                 candidates.sort(key=lambda index: -adjusted[index])
             clock.lap("reranker")
@@ -228,7 +262,7 @@ class Searcher:
         best = max((scores[index] for index in found if index in scores), default=None)
         rivals = [hit for hit in hits if hit.entry.provision in {self.catalog.entries[i].provision for i in rival_indices}]
         return SearchResult(question, day, cohort, expansions, references, hits, context, cohort_hits, best,
-                            clock.laps, sorted(asked), rivals)
+                            clock.laps, sorted(asked), rivals, faculty)
 
     def _rivals(self, ranked: list[int], scores: dict[int, float], asked: set[str]) -> list[int]:
         """Przepisy Szkoły Doktorskiej wśród `RIVAL_TOP` pierwszych wyników, gdy najlepszy przepis dla studentów

@@ -12,7 +12,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field, replace
 
-from ..programs.match import Studies, matching_courses, programs_for, without_program
+from ..programs.match import Studies, expand_course_aliases, matching_courses, programs_for, without_program
 from .hints import Hint
 from ..studia.karta import SECTION_NAMES
 from ..studia.store import CardRow, CourseRow, Hit, ProgramRow, Studia
@@ -51,7 +51,10 @@ SECTION_LIMIT = 1600
 
 
 def asks_course(question: str) -> bool:
-    """Pytanie o przedmiot: o jego zaliczenie, prowadzącego, literaturę, treści… albo który przedmiot czegoś uczy."""
+    """Pytanie o przedmiot: o jego zaliczenie, prowadzącego, literaturę, treści… albo który przedmiot czegoś uczy.
+    Przedmioty maturalne i rekrutacja to nie przedmioty planu studiów."""
+    if re.search(r"\bmatur\w*|\brekrutac\w*|\bkandyd\w*", question, re.IGNORECASE):
+        return False
     return bool(_WHICH.search(question) or _TRIGGER.search(question)
                 or any(pattern.search(question) for _, pattern, _ in INTENTS))
 
@@ -134,8 +137,10 @@ def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = Tr
         result.searched = True
         return result if result.cards else None
     view = replace(program, courses=courses)
+    # Nazwy potoczne ze słownika („bazki”, „AiSD”) zamienione na nazwy z planu — także do kontroli pewności.
+    expanded = expand_course_aliases(without_program(question, found.name), courses)
     matched = [course for course in matching_courses(question, view, exclude=found.name)
-               if _strong(question, course, found.name)]
+               if _strong(expanded, course, found.name)]
     if not matched:
         return None
     unique: dict[str, CourseRow] = {}
@@ -204,6 +209,10 @@ def subject_data(subjects: Subjects) -> str:
             continue
         if card.unit:
             lines.append(f"Jednostka prowadząca: {card.unit}.")
+        if (card.language or "").startswith("angiel"):
+            # Kierunki anglojęzyczne (Civil engineering, Clean Energy…): karta po angielsku, odpowiedź po polsku.
+            lines.append("Karta jest po angielsku (zajęcia w języku angielskim): odpowiedz po polsku, nazwę przedmiotu "
+                         "podaj w oryginale, a treść karty przetłumacz.")
         if item.snippet:
             lines.append(f"Dopasowany fragment karty: {item.snippet}")
         for section in item.sections:

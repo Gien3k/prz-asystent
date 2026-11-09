@@ -49,7 +49,9 @@ class Glossary:
 
     @classmethod
     def load(cls, path: Path = GLOSSARY_PATH) -> Glossary:
-        return cls(yaml.safe_load(path.read_text(encoding="utf-8")) or {})
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        # Sekcje nazw kierunków i przedmiotów (słowniki) są dla magazynu studiów, nie dla wyszukiwania przepisów.
+        return cls({term: expansions for term, expansions in data.items() if isinstance(expansions, list)})
 
     def expand(self, question: str) -> list[str]:
         """Terminy z aktów prawnych odpowiadające określeniom potocznym z pytania (bez powtórzeń)."""

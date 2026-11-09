@@ -240,6 +240,7 @@ function renderFaculties(data) {
         td.append(mark);
       }
       if (cell.dokumenty) td.append(element("span", "muted", ` ${cell.dokumenty}`));
+      if (cell.uwagi) td.title = cell.uwagi;
       row.append(td);
     }
     body.append(row);

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 import sqlite3
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
@@ -68,10 +68,11 @@ def collect(root: Path = Path("."), today: date | None = None) -> dict[str, Any]
     corpus = _connect(root / CORPUS_DB)
     studia = _connect(root / STUDIA_DB)
     try:
-        acts = _acts(plan, works, corpus, today, root)
+        listings = _listings(studia)
+        acts = _acts(plan, works, corpus, today, root, listings)
         krk = _krk(plan, studia, root)
         programs = _resolutions(plan, krk, studia, root)
-        faculties = _faculties(plan, works, corpus)
+        faculties = _faculties(plan, works, corpus, listings)
     finally:
         for connection in (corpus, studia):
             if connection is not None:
@@ -102,7 +103,26 @@ def collect(root: Path = Path("."), today: date | None = None) -> dict[str, Any]
             **manual}
 
 
-def _acts(plan: dict, works: dict, corpus: sqlite3.Connection | None, today: date, root: Path) -> dict[str, Any]:
+def _listings(studia: sqlite3.Connection | None) -> dict[str, Counter]:
+    """Wykaz formularzy i zagadnienia w magazynie studiów: liczby pozycji na wydział (formularze ogólnouczelniane —
+    klucz „uczelniane”)."""
+    found: dict[str, Counter] = {"formularze": Counter(), "zagadnienia": Counter()}
+    if studia is None:
+        return found
+    tables = _tables(studia)
+    if {"wydzial", "uczelniany"} <= tables.get("formularze", set()):
+        for faculty, shared, count in studia.execute(
+                "select wydzial, uczelniany, count(*) from formularze group by wydzial, uczelniany"):
+            found["formularze"][faculty] += count
+            if shared:
+                found["formularze"]["uczelniane"] += count
+    if "wydzial" in tables.get("zagadnienia", set()):
+        found["zagadnienia"].update(dict(studia.execute("select wydzial, count(*) from zagadnienia group by wydzial")))
+    return found
+
+
+def _acts(plan: dict, works: dict, corpus: sqlite3.Connection | None, today: date, root: Path,
+          listings: dict[str, Counter] | None = None) -> dict[str, Any]:
     documents: dict[str, tuple[int, str | None]] = {}
     in_force: dict[str, int] = {}
     corpus_info: dict[str, Any] = {}
@@ -126,6 +146,9 @@ def _acts(plan: dict, works: dict, corpus: sqlite3.Connection | None, today: dat
     for item in plan.get("akty", []):
         work_id = item.get("dzielo")
         count = documents.get(work_id, (0, None))[0] if work_id else 0
+        if item.get("wykaz") == "formularze":
+            # Wykaz formularzy (decyzja 3) jest w magazynie studiów, nie w korpusie: wzory ogólnouczelniane.
+            count = (listings or {}).get("formularze", Counter())["uczelniane"]
         status = JEST if count else (CZESCIOWO if work_id in works else BRAK)
         if item.get("pominiete") and not count:
             status = POMINIETE  # świadomie pominięte (np. brak aktu w BIP) — poza liczbą potrzebnych
@@ -133,7 +156,10 @@ def _acts(plan: dict, works: dict, corpus: sqlite3.Connection | None, today: dat
     review = _yaml(root / REVIEW_PATH) or []
     pending = [item for item in review if isinstance(item, dict) and item.get("status") in (None, "do weryfikacji")]
     general = [item for item in have if not item["wydzial"]]
-    return {"korpus": corpus_info, "mamy": general, "mamy_liczba": sum(item["status"] == JEST for item in general),
+    # Pozycje spoza korpusu (wykaz formularzy w magazynie studiów) liczą się do „mamy”, gdy są.
+    listed = sum(item["status"] == JEST for item in missing if item.get("wykaz"))
+    return {"korpus": corpus_info, "mamy": general,
+            "mamy_liczba": sum(item["status"] == JEST for item in general) + listed,
             "brakuje": missing, "do_weryfikacji": len(pending)}
 
 
@@ -261,10 +287,15 @@ def _resolutions(plan: dict, krk: dict, studia: sqlite3.Connection | None, root:
             "potrzebne": sum(c["potrzebne"] for c in cycles), "pominiete": _skipped(root)}
 
 
-def _faculties(plan: dict, works: dict, corpus: sqlite3.Connection | None) -> dict:
+def _faculties(plan: dict, works: dict, corpus: sqlite3.Connection | None,
+               listings: dict[str, Counter] | None = None) -> dict:
+    """Sekcje stron wydziałów: dokumenty w korpusie (dzieła z `wydzial` i `kategoria`), a formularze i zagadnienia
+    na egzamin dyplomowy — w magazynie studiów (wykaz, tabela `zagadnienia`). Sekcja zapisana w planie jako słownik
+    z `pominiete` (np. strona bez treści) nie liczy się do potrzebnych."""
     documents: dict[str, int] = {}
     if corpus is not None:
         documents = dict(corpus.execute("select work, count(*) from documents group by work"))
+    listings = listings or {"formularze": Counter(), "zagadnienia": Counter()}
     by_key: dict[tuple[str, str], list[str]] = defaultdict(list)
     for work_id, work in works.items():
         if work.get("wydzial") and work.get("kategoria"):
@@ -274,13 +305,21 @@ def _faculties(plan: dict, works: dict, corpus: sqlite3.Connection | None) -> di
     for faculty in plan.get("wydzialy", []):
         cells = {}
         for key, category in categories.items():
-            link = (faculty.get("sekcje") or {}).get(key)
+            section = (faculty.get("sekcje") or {}).get(key)
+            skipped = section.get("pominiete") if isinstance(section, dict) else None
+            link = section.get("url") if isinstance(section, dict) else section
             found = by_key.get((faculty["skrot"], key), [])
             count = sum(documents.get(work_id, 0) for work_id in found)
+            if key == "formularze":
+                count += listings["formularze"][faculty["skrot"]]
+            elif key == "egzamin_dyplomowy":
+                count += listings["zagadnienia"][faculty["skrot"]]
             if category.get("tylko_link"):
                 status = "link"
             elif count:
                 status = JEST
+            elif skipped:
+                status = POMINIETE
             elif found:
                 status = CZESCIOWO
             else:
@@ -288,7 +327,8 @@ def _faculties(plan: dict, works: dict, corpus: sqlite3.Connection | None) -> di
             if status in (JEST, CZESCIOWO, BRAK):
                 need += 1
                 have += status == JEST
-            cells[key] = {"status": status, "link": link, "dokumenty": count, "dziela": found}
+            cells[key] = {"status": status, "link": link, "dokumenty": count, "dziela": found,
+                          **({"uwagi": skipped} if isinstance(skipped, str) else {})}
         rows.append({"skrot": faculty["skrot"], "nazwa": faculty["nazwa"], "strona": faculty.get("strona"),
                      "sekcje": cells})
     return {"kategorie": [{"klucz": key, **value} for key, value in categories.items()], "wiersze": rows,

@@ -6,7 +6,11 @@ dziela:
              swiadczenia-ustalenia, stypendium-wlasny-fundusz, stypendium-ministra, organizacja-roku, rekrutacja,
              praktyki-studenckie, prace-dyplomowe, samorzad-studencki, erasmus, centrum-jezykow-obcych,
              cjo-lektoraty, csa-wychowanie-fizyczne, rzecznik-praw-studentow, karta-obiegowa,
-             potwierdzanie-efektow]
+             potwierdzanie-efektow,  # dokumenty wydziałowe (Etap H): praktyki-weii, dyplom-weii, egzamin-dyplomowy-weii, harmonogram-weii,
+             dziekanat-weii, praktyki-wz, dyplom-wz, dziekanat-wz, praktyki-wch, dyplom-wch, egzamin-dyplomowy-wch,
+             wybory-wch, dziekanat-wch, praktyki-wbisia, dyplom-wbisia, egzamin-dyplomowy-wbisia, dziekanat-wbisia,
+             praktyki-wmifs, dyplom-wmifs, egzamin-dyplomowy-wmifs, dziekanat-wmifs, praktyki-wmt, dyplom-wmt,
+             egzamin-dyplomowy-wmt, dziekanat-wmt, praktyki-wbmil, dyplom-wbmil, harmonogram-wbmil, dziekanat-wbmil]
   doktoranci: [regulamin-szkoly-doktorskiej, rekrutacja-szkola-doktorska, stopien-doktora]
   podyplomowe: [regulamin-studiow-podyplomowych]
   pracownicy: [regulamin-pracy, regulamin-wynagradzania, wynagrodzenie-profesora, stopien-habilitacja]

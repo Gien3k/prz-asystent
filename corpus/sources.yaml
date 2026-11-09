@@ -197,6 +197,184 @@ works:
     short: Zasady tworzenia programów studiów  # w aplikacji
     versioning: czas
 
+  # Etap H (9.11.2026): dokumenty wydziałowe — strony „dla studentów” 7 wydziałów (informacja jednostki) i pliki
+  # z zasadami (procedury, programy praktyk). `wydzial` (skrót) obniża je w rankingu przy pytaniach o inny wydział
+  # albo bez wydziału (retrieval/search.py), `kategoria` — sekcja planu rozbudowy (corpus/plan-dokumentow.yaml).
+  praktyki-weii:
+    title: Praktyki studenckie — Wydział Elektrotechniki i Informatyki
+    short: Praktyki studenckie (WEiI)  # w aplikacji
+    versioning: czas
+    wydzial: WEiI
+    kategoria: praktyki
+  dyplom-weii:
+    title: Praca dyplomowa — Wydział Elektrotechniki i Informatyki
+    short: Praca dyplomowa (WEiI)  # w aplikacji
+    versioning: czas
+    wydzial: WEiI
+    kategoria: praca_dyplomowa
+  egzamin-dyplomowy-weii:
+    title: Egzamin dyplomowy — Wydział Elektrotechniki i Informatyki
+    short: Egzamin dyplomowy (WEiI)  # w aplikacji
+    versioning: czas
+    wydzial: WEiI
+    kategoria: egzamin_dyplomowy
+  harmonogram-weii:
+    title: Harmonogram obron i egzaminów — Wydział Elektrotechniki i Informatyki
+    short: Harmonogram obron i egzaminów (WEiI)  # w aplikacji
+    versioning: czas
+    wydzial: WEiI
+    kategoria: harmonogram
+  dziekanat-weii:
+    title: Dziekanat i władze wydziału — Wydział Elektrotechniki i Informatyki
+    short: Dziekanat i władze wydziału (WEiI)  # w aplikacji
+    versioning: czas
+    wydzial: WEiI
+    kategoria: dziekanat
+  praktyki-wz:
+    title: Praktyki studenckie — Wydział Zarządzania
+    short: Praktyki studenckie (WZ)  # w aplikacji
+    versioning: czas
+    wydzial: WZ
+    kategoria: praktyki
+  dyplom-wz:
+    title: Praca dyplomowa — Wydział Zarządzania
+    short: Praca dyplomowa (WZ)  # w aplikacji
+    versioning: czas
+    wydzial: WZ
+    kategoria: praca_dyplomowa
+  dziekanat-wz:
+    title: Dziekanat i władze wydziału — Wydział Zarządzania
+    short: Dziekanat i władze wydziału (WZ)  # w aplikacji
+    versioning: czas
+    wydzial: WZ
+    kategoria: dziekanat
+  praktyki-wch:
+    title: Praktyki studenckie — Wydział Chemiczny
+    short: Praktyki studenckie (WCh)  # w aplikacji
+    versioning: czas
+    wydzial: WCh
+    kategoria: praktyki
+  dyplom-wch:
+    title: Praca dyplomowa — Wydział Chemiczny
+    short: Praca dyplomowa (WCh)  # w aplikacji
+    versioning: czas
+    wydzial: WCh
+    kategoria: praca_dyplomowa
+  egzamin-dyplomowy-wch:
+    title: Egzamin dyplomowy — Wydział Chemiczny
+    short: Egzamin dyplomowy (WCh)  # w aplikacji
+    versioning: czas
+    wydzial: WCh
+    kategoria: egzamin_dyplomowy
+  wybory-wch:
+    title: Wybory specjalności i przedmiotów — Wydział Chemiczny
+    short: Wybory specjalności i przedmiotów (WCh)  # w aplikacji
+    versioning: czas
+    wydzial: WCh
+    kategoria: wybory
+  dziekanat-wch:
+    title: Dziekanat i władze wydziału — Wydział Chemiczny
+    short: Dziekanat i władze wydziału (WCh)  # w aplikacji
+    versioning: czas
+    wydzial: WCh
+    kategoria: dziekanat
+  praktyki-wbisia:
+    title: Praktyki studenckie — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+    short: Praktyki studenckie (WBIŚiA)  # w aplikacji
+    versioning: czas
+    wydzial: WBIŚiA
+    kategoria: praktyki
+  dyplom-wbisia:
+    title: Praca dyplomowa — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+    short: Praca dyplomowa (WBIŚiA)  # w aplikacji
+    versioning: czas
+    wydzial: WBIŚiA
+    kategoria: praca_dyplomowa
+  egzamin-dyplomowy-wbisia:
+    title: Egzamin dyplomowy — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+    short: Egzamin dyplomowy (WBIŚiA)  # w aplikacji
+    versioning: czas
+    wydzial: WBIŚiA
+    kategoria: egzamin_dyplomowy
+  dziekanat-wbisia:
+    title: Dziekanat i władze wydziału — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+    short: Dziekanat i władze wydziału (WBIŚiA)  # w aplikacji
+    versioning: czas
+    wydzial: WBIŚiA
+    kategoria: dziekanat
+  praktyki-wmifs:
+    title: Praktyki studenckie — Wydział Matematyki i Fizyki Stosowanej
+    short: Praktyki studenckie (WMiFS)  # w aplikacji
+    versioning: czas
+    wydzial: WMiFS
+    kategoria: praktyki
+  dyplom-wmifs:
+    title: Praca dyplomowa — Wydział Matematyki i Fizyki Stosowanej
+    short: Praca dyplomowa (WMiFS)  # w aplikacji
+    versioning: czas
+    wydzial: WMiFS
+    kategoria: praca_dyplomowa
+  egzamin-dyplomowy-wmifs:
+    title: Egzamin dyplomowy — Wydział Matematyki i Fizyki Stosowanej
+    short: Egzamin dyplomowy (WMiFS)  # w aplikacji
+    versioning: czas
+    wydzial: WMiFS
+    kategoria: egzamin_dyplomowy
+  dziekanat-wmifs:
+    title: Dziekanat i władze wydziału — Wydział Matematyki i Fizyki Stosowanej
+    short: Dziekanat i władze wydziału (WMiFS)  # w aplikacji
+    versioning: czas
+    wydzial: WMiFS
+    kategoria: dziekanat
+  praktyki-wmt:
+    title: Praktyki studenckie — Wydział Mechaniczno-Technologiczny
+    short: Praktyki studenckie (WMT)  # w aplikacji
+    versioning: czas
+    wydzial: WMT
+    kategoria: praktyki
+  dyplom-wmt:
+    title: Praca dyplomowa — Wydział Mechaniczno-Technologiczny
+    short: Praca dyplomowa (WMT)  # w aplikacji
+    versioning: czas
+    wydzial: WMT
+    kategoria: praca_dyplomowa
+  egzamin-dyplomowy-wmt:
+    title: Egzamin dyplomowy — Wydział Mechaniczno-Technologiczny
+    short: Egzamin dyplomowy (WMT)  # w aplikacji
+    versioning: czas
+    wydzial: WMT
+    kategoria: egzamin_dyplomowy
+  dziekanat-wmt:
+    title: Dziekanat i władze wydziału — Wydział Mechaniczno-Technologiczny
+    short: Dziekanat i władze wydziału (WMT)  # w aplikacji
+    versioning: czas
+    wydzial: WMT
+    kategoria: dziekanat
+  praktyki-wbmil:
+    title: Praktyki studenckie — Wydział Budowy Maszyn i Lotnictwa
+    short: Praktyki studenckie (WBMiL)  # w aplikacji
+    versioning: czas
+    wydzial: WBMiL
+    kategoria: praktyki
+  dyplom-wbmil:
+    title: Praca dyplomowa — Wydział Budowy Maszyn i Lotnictwa
+    short: Praca dyplomowa (WBMiL)  # w aplikacji
+    versioning: czas
+    wydzial: WBMiL
+    kategoria: praca_dyplomowa
+  harmonogram-wbmil:
+    title: Harmonogram obron i egzaminów — Wydział Budowy Maszyn i Lotnictwa
+    short: Harmonogram obron i egzaminów (WBMiL)  # w aplikacji
+    versioning: czas
+    wydzial: WBMiL
+    kategoria: harmonogram
+  dziekanat-wbmil:
+    title: Dziekanat i władze wydziału — Wydział Budowy Maszyn i Lotnictwa
+    short: Dziekanat i władze wydziału (WBMiL)  # w aplikacji
+    versioning: czas
+    wydzial: WBMiL
+    kategoria: dziekanat
+
 bip_pages:
   - path: /akty-prawne/regulaminy/regulaminy-studiow
     work: regulamin-studiow
@@ -629,6 +807,534 @@ bip_pages:
         work: karta-obiegowa
         role: akt_bazowy
     skip_unmatched: true
+
+
+  # Etap H (9.11.2026): strony wydziałów dla studentów (informacja jednostki, stan bieżącego roku akademickiego)
+  # i pliki z zasadami wydziałowymi; formularze z tych stron są w wykazie (magazyn studiów), nie w korpusie.
+  - url: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+    work: praktyki-weii
+    content: true
+    title: 'Praktyki studenckie (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Praktyki studenckie”'
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/informacje-ogolne--procedury-i-instrukcje
+    work: dyplom-weii
+    content: true
+    title: 'Praca dyplomowa — informacje ogólne, procedury i instrukcje (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Praca dyplomowa — informacje ogólne, procedury i instrukcje”'
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/jak-napisac-prace-dyplomowa
+    work: dyplom-weii
+    content: true
+    title: 'Praca dyplomowa — wymagania, zalecenia, szablony (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Praca dyplomowa — wymagania, zalecenia, szablony”'
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa
+    work: dyplom-weii
+    content: true
+    title: 'Najczęściej zadawane pytania związane z pracą dyplomową (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Najczęściej zadawane pytania związane z pracą dyplomową”'
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/przygotowanie-i-odbior-dyplomu
+    work: dyplom-weii
+    content: true
+    title: 'Przygotowanie i odbiór dyplomu (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Przygotowanie i odbiór dyplomu”'
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematow-prac-dyplomowych
+    work: dyplom-weii
+    content: true
+    title: 'Wybór tematów prac dyplomowych (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Wybór tematów prac dyplomowych”'
+  - url: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/egzamin-inzynierski
+    work: egzamin-dyplomowy-weii
+    content: true
+    title: 'Egzamin dyplomowy inżynierski (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Egzamin dyplomowy inżynierski”'
+  - url: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-magisterski/egzamin-magisterski
+    work: egzamin-dyplomowy-weii
+    content: true
+    title: 'Egzamin dyplomowy magisterski (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Egzamin dyplomowy magisterski”'
+  - url: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/terminy-wgladu-do-prac-egzaminacyjnych
+    work: egzamin-dyplomowy-weii
+    content: true
+    title: 'Terminy wglądu do prac egzaminacyjnych (egzamin inżynierski) (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Terminy wglądu do prac egzaminacyjnych (egzamin inżynierski)”'
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/harmonogram-obron
+    work: harmonogram-weii
+    content: true
+    title: 'Harmonogram obron prac dyplomowych (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Harmonogram obron prac dyplomowych”'
+  - url: https://weii.prz.edu.pl/studenci/dziekanat
+    work: dziekanat-weii
+    content: true
+    title: 'Dziekanat — godziny pracy i kontakt (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Dziekanat — godziny pracy i kontakt”'
+  - url: https://weii.prz.edu.pl/studenci/prodziekani-ds-ksztalcenia---dyzury
+    work: dziekanat-weii
+    content: true
+    title: 'Prodziekani ds. kształcenia — dyżury (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Prodziekani ds. kształcenia — dyżury”'
+  - url: https://weii.prz.edu.pl/wydzial/wladze
+    work: dziekanat-weii
+    content: true
+    title: 'Władze wydziału (WEiI)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Elektrotechniki i Informatyki, strona „Władze wydziału”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/bezpieczenstwo-wewnetrzne-i-st
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Bezpieczeństwo wewnętrzne, studia I stopnia (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Bezpieczeństwo wewnętrzne, studia I stopnia”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/bezpieczenstwo-wewnetrzne-ii-st
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Bezpieczeństwo wewnętrzne, studia II stopnia (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Bezpieczeństwo wewnętrzne, studia II stopnia”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/finanse-i-rachunkowosc-i-st
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Finanse i rachunkowość, studia I stopnia (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Finanse i rachunkowość, studia I stopnia”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/finanse-i-rachunkowosc-ii-st
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Finanse i rachunkowość, studia II stopnia (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Finanse i rachunkowość, studia II stopnia”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/inzynieria-procesow-biznesowych
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Inżynieria procesów biznesowych (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Inżynieria procesów biznesowych”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/logistyka
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Logistyka (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Logistyka”'
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/zarzadzanie/procedura---zarzadzanie
+    work: praktyki-wz
+    content: true
+    title: 'Praktyki — Zarządzanie (procedura) (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Praktyki — Zarządzanie (procedura)”'
+  - url: https://wz.prz.edu.pl/studenci/praca-dyplomowa/procedura-dyplomowania-wz
+    work: dyplom-wz
+    content: true
+    title: 'Procedura dyplomowania (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Procedura dyplomowania”'
+  - url: https://wz.prz.edu.pl/studenci/praca-dyplomowa/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej
+    work: dyplom-wz
+    content: true
+    title: 'Dokumenty wymagane przy składaniu pracy dyplomowej (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Dokumenty wymagane przy składaniu pracy dyplomowej”'
+  - url: https://wz.prz.edu.pl/wydzial/dziekanaty
+    work: dziekanat-wz
+    content: true
+    title: 'Dziekanaty — godziny pracy i kontakt (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Dziekanaty — godziny pracy i kontakt”'
+  - url: https://wz.prz.edu.pl/wydzial/wladze-wydzialu
+    work: dziekanat-wz
+    content: true
+    title: 'Władze wydziału (WZ)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Zarządzania, strona „Władze wydziału”'
+  - url: https://wch.prz.edu.pl/studenci/praktyki-studenckie
+    work: praktyki-wch
+    content: true
+    title: 'Praktyki studenckie (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Praktyki studenckie”'
+  - url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027
+    work: dyplom-wch
+    content: true
+    title: 'Procedura złożenia pracy dyplomowej od roku akademickiego 2026/2027 (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Procedura złożenia pracy dyplomowej od roku akademickiego 2026/2027”'
+  - url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/wybor-tematow-prac-dyplomowych
+    work: dyplom-wch
+    content: true
+    title: 'Wybór tematów prac dyplomowych (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Wybór tematów prac dyplomowych”'
+  - url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/obrona-pracy-dyplomowej
+    work: egzamin-dyplomowy-wch
+    content: true
+    title: 'Obrona pracy dyplomowej (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Obrona pracy dyplomowej”'
+  - url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia
+    work: egzamin-dyplomowy-wch
+    content: true
+    title: 'Weryfikacja efektów uczenia się — studia I stopnia (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Weryfikacja efektów uczenia się — studia I stopnia”'
+  - url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-ii-go-stopnia
+    work: egzamin-dyplomowy-wch
+    content: true
+    title: 'Weryfikacja efektów uczenia się — studia II stopnia (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Weryfikacja efektów uczenia się — studia II stopnia”'
+  - url: https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
+    work: wybory-wch
+    content: true
+    title: 'Wybory specjalności i przedmiotów obieralnych (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Wybory specjalności i przedmiotów obieralnych”'
+  - url: https://wch.prz.edu.pl/wydzial/dziekanat
+    work: dziekanat-wch
+    content: true
+    title: 'Dziekanat — godziny pracy i kontakt (WCh)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Chemiczny, strona „Dziekanat — godziny pracy i kontakt”'
+  - url: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+    work: praktyki-wbisia
+    content: true
+    title: 'Praktyki studenckie (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Praktyki studenckie”'
+  - url: https://wbisia.prz.edu.pl/studenci/semestralna-praktyka-zawodowa-architektoniczna
+    work: praktyki-wbisia
+    content: true
+    title: 'Semestralna praktyka zawodowa architektoniczna (Architektura) (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Semestralna praktyka zawodowa architektoniczna (Architektura)”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego
+    work: dyplom-wbisia
+    content: true
+    title: 'Procedura sprawdzania pracy dyplomowej programem antyplagiatowym (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Procedura sprawdzania pracy dyplomowej programem antyplagiatowym”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/procedura-zlozenia-pracy-dyplomowej
+    work: dyplom-wbisia
+    content: true
+    title: 'Procedura złożenia pracy dyplomowej (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Procedura złożenia pracy dyplomowej”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematow-prac-dyplomowych
+    work: dyplom-wbisia
+    content: true
+    title: 'Wybór tematów prac dyplomowych (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wybór tematów prac dyplomowych”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej
+    work: dyplom-wbisia
+    content: true
+    title: 'Wykaz dokumentów składanych przed obroną pracy dyplomowej (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wykaz dokumentów składanych przed obroną pracy dyplomowej”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-dotyczace-formatu-pracy-dyplomowej
+    work: dyplom-wbisia
+    content: true
+    title: 'Wytyczne dotyczące formatu pracy dyplomowej (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wytyczne dotyczące formatu pracy dyplomowej”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal
+    work: dyplom-wbisia
+    content: true
+    title: 'Zasady korzystania w pracy dyplomowej z narzędzi GenAI (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Zasady korzystania w pracy dyplomowej z narzędzi GenAI”'
+  - url: https://wbisia.prz.edu.pl/studenci/wytyczne-prac-dyplomowych---kierunek-architektura/dyplom-inzynierski-wytyczne
+    work: dyplom-wbisia
+    content: true
+    title: 'Architektura — wytyczne dyplomu inżynierskiego (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Architektura — wytyczne dyplomu inżynierskiego”'
+  - url: https://wbisia.prz.edu.pl/studenci/wytyczne-prac-dyplomowych---kierunek-architektura/dyplom-magisterski-wytyczne
+    work: dyplom-wbisia
+    content: true
+    title: 'Architektura — wytyczne dyplomu magisterskiego (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Architektura — wytyczne dyplomu magisterskiego”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-dotyczace-egzaminu-dyplomowego
+    work: egzamin-dyplomowy-wbisia
+    content: true
+    title: 'Wytyczne dotyczące egzaminu dyplomowego (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wytyczne dotyczące egzaminu dyplomowego”'
+  - url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/weryfikacja-efektow-uczenia-sie
+    work: egzamin-dyplomowy-wbisia
+    content: true
+    title: 'Weryfikacja efektów uczenia się (egzamin dyplomowy) (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Weryfikacja efektów uczenia się (egzamin dyplomowy)”'
+  - url: https://wbisia.prz.edu.pl/wydzial/dziekanat/studia-stacjonarne
+    work: dziekanat-wbisia
+    content: true
+    title: 'Dziekanat — studia stacjonarne (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Dziekanat — studia stacjonarne”'
+  - url: https://wbisia.prz.edu.pl/wydzial/dziekanat/studia-niestacjonarne
+    work: dziekanat-wbisia
+    content: true
+    title: 'Dziekanat — studia niestacjonarne (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Dziekanat — studia niestacjonarne”'
+  - url: https://wbisia.prz.edu.pl/wydzial/dziekanat/administracja
+    work: dziekanat-wbisia
+    content: true
+    title: 'Dziekanat — administracja (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Dziekanat — administracja”'
+  - url: https://wbisia.prz.edu.pl/wydzial/wladze-wydzialu
+    work: dziekanat-wbisia
+    content: true
+    title: 'Władze wydziału (WBIŚiA)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Władze wydziału”'
+  - url: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/egzamin-dyplomowy---procedura
+    work: egzamin-dyplomowy-wmifs
+    content: true
+    title: 'Egzamin dyplomowy — procedura (WMiFS)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Matematyki i Fizyki Stosowanej, strona „Egzamin dyplomowy — procedura”'
+  - url: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/egzamin-dyplomowy-zdalny---procedura
+    work: egzamin-dyplomowy-wmifs
+    content: true
+    title: 'Egzamin dyplomowy zdalny — procedura (WMiFS)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Matematyki i Fizyki Stosowanej, strona „Egzamin dyplomowy zdalny — procedura”'
+  - url: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/egzamin-dyplomowy---informacje-i-dokumenty
+    work: egzamin-dyplomowy-wmifs
+    content: true
+    title: 'Egzamin dyplomowy — warunki dopuszczenia i wymagane dokumenty (WMiFS)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Matematyki i Fizyki Stosowanej, strona „Egzamin dyplomowy — warunki dopuszczenia i wymagane dokumenty”'
+  - url: https://wmifs.prz.edu.pl/wydzial/dziekanaty
+    work: dziekanat-wmifs
+    content: true
+    title: 'Dziekanaty — godziny pracy i kontakt (WMiFS)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Matematyki i Fizyki Stosowanej, strona „Dziekanaty — godziny pracy i kontakt”'
+  - url: https://wmifs.prz.edu.pl/wydzial/wladze-wydzialu
+    work: dziekanat-wmifs
+    content: true
+    title: 'Władze wydziału (WMiFS)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Matematyki i Fizyki Stosowanej, strona „Władze wydziału”'
+  - url: https://wmt.prz.edu.pl/studenci/praktyki-i-staze
+    work: praktyki-wmt
+    content: true
+    title: 'Praktyki i staże (WMT)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Mechaniczno-Technologiczny, strona „Praktyki i staże”'
+  - url: https://wmt.prz.edu.pl/studenci/projekt-dyplomowy
+    work: dyplom-wmt
+    content: true
+    title: 'Projekt inżynierski (WMT)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Mechaniczno-Technologiczny, strona „Projekt inżynierski”'
+  - url: https://wmt.prz.edu.pl/studenci/egzamin-dyplomowy
+    work: egzamin-dyplomowy-wmt
+    content: true
+    title: 'Egzamin dyplomowy (WMT)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Mechaniczno-Technologiczny, strona „Egzamin dyplomowy”'
+  - url: https://wmt.prz.edu.pl/wydzial/dziekanaty
+    work: dziekanat-wmt
+    content: true
+    title: 'Dziekanaty — godziny pracy i kontakt (WMT)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Mechaniczno-Technologiczny, strona „Dziekanaty — godziny pracy i kontakt”'
+  - url: https://wmt.prz.edu.pl/wydzial/wladze-wydzialu
+    work: dziekanat-wmt
+    content: true
+    title: 'Władze wydziału (WMT)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Mechaniczno-Technologiczny, strona „Władze wydziału”'
+  - url: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa
+    work: dyplom-wbmil
+    content: true
+    title: 'Praca dyplomowa (WBMiL)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budowy Maszyn i Lotnictwa, strona „Praca dyplomowa”'
+  - url: https://wbmil.prz.edu.pl/dla-studentow/egzaminy
+    work: harmonogram-wbmil
+    content: true
+    title: 'Egzamin dyplomowy — terminy i sale egzaminu weryfikującego efekty (WBMiL)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budowy Maszyn i Lotnictwa, strona „Egzamin dyplomowy — terminy i sale egzaminu weryfikującego efekty”'
+  - url: https://wbmil.prz.edu.pl/o-wydziale-/dziekanaty
+    work: dziekanat-wbmil
+    content: true
+    title: 'Dziekanaty — godziny pracy i kontakt (WBMiL)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budowy Maszyn i Lotnictwa, strona „Dziekanaty — godziny pracy i kontakt”'
+  - url: https://wbmil.prz.edu.pl/o-wydziale-/wladze-wydzialu
+    work: dziekanat-wbmil
+    content: true
+    title: 'Władze wydziału (WBMiL)'
+    valid_from: 2026-10-01
+    unit_info: 'Wydział Budowy Maszyn i Lotnictwa, strona „Władze wydziału”'
+  - url: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+    rules:
+      - match: '^praktyki_krk_weii_procedura|^rpp_'
+        work: praktyki-weii
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/informacje-ogolne--procedury-i-instrukcje
+    rules:
+      - match: '^2026_01_30_procedura_postepowanie_z_praca_genal_na_www_final'
+        work: dyplom-weii
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/procedury-i-instrukcje
+    rules:
+      - match: '^2025_12_17_procedura_egzaminu_dyplomowego'
+        work: egzamin-dyplomowy-weii
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/inzynieria-procesow-biznesowych
+    rules:
+      - match: '^procedura_praktyk_wz'
+        work: praktyki-wz
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/logistyka
+    rules:
+      - match: '^procedura_organizacji_pz'
+        work: praktyki-wz
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wz.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-pisania-prac-dyplomowych
+    rules:
+      - match: '^wymogi_pisania_prac'
+        work: dyplom-wz
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wz.prz.edu.pl/studenci/projekt-dyplomowy
+    rules:
+      - match: '^procedura_reralizacji_projektu_dyplomowego'
+        work: dyplom-wz
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wch.prz.edu.pl/studenci/praktyki-studenckie
+    rules:
+      - match: 'ramowy__program__praktyki'
+        work: praktyki-wch
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia
+    rules:
+      - match: '^2023_03_15_weryfikacja_efektow\.pdf$'
+        work: egzamin-dyplomowy-wch
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
+    rules:
+      - match: '^regulamin_wyboru_specjalnosci'
+        work: wybory-wch
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+    rules:
+      - match: '^program_'
+        work: praktyki-wbisia
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wbisia.prz.edu.pl/studenci/semestralna-praktyka-zawodowa-architektoniczna
+    rules:
+      - match: '^2142_system_studenckich_praktyk'
+        work: praktyki-wbisia
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie
+    rules:
+      - match: '^dokumenty-|^2024_dokumenty-matematyka'
+        work: praktyki-wmifs
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/instrukcja-postepowania-z-praca-dyplomowa
+    rules:
+      - match: '^wkzjk_procedura'
+        work: dyplom-wmifs
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematu-pracy-dyplomowej
+    rules:
+      - match: '^zasady_wyboru_promotorow|^procedura_dyplomowania'
+        work: dyplom-wmifs
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wmt.prz.edu.pl/studenci/praktyki-i-staze
+    rules:
+      - match: '^ramowy_program_praktyk'
+        work: praktyki-wmt
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wmt.prz.edu.pl/studenci/projekt-dyplomowy
+    rules:
+      - match: '^procedura_realizacji_projektu_inzynierskiego'
+        work: dyplom-wmt
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wbmil.prz.edu.pl/dla-studentow/praktyki-i-staze
+    rules:
+      - match: '^ramowy_program_praktyk'
+        work: praktyki-wbmil
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
+  - url: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa
+    rules:
+      - match: '^wytyczne_do_pracy_dyplomowej'
+        work: dyplom-wbmil
+        role: zalacznik
+    skip_unmatched: true
+    in_force: true
+    valid_from: 2026-10-01
 
 eli_acts:
   - eli: DU/2018/1668

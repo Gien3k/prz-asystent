@@ -3,8 +3,11 @@ mapowanie programów USOS. Uruchom z katalogu projektu:
 
   .venv\\Scripts\\python.exe -I -m prz_asystent.studia spis [2026 …]          # spis KRK → data/raw/krk/spis-<rok>.json
   .venv\\Scripts\\python.exe -I -m prz_asystent.studia plany [--wydzialy E F]   # strony planów aktywnych roczników
-  .venv\\Scripts\\python.exe -I -m prz_asystent.studia karty --wydzialy E F     # karty przedmiotów (deduplikacja, priorytet)
+  .venv\\Scripts\\python.exe -I -m prz_asystent.studia karty --wydzialy WCh WMT  # karty (kody KRK albo skróty)
+  .venv\\Scripts\\python.exe -I -m prz_asystent.studia efekty                   # efekty kierunkowe bloków (EFK=T)
+  .venv\\Scripts\\python.exe -I -m prz_asystent.studia wydzialy                 # formularze, zagadnienia, Szkoła Dokt.
   .venv\\Scripts\\python.exe -I -m prz_asystent.studia usos                     # słownik programów USOS → kierunki KRK
+  .venv\\Scripts\\python.exe -I -m prz_asystent.studia terminy                  # semestry z kalendarza USOS
   .venv\\Scripts\\python.exe -I -m prz_asystent.studia buduj                    # data/studia.sqlite z pobranych plików
   .venv\\Scripts\\python.exe -I -m prz_asystent.studia pokaz informatyka        # programy, bloki i przedmioty kierunku
 
@@ -28,10 +31,18 @@ def main(argv: list[str] | None = None) -> int:
     for name, text in (("plany", "strony planów bloków aktywnych roczników"),
                        ("karty", "karty przedmiotów z planów (z deduplikacją po cyklach)")):
         command = commands.add_parser(name, help=text)
-        command.add_argument("--wydzialy", nargs="*", default=None, help="kody wydziałów w KRK, np. E F")
+        command.add_argument("--wydzialy", nargs="*", default=None,
+                             help="kody wydziałów w KRK albo skróty, np. E F albo WCh WMT")
         command.add_argument("--cykle", nargs="*", default=None, help="lata rozpoczęcia cykli, np. 2026")
         command.add_argument("--limit", type=int, default=None, help="najwyżej tyle nowych pobrań")
     commands.add_parser("usos", help="słownik programów USOS i mapowanie na kierunki KRK")
+    commands.add_parser("terminy", help="cykle dydaktyczne (daty semestrów) z publicznego USOS API")
+    faculties = commands.add_parser("wydzialy",
+                                    help="formularze i zagadnienia na egzamin dyplomowy (corpus/wydzialy.yaml)")
+    faculties.add_argument("--bez-krk", action="store_true", help="bez modułu zagadnień dyplomowych KRK")
+    outcomes = commands.add_parser("efekty", help="efekty kierunkowe bloków aktywnych roczników (KRK, EFK=T)")
+    outcomes.add_argument("--wydzialy", nargs="*", default=None, help="kody wydziałów w KRK albo skróty")
+    outcomes.add_argument("--limit", type=int, default=None, help="najwyżej tyle nowych pobrań")
     commands.add_parser("buduj", help="zbuduj data/studia.sqlite z pobranych plików")
     show = commands.add_parser("pokaz", help="programy, bloki i przedmioty kierunku")
     show.add_argument("kierunek")
@@ -42,7 +53,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Zapisano {krk.save(krk.spis(cycle)).as_posix()}")
         return 0
     if args.command in ("plany", "karty"):
-        blocks = pobieranie.active_blocks(pobieranie.load_spis(), args.wydzialy, args.cykle)
+        blocks = pobieranie.active_blocks(pobieranie.load_spis(), pobieranie.faculty_codes(args.wydzialy),
+                                          args.cykle)
         client = pobieranie.KrkClient()
         try:
             if args.command == "plany":
@@ -62,6 +74,33 @@ def main(argv: list[str] | None = None) -> int:
         finally:
             client.close()
         return 0
+    if args.command == "wydzialy":
+        from ..corpus.http import PoliteClient
+        from . import wydzialy
+
+        site = PoliteClient(min_interval_s=1.5)
+        client = None if args.bez_krk else pobieranie.KrkClient()
+        try:
+            counts = wydzialy.download(wydzialy.load_config(), site, client)
+        finally:
+            site.close()
+            if client is not None:
+                client.close()
+        print("Strony wydziałów i zagadnienia:", ", ".join(f"{key} {value}" for key, value in sorted(counts.items())))
+        return 0
+    if args.command == "efekty":
+        blocks = pobieranie.active_blocks(pobieranie.load_spis(), pobieranie.faculty_codes(args.wydzialy))
+        client = pobieranie.KrkClient()
+        try:
+            fetched, skipped = pobieranie.download_outcomes(blocks, client, limit=args.limit)
+        finally:
+            client.close()
+        print(f"Efekty kierunkowe: pobrane {fetched}, już były {skipped}, bloków {len(blocks)}")
+        return 0
+    if args.command == "terminy":
+        from .usos import download_terms
+
+        return download_terms()
     if args.command == "usos":
         from .usos import build_mapping
 

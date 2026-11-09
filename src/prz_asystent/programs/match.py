@@ -4,8 +4,39 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from functools import lru_cache
+from pathlib import Path
+
+import yaml
 
 from ..studia.store import CourseRow, ProgramRow, Studia as Programs, key
+
+GLOSSARY_PATH = Path("corpus/slownik.yaml")
+
+
+def _case(pattern: str) -> int:
+    """Wzorzec ze skrótem pisanym wielkimi literami („AiR”, „ZIP”, „IŚT”) — z rozróżnianiem wielkości liter."""
+    return 0 if re.search(r"[A-ZŁŚŻ][a-z]?[A-ZŁŚŻ]", pattern) else re.IGNORECASE
+
+
+def _aliases(path: Path = GLOSSARY_PATH) -> tuple[dict[str, list[str]], dict[str, list[re.Pattern[str]]],
+                                                   list[tuple[re.Pattern[str], list[str]]]]:
+    """Nazwy potoczne z corpus/slownik.yaml: kierunki z kontekstem (klucz nazwy → wzorce), kierunki wprost (klucz
+    nazwy → skompilowane wzorce) i przedmioty (wzorzec → nazwy przedmiotów). Pamięć według ścieżki bezwzględnej
+    (katalog roboczy bywa inny, np. w testach)."""
+    return _load_aliases(path.resolve())
+
+
+@lru_cache(maxsize=8)
+def _load_aliases(path: Path) -> tuple[dict[str, list[str]], dict[str, list[re.Pattern[str]]],
+                                       list[tuple[re.Pattern[str], list[str]]]]:
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else {}
+    contextual = {key(name): list(patterns) for name, patterns in (data.get("kierunki") or {}).items()}
+    direct = {key(name): [re.compile(pattern, _case(pattern)) for pattern in patterns]
+              for name, patterns in (data.get("kierunki_wprost") or {}).items()}
+    courses = [(re.compile(pattern, _case(pattern)), list(names))
+               for pattern, names in (data.get("przedmioty") or {}).items()]
+    return contextual, direct, courses
 
 
 @dataclass(frozen=True)
@@ -42,8 +73,42 @@ _AFTER = r"(?=\s+(?:I|II|pierwsz\w+|drug\w+)\s+stopni|\s+(?:stacjonarn|niestacjo
 
 
 def _mentions(name: str) -> list[re.Pattern[str]]:
-    pattern = name_pattern(name)
-    return [re.compile(rf"{_BEFORE}{pattern}\b", re.IGNORECASE), re.compile(rf"\b{pattern}{_AFTER}", re.IGNORECASE)]
+    """Wzmianki o kierunku: nazwa z KRK i nazwy potoczne ze słownika — po „na”, „kierunek”, „studiuję” albo przed
+    stopniem i formą — oraz skróty i nazwy jednoznaczne same w sobie („AiR”, „w szkole doktorskiej”)."""
+    contextual, direct, _ = _aliases()
+    pattern = "(?:" + "|".join([name_pattern(name)] + contextual.get(key(name), [])) + ")"
+    return [re.compile(rf"{_BEFORE}{pattern}\b", re.IGNORECASE), re.compile(rf"\b{pattern}{_AFTER}", re.IGNORECASE),
+            *direct.get(key(name), [])]
+
+
+_ROMAN = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5"}
+
+
+def _numbers(text: str) -> set[str]:
+    """Numery z nazwy albo pytania, także rzymskie („Fizyka II” → 2, „analiza 1” → 1)."""
+    return (set(re.findall(r"(?<![\d,.])\b\d\b(?![\d,.])", text))
+            | {_ROMAN[roman] for roman in re.findall(r"\b(I{1,3}|IV|V)\b", text)})
+
+
+def expand_course_aliases(question: str, courses: list[CourseRow]) -> str:
+    """Nazwy potoczne przedmiotów ze słownika („analiza 1”, „bazki”, „AiSD”) zamienione na nazwę przedmiotu z planu
+    programu: pierwsza nazwa ze słownika, od której zaczyna się nazwa jakiegoś przedmiotu programu (z tym samym
+    numerem, także rzymskim: „Analiza matematyczna 1” pasuje do „Analiza matematyczna I”)."""
+    _, _, aliases = _aliases()
+    own = [(course.name.lower(), course.name) for course in courses]
+    for pattern, names in aliases:
+        match = pattern.search(question)
+        if not match:
+            continue
+        # Najpierw przedmiot z tym samym numerem, potem bez numeru („Analiza matematyczna i algebra liniowa”).
+        chosen = next((name for strict in (True, False) for name in names
+                       if any(lower.startswith(re.sub(r"\s+(?:\d|I{1,3}|IV|V)$", "", match.expand(name)).lower())
+                              and (not strict or not _numbers(match.expand(name))
+                                   or _numbers(match.expand(name)) & _numbers(original))
+                              for lower, original in own)), None)
+        if chosen is not None:
+            question = question[: match.start()] + match.expand(chosen) + question[match.end():]
+    return question
 
 
 def mentioned_programs(question: str, programs: Programs) -> list[str]:
@@ -141,9 +206,9 @@ def matching_courses(question: str, program: ProgramRow, exclude: str | None = N
     za powtarzanie matematyki?” na informatyce → „Analiza matematyczna i algebra liniowa”, „Matematyka dyskretna”.
     Wzmianka o kierunku `exclude` („na matematyce”) się nie liczy, a numer z pytania („Analiza matematyczna 1”)
     zawęża wybór do przedmiotów z tym numerem. Puste, gdy żaden przedmiot nie pasuje."""
-    text = without_program(question, exclude)
+    text = expand_course_aliases(without_program(question, exclude), program.courses_in(block))
     asked = _words(text)
-    numbers = set(re.findall(r"(?<![\d,.])\b\d\b(?![\d,.])", text))
+    numbers = _numbers(text)
     if not asked:
         return []
     scored = []
@@ -165,7 +230,7 @@ def matching_courses(question: str, program: ProgramRow, exclude: str | None = N
         chosen = [course for score, course in scored if score[0] == 1]
         if len({course.name for course in chosen}) > MAX_SINGLE:
             return []
-    numbered = [course for course in chosen if numbers & set(re.findall(r"\b\d\b", course.name))]
+    numbered = [course for course in chosen if numbers & _numbers(course.name)]
     chosen = numbered or chosen
     unique: dict[tuple[str, int], CourseRow] = {}
     for course in chosen:

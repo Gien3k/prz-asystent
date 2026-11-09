@@ -1,0 +1,271 @@
+# Źródła danych wydziałów dla magazynu studiów (data/studia.sqlite). Plik edytowany ręcznie (9.11.2026).
+# Pobieranie: .venv\Scripts\python.exe -I -m prz_asystent.studia wydzialy   (strony i pliki → data/raw/wydzialy)
+# Budowa:     .venv\Scripts\python.exe -I -m prz_asystent.studia buduj      (tabele `formularze` i `zagadnienia`)
+#
+# Zasady stron wydziałów (praktyki, dyplomowanie, wybory, dziekanaty) wchodzą do korpusu przez corpus/sources.yaml
+# (dzieła z polami `wydzial` i `kategoria`); tutaj są tylko dane po kluczu: wykaz formularzy (decyzja 3: tytuł, wydział,
+# link — bez treści pustych formularzy) i zagadnienia na egzamin dyplomowy (kierunek, stopień).
+
+formularze:
+  # Strony z plikami formularzy. Kategoria: dziekanat (sprawy toku studiów), praktyki, dyplom (praca i egzamin
+  # dyplomowy, dyplom), stypendia. `kierunek` (kod KRK) — strona dotyczy jednego kierunku (np. praktyki WZ).
+  strony:
+    WEiI:
+      - {url: https://weii.prz.edu.pl/studenci/do-pobrania, kategoria: dziekanat}
+      - {url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/informacje-ogolne--procedury-i-instrukcje, kategoria: dyplom}
+      - {url: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/egzamin-inzynierski, kategoria: dyplom}
+      - {url: https://weii.prz.edu.pl/studenci/praca-dyplomowa/masz-gotowa-prace-dyplomowa-co-dalej/tematy-prac-dyplomowych-wybrane-od-semestru-letniego-2024-25, kategoria: dyplom}
+    WZ:
+      - {url: https://wz.prz.edu.pl/studenci/do-pobrania, kategoria: dziekanat}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/bezpieczenstwo-wewnetrzne-i-st, kategoria: praktyki, kierunek: ZB, stopien: pierwszego stopnia}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/bezpieczenstwo-wewnetrzne-ii-st, kategoria: praktyki, kierunek: ZB, stopien: drugiego stopnia}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/finanse-i-rachunkowosc-i-st, kategoria: praktyki, kierunek: ZF}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/finanse-i-rachunkowosc-ii-st, kategoria: praktyki, kierunek: ZFP}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/inzynieria-procesow-biznesowych, kategoria: praktyki, kierunek: ZIZ}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/logistyka, kategoria: praktyki, kierunek: ZL}
+      - {url: https://wz.prz.edu.pl/studenci/praktyki-studenckie/zarzadzanie/procedura---zarzadzanie, kategoria: praktyki, kierunek: ZZ}
+      - {url: https://wz.prz.edu.pl/studenci/praca-dyplomowa/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej, kategoria: dyplom}
+      - {url: https://wz.prz.edu.pl/studenci/praca-dyplomowa/procedura-dyplomowania-wz, kategoria: dyplom}
+    WCh:
+      - {url: https://wch.prz.edu.pl/studenci/dokumenty-do-pobrania, kategoria: dziekanat}
+      - {url: https://wch.prz.edu.pl/studenci/praktyki-studenckie, kategoria: praktyki}
+      - {url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027, kategoria: dyplom}
+      - {url: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/obrona-pracy-dyplomowej, kategoria: dyplom}
+    WBIŚiA:
+      - {url: https://wbisia.prz.edu.pl/studenci/dokumenty-do-pobrania, kategoria: dziekanat}
+      - {url: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie, kategoria: praktyki}
+      - {url: https://wbisia.prz.edu.pl/studenci/semestralna-praktyka-zawodowa-architektoniczna, kategoria: praktyki, kierunek: BA}
+      - {url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej, kategoria: dyplom}
+      - {url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/procedura-zlozenia-pracy-dyplomowej, kategoria: dyplom}
+      - {url: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego, kategoria: dyplom}
+    WMiFS:
+      - {url: https://wmifs.prz.edu.pl/studenci/dokumenty-do-pobrania, kategoria: dziekanat}
+      - {url: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie, kategoria: praktyki}
+      - {url: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/dokumenty-do-obrony, kategoria: dyplom}
+      - {url: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/zasady-i-tryb-wykonania-pracy-dyplomowej, kategoria: dyplom}
+      - {url: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematu-pracy-dyplomowej, kategoria: dyplom}
+    WMT:
+      - {url: https://wmt.prz.edu.pl/studenci/dokumenty-do-pobrania, kategoria: dziekanat}
+      - {url: https://wmt.prz.edu.pl/studenci/praktyki-i-staze, kategoria: praktyki}
+      - {url: https://wmt.prz.edu.pl/studenci/egzamin-dyplomowy, kategoria: dyplom}
+      - {url: https://wmt.prz.edu.pl/studenci/projekt-dyplomowy, kategoria: dyplom}
+    WBMiL:
+      - {url: https://wbmil.prz.edu.pl/dla-studentow/dokumenty-do-pobrania, kategoria: dziekanat}
+      - {url: https://wbmil.prz.edu.pl/dla-studentow/praktyki-i-staze, kategoria: praktyki}
+      - {url: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa, kategoria: dyplom}
+    # Formularze ogólnouczelniane spoza stron wydziałów (świadczenia: Dział Spraw Studenckich, wnioski składa się
+    # w USOSweb, a tu są załączniki i oświadczenia).
+    PRz:
+      - {url: https://prz.edu.pl/studenci_menu/swiadczenia-dla-studentow/stypendium-rektora, kategoria: stypendia}
+      - {url: https://prz.edu.pl/studenci_menu/swiadczenia-dla-studentow/stypendium-ministra, kategoria: stypendia}
+
+  # Plik jest formularzem, gdy jego opis albo nazwa pasuje do `wzor`, a nie pasuje do `nie` (akty, procedury,
+  # programy praktyk, instrukcje, przykłady — to nie formularze; wersje angielskie pomijamy, bo asystent jest po polsku).
+  wzor: (?i)indywidualn\w*.organizacj|wniosek|wniosk|podanie|o[sś]wiadczeni|skierowani|umow[ay]|za[sś]wiadczeni|karta|formularz|deklaracj|odwo[lł]ani|upowa[zż]nieni|druk|sprawozdani|raport|informacj\w*.o.praktykanc|ocen\w*.praktyk|harmonogram|strona.tytu|streszczeni|szablon|wz[oó]r|tabel\w*.*genai|wykaz.obszar|wykaz.osi[aą]gni|protok[oó][lł]|pro[sś]ba|zal(?:acznik)?_?(?:nr_)?\d+\.docx?$
+  nie: (?i)zarz[aą]dzeni(?!.*(?:umowa|skierowani|o[sś]wiadczeni|za[sś]wiadczeni|ocen))|uchwa[lł]|regulamin(?!.*wniosek)|procedur|ramowy|program.prakty|instrukcj|przyk[lł]ad|zagadnie|pytani|_en\.docx?$|_eng?\b|english|agreement|certificate|referral|statement|information_on|wersj\w*.angielsk|apprenticeship|internship|badanie_studentow|wykaz-jednostek|kryteria|ubezpieczenie_nnw|informator|wysoko[sś][cć].op[lł]at|obwieszcz|lex-dz-u|wyci[aą]g|wymagane_dane
+  # Opis linku (wszystkie opisy pliku) wykluczający: formularze dla prowadzących, nie dla studentów.
+  nie_opis: (?i)dla\s+nauczycieli|dla\s+promotor
+
+  # Kategorie spraw: słowa w tytule formularza (`tytul`) i w pytaniu (`pytanie`). Pierwsza pasująca kategoria tytułu
+  # wygrywa. `nazwa` — jak sprawę nazywa odpowiedź.
+  sprawy:
+    dlug:
+      nazwa: wpis na kolejny semestr z długiem dopuszczalnym (warunek)
+      tytul: 'd[lł]ug'
+      pytanie: '\bd[łl]ug\w*|\bwarun(?!k)\w*|\bwpis\w*\s+warunkow'
+    powtarzanie:
+      nazwa: powtarzanie zajęć
+      tytul: 'powtarzan'
+      pytanie: '\bpowtarza\w*|\bpowtórz\w*|\bpowtórk\w*'
+    komisyjny:
+      nazwa: egzamin albo zaliczenie komisyjne
+      tytul: 'komisyjn'
+      pytanie: '\bkomisyjn\w*|\bkomis\b'
+    urlop:
+      nazwa: urlop od zajęć (dziekański)
+      tytul: 'urlop'
+      pytanie: '\burlop\w*|\bdziekank\w*'
+    rezygnacja:
+      nazwa: rezygnacja ze studiów
+      tytul: 'rezygnac'
+      pytanie: '\brezygn\w*|\bzrezygnow\w*|\brzuci\w*\s+studi'
+    wznowienie_obrona:
+      nazwa: wznowienie studiów w celu obrony pracy dyplomowej
+      tytul: 'wznowieni\w*.*obron'
+      pytanie: '\bwznowi\w*.*\bobron\w*|\bobron\w*.*\bwznowi\w*'
+    wznowienie:
+      nazwa: wznowienie studiów
+      tytul: 'wznowieni'
+      pytanie: '\bwznowi\w*|\bwróci\w*\s+na\s+studia|\bpowr[óo]t\w*\s+na\s+studia'
+    zwrot_oplaty:
+      nazwa: zwrot opłaty (nadpłaty)
+      tytul: 'zwrot|nadp[lł]at'
+      pytanie: '\bzwrot\w*|\bnadpłat\w*|\boddadz\w*\s+pieniądz'
+    raty:
+      nazwa: rozłożenie opłaty na raty
+      tytul: 'raty'
+      pytanie: '\braty\b|\bratach\b|\brozłoż\w*'
+    zwolnienie_z_oplat:
+      nazwa: zwolnienie z opłat za usługi edukacyjne
+      tytul: 'zwolnieni\w*.*op[lł]at|op[lł]at\w*.*zwolni'
+      pytanie: '\bzwolni\w*\s+z\s+opłat|\bumorz\w*|\bnie\s+płaci\w*'
+    ios:
+      nazwa: indywidualna organizacja studiów (IOS)
+      tytul: 'indywidualn\w*.organizacj|\bios\b|_ios_|_ios\.'
+      pytanie: '\bIOS\b|\bindywidualn\w*\s+(?:organizacj|tok|plan)\w*'
+    zmiana_tematu:
+      nazwa: zmiana tematu pracy dyplomowej
+      tytul: 'zmian\w*.temat'
+      pytanie: '\bzmian\w*\s+temat\w*|\bzmieni\w*\s+temat'
+    przedluzenie_pracy:
+      nazwa: przedłużenie terminu złożenia pracy dyplomowej
+      tytul: 'przed[lł]u[zż]eni'
+      pytanie: '\bprzedłuż\w*|\bprzesun\w*\s+termin|\bwięcej\s+czasu'
+    dane_osobowe:
+      nazwa: zmiana danych osobowych lub adresu
+      tytul: 'danych.osobowych|zameldowani|adres'
+      pytanie: '\bdan\w*\s+osobow|\bnazwisk\w*|\badres\w*|\bzameldow\w*'
+    ponowne_rozpatrzenie:
+      nazwa: ponowne rozpatrzenie sprawy (odwołanie od decyzji administracyjnej, np. skreślenia)
+      tytul: 'ponowne.rozpatrzeni'
+      pytanie: '\bponown\w*\s+rozpatrz|\bskreśl\w*|\bdecyzj\w*\s+administracyj'
+    odwolanie:
+      nazwa: odwołanie od rozstrzygnięcia dziekana
+      tytul: 'odwo[lł]ani\w*.*rozstrzygni|odwolanie_od_rozstrzygniecia'
+      pytanie: '\bodwoła\w*|\bodwołu\w*|\bnie\s+zgadzam\s+się\s+z\s+decyzj'
+    zrzeczenie:
+      nazwa: zrzeczenie się prawa do odwołania
+      tytul: 'zrzeczeni'
+      pytanie: '\bzrzec\w*|\bzrzecz\w*'
+    przeniesienie:
+      nazwa: przeniesienie albo zmiana kierunku studiów
+      tytul: 'przeniesieni|zmian\w*.kierunk'
+      pytanie: '\bprzeni\w*|\bzmian\w*\s+kierunk\w*|\bzmieni\w*\s+kierun\w*|\binn\w*\s+kierun|\binn\w*\s+uczelni'
+    zaswiadczenie_cudzoziemcy:
+      nazwa: zaświadczenie dla cudzoziemców (wzór z rozporządzenia)
+      tytul: 'cudz'
+      pytanie: '\bcudzoziem\w*|\bkarty?\s+pobytu|\bwiz\w*\b'
+    zaswiadczenie_inny_wzor:
+      nazwa: zaświadczenie na wzorze innego podmiotu (np. ZUS, KRUS, MOPS)
+      tytul: 'inny.podmiot|innego.podmiotu|podmioty.realizuj'
+      pytanie: '\bZUS\b|\bKRUS\b|\bMOPS\b|\bwzor\w*\s+(?:z\s+)?(?:ZUS|urzęd)|\bdo\s+(?:urzędu|ZUS|KRUS)'
+    zaswiadczenie:
+      nazwa: zaświadczenie o przebiegu albo ukończeniu studiów
+      tytul: 'za[sś]wiadczeni\w*.*(?:przebieg|uko[nń]czeni)|wniosek_o_zaswiadczenie'
+      pytanie: '\bzaświadcz\w*'
+    uwierzytelnienie:
+      nazwa: uwierzytelnienie dokumentów do obrotu za granicą (apostille)
+      tytul: 'uwierzytelni'
+      pytanie: '\buwierzyteln\w*|\bapostil\w*|\blegalizac\w*'
+    duplikat:
+      nazwa: duplikat dyplomu albo suplementu
+      tytul: 'duplikat'
+      pytanie: '\bduplikat\w*|\bzgubi\w*\s+dyplom'
+    odpis_dyplomu:
+      nazwa: dodatkowy odpis dyplomu (także w języku obcym)
+      tytul: 'odpis'
+      pytanie: '\bodpis\w*|\bdyplom\w*\s+(?:po\s+angielsku|w\s+języku\s+(?:obcym|angielskim))'
+    dopuszczenie_egzamin:
+      nazwa: dopuszczenie do egzaminu dyplomowego (obrony)
+      tytul: 'dopuszczeni'
+      pytanie: '\bdopuszcz\w*\s+do\s+(?:egzamin|obron)'
+    dyplom:
+      nazwa: wydanie dyplomu (komplet dyplomu)
+      tytul: '(?:wydanie|komplet)\w*.*dyplom|wniosek_o_dyplom|dyplom.*wniosek'
+      pytanie: '\bwydani\w*\s+dyplom\w*|\bodbi\w*\s+dyplom\w*|\bkomplet\w*\s+dyplom'
+    praca_dyplomowa_druki:
+      nazwa: dokumenty do pracy dyplomowej (strona tytułowa, streszczenie, oświadczenie, tabela GenAI, karta przebiegu)
+      tytul: 'strona.tytu|tytulow|streszczeni|samodzieln|genai|karta.przebiegu|karta.przydzia|karta.projektu|szablon|deklaracja.(?:wyboru|przydzia)|kppd|wykaz.osi[aą]gni|osiagniec'
+      pytanie: '\bstron\w*\s+tytułow|\bstreszczeni\w*|\bGenAI\b|\bsztuczn\w*\s+inteligencj|\bszablon\w*|\bsuplement\w*|\bkart\w*\s+(?:przebiegu|przydziału|projektu)'
+    badanie_losow:
+      nazwa: badanie losów zawodowych absolwentów (deklaracja)
+      tytul: 'los[oó]w'
+      pytanie: '\blosów\s+zawodow|\bbadani\w*\s+losów'
+    legitymacja:
+      nazwa: legitymacja studencka (oświadczenie)
+      tytul: 'legitymacj'
+      pytanie: '\blegitymacj\w*|\blegitk\w*'
+    praktyki:
+      nazwa: praktyki zawodowe (skierowanie, umowa, oświadczenie, zaświadczenie, ocena, sprawozdanie)
+      tytul: 'prakty|skierowani|praktykan|umow|sprawozdani|raport|harmonogram|hospitacj|zal(?:acznik)?_?(?:nr_)?\d+\.docx?$'
+      pytanie: '\bpraktyk\w*|\bstaż\w*|\bskierowani\w*\s+na\s+praktyk'
+    stypendia:
+      nazwa: stypendia (załączniki i oświadczenia do wniosków składanych w USOSweb)
+      tytul: 'stypend|sportow|wsp[oó][lł]autor'
+      pytanie: '\bstypendi\w*'
+    inne:
+      nazwa: inne sprawy
+      tytul: '.'
+      pytanie: '(?!)'
+
+# Zagadnienia na egzamin dyplomowy (weryfikacja efektów uczenia się). `strona` — strona wydziału z plikiem; `plik` —
+# początek nazwy pliku (wyrażenie regularne) albo brak, gdy zagadnienia są w treści strony (WBMiL). `blok` — blok
+# (specjalność), gdy plik dotyczy jednego bloku. Poza tą listą: moduł zagadnień dyplomowych KRK (plany.pl, D=T) dla
+# wydziałów z `krk` — zagadnienia przypisane do przedmiotów (pobierane razem z planami).
+zagadnienia:
+  krk: [B, C, E, F, K, M, Z]
+  pliki:
+    # WZ: jedna strona, plik na kierunek i stopień.
+    - {wydzial: WZ, kierunek: ZB, stopien: pierwszego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_bezpieczenstwo_wewnetrzne_i_stopien}
+    - {wydzial: WZ, kierunek: ZB, stopien: drugiego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_bezpieczenstwo_wewnetrzne_ii_stopien}
+    - {wydzial: WZ, kierunek: ZF, stopien: pierwszego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_finanse_i_rachunkowosc_i_stopien}
+    - {wydzial: WZ, kierunek: ZFP, stopien: drugiego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_finanse_i_rachunkowosc_ii_stopien}
+    - {wydzial: WZ, kierunek: ZL, stopien: pierwszego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_logistyka_i_stopien_n\.pdf}
+    - {wydzial: WZ, kierunek: ZL, stopien: drugiego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_logistyka_i_stopien_n-1}
+    - {wydzial: WZ, kierunek: ZME, stopien: pierwszego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_modern_management}
+    - {wydzial: WZ, kierunek: ZZ, stopien: pierwszego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_zarzadzanie_i_stopien}
+    - {wydzial: WZ, kierunek: ZZ, stopien: drugiego stopnia, strona: https://wz.prz.edu.pl/studenci/praca-dyplomowa/zagadnienia-do-egzaminu-dyplomowego, plik: ^zagadnienia_do_egzaminu_dyplomowego_-_zarzadzanie_ii_stopien}
+    # WCh: zakres zagadnień egzaminu weryfikującego efekty (I i II stopień).
+    - {wydzial: WCh, kierunek: CH, stopien: pierwszego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia, plik: ^zagadnienia_ch_}
+    - {wydzial: WCh, kierunek: CP, stopien: pierwszego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia, plik: ^zagadnienia_cp}
+    - {wydzial: WCh, kierunek: CF, stopien: pierwszego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia, plik: ^zagadnienia_cf_}
+    - {wydzial: WCh, kierunek: CC, stopien: pierwszego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia, plik: ^zagadnienia_cc}
+    - {wydzial: WCh, kierunek: CH, stopien: drugiego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-ii-go-stopnia, plik: ^zagadnienia_ch_}
+    - {wydzial: WCh, kierunek: CF, stopien: drugiego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-ii-go-stopnia, plik: ^zagadnienia_cf_}
+    - {wydzial: WCh, kierunek: CC, stopien: drugiego stopnia, strona: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-ii-go-stopnia, plik: ^zagadnienia_cc}
+    # WBIŚiA: pytania na egzamin weryfikujący efekty uczenia się (kierunek, stopień, blok).
+    - {wydzial: WBIŚiA, kierunek: BA, stopien: pierwszego stopnia, strona: &wbisia https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/weryfikacja-efektow-uczenia-sie, plik: ^atualizacja-240725-pytania}
+    - {wydzial: WBIŚiA, kierunek: BA, stopien: drugiego stopnia, blok: Architektura, strona: *wbisia, plik: ii_stopien_architektura-architektura}
+    - {wydzial: WBIŚiA, kierunek: BA, stopien: drugiego stopnia, blok: Konserwacja zabytków architektury, strona: *wbisia, plik: ii_stopien_architektura-konserwacja}
+    - {wydzial: WBIŚiA, kierunek: BA, stopien: drugiego stopnia, blok: Urbanistyka i architektura, strona: *wbisia, plik: ii_stopien_architektura-urbanistyka}
+    - {wydzial: WBIŚiA, kierunek: BB, stopien: pierwszego stopnia, strona: *wbisia, plik: ^egzamin_potwierdzajacy_uzyskanie_efektow_ksztalcenia_budownictwo}
+    - {wydzial: WBIŚiA, kierunek: BB, stopien: drugiego stopnia, blok: Budowa i utrzymanie dróg, strona: *wbisia, plik: budowa_i_utrzymanie_drog}
+    - {wydzial: WBIŚiA, kierunek: BB, stopien: drugiego stopnia, blok: Budowa i utrzymanie mostów, strona: *wbisia, plik: budowa_i_utrzymanie_mostow}
+    - {wydzial: WBIŚiA, kierunek: BB, stopien: drugiego stopnia, blok: Konstrukcje budowlane i inżynierskie, strona: *wbisia, plik: kbi-kbi}
+    - {wydzial: WBIŚiA, kierunek: BB, stopien: drugiego stopnia, blok: Budownictwo zrównoważone, strona: *wbisia, plik: kbi-bz}
+    - {wydzial: WBIŚiA, kierunek: BS, stopien: pierwszego stopnia, strona: *wbisia, plik: ^pytania_i_stopien_inzynieria}
+    - {wydzial: WBIŚiA, kierunek: BS, stopien: drugiego stopnia, strona: *wbisia, plik: ^pytania_2025_inznieria_srodowiska}
+    - {wydzial: WBIŚiA, kierunek: BN, stopien: pierwszego stopnia, strona: *wbisia, plik: ^zagadnienia_do_egzaminu_inzynierskiego_na_kierunku_energetyka}
+    - {wydzial: WBIŚiA, kierunek: BN, stopien: drugiego stopnia, strona: *wbisia, plik: energetyka_ii_stopien}
+    - {wydzial: WBIŚiA, kierunek: BG, stopien: pierwszego stopnia, strona: *wbisia, plik: ^geodezja_i_planowanie_przestrzenne}
+    - {wydzial: WBIŚiA, kierunek: BG, stopien: drugiego stopnia, blok: Gospodarka nieruchomościami i planowanie przestrzenne, strona: *wbisia, plik: gospodarka_nieruchomosciami}
+    - {wydzial: WBIŚiA, kierunek: BTD, stopien: pierwszego stopnia, blok: Transport drogowy, strona: *wbisia, plik: transport_drogowy}
+    - {wydzial: WBIŚiA, kierunek: BTD, stopien: pierwszego stopnia, blok: Transport kolejowy, strona: *wbisia, plik: transport_kolejowy}
+    # WMiFS: listy zagadnień na kierunek i stopień.
+    - {wydzial: WMiFS, kierunek: FDP, stopien: pierwszego stopnia, strona: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/lista-zagadnien---inzynieria-i-analiza-danych, plik: ^zagadnienia_calosc}
+    - {wydzial: WMiFS, kierunek: FDP, stopien: drugiego stopnia, strona: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/lista-zagadnien---inzynieria-i-analiza-danych, plik: ^zagadnienia_na_egzamin_iiad_ii}
+    - {wydzial: WMiFS, kierunek: FI, stopien: pierwszego stopnia, strona: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/lista-zagadnien---inzynieria-w-medycynie-1-st, plik: ^zagadnienie_egzamin_inz}
+    - {wydzial: WMiFS, kierunek: FI, stopien: drugiego stopnia, strona: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/lista-zagadnien---inzynieria-w-medycynie-2-st, plik: ^pytanie_egzamin_magisterski}
+    - {wydzial: WMiFS, kierunek: FK, stopien: pierwszego stopnia, strona: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/lista-zagadnien---matematyka, plik: ^zagadnienia_mat_i_st}
+    - {wydzial: WMiFS, kierunek: FK, stopien: drugiego stopnia, strona: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/lista-zagadnien---matematyka, plik: ^zagadnienia_mat_ii_st}
+    # WMT: zagadnienia na egzamin dyplomowy (ZIP inżynierskie, MiBM magisterskie).
+    - {wydzial: WMT, kierunek: KP, stopien: pierwszego stopnia, strona: https://wmt.prz.edu.pl/studenci/praca-dyplomowa-prz, plik: ^zagadnienia_-_zarzadzanie_i_inzynieria_produkcji}
+    - {wydzial: WMT, kierunek: KM, stopien: drugiego stopnia, strona: https://wmt.prz.edu.pl/studenci/praca-dyplomowa-prz, plik: ^zagadnienia_na_egzamin_dyplomowy_-_studia_magisterskie}
+    # WBMiL: zagadnienia do weryfikacji efektów w treści stron (kierunek; stopnie i specjalności w nagłówkach).
+    - {wydzial: WBMiL, kierunek: MC, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/inzynieria-mechaniczna}
+    - {wydzial: WBMiL, kierunek: MS, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/inzynieria-srodkow-transportu}
+    - {wydzial: WBMiL, kierunek: MW, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/inzynieria-wzornictwa-przemyslowego}
+    - {wydzial: WBMiL, kierunek: ML, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/lotnictwo-i-kosmonautyka}
+    - {wydzial: WBMiL, kierunek: MM, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/mechanika-i-budowa-maszyn}
+    - {wydzial: WBMiL, kierunek: ME, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/mechatronika}
+    - {wydzial: WBMiL, kierunek: MP, strona: https://wbmil.prz.edu.pl/dla-studentow/zagadnienia-do-weryfikacji-efektow-uczenia-sie/zarzadzanie-i-inzynieria-produkcji}
+  # Pominięte (9.11.2026): WMiFS „inżynieria medyczna” 2022/23 (kierunku nie ma w aktywnych cyklach), WBMiL
+  # „inżynieria materiałowa” (j.w.), WMT projekt-dyplomowy: starsze kopie list ZIP i MiBM.
+
+# Program kształcenia Szkoły Doktorskiej (moduł planów KRK go nie ma): załącznik do uchwały Senatu w BIP. Program
+# z uchwały nr 14/2023 obowiązuje od cyklu 2023/2024; kształcenie trwa 8 semestrów, więc studiują nim cykle 2023–2026.
+szkola_doktorska:
+  strona: https://bip.prz.edu.pl/szkola-doktorska/program-ksztalcenia
+  plik: ^program_ksztalcenia_szkola_doktorska
+  uchwala: uchwała Senatu nr 14/2023 z 30 marca 2023 r. (załącznik nr 1)
+  cykle: ["2023", "2024", "2025", "2026"]

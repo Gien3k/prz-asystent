@@ -104,3 +104,25 @@ def build_mapping(output: Path = OUTPUT) -> int:
     print(f"Programy USOS: {len(rows)}, przypisane do kierunków KRK: {len(mapped)}; kierunki KRK bez programu w USOS: "
           f"{', '.join(f'{code} ({known[code]})' for code in missing) or '—'}. Zapisano {output.as_posix()}")
     return 0
+
+
+TERMS_URL = "https://usosapps.prz.edu.pl/services/terms/terms_index"
+TERMS = Path("data/raw/usos/terminy.json")
+TERM_FIELDS = "id|name|start_date|end_date|finish_date|order_key|is_active"
+
+
+def download_terms(output: Path = TERMS) -> int:
+    """Cykle dydaktyczne z publicznego USOS API (services/terms/terms_index): semestry zimowe („2026/27-Z”), letnie
+    („2026/27-L”) i lata akademickie z datami początku, końca zajęć (`end_date`) i końca rozliczenia (`finish_date`)."""
+    sys.stdout.reconfigure(encoding="utf-8")
+    client = PoliteClient(min_interval_s=0.5)
+    try:
+        terms = client.get(f"{TERMS_URL}?active_only=false&fields={TERM_FIELDS}").json()
+    finally:
+        client.close()
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(terms, ensure_ascii=False, indent=1), encoding="utf-8")
+    semesters = [term for term in terms if re.search(r"-[ZL]$", term["id"])]
+    print(f"Cykle dydaktyczne USOS: {len(terms)}, w tym semestrów {len(semesters)} (ostatni: "
+          f"{semesters[-1]['id'] if semesters else '—'}). Zapisano {output.as_posix()}")
+    return 0

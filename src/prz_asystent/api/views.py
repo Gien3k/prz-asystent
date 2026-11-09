@@ -92,6 +92,9 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         "program": program_json(response.program) if getattr(response, "program", None) else None,
         # Karty przedmiotów z KRK (plan i karta przedmiotu, nie przepis) — osobne karty i panel z sekcjami.
         "karty_przedmiotow": subjects_json(response.subjects) if getattr(response, "subjects", None) else [],
+        # Wykaz formularzy (strony wydziałów) i zagadnienia na egzamin dyplomowy — osobne karty, nie przepisy.
+        "formularze": forms_json(response.forms) if getattr(response, "forms", None) else None,
+        "zagadnienia": topics_json(response.topics) if getattr(response, "topics", None) else None,
         "rocznik_z_profilu": bool(getattr(response, "cohort_from_profile", False)),
         "profil": getattr(response, "profile", None),
     }
@@ -106,11 +109,42 @@ def program_json(card: Any) -> dict[str, Any]:
         "praktyka": {"godziny": row.practice_hours, "ects": row.practice_ects, "semestr": row.practice_semester}
         if (row.practice_hours or row.practice_ects or row.practice_semester) else None,
         "uchwala": row.resolution, "url": row.url, "cykl_przyjety": card.assumed_cycle,
+        "semestr_biezacy": getattr(card, "semester", None),
         "przedmioty": [{"nazwa": course.name, "semestr": course.semester, "godziny": course.hours,
                         "wyklad": course.lecture, "cwiczenia": course.exercises, "laboratorium": course.laboratory,
                         "projekt": course.project, "ects": course.ects, "zaliczenie": course.assessment,
                         "blok": course.block} for course in card.courses],
     }
+
+
+def forms_json(card: Any) -> dict[str, Any]:
+    """Karta „Formularze”: formularze sprawy z linkami do plików i strony „do pobrania” wydziałów."""
+    from ..answering.faculty import faculties, matters
+
+    known = faculties()
+    return {
+        "sprawy": [matters().get(matter, {}).get("nazwa", matter) for matter in card.matters],
+        "wydzial": card.faculty, "wydzial_nazwa": card.faculty_name,
+        "formularze": [{"tytul": form.title, "wydzial": form.faculty, "format": form.format, "url": form.url,
+                        "strona": form.page, "uczelniany": form.shared,
+                        "wydzial_nazwa": known.get(form.faculty, {}).get("nazwa", "Politechnika Rzeszowska")}
+                       for form in card.forms],
+        # Bez wydziału osoby pytającej — strony „do pobrania” wszystkich wydziałów.
+        "strony": [] if card.faculty else [{"wydzial": short, "url": url} for short, url in card.pages.items()],
+    }
+
+
+def topics_json(card: Any) -> dict[str, Any]:
+    """Karta „Zagadnienia na egzamin dyplomowy”: kierunek, stopień, źródła i pełna lista (grupy: blok, przedmiot)."""
+    groups: list[dict[str, Any]] = []
+    for topic in card.topics:
+        label = " — ".join(part for part in (topic.block, topic.section) if part) or None
+        if not groups or groups[-1]["naglowek"] != label:
+            groups.append({"naglowek": label, "zagadnienia": []})
+        groups[-1]["zagadnienia"].append(topic.text)
+    return {"kierunek": card.programme, "kod": card.code, "stopien": card.level, "blok": card.block,
+            "liczba": len(card.topics), "zrodla": [{"tytul": title, "url": url} for title, url in card.sources],
+            "grupy": groups}
 
 
 def subjects_json(subjects: Any) -> list[dict[str, Any]]:

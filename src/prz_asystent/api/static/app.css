@@ -1346,6 +1346,57 @@ button {
   justify-self: start;
 }
 
+/* Karta „Formularze” (wykaz ze stron wydziałów): plik do pobrania i wydział w jednym wierszu. */
+.forms-list {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.forms-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+}
+
+.forms-item .chip {
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+}
+
+.forms-source {
+  font-size: var(--text-sm);
+  color: var(--ink-faint);
+}
+
+/* Karta „Zagadnienia na egzamin dyplomowy”: lista zwinięta, numeracja jak w źródle. */
+.topics-list summary {
+  cursor: pointer;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.topics-list summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.topics-list ol {
+  margin: 0.4rem 0 0.6rem;
+  padding-left: 1.4rem;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.topics-list .subject-heading {
+  margin-top: 0.6rem;
+}
+
 /* Karta „Karta przedmiotu” (KRK) i jej sekcje w panelu bocznym. */
 .subject-actions {
   display: flex;

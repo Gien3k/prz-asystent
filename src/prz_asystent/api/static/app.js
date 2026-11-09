@@ -701,6 +701,8 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
 
   if (data.program) turn.body.append(programCard(data.program));
   for (const subject of data.karty_przedmiotow || []) turn.body.append(subjectCard(subject));
+  if (data.formularze) turn.body.append(formsCard(data.formularze));
+  if (data.zagadnienia) turn.body.append(topicsCard(data.zagadnienia));
 
   if (data.rodzaj === "odpowiedz") turn.body.append(answerActions(data));
   if (animate && pinned) scrollToBottom();
@@ -716,6 +718,9 @@ function programCard(program) {
     element("p", "program-meta", `Cykl kształcenia ${program.cykl}. ${program.wydzial}.`));
   if (program.cykl_przyjety) {
     card.append(element("p", "program-note", `Pytanie nie podaje rocznika — pokazany program dla cyklu ${program.cykl}.`));
+  }
+  if (program.semestr_biezacy) {
+    card.append(element("p", "program-note", `Przedmioty Twojego bieżącego semestru: ${program.semestr_biezacy}.`));
   }
   const facts = element("dl", "program-facts");
   const fact = (label, value) => {
@@ -803,6 +808,60 @@ function subjectCard(subject) {
     actions.append(open);
   }
   actions.append(link(subject.url, "external", "Karta w KRK"));
+  card.append(actions);
+  section.append(title, card);
+  return section;
+}
+
+// Karta „Formularze” (wykaz ze stron wydziałów, nie przepis): nazwa formularza, wydział, plik do pobrania i strona
+// „do pobrania”; bez wydziału osoby pytającej — strony wszystkich wydziałów.
+function formsCard(data) {
+  const section = element("section", "citations program forms");
+  const title = element("h3", "citations-title", "Formularze");
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", capitalize(data.sprawy.join("; "))));
+  card.append(element("p", "program-meta", data.wydzial_nazwa
+    ? `${data.wydzial_nazwa} (${data.wydzial}). Wniosek składa się w dziekanacie.`
+    : "Wzory ogólnouczelniane — taki sam plik jest na stronie „do pobrania” każdego wydziału."));
+  const list = element("ul", "forms-list");
+  for (const form of data.formularze) {
+    const item = element("li", "forms-item");
+    item.append(link(form.url, "external", `${form.tytul} (${form.format.toUpperCase()})`));
+    item.append(element("span", "forms-source", form.wydzial === "PRz" ? "strona uczelni" : form.wydzial));
+    list.append(item);
+  }
+  card.append(list);
+  if (data.strony.length) {
+    const pages = element("div", "subject-actions");
+    for (const page of data.strony) pages.append(link(page.url, "external", page.wydzial));
+    card.append(element("p", "program-note", "Strony „do pobrania” wydziałów:"), pages);
+  } else if (data.formularze.length) {
+    const actions = element("div", "subject-actions");
+    actions.append(link(data.formularze[0].strona, "external", "Strona wydziału z formularzami"));
+    card.append(actions);
+  }
+  section.append(title, card);
+  return section;
+}
+
+// Karta „Zagadnienia na egzamin dyplomowy” (strony wydziałów i KRK, nie przepis): źródła i lista w zwijanej sekcji.
+function topicsCard(data) {
+  const section = element("section", "citations program topics");
+  const title = element("h3", "citations-title", "Zagadnienia na egzamin dyplomowy");
+  const card = element("div", "program-card");
+  card.append(element("p", "program-name", `${capitalize(data.kierunek)}${data.stopien ? `, studia ${data.stopien}` : ""}`),
+    element("p", "program-meta", `${data.liczba} zagadnień${data.blok ? `, blok ${data.blok}` : ""}.`));
+  const details = element("details", "topics-list");
+  details.append(element("summary", null, "Pokaż listę zagadnień"));
+  for (const group of data.grupy) {
+    if (group.naglowek) details.append(element("h4", "subject-heading", group.naglowek));
+    const list = element("ol", null);
+    for (const text of group.zagadnienia) list.append(element("li", null, text));
+    details.append(list);
+  }
+  card.append(details);
+  const actions = element("div", "subject-actions");
+  for (const source of data.zrodla) actions.append(link(source.url, "external", source.tytul));
   card.append(actions);
   section.append(title, card);
   return section;

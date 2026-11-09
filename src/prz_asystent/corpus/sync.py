@@ -130,6 +130,10 @@ def sync_bip_page(
             label_valid_from=period[0] if period else info.valid_from,
             label_valid_to=period[1] if period else info.valid_to,
         )
+        if options.get("valid_from") and document.act_date is None and document.label_valid_from is None:
+            # Plik bez daty w opisie i nazwie (procedura, program praktyk na stronie wydziału): obowiązuje od dnia
+            # podanego przy stronie, jak treść stron jednostek (bieżący rok akademicki).
+            document.label_valid_from = _iso_date(str(options["valid_from"]))
         if document.role not in DOWNLOADED_ROLES:
             document.note = "pominięty: brak mocy normatywnej albo wersja obcojęzyczna"
         elif options.get("period") and period is None:

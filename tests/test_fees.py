@@ -141,7 +141,7 @@ class FeeSearcher:
         self.catalog = catalog()
         self.config = SimpleNamespace(top_k=10, context_chars=12000)
 
-    def search(self, question, day, cohort=None, group=None):
+    def search(self, question, day, cohort=None, group=None, faculty=None):
         hit = Hit(self.catalog.entries[1], 5.0, "wyszukiwanie")
         return SearchResult(question, day, cohort, [], [], [hit], [], [], 5.0, {})
 

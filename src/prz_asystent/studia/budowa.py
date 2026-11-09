@@ -151,12 +151,113 @@ def build(path: Path = STUDIA_PATH, corpus_db: Path = CORPUS_DB) -> int:
                "p.cykl = b.cykl JOIN karty k ON k.mk = p.mk AND k.cykl = p.cykl WHERE b.program = programy.id AND "
                "k.tytul IS NOT NULL AND k.tytul != '' LIMIT 1) WHERE tytul IS NULL")
     usos = _usos_programmes(db)
+    extra = {"efekty": _outcomes(db, blocks), "terminy": _terms(db)}
+    extra.update(_faculty_data(db, {item["krk"]: item["skrot"] for item in faculties.values()}))
+    extra["szkola_doktorska"] = _doctoral(db, program_id)
     db.commit()
     db.close()
     temporary.replace(path)
     dropped = _drop_corpus_tables(corpus_db)
-    _report(path, len(groups), cards, aliases, usos, report_rows, dropped)
+    _report(path, len(groups), cards, aliases, usos, report_rows, dropped, extra)
     return 0
+
+
+def _outcomes(db: sqlite3.Connection, blocks: list[pobieranie.BlockRef]) -> int:
+    """Efekty kierunkowe bloków z pobranych stron EFK=T (data/raw/krk/efekty)."""
+    from .krk import outcomes
+
+    count = 0
+    for block in blocks:
+        if block.outcomes_path.exists():
+            rows = outcomes(block.outcomes_path.read_text(encoding="utf-8"))
+            db.executemany("INSERT INTO efekty_kierunkowe VALUES (?, ?, ?, ?, ?)",
+                           [(block.S, cycle_name(block.year), row.symbol, row.text, row.prk) for row in rows])
+            count += bool(rows)
+    return count
+
+
+def _terms(db: sqlite3.Connection) -> int:
+    """Semestry z kalendarza USOS (data/raw/usos/terminy.json z `studia terminy`)."""
+    from .usos import TERMS
+
+    if not TERMS.exists():
+        return 0
+    rows = [(term["id"], (term.get("name") or {}).get("pl") or term["id"], term["start_date"], term["end_date"],
+             term.get("finish_date") or term["end_date"])
+            for term in json.loads(TERMS.read_text(encoding="utf-8")) if re.search(r"-[ZL]$", term["id"])]
+    db.executemany("INSERT OR REPLACE INTO terminy VALUES (?, ?, ?, ?, ?)", rows)
+    return len(rows)
+
+
+def _faculty_data(db: sqlite3.Connection, faculty_short: dict[str, str]) -> dict[str, int]:
+    """Wykaz formularzy i zagadnienia na egzamin dyplomowy z plików pobranych przez `studia wydzialy`."""
+    from . import wydzialy
+
+    config = wydzialy.load_config()
+    forms = wydzialy.forms(config)
+    db.executemany("INSERT INTO formularze VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                   [(form.wydzial, form.tytul, form.sprawa, form.kategoria, form.plik, form.format, form.url,
+                     form.strona, form.kierunek, form.stopien, int(form.uczelniany)) for form in forms])
+    topics = wydzialy.topics(config, faculty_short)
+    db.executemany("INSERT INTO zagadnienia VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                   [(topic.kierunek, topic.stopien, topic.blok, topic.sekcja, topic.numer, topic.tresc, topic.wydzial,
+                     topic.tytul, topic.url, topic.strona, topic.zrodlo, topic.mk) for topic in topics])
+    return {"formularze": len(forms), "zagadnienia": len(topics),
+            "zagadnienia_kierunki": len({(topic.kierunek, topic.stopien) for topic in topics})}
+
+
+def _doctoral(db: sqlite3.Connection, last_id: int) -> int:
+    """Program Szkoły Doktorskiej z uchwały Senatu (corpus/wydzialy.yaml, `szkola_doktorska`): program na każdy
+    aktywny cykl, jeden blok, przedmioty z wykazu zajęć, karty z treściami programowymi i efekty uczenia się."""
+    from ..corpus import pdftext
+    from . import doktorska, wydzialy
+
+    config = wydzialy.load_config().get("szkola_doktorska")
+    path = wydzialy.source_file(config) if config else None
+    if path is None:
+        return 0
+    programme = doktorska.parse(pdftext.extract_pages(path))
+    if not programme.courses:
+        return 0
+    names = [course.name for course in programme.courses]
+    fetched = date.fromtimestamp(os.path.getmtime(path)).isoformat()
+    db.execute("INSERT INTO kierunki VALUES (?, ?, ?)", (doktorska.CODE, "PRz", doktorska.NAME))
+    for offset, year in enumerate(config.get("cykle") or [], start=1):
+        cycle = cycle_name(year)
+        program_id = last_id + offset
+        db.execute("INSERT INTO programy VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                   (program_id, doktorska.CODE, doktorska.NAME, doktorska.LEVEL, "stacjonarne", cycle,
+                    "Politechnika Rzeszowska (Szkoła Doktorska)", None, programme.semesters, programme.total_ects,
+                    programme.total_hours, None, None, None, None, config["uchwala"], config["strona"],
+                    "uchwała Senatu (Szkoła Doktorska)"))
+        db.execute("INSERT INTO bloki VALUES (?, ?, ?, ?, ?, ?, ?)",
+                   (doktorska.CODE, cycle, program_id, doktorska.NAME, programme.total_hours, programme.total_ects,
+                    config["strona"]))
+        db.executemany("INSERT INTO plan VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                       [(doktorska.CODE, cycle, course.semester, doktorska.course_id(course.name, names), course.name,
+                         course.unit, None, course.lecture, course.exercises, course.laboratory, course.project,
+                         course.hours, 0, int(course.exam), "", None) for course in programme.courses])
+        db.executemany("INSERT INTO efekty_kierunkowe VALUES (?, ?, ?, ?, ?)",
+                       [(doktorska.CODE, cycle, symbol, text, prk) for symbol, text, prk in programme.outcomes])
+        for name in sorted(set(names)):
+            mk = doktorska.course_id(name, names)
+            db.execute("INSERT INTO karty VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                       (mk, cycle, cycle_name(config["cykle"][0]), name, None, "obowiązkowy", None, None, None, None,
+                        "", None, config["strona"], fetched))
+    first = cycle_name(config["cykle"][0])
+    outcome_text = dict((symbol, text) for symbol, text, _ in programme.outcomes)
+    for name in sorted(set(names)):
+        mk = doktorska.course_id(name, names)
+        effects, content = programme.contents.get(name, ("", ""))
+        sections = {"tresci": content.replace(" • ", "\n• ").strip()}
+        if effects:
+            sections["efekty"] = "\n".join(f"{symbol}: {outcome_text.get(symbol, '')}".strip(": ")
+                                           for symbol in re.findall(r"K_[WUK]\d{2}", effects))
+        for section, text in sections.items():
+            if text:
+                db.execute("INSERT INTO karty_sekcje VALUES (?, ?, ?, ?)", (mk, first, section, text))
+                db.execute("INSERT INTO karty_fts VALUES (?, ?, ?, ?, ?)", (mk, first, section, name, text))
+    return len(config.get("cykle") or [])
 
 
 def _bip_programs() -> dict[tuple[str, str, str, str, str], dict]:
@@ -198,7 +299,7 @@ def _drop_corpus_tables(corpus_db: Path) -> list[str]:
 
 
 def _report(path: Path, programmes: int, cards: int, aliases: int, usos: int, mismatches: list[str],
-            dropped: list[str]) -> None:
+            dropped: list[str], extra: dict[str, int] | None = None) -> None:
     db = sqlite3.connect(path)
     try:
         per_faculty = db.execute(
@@ -229,6 +330,14 @@ def _report(path: Path, programmes: int, cards: int, aliases: int, usos: int, mi
              "magazynie |", "|---|---|---|---|---|---|"]
     lines += [f"| {faculty} | {count} | {blocks} | {rows} | {needed} | {have} |"
               for faculty, count, blocks, rows, needed, have in per_faculty]
+    if extra:
+        lines += ["", "## Dane wydziałów, kalendarz i Szkoła Doktorska", "",
+                  f"- efekty kierunkowe: {extra.get('efekty', 0)} bloków w cyklach z tabelą efektów (KRK, EFK=T);",
+                  f"- formularze (wykaz, decyzja 3): {extra.get('formularze', 0)} pozycji;",
+                  f"- zagadnienia na egzamin dyplomowy: {extra.get('zagadnienia', 0)} zagadnień dla "
+                  f"{extra.get('zagadnienia_kierunki', 0)} par (kierunek, stopień);",
+                  f"- semestry z kalendarza USOS: {extra.get('terminy', 0)};",
+                  f"- Szkoła Doktorska (uchwała Senatu): programy w {extra.get('szkola_doktorska', 0)} cyklach."]
     if mismatches:
         lines += ["", "## Kontrola: łączna liczba godzin z uchwały a suma planu w KRK", "",
                   "Rozbieżność trafia tylko do raportu; w odpowiedzi liczby z uchwały (część 1), przedmioty z KRK.",

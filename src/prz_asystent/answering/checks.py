@@ -317,6 +317,8 @@ def hint_problems(text: str, hints: list[Hint], citations: dict[int, str | None]
                                 f"dla innego profilu studiów — usuń to zdanie albo napisz, że dotyczy innego profilu")
         elif hint.kind == "przedmiot":
             problems += course_card_problems(text, hint)
+        elif hint.kind == "formularz":
+            problems += form_problems(text, hint)
         elif hint.kind == "dochod":
             # Kwota i przedział są w tabeli progów: bez odwołania do niej liczby nie mają podstawy (dokument
             # „Dochód uprawniający…” podaje tylko próg, a model cytował go przy kwocie z tabeli).
@@ -354,6 +356,55 @@ def course_card_problems(text: str, hint: Hint) -> list[str]:
     z pamięci („student ma prawo do jednego terminu poprawkowego”)."""
     return [f"zdanie „{sentence[:120]}” podaje zasadę, której nie ma w karcie przedmiotu, bez odwołania do przepisu: "
             "usuń je albo powołaj się na przepis z listy z jego numerem" for sentence in _unsupported_rules(text, hint)]
+
+
+# Nazwa formularza w cudzysłowie („Wniosek o …”, „Podanie o …”, „Oświadczenie …”).
+_FORM_NAME = re.compile(r"[„\"']([^”\"']{6,160})[”\"']")
+_FORM_WORD = re.compile(r"\b(?:wniosek|wniosku|podani\w*|formularz\w*|oświadczeni\w*|druk\w*|skierowani\w*)\b",
+                        re.IGNORECASE)
+
+
+def _form_key(text: str) -> set[str]:
+    return {word[:5] for word in re.findall(r"\w{4,}", text.lower())} - {"wnios", "podan", "formu", "druku"}
+
+
+def foreign_forms(text: str, hint: Hint) -> list[str]:
+    """Nazwy formularzy w cudzysłowie, których nie ma w wykazie z wskazówki („wniosek o dopuszczenie do obrony” przy
+    pytaniu o urlop — ze strony wydziału o pracy dyplomowej)."""
+    titles = [_form_key(title) for title in hint.expected]
+    found = []
+    for name in _FORM_NAME.findall(text):
+        if not _FORM_WORD.search(name):
+            continue
+        own = _form_key(name)
+        if own and not any(len(own & title) >= max(1, min(len(own), len(title)) // 2) for title in titles):
+            found.append(name)
+    return found
+
+
+def form_problems(text: str, hint: Hint) -> list[str]:
+    """Formularz z wykazu (answering/faculty.py): odpowiedź ma podać jego nazwę i nie podawać formularzy spoza wykazu."""
+    if not hint.expected:
+        return []
+    problems = [f"„{name}” to inny formularz niż w wykazie — podaj formularz z wykazu: „{hint.expected[0]}”"
+                for name in foreign_forms(text, hint)]
+    if not any(len(_form_key(title) - _stems_of(text)) == 0 for title in hint.expected):
+        problems.append(f"podaj dokładną nazwę formularza z wykazu: „{hint.expected[0]}”")
+    return problems
+
+
+def _stems_of(text: str) -> set[str]:
+    return {word[:5] for word in re.findall(r"\w{4,}", text.lower())}
+
+
+def strip_foreign_forms(text: str, hint: Hint) -> tuple[str, list[str]]:
+    """Odpowiedź bez zdań z formularzem spoza wykazu (po poprawce, gdy model go nie usunął)."""
+    removed = []
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if foreign_forms(sentence, hint):
+            removed.append(sentence)
+            text = text.replace(sentence, "", 1)
+    return re.sub(r"\s{2,}", " ", text).strip(), removed
 
 
 def strip_course_rules(text: str, hint: Hint) -> tuple[str, list[str]]:

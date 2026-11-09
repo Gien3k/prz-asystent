@@ -142,6 +142,38 @@ def test_state_counts_downloaded_plans_and_cards(tmp_path):
     assert summary["plany"] == (2, 3) and summary["karty"] == (2, 5) and state["krk"]["magazyn"]
 
 
+def test_state_counts_forms_topics_and_skipped_sections(tmp_path):
+    root = project(tmp_path)
+    plan = (root / "corpus" / "plan-dokumentow.yaml").read_text(encoding="utf-8")
+    plan = plan.replace("  - {nazwa: Statut (już jest), dzielo: statut}",
+                        "  - {nazwa: Statut (już jest), dzielo: statut}\n  - {nazwa: Wykaz formularzy, wykaz: formularze}")
+    plan = plan.replace("rozklady: https://weii.example/rozklady}",
+                        "rozklady: https://weii.example/rozklady, formularze: https://weii.example/f,\n"
+                        "              egzamin_dyplomowy: https://weii.example/e,\n"
+                        "              wybory: {url: https://weii.example/w, pominiete: strona bez treści}}")
+    plan = plan.replace("  rozklady: {nazwa: Rozkłady, do_bazy: link, tylko_link: true}",
+                        "  rozklady: {nazwa: Rozkłady, do_bazy: link, tylko_link: true}\n"
+                        "  formularze: {nazwa: Formularze, do_bazy: wykaz}\n"
+                        "  egzamin_dyplomowy: {nazwa: Egzamin, do_bazy: zagadnienia}\n"
+                        "  wybory: {nazwa: Wybory, do_bazy: informacja jednostki}")
+    (root / "corpus" / "plan-dokumentow.yaml").write_text(plan, encoding="utf-8")
+    with sqlite3.connect(root / "data" / "studia.sqlite") as connection:
+        connection.execute("create table formularze (wydzial text, tytul text, uczelniany integer)")
+        connection.executemany("insert into formularze values (?, ?, ?)", [("WEiI", "Wniosek o urlop", 1),
+                                                                          ("WEiI", "Skierowanie", 0)])
+        connection.execute("create table zagadnienia (kierunek text, wydzial text, tresc text)")
+        connection.execute("insert into zagadnienia values ('EF', 'WEiI', 'Normalizacja relacji')")
+    state = collect(root, date(2026, 11, 8))
+    summary = {row["klucz"]: (row["mamy"], row["potrzeba"]) for row in state["podsumowanie"]}
+    # Wykaz formularzy (magazyn studiów) liczy się do aktów: statut i wykaz są, karty obiegowej brak.
+    assert summary["akty"] == (2, 3)
+    cells = state["wydzialy"]["wiersze"][0]["sekcje"]
+    assert (cells["formularze"]["status"], cells["formularze"]["dokumenty"]) == ("jest", 2)
+    assert cells["egzamin_dyplomowy"]["status"] == "jest" and cells["wybory"]["status"] == "pominiete"
+    assert cells["wybory"]["uwagi"] == "strona bez treści" and summary["wydzialy"] == (3, 3)
+    assert state["krk"]["kierunki"][0]["zagadnienia"]
+
+
 def test_status_app_serves_page_and_state(tmp_path):
     with TestClient(create_app(project(tmp_path))) as client:
         page = client.get("/")

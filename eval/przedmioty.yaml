@@ -1,0 +1,102 @@
+# Pytania kontrolne kategorii „przedmiot” (Etap H, 9.11.2026): odpowiedzi z magazynu studiów (karty przedmiotów z KRK,
+# plany, Szkoła Doktorska), nie z przepisów — dlatego osobny zbiór z własnymi miarami:
+#   - zachowanie: odpowiedź (nie odmowa i nie dopytanie);
+#   - karta: aplikacja pokazała oczekiwaną kartę (`karta`: nazwa przedmiotu na karcie „Karta przedmiotu” albo „program”
+#     — karta „Program studiów”, której lista przedmiotów zawiera `przedmiot`);
+#   - fragmenty kluczowe: w tekście odpowiedzi albo na pokazanej karcie (nazwa, koordynator, semestr, ECTS, zaliczenie),
+#     tak jak cytaty przepisów w zbiorze głównym (dane wzorcowe sprawdza `evaluation przedmioty --sprawdz`);
+#   - bez zasad z regulaminu bez podstawy: odpowiedź po kontrolach nie zawiera zdań usuniętych jako zasady bez podstawy.
+# Uruchom: .venv\Scripts\python.exe -I -m prz_asystent.evaluation przedmioty
+# `profil`: profil studiów z USOS (kierunek, wydział, stopień, forma, cykl, kod programu USOS, blok) — jak po logowaniu.
+
+- id: S001
+  pytanie: Kto jest koordynatorem przedmiotu Bazy danych na informatyce I stopnia?
+  rocznik: 2024/2025
+  karta: Bazy danych
+  kluczowe: [Trybus]
+  zakres: koordynator
+- id: S002
+  pytanie: Jak zaliczyć bazy danych?
+  profil: {kierunek: Informatyka, wydzial: Wydział Elektrotechniki i Informatyki, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2024/2025, kod: EF-DI}
+  karta: Bazy danych
+  kluczowe: [egzamin, laboratori, projekt]
+  zakres: warunki zaliczenia (profil USOS)
+- id: S003
+  pytanie: Ile punktów ECTS ma przedmiot Algorytmy i struktury danych na informatyce I stopnia?
+  rocznik: 2024/2025
+  karta: Algorytmy i struktury danych
+  kluczowe: ['5']
+  zakres: ECTS
+- id: S004
+  pytanie: Czy z systemów operacyjnych jest egzamin?
+  profil: {kierunek: Informatyka, wydzial: Wydział Elektrotechniki i Informatyki, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2024/2025, kod: EF-DI}
+  karta: Systemy operacyjne
+  kluczowe: [egzamin]
+  zakres: egzamin czy zaliczenie (skrót „SO” — słownik)
+- id: S005
+  pytanie: Jaka jest literatura do analizy matematycznej 1 na matematyce I stopnia?
+  rocznik: 2026/2027
+  karta: Analiza matematyczna 1
+  kluczowe: [Demidović]
+  zakres: literatura
+- id: S006
+  pytanie: Jakie są wymagania wstępne do algebry liniowej na matematyce I stopnia?
+  rocznik: 2026/2027
+  karta: Algebra liniowa
+  kluczowe: [macierzy]
+  zakres: wymagania wstępne
+- id: S007
+  pytanie: Ile godzin ma mechanika budowli na budownictwie I stopnia i w którym semestrze jest?
+  rocznik: 2025/2026
+  karta: Mechanika budowli
+  kluczowe: ['150', '4']
+  zakres: godziny i semestr
+- id: S008
+  pytanie: Jak zaliczyć chemię fizyczną na technologii chemicznej I stopnia?
+  rocznik: 2025/2026
+  karta: Chemia fizyczna
+  kluczowe: [egzamin pisemny]
+  zakres: warunki zaliczenia (WCh, karta pobrana w Etapie H)
+- id: S009
+  pytanie: Kto prowadzi mikrobiologię ogólną na biotechnologii I stopnia?
+  rocznik: 2025/2026
+  karta: Mikrobiologia ogólna
+  kluczowe: [Sochacka-Piętal]
+  zakres: koordynator i prowadzący (WCh)
+- id: S010
+  pytanie: Jak zaliczyć mechanikę budowli?
+  profil: {kierunek: Civil engineering, wydzial: Wydział Budownictwa, Inżynierii Środowiska i Architektury, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2025/2026}
+  karta: Structural mechanics
+  kluczowe: [kolokwi]
+  zakres: kierunek anglojęzyczny — pytanie po polsku, karta po angielsku
+- id: S011
+  pytanie: Na którym przedmiocie na informatyce I stopnia uczymy się o sieciach neuronowych?
+  rocznik: 2024/2025
+  karta: Rekurencyjne sieci neuronowe i transformery
+  kluczowe: [sieci neuronowe]
+  zakres: wyszukiwanie w kartach (FTS5)
+- id: S012
+  pytanie: Ile punktów ECTS ma teoria obwodów na elektrotechnice I stopnia i czy kończy się egzaminem?
+  rocznik: 2025/2026
+  karta: Teoria obwodów
+  kluczowe: ['5', egzamin]
+  zakres: ECTS i forma zaliczenia
+- id: S013
+  pytanie: Kto prowadzi bazki na infie I stopnia?
+  rocznik: 2024/2025
+  karta: Bazy danych
+  kluczowe: [Trybus]
+  zakres: nazwy potoczne kierunku i przedmiotu (słownik)
+- id: S014
+  pytanie: Jakie mam przedmioty w tym semestrze?
+  profil: {kierunek: Informatyka, wydzial: Wydział Elektrotechniki i Informatyki, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2024/2025, kod: EF-DI}
+  karta: program
+  przedmiot: Cyberbezpieczeństwo
+  kluczowe: [Cyberbezpieczeństwo]
+  zakres: bieżący semestr z rocznika i kalendarza USOS (semestr 5)
+- id: S015
+  pytanie: Jakie przedmioty są w programie Szkoły Doktorskiej?
+  karta: program
+  przedmiot: Seminarium doktoranckie
+  kluczowe: [Seminarium doktoranckie]
+  zakres: program Szkoły Doktorskiej (uchwała Senatu)

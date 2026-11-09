@@ -33,6 +33,7 @@ BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHT
 CARD_URL = "https://krk.prz.edu.pl/karta.pl"
 PLANS_DIR = SPIS_DIR / "plany"
 CARDS_DIR = SPIS_DIR / "karty"
+OUTCOMES_DIR = SPIS_DIR / "efekty"
 PLAN_CONFIG = Path("corpus/plan-dokumentow.yaml")
 DEFAULT_ACTIVE = {"pierwszego stopnia": {"2023", "2024", "2025", "2026"}, "drugiego stopnia": {"2025", "2026"}}
 _RETRY = {429, 500, 502, 503, 504}
@@ -90,6 +91,22 @@ def config(path: Path = PLAN_CONFIG) -> tuple[dict[str, set[str]], dict[str, str
     return active or DEFAULT_ACTIVE, dict(data.get("krk_aliasy") or {})
 
 
+def faculty_codes(names: Iterable[str] | None, path: Path = PLAN_CONFIG) -> list[str] | None:
+    """Kody wydziałów w KRK z kodów albo skrótów („WCh WMT WBIŚiA” → C K B); wielkość liter bez znaczenia."""
+    if names is None:
+        return None
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else {}
+    short = {str(item["skrot"]).lower(): str(item["krk"]) for item in (data.get("wydzialy") or [])}
+    codes = []
+    for name in names:
+        code = short.get(name.lower(), name.upper() if len(name) == 1 else None)
+        if code is None:
+            raise SystemExit(f"Nieznany wydział: {name} (kody KRK: B C E F K M Z albo skróty: "
+                             f"{', '.join(item['skrot'] for item in data.get('wydzialy') or [])})")
+        codes.append(code)
+    return codes
+
+
 @dataclass(frozen=True)
 class BlockRef:
     """Blok (specjalność) w cyklu: klucz strony planu w KRK i opis ze spisu."""
@@ -115,6 +132,16 @@ class BlockRef:
     @property
     def url(self) -> str:
         return f"{BASE}?" + "&".join(f"{key}={value}" for key, value in self.params.items())
+
+    @property
+    def outcomes_path(self) -> Path:
+        return OUTCOMES_DIR / self.year / f"{self.S}.html"
+
+    @property
+    def outcomes_params(self) -> dict[str, str]:
+        """Strona „Efekty uczenia się” bloku (link EFK=T przy bloku na stronie kierunku)."""
+        return {"lng": "PL", "W": self.W, "K": self.K, "S": self.S, "P": "", "KW": "", "TK": "html", "EFK": "T",
+                "C": self.year, "erasmus": "", "O": ""}
 
 
 def load_spis(directory: Path = SPIS_DIR) -> dict[str, dict]:
@@ -158,6 +185,25 @@ def download_plans(blocks: list[BlockRef], client: KrkClient, log: Callable[[str
         block.path.write_text(page, encoding="utf-8")
         fetched += 1
         log(f"plan {number}/{len(blocks)}: {block.year} {block.W}{block.K} S={block.S} {block.programme} — "
+            f"{block.name}")
+    return fetched, skipped
+
+
+def download_outcomes(blocks: list[BlockRef], client: KrkClient, log: Callable[[str], None] = print,
+                      limit: int | None = None) -> tuple[int, int]:
+    """Efekty kierunkowe: jedna strona na blok i cykl (data/raw/krk/efekty/<rok>/<S>.html)."""
+    fetched = skipped = 0
+    for number, block in enumerate(blocks, 1):
+        if block.outcomes_path.exists():
+            skipped += 1
+            continue
+        if limit is not None and fetched >= limit:
+            break
+        page = client.get(BASE, params=block.outcomes_params)
+        block.outcomes_path.parent.mkdir(parents=True, exist_ok=True)
+        block.outcomes_path.write_text(page, encoding="utf-8")
+        fetched += 1
+        log(f"efekty {number}/{len(blocks)}: {block.year} {block.W}{block.K} S={block.S} {block.programme} — "
             f"{block.name}")
     return fetched, skipped
 

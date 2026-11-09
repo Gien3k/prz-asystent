@@ -45,6 +45,35 @@ Raport generuje `python -m prz_asystent.versions build`; baza: `data/korpus.sqli
 | [Elektroniczna karta obiegowa studenta Politechniki Rzeszowskiej (zarządzenie Rektora nr 108/2021)](#karta-obiegowa) | 1 | 0 | 9 | 100% z 1 | 0 | 0 | 0 |
 | [Organizacja potwierdzania efektów uczenia się na Politechnice Rzeszowskiej — dostosowanie do ustawy Prawo o szkolnictwie wyższym i nauce (uchwała Senatu nr 51/2019)](#potwierdzanie-efektow) | 1 | 0 | 48 | 100% z 12 | 0 | 1 | 0 |
 | [Zasady ustalania programu studiów oraz tworzenia i znoszenia studiów na określonym kierunku, poziomie i profilu na Politechnice Rzeszowskiej (uchwała Senatu nr 29/2025)](#zasady-programow) | 1 | 0 | 72 | 100% z 16 | 0 | 1 | 1 |
+| [Praktyki studenckie — Wydział Elektrotechniki i Informatyki](#praktyki-weii) | 0 | 0 | 55 | 0% z 11 | 0 | 2 | 0 |
+| [Praca dyplomowa — Wydział Elektrotechniki i Informatyki](#dyplom-weii) | 0 | 0 | 54 | 43% z 7 | 0 | 0 | 0 |
+| [Egzamin dyplomowy — Wydział Elektrotechniki i Informatyki](#egzamin-dyplomowy-weii) | 0 | 0 | 34 | 67% z 3 | 0 | 0 | 0 |
+| [Harmonogram obron i egzaminów — Wydział Elektrotechniki i Informatyki](#harmonogram-weii) | 0 | 0 | 2 | — | 0 | 0 | 0 |
+| [Dziekanat i władze wydziału — Wydział Elektrotechniki i Informatyki](#dziekanat-weii) | 0 | 0 | 5 | — | 0 | 0 | 0 |
+| [Praktyki studenckie — Wydział Zarządzania](#praktyki-wz) | 0 | 0 | 108 | 29% z 7 | 0 | 0 | 1 |
+| [Praca dyplomowa — Wydział Zarządzania](#dyplom-wz) | 0 | 0 | 70 | 30% z 10 | 0 | 0 | 0 |
+| [Dziekanat i władze wydziału — Wydział Zarządzania](#dziekanat-wz) | 0 | 0 | 3 | — | 0 | 0 | 0 |
+| [Praktyki studenckie — Wydział Chemiczny](#praktyki-wch) | 0 | 0 | 10 | — | 0 | 0 | 0 |
+| [Praca dyplomowa — Wydział Chemiczny](#dyplom-wch) | 0 | 0 | 9 | 50% z 2 | 0 | 0 | 0 |
+| [Egzamin dyplomowy — Wydział Chemiczny](#egzamin-dyplomowy-wch) | 0 | 0 | 22 | 33% z 3 | 0 | 5 | 0 |
+| [Wybory specjalności i przedmiotów — Wydział Chemiczny](#wybory-wch) | 0 | 0 | 10 | 100% z 1 | 0 | 4 | 0 |
+| [Dziekanat i władze wydziału — Wydział Chemiczny](#dziekanat-wch) | 0 | 0 | 1 | — | 0 | 0 | 0 |
+| [Praktyki studenckie — Wydział Budownictwa, Inżynierii Środowiska i Architektury](#praktyki-wbisia) | 0 | 0 | 28 | 0% z 13 | 0 | 1 | 0 |
+| [Praca dyplomowa — Wydział Budownictwa, Inżynierii Środowiska i Architektury](#dyplom-wbisia) | 0 | 0 | 22 | 100% z 2 | 0 | 0 | 0 |
+| [Egzamin dyplomowy — Wydział Budownictwa, Inżynierii Środowiska i Architektury](#egzamin-dyplomowy-wbisia) | 0 | 0 | 3 | — | 0 | 0 | 0 |
+| [Dziekanat i władze wydziału — Wydział Budownictwa, Inżynierii Środowiska i Architektury](#dziekanat-wbisia) | 0 | 0 | 5 | — | 0 | 0 | 0 |
+| [Praktyki studenckie — Wydział Matematyki i Fizyki Stosowanej](#praktyki-wmifs) | 0 | 0 | 22 | 0% z 10 | 0 | 0 | 0 |
+| [Praca dyplomowa — Wydział Matematyki i Fizyki Stosowanej](#dyplom-wmifs) | 0 | 0 | 17 | 0% z 7 | 0 | 0 | 0 |
+| [Egzamin dyplomowy — Wydział Matematyki i Fizyki Stosowanej](#egzamin-dyplomowy-wmifs) | 0 | 0 | 10 | 100% z 1 | 0 | 0 | 0 |
+| [Dziekanat i władze wydziału — Wydział Matematyki i Fizyki Stosowanej](#dziekanat-wmifs) | 0 | 0 | 3 | — | 0 | 0 | 0 |
+| [Praktyki studenckie — Wydział Mechaniczno-Technologiczny](#praktyki-wmt) | 0 | 0 | 6 | 0% z 1 | 0 | 0 | 0 |
+| [Praca dyplomowa — Wydział Mechaniczno-Technologiczny](#dyplom-wmt) | 0 | 0 | 1 | — | 0 | 0 | 0 |
+| [Egzamin dyplomowy — Wydział Mechaniczno-Technologiczny](#egzamin-dyplomowy-wmt) | 0 | 0 | 2 | — | 0 | 0 | 0 |
+| [Dziekanat i władze wydziału — Wydział Mechaniczno-Technologiczny](#dziekanat-wmt) | 0 | 0 | 2 | — | 0 | 0 | 0 |
+| [Praktyki studenckie — Wydział Budowy Maszyn i Lotnictwa](#praktyki-wbmil) | 0 | 0 | 2 | — | 0 | 0 | 0 |
+| [Praca dyplomowa — Wydział Budowy Maszyn i Lotnictwa](#dyplom-wbmil) | 0 | 0 | 24 | — | 0 | 0 | 0 |
+| [Harmonogram obron i egzaminów — Wydział Budowy Maszyn i Lotnictwa](#harmonogram-wbmil) | 0 | 0 | 3 | — | 0 | 0 | 0 |
+| [Dziekanat i władze wydziału — Wydział Budowy Maszyn i Lotnictwa](#dziekanat-wbmil) | 0 | 0 | 4 | — | 0 | 0 | 0 |
 
 <a id="regulamin-studiow"></a>
 
@@ -737,3 +766,292 @@ Nierozwiązane odesłania (obecne brzmienie, do 8):
 | Od | Do | Brzmienie z | Nieuwzględnione zmiany |
 |---|---|---|---|
 | 2025-04-24 | — | `zasady-programow/uchwala_nr_29_2025` | — |
+
+<a id="praktyki-weii"></a>
+
+## Praktyki studenckie — Wydział Elektrotechniki i Informatyki
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 3: „załączniki nr 1” → `zal1`
+- fragment 3: „załącznik nr 2” → `zal2`
+- fragment 7: „załącznik nr 2” → `zal2`
+- fragment 8: „załącznika nr 2” → `zal2`
+- fragment 12: „załącznik nr 1” → `zal1`
+- fragment 12: „załącznik nr 2” → `zal2`
+- fragment 12: „załącznik nr 3” → `zal3`
+- fragment 13: „załącznik nr 5” → `zal5`
+
+<a id="dyplom-weii"></a>
+
+## Praca dyplomowa — Wydział Elektrotechniki i Informatyki
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 1: „§ 45” → `§45`
+- § 2 ust. 2: „załącznikiem nr 1” → `zal1`
+- zal2 fragment 1: „§ 50” → `§50`
+- fragment 1: „§ 48” → `§48`
+
+<a id="egzamin-dyplomowy-weii"></a>
+
+## Egzamin dyplomowy — Wydział Elektrotechniki i Informatyki
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 1: „§ 45” → `§45`
+
+<a id="harmonogram-weii"></a>
+
+## Harmonogram obron i egzaminów — Wydział Elektrotechniki i Informatyki
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dziekanat-weii"></a>
+
+## Dziekanat i władze wydziału — Wydział Elektrotechniki i Informatyki
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="praktyki-wz"></a>
+
+## Praktyki studenckie — Wydział Zarządzania
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 2: „§ 8” → `§8`
+- fragment 2: „Załącznika nr 5” → `zal5`
+- fragment 2: „§ 8” → `§8`
+- fragment 2: „Załącznika nr
+5” → `zal5`
+- fragment 7: „Załącznik nr 6” → `zal6`
+
+<a id="dyplom-wz"></a>
+
+## Praca dyplomowa — Wydział Zarządzania
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- § 5: „załączniku nr 2” → `zal2`
+- § 12: „§ 11 ust. 3” → `§11/ust3`
+- § 13: „§ 11 ust. 4” → `§11/ust4`
+- § 17: „§ 13 ust. 3” → `§13/ust3`
+- § 17: „ust. 1” → `§17/ust1`
+- § 17: „załącznik nr 1” → `zal1`
+- § 20: „Załącznik nr 1” → `zal1`
+
+<a id="dziekanat-wz"></a>
+
+## Dziekanat i władze wydziału — Wydział Zarządzania
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="praktyki-wch"></a>
+
+## Praktyki studenckie — Wydział Chemiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dyplom-wch"></a>
+
+## Praca dyplomowa — Wydział Chemiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 2: „załącznik nr 1” → `zal1`
+
+<a id="egzamin-dyplomowy-wch"></a>
+
+## Egzamin dyplomowy — Wydział Chemiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- § 8 ust. 3: „załączniku nr 1” → `zal1`
+- § 8 ust. 4: „załączniku nr 2” → `zal2`
+
+<a id="wybory-wch"></a>
+
+## Wybory specjalności i przedmiotów — Wydział Chemiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dziekanat-wch"></a>
+
+## Dziekanat i władze wydziału — Wydział Chemiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="praktyki-wbisia"></a>
+
+## Praktyki studenckie — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 3: „Załącznik nr 1” → `zal1`
+- fragment 3: „Załącznik nr 1” → `zal1`
+- fragment 3: „Załącznik nr 2” → `zal2`
+- fragment 3: „Załącznik nr 2” → `zal2`
+- fragment 3: „Załącznik nr 3” → `zal3`
+- fragment 3: „Załącznik nr 5” → `zal5`
+- fragment 3: „Załącznik nr 5” → `zal5`
+- fragment 3: „Załącznik nr 6” → `zal6`
+
+<a id="dyplom-wbisia"></a>
+
+## Praca dyplomowa — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="egzamin-dyplomowy-wbisia"></a>
+
+## Egzamin dyplomowy — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dziekanat-wbisia"></a>
+
+## Dziekanat i władze wydziału — Wydział Budownictwa, Inżynierii Środowiska i Architektury
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="praktyki-wmifs"></a>
+
+## Praktyki studenckie — Wydział Matematyki i Fizyki Stosowanej
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- § 2: „§ 1 ust. 6” → `§1/ust6`
+- § 3: „ust. 1” → `§3/ust1`
+- § 2: „§ 1 ust. 6” → `§1/ust6`
+- § 3: „ust. 1” → `§3/ust1`
+- § 1: „§ 2” → `§2`
+- § 1: „§ 1 ust. 6” → `§1/ust6`
+- § 3: „ust. 1” → `§3/ust1`
+- § 1: „§ 2” → `§2`
+
+<a id="dyplom-wmifs"></a>
+
+## Praca dyplomowa — Wydział Matematyki i Fizyki Stosowanej
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 2: „Załącznik nr 1” → `zal1`
+- fragment 2: „Załącznik nr 2” → `zal2`
+- fragment 4: „Załącznika nr 2” → `zal2`
+- fragment 6: „Załącznika nr 2” → `zal2`
+- fragment 7: „Załącznik nr 1” → `zal1`
+- fragment 9: „Załącznik nr 1” → `zal1`
+- fragment 9: „Załącznik nr 2” → `zal2`
+
+<a id="egzamin-dyplomowy-wmifs"></a>
+
+## Egzamin dyplomowy — Wydział Matematyki i Fizyki Stosowanej
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dziekanat-wmifs"></a>
+
+## Dziekanat i władze wydziału — Wydział Matematyki i Fizyki Stosowanej
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="praktyki-wmt"></a>
+
+## Praktyki studenckie — Wydział Mechaniczno-Technologiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+Nierozwiązane odesłania (obecne brzmienie, do 8):
+
+- fragment 3: „§ 7 ust. 3” → `§7/ust3`
+
+<a id="dyplom-wmt"></a>
+
+## Praca dyplomowa — Wydział Mechaniczno-Technologiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="egzamin-dyplomowy-wmt"></a>
+
+## Egzamin dyplomowy — Wydział Mechaniczno-Technologiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dziekanat-wmt"></a>
+
+## Dziekanat i władze wydziału — Wydział Mechaniczno-Technologiczny
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="praktyki-wbmil"></a>
+
+## Praktyki studenckie — Wydział Budowy Maszyn i Lotnictwa
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dyplom-wbmil"></a>
+
+## Praca dyplomowa — Wydział Budowy Maszyn i Lotnictwa
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="harmonogram-wbmil"></a>
+
+## Harmonogram obron i egzaminów — Wydział Budowy Maszyn i Lotnictwa
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|
+
+<a id="dziekanat-wbmil"></a>
+
+## Dziekanat i władze wydziału — Wydział Budowy Maszyn i Lotnictwa
+
+| Od | Do | Brzmienie z | Nieuwzględnione zmiany |
+|---|---|---|---|

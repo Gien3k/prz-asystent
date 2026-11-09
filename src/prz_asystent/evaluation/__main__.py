@@ -53,7 +53,13 @@ def main(argv: list[str] | None = None) -> int:
     run_parser = commands.add_parser("run", help="oceń system na zbiorze pytań")
     run_parser.add_argument("--system", default="bm25-naiwny", choices=["bm25-naiwny", "wyszukiwanie", "odpowiedzi"])
     run_parser.add_argument("--split", default="wszystkie", choices=["wszystkie", "strojenie", "kontrola"])
+    courses = commands.add_parser("przedmioty", help="pytania o przedmioty (eval/przedmioty.yaml, magazyn studiów)")
+    courses.add_argument("--sprawdz", action="store_true", help="tylko sprawdź dane wzorcowe z magazynem studiów")
     args = parser.parse_args(argv)
+    if args.command == "przedmioty":
+        from .przedmioty import main as courses_main
+
+        return courses_main(check_only=args.sprawdz)
     db = sqlite3.connect(DB_PATH)
     db.row_factory = sqlite3.Row
     if args.command == "freeze":

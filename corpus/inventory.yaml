@@ -5286,6 +5286,106 @@
   text_layer: true
   path: data/raw/weii/studenci_praktyki-studenckie/zarzadzenie_nr_39_rektora_prz_z_07_04_2021_w_spr_zasad_organizacji_i_zwalniania_z_praktyk.pdf
   sha256: 2f9863c6e230245b3d287eba591e213e008de12d905d3f5d2776927146c5478f
+- id: praktyki-weii/praktyki-studenckie
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: praktyki-studenckie.txt
+  labels:
+  - Praktyki studenckie (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/praktyki-studenckie.txt
+  sha256: 74a4bdf091d164a3f2f6e9fd0d6c6273786e6ee6fa4a577bdcd5cd23ae863b12
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Praktyki studenckie”
+  fetched: '2026-11-09'
+- id: praktyki-weii/praktyki_krk_weii_procedura
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: praktyki_krk_weii_procedura.pdf
+  labels:
+  - Praktyki KRK WEiI procedura.pdf
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 39/2021
+  label_valid_from: '2026-10-01'
+  pages: 28
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/praktyki_krk_weii_procedura.pdf
+  sha256: 2548ed8e622f47e8b71f150b03625ba5a6e59628eff33a4af10a1d7503f1a6fc
+- id: praktyki-weii/rpp_automatyka_i_robotyka
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: rpp_automatyka_i_robotyka.pdf
+  labels:
+  - RPP_automatyka_i_robotyka.pdf
+  - Automatyka i robotyka
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/rpp_automatyka_i_robotyka.pdf
+  sha256: 82f56ac48d3275c80d5f2a66580d24379844ac3646b16459ddaaf139fb144691
+- id: praktyki-weii/rpp_elektronika_i_telekomunikacja
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: rpp_elektronika_i_telekomunikacja.pdf
+  labels:
+  - RPP_elektronika_i_telekomunikacja.pdf
+  - Elektronika i Telekomunikacja
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/rpp_elektronika_i_telekomunikacja.pdf
+  sha256: f2c2881c2190808029772113281bedcf97ae9b75ae3c8e562aeb3dd55419c8eb
+- id: praktyki-weii/rpp_elektrotechnika
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: rpp_elektrotechnika.pdf
+  labels:
+  - RPP_elektrotechnika.pdf
+  - Elektrotechnika
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/rpp_elektrotechnika.pdf
+  sha256: 52b2dcb662c733bbadd6432cc580850e7b4957a52530273d19000974fd09355f
+- id: praktyki-weii/rpp_informatyka
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: rpp_informatyka.pdf
+  labels:
+  - RPP_informatyka.pdf
+  - Informatyka
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/rpp_informatyka.pdf
+  sha256: 70870b8dfe09b510958fc24194540fd465ba7bce118c137221d199e80ca7e703
+- id: praktyki-weii/rpp__elektromobilnosc
+  work: praktyki-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praktyki-studenckie
+  filename: rpp__elektromobilnosc.pdf
+  labels:
+  - RPP_elektromobilność.pdf
+  - Elektromobilność
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_praktyki-studenckie/rpp__elektromobilnosc.pdf
+  sha256: 04e808d9af0e4aa2e80ebc2d66777fbaeabe1f14c0a0ac88cd2ee4276f5ae260
 - id: prace-dyplomowe/zarzadzenie_nr_4_rektora_prz_z_12_01_2021_w_spr_zasad_i_trybu_wykon_oraz_archiw_prac_dypl_na_prz
   work: prace-dyplomowe
   source: bip
@@ -7785,3 +7885,1310 @@
   text_layer: true
   path: data/raw/weii/studenci_do-pobrania/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz.pdf
   sha256: 644f01580d79eda11b9ae2d14db5b7adb5a001e2c61405ebabed9d842db43ff2
+- id: dyplom-weii/informacje-ogolne--procedury-i-instrukcje
+  work: dyplom-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/informacje-ogolne--procedury-i-instrukcje
+  filename: informacje-ogolne--procedury-i-instrukcje.txt
+  labels:
+  - Praca dyplomowa — informacje ogólne, procedury i instrukcje (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_informacje-ogolne--procedury-i-instrukcje/informacje-ogolne--procedury-i-instrukcje.txt
+  sha256: 25b151c1885785534cf8d0e279c0707223c99f8450f1664854c06894a7735533
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Praca dyplomowa — informacje ogólne, procedury i instrukcje”
+  fetched: '2026-11-09'
+- id: dyplom-weii/2026_01_30_procedura_postepowanie_z_praca_genal_na_www_final
+  work: dyplom-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/informacje-ogolne--procedury-i-instrukcje
+  filename: 2026_01_30_procedura_postepowanie_z_praca_genal_na_www_final.pdf
+  labels:
+  - Procedura postępowania z pracą dyplomową na WEiI
+  - 'z wykorzystaniem Jednolitego Systemu Antyplagiatowego (JSA) służącego do sprawdzania prac dyplomowych pod kątem plagiatu.
+    Załączniki do procedury: wniosek o dopuszczenie do egzaminu dyplomowego - załącznik nr 2 procedury wniosek o wydanie dyplomu'
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 6
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_informacje-ogolne--procedury-i-instrukcje/2026_01_30_procedura_postepowanie_z_praca_genal_na_www_final.pdf
+  sha256: 99b7faa00302baf2454cd8a3b410734d5f5b013489fa8c2ffe67b97cc0f34019
+- id: dyplom-weii/jak-napisac-prace-dyplomowa
+  work: dyplom-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/jak-napisac-prace-dyplomowa
+  filename: jak-napisac-prace-dyplomowa.txt
+  labels:
+  - Praca dyplomowa — wymagania, zalecenia, szablony (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_jak-napisac-prace-dyplomowa/jak-napisac-prace-dyplomowa.txt
+  sha256: 72da7afd91c2efe3c94a031637f5fde4e09301bafa73d7f017062f9e2c1a4ab7
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Praca dyplomowa — wymagania, zalecenia, szablony”
+  fetched: '2026-11-09'
+- id: dyplom-weii/najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa
+  work: dyplom-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa
+  filename: najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa.txt
+  labels:
+  - Najczęściej zadawane pytania związane z pracą dyplomową (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa/najczesciej-zadawane-pytania-zwiazane-z-praca-dyplomowa.txt
+  sha256: 7082e567cafb5cb04fc14e9e2fba0d8e37ad8d367506bcd83106f901e3840a90
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Najczęściej zadawane pytania związane z pracą dyplomową”
+  fetched: '2026-11-09'
+- id: dyplom-weii/przygotowanie-i-odbior-dyplomu
+  work: dyplom-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/przygotowanie-i-odbior-dyplomu
+  filename: przygotowanie-i-odbior-dyplomu.txt
+  labels:
+  - Przygotowanie i odbiór dyplomu (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_przygotowanie-i-odbior-dyplomu/przygotowanie-i-odbior-dyplomu.txt
+  sha256: 94092914b9f7c1a1a1108059e04ad525d81a31d21e3ee3604c6d556122d34662
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Przygotowanie i odbiór dyplomu”
+  fetched: '2026-11-09'
+- id: dyplom-weii/wybor-tematow-prac-dyplomowych
+  work: dyplom-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematow-prac-dyplomowych
+  filename: wybor-tematow-prac-dyplomowych.txt
+  labels:
+  - Wybór tematów prac dyplomowych (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_wybor-tematow-prac-dyplomowych/wybor-tematow-prac-dyplomowych.txt
+  sha256: 80bb42e1a6409de4b7d4d41cabd506384489abdedf9e0bc5e74c0faa9f67d64a
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Wybór tematów prac dyplomowych”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-weii/egzamin-inzynierski
+  work: egzamin-dyplomowy-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/egzamin-inzynierski
+  filename: egzamin-inzynierski.txt
+  labels:
+  - Egzamin dyplomowy inżynierski (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_egzamin-dyplomowy-inzynierski_egzamin-inzynierski/egzamin-inzynierski.txt
+  sha256: 0d09caeeff19fc4f548366e9c4baf318d9dca7a6047c14992114c69c8af77f9a
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Egzamin dyplomowy inżynierski”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-weii/egzamin-magisterski
+  work: egzamin-dyplomowy-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-magisterski/egzamin-magisterski
+  filename: egzamin-magisterski.txt
+  labels:
+  - Egzamin dyplomowy magisterski (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_egzamin-dyplomowy-magisterski_egzamin-magisterski/egzamin-magisterski.txt
+  sha256: 1d0110fcbc49b7aed83bb41f8776ade8b0d8a4e2df5f84ddc30feaba8def9edc
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Egzamin dyplomowy magisterski”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-weii/terminy-wgladu-do-prac-egzaminacyjnych
+  work: egzamin-dyplomowy-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/terminy-wgladu-do-prac-egzaminacyjnych
+  filename: terminy-wgladu-do-prac-egzaminacyjnych.txt
+  labels:
+  - Terminy wglądu do prac egzaminacyjnych (egzamin inżynierski) (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_egzamin-dyplomowy-inzynierski_terminy-wgladu-do-prac-egzaminacyjnych/terminy-wgladu-do-prac-egzaminacyjnych.txt
+  sha256: 4aaaba737a1ac2588d267ca968206198ab42ae21d03e7e50c80b8b9689e0dafb
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Terminy wglądu do prac egzaminacyjnych (egzamin inżynierski)”
+  fetched: '2026-11-09'
+- id: harmonogram-weii/harmonogram-obron
+  work: harmonogram-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/praca-dyplomowa/harmonogram-obron
+  filename: harmonogram-obron.txt
+  labels:
+  - Harmonogram obron prac dyplomowych (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_praca-dyplomowa_harmonogram-obron/harmonogram-obron.txt
+  sha256: 19e257885a678f59615353bb3b238bd56d7668005ba6dea2f33d30bf2611b3fb
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Harmonogram obron prac dyplomowych”
+  fetched: '2026-11-09'
+- id: dziekanat-weii/dziekanat
+  work: dziekanat-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/dziekanat
+  filename: dziekanat.txt
+  labels:
+  - Dziekanat — godziny pracy i kontakt (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_dziekanat/dziekanat.txt
+  sha256: a607d78bd1f5a7e91bfd99530b4dee6a4654d9b5e41a4fc866d044da134eec8c
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Dziekanat — godziny pracy i kontakt”
+  fetched: '2026-11-09'
+- id: dziekanat-weii/prodziekani-ds-ksztalcenia---dyzury
+  work: dziekanat-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/prodziekani-ds-ksztalcenia---dyzury
+  filename: prodziekani-ds-ksztalcenia---dyzury.txt
+  labels:
+  - Prodziekani ds. kształcenia — dyżury (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/studenci_prodziekani-ds-ksztalcenia---dyzury/prodziekani-ds-ksztalcenia---dyzury.txt
+  sha256: 0abdcbacc72c5cd748109bc21b6f378d3008ac9df9d84ee417dd47f714f8e546
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Prodziekani ds. kształcenia — dyżury”
+  fetched: '2026-11-09'
+- id: dziekanat-weii/wladze
+  work: dziekanat-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/wydzial/wladze
+  filename: wladze.txt
+  labels:
+  - Władze wydziału (WEiI)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/weii/wydzial_wladze/wladze.txt
+  sha256: 2007c287177031b208d481ee434c445f8844890eed554145bac18587e546a40b
+  unit_info: Wydział Elektrotechniki i Informatyki, strona „Władze wydziału”
+  fetched: '2026-11-09'
+- id: praktyki-wz/bezpieczenstwo-wewnetrzne-i-st
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/bezpieczenstwo-wewnetrzne-i-st
+  filename: bezpieczenstwo-wewnetrzne-i-st.txt
+  labels:
+  - Praktyki — Bezpieczeństwo wewnętrzne, studia I stopnia (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_bezpieczenstwo-wewnetrzne-i-st/bezpieczenstwo-wewnetrzne-i-st.txt
+  sha256: 293230761ff4fec0b3da322cdaa64502f003a3dd910c25bf04ee82f306d36cca
+  unit_info: Wydział Zarządzania, strona „Praktyki — Bezpieczeństwo wewnętrzne, studia I stopnia”
+  fetched: '2026-11-09'
+- id: praktyki-wz/bezpieczenstwo-wewnetrzne-ii-st
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/bezpieczenstwo-wewnetrzne-ii-st
+  filename: bezpieczenstwo-wewnetrzne-ii-st.txt
+  labels:
+  - Praktyki — Bezpieczeństwo wewnętrzne, studia II stopnia (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_bezpieczenstwo-wewnetrzne-ii-st/bezpieczenstwo-wewnetrzne-ii-st.txt
+  sha256: 839607a42daad8d08263fb13d384aa84809ff9bb20c3c0b08d6cc480166a2c28
+  unit_info: Wydział Zarządzania, strona „Praktyki — Bezpieczeństwo wewnętrzne, studia II stopnia”
+  fetched: '2026-11-09'
+- id: praktyki-wz/finanse-i-rachunkowosc-i-st
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/finanse-i-rachunkowosc-i-st
+  filename: finanse-i-rachunkowosc-i-st.txt
+  labels:
+  - Praktyki — Finanse i rachunkowość, studia I stopnia (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_finanse-i-rachunkowosc-i-st/finanse-i-rachunkowosc-i-st.txt
+  sha256: d42075b681ca12a441c2007bb499c1129188ade85e720794e55b3093d0445af5
+  unit_info: Wydział Zarządzania, strona „Praktyki — Finanse i rachunkowość, studia I stopnia”
+  fetched: '2026-11-09'
+- id: praktyki-wz/finanse-i-rachunkowosc-ii-st
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/finanse-i-rachunkowosc-ii-st
+  filename: finanse-i-rachunkowosc-ii-st.txt
+  labels:
+  - Praktyki — Finanse i rachunkowość, studia II stopnia (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_finanse-i-rachunkowosc-ii-st/finanse-i-rachunkowosc-ii-st.txt
+  sha256: 46eaea446b2bdc360fa3d8346b50405a227c88ff30a2787997574f57e757beaf
+  unit_info: Wydział Zarządzania, strona „Praktyki — Finanse i rachunkowość, studia II stopnia”
+  fetched: '2026-11-09'
+- id: praktyki-wz/inzynieria-procesow-biznesowych
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/inzynieria-procesow-biznesowych
+  filename: inzynieria-procesow-biznesowych.txt
+  labels:
+  - Praktyki — Inżynieria procesów biznesowych (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_inzynieria-procesow-biznesowych/inzynieria-procesow-biznesowych.txt
+  sha256: f0737c9e13014dd1879ae948fbeab46e290269f3fb0f440f44a1c2a8e2db0fd8
+  unit_info: Wydział Zarządzania, strona „Praktyki — Inżynieria procesów biznesowych”
+  fetched: '2026-11-09'
+- id: praktyki-wz/procedura_praktyk_wz
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/inzynieria-procesow-biznesowych
+  filename: procedura_praktyk_wz.pdf
+  labels:
+  - Procedura organizacji i ewaluacji praktyk zawodowych realizowanych przez studentów kierunku inżynieria procesów biznesowych
+    na Wydziale Zarządzania
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 2/2024
+  organ: Rektor
+  act_date: '2021-04-07'
+  amends: 39/2021
+  label_valid_from: '2026-10-01'
+  pages: 11
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_inzynieria-procesow-biznesowych/procedura_praktyk_wz.pdf
+  sha256: fb7cb14440da4a469e34053ce55957d7d63c3b0bfa3fce5fb5963d088ad30c9f
+- id: praktyki-wz/logistyka
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/logistyka
+  filename: logistyka.txt
+  labels:
+  - Praktyki — Logistyka (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_logistyka/logistyka.txt
+  sha256: f494ae31b6325be1f96abf37968bdd89a4e936b852f6783b15a33b290b0fa169
+  unit_info: Wydział Zarządzania, strona „Praktyki — Logistyka”
+  fetched: '2026-11-09'
+- id: praktyki-wz/procedura_organizacji_pz
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/logistyka
+  filename: procedura_organizacji_pz.pdf
+  labels:
+  - Procedura organizacji i ewaluacji praktyk zawodowych realizowanych przez studentów kierunku logistyka na Wydziale Zarządzania
+  - .
+  role: zalacznik
+  act_kind: zarządzenie
+  act_number: 2/2024
+  organ: Rektor
+  act_date: '2021-04-07'
+  amends: 39/2021
+  label_valid_from: '2026-10-01'
+  pages: 11
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_logistyka/procedura_organizacji_pz.pdf
+  sha256: 46d28084cd5fe0e81a28416f063715a5f4c3051ff3db77cf94741072c424f446
+- id: praktyki-wz/procedura---zarzadzanie
+  work: praktyki-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praktyki-studenckie/zarzadzanie/procedura---zarzadzanie
+  filename: procedura---zarzadzanie.txt
+  labels:
+  - Praktyki — Zarządzanie (procedura) (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praktyki-studenckie_zarzadzanie_procedura---zarzadzanie/procedura---zarzadzanie.txt
+  sha256: afb4b30a46e2fb0453b257eef84eea4ba6c4762b18818c03770a9a6b45239f9a
+  unit_info: Wydział Zarządzania, strona „Praktyki — Zarządzanie (procedura)”
+  fetched: '2026-11-09'
+- id: dyplom-wz/procedura-dyplomowania-wz
+  work: dyplom-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praca-dyplomowa/procedura-dyplomowania-wz
+  filename: procedura-dyplomowania-wz.txt
+  labels:
+  - Procedura dyplomowania (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praca-dyplomowa_procedura-dyplomowania-wz/procedura-dyplomowania-wz.txt
+  sha256: bd7c9dd7dbd98eec675dde76614fe6449ec5f758c91841b646f986a05b5825d7
+  unit_info: Wydział Zarządzania, strona „Procedura dyplomowania”
+  fetched: '2026-11-09'
+- id: dyplom-wz/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej
+  work: dyplom-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praca-dyplomowa/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej
+  filename: dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej.txt
+  labels:
+  - Dokumenty wymagane przy składaniu pracy dyplomowej (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praca-dyplomowa_dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej.txt
+  sha256: da758eb0c5789411ada5264123dae123fa86c23d74970bfae414f321a12ec351
+  unit_info: Wydział Zarządzania, strona „Dokumenty wymagane przy składaniu pracy dyplomowej”
+  fetched: '2026-11-09'
+- id: dziekanat-wz/dziekanaty
+  work: dziekanat-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/wydzial/dziekanaty
+  filename: dziekanaty.txt
+  labels:
+  - Dziekanaty — godziny pracy i kontakt (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/wydzial_dziekanaty/dziekanaty.txt
+  sha256: ed8caeb3d5ac7c319ffada36309d75e7c3a69d859ff71e8dfc1694971a3b7092
+  unit_info: Wydział Zarządzania, strona „Dziekanaty — godziny pracy i kontakt”
+  fetched: '2026-11-09'
+- id: dziekanat-wz/wladze-wydzialu
+  work: dziekanat-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/wydzial/wladze-wydzialu
+  filename: wladze-wydzialu.txt
+  labels:
+  - Władze wydziału (WZ)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/wydzial_wladze-wydzialu/wladze-wydzialu.txt
+  sha256: 7d49391e3a47d0b4f882397077f4456d637fe58c0f9bc080c254a7f38e529987
+  unit_info: Wydział Zarządzania, strona „Władze wydziału”
+  fetched: '2026-11-09'
+- id: praktyki-wch/praktyki-studenckie
+  work: praktyki-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/praktyki-studenckie
+  filename: praktyki-studenckie.txt
+  labels:
+  - Praktyki studenckie (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_praktyki-studenckie/praktyki-studenckie.txt
+  sha256: 63c485e30aeb9d0078e712a6ea4c384817c6889be3c6f3c2a2c5ce0dab0e9797
+  unit_info: Wydział Chemiczny, strona „Praktyki studenckie”
+  fetched: '2026-11-09'
+- id: praktyki-wch/_3__ramowy__program__praktyki
+  work: praktyki-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/praktyki-studenckie
+  filename: _3__ramowy__program__praktyki.pdf
+  labels:
+  - Ramowy program praktyki
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_praktyki-studenckie/_3__ramowy__program__praktyki.pdf
+  sha256: 62d6641b3ae540429b7853ce55774bda1fcb5c4ba1ddc4e14e2edeb302466b26
+- id: dyplom-wch/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027
+  work: dyplom-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/prace-dyplomowe/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027
+  filename: procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027.txt
+  labels:
+  - Procedura złożenia pracy dyplomowej od roku akademickiego 2026/2027 (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_prace-dyplomowe_procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027.txt
+  sha256: 753263e9492b5c8345b5cad7e10a9cde270a95f155e896490be94c6e30b6ea08
+  unit_info: Wydział Chemiczny, strona „Procedura złożenia pracy dyplomowej od roku akademickiego 2026/2027”
+  fetched: '2026-11-09'
+- id: dyplom-wch/wybor-tematow-prac-dyplomowych
+  work: dyplom-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/prace-dyplomowe/wybor-tematow-prac-dyplomowych
+  filename: wybor-tematow-prac-dyplomowych.txt
+  labels:
+  - Wybór tematów prac dyplomowych (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_prace-dyplomowe_wybor-tematow-prac-dyplomowych/wybor-tematow-prac-dyplomowych.txt
+  sha256: c451b06d58ca82f79b1ebcd44065cf972d6b273796baf801613d4dc2fd077e08
+  unit_info: Wydział Chemiczny, strona „Wybór tematów prac dyplomowych”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wch/obrona-pracy-dyplomowej
+  work: egzamin-dyplomowy-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/obrona-pracy-dyplomowej
+  filename: obrona-pracy-dyplomowej.txt
+  labels:
+  - Obrona pracy dyplomowej (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_prace-dyplomowe_egzamin-dyplomowy_obrona-pracy-dyplomowej/obrona-pracy-dyplomowej.txt
+  sha256: bdddc479b5633adb2e095a7df384526d4599eafb3a7f1277e7f513913a011304
+  unit_info: Wydział Chemiczny, strona „Obrona pracy dyplomowej”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wch/studia-i-go-stopnia
+  work: egzamin-dyplomowy-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia
+  filename: studia-i-go-stopnia.txt
+  labels:
+  - Weryfikacja efektów uczenia się — studia I stopnia (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_prace-dyplomowe_egzamin-dyplomowy_weryfikacja-efektow-uczenia-sie_studia-i-go-stopnia/studia-i-go-stopnia.txt
+  sha256: ed655aa0940ab960f0def5f076cf551a04c9a786f00e808d46c5a489778aba71
+  unit_info: Wydział Chemiczny, strona „Weryfikacja efektów uczenia się — studia I stopnia”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wch/2023_03_15_weryfikacja_efektow
+  work: egzamin-dyplomowy-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-i-go-stopnia
+  filename: 2023_03_15_weryfikacja_efektow.pdf
+  labels:
+  - Zasady przeprowadzania pisemnego egzaminu weryfikującego efekty kształcenia
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 3
+  text_layer: true
+  path: data/raw/wch/studenci_prace-dyplomowe_egzamin-dyplomowy_weryfikacja-efektow-uczenia-sie_studia-i-go-stopnia/2023_03_15_weryfikacja_efektow.pdf
+  sha256: 49cd701d24a8a5bd188a74c7fb5b9ebfd95e07299bbc54eecb3b446f7c0098e4
+- id: egzamin-dyplomowy-wch/studia-ii-go-stopnia
+  work: egzamin-dyplomowy-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/prace-dyplomowe/egzamin-dyplomowy/weryfikacja-efektow-uczenia-sie/studia-ii-go-stopnia
+  filename: studia-ii-go-stopnia.txt
+  labels:
+  - Weryfikacja efektów uczenia się — studia II stopnia (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_prace-dyplomowe_egzamin-dyplomowy_weryfikacja-efektow-uczenia-sie_studia-ii-go-stopnia/studia-ii-go-stopnia.txt
+  sha256: d303b358b5901e35757567ab19d4fe996e6037100812895c23e70e63690a8a7c
+  unit_info: Wydział Chemiczny, strona „Weryfikacja efektów uczenia się — studia II stopnia”
+  fetched: '2026-11-09'
+- id: wybory-wch/wybory-specjalnosci-i-przedmiotow
+  work: wybory-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
+  filename: wybory-specjalnosci-i-przedmiotow.txt
+  labels:
+  - Wybory specjalności i przedmiotów obieralnych (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/studenci_wybory-specjalnosci-i-przedmiotow/wybory-specjalnosci-i-przedmiotow.txt
+  sha256: a7c966733b71ecdf7079c8d84f5b242504fdce7facd54a77a9e644ceb313ef84
+  unit_info: Wydział Chemiczny, strona „Wybory specjalności i przedmiotów obieralnych”
+  fetched: '2026-11-09'
+- id: wybory-wch/regulamin_wyboru_specjalnosci_17_04_2023-1
+  work: wybory-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow
+  filename: regulamin_wyboru_specjalnosci_17_04_2023-1.pdf
+  labels:
+  - Regulaminie wyboru specjalności
+  - Wybór specjalności odbywa się zgodnie z zasadami określonymi w na studiach I i II stopnia, obowiązującym na Wydziale Chemicznym.
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/wch/studenci_wybory-specjalnosci-i-przedmiotow/regulamin_wyboru_specjalnosci_17_04_2023-1.pdf
+  sha256: bb556785a88b960d426deb88530c5b0b4647f7b166abe3a58cc9912378602d6b
+- id: dziekanat-wch/dziekanat
+  work: dziekanat-wch
+  source: bip
+  origin: https://wch.prz.edu.pl/wydzial/dziekanat
+  filename: dziekanat.txt
+  labels:
+  - Dziekanat — godziny pracy i kontakt (WCh)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wch/wydzial_dziekanat/dziekanat.txt
+  sha256: 12078ef1aa952b3d85686bd4753700d933682859abdf387c2d8baa398afd9914
+  unit_info: Wydział Chemiczny, strona „Dziekanat — godziny pracy i kontakt”
+  fetched: '2026-11-09'
+- id: praktyki-wbisia/praktyki-studenckie
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+  filename: praktyki-studenckie.txt
+  labels:
+  - Praktyki studenckie (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praktyki-studenckie/praktyki-studenckie.txt
+  sha256: e9fdebb2f00b8e915a735e7528bbf3f0d7e79827b4cbdef1216a310249f0a034
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Praktyki studenckie”
+  fetched: '2026-11-09'
+- id: praktyki-wbisia/program_bbdi_-_iii_rok
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+  filename: program_bbdi_-_iii_rok.pdf
+  labels:
+  - Praktyka budowlana
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praktyki-studenckie/program_bbdi_-_iii_rok.pdf
+  sha256: 9e6497bb90b41743e4232321ca574da9d7963f9c7c668e860e544f3231a4578c
+- id: praktyki-wbisia/program_bbzi_-_iii_rok
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+  filename: program_bbzi_-_iii_rok.pdf
+  labels:
+  - Praktyka budowlana
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praktyki-studenckie/program_bbzi_-_iii_rok.pdf
+  sha256: d1444c175c1082e1d42bd0f2c973417f387ad4a0be681d3b053a4ad2a0534dab
+- id: praktyki-wbisia/program_praktyk_bn_-_iii_rok
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+  filename: program_praktyk_bn_-_iii_rok.pdf
+  labels:
+  - Praktyka technologiczna
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praktyki-studenckie/program_praktyk_bn_-_iii_rok.pdf
+  sha256: 2cb8e6a987e85c95556b8bfbda7f34f805729da104af44956a2f4dea3ced314c
+- id: praktyki-wbisia/program_bsdi_-_iii_rok
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+  filename: program_bsdi_-_iii_rok.pdf
+  labels:
+  - Praktyka zawodowa
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praktyki-studenckie/program_bsdi_-_iii_rok.pdf
+  sha256: 2b1366ac08b242827c980297de1acd5d191c40783d439be8f263161973a5d518
+- id: praktyki-wbisia/program_bszi_-_iii_rok
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praktyki-studenckie
+  filename: program_bszi_-_iii_rok.pdf
+  labels:
+  - Praktyka budowlana (technologiczna)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praktyki-studenckie/program_bszi_-_iii_rok.pdf
+  sha256: 81705ea5413d26fb565ca4260124ebbeb5c4605f39de13dea6a62636830159fb
+- id: praktyki-wbisia/semestralna-praktyka-zawodowa-architektoniczna
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/semestralna-praktyka-zawodowa-architektoniczna
+  filename: semestralna-praktyka-zawodowa-architektoniczna.txt
+  labels:
+  - Semestralna praktyka zawodowa architektoniczna (Architektura) (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_semestralna-praktyka-zawodowa-architektoniczna/semestralna-praktyka-zawodowa-architektoniczna.txt
+  sha256: 8f06dfdf9f8c029b27368b5d4957f718d33d9163b6b18a8712c708a897e70f98
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Semestralna praktyka zawodowa architektoniczna
+    (Architektura)”
+  fetched: '2026-11-09'
+- id: praktyki-wbisia/2142_system_studenckich_praktyk_zawodowych_zala
+  work: praktyki-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/semestralna-praktyka-zawodowa-architektoniczna
+  filename: 2142_system_studenckich_praktyk_zawodowych_zala.pdf
+  labels:
+  - Standardzie Studenckich Praktyk Zawodowych IARP
+  - Zasady procedowania poprzez System Studenckich Praktyk Zawodowych IARP zostały określone w ( zał.A ).
+  - zał.A
+  - Zasady procedowania poprzez System Studenckich Praktyk Zawodowych IARP zostały określone w Standardzie Studenckich Praktyk
+    Zawodowych IARP ( ).
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 4
+  text_layer: true
+  path: data/raw/wbisia/studenci_semestralna-praktyka-zawodowa-architektoniczna/2142_system_studenckich_praktyk_zawodowych_zala.pdf
+  sha256: d0b72ef8480bb10c933e578c9b712967146aa1402445cb3e693f2f4447d2c6e1
+- id: dyplom-wbisia/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego
+  filename: procedura-sprawdzania-za-pomoca-programu-antyplagiatowego.txt
+  labels:
+  - Procedura sprawdzania pracy dyplomowej programem antyplagiatowym (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_procedura-sprawdzania-za-pomoca-programu-antyplagiatowego/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego.txt
+  sha256: 1fed5716c28eb281da53d30496f36555d96146df512dddf67edd15528d5c8c06
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Procedura sprawdzania pracy dyplomowej programem
+    antyplagiatowym”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/procedura-zlozenia-pracy-dyplomowej
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/procedura-zlozenia-pracy-dyplomowej
+  filename: procedura-zlozenia-pracy-dyplomowej.txt
+  labels:
+  - Procedura złożenia pracy dyplomowej (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_procedura-zlozenia-pracy-dyplomowej/procedura-zlozenia-pracy-dyplomowej.txt
+  sha256: facee5e000559a70fc2d1f18c6ed40f2f04accef66c5cdbd0912f8ab4d671491
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Procedura złożenia pracy dyplomowej”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/wybor-tematow-prac-dyplomowych
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematow-prac-dyplomowych
+  filename: wybor-tematow-prac-dyplomowych.txt
+  labels:
+  - Wybór tematów prac dyplomowych (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_wybor-tematow-prac-dyplomowych/wybor-tematow-prac-dyplomowych.txt
+  sha256: 275a927be0b249559d9c3d9f3b2a1d28a95bb5e9d9e07f9b37f1deca39e49589
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wybór tematów prac dyplomowych”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej
+  filename: wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej.txt
+  labels:
+  - Wykaz dokumentów składanych przed obroną pracy dyplomowej (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej.txt
+  sha256: 8f48cffedace8c8fce56a397e4be203ffc48a9bc5e8d7981bc799643514d95b9
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wykaz dokumentów składanych przed obroną pracy
+    dyplomowej”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/wytyczne-dotyczace-formatu-pracy-dyplomowej
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-dotyczace-formatu-pracy-dyplomowej
+  filename: wytyczne-dotyczace-formatu-pracy-dyplomowej.txt
+  labels:
+  - Wytyczne dotyczące formatu pracy dyplomowej (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_wytyczne-dotyczace-formatu-pracy-dyplomowej/wytyczne-dotyczace-formatu-pracy-dyplomowej.txt
+  sha256: 41c88792a8b6c96f75cb96dc73f2c9f846df6705c09c53aad25b1a901acdc1fb
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wytyczne dotyczące formatu pracy dyplomowej”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal
+  filename: zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal.txt
+  labels:
+  - Zasady korzystania w pracy dyplomowej z narzędzi GenAI (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal/zasady-korzystania-przez-studenta-w-pracy-z-narzedzi-genal.txt
+  sha256: cc624d9514ef8d140225e1c5f173e72cc96dbbb15fa9a26c1ae04645c6e844b2
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Zasady korzystania w pracy dyplomowej z narzędzi
+    GenAI”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/dyplom-inzynierski-wytyczne
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/wytyczne-prac-dyplomowych---kierunek-architektura/dyplom-inzynierski-wytyczne
+  filename: dyplom-inzynierski-wytyczne.txt
+  labels:
+  - Architektura — wytyczne dyplomu inżynierskiego (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_wytyczne-prac-dyplomowych---kierunek-architektura_dyplom-inzynierski-wytyczne/dyplom-inzynierski-wytyczne.txt
+  sha256: 92bdcde5e13cf8a17c5328a3de5921282d87de489869d2c29bd5cc6916c0c983
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Architektura — wytyczne dyplomu inżynierskiego”
+  fetched: '2026-11-09'
+- id: dyplom-wbisia/dyplom-magisterski-wytyczne
+  work: dyplom-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/wytyczne-prac-dyplomowych---kierunek-architektura/dyplom-magisterski-wytyczne
+  filename: dyplom-magisterski-wytyczne.txt
+  labels:
+  - Architektura — wytyczne dyplomu magisterskiego (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_wytyczne-prac-dyplomowych---kierunek-architektura_dyplom-magisterski-wytyczne/dyplom-magisterski-wytyczne.txt
+  sha256: 758941e6e4753e48615031964317c49e5dad54838a16f427d41e3a3cd5a87658
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Architektura — wytyczne dyplomu magisterskiego”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wbisia/wytyczne-dotyczace-egzaminu-dyplomowego
+  work: egzamin-dyplomowy-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-dotyczace-egzaminu-dyplomowego
+  filename: wytyczne-dotyczace-egzaminu-dyplomowego.txt
+  labels:
+  - Wytyczne dotyczące egzaminu dyplomowego (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_wytyczne-dotyczace-egzaminu-dyplomowego/wytyczne-dotyczace-egzaminu-dyplomowego.txt
+  sha256: 96712e2ce33904ca7b0ea695bdbcb1135fa1d5270a679f6650f38ab0dfa37223
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Wytyczne dotyczące egzaminu dyplomowego”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wbisia/weryfikacja-efektow-uczenia-sie
+  work: egzamin-dyplomowy-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/studenci/praca-dyplomowa/weryfikacja-efektow-uczenia-sie
+  filename: weryfikacja-efektow-uczenia-sie.txt
+  labels:
+  - Weryfikacja efektów uczenia się (egzamin dyplomowy) (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/studenci_praca-dyplomowa_weryfikacja-efektow-uczenia-sie/weryfikacja-efektow-uczenia-sie.txt
+  sha256: f7ccaba103dd246e01c0cc0afd5beb334d4d9bc5d5361162c2b0b25bb81164a5
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Weryfikacja efektów uczenia się (egzamin dyplomowy)”
+  fetched: '2026-11-09'
+- id: dziekanat-wbisia/studia-stacjonarne
+  work: dziekanat-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/wydzial/dziekanat/studia-stacjonarne
+  filename: studia-stacjonarne.txt
+  labels:
+  - Dziekanat — studia stacjonarne (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/wydzial_dziekanat_studia-stacjonarne/studia-stacjonarne.txt
+  sha256: 82be59c0a030a68860a6a7ff7b2ce0364fc0ce50c5cee0cff9ed6e4f1a28079a
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Dziekanat — studia stacjonarne”
+  fetched: '2026-11-09'
+- id: dziekanat-wbisia/studia-niestacjonarne
+  work: dziekanat-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/wydzial/dziekanat/studia-niestacjonarne
+  filename: studia-niestacjonarne.txt
+  labels:
+  - Dziekanat — studia niestacjonarne (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/wydzial_dziekanat_studia-niestacjonarne/studia-niestacjonarne.txt
+  sha256: 7975afcac818fbe432967fbb689fa5e9c50471b73e219465ca5315ee92ae9abe
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Dziekanat — studia niestacjonarne”
+  fetched: '2026-11-09'
+- id: dziekanat-wbisia/administracja
+  work: dziekanat-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/wydzial/dziekanat/administracja
+  filename: administracja.txt
+  labels:
+  - Dziekanat — administracja (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/wydzial_dziekanat_administracja/administracja.txt
+  sha256: e079670e734a9246bcbdd191fba13b8ff002654a58e6fbe722deeeb02d502c7c
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Dziekanat — administracja”
+  fetched: '2026-11-09'
+- id: dziekanat-wbisia/wladze-wydzialu
+  work: dziekanat-wbisia
+  source: bip
+  origin: https://wbisia.prz.edu.pl/wydzial/wladze-wydzialu
+  filename: wladze-wydzialu.txt
+  labels:
+  - Władze wydziału (WBIŚiA)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbisia/wydzial_wladze-wydzialu/wladze-wydzialu.txt
+  sha256: af1cbe4ce8275e5fe8297e8a0bfc30bb9d70311e43f85405ad47c73c1d7e6d46
+  unit_info: Wydział Budownictwa, Inżynierii Środowiska i Architektury, strona „Władze wydziału”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wmifs/egzamin-dyplomowy---procedura
+  work: egzamin-dyplomowy-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/egzamin-dyplomowy---procedura
+  filename: egzamin-dyplomowy---procedura.txt
+  labels:
+  - Egzamin dyplomowy — procedura (WMiFS)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_egzamin-dyplomowy_egzamin-dyplomowy---procedura/egzamin-dyplomowy---procedura.txt
+  sha256: 2afcf3109112c20e30c1dc44caf9befa1cda6c01d20ba1f038f307a24b9572fe
+  unit_info: Wydział Matematyki i Fizyki Stosowanej, strona „Egzamin dyplomowy — procedura”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wmifs/egzamin-dyplomowy-zdalny---procedura
+  work: egzamin-dyplomowy-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/egzamin-dyplomowy-zdalny---procedura
+  filename: egzamin-dyplomowy-zdalny---procedura.txt
+  labels:
+  - Egzamin dyplomowy zdalny — procedura (WMiFS)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_egzamin-dyplomowy_egzamin-dyplomowy-zdalny---procedura/egzamin-dyplomowy-zdalny---procedura.txt
+  sha256: 362b2fbcb31841bed78239cb84cf83e1e50421650a0e28a205e75e66bc554798
+  unit_info: Wydział Matematyki i Fizyki Stosowanej, strona „Egzamin dyplomowy zdalny — procedura”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-wmifs/egzamin-dyplomowy---informacje-i-dokumenty
+  work: egzamin-dyplomowy-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/egzamin-dyplomowy/egzamin-dyplomowy---informacje-i-dokumenty
+  filename: egzamin-dyplomowy---informacje-i-dokumenty.txt
+  labels:
+  - Egzamin dyplomowy — warunki dopuszczenia i wymagane dokumenty (WMiFS)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_egzamin-dyplomowy_egzamin-dyplomowy---informacje-i-dokumenty/egzamin-dyplomowy---informacje-i-dokumenty.txt
+  sha256: dcfd95348dc4afbf1e985d1f8efb970c09a308bcb42780d60b78959540c29515
+  unit_info: Wydział Matematyki i Fizyki Stosowanej, strona „Egzamin dyplomowy — warunki dopuszczenia i wymagane dokumenty”
+  fetched: '2026-11-09'
+- id: dziekanat-wmifs/dziekanaty
+  work: dziekanat-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/wydzial/dziekanaty
+  filename: dziekanaty.txt
+  labels:
+  - Dziekanaty — godziny pracy i kontakt (WMiFS)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/wydzial_dziekanaty/dziekanaty.txt
+  sha256: fc481fc9795d11c35ceed1493079d4f8c6bceb34ab402201a044388e0e114be1
+  unit_info: Wydział Matematyki i Fizyki Stosowanej, strona „Dziekanaty — godziny pracy i kontakt”
+  fetched: '2026-11-09'
+- id: dziekanat-wmifs/wladze-wydzialu
+  work: dziekanat-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/wydzial/wladze-wydzialu
+  filename: wladze-wydzialu.txt
+  labels:
+  - Władze wydziału (WMiFS)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/wydzial_wladze-wydzialu/wladze-wydzialu.txt
+  sha256: 9867418a76a4938515f6052d7daeff23f88ac31853f64dbd018ba8fd9de48cbc
+  unit_info: Wydział Matematyki i Fizyki Stosowanej, strona „Władze wydziału”
+  fetched: '2026-11-09'
+- id: praktyki-wmt/praktyki-i-staze
+  work: praktyki-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/studenci/praktyki-i-staze
+  filename: praktyki-i-staze.txt
+  labels:
+  - Praktyki i staże (WMT)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmt/studenci_praktyki-i-staze/praktyki-i-staze.txt
+  sha256: 95544e1b46319aac86038648ee2ecbeef3d63ebd8bf1468860044df3347b3798
+  unit_info: Wydział Mechaniczno-Technologiczny, strona „Praktyki i staże”
+  fetched: '2026-11-09'
+- id: praktyki-wmt/ramowy_program_praktyk-doc
+  work: praktyki-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/studenci/praktyki-i-staze
+  filename: ramowy_program_praktyk.docx
+  labels:
+  - Ramowy Program Praktyk
+  - Tematykę i zakres praktyk określa
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmt/studenci_praktyki-i-staze/ramowy_program_praktyk.docx
+  sha256: e34e3b6c74b353b8fe32fca7f4570a35ce51b727c19d2780b6eea5c0c8585b82
+- id: dyplom-wmt/projekt-dyplomowy
+  work: dyplom-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/studenci/projekt-dyplomowy
+  filename: projekt-dyplomowy.txt
+  labels:
+  - Projekt inżynierski (WMT)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmt/studenci_projekt-dyplomowy/projekt-dyplomowy.txt
+  sha256: 1bd18c6100fb793230aba80b29d57a92c8ca5ea9ed1f0e15bc14be8d230e94eb
+  unit_info: Wydział Mechaniczno-Technologiczny, strona „Projekt inżynierski”
+  fetched: '2026-11-09'
+- id: dyplom-wmt/procedura_realizacji_projektu_inzynierskiego
+  work: dyplom-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/studenci/projekt-dyplomowy
+  filename: procedura_realizacji_projektu_inzynierskiego.pdf
+  labels:
+  - Procedura realizacji projektu inżynierskiego
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 4
+  text_layer: false
+  path: data/raw/wmt/studenci_projekt-dyplomowy/procedura_realizacji_projektu_inzynierskiego.pdf
+  sha256: aedeff9aaa0d2e62c47a8ba2e1496e18aacd2ebd86d9c2c6190e776c11aae09e
+- id: egzamin-dyplomowy-wmt/egzamin-dyplomowy
+  work: egzamin-dyplomowy-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/studenci/egzamin-dyplomowy
+  filename: egzamin-dyplomowy.txt
+  labels:
+  - Egzamin dyplomowy (WMT)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmt/studenci_egzamin-dyplomowy/egzamin-dyplomowy.txt
+  sha256: bc57ebb04571deac4de4e4a853b61dcd97df679d5ccc514e8d5a1230e9308bd0
+  unit_info: Wydział Mechaniczno-Technologiczny, strona „Egzamin dyplomowy”
+  fetched: '2026-11-09'
+- id: dziekanat-wmt/dziekanaty
+  work: dziekanat-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/wydzial/dziekanaty
+  filename: dziekanaty.txt
+  labels:
+  - Dziekanaty — godziny pracy i kontakt (WMT)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmt/wydzial_dziekanaty/dziekanaty.txt
+  sha256: 35afba88e3944c00bcdda098e0d50c52d2035c883967f315d39e1a5f8458a8d5
+  unit_info: Wydział Mechaniczno-Technologiczny, strona „Dziekanaty — godziny pracy i kontakt”
+  fetched: '2026-11-09'
+- id: dziekanat-wmt/wladze-wydzialu
+  work: dziekanat-wmt
+  source: bip
+  origin: https://wmt.prz.edu.pl/wydzial/wladze-wydzialu
+  filename: wladze-wydzialu.txt
+  labels:
+  - Władze wydziału (WMT)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmt/wydzial_wladze-wydzialu/wladze-wydzialu.txt
+  sha256: 03471b2d979dfa06433a43d3f29789295c030ba6ecc78f3067290b8541dfe93b
+  unit_info: Wydział Mechaniczno-Technologiczny, strona „Władze wydziału”
+  fetched: '2026-11-09'
+- id: dyplom-wbmil/praca-dyplomowa
+  work: dyplom-wbmil
+  source: bip
+  origin: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa
+  filename: praca-dyplomowa.txt
+  labels:
+  - Praca dyplomowa (WBMiL)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbmil/dla-studentow_praca-dyplomowa/praca-dyplomowa.txt
+  sha256: 3fdf1f2b871a34808140e861310aee608eb13482bb1d3ef0ecc9bb29af0d2f2f
+  unit_info: Wydział Budowy Maszyn i Lotnictwa, strona „Praca dyplomowa”
+  fetched: '2026-11-09'
+- id: dyplom-wbmil/wytyczne_do_pracy_dyplomowej_08-04-2025
+  work: dyplom-wbmil
+  source: bip
+  origin: https://wbmil.prz.edu.pl/dla-studentow/praca-dyplomowa
+  filename: wytyczne_do_pracy_dyplomowej_08-04-2025.pdf
+  labels:
+  - Wytyczne do opracowania i redakcji pracy dyplomowej (2025)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 16
+  text_layer: true
+  path: data/raw/wbmil/dla-studentow_praca-dyplomowa/wytyczne_do_pracy_dyplomowej_08-04-2025.pdf
+  sha256: f8716d2ee3e3774ae80c84c1bb3b0268f69ce8647c8cf4e8ad1eac33d2cf17fe
+- id: harmonogram-wbmil/egzaminy
+  work: harmonogram-wbmil
+  source: bip
+  origin: https://wbmil.prz.edu.pl/dla-studentow/egzaminy
+  filename: egzaminy.txt
+  labels:
+  - Egzamin dyplomowy — terminy i sale egzaminu weryfikującego efekty (WBMiL)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbmil/dla-studentow_egzaminy/egzaminy.txt
+  sha256: 4797f16391d3cef57872a8382ec5d0ac609ede89b3236e503505a9a7d92bece8
+  unit_info: Wydział Budowy Maszyn i Lotnictwa, strona „Egzamin dyplomowy — terminy i sale egzaminu weryfikującego efekty”
+  fetched: '2026-11-09'
+- id: dziekanat-wbmil/dziekanaty
+  work: dziekanat-wbmil
+  source: bip
+  origin: https://wbmil.prz.edu.pl/o-wydziale-/dziekanaty
+  filename: dziekanaty.txt
+  labels:
+  - Dziekanaty — godziny pracy i kontakt (WBMiL)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbmil/o-wydziale-_dziekanaty/dziekanaty.txt
+  sha256: 3f920cc50af49e176116da997a34ec3d6edb92357c16f2bc89560e355a0af904
+  unit_info: Wydział Budowy Maszyn i Lotnictwa, strona „Dziekanaty — godziny pracy i kontakt”
+  fetched: '2026-11-09'
+- id: dziekanat-wbmil/wladze-wydzialu
+  work: dziekanat-wbmil
+  source: bip
+  origin: https://wbmil.prz.edu.pl/o-wydziale-/wladze-wydzialu
+  filename: wladze-wydzialu.txt
+  labels:
+  - Władze wydziału (WBMiL)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbmil/o-wydziale-_wladze-wydzialu/wladze-wydzialu.txt
+  sha256: 40bbd1f1591af5793394c4c227224d6ee8866ba6c37cbf9267d0e3e3bb631b07
+  unit_info: Wydział Budowy Maszyn i Lotnictwa, strona „Władze wydziału”
+  fetched: '2026-11-09'
+- id: egzamin-dyplomowy-weii/2025_12_17_procedura_egzaminu_dyplomowego_na_studiach_inzynierskich
+  work: egzamin-dyplomowy-weii
+  source: bip
+  origin: https://weii.prz.edu.pl/studenci/egzamin-dyplomowy-inzynierski/procedury-i-instrukcje
+  filename: 2025_12_17_procedura_egzaminu_dyplomowego_na_studiach_inzynierskich.pdf
+  labels:
+  - Procedura przeprowadzania egzaminu dyplomowego na studiach inżynierskich, których program obejmuje realizację pracy dyplomowej
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/weii/studenci_egzamin-dyplomowy-inzynierski_procedury-i-instrukcje/2025_12_17_procedura_egzaminu_dyplomowego_na_studiach_inzynierskich.pdf
+  sha256: 1d960053a269eeb42c762a1d6a16c7c2e7c6aca6d2adb738b9c17908f70c2e0a
+- id: dyplom-wz/wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_2025-doc
+  work: dyplom-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-pisania-prac-dyplomowych
+  filename: wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_2025.docx
+  labels:
+  - Wymogi pisania prac dyplomowych WZ (magisterskie i licencjackie)
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praca-dyplomowa_wytyczne-pisania-prac-dyplomowych/wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_2025.docx
+  sha256: b65181991df35689a3521e88ac5165be98ee373c9f5035c824095f4aa8fee715
+- id: dyplom-wz/wymogi_pisania_prac_inzynierskich_2026-doc
+  work: dyplom-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-pisania-prac-dyplomowych
+  filename: wymogi_pisania_prac_inzynierskich_2026.docx
+  labels:
+  - Wymogi pisania prac inżynierskich
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wz/studenci_praca-dyplomowa_wytyczne-pisania-prac-dyplomowych/wymogi_pisania_prac_inzynierskich_2026.docx
+  sha256: b22e8aa5370a6475411dd740284289f32b363c17b89492c2ef3233e3a1c9d829
+- id: dyplom-wz/procedura_reralizacji_projektu_dyplomowego_wz_15122021
+  work: dyplom-wz
+  source: bip
+  origin: https://wz.prz.edu.pl/studenci/projekt-dyplomowy
+  filename: procedura_reralizacji_projektu_dyplomowego_wz_15122021.pdf
+  labels:
+  - Procedura realizacji Projektu dyplomowego
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 4
+  text_layer: false
+  path: data/raw/wz/studenci_projekt-dyplomowy/procedura_reralizacji_projektu_dyplomowego_wz_15122021.pdf
+  sha256: 942689f395405395c18607614a028073b62868ea0e93fc64ba00686ecd885f92
+- id: praktyki-wmifs/dokumenty-inzynieria_i_analiza_danych_i_stopien-1-doc
+  work: praktyki-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie
+  filename: dokumenty-inzynieria_i_analiza_danych_i_stopien-1.docx
+  labels:
+  - Pliki dla studiów PIERWSZEGO stopnia
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_praktyki-studenckie/dokumenty-inzynieria_i_analiza_danych_i_stopien-1.docx
+  sha256: cd9e02730ffb8881f12ca144898d49f72fcd2071cb8f22235bf9c1a62cfea3f3
+- id: praktyki-wmifs/dokumenty-inzynieria_i_analiza_danych_ii_stopien-1-doc
+  work: praktyki-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie
+  filename: dokumenty-inzynieria_i_analiza_danych_ii_stopien-1.docx
+  labels:
+  - Pliki dla studiów DRUGIEGO stopnia
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_praktyki-studenckie/dokumenty-inzynieria_i_analiza_danych_ii_stopien-1.docx
+  sha256: 485e6d4c5361324940fa9ef3229d5c28f6b8025fe384db578a8450030be21e9b
+- id: praktyki-wmifs/dokumenty-inzynieria_w_medycynie_2026-doc
+  work: praktyki-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie
+  filename: dokumenty-inzynieria_w_medycynie_2026.docx
+  labels:
+  - INŻYNIERIA W MEDYCYNIE
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_praktyki-studenckie/dokumenty-inzynieria_w_medycynie_2026.docx
+  sha256: 1137db9d693bace2e8d4f83a89c5c82d6698db8fdabfa64e293bfb3aae00570e
+- id: praktyki-wmifs/2024_dokumenty-matematyka-komplet-doc
+  work: praktyki-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praktyki-studenckie
+  filename: 2024_dokumenty-matematyka-komplet.docx
+  labels:
+  - MATEMATYKA
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_praktyki-studenckie/2024_dokumenty-matematyka-komplet.docx
+  sha256: 9043f3d6e70e932f54cc8e59e689075842802f4b522564581f3ff396f7bad8f6
+- id: dyplom-wmifs/wkzjk_procedura__postepowania_z_praca_dyplomowa
+  work: dyplom-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/instrukcja-postepowania-z-praca-dyplomowa
+  filename: wkzjk_procedura__postepowania_z_praca_dyplomowa.pdf
+  labels:
+  - Sposób postępowania
+  - '6.'
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 6
+  text_layer: true
+  path: data/raw/wmifs/studenci_praca-dyplomowa_instrukcja-postepowania-z-praca-dyplomowa/wkzjk_procedura__postepowania_z_praca_dyplomowa.pdf
+  sha256: 477e4e0293d3e6e558495adca498f7d04ee480acc5d7ac6596a8ad6a67a9b2f9
+- id: dyplom-wmifs/zasady_wyboru_promotorow_iiad_wmifs_2023_2024
+  work: dyplom-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematu-pracy-dyplomowej
+  filename: zasady_wyboru_promotorow_iiad_wmifs_2023_2024.pdf
+  labels:
+  - kierunek inżynieria i analiza danych
+  role: zalacznik
+  cycle: 2023/2024
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_praca-dyplomowa_wybor-tematu-pracy-dyplomowej/zasady_wyboru_promotorow_iiad_wmifs_2023_2024.pdf
+  sha256: 37b2d77727b464725c66604749862d13beeb275f5211bf75e196730bd4c7aa23
+- id: dyplom-wmifs/procedura_dyplomowania_wmifs_iwm
+  work: dyplom-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematu-pracy-dyplomowej
+  filename: procedura_dyplomowania_wmifs_iwm.pdf
+  labels:
+  - kierunek inżynieria w medycynie
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 2
+  text_layer: true
+  path: data/raw/wmifs/studenci_praca-dyplomowa_wybor-tematu-pracy-dyplomowej/procedura_dyplomowania_wmifs_iwm.pdf
+  sha256: ff57beddc44c23f7cabf8ff041482781b85d64289d66453f7ca2818a34ebff2c
+- id: dyplom-wmifs/procedura_dyplomowania_wmifs_mat-1
+  work: dyplom-wmifs
+  source: bip
+  origin: https://wmifs.prz.edu.pl/studenci/praca-dyplomowa/wybor-tematu-pracy-dyplomowej
+  filename: procedura_dyplomowania_wmifs_mat-1.pdf
+  labels:
+  - kierunek matematyka
+  - .
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wmifs/studenci_praca-dyplomowa_wybor-tematu-pracy-dyplomowej/procedura_dyplomowania_wmifs_mat-1.pdf
+  sha256: 6db80c296b749d7051a6ef81ccf5fec52f2f530ccd1555072343f4a8f1a0b522
+- id: praktyki-wbmil/ramowy_program_praktyk
+  work: praktyki-wbmil
+  source: bip
+  origin: https://wbmil.prz.edu.pl/dla-studentow/praktyki-i-staze
+  filename: ramowy_program_praktyk.pdf
+  labels:
+  - Ramowy Program Praktyk dla studentów WBMiL
+  - Tematykę i zakres praktyk programowych określa .
+  role: zalacznik
+  label_valid_from: '2026-10-01'
+  pages: 1
+  text_layer: true
+  path: data/raw/wbmil/dla-studentow_praktyki-i-staze/ramowy_program_praktyk.pdf
+  sha256: 12f56bc6ed18bd39259346f31aa350a249be9173639cd8759e2833834bd45a1d
