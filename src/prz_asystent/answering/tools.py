@@ -121,7 +121,7 @@ def continued(course: CourseRow, later: list[CourseRow], store: Studia, cycle: s
 
 
 def calculator(store: Studia, catalog: Catalog, found: Studies, day: date, question: str = "",
-               semester: int | None = None) -> dict[str, Any] | None:
+               semester: int | None = None, chosen_names: set[str] | None = None) -> dict[str, Any] | None:
     """Dane kalkulatora dla semestru osoby: przedmioty z ECTS, godzinami i opłatą za powtarzanie, limit długu,
     przedmioty kontynuowane, formularze wydziału. Sumy liczy aplikacja po zaznaczeniu przedmiotów (i funkcja `totals`)."""
     row = _program(store, found)
@@ -137,8 +137,9 @@ def calculator(store: Studia, catalog: Catalog, found: Studies, day: date, quest
     later = [course for course in row.courses_in(found.block) if course.semester == number + 1]
     rates = fees.rates(catalog, row.cycle) if row.cycle not in fees.OLD_CYCLES else None
     rate = rates.of(row.faculty) if rates is not None and row.form == "stacjonarne" else None
-    chosen = {course.name for course in matching_courses(question, replace(row, courses=list(courses.values())),
-                                                          exclude=found.name)} if question else set()
+    chosen = chosen_names if chosen_names is not None else (
+        {course.name for course in matching_courses(question, replace(row, courses=list(courses.values())),
+                                                    exclude=found.name)} if question else set())
     items = []
     for course in courses.values():
         items.append({**_course(course), "oplata": round(course.hours * rate, 2) if rate else None,
@@ -511,19 +512,22 @@ class ToolAnswer:
     entries: list[Entry] = field(default_factory=list)  # przepisy do podstawy prawnej (kalkulator)
 
 
-def answer(question: str, store: Studia, catalog: Catalog, found: Studies, day: date) -> ToolAnswer | None:
-    """Narzędzie dla pytania; None — pytanie nie jest do narzędzia albo brakuje danych (zwykła droga odpowiedzi)."""
-    if asks_fail(question) and found.name:
+def answer(question: str, store: Studia, catalog: Catalog, found: Studies, day: date, tool: str | None = None,
+           semester: int | None = None, chosen: set[str] | None = None) -> ToolAnswer | None:
+    """Narzędzie dla pytania; None — pytanie nie jest do narzędzia albo brakuje danych (zwykła droga odpowiedzi).
+    `tool` (kalkulator | specjalnosci | tresci), `semester`, `chosen`: wskazane w rozmowie (resolver)."""
+    if (tool == "kalkulator" if tool else asks_fail(question)) and found.name:
         from .studies import asked_semester
 
-        data = calculator(store, catalog, found, day, question, asked_semester(question))
+        number = semester if tool else asked_semester(question)
+        data = calculator(store, catalog, found, day, question if chosen is None else "", number, chosen)
         if data is not None:
             return ToolAnswer(calculator_text(data), data, calc_entries(catalog, day))
-    if asks_compare(question) and found.name:
+    if (tool == "specjalnosci" if tool else asks_compare(question)) and found.name:
         data = compare(store, found, day, question)
         if data is not None:
             return ToolAnswer(compare_text(data), data)
-    if asks_content(question):
+    if tool == "tresci" if tool else asks_content(question):
         data = content_search(question, store, found)
         if data is not None and (data["wyniki"] or data["kierunki"]):
             return ToolAnswer(content_text(data), data)

@@ -145,8 +145,10 @@ def asked_faculty(question: str) -> str | None:
     return next((name for name, pattern in FACULTIES.items() if re.search(pattern, question, re.IGNORECASE)), None)
 
 
-def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies) -> FeeCase:
-    """Wyliczenie opłaty za powtarzanie dla pytania i znanych studiów (pytanie ma pierwszeństwo przed profilem)."""
+def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies,
+             courses: list[CourseRow] | None = None) -> FeeCase:
+    """Wyliczenie opłaty za powtarzanie dla pytania i znanych studiów (pytanie ma pierwszeństwo przed profilem).
+    `courses`: przedmioty wskazane w rozmowie („jak go nie zdam”) — zamiast dopasowania po słowach pytania."""
     form = asked_form(question) or found.form  # forma z pytania ma pierwszeństwo przed profilem
     if form != found.form:
         found = replace(found, form=form)
@@ -159,6 +161,9 @@ def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies
         case.faculty = next((program.faculty for program in programs.find(found.name) if program.faculty), None)
     if candidates:
         case.faculty = case.faculty or candidates[0].faculty
+        if case.faculty and " " not in case.faculty:
+            # Skrót wydziału z rozmowy („WEiI”) — nazwa jak w tabeli stawek.
+            case.faculty = asked_faculty(case.faculty) or candidates[0].faculty
         if not form and len({program.form for program in candidates}) == 1:
             case.form = form = candidates[0].form
     stationary = form in (None, "stacjonarne")
@@ -171,12 +176,16 @@ def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies
             if program.form != "stacjonarne":
                 continue
             # Specjalność z profilu: bez przedmiotów o tej nazwie z innych specjalności (inne godziny).
-            for course in matching_courses(question, program, exclude=found.name, block=found.block):
+            chosen = ([own for own in program.courses if any((own.mk and own.mk == given.mk) or own.name == given.name
+                                                             for given in courses)] if courses is not None
+                      else matching_courses(question, program, exclude=found.name, block=found.block))
+            for course in chosen:
                 case.courses.append((course, course.hours * case.rate))
                 case.program = program
     if not found.cycle:
         # Bez cyklu nie liczymy kwoty, ale przedmiotu z pytania nie trzeba już podawać (dopytanie tylko o cykl).
-        case.named = any(matching_courses(question, program, exclude=found.name) for program in candidates)
+        case.named = bool(courses) or any(matching_courses(question, program, exclude=found.name)
+                                          for program in candidates)
     case.text, case.allowed, case.expected = _describe(case, found)
     return case
 

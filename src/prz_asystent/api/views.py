@@ -96,8 +96,14 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         # Karta narzędzia (kalkulator „jeśli nie zdam”, treści kształcenia, porównanie specjalności).
         "narzedzie": getattr(response, "tool", None),
         # Podpowiedzi kolejnych pytań z kart danych (pełne pytania, wysyłane z polem `wybor`).
-        "sugestie": [{"etykieta": choice.label, "pytanie": choice.question}
+        "sugestie": [{"etykieta": choice.label, "pytanie": choice.question, "akcja": getattr(choice, "action", None)}
                      for choice in getattr(response, "suggestions", None) or []],
+        # Stan rozmowy (odsyłany z kolejnym pytaniem), przełączniki nad tabelą i pasek „Rozmawiamy o: …”.
+        "stan": state_json(getattr(response, "state", None)),
+        "przelaczniki": getattr(response, "switches", None) or [],
+        "kontekst": getattr(response, "context", None),
+        "zrozumienie": {"droga": getattr(response, "via", ""), "model": getattr(response, "llm_calls", 0)},
+        "czesci": getattr(response, "parts", 1),
         # Karta „Program studiów” (magazyn programów, nie przepis) i rocznik z profilu USOS (z przyciskami zmiany).
         "program": program_json(response.program) if getattr(response, "program", None) else None,
         # Karty przedmiotów z KRK (plan i karta przedmiotu, nie przepis) — osobne karty i panel z sekcjami.
@@ -111,7 +117,7 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         "profil": getattr(response, "profile", None),
         # Przyciski wyboru: dopytanie (wydział, stopień, semestr, osoba, przedmiot) albo przełączenie wariantu pod
         # odpowiedzią; `pytanie` — pełne pytanie wysyłane po kliknięciu (z polem `wybor`).
-        "wybory": [{"etykieta": choice.label, "pytanie": choice.question}
+        "wybory": [{"etykieta": choice.label, "pytanie": choice.question, "akcja": getattr(choice, "action", None)}
                    for choice in getattr(response, "choices", None) or []],
     }
 
@@ -141,6 +147,14 @@ def structured(text: str) -> str:
         lines = [f"{number}. {item.rstrip(' ,;')}" for number, item in enumerate(items, start=1)]
         paragraphs.append((lead + "\n" if lead else "") + "\n".join(lines) + ("\n\n" + tail.strip() if tail else ""))
     return "\n\n".join(paragraphs)
+
+
+def state_json(state: Any) -> dict[str, Any] | None:
+    if state is None:
+        return None
+    from ..dialog.state import to_json
+
+    return to_json(state)
 
 
 def cards_json(response: Any) -> dict[str, Any]:
@@ -174,7 +188,9 @@ def program_json(card: Any) -> dict[str, Any]:
         "specjalnosc": row.blocks.get(card.block) if getattr(card, "block", None) else None,
         # Bez wybranej specjalności tabela pokazuje tylko przedmioty wspólne (specjalność wybiera się przyciskiem);
         # tabela z przedmiotami wszystkich specjalności naraz była nieczytelna.
-        "przedmioty": [_course_json(course) for course in card.courses if not partial or not course.block],
+        # Kolejność (pozycja w pierwszej kolumnie) ma jedno źródło z pamięcią rozmowy: „ten pierwszy” to pozycja 1.
+        "przedmioty": [{**_course_json(course), "pozycja": number} for number, course in
+                       enumerate((course for course in card.courses if not partial or not course.block), 1)],
         "specjalnosci_do_wyboru": len(row.specialities) if partial else 0,
         # Warianty do wyboru w semestrze (osoba realizuje jeden) — osobno, bez sumowania godzin i ECTS.
         "do_wyboru": [{**_course_json(option), "miejsce": plan.slot(option) if plan is not None else None}
@@ -258,14 +274,26 @@ def subjects_json(subjects: Any) -> list[dict[str, Any]]:
             "ects": course.ects, "zaliczenie": course.assessment, "blok": course.block,
             "jednostka": card.unit if card else None, "koordynator": card.coordinator if card else None,
             "prowadzacy": card.teachers if card else [],
-            "url": card.url if card else (card_url(course.mk, program.cycle, course.card_format) if course.mk
-                                          else program.url),
+            # Odnośnik zawsze z `C=` rocznika programu (nie strony, z której pochodzi treść karty).
+            "url": card_url(course.mk, program.cycle, course.card_format or _card_format(card)) if course.mk
+            else program.url,
             "karta": card is not None, "fragment": item.snippet,
+            # Osoby z karty innego rocznika (strony rocznika programu nie ma w magazynie): znaczek w aplikacji.
+            "pozyczona": bool(card is not None and card.borrowed),
+            "osoby_cykl": card.people_cycle if card is not None else None,
             "pokazane": [key for key in item.sections if key in sections],
             "sekcje": [{"klucz": key, "nazwa": name, "tekst": sections[key]}
                        for key, name in SECTION_NAMES.items() if key in sections and key != "informacje"],
         })
     return found
+
+
+def _card_format(card: Any) -> str | None:
+    url = getattr(card, "url", "") or ""
+    marker = "format="
+    if marker not in url:
+        return None
+    return url.split(marker, 1)[1].split("&", 1)[0] or None
 
 
 _STRAIGHT_QUOTES = (re.compile(r"(?<![\w„])'([^'\n]{1,80}?)'(?!\w)"), re.compile(r'(?<![\w„])"([^"\n]{1,120}?)"(?!\w)'))
@@ -685,7 +713,8 @@ def subject_json(store: Any, mk: str, cycle: str) -> dict[str, Any] | None:
         return None
     program = next((row for row in programs if row.form == "stacjonarne"), programs[0])
     course = next(course for course in program.courses if course.mk == mk)
-    card = store.card(mk, cycle, course.card_format)
+    # Karta pokazuje koordynatora i prowadzących: karta pożyczona z innego rocznika — pobranie z `C=` tego rocznika.
+    card = store.card(mk, cycle, course.card_format, people=True)
     sections = ["cel", "ocenianie", "prowadzacy", "tresci", "literatura", "wymagania"]
     return subjects_json(Subjects(cards=[SubjectCard(program, course, card, sections)], program=program))[0]
 

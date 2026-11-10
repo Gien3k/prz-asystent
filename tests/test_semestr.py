@@ -11,8 +11,7 @@ from prz_asystent.answering.hints import Hint
 from prz_asystent.answering.people import asked_names, course_teachers_card, teachers_card, teachers_data
 from prz_asystent.answering.prompt import Draft
 from prz_asystent.answering.question import Analysis, Turn
-from prz_asystent.answering.studies import (current_semester, follow_up_semester, program_card, program_text,
-                                            semester_request, with_semester)
+from prz_asystent.answering.studies import current_semester, program_card, program_text, semester_request
 from prz_asystent.api.app import profile_json
 from prz_asystent.config import Settings
 from prz_asystent.profile import Profile, Programme
@@ -128,19 +127,30 @@ def test_current_semester_of_second_cycle_starting_in_summer(tmp_path):
     assert current_semester(Studies(**{**found.__dict__, "semester": 1}), store, DAY) == (1, "profil")
 
 
-def test_semester_requests_and_corrections():
+def test_semester_requests_and_corrections(tmp_path):
+    from prz_asystent.dialog.resolver import resolve_turn_intent_and_state
+    from prz_asystent.dialog.state import Act, ConversationState, Frame
+
     assert semester_request("jakie zajęcia mam w tym semestrze?") == (True, None)
     assert semester_request("Jakie zajęcia mam na drugim semestrze na kierunku Inżynieria i analiza danych II "
                             "stopnia?") == (True, 2)
     assert semester_request("ja jestem na 2 semestrze") == (True, 2)
     assert semester_request("Jakie przedmioty są w programie Szkoły Doktorskiej?") == (False, None)
     assert semester_request("Czy na 3 semestrze jest egzamin z fizyki?") == (False, None)
-    history = ["jakie zajęcia mam w tym semestrze?"]
-    assert follow_up_semester("ja jestem na 2 semestrze", history) == ("jakie zajęcia mam na 2. semestrze?", 2)
-    assert follow_up_semester("a na pierwszym?", history + ["ja jestem na 2 semestrze"]) == (
-        "jakie zajęcia mam na 1. semestrze?", 1)
-    assert follow_up_semester("chodzi o 2 semestr", ["Ile kosztuje powtarzanie?"]) is None
-    assert with_semester("Jakie przedmioty są na 3 semestrze?", 1) == "Jakie przedmioty są na 1. semestrze?"
+    # Korekta semestru w rozmowie: stan (rama i ostatnia intencja), a nie doklejanie numeru do tekstu pytania.
+    store = store_fdp(tmp_path)
+    row = store.rows[0]
+    plan = Act("plan_semestru")
+    state = ConversationState(turn=1, frame=Frame(programme=row.name, level=row.level, form=row.form, cycle=row.cycle,
+                                                  semester=3, origin={"programme": "pytanie"}),
+                              last_act=plan, last_frame_act=plan)
+    first = resolve_turn_intent_and_state(state, "ja jestem na 2 semestrze", None, None, DAY, store)
+    assert first.act.intent == "plan_semestru" and first.reading.semester == 2 and first.state.frame.semester == 2
+    assert "2. semestrze" in first.text and first.via == "leksykon"
+    second = resolve_turn_intent_and_state(first.state, "a na pierwszym?", None, None, DAY, store)
+    assert second.reading.semester == 1 and second.state.frame.programme == row.name
+    legal = ConversationState(turn=1, last_act=Act("przepisy", topic="Ile kosztuje powtarzanie?"))
+    assert resolve_turn_intent_and_state(legal, "chodzi o 2 semestr", None, None, DAY, store).route == "przepisy"
 
 
 def test_semester_words_and_programme_name_do_not_pick_courses(tmp_path):
@@ -197,7 +207,8 @@ def test_assistant_lists_current_semester_and_follows_correction(tmp_path):
     # modelu ma tylko analizę i szkic).
     second = helper.ask("ja jestem na 1 semestrze", DAY, profile=profile,
                         history=[Turn("jakie zajęcia mam w tym semestrze?", "odpowiedz", first.text)])
-    assert second.asked == "jakie zajęcia mam na 1. semestrze?" and second.program.semester == 1
+    # Pełne brzmienie z intencji i ramy (opis do historii), nie doklejony numer.
+    assert second.asked == "Jakie zajęcia mam na 1. semestrze?" and second.program.semester == 1
     assert [course.name for course in second.program.courses][0] == "Metody matematyki dyskretnej w analizie danych"
 
 

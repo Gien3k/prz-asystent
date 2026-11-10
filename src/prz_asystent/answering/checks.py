@@ -506,6 +506,26 @@ def strip_foreign_forms(text: str, hint: Hint) -> tuple[str, list[str]]:
     return re.sub(r"\s{2,}", " ", text).strip(), removed
 
 
+# Odesłanie do profilu osoby pytającej — przy cudzych studiach (inna osoba, inny kierunek) mylące.
+_OWN_PROFILE = re.compile(r"Twoje\s+studia|w\s+Twoim\s+profilu", re.IGNORECASE)
+
+
+def strip_own_profile(text: str) -> tuple[str, list[str]]:
+    """Odpowiedź o cudzych studiach bez zdań odsyłających do „Twoje studia” albo profilu osoby pytającej (także
+    w tekście modelu). Linie listy zostają; usuwane jest tylko zdanie z odesłaniem."""
+    removed = []
+    lines = []
+    for line in text.split("\n"):
+        kept = []
+        for sentence in re.split(r"(?<=[.!?])\s+", line):
+            if _OWN_PROFILE.search(sentence):
+                removed.append(sentence)
+            else:
+                kept.append(sentence)
+        lines.append(" ".join(kept))
+    return ("\n".join(lines).strip() if removed else text), removed
+
+
 def strip_course_rules(text: str, hint: Hint) -> tuple[str, list[str]]:
     """Odpowiedź bez zdań z zasadą regulaminową bez podstawy (po poprawce, gdy model ich nie usunął)."""
     removed = _unsupported_rules(text, hint)

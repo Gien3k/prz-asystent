@@ -28,7 +28,8 @@ const SCOPE = "Asystent zna regulaminy studiów, studiów podyplomowych, świadc
   "zasady i stawki wyjazdów w programie Erasmus+, regulamin przeciwdziałania mobbingowi i dyskryminacji, regulaminy " +
   "pracy, wynagradzania i organizacyjny oraz ustawę o szkolnictwie wyższym i nauce z rozporządzeniami w sprawie studiów, " +
   "stypendiów ministra i wynagrodzenia profesora. Spraw spoza tych aktów (np. godzin otwarcia, cen w stołówce) w nich nie ma.";
-const INSTANT_PAUSE_MS = 900; // chwila przed odpowiedzią złożoną z samych danych
+const INSTANT_PAUSE_MS = 900; // chwila przed odpowiedzią z samych danych na pytanie wpisane z klawiatury
+const ACTION_PAUSE_MS = 0; // kliknięcie przełącznika, wariantu, podpowiedzi: przełączenie natychmiast
 const SVG = "http://www.w3.org/2000/svg";
 
 const $ = (selector) => document.querySelector(selector);
@@ -60,7 +61,11 @@ const MONTHS_NOMINATIVE = ["styczeń", "luty", "marzec", "kwiecień", "maj", "cz
 const state = {
   turns: [], busy: false, count: 0, answers: new Map(), panelFor: null, opener: null,
   conversation: null, // rozmowa w historii (identyfikator z serwera po pierwszej odpowiedzi)
+  dialog: null, // stan rozmowy z ostatniej odpowiedzi (`stan`): odsyłany z kolejnym pytaniem
 };
+const contextBar = $("#kontekst");
+const contextText = $("#kontekst-tekst");
+const contextBack = $("#kontekst-powrot");
 
 // --- pomocnicze ---
 
@@ -265,7 +270,17 @@ const timeline = {
 
 // --- pytanie i odpowiedź (zdarzenia SSE z /api/pytanie/strumien) ---
 
-async function ask(question, { reply = false, cohort = null, choice = null } = {}) {
+// Pasek „Rozmawiamy o: …” nad polem pytania: widoczny, gdy rozmowa dotyczy innej osoby albo innego kierunku.
+function renderContext(context) {
+  contextBar.hidden = !context;
+  if (!context) return;
+  contextText.textContent = context.tekst;
+  contextBack.textContent = context.powrot.etykieta;
+  contextBack.onclick = () => ask(context.powrot.etykieta, { choice: context.powrot.etykieta,
+    action: context.powrot.akcja });
+}
+
+async function ask(question, { reply = false, cohort = null, choice = null, action = null } = {}) {
   question = question.trim();
   if (!question) return;
   if (state.busy) {
@@ -283,10 +298,14 @@ async function ask(question, { reply = false, cohort = null, choice = null } = {
     pytanie: question, dzien: dayInput.value || todayIso(), historia: state.turns.slice(-4),
     rozmowa: state.conversation,
   };
+  // Stan rozmowy (podmiot, rama, pokazane encje) i akcja przycisku — przycisk nie wysyła doklejonego tekstu.
+  if (state.dialog) body.stan = state.dialog;
+  if (action) body.akcja = action;
+  turn.action = Boolean(action);
   // Inny rocznik niż w profilu USOS (przyciski pod odpowiedzią): ma pierwszeństwo przed profilem.
   if (cohort) body.rocznik = cohort;
-  // Przycisk wyboru (dopytanie, przełączenie wariantu): pełne pytanie bez przepisywania z rozmowy.
-  if (choice) body.wybor = true;
+  // Dawny przycisk wyboru bez akcji (rozmowa sprzed zmiany): pełne pytanie bez rozumienia z rozmowy.
+  if (choice && !action) body.wybor = true;
   turn.day = body.dzien; // dzień zmieniony przed kolejnym pytaniem ma pierwszeństwo przed okresem z rozmowy
   try {
     const response = await fetch("/api/pytanie/strumien", {
@@ -372,12 +391,15 @@ function handle(turn, question, event, data, reply) {
     turn.early?.remove();
     // Odpowiedź z samych danych przychodzi w ułamku sekundy: krótka chwila „sprawdzam” i pisanie tekstu jak przy
     // odpowiedzi modelu, żeby nie wyskakiwała jak gotowa plansza. Reszta obsługi zdarzenia czeka na tę chwilę.
-    if (data.natychmiastowa && !calm.matches) {
+    // Kliknięcie przełącznika (semestr, rocznik, wariant, egzaminy): bez pauzy i bez wpisywania tekstu.
+    if (data.natychmiastowa && !calm.matches && !turn.action) {
       turn.reasoning.status(data.narzedzie ? "Liczę z planu studiów i przepisów" : "Sprawdzam plan studiów i karty przedmiotów");
       setTimeout(() => handle(turn, question, "odpowiedz", { ...data, natychmiastowa: false }, reply), INSTANT_PAUSE_MS);
       return;
     }
-    renderAnswer(turn, data, { animate: !calm.matches });
+    if (data.stan) state.dialog = data.stan;
+    renderContext(data.kontekst);
+    renderAnswer(turn, data, { animate: !calm.matches && !(turn.action && data.natychmiastowa) });
     // W historii rozmowy pytanie tak, jak je zrozumiał asystent: kolejne pytania („a w semestrze letnim?”, wybór
     // pod dopytaniem) uzupełnia pełne brzmienie, a nie skrót osoby pytającej.
     state.turns.push({ pytanie: data.pytanie_rozumiane || question, rodzaj: data.rodzaj, odpowiedz: data.tekst,
@@ -761,6 +783,7 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
     turn.body.append(more);
   }
 
+  if ((data.przelaczniki || []).length && data.rodzaj === "odpowiedz") turn.body.append(switchBars(data.przelaczniki));
   appendDataCards(turn.body, data);
   if ((data.sugestie || []).length && data.rodzaj === "odpowiedz") turn.body.append(suggestionReplies(data));
 
@@ -1004,11 +1027,35 @@ function suggestionReplies(data) {
   box.setAttribute("role", "group");
   box.setAttribute("aria-label", "Podpowiedzi kolejnych pytań");
   box.append(element("span", "replies-label", "Zapytaj dalej:"));
-  for (const choice of data.sugestie) {
-    const button = element("button", "reply reply-choice", choice.etykieta);
-    button.type = "button";
-    button.addEventListener("click", () => ask(choice.pytanie, { choice: choice.etykieta }));
-    box.append(button);
+  for (const choice of data.sugestie) box.append(actionButton(choice));
+  return box;
+}
+
+// Przycisk z akcją na stanie rozmowy (łatka slotów, wskazanie encji, powrót); bez akcji — dawne pełne pytanie.
+function actionButton(choice, className = "reply reply-choice") {
+  const button = element("button", className, choice.etykieta);
+  button.type = "button";
+  button.addEventListener("click", () => (choice.akcja
+    ? ask(choice.etykieta, { choice: choice.etykieta, action: choice.akcja })
+    : ask(choice.pytanie, { choice: choice.etykieta })));
+  return button;
+}
+
+// Przełączniki nad tabelą (semestr, forma, rocznik): grupa przycisków z zaznaczoną bieżącą wartością.
+function switchBars(groups) {
+  const box = element("div", "switches");
+  for (const group of groups) {
+    const row = element("div", "switch-group");
+    row.setAttribute("role", "group");
+    row.setAttribute("aria-label", group.etykieta);
+    row.append(element("span", "switch-label", `${group.etykieta}:`));
+    for (const option of group.opcje) {
+      const button = actionButton(option, "switch");
+      button.setAttribute("aria-pressed", String(Boolean(option.aktywna)));
+      if (option.aktywna) button.disabled = true;
+      row.append(button);
+    }
+    box.append(row);
   }
   return box;
 }
@@ -1146,9 +1193,11 @@ function programCard(program) {
   if (program.przedmioty.length) {
     const table = element("table", "card-table program-table");
     const head = element("tr");
-    for (const name of ["Przedmiot", "Sem.", "Godz.", "W", "Ć", "L", "P", "ECTS", "Zaliczenie"]) {
+    // „Lp.” — ta sama numeracja, do której odwołuje się rozmowa („a kto prowadzi ten pierwszy?”).
+    for (const name of ["Lp.", "Przedmiot", "Sem.", "Godz.", "W", "Ć", "L", "P", "ECTS", "Zaliczenie"]) {
       const cell = element("th", name === "Przedmiot" || name === "Zaliczenie" ? "table-text" : null, name);
       cell.scope = "col";
+      if (name === "Lp.") cell.classList.add("table-position");
       head.append(cell);
     }
     const thead = element("thead");
@@ -1158,6 +1207,9 @@ function programCard(program) {
     const courseRow = (course, label) => {
       const row = element("tr");
       row.dataset.exam = String(course.zaliczenie === "egzamin");
+      const position = element("td", "table-position", course.pozycja ? `${course.pozycja}.` : "");
+      position.dataset.label = "Lp.";
+      row.append(position);
       const name = element("th", "table-text");
       name.scope = "row";
       name.append(courseButton(label, course.mk, program.cykl));
@@ -1288,6 +1340,12 @@ function subjectCard(subject) {
   if (subject.fragment) card.append(element("p", "program-note", `Fragment karty: ${subject.fragment}`));
   if (!subject.karta) {
     card.append(element("p", "program-note", "Karty tego przedmiotu nie udało się pobrać — szczegóły w KRK."));
+  }
+  if (subject.pozyczona) {
+    // Osoby z karty innego rocznika: znaczek i odesłanie do karty rocznika w KRK (odnośnik ma właściwy `C=`).
+    title.append(element("span", "badge badge-borrowed", `dane z rocznika ${subject.osoby_cykl}`));
+    card.append(element("p", "program-note", `Koordynator i prowadzący pochodzą z karty rocznika ${subject.osoby_cykl}` +
+      ` — karty rocznika ${subject.cykl} nie ma jeszcze w systemie. Sprawdź ją w KRK (odnośnik poniżej).`));
   }
   const actions = element("div", "subject-actions");
   if (subject.karta && subject.sekcje.length) {
@@ -1904,12 +1962,7 @@ function choiceReplies(data) {
   box.setAttribute("aria-label", data.rodzaj === "dopytanie" ? "Wybierz, o co chodzi" : "Inny wariant");
   // Pod odpowiedzią: przełączenie specjalności, formy albo wariantu kierunku.
   if (data.rodzaj !== "dopytanie") box.append(element("span", "replies-label", "Pokaż dla:"));
-  for (const choice of data.wybory) {
-    const button = element("button", "reply reply-choice", choice.etykieta);
-    button.type = "button";
-    button.addEventListener("click", () => ask(choice.pytanie, { choice: choice.etykieta }));
-    box.append(button);
-  }
+  for (const choice of data.wybory) box.append(actionButton(choice));
   return box;
 }
 
@@ -2319,6 +2372,8 @@ document.addEventListener("keydown", (event) => {
 
 function startConversation() {
   state.turns = [];
+  state.dialog = null;
+  renderContext(null);
   state.answers.clear();
   state.panelFor = null;
   state.conversation = null;
@@ -2372,6 +2427,9 @@ async function openConversation(id) {
   for (const box of messages.querySelectorAll(".replies")) if (!lastAnswer?.contains(box)) box.remove();
   const last = data.tury.at(-1);
   if (last?.dzien) setDay(last.dzien, { quiet: true });
+  // Stan rozmowy z ostatniej wymiany: kolejne pytanie kontynuuje rozmowę (podmiot, rama, pokazane listy).
+  state.dialog = last?.odpowiedz?.stan || null;
+  renderContext(last?.odpowiedz?.kontekst || null);
   welcome.hidden = true;
   newButton.hidden = false;
   chats.render();

@@ -131,48 +131,6 @@ def teacher_phrase(question: str) -> str | None:
     return " ".join(names[:2]) if names else None
 
 
-# Kontynuacja po pytaniu o prowadzącego: „to tylko tyle?”, „nie prowadzi nic więcej?”, „a w semestrze letnim co
-# prowadzi?”, „a które z nich są u mnie na kierunku?”, „a na innych kierunkach?”, „a w całym roku?”.
-_TEACHER_FOLLOW = re.compile(
-    r"\btylko\s+tyle\b|\bnic\s+więcej\b|\bwięcej\b|\bco\s+jeszcze\b|\bjeszcze\s+coś\b|\bletni\w*|\bzimow\w*"
-    r"|\bw\s+tym\s+semestrze\b|\bteraz\b|\bobecnie\b|\bw\s+całym\s+roku\b|\bwe?\s+wszystkich\b|\bogółem\b|\błącznie\b"
-    r"|\bu\s+mnie\b|\bmoim\s+kierunk\w*|\binnych\s+kierunk\w*|\bgdzie\s+jeszcze\b|\bktóre\s+z\s+nich\b|\bz\s+tego\b"
-    r"|\bw\s+(?:przyszłym|następnym|kolejnym)\s+semestrze\b|\bco\s+prowadzi\b|\bprowadzi\b", re.IGNORECASE)
-_TIME_WORDS = (("w semestrze letnim", _SUMMER), ("w semestrze zimowym", _WINTER), ("w tym semestrze", _NOW),
-               ("we wszystkich semestrach", _ALL))
-_WHERE_WORDS = (("na moim kierunku", _MINE), ("na innych kierunkach", _OTHERS))
-
-
-def follow_up_teacher(question: str, previous: list[str], store: Studia | None = None) -> str | None:
-    """Krótka kontynuacja rozmowy o prowadzącym — pytanie o tę samą osobę z nowym zakresem („Jakie przedmioty prowadzi
-    dr Kowalik w semestrze letnim?”); None — wiadomość nie jest taką kontynuacją. Zakres czasu bez nowego („a które
-    z nich są u mnie na kierunku?”) — z poprzedniego pytania."""
-    from ..programs.match import mentioned_programs, other_person
-
-    text = question.strip()
-    if len(text.split()) > 12 or not _TEACHER_FOLLOW.search(text) or asked_names(text):
-        return None
-    if other_person(text) or (store is not None and mentioned_programs(text, store)):
-        return None  # nowy temat: zajęcia innej osoby albo kierunku
-    if re.search(r"\bkto\b", text, re.IGNORECASE):
-        return None  # „a kto prowadzi ten trzeci przedmiot?” — pytanie o przedmiot, nie o osobę z rozmowy
-    for asked in reversed(previous[-4:]):
-        if not asks_person_courses(asked):
-            continue
-        phrase = teacher_phrase(asked)
-        if not phrase:
-            continue
-        time = next((words for words, pattern in _TIME_WORDS if pattern.search(text)), None)
-        where = next((words for words, pattern in _WHERE_WORDS if pattern.search(text)), None)
-        if time is None and (where is not None or re.search(r"\bz\s+nich\b|\bz\s+tego\b", text, re.IGNORECASE)):
-            time = next((words for words, pattern in _TIME_WORDS[:3] if pattern.search(asked)), None)
-        if where is None and time is not None and time != "we wszystkich semestrach":
-            where = next((words for words, pattern in _WHERE_WORDS if pattern.search(asked)), None)
-        scope = " ".join(part for part in (time or "we wszystkich semestrach", where) if part)
-        return f"Jakie przedmioty prowadzi {phrase} {scope}?"
-    return None
-
-
 def asks_who_teaches(question: str) -> bool:
     return bool(_WHO.search(question))
 
@@ -255,8 +213,23 @@ def _term(question: str, store: Studia, day: date | None) -> tuple[str, str] | N
     return None
 
 
+def _term_named(term: str, store: Studia, day: date | None) -> tuple[str, str] | None:
+    """Zakres zajęć osoby wskazany w rozmowie: teraz | letni | zimowy | wszystkie (None — bez zawężenia)."""
+    if day is None or not hasattr(store, "term_of_year") or term == "wszystkie":
+        return None
+    if term == "letni":
+        return store.term_of_year(day, "L")
+    if term == "zimowy":
+        return store.term_of_year(day, "Z")
+    if term == "teraz":
+        return _term("w tym semestrze", store, day)
+    return None
+
+
 def teachers_card(question: str, store: Studia, found: Studies | None = None,
-                  day: date | None = None) -> TeachersCard | None:
+                  day: date | None = None, people: list[tuple[str, str, str]] | None = None,
+                  term: str | None = None, programme: str | None = None,
+                  level: str | None = None) -> TeachersCard | None:
     """Karta „Prowadzący” dla pytania o zajęcia osoby; None — pytanie nie o to albo nikt nie pasuje.
 
     Zakres czasu z pytania („w tym semestrze”, „w semestrze letnim”): tylko przedmioty, które w tym semestrze
@@ -264,25 +237,36 @@ def teachers_card(question: str, store: Studia, found: Studies | None = None,
     — jak w planie semestru osoby), z kierunkami i semestrami tylko tych roczników. Kierunek z pytania („na kierunku
     MiBM”) albo „u mnie na kierunku” (profil) zawęża listę; „na innych kierunkach” — bez kierunku osoby pytającej.
     Przedmioty różniące się tylko numeracją rzymską i arabską („Sieci komputerowe II” i „2”) są jednym wierszem.
-    Liczby przedmiotów (wszystkie, w semestrze zimowym i letnim) i niepełne karty wydziałów są w karcie zawsze."""
+    Liczby przedmiotów (wszystkie, w semestrze zimowym i letnim) i niepełne karty wydziałów są w karcie zawsze.
+
+    `people`, `term`, `programme`: osoby, zakres (teraz | letni | zimowy | wszystkie) i kierunek wskazane w rozmowie
+    (resolver) — wtedy bez szukania nazwisk w tekście."""
     from ..programs.match import asked_level, mentioned_programs
 
-    if not asks_person_courses(question) or not getattr(store, "rows", None):
+    if not getattr(store, "rows", None):
         return None
-    words, people, _ = _people(question, store)
-    if not people:
-        return None
-    card = TeachersCard(asked=words)
-    if len(people) > 1:
-        card.ambiguous = people  # kilka osób o tym nazwisku, a imię ani tytuł z pytania ich nie rozróżniają
-    term = _term(question, store, day)
+    if people is None:
+        if not asks_person_courses(question):
+            return None
+        words, people, _ = _people(question, store)
+        if not people:
+            return None
+        card = TeachersCard(asked=words)
+        if len(people) > 1:
+            card.ambiguous = people  # kilka osób o tym nazwisku, a imię ani tytuł z pytania ich nie rozróżniają
+    else:
+        if not people:
+            return None
+        card = TeachersCard(asked=[last for _, last, _ in people])
+    span = _term_named(term, store, day) if term is not None else _term(question, store, day)
+    term = span
     card.term = term[1] if term else None
-    named = mentioned_programs(question, store) if hasattr(store, "names") else []
+    named = [programme] if programme else (mentioned_programs(question, store) if hasattr(store, "names") else [])
     mine = found.name if found is not None else None
     only = named[0] if named else (mine if _MINE.search(question) else None)
     # „U mnie na kierunku” — kierunek i stopień osoby pytającej (I i II stopień to różne plany); kierunek z pytania —
     # stopień tylko, gdy pytanie go podaje.
-    level = asked_level(question) if named else (found.level if only and found is not None else None)
+    level = (level or asked_level(question)) if named else (found.level if only and found is not None else None)
     skip = mine if _OTHERS.search(question) and not named else None
     short = {"pierwszego stopnia": "I st.", "drugiego stopnia": "II st."}.get(level or "", level)
     card.where = (f"na kierunku {only}" + (f" ({short})" if short else "") if only

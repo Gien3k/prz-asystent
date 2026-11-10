@@ -142,7 +142,19 @@ class QuestionIn(BaseModel):
     rocznik: str | None = Field(None, pattern=r"^\d{4}/\d{4}$")
     historia: list[TurnIn] = Field(default_factory=list, max_length=10)
     rozmowa: str | None = Field(None, pattern=ID.pattern)  # rozmowa w historii, do której dopisać wymianę
-    wybor: bool = False  # pytanie z przycisku wyboru pod odpowiedzią (pełne pytanie, bez przepisywania z rozmowy)
+    wybor: bool = False  # pytanie z dawnego przycisku wyboru (pełne pytanie, bez rozumienia z rozmowy)
+    # Stan rozmowy z poprzedniej odpowiedzi (serwer sprawdza każdy klucz w magazynie) i akcja przycisku.
+    stan: dict[str, Any] | None = None
+    akcja: dict[str, Any] | None = None
+
+    @field_validator("stan", "akcja")
+    @classmethod
+    def _small(cls, value: dict[str, Any] | None) -> dict[str, Any] | None:
+        import json
+
+        if value is not None and len(json.dumps(value, ensure_ascii=False)) > 16_000:
+            raise ValueError("stan rozmowy jest za duży (limit 16 kB)")
+        return value
 
     @field_validator("dzien")
     @classmethod
@@ -176,6 +188,10 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
             extra: dict[str, Any] = {"profile": job.profile} if job.profile is not None else {}
             if job.chosen:
                 extra["chosen"] = True
+            if job.state is not None:
+                extra["state"] = job.state
+            if job.action is not None:
+                extra["action"] = job.action
             def emit(event: str, data: dict[str, Any]) -> None:
                 # Karty danych (obiekt odpowiedzi) wysyłamy od razu jako JSON — zanim model napisze tekst.
                 job.emit(event, cards_json(data["odpowiedz"]) if event == "karty" else data)
@@ -239,6 +255,7 @@ def create_app(assistant: Assistant | None = None, db_path: Path = DB_PATH, logb
         job = Job(body.pytanie.strip(), body.dzien, body.rocznik, turns, asyncio.get_running_loop())
         job.profile = profile
         job.chosen = body.wybor
+        job.state, job.action = body.stan, body.akcja
         if chats is not None:
             # Nowa rozmowa albo cudza (identyfikator innego konta): zakładamy nową.
             job.owner = key

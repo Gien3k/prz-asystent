@@ -5,58 +5,25 @@ Dotyczy pytań prostych (bez dat, lat, porównań i łączenia spraw): lista zaj
 i konsultacje, kto prowadzi przedmiot, zagadnienia na egzamin dyplomowy, formularz do pobrania, opłata za powtarzanie
 wyliczona z planu i stawki. Pytania wymagające interpretacji przepisów albo karty przedmiotu pisze model.
 
-Te same szablony są odpowiedzią awaryjną, gdy model nie zdąży w limicie czasu. Podpowiedzi kolejnych pytań (`suggestions`)
-też wynikają tylko z kart — każda niesie pełne pytanie wysyłane jak wybór (bez przepisywania z rozmowy).
+Te same szablony są odpowiedzią awaryjną, gdy model nie zdąży w limicie czasu. O tym, czego pytanie dotyczy,
+decyduje odczyt tury (`dialog.lexicon.Reading` — flagi), a nie tekst: ten moduł go nie czyta. Początek odpowiedzi
+w rozmowie (nawiązanie do zmiany od poprzedniej tury) przychodzi z `dialog.bridge`.
 """
 
 from __future__ import annotations
 
-import re
 from collections import Counter
+from typing import Any
 
 from . import fees
-from .clarify import Choice
-from .faculty import FormsCard, TopicsCard, asks_topics
-from .people import TeachersCard, asks_person_courses, asks_who_teaches, courses_word, in_term
+from .faculty import FormsCard, TopicsCard
+from .people import TeachersCard, courses_word, in_term
 from .prompt import Source
-from .studies import EXAM_TAIL, ProgramCard, semester_request, with_semester
+from .studies import ProgramCard
 from .subjects import Subjects
 
 LEVELS = {"pierwszego stopnia": "I st.", "drugiego stopnia": "II st."}
 LIST_LIMIT = 6  # tyle pozycji wypisujemy w tekście; dłuższe listy — przykłady i odesłanie do tabeli
-# Pytanie nieproste: rok albo data, okresy, zmiany przepisów, porównania, kilka spraw naraz — analizuje je model.
-_NOT_PLAIN = re.compile(r"(?<![/\d])(?:19|20)\d{2}(?![/\d])|\brok(?:u|iem|ach)?\b|\bzmieni\w*|\bzmian\w*|\bporówn\w*|\bróżni\w*|\bod\s+kiedy\b"
-                        r"|\bdo\s+kiedy\b|\bczy\s+mog[ęe]\b|\bczy\s+muszę\b|\bco\s+grozi\b|\bregulamin\w*|\bprzepis\w*"
-                        r"|\bdlaczego\b|\bjak\s+(?:zaliczyć|zdać|dostać|uzyskać|złożyć|napisać|wygląda)\b|\?.+\?", re.IGNORECASE)
-_DOWNLOAD = re.compile(r"\bskąd\b|\bgdzie\b|\bdo\s+pobrania\b|\bpobra\w+|\blink\w*|\bpotrzeb\w+|\bszukam\b"
-                       r"|\bdaj\b|\bpoproszę\b|\bchc[ęe]\b|\bwyślij\b|\bpokaż\b|\bmasz\b", re.IGNORECASE)
-CONSULTATIONS = re.compile(r"\bkonsultacj\w*|\bdyżur\w*", re.IGNORECASE)
-
-
-_CYCLE = re.compile(r"\b(20\d{2})\s*/\s*(?:20)?(\d{2})\b")
-
-
-def cycle_in(question: str) -> str | None:
-    """Rocznik podany wprost w pytaniu („rocznik 2024/2025”, „2024/25”) — bez analizy pytania przez model."""
-    match = _CYCLE.search(question)
-    if not match or int(match.group(2)) != (int(match.group(1)) + 1) % 100:
-        return None
-    return f"{match.group(1)}/{int(match.group(1)) + 1}"
-
-
-def plain(question: str) -> bool:
-    """Pytanie proste: bez dat, okresów, porównań i łączenia spraw (analiza pytania przez model nic by nie dodała)."""
-    return len(question) <= 220 and not _NOT_PLAIN.search(question)
-
-
-def candidate(question: str) -> bool:
-    """Pytanie, na które może odpowiedzieć sam szablon z danych (rozstrzyga to dopiero zbudowana karta)."""
-    if not plain(question):
-        return False
-    return bool(semester_request(question)[0] or asks_person_courses(question)
-                or (asks_who_teaches(question) and re.match(r"\W*(?:a\s+)?kto\b", question, re.IGNORECASE))
-                or CONSULTATIONS.search(question) or asks_topics(question) or _DOWNLOAD.search(question)
-                or (fees.asks_repeat_fee(question) and fees.asks_amount(question)))
 
 
 def _names(names: list[str]) -> str:
@@ -72,36 +39,51 @@ def _head(card: ProgramCard, repeat: bool) -> str:
     return f"{row.name} ({level}, {row.form}, cykl {row.cycle}), {card.semester}. semestr"
 
 
-def semester_answer(card: ProgramCard, asked: str = "", repeat: bool = False, own: bool = True) -> str | None:
-    """Lista zajęć semestru: liczba przedmiotów, suma godzin i ECTS, egzaminy; pełna lista jest w tabeli karty."""
+def semester_answer(card: ProgramCard, exams: bool = False, repeat: bool = False, own: bool = True,
+                    lead: str | None = None, note: str | None = None, who: str | None = None) -> str | None:
+    """Lista zajęć semestru: liczba przedmiotów, suma godzin i ECTS, egzaminy; pełna lista jest w tabeli karty.
+    `lead`: początek z nawiązaniem do rozmowy (zamiast metryczki), `note`: zdanie o założeniu (semestr domyślny),
+    `who`: podmiot zdania („Twój współlokator ma”)."""
     if not card.semester or not card.courses:
         return None
     common = [course for course in card.courses if not course.block]
     complete = card.plan is not None and card.plan.complete
     mine = common if not complete and len(common) < len(card.courses) else card.courses
-    exams = list(dict.fromkeys(course.name for course in mine if course.assessment == "egzamin"))
-    head = _head(card, repeat)
-    if EXAM_TAIL in asked:
-        if not exams:
-            return f"{head}: żaden przedmiot obowiązkowy nie kończy się egzaminem — wszystkie kończą się zaliczeniem."
-        return (f"{head} — egzaminem {'kończą' if len(exams) > 1 else 'kończy'} się:\n{_names(exams)}\n\n"
-                "Pozostałe przedmioty kończą się zaliczeniem (forma zaliczenia każdego jest w tabeli poniżej).")
+    exam_names = list(dict.fromkeys(course.name for course in mine if course.assessment == "egzamin"))
+    head = lead or _head(card, repeat)
+    lead_note = f"\n\n{note}" if note else ""
+    if exams:
+        if not exam_names:
+            return (f"{head}: żaden przedmiot obowiązkowy nie kończy się egzaminem — wszystkie kończą się "
+                    f"zaliczeniem.{lead_note}")
+        return (f"{head} — egzaminem {'kończą' if len(exam_names) > 1 else 'kończy'} się:\n{_names(exam_names)}\n\n"
+                "Pozostałe przedmioty kończą się zaliczeniem (forma zaliczenia każdego jest w tabeli poniżej)."
+                + lead_note)
     count = len({course.name for course in mine})
     # O specjalność pytamy przyciskami; „Twoje studia” tylko przy własnym kierunku (cudzych studiów tam nie ma).
     choose = ("Wybierz specjalność przyciskiem poniżej" + (" albo ustaw ją na stałe w „Twoje studia”." if own else
                                                           ", a pokażę jej pełny plan."))
+    has = f"{who} " if who else ""
     parts = []
     if complete:
-        parts.append(f"{head}: w planie jest {count} {courses_word(count)} — {card.plan.hours} godz. zajęć "
-                     f"i {card.plan.ects:g} ECTS.")
+        if who:
+            parts.append(f"{head}: {has}{count} {courses_word(count)} — {card.plan.hours} godz. zajęć "
+                         f"i {card.plan.ects:g} ECTS.")
+        else:
+            parts.append(f"{head}: w planie jest {count} {courses_word(count)} — {card.plan.hours} godz. zajęć "
+                         f"i {card.plan.ects:g} ECTS.")
     elif common:
         specs = len(card.program.specialities)
-        parts.append(f"{head}: {count} {courses_word(count)} wspólnych dla wszystkich specjalności (w tabeli poniżej). "
-                     f"Reszta zależy od specjalności — kierunek ma ich {specs}. {choose}")
+        shared = "wspólny" if count == 1 else "wspólne" if courses_word(count) == "przedmioty" else "wspólnych"
+        parts.append(f"{head}: {has}{count} {courses_word(count)} {shared} dla wszystkich specjalności (w tabeli "
+                     f"poniżej). Reszta zależy od specjalności — kierunek ma ich {specs}. {choose}")
     else:
-        parts.append(f"{head}: na tym semestrze wszystkie przedmioty zależą od specjalności. {choose}")
-    if exams:
-        parts.append(f"Egzaminy ({len(exams)}):\n{_names(exams)}")
+        parts.append(f"{head}: {'u ' + who.removesuffix(' ma') + ' ' if who else ''}na tym semestrze wszystkie "
+                     f"przedmioty zależą od specjalności. {choose}")
+    if note:
+        parts.append(note)
+    if exam_names:
+        parts.append(f"Egzaminy ({len(exam_names)}):\n{_names(exam_names)}")
     tail = []
     if card.options:
         tail.append("Są też przedmioty do wyboru (jeden wariant w miejsce pozycji planu).")
@@ -113,9 +95,9 @@ def semester_answer(card: ProgramCard, asked: str = "", repeat: bool = False, ow
     return "\n\n".join(parts + [" ".join(tail)])
 
 
-def teachers_answer(card: TeachersCard, asked: str = "") -> str | None:
+def teachers_answer(card: TeachersCard, consultations: bool = False) -> str | None:
     """Przedmioty osoby (krótka lista albo podsumowanie z przykładami), konsultacje, prowadzący przedmiotu."""
-    if card.people and CONSULTATIONS.search(asked) and len(card.people) == 1:
+    if card.people and consultations and len(card.people) == 1:
         person = card.people[0]
         count = person.count or len(person.courses)
         if card.consultations:
@@ -141,7 +123,7 @@ def teachers_answer(card: TeachersCard, asked: str = "") -> str | None:
                 programmes: Counter[str] = Counter()
                 for item in person.courses:
                     for label in item.programmes[:3]:
-                        programmes[re.sub(r"\s+\(.*$", "", label)] += 1
+                        programmes[label.split(" (", 1)[0]] += 1
                 where = ", ".join(f"{name} ({number})" for name, number in programmes.most_common(4))
                 text = (f"{person.full} prowadzi{(' ' + scope) if scope else ''} {count} {courses_word(count)} według "
                         f"kart przedmiotów KRK" + (f", najwięcej na kierunkach: {where}" if where else "")
@@ -172,18 +154,35 @@ def teachers_answer(card: TeachersCard, asked: str = "") -> str | None:
     return None
 
 
-def subject_teachers_answer(subjects: Subjects) -> str | None:
-    """„Kto prowadzi przedmiot X?” z kartą przedmiotu: koordynator i prowadzący z karty."""
+def borrowed_note(card: Any, own_cycle: str) -> str | None:
+    """Zastrzeżenie przy karcie pożyczonej z innego rocznika (strony rocznika pytania nie udało się pobrać)."""
+    if card is None or not getattr(card, "borrowed", False):
+        return None
+    return (f"Według karty rocznika {card.people_cycle} — karty rocznika {own_cycle} nie mam, więc osoby mogą być "
+            f"inne; sprawdź ją w KRK (odnośnik przy karcie).")
+
+
+def subject_teachers_answer(subjects: Subjects, lead: str | None = None) -> str | None:
+    """„Kto prowadzi przedmiot X?” z kartą przedmiotu: koordynator i prowadzący z karty (z rocznika pytania)."""
     if subjects.intents != ["prowadzący"] or not subjects.cards or subjects.cards[0].card is None:
         return None
-    item = subjects.cards[0]
-    card = item.card
-    if not card.coordinator and not card.teachers:
+    blocks = []
+    for item in subjects.cards:
+        card = item.card
+        if card is None or not card.coordinator and not card.teachers:
+            continue
+        lines = ([f"- koordynator: {card.coordinator}"] if card.coordinator else []) + [f"- {line}" for line in
+                                                                                        card.teachers[:8]]
+        source = (f"według karty przedmiotu KRK (rocznik {card.people_cycle})" if card.borrowed
+                  else "według karty przedmiotu KRK")
+        text = (f"Przedmiot „{item.course.name}” ({item.program.name}, semestr {item.course.semester}) — {source}:\n"
+                + "\n".join(lines))
+        if note := borrowed_note(card, item.program.cycle):
+            text += f"\n\n{note}"
+        blocks.append(text)
+    if not blocks:
         return None
-    lines = ([f"- koordynator: {card.coordinator}"] if card.coordinator else []) + [f"- {line}" for line in
-                                                                                    card.teachers[:8]]
-    return (f"Przedmiot „{item.course.name}” ({item.program.name}, semestr {item.course.semester}) — według karty "
-            "przedmiotu KRK:\n" + "\n".join(lines))
+    return ((lead + "\n\n") if lead else "") + "\n\n".join(blocks)
 
 
 def topics_answer(card: TopicsCard) -> str | None:
@@ -228,12 +227,13 @@ def fee_answer(fee: fees.FeeCase, listed: list[Source]) -> tuple[str, list[int]]
 
 
 def fallback(card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
-             forms: FormsCard | None, topics: TopicsCard | None, asked: str = "", repeat: bool = False,
-             own: bool = True) -> str | None:
+             forms: FormsCard | None, topics: TopicsCard | None, reading: Any = None, repeat: bool = False,
+             own: bool = True, lead: str | None = None, note: str | None = None, who: str | None = None) -> str | None:
     """Tekst z danych kart (bez opłaty — ta potrzebuje numerów przepisów): odpowiedź natychmiastowa albo awaryjna."""
-    if teachers is not None and (text := teachers_answer(teachers, asked)):
+    if teachers is not None and (text := teachers_answer(teachers, bool(getattr(reading, "consultations", False)))):
         return text
-    if card is not None and (text := semester_answer(card, asked, repeat, own)):
+    if card is not None and (text := semester_answer(card, bool(getattr(reading, "exams", False)), repeat, own, lead,
+                                                     note, who)):
         return text
     if subjects is not None and (text := subject_teachers_answer(subjects)):
         return text
@@ -244,51 +244,20 @@ def fallback(card: ProgramCard | None, teachers: TeachersCard | None, subjects: 
     return None
 
 
-def instant(asked: str, card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
-            forms: FormsCard | None, topics: TopicsCard | None, repeat: bool = False, own: bool = True) -> str | None:
+def instant(reading: Any, card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
+            forms: FormsCard | None, topics: TopicsCard | None, repeat: bool = False, own: bool = True,
+            lead: str | None = None, note: str | None = None, who: str | None = None,
+            reference: str | None = None) -> str | None:
     """Odpowiedź natychmiastowa dla pytania prostego; None — pytanie pisze model."""
     if teachers is not None:
-        return teachers_answer(teachers, asked)
-    if card is not None and card.semester and semester_request(asked)[0]:
-        return semester_answer(card, asked, repeat, own)
+        text = teachers_answer(teachers, reading.consultations)
+        return f"{lead}\n\n{text}" if lead and text and not card else text
+    if card is not None and card.semester and reading.semester_list:
+        return semester_answer(card, reading.exams, repeat, own, lead, note, who)
     if subjects is not None:
-        return subject_teachers_answer(subjects)
-    if topics is not None and asks_topics(asked):
+        return subject_teachers_answer(subjects, reference)
+    if topics is not None and reading.topics:
         return topics_answer(topics)
-    if forms is not None and _DOWNLOAD.search(asked):
+    if forms is not None and reading.download:
         return forms_answer(forms)
     return None
-
-
-def suggestions(asked: str, card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
-                own: bool = True) -> list[Choice]:
-    """2–3 podpowiedzi kolejnych pytań wynikające z karty (pełne pytania, wysyłane jak wybór)."""
-    found: list[Choice] = []
-    if teachers is not None and len(teachers.people) == 1:
-        person = teachers.people[0].full
-        if not teachers.term or "zimowy" not in teachers.term:
-            found.append(Choice("W tym semestrze", f"Jakie przedmioty prowadzi {person} w tym semestrze?"))
-        if not teachers.term or "letni" not in teachers.term:
-            found.append(Choice("W semestrze letnim", f"Jakie przedmioty prowadzi {person} w semestrze letnim?"))
-        if not CONSULTATIONS.search(asked):
-            found.append(Choice("Konsultacje", f"Kiedy ma konsultacje {person}?"))
-    elif card is not None and card.semester and card.courses and semester_request(asked)[0]:
-        base = asked.split(EXAM_TAIL)[0].rstrip(" ?.") + "?"
-        if EXAM_TAIL not in asked:
-            found.append(Choice("Z czego jest egzamin?", base.rstrip("?") + EXAM_TAIL))
-        limit = card.program.plan_semesters or card.program.semesters or 0
-        if card.semester < limit:
-            found.append(Choice(f"{card.semester + 1}. semestr", with_semester(base, card.semester + 1)))
-        if card.semester > 1:
-            found.append(Choice(f"{card.semester - 1}. semestr", with_semester(base, card.semester - 1)))
-    elif subjects is not None and subjects.cards:
-        item = subjects.cards[0]
-        level = LEVELS.get(item.program.level, item.program.level)
-        where = "" if own else f" na kierunku {item.program.name} {level.replace('st.', 'stopnia')}"
-        name = item.course.name
-        options = (("zaliczenie", "Jak zaliczyć?", f"Jak zaliczyć przedmiot „{name}”{where}?"),
-                   ("literatura", "Literatura", f"Jaka jest literatura do przedmiotu „{name}”{where}?"),
-                   ("prowadzący", "Kto prowadzi?", f"Kto prowadzi przedmiot „{name}”{where}?"),
-                   ("opłata", "Opłata za powtarzanie", f"Ile zapłacę za powtarzanie przedmiotu „{name}”{where}?"))
-        found += [Choice(label, question) for intent, label, question in options if intent not in subjects.intents]
-    return found[:3]

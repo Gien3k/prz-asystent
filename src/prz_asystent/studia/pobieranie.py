@@ -238,6 +238,41 @@ def card_sources(plans: dict[BlockRef, Plan]) -> dict[tuple[str, str], str]:
     return sources
 
 
+def nearest_page(mk: str, year: str, years: Iterable[str], source: str | None = None) -> str | None:
+    """Rok strony karty dla (mk, rok): własna, gdy jest plik; bez niej — źródło z deduplikacji planu, potem najbliższy
+    nowszy, potem najbliższy starszy rok z plikiem. None — żadnej strony tego przedmiotu."""
+    if card_path(mk, year).exists():
+        return year
+    ordered = sorted(set(years) - {year}, key=lambda other: (int(other) < int(year), abs(int(other) - int(year))))
+    for other in ([source] if source and source != year else []) + ordered:
+        if card_path(mk, other).exists():
+            return other
+    return None
+
+
+def borrowed_jobs(blocks: list[BlockRef], plans: dict[BlockRef, Plan], years: Iterable[str] | None = None,
+                  today: date | None = None) -> list[CardJob]:
+    """Karty rocznika, które magazyn ma dziś z cudzej strony (pliku strony tego rocznika brak): (mk, rok bloku),
+    w kolejności jak `card_jobs` (semestry bieżącego roku akademickiego, potem poprzedniego)."""
+    current = academic_year(today)
+    wanted_years = {str(year) for year in years} if years else None
+    wanted: dict[tuple[str, str], dict] = {}
+    for block in blocks:
+        plan = plans.get(block)
+        if plan is None or (wanted_years is not None and block.year not in wanted_years):
+            continue
+        for row in plan.rows:
+            if not row.mk or not row.mk.isdigit() or card_path(row.mk, block.year).exists():
+                continue
+            entry = wanted.setdefault((row.mk, block.year), {"priority": 2, "format": None, "programmes": set()})
+            entry["priority"] = min(entry["priority"], semester_priority(block.year, [row.semester], current))
+            entry["programmes"].add(block.W + block.K)
+            entry["format"] = entry["format"] or row.card_format or "v1_html"
+    jobs = [CardJob(mk, year, entry["format"], entry["priority"], tuple(sorted(entry["programmes"])))
+            for (mk, year), entry in wanted.items()]
+    return sorted(jobs, key=lambda job: (job.priority, -int(job.year), int(job.mk)))
+
+
 def academic_year(today: date | None = None) -> int:
     """Rok rozpoczęcia bieżącego roku akademickiego (od września)."""
     today = today or date.today()
@@ -290,7 +325,9 @@ def card_jobs(blocks: list[BlockRef], plans: dict[BlockRef, Plan], today: date |
 
 
 def download_cards(jobs: list[CardJob], client: KrkClient, log: Callable[[str], None] = print,
-                   limit: int | None = None) -> tuple[int, int]:
+                   limit: int | None = None, saved: Callable[[CardJob, str], None] | None = None) -> tuple[int, int]:
+    """Pobranie kart (pomijanie istniejących plików — wznawialne). `saved(zadanie, strona)`: po każdym pliku (np.
+    zapis karty własnej rocznika w magazynie od razu, bez przebudowy)."""
     fetched = skipped = 0
     for number, job in enumerate(jobs, 1):
         if job.path.exists():
@@ -302,6 +339,8 @@ def download_cards(jobs: list[CardJob], client: KrkClient, log: Callable[[str], 
         job.path.parent.mkdir(parents=True, exist_ok=True)
         job.path.write_text(page, encoding="utf-8")
         fetched += 1
+        if saved is not None:
+            saved(job, page)
         log(f"karta {number}/{len(jobs)}: mk={job.mk} cykl {job.year} (priorytet {job.priority}, "
             f"{', '.join(job.programmes)})")
     return fetched, skipped

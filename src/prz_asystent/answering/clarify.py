@@ -4,25 +4,24 @@ Asystent nie zgaduje i nie bierze po cichu danych z profilu USOS, gdy pytanie do
 kierunku. Gdy brakuje parametru, od którego zależy odpowiedź, dopytuje (rodzaj odpowiedzi „dopytanie”, bez modelu):
 - kierunek prowadzony na dwóch wydziałach (Mechanika i budowa maszyn, Zarządzanie i inżynieria produkcji: WBMiL
   w Rzeszowie i WMT w Stalowej Woli) albo w kilku stopniach — wybór wariantu;
-- semestr innej osoby („jakie zajęcia ma w tym semestrze mój współlokator…”) — wybór numeru semestru;
+- semestr osoby, gdy nie da się go ustalić — wybór numeru semestru;
 - kilka osób o nazwisku z pytania (Nowak: pięć osób w kartach KRK) — wybór osoby;
-- kilka przedmiotów pasujących do słowa z pytania („jak zaliczyć matematykę?”) — wybór przedmiotu;
-- dwuznaczna kontynuacja po pytaniu o prowadzącego („a u mojego współlokatora na mechanice?”) — dwie interpretacje.
+- kilka przedmiotów pasujących do słowa z pytania („jak zaliczyć matematykę?”) — wybór przedmiotu.
 
-Przy odpowiedzi z planem semestru bez wybranej specjalności i przy formie studiów przyjętej domyślnie przyciski stoją
-pod odpowiedzią (przełączenie specjalności albo formy).
+Przy odpowiedzi z planem semestru bez wybranej specjalności i przy wariancie przyjętym domyślnie przyciski stoją pod
+odpowiedzią (przełączenie specjalności albo wariantu).
 
-Każdy przycisk niesie pełne, samodzielne pytanie (`Choice.question`): aplikacja wysyła je jako wybór (bez przepisywania
-przez model), więc wynik nie zależy od rozmowy.
+Każdy przycisk niesie akcję na stanie rozmowy (`Choice.action`, zasada Z7): łatkę slotów („sloty”) albo wskazanie
+encji („encja”). Napis przycisku jest pełnym zwrotem — nic nie powstaje przez doklejanie fragmentów pytania.
 """
 
 from __future__ import annotations
 
-import re
 from dataclasses import dataclass, field
+from typing import Any
 
-from ..programs.match import Studies, asked_level, mentioned_programs, other_person, same_faculty, speciality_core
-from ..studia.store import ProgramRow, Studia
+from ..programs.match import Studies, same_faculty, speciality_core
+from ..studia.store import CourseRow, ProgramRow, Studia
 
 MAX_CHOICES = 8
 PLACES = {"WBMiL": "Rzeszów", "WMT": "Stalowa Wola"}
@@ -32,19 +31,15 @@ LEVELS = {"pierwszego stopnia": "I stopień", "drugiego stopnia": "II stopień",
 @dataclass
 class Choice:
     label: str  # napis na przycisku
-    question: str  # pełne pytanie wysyłane po kliknięciu
+    question: str  # napis w dymku osoby pytającej po kliknięciu
+    action: dict[str, Any] | None = None  # akcja na stanie rozmowy (wysyłana zamiast tekstu)
 
 
 @dataclass
 class Clarification:
     text: str
     choices: list[Choice] = field(default_factory=list)
-    reason: str = ""  # wariant | semestr | osoba | przedmiot | intencja
-
-
-def with_choice(asked: str, addition: str) -> str:
-    """Pytanie z dopisanym wyborem: „Jakie zajęcia są na 2 semestrze? (kierunek …, WBMiL, …)”."""
-    return f"{asked.strip().rstrip(' ?.!')} ({addition})?"
+    reason: str = ""  # wariant | semestr | osoba | przedmiot | intencja | odwolanie
 
 
 def faculty_short(row: ProgramRow, programs: Studia) -> str:
@@ -60,11 +55,22 @@ def _faculty_label(short: str) -> str:
     return f"{short} ({place})" if place else short
 
 
-def variant_clarification(asked: str, found: Studies, programs: Studia, profile_used: bool = False,
+def _slots(name: str, short: str, level: str, form: str) -> dict[str, Any]:
+    slots = {"kierunek": name}
+    if short:
+        slots["wydzial"] = short
+    if level:
+        slots["stopien"] = level
+    if form:
+        slots["forma"] = form
+    return {"typ": "sloty", "ustaw": slots}
+
+
+def variant_clarification(found: Studies, programs: Studia, profile_used: bool = False,
                           need_level: bool = True) -> Clarification | None:
-    """Kierunek z pytania na kilku wydziałach albo w kilku stopniach, a pytanie (ani profil — pytanie o inną osobę
-    albo inny kierunek) nie wskazuje wariantu: przyciski z wariantami (wydział, stopień, a gdy forma nieznana — też
-    forma). `need_level`: stopień rozstrzyga odpowiedź (plan semestru, lista przedmiotów)."""
+    """Kierunek na kilku wydziałach albo w kilku stopniach, a pytanie (ani profil — pytanie o inną osobę albo inny
+    kierunek) nie wskazuje wariantu: przyciski z wariantami (wydział, stopień, a gdy forma nieznana — też forma).
+    `need_level`: stopień rozstrzyga odpowiedź (plan semestru, lista przedmiotów)."""
     if not found.name:
         return None
     rows = programs.find(found.name, found.level, found.form, found.cycle, code=found.code)
@@ -84,15 +90,13 @@ def variant_clarification(asked: str, found: Studies, programs: Studia, profile_
         level = row.level if many_levels or found.level else ""
         form = row.form if not found.form else ""
         variants.setdefault((faculty_short(row, programs) if many_faculties else "", level, form), None)
-    if len(variants) > MAX_CHOICES:  # bez formy: forma domyślnie stacjonarna (przełącznik pod odpowiedzią)
+    if len(variants) > MAX_CHOICES:  # bez formy: forma domyślnie stacjonarna (przełącznik nad tabelą)
         variants = {(short, level, ""): None for short, level, _ in variants}
     choices = []
     for short, level, form in variants:
         label = ", ".join(part for part in (_faculty_label(short) if short else "",
                                             LEVELS.get(level, level) if level else "", form) if part)
-        addition = ", ".join(part for part in (f"kierunek {found.name}", short,
-                                               f"studia {level}" if level else "", form) if part)
-        choices.append(Choice(label, with_choice(asked, addition)))
+        choices.append(Choice(label, label, _slots(found.name, short, level, form)))
     reasons = []
     if many_faculties:
         reasons.append(f"jest prowadzony na dwóch wydziałach: {' i '.join(_faculty_label(short) for short in faculties)}")
@@ -106,7 +110,7 @@ def variant_clarification(asked: str, found: Studies, programs: Studia, profile_
     return Clarification(text, choices, "wariant")
 
 
-def variant_switches(asked: str, found: Studies, programs: Studia, shown: ProgramRow) -> list[Choice]:
+def variant_switches(found: Studies, programs: Studia, shown: ProgramRow) -> list[Choice]:
     """Przełączniki pod odpowiedzią z programem przyjętym domyślnie (pytanie o parametr kierunku albo o przedmiot bez
     wydziału czy stopnia): inne warianty kierunku — wydział i stopień — niż pokazany."""
     if not found.name:
@@ -125,110 +129,85 @@ def variant_switches(asked: str, found: Studies, programs: Studia, shown: Progra
         level = row.level if not found.level else ""
         label = ", ".join(part for part in (_faculty_label(short) if short else "",
                                             LEVELS.get(level, level) if level else "") if part)
-        addition = ", ".join(part for part in (f"kierunek {found.name}", short, f"studia {level}" if level else "",
-                                               found.form or "") if part)
         if label:
-            choices[variant] = Choice(label, with_choice(asked, addition))
+            choices[variant] = Choice(label, label, _slots(found.name, short, level, found.form or ""))
     return list(choices.values())[:MAX_CHOICES]
 
 
-def semester_clarification(asked: str, row: ProgramRow) -> Clarification | None:
-    """Pytanie o zajęcia semestru innej osoby bez numeru semestru: przyciski z semestrami planu."""
-    from .studies import with_semester
-
+def semester_clarification(row: ProgramRow, own: bool = False) -> Clarification | None:
+    """Semestru osoby nie da się ustalić: przyciski z semestrami planu. `own`: semestr osoby pytającej (brak rocznika
+    w profilu albo studia poza planem)."""
     semesters = row.plan_semesters or row.semesters
     if not semesters:
         return None
-    choices = [Choice(f"{number}. semestr", with_semester(asked, number)) for number in range(1, semesters + 1)]
+    choices = [Choice(f"{number}. semestr", f"{number}. semestr", {"typ": "sloty", "ustaw": {"semestr": number}})
+               for number in range(1, semesters + 1)]
     level = LEVELS.get(row.level, row.level)
-    return Clarification(f"Na którym semestrze jest ta osoba? Kierunek „{row.name}” ({level}, {row.form}) ma "
-                         f"{semesters} semestrów, a każdy ma inny plan zajęć.", choices[:12], "semestr")
+    facts = f"Kierunek „{row.name}” ({level}, {row.form}) ma {semesters} semestrów, a każdy ma inny plan zajęć."
+    if own:
+        text = ("Nie mogę ustalić Twojego bieżącego semestru (brak rocznika albo studia poza planem). " + facts
+                + " Wybierz semestr albo ustaw go w „Twoje studia”.")
+    else:
+        text = "Na którym semestrze jest ta osoba? " + facts
+    return Clarification(text, choices[:12], "semestr")
 
 
-def speciality_choices(asked: str, row: ProgramRow) -> list[Choice]:
+def speciality_choices(row: ProgramRow) -> list[Choice]:
     """Przyciski specjalności pod listą zajęć semestru bez wybranej specjalności."""
-    names = sorted({speciality_core(name) for name in row.specialities.values()})
-    return [Choice(name, with_choice(asked, f"specjalność: {name}")) for name in names][:MAX_CHOICES]
+    by_core: dict[str, str] = {}
+    for ident, name in sorted(row.specialities.items(), key=lambda item: speciality_core(item[1])):
+        by_core.setdefault(speciality_core(name), ident)
+    return [Choice(name, f"Specjalność: {name}", {"typ": "sloty", "ustaw": {"specjalnosc": ident}})
+            for name, ident in sorted(by_core.items())][:MAX_CHOICES]
 
 
-def form_choices(asked: str, found: Studies, programs: Studia, row: ProgramRow) -> list[Choice]:
+def form_choices(found: Studies, programs: Studia, row: ProgramRow) -> list[Choice]:
     """Przełącznik formy pod odpowiedzią: forma przyjęta domyślnie (stacjonarne), a kierunek ma też drugą."""
     if found.form:
         return []
     others = {other.form for other in programs.find(row.name, row.level, cycle=row.cycle, code=row.code or None)
               if other.form != row.form}
-    return [Choice(f"Studia {form}", with_choice(asked, f"studia {form}")) for form in sorted(others)]
+    return [Choice(f"Studia {form}", f"Studia {form}", {"typ": "sloty", "ustaw": {"forma": form}})
+            for form in sorted(others)]
 
 
-def person_clarification(asked: str, people: list[tuple[str, str, str]]) -> Clarification | None:
+def person_clarification(people: list[tuple[str, str, str]], intent: str = "przedmioty_osoby",
+                         term: str | None = None) -> Clarification | None:
     """Kilka osób o nazwisku z pytania (bez imienia, które by je rozróżniło): przyciski z osobami."""
     if len(people) < 2:
         return None
-    from .people import teacher_phrase
-
     surnames = sorted({last for _, last, _ in people})
     count = len(people)
     many = f"jest {count} osób" if count >= 5 else f"są {count} osoby"
     text = (f"W kartach przedmiotów KRK {many} o nazwisku {', '.join(surnames)}: "
             + "; ".join(full for _, _, full in people[:MAX_CHOICES]) + ". O którą osobę chodzi?")
-    phrase = teacher_phrase(asked)
-
-    def chosen(full: str, first: str, last: str) -> str:
-        # Osoba z pytania („dr Trybus”) zastąpiona pełnym zapisem z karty („dr inż. Bartosz Trybus”) — kontynuacje
-        # rozmowy („a w semestrze letnim?”) przenoszą wtedy imię.
-        if phrase and phrase in asked:
-            return asked.replace(phrase, full, 1)
-        return with_choice(asked, f"{first} {last}")
-
-    return Clarification(text, [Choice(full, chosen(full, first, last)) for first, last, full in people[:MAX_CHOICES]],
-                         "osoba")
+    choices = []
+    for _, _, full in people[:MAX_CHOICES]:
+        action = {"typ": "encja", "rodzaj": "osoba", "klucz": full, "intencja": intent}
+        if term:
+            action["okres"] = term
+        choices.append(Choice(full, full, action))
+    return Clarification(text, choices, "osoba")
 
 
-def course_clarification(asked: str, names: list[tuple[str, int]], programme: str) -> Clarification | None:
+def course_clarification(rows: list[CourseRow], programme: ProgramRow, intent: str = "przedmiot",
+                         topic: str | None = None) -> Clarification | None:
     """Kilka przedmiotów kierunku pasujących do słowa z pytania: przyciski z przedmiotami (nazwa, semestr)."""
-    if len(names) < 2:
+    if len(rows) < 2:
         return None
-    choices = [Choice(f"{name} (sem. {semester})", with_choice(asked, f"przedmiot: „{name}”"))
-               for name, semester in names[:MAX_CHOICES]]
-    return Clarification(f"Na kierunku „{programme}” do pytania pasuje kilka przedmiotów: "
-                         + ", ".join(f"„{name}”" for name, _ in names[:MAX_CHOICES]) + ". O który chodzi?",
+    from ..dialog.state import course_key
+
+    choices = []
+    for course in rows[:MAX_CHOICES]:
+        action = {"typ": "encja", "rodzaj": "przedmiot", "klucz": course_key(course.mk, course.name, programme.cycle),
+                  "intencja": intent}
+        if topic:
+            action["temat"] = topic
+        choices.append(Choice(f"{course.name} (sem. {course.semester})", course.name, action))
+    return Clarification(f"Na kierunku „{programme.name}” do pytania pasuje kilka przedmiotów: "
+                         + ", ".join(f"„{course.name}”" for course in rows[:MAX_CHOICES]) + ". O który chodzi?",
                          choices, "przedmiot")
 
 
-# Kontynuacja bez własnej treści: „a u mojego współlokatora na mechanice?”, „a na budownictwie?”, „a u kolegi?”.
-_INTENT = re.compile(r"\bzaj[eę]ci\w*|\bzajęć\b|\bprzedmio\w*|\bplan\w*|\bprowadz\w*|\buczy\b|\bwykład\w*|\begzamin\w*"
-                     r"|\bsemestr\w*|\bopłat\w*|\bile\b|\bkiedy\b|\bjak\b|\bgdzie\b|\bco\b|\bczy\b|\bkto\b|\bjakie\b"
-                     r"|\bktóre\b|\bzaliczen\w*|\bkoszt\w*|\btrwa\w*", re.IGNORECASE)
-_SHORT_FOLLOW = re.compile(r"^\W*(?:a|i|oraz|no|to)\b", re.IGNORECASE)
-
-
-def intent_clarification(question: str, teacher: str | None, programs: Studia) -> Clarification | None:
-    """Po pytaniu o prowadzącego (`teacher`: „dr Kowalik”) krótka kontynuacja z kierunkiem albo inną osobą, bez
-    pytania o coś konkretnego („a u mojego współlokatora na mechanice?”): dwie interpretacje do wyboru."""
-    if not teacher or not _SHORT_FOLLOW.search(question) or len(question.split()) > 10 or _INTENT.search(question):
-        return None
-    names = mentioned_programs(question, programs)
-    if not names and not other_person(question + " zajęcia"):
-        return None
-    programme = names[0] if names else None
-    where = f"na kierunku {programme}" if programme else "na kierunku tej osoby"
-    who = "mój współlokator" if re.search(r"współlokator|wsp[oó]l", question, re.IGNORECASE) else (
-        "ta osoba" if other_person(question + " zajęcia") else "studenci")
-    level = asked_level(question)
-    extra = f", studia {level}" if level else ""
-    first = Choice(f"Czy {teacher} prowadzi zajęcia {where}?",
-                   f"Jakie przedmioty prowadzi {teacher} {where}{extra}?")
-    second = Choice(f"Plan zajęć: {who} {where}",
-                    f"Jakie zajęcia ma w tym semestrze {who} {where}{extra}?")
-    return Clarification("Pytanie można zrozumieć na dwa sposoby — wybierz, o który chodzi:", [first, second],
-                         "intencja")
-
-
-def strip_choice(question: str) -> str:
-    """Pytanie bez dopisanego wyboru w nawiasie (do opisu pytania w aplikacji)."""
-    return re.sub(r"\s*\([^()]*\)\?$", "?", question)
-
-
-__all__ = ["Choice", "Clarification", "course_clarification", "form_choices", "intent_clarification",
-           "person_clarification", "semester_clarification", "speciality_choices", "strip_choice",
-           "variant_clarification", "with_choice"]
+__all__ = ["Choice", "Clarification", "course_clarification", "form_choices", "person_clarification",
+           "semester_clarification", "speciality_choices", "variant_clarification", "variant_switches"]

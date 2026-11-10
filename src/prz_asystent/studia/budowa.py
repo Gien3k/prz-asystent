@@ -7,6 +7,7 @@ Baza powstaje od nowa z plików (karty pobrane w locie też mają plik w data/ra
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -111,29 +112,41 @@ def build(path: Path = STUDIA_PATH, corpus_db: Path = CORPUS_DB) -> int:
                              row.exercises, row.laboratory, row.project, row.hours, row.ects, int(row.exam),
                              row.obligatory, row.card_format) for row in plan.rows])
 
-    # Karty: każda para (mk, cykl) z planów; treść z pliku tego cyklu albo z cyklu-źródła (deduplikacja).
+    # Karty: każda para (mk, cykl) z planów. Plik strony tego rocznika istnieje — karta własna (osoby z niej);
+    # nie istnieje — treść i osoby z najbliższego cyklu, który ma plik (najpierw nowszego), `osoby_cykl` = tamten cykl.
+    # Sekcje (i indeks pełnotekstowy) współdzielimy między cyklami tylko przy identycznej treści stron.
     sources = pobieranie.card_sources(plans)
     formats = {(row.mk, cycle_name(block.year)): row.card_format for block, plan in plans.items() for row in plan.rows
                if row.mk}
     parsed: dict[tuple[str, str], object] = {}
+    stored: dict[tuple[str, str], str] = {}  # (mk, rok strony) → cykl, pod którym są jej sekcje
+    digests: dict[tuple[str, str], str] = {}  # (mk, skrót treści sekcji) → cykl z tymi sekcjami
     cards = aliases = 0
+    years_of: dict[str, list[str]] = defaultdict(list)
+    for mk, year in sources:
+        years_of[mk].append(year)
     for (mk, year), source in sorted(sources.items()):
-        own = pobieranie.card_path(mk, year)
-        chosen = year if own.exists() else source
-        file = pobieranie.card_path(mk, chosen)
-        if not file.exists():
+        chosen = pobieranie.nearest_page(mk, year, years_of[mk], source)
+        if chosen is None:
             continue
+        file = pobieranie.card_path(mk, chosen)
         if (mk, chosen) not in parsed:
             parsed[(mk, chosen)] = parse_card(file.read_text(encoding="utf-8"))
-            fresh = True
-        else:
-            fresh = False
         card = parsed[(mk, chosen)]
         if not card.title:
             continue
         fetched = date.fromtimestamp(os.path.getmtime(file)).isoformat()
-        insert_card(db, mk, cycle_name(year), cycle_name(chosen), card, formats.get((mk, cycle_name(chosen))),
-                    fetched, sections=fresh)
+        sections_cycle = stored.get((mk, chosen))
+        fresh = sections_cycle is None
+        if fresh:
+            digest = hashlib.sha1(repr(sorted(card.all_sections().items())).encode("utf-8")).hexdigest()
+            sections_cycle = digests.get((mk, digest))
+            fresh = sections_cycle is None
+            sections_cycle = sections_cycle or cycle_name(chosen)
+            digests.setdefault((mk, digest), sections_cycle)
+            stored[(mk, chosen)] = sections_cycle
+        insert_card(db, mk, cycle_name(year), sections_cycle, card, formats.get((mk, cycle_name(year))),
+                    fetched, sections=fresh, people=cycle_name(chosen))
         cards += 1
         aliases += chosen != year
     # Karty pobrane w locie dla przedmiotów spoza bloków aktywnych (inny cykl) — też zostają.
@@ -156,10 +169,33 @@ def build(path: Path = STUDIA_PATH, corpus_db: Path = CORPUS_DB) -> int:
     extra["szkola_doktorska"] = _doctoral(db, program_id)
     db.commit()
     db.close()
+    extra["semestry_poprawione"] = len(fix_semesters(temporary))
     temporary.replace(path)
     dropped = _drop_corpus_tables(corpus_db)
     _report(path, len(groups), cards, aliases, usos, report_rows, dropped, extra)
+    from .dociaganie import update_report
+
+    update_report(REPORT, path)
     return 0
+
+
+def fix_semesters(path: Path) -> list[tuple[int, int, int]]:
+    """Liczba semestrów w metryczce programu = liczba semestrów siatki planu (plan wspólny i specjalności, bez bloków
+    roboczych i grup wyboru). Najwyższy numer semestru ze wszystkich bloków zawyżał ją, gdy blok pominięty („Nowa grupa
+    raportowa” na MiBM, II st.) miał wiersze na semestrze, którego plan nie ma (4 zamiast 3 przy 90 ECTS).
+    Wynik: (id programu, było, jest)."""
+    store = Studia(path)
+    # Tylko metryczki z planu w KRK: liczba semestrów z uchwały Senatu (BIP) jest urzędowa i zostaje.
+    changed = [(row.id, row.semesters, row.plan_semesters) for row in store.rows
+               if row.plan_semesters and row.semesters != row.plan_semesters and row.source == "KRK"]
+    if changed:
+        db = sqlite3.connect(path)
+        try:
+            db.executemany("UPDATE programy SET semestry = ? WHERE id = ?", [(new, ident) for ident, _, new in changed])
+            db.commit()
+        finally:
+            db.close()
+    return changed
 
 
 def _outcomes(db: sqlite3.Connection, blocks: list[pobieranie.BlockRef]) -> int:

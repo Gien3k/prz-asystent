@@ -4,6 +4,11 @@ i karty przedmiotów z KRK, część 1 programów z uchwał Senatu (2026/2027) i
 Poza indeksem wyszukiwania przepisów: programy i plany odpytujemy po kluczu, a karty — pełnotekstowo (FTS5), tylko
 w obrębie kart programu osoby. Kartę, której nie ma jeszcze w magazynie, pobieramy w trakcie odpowiedzi (`card`):
 jeden plik z KRK, zapisany w data/raw/krk/karty i w bazie na stałe.
+
+Karty per rocznik: wiersz `karty(mk, cykl)` ma `osoby_cykl` — cykl strony KRK, z której są koordynator, prowadzący
+i konsultacje. Karta jest pożyczona, gdy `osoby_cykl != cykl` (strony tego rocznika jeszcze nie pobrano, a plan
+przedmiotu jest taki sam jak w innym cyklu). Pytanie o prowadzącego jednego przedmiotu pobiera wtedy w locie stronę
+z `C=` rocznika pytania (`card(..., people=True)`); odnośnik do KRK zawsze ma `C=` rocznika wiersza.
 """
 
 from __future__ import annotations
@@ -44,7 +49,7 @@ CREATE INDEX plan_blok ON plan (blok, cykl);
 CREATE INDEX plan_mk ON plan (mk, cykl);
 CREATE TABLE karty (mk TEXT, cykl TEXT, zrodlo_cykl TEXT, nazwa TEXT, jednostka TEXT, status TEXT, formy TEXT,
                     jezyk TEXT, koordynator TEXT, konsultacje TEXT, prowadzacy TEXT, tytul TEXT, url TEXT,
-                    pobrano TEXT, PRIMARY KEY (mk, cykl));
+                    pobrano TEXT, osoby_cykl TEXT, PRIMARY KEY (mk, cykl));
 CREATE TABLE karty_sekcje (mk TEXT, cykl TEXT, sekcja TEXT, tekst TEXT, PRIMARY KEY (mk, cykl, sekcja));
 CREATE TABLE prowadzacy (mk TEXT, cykl TEXT, rola TEXT, osoba TEXT, imie TEXT, nazwisko TEXT, semestr INTEGER);
 CREATE INDEX prowadzacy_mk ON prowadzacy (mk, cykl);
@@ -249,6 +254,18 @@ class CardRow:
     url: str
     fetched: str | None
     sections: dict[str, str] = field(default_factory=dict)
+    people_cycle: str | None = None  # cykl strony KRK, z której są koordynator, prowadzący i konsultacje
+
+    @property
+    def borrowed(self) -> bool:
+        """Osoby z karty innego rocznika (strony tego rocznika nie pobrano)."""
+        return bool(self.people_cycle) and self.people_cycle != self.cycle
+
+    @property
+    def link(self) -> str:
+        """Odnośnik do KRK z `C=` rocznika wiersza (nie strony, z której pochodzi treść)."""
+        found = re.search(r"[?&]format=([^&]+)", self.url or "")
+        return card_url(self.mk, self.cycle, found.group(1) if found else None)
 
 
 @dataclass
@@ -329,17 +346,34 @@ def _connect(path: Path, write: bool = False) -> sqlite3.Connection:
 
 
 def card_row_values(mk: str, cycle: str, source: str, card: Card, card_format: str | None,
-                    fetched: str | None) -> tuple:
+                    fetched: str | None, people: str | None = None) -> tuple:
+    """Wiersz tabeli `karty`. Odnośnik ma `C=` cyklu wiersza (rocznika), a nie strony, z której wzięto treść;
+    `people` — cykl strony z osobami (domyślnie `source`)."""
     return (mk, cycle, source, card.title, card.unit, card.field("Status zajęć"), card.field("Formy zajęć"),
             card.field("Język wykładowy"), card.coordinator, card.consultations, "\n".join(card.teachers),
-            card.degree_title, card_url(mk, source, card_format), fetched)
+            card.degree_title, card_url(mk, cycle, card_format), fetched, people or source)
+
+
+def ensure_schema(db: sqlite3.Connection) -> bool:
+    """Magazyn sprzed kart per rocznik: kolumna `osoby_cykl` (= `zrodlo_cykl`) i odnośniki z `C=` rocznika wiersza.
+    True — schemat zmieniony."""
+    columns = {row[1] for row in db.execute("PRAGMA table_info(karty)")}
+    if not columns or "osoby_cykl" in columns:
+        return False
+    db.execute("ALTER TABLE karty ADD COLUMN osoby_cykl TEXT")
+    db.execute("UPDATE karty SET osoby_cykl = zrodlo_cykl")
+    db.execute("UPDATE karty SET url = substr(url, 1, instr(url, '&C=') + 2) || substr(cykl, 1, 4) "
+               "WHERE instr(url, '&C=') > 0")
+    db.commit()
+    return True
 
 
 def insert_card(db: sqlite3.Connection, mk: str, cycle: str, source: str, card: Card, card_format: str | None,
-                fetched: str | None, sections: bool = True) -> None:
-    """Karta (mk, cykl) z treścią z cyklu `source`; sekcje i indeks pełnotekstowy zapisujemy raz dla źródła."""
-    db.execute("INSERT OR REPLACE INTO karty VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-               card_row_values(mk, cycle, source, card, card_format, fetched))
+                fetched: str | None, sections: bool = True, people: str | None = None) -> None:
+    """Karta (mk, cykl) z treścią z cyklu `source`; sekcje i indeks pełnotekstowy zapisujemy raz dla źródła.
+    `people`: cykl strony, z której są osoby (domyślnie `source`)."""
+    db.execute("INSERT OR REPLACE INTO karty VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+               card_row_values(mk, cycle, source, card, card_format, fetched, people))
     db.execute("DELETE FROM prowadzacy WHERE mk = ? AND cykl = ?", (mk, cycle))
     for found in osoby.coordinators(card.coordinator) + osoby.teachers(card.teachers):
         db.execute("INSERT INTO prowadzacy VALUES (?, ?, ?, ?, ?, ?, ?)",
@@ -356,8 +390,8 @@ def insert_card(db: sqlite3.Connection, mk: str, cycle: str, source: str, card: 
 Fetcher = Callable[[str, str, str], str]  # (mk, cykl, format) → HTML strony karty
 
 
-def krk_fetcher(timeout_s: float = 10.0) -> Fetcher:
-    """Pobranie jednej karty w trakcie odpowiedzi (bez przerwy: jedno zapytanie na pytanie)."""
+def krk_fetcher(timeout_s: float = 4.0) -> Fetcher:
+    """Pobranie jednej karty w trakcie odpowiedzi (bez przerwy: jedno zapytanie na pytanie, limit 4 s)."""
     from .pobieranie import KrkClient
 
     def fetch(mk: str, cycle: str, card_format: str) -> str:
@@ -385,6 +419,7 @@ class Studia:
         self.faculty_of: dict[str, str] = {}  # kod kierunku KRK → skrót wydziału
         self._people: list[tuple[str, str, str]] | None = None
         self._coverage: dict[str, tuple[int, int]] | None = None
+        self._people_column: bool | None = None
         self._lock = threading.Lock()
         if not path.exists():
             return
@@ -478,52 +513,93 @@ class Studia:
 
     # --- karty przedmiotów
 
-    def card(self, mk: str, cycle: str, card_format: str | None = None, fetch: bool = True) -> CardRow | None:
-        """Karta przedmiotu z magazynu; gdy jej brak, a pobieranie w locie jest włączone — z KRK (i zapis na stałe)."""
+    def card(self, mk: str, cycle: str, card_format: str | None = None, fetch: bool = True,
+             people: bool = False) -> CardRow | None:
+        """Karta przedmiotu z magazynu; gdy jej brak, a pobieranie w locie jest włączone — z KRK (i zapis na stałe).
+        `people`: odpowiedź podaje osoby z karty (prowadzący, konsultacje) — karta pożyczona z innego rocznika jest
+        wtedy pobierana z `C=` tego rocznika; bez sieci zostaje pożyczona (`CardRow.borrowed`)."""
         found = self._read_card(mk, cycle)
-        if found is not None or not fetch or self.fetch is None or not self.path.exists() or not mk.isdigit():
+        if not fetch or self.fetch is None or not self.path.exists() or not mk.isdigit():
             return found  # przedmioty spoza KRK (np. Szkoła Doktorska z uchwały Senatu) nie mają strony w KRK
+        if found is not None and not (people and found.borrowed):
+            return found
         with self._lock:
-            found = self._read_card(mk, cycle)
-            if found is not None:
-                return found
+            again = self._read_card(mk, cycle)
+            if again is not None and not (people and again.borrowed):
+                return again
             try:
                 page = self.fetch(mk, cycle, card_format or "v1_html")
-            except Exception as error:  # sieć albo KRK — odpowiedź bez karty
+            except Exception as error:  # sieć albo KRK — odpowiedź bez karty (albo z kartą pożyczoną)
                 log.warning("Nie udało się pobrać karty mk=%s (%s): %s", mk, cycle, error.__class__.__name__)
-                return None
-            parsed = parse_card(page)
-            if not parsed.title:
-                return None
-            raw = self.raw_dir / cycle[:4] / f"{mk}.html"
-            try:
-                raw.parent.mkdir(parents=True, exist_ok=True)
-                raw.write_text(page, encoding="utf-8")
-            except OSError:
-                pass
-            db = _connect(self.path, write=True)
-            try:
-                insert_card(db, mk, cycle, cycle, parsed, card_format, date.today().isoformat())
-                db.commit()
-            finally:
-                db.close()
+                return again
+            if not self.store_page(mk, cycle, page, card_format):
+                return again
         return self._read_card(mk, cycle)
+
+    def store_page(self, mk: str, cycle: str, page: str, card_format: str | None = None) -> bool:
+        """Strona karty z KRK dla (mk, cykl) jako karta własna rocznika: plik w data/raw/krk/karty/<rok>, wiersz
+        `karty` (osoby z tej strony) i wiersze `prowadzacy`. False — strona bez karty."""
+        parsed = parse_card(page)
+        if not parsed.title:
+            return False
+        raw = self.raw_dir / cycle[:4] / f"{mk}.html"
+        try:
+            raw.parent.mkdir(parents=True, exist_ok=True)
+            raw.write_text(page, encoding="utf-8")
+        except OSError:
+            pass
+        db = _connect(self.path, write=True)
+        try:
+            ensure_schema(db)
+            if card_format is None:
+                known = db.execute("SELECT format FROM plan WHERE mk = ? AND cykl = ? AND format IS NOT NULL",
+                                   (mk, cycle)).fetchone()
+                card_format = known[0] if known else None
+            insert_card(db, mk, cycle, cycle, parsed, card_format, date.today().isoformat())
+            db.commit()
+        finally:
+            db.close()
+        self._people = None  # indeks osób z tabeli `prowadzacy` — od nowa przy następnym pytaniu
+        return True
 
     def _read_card(self, mk: str, cycle: str) -> CardRow | None:
         if not self.path.exists():
             return None
         db = _connect(self.path)
         try:
+            people = "osoby_cykl" if self._has_people_cycle(db) else "zrodlo_cykl"
             row = db.execute("SELECT mk, cykl, zrodlo_cykl, nazwa, jednostka, status, formy, jezyk, koordynator, "
-                             "konsultacje, prowadzacy, tytul, url, pobrano FROM karty WHERE mk = ? AND cykl = ?",
-                             (mk, cycle)).fetchone()
+                             f"konsultacje, prowadzacy, tytul, url, pobrano, {people} FROM karty "
+                             "WHERE mk = ? AND cykl = ?", (mk, cycle)).fetchone()
             if row is None:
                 return None
             card = CardRow(*row[:10], teachers=[line for line in (row[10] or "").splitlines() if line],
-                           title=row[11], url=row[12], fetched=row[13])
+                           title=row[11], url=row[12], fetched=row[13], people_cycle=row[14] or row[2])
             card.sections = dict(db.execute("SELECT sekcja, tekst FROM karty_sekcje WHERE mk = ? AND cykl = ?",
                                             (mk, card.source_cycle)))
             return card
+        finally:
+            db.close()
+
+    def _has_people_cycle(self, db: sqlite3.Connection) -> bool:
+        if self._people_column is None:
+            self._people_column = any(row[1] == "osoby_cykl" for row in db.execute("PRAGMA table_info(karty)"))
+        return self._people_column
+
+    def borrowed_cards(self, keys: list[tuple[str, str]]) -> list[tuple[str, str]]:
+        """Pary (mk, cykl) z listy, których karta jest pożyczona z innego rocznika."""
+        if not keys or not self.path.exists():
+            return []
+        db = _connect(self.path)
+        try:
+            if not self._has_people_cycle(db):
+                return []
+            found = []
+            for mk, cycle in keys:
+                row = db.execute("SELECT osoby_cykl FROM karty WHERE mk = ? AND cykl = ?", (mk, cycle)).fetchone()
+                if row is not None and row[0] and row[0] != cycle:
+                    found.append((mk, cycle))
+            return found
         finally:
             db.close()
 

@@ -120,6 +120,8 @@ parametry (nazwa, godziny, ECTS, egzamin), korzysta z karty pobranej dla nowszeg
 .\.venv\Scripts\python.exe -I -m prz_asystent.studia plany --wydzialy E F
 # karty przedmiotów z planów wybranych wydziałów (kody KRK albo skróty; najpierw przedmioty z bieżących semestrów)
 .\.venv\Scripts\python.exe -I -m prz_asystent.studia karty --wydzialy WCh WMT B
+# karty rocznika w miejsce kart pożyczonych z innego cyklu (osoby z właściwej strony KRK, magazyn od razu)
+.\.venv\Scripts\python.exe -I -m prz_asystent.studia karty-rocznikow --wydzialy WEiI WMT WCh WBIŚiA WBMiL WZ --cykle 2025 2024 2023 2026
 # efekty kierunkowe bloków (jedna strona na blok i cykl)
 .\.venv\Scripts\python.exe -I -m prz_asystent.studia efekty
 # formularze, zagadnienia na egzamin dyplomowy i program Szkoły Doktorskiej (strony wydziałów, BIP, KRK D=T)
@@ -212,14 +214,22 @@ Narzędzia z danych (`answering/tools.py`, pole `narzedzie` odpowiedzi): kalkula
 treści kształcenia, porównanie specjalności; pulpit startowy według roli — `/api/pulpit`; trener obrony na karcie
 zagadnień. Powiązania zagadnień z przedmiotami buduje `python -I -m prz_asystent.studia powiazania` (także `buduj`).
 
-O tym, czy pytanie dotyczy danych studiów, decyduje model (`answering/router.py`): przepisuje pytanie na postać
-kanoniczną, którą obsługuje kod, albo uznaje je za pytanie o przepisy; wzorce w kodzie są zabezpieczeniem na błąd modelu.
-Odporność na sformułowania mierzy `python -I -m prz_asystent.evaluation parafrazy` (`--kontrola` — zbiór kontrolny).
+Rozmowa ma stan (`src/prz_asystent/dialog/`, specyfikacja: `reports/plan-naprawy-konwersacji.md`): podmiot (osoba
+pytająca, inna osoba, inny kierunek), rama studiów ze slotami i ich pochodzeniem, pokazane encje w kolejności z tabeli
+i ostatnia intencja. Turę rozumie `resolve_turn_intent_and_state` przed wyborem drogi odpowiedzi: przycisk to akcja
+na stanie (pole `akcja`), a wiadomość czyta leksykon (`dialog/leksykon.yaml`, `dialog/lexicon.py` — jedyne miejsce
+czytania tekstu obok interpretera). Model (`dialog/interpret.py`) jest pytany tylko wtedy, gdy kod nie rozumie całej
+wiadomości, i zwraca deltę slotów pilnowaną przez kod. Rozmowa o innej osobie nie wraca do profilu USOS bez wyraźnego
+„u mnie” albo przycisku „Wróć do moich studiów”. Stan wędruje w polu `stan` (API sprawdza każdy klucz w magazynie);
+pytanie z kilkoma intencjami („jakie mam zajęcia i skąd pobrać wniosek o IOS?”) dostaje odpowiedź z każdej części.
+Odporność na sformułowania mierzy `python -I -m prz_asystent.evaluation parafrazy` (`--kontrola` — zbiór kontrolny),
+rozmowy wieloturowe — `python -I -m prz_asystent.evaluation rozmowy` (raport `reports/audyt-rozmow.md`).
 
 Gdy pytanie jest niejednoznaczne albo brakuje parametru, od którego zależy odpowiedź (kierunek na dwóch wydziałach,
-stopień albo semestr innej osoby, specjalność, kilka osób o tym samym nazwisku, kilka przedmiotów pasujących do słowa
-z pytania, dwuznaczna kontynuacja rozmowy), asystent dopytuje z przyciskami wyboru (`answering/clarify.py`, pole
-`wybory` w odpowiedzi API, `wybor: true` w pytaniu z przycisku) zamiast zgadywać albo brać dane z profilu USOS.
+stopień, specjalność, kilka osób o tym samym nazwisku, kilka przedmiotów pasujących do słowa z pytania, odwołanie
+poza pokazaną listą, dwuznaczna kontynuacja rozmowy), asystent dopytuje z przyciskami (`answering/clarify.py`, pole
+`wybory`, każdy z akcją) zamiast zgadywać albo brać dane z profilu USOS. Semestru innej osoby nie zgaduje: pokazuje
+1. semestr i przełącznik semestrów nad tabelą (`przelaczniki`).
 
 ## Wyszukiwanie
 

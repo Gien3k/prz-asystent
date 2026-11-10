@@ -45,6 +45,12 @@ def main(argv: list[str] | None = None) -> int:
                              help="kody wydziałów w KRK albo skróty, np. E F albo WCh WMT")
         command.add_argument("--cykle", nargs="*", default=None, help="lata rozpoczęcia cykli, np. 2026")
         command.add_argument("--limit", type=int, default=None, help="najwyżej tyle nowych pobrań")
+    borrowed = commands.add_parser("karty-rocznikow",
+                                   help="karty rocznika w miejsce kart pożyczonych z innego cyklu (osoby z właściwej "
+                                        "strony KRK); magazyn od razu, bez przebudowy")
+    borrowed.add_argument("--wydzialy", nargs="*", default=None, help="skróty albo kody wydziałów, np. WMiFS WEiI")
+    borrowed.add_argument("--cykle", nargs="*", default=None, help="lata rozpoczęcia cykli, np. 2025 2024")
+    borrowed.add_argument("--limit", type=int, default=None, help="najwyżej tyle nowych pobrań")
     commands.add_parser("usos", help="słownik programów USOS i mapowanie na kierunki KRK")
     commands.add_parser("terminy", help="cykle dydaktyczne (daty semestrów) z publicznego USOS API")
     faculties = commands.add_parser("wydzialy",
@@ -84,6 +90,20 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Karty: pobrane {fetched}, już były {skipped}, do pobrania w sumie {len(jobs)}")
         finally:
             client.close()
+        return 0
+    if args.command == "karty-rocznikow":
+        from .dociaganie import coverage, differing_people, run_borrowed
+
+        counts = run_borrowed(args.wydzialy, args.cykle, args.limit)
+        print(f"Karty rocznika: pobrane {counts['pobrane']}, już były {counts.get('pominiete', 0)}, zadań "
+              f"{counts['zadania']}, z innymi osobami niż karta pożyczona: {counts['osoby_inne']}")
+        for cycle, own, other in coverage():
+            print(f"  {cycle}: własne {own}, pożyczone {other}")
+        pairs, differ = differing_people()
+        print(f"  pary kart własnych w kolejnych cyklach: {pairs}, z innymi osobami: {differ}")
+        from .dociaganie import update_report
+
+        update_report()
         return 0
     if args.command == "wydzialy":
         from ..corpus.http import PoliteClient

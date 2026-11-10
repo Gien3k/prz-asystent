@@ -67,6 +67,9 @@ class Settings(BaseSettings):
     # Magazyn studiów (programy, plany i karty przedmiotów z KRK) i pobieranie brakującej karty w trakcie odpowiedzi.
     studia_db: Path = Path("data/studia.sqlite")
     krk_on_demand: bool = True
+    # Kolejka dociągania kart rocznika w tle dla list (semestr, karta osoby) — do 40 kart z pytania; domyślnie
+    # wyłączona (hurtowe pobieranie części wydziałów czeka na decyzję; polecenie `studia karty-rocznikow`).
+    krk_backfill: bool = False
     krk_user_agent: str = ""  # pusty — nagłówek przeglądarki (studia/pobieranie.py: BROWSER_UA)
     history_days: int = 90
     history_limit: int = 200

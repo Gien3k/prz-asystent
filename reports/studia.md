@@ -41,3 +41,34 @@ Rozbieżność trafia tylko do raportu; w odpowiedzi liczby z uchwały (część
 | Bezpieczeństwo wewnętrzne | pierwszego stopnia | stacjonarne | 2026/2027 | 2550 | [465, 1365] |
 | Finanse i rachunkowość | drugiego stopnia | niestacjonarne | 2026/2027 | 1128 | [96, 489, 768] |
 | Finanse i rachunkowość | drugiego stopnia | stacjonarne | 2026/2027 | 1440 | [120, 675, 1080] |
+
+## Karty przedmiotów per rocznik
+
+Karta własna rocznika: osoby (koordynator, prowadzący, konsultacje) ze strony KRK z `C=` tego rocznika. Pożyczona: strony rocznika jeszcze nie pobrano, osoby z karty innego cyklu (`karty.osoby_cykl`) — odpowiedź to zaznacza, a pytanie o osoby jednego przedmiotu pobiera stronę rocznika w locie.
+
+| Cykl | Karty własne | Karty pożyczone |
+|---|---|---|
+| 2023/2024 | 382 | 2941 |
+| 2024/2025 | 538 | 2917 |
+| 2025/2026 | 1213 | 4339 |
+| 2026/2027 | 5469 | 13 |
+
+Pary kart własnych tego samego przedmiotu w kolejnych cyklach: 1581, z innymi osobami: 348.
+
+Do dociągnięcia (pary przedmiot–rocznik z kartą pożyczoną, według wydziałów):
+
+| Wydział | Do pobrania | W tym cykle |
+|---|---|---|
+| WMiFS | 0 |  |
+| WEiI | 1154 | 2025: 457, 2024: 289, 2023: 408 |
+| WMT | 665 | 2025: 292, 2024: 231, 2023: 142 |
+| WCh | 1119 | 2025: 580, 2024: 281, 2023: 258 |
+| WBIŚiA | 1479 | 2025: 664, 2024: 405, 2023: 410 |
+| WBMiL | 3246 | 2026: 234, 2025: 1154, 2024: 934, 2023: 924 |
+| WZ | 2902 | 2025: 1271, 2024: 804, 2023: 827 |
+
+Pobieranie w tle (nagłówek przeglądarki, przerwa 1,5–4 s, wznawialne; magazyn od razu, bez przebudowy):
+
+```
+python -I -m prz_asystent.studia karty-rocznikow --wydzialy WEiI WMT WCh WBIŚiA WBMiL WZ --cykle 2025 2024 2023 2026
+```

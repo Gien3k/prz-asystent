@@ -7,7 +7,8 @@ from prz_asystent.answering.assistant import Assistant
 from prz_asystent.answering.checks import (Metadata, _act_list, check, contains, likely_target, list_lines, numbers,
                                           partial_conditions)
 from prz_asystent.answering.prompt import Draft, Evidence, Source, partial_string, sources, validity
-from prz_asystent.answering.question import Analysis, Standalone, Turn, cohort_of, interpret, legal_day
+from prz_asystent.answering.question import Analysis, Turn, cohort_of, interpret, legal_day
+from prz_asystent.dialog.interpret import TurnDelta
 from prz_asystent.config import Settings
 from prz_asystent.llm import LLMError
 from prz_asystent.retrieval.catalog import Catalog, Entry
@@ -227,6 +228,11 @@ def test_act_list_is_readable_and_short():
     assert _act_list(["a", "b", "c", "d", "e"]) == "a, b, c i 2 innych"
 
 
+def rewrite(question: str):
+    """Atrapa interpretera tury: pytanie o przepisy w pełnym brzmieniu (dawniej przepisanie pytania z rozmowy)."""
+    return lambda state, text, profile, history: TurnDelta(intencja="przepisy", pytanie_samodzielne=question)
+
+
 class FakeLLM:
     """Zwraca przygotowane obiekty zamiast wywoływać model; wyjątek z listy jest zgłaszany."""
 
@@ -365,22 +371,21 @@ def test_day_changed_in_app_wins_over_period_carried_from_conversation():
 
     def run(selected: date, replies: list) -> tuple:
         helper = assistant(result, replies)
+        # Interpreter tury (atrapa): pytanie o przepisy z okresem przeniesionym z rozmowy.
+        helper.interpreter = lambda state, text, profile, history: TurnDelta(intencja="przepisy",
+                                                                             pytanie_samodzielne=carried)
         searched: list[tuple] = []
-        prompts: list[str] = []
-        structured = helper.llm.structured
-        helper.llm.structured = lambda messages, schema, **kw: prompts.append(messages[0]["content"]) or structured(
-            messages, schema, **kw)
         helper.searcher.search = lambda question, day, cohort=None: searched.append((question, day)) or result
-        return helper.ask("Ile wynosi stypendium rektora", selected, history=history), searched, prompts
+        return helper.ask("Ile wynosi stypendium rektora", selected, history=history), searched
 
     # Dzień zmieniony w aplikacji (23.02.2026): okres dopisany z rozmowy nie nadpisuje go, pytanie zostaje oryginalne.
-    response, searched, prompts = run(date(2026, 2, 23), [Standalone(pytanie=carried), period, Analysis(), draft])
+    response, searched = run(date(2026, 2, 23), [period, Analysis(), draft])
     assert searched == [("Ile wynosi stypendium rektora", date(2026, 2, 23))] and response.day == date(2026, 2, 23)
-    assert "zmieniła dzień" in prompts[0] and not any("rozumiane" in note for note in response.notes)
+    assert not any("rozumiane" in note for note in response.notes)
 
     # Ten sam dzień co przy poprzednim pytaniu: okres z rozmowy obowiązuje („A w zimowym?” itp.).
-    response, searched, prompts = run(date(2026, 11, 7), [Standalone(pytanie=carried), period, draft])
-    assert searched == [(carried, date(2026, 10, 1))] and "zmieniła dzień" not in prompts[0]
+    response, searched = run(date(2026, 11, 7), [period, draft])
+    assert searched == [(carried, date(2026, 10, 1))]
 
 
 def test_answer_about_one_of_several_joint_conditions_is_sent_back_for_the_rest():
@@ -879,9 +884,8 @@ def test_subquestions_without_fragments_and_split_off_periods():
 def test_rewritten_question_keeps_the_periods_the_person_named():
     hit = porozumienie(1, "zimowym 2024/2025", 1300, date(2024, 10, 1), date(2025, 3, 1))
     draft = Draft(przepisy=[], podstawa="brak", odpowiedz="Nie ma danych.")
-    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}),
-                       [Standalone(pytanie="Jakie są różnice w stypendium w roku 2024/2025 w porównaniu do 2023/2024?"),
-                        Analysis(), draft])
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}), [Analysis(), draft])
+    helper.interpreter = rewrite("Jakie są różnice w stypendium w roku 2024/2025 w porównaniu do 2023/2024?")
     history = [Turn("Ile kosztuje informatyka?", "odpowiedz", "3870 zł.", date(2026, 11, 8))]
     response = helper.ask("Porównaj stypendium rektora w 2024 i 2025 roku", date(2026, 11, 8), history=history)
     assert response.asked == "Porównaj stypendium rektora w 2024 i 2025 roku"
@@ -962,17 +966,16 @@ def test_conversation_keeps_relative_comparison_when_rewrite_turns_it_into_years
                   odpowiedz="W semestrze zimowym 2026/2027 stypendium wynosi 1400 zł [1].")
     history = [Turn("Ile wynosi stypendium rektora?", "odpowiedz", "1400 zł.", date(2026, 11, 8))]
     # Dopowiedzenie: przepisanie dodaje temat, ale zamienia „teraz a rok wcześniej” na lata — okresy z jej słów.
-    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}),
-                       [Standalone(pytanie="Ile wynosi stypendium rektora w roku 2026 i 2025?"), Analysis(), draft, draft])
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}), [Analysis(), draft, draft])
+    helper.interpreter = rewrite("Ile wynosi stypendium rektora w roku 2026 i 2025?")
     response = helper.ask("A teraz a rok wcześniej?", date(2026, 11, 8), history=history)
     assert response.asked == "Ile wynosi stypendium rektora w roku 2026 i 2025?"
     assert [period.label for period in response.periods] == [
         "semestr zimowy 2025/2026 (rok wcześniej)", "semestr letni 2025/2026 (rok wcześniej)",
         "semestr zimowy 2026/2027 (obecnie)"]
     # Pytanie z własnym tematem: przepisanie zmieniające okresy jest cofane.
-    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}),
-                       [Standalone(pytanie="Ile wynosi stypendium rektora w 2026/2027 i 2025/2026?"), Analysis(), draft,
-                        draft])
+    helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}), [Analysis(), draft, draft])
+    helper.interpreter = rewrite("Ile wynosi stypendium rektora w 2026/2027 i 2025/2026?")
     response = helper.ask("Ile wynosi stypendium rektora teraz a rok wcześniej?", date(2026, 11, 8), history=history)
     assert response.asked == "Ile wynosi stypendium rektora teraz a rok wcześniej?" and len(response.periods) == 3
 

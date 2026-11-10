@@ -3,8 +3,8 @@
 Scenariusze przechodzą przez cały potok asystenta (`Assistant.ask`: rozmowa, profil USOS, analiza pytania, karty
 danych, kontrole) na prawdziwym magazynie `data/studia.sqlite` i prawdziwym katalogu przepisów z `data/korpus.sqlite`
 (stawki za powtarzanie z zał. 4 zarządzeń o wysokości opłat). Model językowy i wyszukiwanie przepisów zastępują
-atrapy (deterministyczne, bez sieci): analiza pytania wskazuje rocznik z treści pytania, przepisanie pytania w rozmowie
-podaje scenariusz, a wyszukiwanie zwraca pustą listę (przy pytaniu o czesne bez rocznika — przepis zależny od rocznika,
+atrapy (deterministyczne, bez sieci): analiza pytania wskazuje rocznik z treści pytania, kontekst rozmowy wieloturowej
+niesie stan odtworzony z historii (resolver bez modelu — `dialog/`), a wyszukiwanie zwraca pustą listę (przy pytaniu o czesne bez rocznika — przepis zależny od rocznika,
 jak prawdziwe wyszukiwanie). Treść odpowiedzi modelu sprawdza osobno ewaluacja z Bielikiem (`evaluation przedmioty`).
 
 Wzorce liczymy niezależnie od kodu, który sprawdzamy: przedmioty semestru zapytaniem SQL do tabeli `plan` po nazwach
@@ -42,7 +42,7 @@ if str(ROOT / "src") not in sys.path:  # uruchomienie skryptem (raport) bez inst
 from prz_asystent.answering.assistant import Assistant  # noqa: E402
 from prz_asystent.answering.checks import Metadata  # noqa: E402
 from prz_asystent.answering.prompt import Draft  # noqa: E402
-from prz_asystent.answering.question import Analysis, Standalone, Turn  # noqa: E402
+from prz_asystent.answering.question import Analysis, Turn  # noqa: E402
 from prz_asystent.config import Settings  # noqa: E402
 from prz_asystent.profile import Profile, Programme  # noqa: E402
 from prz_asystent.retrieval.search import Hit, SearchResult  # noqa: E402
@@ -71,8 +71,8 @@ _TUITION = re.compile(r"\bile\s+płac\w*|\bczesne\w*|\bopłat\w*\s+za\s+semestr"
 # --- atrapy modelu i wyszukiwania
 
 class ScriptedLLM:
-    """Analiza pytania: rocznik z treści pytania; przepisanie pytania w rozmowie: wersja ze scenariusza (bez niej —
-    pytanie bez zmian); szkic odpowiedzi: zdanie bez przepisów (karty danych odpowiadają same)."""
+    """Analiza pytania: rocznik z treści pytania; szkic odpowiedzi: zdanie bez przepisów (karty danych odpowiadają
+    same). Kontekst rozmowy niesie stan, nie przepisywanie pytania przez model (`rewrites` — dla zgodności wywołań)."""
 
     def __init__(self, rewrites: dict[str, str] | None = None) -> None:
         self.rewrites = rewrites or {}
@@ -84,10 +84,6 @@ class ScriptedLLM:
             question = content.split("Pytanie: ", 1)[-1]
             found = _COHORT.search(question)
             return Analysis(rozpoczecie_studiow=found.group(0) if found else None)
-        if schema is Standalone:
-            new = content.rsplit("Nowe pytanie: ", 1)[-1].strip()
-            self.standalone.append(new)
-            return Standalone(pytanie=self.rewrites.get(new, new))
         return Draft(przepisy=[], podstawa="pelna", odpowiedz="Odpowiedź na podstawie danych z karty poniżej.")
 
 
@@ -666,7 +662,6 @@ def build() -> None:
              expect={"kind_not": "dopytanie", "cohort": "2024/2025", "asked_contains": ["Ile płacę za semestr?",
                                                                                     "Informatyka"]}))
     add(Case("S7-03", 7, "WEiI", "trzecia tura: inny semestr bez zgubienia kierunku i rocznika", tuition,
-             rewrites={tuition[2]: t3},
              expect={"kind_not": "dopytanie", "cohort": "2024/2025", "asked_contains": ["Informatyka", "2024/2025"],
                      "no_semester_list": True}))
     fee = ["Ile zapłacę za powtarzanie baz danych?", "2024/2025, informatyka I stopnia", "A dla rocznika 2026/2027?"]
@@ -674,7 +669,6 @@ def build() -> None:
     add(Case("S7-05", 7, "WEiI", "odpowiedź na dopytanie o opłatę", fee[:2],
              expect={"kind_not": "dopytanie", "fee": {"course": ("EF", "I", "2024/2025", "Bazy danych"), "rate": 23}}))
     add(Case("S7-06", 7, "WEiI", "trzecia tura: inny rocznik", fee,
-             rewrites={fee[2]: "Ile zapłacę za powtarzanie baz danych na informatyce I stopnia, rocznik 2026/2027?"},
              expect={"kind_not": "dopytanie", "fee": {"course": ("EF", "I", "2026/2027", "Bazy danych"), "rate": 27}}))
     fdp = profile(FDP2, "WMiFS", "II", cycle="2025/2026", code="FDP")
     fdp_plan = ["Podgrupa modułów wybieralnych"]
@@ -688,22 +682,18 @@ def build() -> None:
              expect={"semester": 4, "plan": plan("EF", "I", "stacjonarne", "2024/2025", EF_SPECS)}))
     add(Case("S7-12", 7, "WBIŚiA", "zmiana kierunku w rozmowie (architektura zamiast informatyki)",
              ["Ile semestrów trwa informatyka I stopnia?", "A jak to wygląda na architekturze?"],
-             rewrites={"A jak to wygląda na architekturze?": "Ile semestrów trwa architektura I stopnia?"},
              expect={"programme": "Architektura"}))
     ef = profile("Informatyka", "WEiI", cycle="2024/2025", block=AA, code="EF")
     add(Case("S7-13", 7, "WEiI", "„chodzi o 4 semestr” po pytaniu o bieżący semestr", [NOW, "chodzi o 4 semestr"], ef,
              expect={"semester": 4, "plan": plan("EF", "I", "stacjonarne", "2024/2025", [AA])}))
     add(Case("S7-14", 7, "WEiI", "druga tura o innym przedmiocie (koordynator)",
              ["Kto prowadzi bazy danych na informatyce I stopnia, rocznik 2024/2025?", "a systemy operacyjne?"],
-             rewrites={"a systemy operacyjne?": "Kto prowadzi systemy operacyjne na informatyce I stopnia, rocznik "
-                                                "2024/2025?"},
              expect={"subject": "Systemy operacyjne", "coordinator_sql": True}))
     add(Case("S7-15", 7, "PRz", "dopytanie o opłatę, odpowiedź samym rocznikiem",
              ["Ile zapłacę za powtarzanie baz danych?", "2024/2025"],
              expect={"kind_not": "dopytanie", "cohort": "2024/2025"}))
     add(Case("S7-16", 7, "WEiI", "„a w tym semestrze?” — zajęcia prowadzącego teraz",
              ["Jakie przedmioty prowadzi dr hab. Strzałka?", "a w tym semestrze?"],
-             rewrites={"a w tym semestrze?": "Jakie przedmioty prowadzi dr hab. Strzałka w tym semestrze?"},
              expect={"teachers": {"person": "Strzałka", "first": "Dominik", "people": 1, "now": True}}))
     add(Case("S7-17", 7, "WMiFS", "po liście semestru pytanie o przedmiot — karta przedmiotu, nie lista",
              [NOW, "Ile ECTS ma statystyka wielowymiarowa?"], fdp,

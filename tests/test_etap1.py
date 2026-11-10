@@ -21,12 +21,16 @@ for path in (ROOT / "src", ROOT / "tests"):
 from test_scenariuszy_studia import DATA, KORPUS, assistant  # noqa: E402
 
 from prz_asystent.answering.assistant import related_indexes  # noqa: E402
-from prz_asystent.answering.instant import candidate, plain  # noqa: E402
+from prz_asystent.dialog.lexicon import plain, read  # noqa: E402
 from prz_asystent.answering.prompt import Draft  # noqa: E402
 from prz_asystent.api.views import literature, structured  # noqa: E402
 from prz_asystent.evaluation.audyt import DAY, PROFILE_EF, PROFILE_FDP, make_profile  # noqa: E402
 
 needs_data = pytest.mark.skipif(not DATA, reason="brak data/studia.sqlite albo data/korpus.sqlite")
+
+
+def candidate(question: str) -> bool:
+    return read(question).candidate
 
 
 def test_pytania_proste_i_zlozone() -> None:
@@ -91,7 +95,10 @@ def test_lista_semestru_natychmiast_bez_modelu() -> None:
                                     "w planie jest 11 przedmiotów — 430 godz. zajęć i 30 ECTS.")
     assert "Egzaminy (3):\n- Język Python w analizie danych" in response.text
     assert " godz.)" not in response.text  # bez przepisywania tabeli godzin i ECTS przedmiotów
-    assert [choice.label for choice in response.suggestions] == ["Z czego jest egzamin?", "3. semestr", "1. semestr"]
+    # Podpowiedzi to akcje na stanie rozmowy (egzaminy, sąsiedni semestr) — bez modelu.
+    assert [choice.label for choice in response.suggestions] == ["Tylko egzaminy na 2. semestrze", "3. semestr"]
+    assert [choice.action for choice in response.suggestions] == [{"typ": "intencja", "intencja": "egzaminy"},
+                                                                {"typ": "sloty", "ustaw": {"semestr": 3}}]
     # Kolejna tura: bez powtarzania metryczki kierunku.
     from prz_asystent.answering.question import Turn
 
@@ -104,7 +111,9 @@ def test_lista_semestru_natychmiast_bez_modelu() -> None:
 def test_prowadzacy_konsultacje_i_oplata_natychmiast() -> None:
     helper = instant_helper()
     teacher = helper.ask("Jakie przedmioty prowadzi dr Kowalik w tym semestrze?", DAY)
-    assert teacher.instant and "prowadzi w semestrze zimowym 2026/27 3 przedmioty" in teacher.text
+    # Liczba z kart rocznika (pobieranych z właściwym `C=` hurtowo i w locie), więc zależna od stanu magazynu.
+    count = teacher.teachers.people[0].count
+    assert teacher.instant and count >= 3 and f"prowadzi w semestrze zimowym 2026/27 {count} przedmiot" in teacher.text
     assert "- Wprowadzenie do sztucznej inteligencji — Inżynieria i analiza danych" in teacher.text
     hours = helper.ask("Kiedy ma konsultacje dr Paszkiewicz?", DAY)
     assert hours.instant and hours.text.startswith("Konsultacje — dr inż. Andrzej Paszkiewicz")
@@ -120,7 +129,8 @@ def test_pytanie_o_interpretacje_idzie_do_modelu() -> None:
     helper = assistant()
     response = helper.ask("Jak zaliczyć bazy danych?", DAY, profile=make_profile(PROFILE_EF))
     assert not response.instant and response.subjects is not None
-    assert [choice.label for choice in response.suggestions] == ["Literatura", "Kto prowadzi?", "Opłata za powtarzanie"]
+    assert [choice.label for choice in response.suggestions] == ["Literatura do przedmiotu", "Kto prowadzi?",
+                                                                "Opłata za powtarzanie"]
 
 
 @needs_data
@@ -160,7 +170,9 @@ def test_api_karta_przedmiotu_i_profil_prowadzacego() -> None:
         assert client.get("/api/przedmiot", params={"mk": "x"}).status_code == 422
         person = client.get("/api/prowadzacy", params={"osoba": "dr inż. Andrzej Paszkiewicz", "dzien": "2026-11-09"}).json()
         assert person["pelna"] == "dr inż. Andrzej Paszkiewicz" and person["semestr"] == "semestr zimowy 2026/27"
-        assert len(person["teraz"]) == 11 and len(person["wszystkie"]) == 16 and person["konsultacje"]
+        # Co najmniej 16: karty roczników pobierane z właściwym `C=` (hurtowo i w locie) dokładają przedmioty z kart
+        # rocznika, w których osoba jest prowadzącym.
+        assert len(person["teraz"]) == 11 and len(person["wszystkie"]) >= 16 and person["konsultacje"]
         assert all(item["mk"] and item["cykl"] for item in person["teraz"])
         assert client.get("/api/prowadzacy", params={"osoba": "dr Zażółćgęślak"}).status_code == 404
         answer = client.post("/api/pytanie", json={"pytanie": "Jakie mam zajęcia na 2 semestrze informatyki I stopnia, "

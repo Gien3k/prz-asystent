@@ -61,7 +61,12 @@ def main(argv: list[str] | None = None) -> int:
     audit.add_argument("--raport", action="store_true", help="tylko raport z zapisanego przebiegu")
     paraphrases = commands.add_parser("parafrazy", help="audyt parafraz: intencje w wielu sformułowaniach, z Bielikiem")
     paraphrases.add_argument("--kontrola", action="store_true", help="zbiór kontrolny (bez dopasowywania kodu)")
+    commands.add_parser("rozmowy", help="audyt rozmów wieloturowych (dialogi D1–D12 i pytania łączone), z Bielikiem")
     args = parser.parse_args(argv)
+    if args.command == "rozmowy":
+        from .rozmowy import main as conversations_main
+
+        return conversations_main()
     if args.command == "parafrazy":
         from .parafrazy import main as paraphrases_main
 

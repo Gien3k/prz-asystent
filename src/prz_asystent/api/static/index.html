@@ -137,6 +137,10 @@
         </main>
 
         <form class="composer" id="formularz" novalidate>
+          <div class="context-bar" id="kontekst" role="status" aria-live="polite" hidden>
+            <p class="context-text" id="kontekst-tekst"></p>
+            <button type="button" class="context-back" id="kontekst-powrot">Wróć do moich studiów</button>
+          </div>
           <div class="composer-box">
             <label class="visually-hidden" for="pytanie">Pytanie</label>
             <textarea id="pytanie" rows="1" maxlength="1000" autocomplete="off"

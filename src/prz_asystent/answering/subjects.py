@@ -93,6 +93,7 @@ class Subjects:
     searched: bool = False  # pytanie przekrojowe (wyszukiwanie w kartach programu)
     program: ProgramRow | None = None
     ambiguous: list[tuple[str, int]] = field(default_factory=list)  # kilka różnych przedmiotów pasuje (nazwa, semestr)
+    ambiguous_rows: list[CourseRow] = field(default_factory=list)  # te same przedmioty (do przycisków z kluczem)
 
 
 # Przedmiot wybrany przyciskiem pod dopytaniem: „(przedmiot: „Matematyka dyskretna”)”.
@@ -160,8 +161,14 @@ def _program(store: Studia, found: Studies) -> ProgramRow | None:
     return next((row for row in rows if row.form == "stacjonarne"), rows[0])
 
 
-def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = True) -> Subjects | None:
-    """Karty przedmiotów dla pytania; None, gdy pytanie nie dotyczy przedmiotu z programu."""
+def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = True,
+                  courses: list[CourseRow] | None = None, intents: list[str] | None = None) -> Subjects | None:
+    """Karty przedmiotów dla pytania; None, gdy pytanie nie dotyczy przedmiotu z programu. `courses`, `intents`:
+    przedmioty i sekcje wskazane w rozmowie (resolver: „ten pierwszy”, przycisk) — bez dopasowania po słowach.
+    Pytanie o jeden przedmiot (zaliczenie, literatura, prowadzący) bierze kartę rocznika: kartę pożyczoną z innego
+    cyklu magazyn pobiera wtedy w locie (`Studia.card(..., people=True)`)."""
+    if courses is not None:
+        return _given_cards(store, found, courses, intents or [], fetch)
     if not asks_course(question) or not found.name:
         return None
     if not found.cycle:
@@ -213,16 +220,49 @@ def subject_cards(question: str, store: Studia, found: Studies, fetch: bool = Tr
     if many := ambiguous_courses(question, program, found.block, found.name):
         # Kilka różnych przedmiotów pasuje do słowa z pytania: dopytanie zamiast zgadywania (answering/clarify.py).
         result.ambiguous = [(course.name, course.semester) for course in many]
+        result.ambiguous_rows = list(many)
         return result
     if not matched:
         return None
     unique: dict[str, CourseRow] = {}
     for course in matched:
         unique.setdefault(course.mk or course.name, course)
+    people = len(unique) == 1  # jeden przedmiot: karta rocznika (osoby i zasady z właściwej strony KRK)
     for course in list(unique.values())[:MAX_CARDS]:
-        card = store.card(course.mk, program.cycle, course.card_format, fetch=fetch) if course.mk else None
+        card = store.card(course.mk, program.cycle, course.card_format, fetch=fetch, people=people) \
+            if course.mk else None
         result.cards.append(SubjectCard(program, course, card, sections))
     return result
+
+
+def _given_cards(store: Studia, found: Studies, courses: list[CourseRow], intents: list[str],
+                 fetch: bool) -> Subjects | None:
+    """Karty przedmiotów wskazanych w rozmowie: program z ramy, w którym jest przedmiot (po mk albo nazwie)."""
+    if not courses:
+        return None
+    if not found.cycle and found.name:
+        cycles = sorted({row.cycle for row in store.find(found.name, code=found.code)})
+        found = replace(found, cycle=cycles[-1]) if cycles else found
+    rows = programs_for(found, store) if found.name else []
+    sections: list[str] = []
+    for name, _, keys in INTENTS:
+        if name in intents:
+            sections += [key for key in keys if key not in sections]
+    result = Subjects(intents=list(intents), program=None)
+    people = len(courses) == 1
+    for course in courses[:MAX_CARDS]:
+        program = next((row for row in rows if any(own is course or (own.mk and own.mk == course.mk)
+                                                   or own.name == course.name for own in row.courses)), None)
+        if program is None:
+            program = next((row for row in store.rows if any(own is course for own in row.courses)), None)
+        if program is None:
+            continue
+        own = next((item for item in program.courses if item is course or (item.mk and item.mk == course.mk)),
+                   course)
+        card = store.card(own.mk, program.cycle, own.card_format, fetch=fetch, people=people) if own.mk else None
+        result.cards.append(SubjectCard(program, own, card, sections or list(DEFAULT_SECTIONS)))
+        result.program = result.program or program
+    return result if result.cards else None
 
 
 def _strong(question: str, course: CourseRow, exclude: str | None) -> bool:

@@ -29,6 +29,7 @@ import re
 import sys
 import time
 from collections import Counter, defaultdict
+from types import SimpleNamespace
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -374,9 +375,8 @@ def _conversations(store: Any) -> list[Scenario]:
         Step("a u mojego współlokatora na mechanice?", expect={"kind": "dopytanie", "choices": 2,
                                                                 "choices_has": ["Kowalik", "Plan zajęć"]}),
         Step(click="Plan zajęć", expect={"kind": "dopytanie", "choices_has": ["WBMiL", "WMT"], "no_profile": True}),
-        Step(click="WBMiL", expect={"kind": "dopytanie", "choices_has": ["1. semestr"]}),
-        Step(click="1. semestr", expect={"programme": "Mechanika i budowa maszyn", "faculty": "WBMiL",
-                                         "semester": 1})], PROFILE_FDP)
+        Step(click="WBMiL", expect={"programme": "Mechanika i budowa maszyn", "faculty": "WBMiL", "semester": 1,
+                                    "switch_has": ["2. semestr"]})], PROFILE_FDP)
     add("R2-05", "WMiFS", "dwuznaczna kontynuacja → czy prowadzący uczy na kierunku", [
         Step("Jakie przedmioty prowadzi dr Kowalik?", expect={"teachers": {"person": "Kowalik"}}),
         Step("a u mojego współlokatora na mechanice?", expect={"kind": "dopytanie", "choices": 2}),
@@ -444,11 +444,18 @@ def _conversations(store: Any) -> list[Scenario]:
             Step("ile zapłacę jak go nie zdam i będę powtarzał?", expect={"fee": True})], profile)
     # Inna osoba: dopytanie o wariant i semestr, kliknięcia, kontynuacja „a na następnym?”.
     for number, (faculty, question, programme, first, second, semester) in enumerate(OTHERS, start=1):
-        steps = [Step(question, expect={"kind": "dopytanie", "choices_has": [first]})]
-        steps.append(Step(click=first, expect={"kind": "dopytanie", "choices_has": [second]} if second else
-                          {"programme": programme, "semester": semester}))
-        if second:
-            steps.append(Step(click=second, expect={"programme": programme, "semester": semester}))
+        # Semestr innej osoby nieznany: 1. semestr od razu, inny — przełącznikiem nad tabelą (decyzja 1).
+        if first.endswith("semestr"):
+            steps = [Step(question, expect={"programme": programme, "semester": 1, "switch_has": [first]}),
+                     Step(click=first, expect={"programme": programme, "semester": semester})]
+        else:
+            steps = [Step(question, expect={"kind": "dopytanie", "choices_has": [first]})]
+            if second:
+                steps.append(Step(click=first, expect={"programme": programme, "semester": 1,
+                                                       "switch_has": [second]}))
+                steps.append(Step(click=second, expect={"programme": programme, "semester": semester}))
+            else:
+                steps.append(Step(click=first, expect={"programme": programme, "semester": semester}))
         nxt = semester + 1
         steps.append(Step(f"a na {nxt} semestrze?", expect={"programme": programme, "semester": nxt}))
         add(f"R5-{number:02d}", faculty, f"inna osoba / inny kierunek: {programme} — dopytanie i wybór", steps,
@@ -647,16 +654,33 @@ class TurnResult:
     notes: list[str] = field(default_factory=list)  # uwagi kontroli odpowiedzi (diagnostyka: poprawki, dopiski)
 
 
+def buttons(response: Any) -> list[Any]:
+    """Przyciski odpowiedzi jak w aplikacji: wybory, podpowiedzi i przełączniki nad tabelą (każdy z akcją)."""
+    if response is None:
+        return []
+    found = list(response.choices) + list(response.suggestions)
+    for group in getattr(response, "switches", None) or []:
+        found += [SimpleNamespace(label=option["etykieta"], question=option["etykieta"], action=option["akcja"])
+                  for option in group["opcje"]]
+    if getattr(response, "context", None):
+        back = response.context["powrot"]
+        found.append(SimpleNamespace(label=back["etykieta"], question=back["etykieta"], action=back["akcja"]))
+    return found
+
+
 def run(scenario: Scenario, helper: Any, store: Any, real: bool = False) -> list[TurnResult]:
-    """Rozmowa scenariusza przez potok asystenta; historia jak w aplikacji (pytanie zrozumiane przez asystenta)."""
+    """Rozmowa scenariusza przez potok asystenta jak w aplikacji: stan rozmowy z poprzedniej odpowiedzi, kliknięcie
+    przycisku to jego akcja (łatka stanu), historia — tekst ostatnich wymian dla modelu."""
     profile = make_profile(scenario.profile)
     history: list[Turn] = []
     previous = None
+    state = None
     results: list[TurnResult] = []
     for step in scenario.steps:
         clicked = None
+        action = None
         if step.click is not None:
-            choices = previous.choices if previous is not None else []
+            choices = buttons(previous)
             # Fragment podpisu od początku wyrazu („I stopień” nie trafia w „II stopień”).
             choice = next((choice for choice in choices
                            if re.search(rf"(?<!\w){re.escape(step.click)}", choice.label, re.IGNORECASE)), None)
@@ -665,13 +689,13 @@ def run(scenario: Scenario, helper: Any, store: Any, real: bool = False) -> list
                                           [item.label for item in choices], [],
                                           [f"brak przycisku „{step.click}” (są: {[c.label for c in choices]})"]))
                 return results
-            question, clicked = choice.question, choice.label
+            question, clicked, action = choice.label, choice.label, choice.action
         else:
             question = step.text or ""
         start = time.perf_counter()
         try:
             response = helper.ask(question, scenario.day, history=list(history) or None, profile=profile,
-                                  chosen=clicked is not None)
+                                  state=state, action=action)
         except Exception as error:  # noqa: BLE001 — błąd tury to wynik negatywny, nie przerwanie audytu
             results.append(TurnResult(question, "", "wyjątek", f"{error.__class__.__name__}: {error}",
                                       time.perf_counter() - start, [], [], [f"wyjątek: {error}"], clicked))
@@ -683,7 +707,7 @@ def run(scenario: Scenario, helper: Any, store: Any, real: bool = False) -> list
                                   {name: round(value, 1) for name, value in (response.seconds or {}).items()},
                                   list(response.problems)[:8]))
         history.append(Turn(response.asked or question, response.kind, response.text, scenario.day))
-        previous = response
+        previous, state = response, response.state
     return results
 
 
@@ -737,6 +761,11 @@ def verify(expect: dict[str, Any], response: Any, scenario: Scenario, store: Any
     for part in expect.get("choices_has", []):
         if not any(part.lower() in label.lower() for label in labels):
             fail(f"brak przycisku „{part}” (są: {labels})")
+    switch_labels = [option["etykieta"] for group in getattr(response, "switches", None) or []
+                     for option in group["opcje"]]
+    for part in expect.get("switch_has", []):
+        if not any(part.lower() in label.lower() for label in switch_labels):
+            fail(f"brak przełącznika „{part}” (są: {switch_labels})")
     if "programme" in expect:
         shown = card.program.name if card is not None else (response.subjects.cards[0].program.name
                                                             if response.subjects and response.subjects.cards else None)
@@ -812,7 +841,7 @@ def listed_problem(text: str, card: Any, asked: str = "") -> str | None:
     # Odpowiedź natychmiastowa podaje liczbę przedmiotów i egzaminy, a listę zostawia tabeli karty (bez powtarzania).
     if not card.semester or not card.courses or "w tabeli poniżej" in text:
         return None
-    exams = EXAM_TAIL in asked
+    exams = EXAM_TAIL in asked or "egzamin" in asked.lower()
     expected = [course.name for course in card.courses if not course.block
                 and (not exams or course.assessment == "egzamin")]
     if not expected:
@@ -981,8 +1010,9 @@ def report(rows: list[dict[str, Any]], scenarios: list[Scenario], path: Path = R
         "# Audyt 250+ scenariuszy End-to-End z Bielikiem (magazyn studiów, rozmowy, dopytanie)", "",
         f"Data przebiegu: {date.today().isoformat()} (dzień w scenariuszach: {DAY.isoformat()}, semestr zimowy "
         "2026/27). Model: Bielik przez API, prawdziwe wyszukiwanie przepisów, magazyn `data/studia.sqlite`.", "",
-        "Każda tura przechodzi przez cały potok asystenta (`Assistant.ask`) z historią rozmowy jak w aplikacji; "
-        "kliknięcie przycisku wysyła pełne pytanie z wyborem (pole `wybor`). Kontrole: oczekiwane karty i dane, "
+        "Każda tura przechodzi przez cały potok asystenta (`Assistant.ask`) ze stanem rozmowy jak w aplikacji; "
+        "kliknięcie przycisku (wybór, przełącznik, podpowiedź) wysyła jego akcję na stanie (pole `akcja`), nie tekst. "
+        "Kontrole: oczekiwane karty i dane, "
         "przyciski, brak profilu przy pytaniu o inną osobę, brak odmowy przy kartach danych (fałszywa stopka "
         "„Asystent zna regulaminy…”), brak sprzeczności nazwy kierunku między tekstem a kartą, czas odpowiedzi "
         f"do {LIMIT_S:.0f} s. Ten sam zestaw bez modelu (atrapy): `pytest tests/test_audyt_250.py`.", "",

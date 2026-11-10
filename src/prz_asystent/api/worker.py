@@ -31,7 +31,9 @@ class Job:
     owner: str | None = None  # konto, do którego historii trafi wymiana
     conversation: str | None = None  # rozmowa w historii (brak: aplikacja bez logowania)
     profile: Any = None  # profil studiów z USOS (prz_asystent.profile.Profile) albo None
-    chosen: bool = False  # pytanie z przycisku wyboru pod odpowiedzią
+    chosen: bool = False  # pytanie z dawnego przycisku wyboru (pełne pytanie)
+    state: dict[str, Any] | None = None  # stan rozmowy z poprzedniej odpowiedzi (`stan`)
+    action: dict[str, Any] | None = None  # akcja przycisku (łatka stanu) — wtedy pytanie to napis przycisku
 
     def emit(self, event: str, data: dict[str, Any]) -> None:
         """Zdarzenie dla przeglądarki; bezpieczne z wątku roboczego."""

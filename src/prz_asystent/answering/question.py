@@ -54,23 +54,6 @@ class Analysis(BaseModel):
         "w przeciwnym razie pusta lista"))
 
 
-FOLLOW_UP_PROMPT = (
-    "Dostajesz fragment rozmowy o studiach na Politechnice Rzeszowskiej i nowe pytanie. Przepisz nowe pytanie tak, "
-    "żeby było zrozumiałe bez wcześniejszej rozmowy: uzupełnij, czego dotyczy. Jeśli już jest samodzielne, przepisz "
-    "je bez zmian. Określenia czasu z nowego pytania (np. „teraz”, „rok wcześniej”, „w zeszłym semestrze”, „w 2024 "
-    "i 2025 roku”) zostaw w tym samym brzmieniu — nie zamieniaj ich na daty ani lata. Nie odpowiadaj na nie."
-)
-# Dopisek, gdy osoba pytająca zmieniła w aplikacji dzień stanu prawnego od poprzedniego pytania.
-NEW_DAY_NOTE = (
-    " Osoba pytająca zmieniła dzień, według którego chce poznać przepisy, więc nie przenoś do nowego pytania dat, "
-    "semestrów ani lat akademickich z wcześniejszej rozmowy."
-)
-
-
-class Standalone(BaseModel):
-    pytanie: str = Field(description="nowe pytanie zrozumiałe bez wcześniejszej rozmowy")
-
-
 @dataclass
 class Turn:
     """Wcześniejsza wymiana w rozmowie: pytanie, rodzaj odpowiedzi i jej tekst."""
@@ -82,18 +65,6 @@ class Turn:
 
 
 STEP_DEADLINE = 12.0  # analiza pytania i przepisanie w rozmowie: dłużej — bez nich (API potrafiło stać ponad minutę)
-
-
-def standalone(llm: LLMClient, question: str, history: list[Turn], new_day: bool = False) -> str:
-    """Pytanie uzupełniające („A ile to kosztuje?”) przepisane na samodzielne na podstawie dwóch ostatnich wymian;
-    `new_day`: osoba pytająca zmieniła dzień stanu prawnego, więc okresy z rozmowy nie przechodzą do pytania."""
-    talk = "\n\n".join(f"Pytanie: {turn.question}\nOdpowiedź: {turn.answer[:500]}" for turn in history[-2:])
-    rewritten = llm.structured(
-        [{"role": "system", "content": FOLLOW_UP_PROMPT + (NEW_DAY_NOTE if new_day else "")},
-         {"role": "user", "content": f"Rozmowa:\n{talk}\n\nNowe pytanie: {question}"}],
-        Standalone, max_tokens=200, deadline=STEP_DEADLINE,
-    ).pytanie.strip()
-    return rewritten or question
 
 
 @dataclass(frozen=True)

@@ -1,5 +1,6 @@
-"""Rozumienie pytania przez model (`answering/router.py`) i poprawki zgłoszeń z 10.11.2026: o intencji decyduje model
-(postać kanoniczna), wzorce w kodzie są zabezpieczeniem; pytanie o przepisy nie może dostać listy zajęć."""
+"""Rozumienie wiadomości przez model (`dialog/interpret.py`) pilnowane przez kod i poprawki zgłoszeń z 10.11.2026:
+model zwraca deltę slotów, a nie przepisane zdanie; wartość, której nie ma w wiadomości, jest odrzucana; pytanie
+o przepisy nie może dostać listy zajęć."""
 
 from __future__ import annotations
 
@@ -16,42 +17,15 @@ for path in (ROOT / "src", ROOT / "tests"):
 from test_scenariuszy_studia import DATA, assistant  # noqa: E402
 
 from prz_asystent.answering.faculty import forms_card  # noqa: E402
-from prz_asystent.answering.router import LEGAL, Canon, canonical, faithful  # noqa: E402
 from prz_asystent.answering.studies import asks_course_list, semester_request  # noqa: E402
+from prz_asystent.dialog import lexicon  # noqa: E402
+from prz_asystent.dialog.interpret import TurnDelta, guard  # noqa: E402
+from prz_asystent.dialog.state import ConversationState, Entity, Frame, Subject  # noqa: E402
 from prz_asystent.evaluation.audyt import DAY, PROFILE_EF, PROFILE_FDP, make_profile  # noqa: E402
 from prz_asystent.llm import LLMClient  # noqa: E402
 from prz_asystent.programs.match import asked_level  # noqa: E402
 
 needs_data = pytest.mark.skipif(not DATA, reason="brak data/studia.sqlite albo data/korpus.sqlite")
-
-
-class Router:
-    """Model rozumienia pytań: zwraca przygotowaną postać kanoniczną (albo zgłasza błąd)."""
-
-    def __init__(self, found: Canon | Exception) -> None:
-        self.found = found
-
-    def structured(self, messages, schema, **kwargs):
-        if isinstance(self.found, Exception):
-            raise self.found
-        return self.found
-
-
-def test_postac_kanoniczna_i_zabezpieczenia() -> None:
-    ask = "Jakie miałem zajęcia na 1 semestrze studiów magisterskich?"
-    good = Canon(rodzaj="plan_semestru", pytanie="Jakie zajęcia są na 1 semestrze studiów II stopnia?")
-    assert canonical(Router(good), ask) == ("plan_semestru", "Jakie zajęcia są na 1 semestrze studiów II stopnia?")
-    assert canonical(Router(Canon(rodzaj="przepisy", pytanie=None)), "Co grozi za plagiat?") == (LEGAL, None)
-    assert canonical(Router(RuntimeError("limit")), ask) is None  # błąd modelu — decydują wzorce
-    # Semestr dopisany przez model, resztki wzoru i nazwa pola w nawiasie — odrzucone.
-    invented = Canon(rodzaj="egzaminy", pytanie="Jakie zajęcia są na 4 semestrze — z których przedmiotów jest egzamin?")
-    assert canonical(Router(invented), "Czy z systemów operacyjnych jest egzamin?") is None
-    assert not faithful("ile godzin ma mechanika budowli", "Jakie zajęcia są na N semestrze budownictwo?")
-    assert canonical(Router(Canon(rodzaj="tresci", pytanie="Gdzie na moim kierunku jest [temat]?")), "gdzie to jest") is None
-    # Nawiasy wokół treści z pytania są zdejmowane.
-    assert canonical(Router(Canon(rodzaj="tresci", pytanie="Gdzie na moim kierunku jest [SAP]?")),
-                     "czy na logistyce jest coś o SAP") == ("tresci", "Gdzie na moim kierunku jest SAP?")
-    assert faithful("co było na drugim semestrze", "Jakie zajęcia są na 2 semestrze?")
 
 
 def test_wzorce_czas_przeszly_i_w_tym_semestrze() -> None:
@@ -63,6 +37,28 @@ def test_wzorce_czas_przeszly_i_w_tym_semestrze() -> None:
     assert semester_request("Ile wynosi stypendium rektora w tym semestrze?") == (False, None)
     assert semester_request("Kiedy są ferie zimowe w tym semestrze?") == (False, None)
     assert asked_level("Co jest na 1 semestrze informatyki inżynierskiej?") == "pierwszego stopnia"
+
+
+@needs_data
+def test_straz_delty_modelu() -> None:
+    store = assistant().programs
+    frame = Frame(programme="Mechanika i budowa maszyn", faculty="WBMiL", level="drugiego stopnia",
+                  form="stacjonarne", semester=2)
+    state = ConversationState(turn=3, subject=Subject("other_person", "współlokator", "m"), frame=frame,
+                              lists={"przedmiot": (Entity("przedmiot", "1|2025/2026", 1, (), "Dynamika maszyn"),)})
+    text = "a na 3 semestrze?"
+    mentions = lexicon.scan(text, store, state)
+    # Stopień, którego nie ma w wiadomości, i powrót do profilu bez wyraźnego „u mnie” — odrzucone (Z10, decyzja 2).
+    delta = guard(TurnDelta(intencja="plan_semestru", podmiot="ja", stopien="pierwszego stopnia", semestr=3,
+                            przedmioty=[1, 7]), mentions, state, store)
+    assert delta.stopien is None and delta.podmiot == "bez_zmian" and delta.semestr == 3 and delta.przedmioty == [1]
+    # Semestr albo rocznik dopisany przez model — odrzucony; kierunek nazwany w wiadomości — zostaje (nazwa z magazynu).
+    delta = guard(TurnDelta(intencja="plan_semestru", semestr=4, rocznik="2024/2025"), lexicon.scan("a egzaminy?", store,
+                                                                                                      state), state, store)
+    assert delta.semestr is None and delta.rocznik is None
+    named = lexicon.scan("a na budownictwie?", store, state)
+    assert guard(TurnDelta(intencja="niejasne", kierunek="budownictwo"), named, state, store).kierunek == "Budownictwo"
+    assert guard(TurnDelta(intencja="niejasne", kierunek="Informatyka"), named, state, store).kierunek is None
 
 
 @needs_data
@@ -89,7 +85,7 @@ def test_cudze_studia_bez_specjalnosci() -> None:
                           "studia drugiego stopnia, stacjonarne)?", DAY, profile=make_profile(PROFILE_FDP), chosen=True)
     assert response.instant and "Twoje studia" not in response.text  # cudzych studiów nie ustawia się w profilu
     assert "Wybierz specjalność przyciskiem poniżej, a pokażę jej pełny plan." in response.text
-    assert len(response.choices) >= 2
+    assert len(response.choices) >= 2 and all(choice.action for choice in response.choices)
     data = program_json(response.program)
     assert data["specjalnosci_do_wyboru"] >= 2 and not any(course["blok"] for course in data["przedmioty"])
     assert len(data["przedmioty"]) == 3  # tylko przedmioty wspólne, nie tabela wszystkich specjalności
@@ -98,43 +94,42 @@ def test_cudze_studia_bez_specjalnosci() -> None:
 
 
 @needs_data
-def test_model_decyduje_o_intencji(monkeypatch) -> None:
-    """Z prawdziwym klientem modelu: „przepisy” blokuje przechwycenie przez wzorce, a postać kanoniczna daje kartę."""
-    import prz_asystent.answering.assistant as module
-
+def test_model_rozumie_gdy_kod_nie_rozumie_calej_wiadomosci() -> None:
+    """Interpreter tury (atrapa): wywoływany tylko przy reszcie wiadomości bez wyjaśnienia; „przepisy” blokuje kartę
+    danych; pytanie pełne w leksykonie — bez modelu."""
     helper = assistant()
-    decisions = {"co ja właściwie mam teraz na studiach?": ("plan_semestru", "Jakie mam zajęcia w tym semestrze?"),
-                 "Jakie mam zajęcia w tym semestrze i czy dostanę stypendium?": (LEGAL, None)}
-    monkeypatch.setattr(module, "canonical", lambda llm, question, profile=None: decisions.get(question))
-    monkeypatch.setattr(module, "LLMClient", type(helper.llm))  # atrapa uznana za prawdziwego klienta
+    calls: list[str] = []
+    decisions = {"co ja właściwie mam teraz na studiach?": TurnDelta(intencja="plan_semestru"),
+                 "Czy dostanę stypendium, skoro mam w tym semestrze zajęcia z poprawką?": TurnDelta(
+                     intencja="przepisy", pytanie_samodzielne="Czy dostanę stypendium rektora z poprawką?")}
+    helper.interpreter = lambda state, text, profile, history: calls.append(text) or decisions.get(text)
     understood = helper.ask("co ja właściwie mam teraz na studiach?", DAY, profile=make_profile(PROFILE_FDP))
-    assert understood.instant and understood.program.semester == 2
-    assert understood.question == "co ja właściwie mam teraz na studiach?"
-    assert understood.notes[0] == "Pytanie rozumiane jako: „Jakie mam zajęcia w tym semestrze?”."
-    legal = helper.ask("Jakie mam zajęcia w tym semestrze i czy dostanę stypendium?", DAY,
+    assert understood.instant and understood.program.semester == 2 and understood.via == "model"
+    assert understood.question == "co ja właściwie mam teraz na studiach?" and understood.llm_calls == 1
+    certain = helper.ask("Jakie mam zajęcia w tym semestrze?", DAY, profile=make_profile(PROFILE_FDP))
+    assert certain.instant and certain.llm_calls == 0 and calls == ["co ja właściwie mam teraz na studiach?"]
+    legal = helper.ask("Czy dostanę stypendium, skoro mam w tym semestrze zajęcia z poprawką?", DAY,
                        profile=make_profile(PROFILE_FDP))
     assert not legal.instant and legal.program is None  # model uznał pytanie za prawne: bez listy zajęć
-    assert isinstance(helper.llm, module.LLMClient) and LLMClient is not module.LLMClient
+    # Pierwsza tura: pytanie o przepisy w brzmieniu osoby (pełne brzmienie od modelu tylko przy nawiązaniu do rozmowy).
+    assert legal.asked == "Czy dostanę stypendium, skoro mam w tym semestrze zajęcia z poprawką?"
 
 
 @needs_data
-def test_parametry_pytania_przetrwaja_przepisanie() -> None:
-    from prz_asystent.answering.router import preserve
-
-    store = assistant().programs
-    asked = "Kto jest koordynatorem przedmiotu Bazy danych na informatyce I stopnia, rocznik 2024/2025?"
-    # Model zgubił kierunek, stopień i rocznik: kod je dopisuje.
-    assert preserve(asked, "Kto prowadzi przedmiot „Bazy danych”?", store) == (
-        "Kto prowadzi przedmiot „Bazy danych” (kierunek Informatyka, studia pierwszego stopnia, rocznik 2024/2025)?")
-    assert preserve("Jakie zajęcia są na 2 semestrze?", "Jakie zajęcia są na 2 semestrze?", store) == \
-        "Jakie zajęcia są na 2 semestrze?"
-    # Kierunek dodany przez model albo zgubiona „inna osoba” — postać kanoniczna odrzucona.
-    assert preserve("Czy z systemów operacyjnych jest egzamin?", "Jakie zajęcia są na kierunku Informatyka?", store) is None
-    assert preserve("co ma na 3 semestrze mój współlokator z budownictwa", "Jakie zajęcia są na 3 semestrze "
-                    "budownictwa?", store) is None
-    # Stopień dopisany przez model — odrzucone (asystent ma dopytać o stopień).
-    assert preserve("Jakie zajęcia ma w tym semestrze współlokator z inżynierii materiałowej?", "Jakie zajęcia ma w tym "
-                    "semestrze mój współlokator z inżynierii materiałowej I stopnia?", store) is None
+def test_parametry_z_wiadomosci_przetrwaja_bez_modelu() -> None:
+    helper = assistant()
+    # Model nie podał kierunku, stopnia ani rocznika: zostają z leksykonu (rama), więc karta jest właściwa.
+    helper.interpreter = lambda state, text, profile, history: TurnDelta(intencja="prowadzacy")
+    response = helper.ask("Kto jest koordynatorem przedmiotu Bazy danych na informatyce I stopnia, rocznik 2024/2025?",
+                          DAY)
+    card = response.subjects.cards[0]
+    assert (card.program.name, card.program.level, card.program.cycle) == ("Informatyka", "pierwszego stopnia",
+                                                                           "2024/2025")
+    # Stopień dopisany przez model — odrzucony: asystent dopytuje o wariant zamiast zgadywać.
+    helper.interpreter = lambda state, text, profile, history: TurnDelta(intencja="plan_semestru",
+                                                                         stopien="pierwszego stopnia")
+    other = helper.ask("Jakie zajęcia ma w tym semestrze współlokator z inżynierii materiałowej?", DAY)
+    assert other.kind == "dopytanie" and other.choices
 
 
 def test_blad_dostawcy_modelu_nie_jest_wyjatkiem() -> None:

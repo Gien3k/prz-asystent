@@ -1,13 +1,13 @@
-"""Dopytanie i kontynuacje rozmowy: funkcje bez magazynu studiów (rozpoznanie innej osoby, literówki w nazwie
-kierunku, kontynuacje po liście semestru i po pytaniu o prowadzącego, scalanie numeracji rzymskiej i arabskiej)."""
+"""Dopytanie i kontynuacje rozmowy: rozpoznanie innej osoby, literówki w nazwie kierunku, odwołania do pokazanych
+encji i kontynuacje (leksykon i resolver — bez dawnych reguł przepisujących tekst), scalanie numeracji rzymskiej
+i arabskiej, przyciski z akcjami."""
 
 from __future__ import annotations
 
-from prz_asystent.answering.assistant import borrowed_person
-from prz_asystent.answering.clarify import Choice, intent_clarification, with_choice
-from prz_asystent.answering.people import _arabic, course_key, follow_up_teacher, teacher_phrase
-from prz_asystent.answering.studies import (EXAM_TAIL, course_question, follow_up_exams, follow_up_pronoun_course,
-                                            nth_course, ordinal_reference)
+from prz_asystent.answering.people import _arabic, course_key, teacher_phrase
+from prz_asystent.dialog import lexicon
+from prz_asystent.dialog.resolver import bind_references
+from prz_asystent.dialog.state import Act, ConversationState, Entity
 from prz_asystent.programs.match import _distance, _fuzzy_mention, _near, other_person
 from prz_asystent.studia.store import CourseRow
 
@@ -36,52 +36,62 @@ def test_literowki_w_nazwie_kierunku() -> None:
 
 
 def test_kontynuacja_o_egzaminy_po_liscie_semestru() -> None:
-    previous = ["Jakie mam zajęcia na 2. semestrze?"]
-    assert follow_up_exams("a z czego mam egzamin?", previous) == "Jakie mam zajęcia na 2. semestrze" + EXAM_TAIL
-    assert follow_up_exams("a z czego mam egzamin?", ["Jak zaliczyć bazy danych?"]) is None
+    assert lexicon.exam_follow("a z czego mam egzamin?") and lexicon.exam_follow("które kończą się egzaminem?")
+    assert not lexicon.exam_follow("Jak zaliczyć bazy danych, żeby zdać egzamin w pierwszym terminie i nie powtarzać?")
+
+
+def _refs(text: str) -> list:
+    return [item.value for item in lexicon.scan(text, None).all("odwolanie")]
 
 
 def test_przedmiot_z_pozycji_listy() -> None:
-    assert ordinal_reference("a kto prowadzi ten trzeci przedmiot?") == 3
-    assert ordinal_reference("a drugi z nich?") == 2
-    assert ordinal_reference("a ostatni przedmiot?") == -1
-    assert ordinal_reference("a w drugim semestrze?") is None
-    courses = [course("Analiza danych przemysłowych"), course("Drzewa decyzyjne"), course("Statystyka wielowymiarowa")]
-    answer = "Egzaminy: Statystyka wielowymiarowa, Drzewa decyzyjne i Analiza danych przemysłowych."
-    assert nth_course(answer, courses, 1).name == "Statystyka wielowymiarowa"  # kolejność z odpowiedzi
-    assert nth_course("", courses, 3).name == "Statystyka wielowymiarowa"  # bez wzmianek — kolejność listy
-    assert nth_course(answer, courses, -1).name == "Analiza danych przemysłowych"
+    assert [(ref.kind, ref.number, ref.group) for ref in _refs("a kto prowadzi ten trzeci przedmiot?")] == [
+        ("ordinal", 3, "przedmiot")]
+    assert [(ref.kind, ref.number) for ref in _refs("a drugi z nich?")] == [("ordinal", 2)]
+    assert [(ref.kind, ref.number) for ref in _refs("a ostatni przedmiot?")] == [("ordinal", -1)]
+    assert _refs("a w drugim semestrze?") == [] and _refs("jakie mam zajęcia w tym semestrze?") == []
+    assert [(ref.kind, ref.count, ref.group) for ref in _refs("ile zapłacę za te dwa egzaminy?")] == [
+        ("count", 2, "egzaminy")]
+    # Wiązanie z pokazaną listą: pozycja w kolejności tabeli, „drugi egzamin” — w grupie egzaminów.
+    listed = (Entity("przedmiot", "1|2025/2026", 1, ("wspolne",), "Analiza danych przemysłowych"),
+              Entity("przedmiot", "2|2025/2026", 2, ("egzaminy", "wspolne"), "Drzewa decyzyjne"),
+              Entity("przedmiot", "3|2025/2026", 3, ("egzaminy", "wspolne"), "Statystyka wielowymiarowa"))
+    state = ConversationState(turn=2, lists={"przedmiot": listed})
+    assert bind_references(state, _refs("a ten trzeci?"), "przedmiot", None).entities[0].label == \
+        "Statystyka wielowymiarowa"
+    assert bind_references(state, _refs("kto prowadzi drugi egzamin?"), "przedmiot", None).entities[0].label == \
+        "Statystyka wielowymiarowa"
+    assert bind_references(state, _refs("a pierwszy?"), "przedmiot", "egzaminy").entities[0].label == \
+        "Drzewa decyzyjne"  # ostatnia odpowiedź wyliczała egzaminy
+    assert [entity.position for entity in bind_references(state, _refs("tych dwóch pierwszych"), "przedmiot",
+                                                          None).entities] == [1, 2]
+    beyond = bind_references(state, _refs("a ten dwudziesty?"), "przedmiot", None)
+    assert beyond.ambiguous and len(beyond.candidates) == 3  # poza listą — dopytanie z przyciskami, nie zgadywanie
+    assert bind_references(ConversationState(turn=2), _refs("kto to prowadzi?"), "przedmiot", None).ambiguous
 
 
 def test_pytania_o_przedmiot_z_rozmowy() -> None:
-    assert course_question("a kto prowadzi ten trzeci przedmiot?", "Drzewa decyzyjne") == \
-        "Kto prowadzi przedmiot „Drzewa decyzyjne”?"
-    assert course_question("ile zapłacę jak go nie zdam?", "Drzewa decyzyjne", "Informatyka") == \
-        "Ile zapłacę za powtarzanie przedmiotu „Drzewa decyzyjne” na kierunku Informatyka?"
-    assert follow_up_pronoun_course("ile zapłacę jak go nie zdam i będę powtarzał?",
-                                    ["Kto prowadzi przedmiot „Drzewa decyzyjne”?"]) == \
-        "Ile zapłacę za powtarzanie przedmiotu „Drzewa decyzyjne”?"
+    focus = Entity("przedmiot", "7|2025/2026", 1, (), "Drzewa decyzyjne")
+    state = ConversationState(turn=2, focus={"przedmiot": focus})
+    assert bind_references(state, _refs("ile zapłacę jak go nie zdam?"), "przedmiot", None).entities == [focus]
 
 
 def test_kontynuacje_po_pytaniu_o_prowadzacego() -> None:
-    first = "Jakie przedmioty prowadzi dr Kowalik w tym semestrze?"
-    assert follow_up_teacher("to tylko tyle nie prowadzi nic więcej?", [first]) == \
-        "Jakie przedmioty prowadzi dr Kowalik we wszystkich semestrach?"
-    assert follow_up_teacher("a w semestrze letnim co prowadzi?", [first]) == \
-        "Jakie przedmioty prowadzi dr Kowalik w semestrze letnim?"
-    # „Które z nich…” bez nowego zakresu czasu — zakres z poprzedniego pytania.
-    assert follow_up_teacher("a które z nich są u mnie na kierunku?", [first]) == \
-        "Jakie przedmioty prowadzi dr Kowalik w tym semestrze na moim kierunku?"
-    # Nowy temat (inna osoba, plan zajęć) i pytanie o przedmiot („kto prowadzi…”) to nie kontynuacja.
-    assert follow_up_teacher("A jakie ma zajęcia w tym semestrze mój współlokator z mechaniki?", [first]) is None
-    assert follow_up_teacher("a kto prowadzi ten trzeci przedmiot?", [first]) is None
+    assert lexicon.term_in("to tylko tyle nie prowadzi nic więcej?") == "wszystkie"
+    assert lexicon.term_in("a w semestrze letnim co prowadzi?") == "letni"
+    assert lexicon.term_in("a w tym semestrze?") == "teraz"
+    assert "zakres_osoby" in lexicon.scan("a które z nich są u mnie na kierunku?", None).intents
+    assert lexicon.scan("a u mnie?", None).has("ja", "strong")
+    assert not lexicon.scan("a jakie egzaminy zdaję?", None).has("ja", "strong")  # słabe „ja” (decyzja 2)
     assert teacher_phrase("Jakie zajęcia ma dr inż. Bartosz Trybus?") == "dr inż. Bartosz Trybus"
 
 
-def test_przepisanie_nie_dokleja_osoby_do_planu_zajec() -> None:
-    question = "A jakie ma zajęcia w tym semestrze mój współlokator z mechaniki i budowy maszyn 2 semestr?"
-    assert borrowed_person("Jakie zajęcia ma dr Kowalik i mój współlokator z mechaniki i budowy maszyn?", question)
-    assert not borrowed_person("Ile kosztuje powtarzanie fizyki?", "a ile to kosztuje?")
+def test_inna_osoba_z_rodzajem() -> None:
+    found = lexicon.scan("jakie zajęcia ma mój współlokator z mechaniki?", None).value("inna_osoba")
+    assert found == ("współlokator", "m")
+    assert lexicon.scan("a moja koleżanka?", None, ConversationState(turn=2)).value("inna_osoba") == ("koleżanka", "f")
+    assert lexicon.scan("Czy dochód męża wlicza się do stypendium socjalnego?", None).value("inna_osoba") is None
+    assert lexicon.genitive("współlokator") == "współlokatora"
 
 
 def test_numeracja_rzymska_i_warianty_scalone() -> None:
@@ -92,27 +102,15 @@ def test_numeracja_rzymska_i_warianty_scalone() -> None:
     assert _arabic("Bezpieczeństwo sieci komputerowych I") == "Bezpieczeństwo sieci komputerowych 1"
 
 
-def test_wybor_dopisany_do_pytania() -> None:
-    assert with_choice("Jakie zajęcia są na 2 semestrze?", "kierunek Budownictwo, studia pierwszego stopnia") == \
-        "Jakie zajęcia są na 2 semestrze (kierunek Budownictwo, studia pierwszego stopnia)?"
-
-
-class _Store:
-    names = ["Mechanika i budowa maszyn", "Informatyka"]
-
-
-def test_dwuznaczna_kontynuacja_po_prowadzacym(monkeypatch) -> None:
-    import prz_asystent.answering.clarify as clarify
-
-    monkeypatch.setattr(clarify, "mentioned_programs",
-                        lambda question, store: ["Mechanika i budowa maszyn"] if "mechani" in question else [])
-    found = intent_clarification("a u mojego współlokatora na mechanice?", "dr Kowalik", _Store())
-    assert found is not None and len(found.choices) == 2
-    assert all(isinstance(choice, Choice) for choice in found.choices)
-    assert "dr Kowalik" in found.choices[0].question and "współlokator" in found.choices[1].question
-    # Pytanie z własną treścią („jakie zajęcia…”) albo bez prowadzącego w rozmowie — bez dopytania.
-    assert intent_clarification("a jakie zajęcia ma współlokator na mechanice?", "dr Kowalik", _Store()) is None
-    assert intent_clarification("a u mojego współlokatora na mechanice?", None, _Store()) is None
+def test_pytania_laczone_dzielone_na_zdania() -> None:
+    assert lexicon.split_clauses("jakie mam zajęcia w tym semestrze i skąd pobrać wniosek o IOS?") == [
+        "jakie mam zajęcia w tym semestrze?", "skąd pobrać wniosek o IOS?"]
+    assert lexicon.split_clauses("kto prowadzi analizę statystyczną i z czego mam egzaminy?") == [
+        "kto prowadzi analizę statystyczną?", "z czego mam egzaminy?"]
+    # Nazwy z „i” i jedno pytanie o dwa przedmioty — bez podziału.
+    for text in ("kto prowadzi Statystykę wielowymiarową i Analizy statystyczne?",
+                 "Jakie zajęcia są na inżynierii i analizie danych?", "Kto prowadzi i jak zaliczyć bazy danych?"):
+        assert lexicon.split_clauses(text) == [text], text
 
 
 def test_numeracja_listy_z_nawiasem_nie_jest_liczba() -> None:
