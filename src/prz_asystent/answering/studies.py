@@ -38,7 +38,9 @@ def asks_current_semester(question: str) -> bool:
 
 # Pytanie o listę przedmiotów programu („jakie są przedmioty w szkole doktorskiej?”): pełna lista tylko dla małych
 # programów (Szkoła Doktorska ma 13 przedmiotów; kierunek — kilkadziesiąt, wtedy sama karta programu).
-_LIST = re.compile(r"\bjakie\s+(?:są\s+|mam\s+|będą\s+)?(?:przedmio\w*|zaj[eę]ci\w*)|\bco\s+(?:jest\s+)?w\s+programie"
+_HAVE = (r"(?:są|były|będą|mam|ma|mają|masz|miał\w*|mieli\w*|będę\s+mi\w+|będzie\s+mi\w+|będą\s+mi\w+|czekają\s+mnie"
+         r"|mnie\s+czekają|trzeba\s+zaliczyć|muszę\s+zaliczyć|realizuj\w+)")
+_LIST = re.compile(rf"\b(?:jakie|które|jakich)\s+(?:{_HAVE}\s+)?(?:przedmio\w*|zaj[eę]ci\w*)|\bco\s+(?:jest\s+)?w\s+programie"
                    r"|\bwykaz\w*\s+(?:zajęć|przedmiotów)|\blist\w*\s+przedmiot\w*|\bplan\w*\s+(?:zajęć|kształcenia)",
                    re.IGNORECASE)
 MAX_LISTED = 30
@@ -72,6 +74,11 @@ _MINE = re.compile(r"\bjakie\s+(?:mam\s+(?:teraz\s+)?(?:zaj[eę]ci\w*|przedmio\w
 _WHOLE = re.compile(r"\bw\s+(?:całym\s+)?programie|\bna\s+(?:całych\s+)?studiach|\bwszystkie|\bprzez\s+całe", re.IGNORECASE)
 
 
+# Rok studiów z porą semestru: „na pierwszym roku w semestrze zimowym”, „2 rok, semestr letni”, „zimowy semestr III roku”.
+_YEAR_TERM = re.compile(rf"\b(?:{_NUMBER}|{_ORDINAL})\s*\.?\s*rok\w*\b[^?.]{{0,25}}?\b(?:zimow|letni)\w*"
+                        rf"|\b(?:zimow|letni)\w*\s+semestr\w*\s+(?:{_NUMBER}|{_ORDINAL})\s*\.?\s*rok\w*", re.IGNORECASE)
+
+
 def _number(match: re.Match[str]) -> int | None:
     for value in match.groups():
         if not value:
@@ -90,6 +97,11 @@ def asked_semester(question: str) -> int | None:
     """Numer semestru podany w pytaniu („na 2 semestrze”, „semestr II”, „drugim semestrze”); None — nie podaje."""
     match = _SEMESTER_NUMBER.search(question)
     number = _number(match) if match else None
+    if year := _YEAR_TERM.search(question):  # rok z porą semestru ma pierwszeństwo („zimowy semestr III roku” → 5)
+        # „Na pierwszym roku w semestrze zimowym” → semestr 1, „na 2 roku w letnim” → semestr 4.
+        which = _number(year)
+        winter = bool(re.search(r"zimow", year.group(0), re.IGNORECASE))
+        number = (which - 1) * 2 + (1 if winter else 2) if which else None
     return number if number and 1 <= number <= 12 else None
 
 
@@ -98,6 +110,10 @@ def semester_correction(question: str) -> int | None:
     match = _CORRECTION.match(question.strip())
     number = _number(match) if match else None
     return number if number and 1 <= number <= 12 else None
+
+
+_STUDY_SUBJECT = re.compile(r"\bzaj[eę]ci\w*|\bzajęć\b|\bprzedmio\w*|\bplan\w*|\begzamin\w*|\bsesj\w*|\bkolokwi\w*"
+                            r"|\b(?:mam|ma|masz|mają|miał\w*|mieli\w*)\b|\bktóry\b", re.IGNORECASE)
 
 
 def asks_semester_list(question: str) -> bool:
@@ -110,12 +126,15 @@ def semester_request(question: str) -> tuple[bool, int | None]:
     semestrze?”, „jakie mam przedmioty?”) daje pełną listę semestru — nigdy dopasowanie pojedynczych przedmiotów po
     słowach pytania."""
     number = asked_semester(question)
-    if asks_current_semester(question):
+    # „W tym semestrze” samo nie wystarcza („Ile wynosi stypendium rektora w tym semestrze?”): pytanie musi dotyczyć
+    # zajęć, przedmiotów, planu albo egzaminów, albo tego, co osoba „ma”.
+    if asks_current_semester(question) and _STUDY_SUBJECT.search(question):
         return True, number
     # „co mam na 2 semestrze?”, „co jest na 3 semestrze?”, „jestem na 2 semestrze”, „chodzi o 2 semestr”.
     if number and (asks_course_list(question) or re.search(
             r"\bjestem\s+na\b|\bjest\s+na\b|\bchodzi\s+(?:mi\s+)?o\b"
-            r"|\bco\s+(?:mam|ma|mają|masz|będę\s+mie\w*|będzie\s+mie\w*|jest|będzie|są|się\s+dzieje)\b",
+            r"|\bco\s+(?:mam|ma|mają|masz|miał\w*|mieli\w*|było|były|będę\s+mi\w*|będzie\s+mi\w*|jest|będzie|są"
+            r"|się\s+dzieje|mnie\s+czeka)\b",
             question, re.IGNORECASE)):
         return True, number
     if _MINE.search(question) and not _WHOLE.search(question) and not _ADMISSION.search(question):

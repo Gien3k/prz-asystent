@@ -89,6 +89,8 @@ FORM_TRIGGER = re.compile(
     r"|\bdo\s+pobrania|\bjak\s+(?:napisać|wypełnić)\s+(?:wniosek|podanie|pismo)|\bna\s+jakim\s+(?:druku|formularzu)"
     r"|\bco\s+(?:mam|trzeba|należy|muszę)\s+(?:złożyć|wypełnić|napisać)", re.IGNORECASE)
 MAX_FORMS = 6
+_FORM_NOUN = re.compile(r"\bwnios\w*|\bpodani\w*|\bformularz\w*|\bdruk\w*|\bwz[oó]r\w*|\bpism\w*|\boświadczeni\w*",
+                        re.IGNORECASE)
 ALL_FORMS = 40  # wykaz wszystkich formularzy wydziału
 _ALL_FORMS = re.compile(r"\bwnioski\b|\bformularze\b|\bdruki\b|\bwszystkie\b", re.IGNORECASE)
 
@@ -131,9 +133,11 @@ def forms_card(question: str, store: Studia, faculty: str | None, programme: str
                level: str | None = None) -> FormsCard | None:
     """Karta formularzy dla pytania o wniosek, podanie albo druk w sprawie rozpoznanej w pytaniu. `programme` (kod
     KRK) i `level`: formularze ze stron kierunku (praktyki na WZ) — tylko kierunku i stopnia osoby."""
-    if not FORM_TRIGGER.search(question):
-        return None
     wanted = asked_matters(question)
+    # Druk wymieniony razem z rozpoznaną sprawą („potrzebuję wniosek o podanie na IOS”) — karta z plikiem także bez
+    # słów „skąd pobrać”.
+    if not FORM_TRIGGER.search(question) and not (wanted and _FORM_NOUN.search(question)):
+        return None
     if not wanted and faculty and _ALL_FORMS.search(question):
         # „Wnioski do dziekanatu mojego wydziału” (kafelek pulpitu): wszystkie formularze ze strony wydziału.
         rows = [row for row in store.forms(faculty) if row.faculty == faculty]

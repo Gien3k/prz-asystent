@@ -28,6 +28,7 @@ const SCOPE = "Asystent zna regulaminy studiów, studiów podyplomowych, świadc
   "zasady i stawki wyjazdów w programie Erasmus+, regulamin przeciwdziałania mobbingowi i dyskryminacji, regulaminy " +
   "pracy, wynagradzania i organizacyjny oraz ustawę o szkolnictwie wyższym i nauce z rozporządzeniami w sprawie studiów, " +
   "stypendiów ministra i wynagrodzenia profesora. Spraw spoza tych aktów (np. godzin otwarcia, cen w stołówce) w nich nie ma.";
+const INSTANT_PAUSE_MS = 900; // chwila przed odpowiedzią złożoną z samych danych
 const SVG = "http://www.w3.org/2000/svg";
 
 const $ = (selector) => document.querySelector(selector);
@@ -369,7 +370,14 @@ function handle(turn, question, event, data, reply) {
     turn.body.append(turn.early);
   } else if (event === "odpowiedz") {
     turn.early?.remove();
-    renderAnswer(turn, data, { animate: !calm.matches && !data.natychmiastowa });
+    // Odpowiedź z samych danych przychodzi w ułamku sekundy: krótka chwila „sprawdzam” i pisanie tekstu jak przy
+    // odpowiedzi modelu, żeby nie wyskakiwała jak gotowa plansza. Reszta obsługi zdarzenia czeka na tę chwilę.
+    if (data.natychmiastowa && !calm.matches) {
+      turn.reasoning.status(data.narzedzie ? "Liczę z planu studiów i przepisów" : "Sprawdzam plan studiów i karty przedmiotów");
+      setTimeout(() => handle(turn, question, "odpowiedz", { ...data, natychmiastowa: false }, reply), INSTANT_PAUSE_MS);
+      return;
+    }
+    renderAnswer(turn, data, { animate: !calm.matches });
     // W historii rozmowy pytanie tak, jak je zrozumiał asystent: kolejne pytania („a w semestrze letnim?”, wybór
     // pod dopytaniem) uzupełnia pełne brzmienie, a nie skrót osoby pytającej.
     state.turns.push({ pytanie: data.pytanie_rozumiane || question, rodzaj: data.rodzaj, odpowiedz: data.tekst,
@@ -1198,6 +1206,11 @@ function programCard(program) {
     const box = element("div", "card-preview");
     box.append(table);
     card.append(box);
+  }
+  if (program.specjalnosci_do_wyboru) {
+    card.append(element("p", "program-note", program.przedmioty.length
+      ? `W tabeli są tylko przedmioty wspólne. Pozostałe zależą od specjalności (${program.specjalnosci_do_wyboru}) — wybierz ją przyciskiem „Pokaż dla:” nad kartą.`
+      : `Na tym semestrze wszystkie przedmioty zależą od specjalności (${program.specjalnosci_do_wyboru}) — wybierz ją przyciskiem „Pokaż dla:” nad kartą.`));
   }
   if ((program.do_wyboru || []).length) {
     // Warianty z grup wybieralnych: osoba realizuje jeden wariant w miejsce pozycji planu („Przedmiot wybieralny II”).

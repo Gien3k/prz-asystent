@@ -97,7 +97,8 @@ _STRONG = (rf"\bkierun\w*\s+(?:studiów\s+)?|\bstudiuj\w*\s+(?:na\s+)?{_FORM_WOR
 _BEFORE = (rf"(?:\bna\s+(?:kierunku\s+)?{_FORM_WORD}|{_STRONG}|\btrwa(?:ją)?\s+(?:studia\s+(?:na\s+)?)?"
            rf"|\b(?:z|ze|dla)\s+kierunku\s+|\bprogram(?:u|ie|em|y|ów)?\s+(?:studiów\s+)?(?:na\s+|dla\s+)?"
            rf"(?:kierunku\s+)?|\bplan(?:u|ie|em|y|ów)?\s+(?:zajęć\s+|studiów\s+)?(?:na\s+|dla\s+|z\s+)?(?:kierunku\s+)?"
-           rf"|\bstudi(?:a|ów|ach)\s+(?:na\s+)?{_FORM_WORD})")
+           rf"|\bstudi(?:a|ów|ach)\s+(?:na\s+)?{_FORM_WORD}"
+           rf"|\bsemestr\w*\s+(?:studiów\s+)?{_FORM_WORD}|\brok\w*\s+(?:studiów\s+)?{_FORM_WORD})")
 _AFTER = r"(?=\s+(?:I|II|pierwsz\w+|drug\w+)\s+stopni|\s+(?:stacjonarn|niestacjonarn|zaoczn|dzienn))"
 # „z mechaniki i budowy maszyn” bez innej wskazówki — tylko nazwy wielowyrazowe i nie po słowach o zajęciach
 # („egzamin z inżynierii materiałowej” to przedmiot).
@@ -269,7 +270,7 @@ def without_study_period(question: str) -> str:
 def asked_level(question: str) -> str | None:
     if re.search(r"\b(?:II|drug\w+)\s+stopni|\bmagister(?:k|c|sk)\w*|\buzupełniając", question, re.IGNORECASE):
         return "drugiego stopnia"
-    if re.search(r"\b(?:I|pierwsz\w+)\s+stopni|\binżynier[kc]\w*|\blicencja[tc]\w*", question, re.IGNORECASE):
+    if re.search(r"\b(?:I|pierwsz\w+)\s+stopni|\binżynier(?:[kc]|sk)\w*|\blicencja[tc]\w*", question, re.IGNORECASE):
         return "pierwszego stopnia"
     return None
 

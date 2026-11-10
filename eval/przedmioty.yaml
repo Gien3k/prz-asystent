@@ -91,9 +91,9 @@
   pytanie: Jakie mam przedmioty w tym semestrze?
   profil: {kierunek: Informatyka, wydzial: Wydział Elektrotechniki i Informatyki, stopien: pierwszego stopnia, forma: stacjonarne, cykl: 2024/2025, kod: EF-DI}
   karta: program
-  przedmiot: Cyberbezpieczeństwo
-  kluczowe: [Cyberbezpieczeństwo]
-  zakres: bieżący semestr z rocznika i kalendarza USOS (semestr 5)
+  przedmiot: Język obcy
+  kluczowe: [Język obcy]
+  zakres: bieżący semestr z rocznika i kalendarza USOS (semestr 5); bez wybranej specjalności w tabeli są tylko przedmioty wspólne (10.11.2026), specjalność wybiera się przyciskiem
 - id: S015
   pytanie: Jakie przedmioty są w programie Szkoły Doktorskiej?
   karta: program

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from collections.abc import Callable
 from dataclasses import dataclass, field, replace
 from datetime import date, timedelta
@@ -27,6 +28,7 @@ from ..retrieval.search import Clock, Hit, Searcher, SearchResult, expanded_quer
 from ..versions.store import DB_PATH
 from . import hints
 from . import instant as quick
+from .router import canonical, preserve
 from . import tools
 from .checks import (PERIOD_TAG, PROGRAMME_CONFLICT, SEMESTER_LIST, Checked, Metadata, check, missing_amounts,
                      semester_missing, strip_course_rules, strip_foreign_forms, warnings)
@@ -156,7 +158,8 @@ class Assistant:
 
     def ask(self, question: str, day: date | None = None, cohort: str | None = None,
             history: list[Turn] | None = None, progress: Progress | None = None,
-            profile: Profile | None = None, chosen: bool = False, instant: bool = True) -> Response:
+            profile: Profile | None = None, chosen: bool = False, instant: bool = True,
+            route: bool = True, probe: bool = False) -> Response:
         """Odpowiedź na pytanie według stanu prawnego na `day` (domyślnie dziś). `history`: wcześniejsze wymiany
         w rozmowie; `progress(zdarzenie, dane)`: kolejne etapy i szkic odpowiedzi dla aplikacji; `profile`: profil
         studiów z USOS (rocznik, kierunek, rola) — ostatni w kolejności po pytaniu i wyborze w aplikacji; `chosen`:
@@ -174,6 +177,7 @@ class Assistant:
         # („w semestrze zimowym 2026/2027” dopisany przy przepisywaniu pytania) nie może go nadpisać.
         new_day = bool(history) and history[-1].day is not None and history[-1].day != selected
         rewritten = False
+        via_model = False  # pytanie z rozmowy przepisał model (a nie reguła w kodzie)
         # Okresy porównania z własnych słów osoby pytającej („teraz a rok wcześniej”, „w 2024 i 2025 roku”) — liczone
         # od dnia wybranego w aplikacji; przepisanie pytania w rozmowie ich nie zmienia.
         own = comparison_periods(question, selected)
@@ -217,7 +221,7 @@ class Assistant:
             else:
                 try:
                     asked = standalone(self.llm, question, history, new_day)
-                    rewritten = asked != question
+                    rewritten = via_model = asked != question
                 except LLMError as error:
                     problems.append(f"uzupełnienie pytania z rozmowy nie powiodło się: {error}")
                 if rewritten and borrowed_person(asked, question):
@@ -236,7 +240,50 @@ class Assistant:
         fast = instant and not own and not concept_pair(asked) and (quick.candidate(asked) or wants_tool)
 
         def slow() -> Response:
-            return self.ask(question, given[0], given[1], history, progress, given[2], chosen, instant=False)
+            if probe:  # sprawdzenie postaci kanonicznej: bez karty danych nie ma odpowiedzi
+                return None  # type: ignore[return-value]
+            return self.ask(question, given[0], given[1], history, progress, given[2], chosen, instant=False,
+                            route=route)
+
+        # O intencji decyduje model, nie wzorce: przepisuje pytanie na postać kanoniczną („jakie miałem zajęcia…” →
+        # „Jakie zajęcia są na 1 semestrze…?”), którą kod obsługuje pewnie, albo uznaje je za pytanie o przepisy
+        # (wtedy wzorce nie mogą go przechwycić: „Ile wynosi stypendium rektora w tym semestrze?” to nie plan zajęć).
+        # Wzorce decydują same tylko bez modelu: w testach z atrapą, po błędzie albo przekroczeniu czasu, przy pytaniu
+        # z przycisku i przy kontynuacji rozmowy przepisanej regułą w kodzie (te są już w postaci kanonicznej).
+        routing = None
+        legal_only = False
+        coded = rewritten and not via_model
+        if route and isinstance(self.llm, LLMClient) and not probe and not chosen and not own and not coded:
+            routing = _ROUTER_POOL.submit(canonical, self.llm, asked)
+
+        def routed() -> Response | None:
+            """Odpowiedź z postaci kanonicznej; None — pytanie o przepisy albo postać kanoniczna bez danych."""
+            nonlocal legal_only
+            decision = routing.result() if routing is not None else None
+            if decision is None:
+                return None
+            kind, canon = decision
+            if canon is None:
+                legal_only = True
+                return None
+            canon = preserve(asked, canon, self.programs)  # parametry z pytania muszą przetrwać przepisanie
+            if canon is None or canon == asked:
+                return None
+            alt = self.ask(canon, given[0], given[1], history, progress, given[2], chosen=True, route=False, probe=True)
+            if alt is None or not (alt.kind == "odpowiedz" or alt.choices):
+                return None
+            alt.question = question
+            alt.notes.insert(0, f"Pytanie rozumiane jako: „{canon}”.")
+            alt.steps.insert(0, Step("analiza", "Rozumienie pytania", [
+                f"Pytanie o dane studiów ({kind.replace('_', ' ')}) — rozumiane jako: „{canon}”."]))
+            return alt
+
+        if fast and routing is not None:
+            # Wzorce widzą pytanie o dane: zanim odpowiedzą, czekamy na rozumienie modelu (ok. 2 s).
+            if (alt := routed()) is not None:
+                return alt
+            if legal_only:
+                fast = wants_tool = False
 
         try:
             info = QuestionInfo(cohort=quick.cycle_in(asked)) if fast else analyze(self.llm, asked, selected)
@@ -247,6 +294,8 @@ class Assistant:
         except LLMError as error:  # bez analizy: dzień z aplikacji, bez rocznika i podziału pytania
             info = QuestionInfo()
             problems.append(f"analiza pytania nie powiodła się: {error}")
+        if routing is not None and not legal_only and (alt := routed()) is not None:
+            return alt
         if own and info.periods != own:
             compare(info, own)  # przepisanie zgubiło albo zmieniło okresy z pytania (albo analiza się nie udała)
         if asked != question:
@@ -305,9 +354,11 @@ class Assistant:
         # „Jakie mam przedmioty w tym semestrze?”, „jakie zajęcia są na 2 semestrze?” — pełna lista semestru: numer
         # z pytania, a bez niego bieżący semestr z profilu (USOS, „Twoje studia”) albo z rocznika i kalendarza USOS.
         semester, semester_source = None, None
-        wants_semester, asked_number = semester_request(asked) if teachers is None else (False, None)
+        # Pytanie uznane przez model za pytanie o przepisy nie dostaje listy zajęć semestru („…w tym semestrze?”).
+        wants_semester, asked_number = (semester_request(asked) if teachers is None and not legal_only
+                                        else (False, None))
         # „Jakie przedmioty prowadzi dr X?” to pytanie o osobę, nie o listę przedmiotów programu.
-        listing = (asks_program(asked) or asks_course_list(asked)) and teachers is None
+        listing = (asks_program(asked) or (asks_course_list(asked) and not legal_only)) and teachers is None
         if found_studies.name and not found_studies.from_profile and fee is None and teachers is None:
             # Kierunek spoza profilu (inna osoba, inny kierunek, brak profilu): wariantu (wydział, stopień) nie
             # zgadujemy ani nie bierzemy z profilu — dopytanie z przyciskami.
@@ -377,11 +428,15 @@ class Assistant:
                                 fee=fee)
             response.seconds = clock.laps
             return response
+        if probe and not any(item is not None for item in (card, subjects, forms, topics, teachers)) and not (
+                fee is not None and fee.expected and fee.rate):
+            return None  # type: ignore[return-value]  # postać kanoniczna bez danych — pytanie idzie zwykłą drogą
         # Metryczka programu raz w rozmowie: poprzednia odpowiedź dotyczyła już tego kierunku.
         repeat = bool(history) and card is not None and card.program.name in (history[-1].answer or "")
         ready = None
         if fast:
-            ready = (quick.instant(asked, card, teachers, subjects, forms, topics, repeat) if fee is None else None)
+            ready = (quick.instant(asked, card, teachers, subjects, forms, topics, repeat,
+                                   own=found_studies.from_profile) if fee is None else None)
             if ready is None and not (fee is not None and fee.expected and fee.rate):
                 return slow()
         elif any(item is not None for item in (card, subjects, forms, topics, teachers)):
@@ -893,6 +948,7 @@ def _first_sentence(text: str) -> str:
     return re.split(r"(?<=[.!?])\s+", text.strip(), maxsplit=1)[0] if text else ""
 
 
+_ROUTER_POOL = ThreadPoolExecutor(max_workers=4, thread_name_prefix="rozumienie")
 FAR_RANK = 20  # przepis cytowany z tak dalekiej pozycji wyszukiwania jest poboczny
 FAR_GAP = 15  # przy co najmniej 3 cytatach: ostatni w rankingu, o tyle pozycji za najlepszym, jest poboczny
 

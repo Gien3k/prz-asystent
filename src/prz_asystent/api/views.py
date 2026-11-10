@@ -157,6 +157,9 @@ def cards_json(response: Any) -> dict[str, Any]:
 def program_json(card: Any) -> dict[str, Any]:
     """Karta „Program studiów”: parametry programu, przedmioty z pytania i uchwała Senatu z odnośnikiem do BIP."""
     row = card.program
+    plan = getattr(card, "plan", None)
+    partial = bool(getattr(card, "semester", None) and plan is not None and not plan.complete
+                   and not getattr(card, "block", None))
     return {
         "kierunek": row.name, "stopien": row.level, "forma": row.form, "cykl": row.cycle, "wydzial": row.faculty,
         "profil": row.profile, "semestry": row.semesters, "ects": row.ects, "godziny": row.hours, "tytul": row.title,
@@ -169,7 +172,10 @@ def program_json(card: Any) -> dict[str, Any]:
         "semestr_zrodlo": getattr(card, "semester_source", None),
         "semestr_nieznany": bool(getattr(card, "semester_unknown", False)),
         "specjalnosc": row.blocks.get(card.block) if getattr(card, "block", None) else None,
-        "przedmioty": [_course_json(course) for course in card.courses],
+        # Bez wybranej specjalności tabela pokazuje tylko przedmioty wspólne (specjalność wybiera się przyciskiem);
+        # tabela z przedmiotami wszystkich specjalności naraz była nieczytelna.
+        "przedmioty": [_course_json(course) for course in card.courses if not partial or not course.block],
+        "specjalnosci_do_wyboru": len(row.specialities) if partial else 0,
         # Warianty do wyboru w semestrze (osoba realizuje jeden) — osobno, bez sumowania godzin i ECTS.
         "do_wyboru": [{**_course_json(option), "miejsce": plan.slot(option) if plan is not None else None}
                       for option in getattr(card, "options", []) for plan in [getattr(card, "plan", None)]],

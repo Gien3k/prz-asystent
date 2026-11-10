@@ -212,6 +212,10 @@ Narzędzia z danych (`answering/tools.py`, pole `narzedzie` odpowiedzi): kalkula
 treści kształcenia, porównanie specjalności; pulpit startowy według roli — `/api/pulpit`; trener obrony na karcie
 zagadnień. Powiązania zagadnień z przedmiotami buduje `python -I -m prz_asystent.studia powiazania` (także `buduj`).
 
+O tym, czy pytanie dotyczy danych studiów, decyduje model (`answering/router.py`): przepisuje pytanie na postać
+kanoniczną, którą obsługuje kod, albo uznaje je za pytanie o przepisy; wzorce w kodzie są zabezpieczeniem na błąd modelu.
+Odporność na sformułowania mierzy `python -I -m prz_asystent.evaluation parafrazy` (`--kontrola` — zbiór kontrolny).
+
 Gdy pytanie jest niejednoznaczne albo brakuje parametru, od którego zależy odpowiedź (kierunek na dwóch wydziałach,
 stopień albo semestr innej osoby, specjalność, kilka osób o tym samym nazwisku, kilka przedmiotów pasujących do słowa
 z pytania, dwuznaczna kontynuacja rozmowy), asystent dopytuje z przyciskami wyboru (`answering/clarify.py`, pole

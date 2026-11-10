@@ -1106,8 +1106,9 @@ def api_checks() -> list[tuple[str, str, Callable[[], list[str]]]]:
     def program_ef() -> list[str]:
         data = program_json(ask(NOW, ef()).program)
         problems = [] if data["razem"] is None else [f"suma dla wszystkich specjalności naraz: {data['razem']}"]
-        if not any(course["blok"] for course in data["przedmioty"]):
-            problems.append("przedmioty specjalności bez nazwy specjalności")
+        # Bez wybranej specjalności tabela ma tylko przedmioty wspólne, a specjalność wybiera się przyciskiem.
+        if any(course["blok"] for course in data["przedmioty"]) or data["specjalnosci_do_wyboru"] != 4:
+            problems.append("bez specjalności w tabeli są przedmioty specjalności albo brak liczby specjalności")
         return problems
 
     def panel(person: Profile, expected: dict) -> Callable[[], list[str]]:
@@ -1154,7 +1155,7 @@ def api_checks() -> list[tuple[str, str, Callable[[], list[str]]]]:
     chosen = profile("Informatyka", "WEiI", cycle="2024/2025", code="EF", chosen=3)
     return [
         ("S10-01", "karta semestru: suma 430 godz. i 30 ECTS, 2 warianty z pozycją planu", program_fdp),
-        ("S10-02", "karta semestru bez specjalności: bez sumy, przedmioty z nazwą specjalności", program_ef),
+        ("S10-02", "karta semestru bez specjalności: bez sumy, w tabeli tylko przedmioty wspólne", program_ef),
         ("S10-03", "panel FDP: bez specjalności, plan wspólny, 3 semestry, wyliczony 2",
          panel(fdp(), {"bloki": [], "plan_wspolny": FDP_PLAN, "semestry": 3, "semestr_wyliczony": 2,
                        "semestr_zrodlo": "kalendarz"})),

@@ -527,6 +527,14 @@ def answer(question: str, store: Studia, catalog: Catalog, found: Studies, day: 
         data = content_search(question, store, found)
         if data is not None and (data["wyniki"] or data["kierunki"]):
             return ToolAnswer(content_text(data), data)
+        if data is not None:
+            # W programie osoby tematu nie ma: uczciwa odpowiedź i kierunki, na których jest (zamiast odmowy).
+            wider = _search_all(_terms(question, found.name), store, 8)
+            lead = (f"W kartach przedmiotów programu {data['zakres']} nie ma tematu „{data['temat']}” — ani w nazwach "
+                    "przedmiotów, ani w celach, treściach i efektach kształcenia.")
+            if wider is None:
+                return ToolAnswer(lead + " Nie ma go też w kartach innych kierunków PRz.", data)
+            return ToolAnswer(lead + " " + content_text(wider), wider)
     return None
 
 

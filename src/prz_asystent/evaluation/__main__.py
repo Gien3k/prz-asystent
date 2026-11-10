@@ -59,7 +59,13 @@ def main(argv: list[str] | None = None) -> int:
     audit.add_argument("--limit", type=int, default=None, help="najwyżej tyle scenariuszy w tym przebiegu")
     audit.add_argument("--tylko", default=None, help="wyrażenie regularne identyfikatorów scenariuszy")
     audit.add_argument("--raport", action="store_true", help="tylko raport z zapisanego przebiegu")
+    paraphrases = commands.add_parser("parafrazy", help="audyt parafraz: intencje w wielu sformułowaniach, z Bielikiem")
+    paraphrases.add_argument("--kontrola", action="store_true", help="zbiór kontrolny (bez dopasowywania kodu)")
     args = parser.parse_args(argv)
+    if args.command == "parafrazy":
+        from .parafrazy import main as paraphrases_main
+
+        return paraphrases_main(args.kontrola)
     if args.command == "audyt":
         from .audyt import main as audit_main, report_only
 

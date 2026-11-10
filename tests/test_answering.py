@@ -248,7 +248,7 @@ class FakeSearcher:
         self.catalog = SimpleNamespace(titles={"regulamin-studiow": "Regulamin"}, short={"regulamin-studiow": "Regulamin"})
         self.config = SimpleNamespace(top_k=10, context_chars=12000)
 
-    def search(self, question, day, cohort=None):
+    def search(self, question, day, cohort=None, group=None, faculty=None):
         return self.result
 
 
@@ -334,7 +334,7 @@ def test_reply_to_cohort_question_completes_previous_question_and_progress_is_re
                   odpowiedz="Opłata za semestr wynosi 3650 zł [1].")
     helper = assistant(result, [Analysis(), draft])
     asked: list[tuple] = []
-    helper.searcher.search = lambda question, day, cohort=None: asked.append((question, cohort)) or result
+    helper.searcher.search = lambda question, day, cohort=None, **options: asked.append((question, cohort)) or result
     events: list[tuple[str, dict]] = []
 
     history = [Turn("Ile płacę za semestr zaocznego budownictwa?", "dopytanie")]

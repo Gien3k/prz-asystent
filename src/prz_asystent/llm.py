@@ -103,7 +103,9 @@ class LLMClient:
         except Exception as error:
             if timeout is not None and "timeout" in type(error).__name__.lower() + str(error).lower():
                 raise LLMError(f"przekroczony czas odpowiedzi modelu ({timeout:.0f} s)") from error
-            raise
+            # Błąd dostawcy (brak środków, limit zapytań, awaria): jak każdy błąd modelu — odpowiedź z danych karty
+            # albo komunikat o niepowodzeniu, nie wyjątek do aplikacji.
+            raise LLMError(f"błąd API modelu: {str(error)[:160]}") from error
         self.usage.calls += 1
         self.usage.prompt_tokens += completion.prompt_tokens or 0
         self.usage.completion_tokens += completion.completion_tokens or 0

@@ -28,7 +28,8 @@ LIST_LIMIT = 6  # tyle pozycji wypisujemy w tekście; dłuższe listy — przyk�
 _NOT_PLAIN = re.compile(r"(?<![/\d])(?:19|20)\d{2}(?![/\d])|\brok(?:u|iem|ach)?\b|\bzmieni\w*|\bzmian\w*|\bporówn\w*|\bróżni\w*|\bod\s+kiedy\b"
                         r"|\bdo\s+kiedy\b|\bczy\s+mog[ęe]\b|\bczy\s+muszę\b|\bco\s+grozi\b|\bregulamin\w*|\bprzepis\w*"
                         r"|\bdlaczego\b|\bjak\s+(?:zaliczyć|zdać|dostać|uzyskać|złożyć|napisać|wygląda)\b|\?.+\?", re.IGNORECASE)
-_DOWNLOAD = re.compile(r"\bskąd\b|\bgdzie\b|\bdo\s+pobrania\b|\bpobra\w+|\blink\w*", re.IGNORECASE)
+_DOWNLOAD = re.compile(r"\bskąd\b|\bgdzie\b|\bdo\s+pobrania\b|\bpobra\w+|\blink\w*|\bpotrzeb\w+|\bszukam\b"
+                       r"|\bdaj\b|\bpoproszę\b|\bchc[ęe]\b|\bwyślij\b|\bpokaż\b|\bmasz\b", re.IGNORECASE)
 CONSULTATIONS = re.compile(r"\bkonsultacj\w*|\bdyżur\w*", re.IGNORECASE)
 
 
@@ -53,7 +54,7 @@ def candidate(question: str) -> bool:
     if not plain(question):
         return False
     return bool(semester_request(question)[0] or asks_person_courses(question)
-                or (asks_who_teaches(question) and re.match(r"\W*(?:a\s+)?kto", question, re.IGNORECASE))
+                or (asks_who_teaches(question) and re.match(r"\W*(?:a\s+)?kto\b", question, re.IGNORECASE))
                 or CONSULTATIONS.search(question) or asks_topics(question) or _DOWNLOAD.search(question)
                 or (fees.asks_repeat_fee(question) and fees.asks_amount(question)))
 
@@ -71,7 +72,7 @@ def _head(card: ProgramCard, repeat: bool) -> str:
     return f"{row.name} ({level}, {row.form}, cykl {row.cycle}), {card.semester}. semestr"
 
 
-def semester_answer(card: ProgramCard, asked: str = "", repeat: bool = False) -> str | None:
+def semester_answer(card: ProgramCard, asked: str = "", repeat: bool = False, own: bool = True) -> str | None:
     """Lista zajęć semestru: liczba przedmiotów, suma godzin i ECTS, egzaminy; pełna lista jest w tabeli karty."""
     if not card.semester or not card.courses:
         return None
@@ -86,16 +87,19 @@ def semester_answer(card: ProgramCard, asked: str = "", repeat: bool = False) ->
         return (f"{head} — egzaminem {'kończą' if len(exams) > 1 else 'kończy'} się:\n{_names(exams)}\n\n"
                 "Pozostałe przedmioty kończą się zaliczeniem (forma zaliczenia każdego jest w tabeli poniżej).")
     count = len({course.name for course in mine})
+    # O specjalność pytamy przyciskami; „Twoje studia” tylko przy własnym kierunku (cudzych studiów tam nie ma).
+    choose = ("Wybierz specjalność przyciskiem poniżej" + (" albo ustaw ją na stałe w „Twoje studia”." if own else
+                                                          ", a pokażę jej pełny plan."))
     parts = []
     if complete:
         parts.append(f"{head}: w planie jest {count} {courses_word(count)} — {card.plan.hours} godz. zajęć "
                      f"i {card.plan.ects:g} ECTS.")
     elif common:
-        parts.append(f"{head}: {count} {courses_word(count)} wspólnych dla wszystkich specjalności; pozostałe zależą "
-                     "od specjalności — wybierz ją przyciskiem poniżej albo w „Twoje studia”.")
+        specs = len(card.program.specialities)
+        parts.append(f"{head}: {count} {courses_word(count)} wspólnych dla wszystkich specjalności (w tabeli poniżej). "
+                     f"Reszta zależy od specjalności — kierunek ma ich {specs}. {choose}")
     else:
-        parts.append(f"{head}: wszystkie przedmioty zależą od specjalności — wybierz ją przyciskiem poniżej albo "
-                     "w „Twoje studia”.")
+        parts.append(f"{head}: na tym semestrze wszystkie przedmioty zależą od specjalności. {choose}")
     if exams:
         parts.append(f"Egzaminy ({len(exams)}):\n{_names(exams)}")
     tail = []
@@ -104,7 +108,8 @@ def semester_answer(card: ProgramCard, asked: str = "", repeat: bool = False) ->
     if card.assumed_cycle:
         tail.append(f"Pytanie nie podaje rocznika — to plan cyklu {card.program.cycle}; dla innego rocznika może się "
                     "różnić.")
-    tail.append("Pełna lista z godzinami, ECTS i formą zaliczenia jest w tabeli poniżej.")
+    if complete:
+        tail.append("Pełna lista z godzinami, ECTS i formą zaliczenia jest w tabeli poniżej.")
     return "\n\n".join(parts + [" ".join(tail)])
 
 
@@ -223,11 +228,12 @@ def fee_answer(fee: fees.FeeCase, listed: list[Source]) -> tuple[str, list[int]]
 
 
 def fallback(card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
-             forms: FormsCard | None, topics: TopicsCard | None, asked: str = "", repeat: bool = False) -> str | None:
+             forms: FormsCard | None, topics: TopicsCard | None, asked: str = "", repeat: bool = False,
+             own: bool = True) -> str | None:
     """Tekst z danych kart (bez opłaty — ta potrzebuje numerów przepisów): odpowiedź natychmiastowa albo awaryjna."""
     if teachers is not None and (text := teachers_answer(teachers, asked)):
         return text
-    if card is not None and (text := semester_answer(card, asked, repeat)):
+    if card is not None and (text := semester_answer(card, asked, repeat, own)):
         return text
     if subjects is not None and (text := subject_teachers_answer(subjects)):
         return text
@@ -239,12 +245,12 @@ def fallback(card: ProgramCard | None, teachers: TeachersCard | None, subjects: 
 
 
 def instant(asked: str, card: ProgramCard | None, teachers: TeachersCard | None, subjects: Subjects | None,
-            forms: FormsCard | None, topics: TopicsCard | None, repeat: bool = False) -> str | None:
+            forms: FormsCard | None, topics: TopicsCard | None, repeat: bool = False, own: bool = True) -> str | None:
     """Odpowiedź natychmiastowa dla pytania prostego; None — pytanie pisze model."""
     if teachers is not None:
         return teachers_answer(teachers, asked)
     if card is not None and card.semester and semester_request(asked)[0]:
-        return semester_answer(card, asked, repeat)
+        return semester_answer(card, asked, repeat, own)
     if subjects is not None:
         return subject_teachers_answer(subjects)
     if topics is not None and asks_topics(asked):
