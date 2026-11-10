@@ -6,10 +6,10 @@ Każda tura przechodzi przez cały potok asystenta (`Assistant.ask`) z historią
 
 ## Wynik
 
-- Scenariusze: **246/252** bez problemów (rozmowy wieloturowe: 101, tur: 444).
-- Odpowiedzi modelu: 386; czas mediana 0,3 s, maksimum 19,3 s, powyżej 25 s: 0.
+- Scenariusze: **252/252** bez problemów (rozmowy wieloturowe: 101, tur: 446).
+- Odpowiedzi modelu: 393; czas mediana 0,8 s, maksimum 19,3 s, powyżej 25 s: 0.
 - Odpowiedzi z danych karty po przekroczeniu czasu przez model: 0.
-- Dopytania: 52; odmowy: 0; błędy: 6.
+- Dopytania: 53; odmowy: 0; błędy: 0.
 - Fałszywa stopka przy kartach danych: 0; sprzeczność nazwy kierunku: 0.
 
 ## Kategorie
@@ -17,16 +17,16 @@ Każda tura przechodzi przez cały potok asystenta (`Assistant.ask`) z historią
 | Kategoria | Scenariusze | Bez problemów | Tury |
 |---|---:|---:|---:|
 | 1. Rozpoznawanie kierunków (odmiana, skróty, literówki) przy profilu innego kierunku | 92 | 92 | 95 |
-| 2. Rozmowy wieloturowe (kontekst, zmiana tematu, dopytanie z przyciskami) | 98 | 97 | 287 |
-| 3. Przedmioty, karty KRK, zagadnienia, formularze i opłaty (7 wydziałów) | 62 | 57 | 62 |
+| 2. Rozmowy wieloturowe (kontekst, zmiana tematu, dopytanie z przyciskami) | 98 | 98 | 289 |
+| 3. Przedmioty, karty KRK, zagadnienia, formularze i opłaty (7 wydziałów) | 62 | 62 | 62 |
 
 ## Wydziały
 
 | Wydział | Scenariusze | Bez problemów |
 |---|---:|---:|
-| PRz | 7 | 2 |
+| PRz | 7 | 7 |
 | WBIŚiA | 36 | 36 |
-| WBMiL | 49 | 48 |
+| WBMiL | 49 | 49 |
 | WCh | 32 | 32 |
 | WEiI | 45 | 45 |
 | WMT | 17 | 17 |
@@ -52,13 +52,7 @@ Każda tura przechodzi przez cały potok asystenta (`Assistant.ask`) z historią
 
 ## Problemy w przebiegu końcowym
 
-- R5-19 tura 1 („Jakie zajęcia ma w tym semestrze współlokator z inżynierii materiałowej?”): brak przycisku „I stopień” (są: ['1. semestr', '2. semestr', '3. semestr', '4. semestr', '5. semestr', '6. semestr', '7. semestr'])
-- R5-19 tura 2 („[przycisk „I stopień”]”): brak przycisku „I stopień” (są: ['1. semestr', '2. semestr', '3. semestr', '4. semestr', '5. semestr', '6. semestr', '7. semestr'])
-- P8-01 tura 1 („Jak dostać zwolnienie z WF?”): wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account.
-- P8-02 tura 1 („Ile wynosi kara za przetrzymanie książki z biblioteki?”): wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account.
-- P8-03 tura 1 („Gdzie załatwić obiegówkę po obronie?”): wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account.
-- P8-04 tura 1 („Czy CJO prowadzi lektorat z angielskiego dla studentów II stopnia?”): wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account.
-- P8-05 tura 1 („Ile semestrów trwa kształcenie w Szkole Doktorskiej?”): wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account.
+Brak — wszystkie scenariusze przeszły kontrole.
 
 ## Rozmowy wieloturowe (prawdziwe odpowiedzi modelu)
 
@@ -1122,19 +1116,25 @@ Profil USOS: Inżynieria i analiza danych, II st., WMiFS, rocznik 2025/2026.
    - Przyciski: „Informatyka i robotyka”; „Komputerowo wspomagane projektowanie”
    - Karty: Program studiów: Mechatronika, pierwszego stopnia, stacjonarne, 2025/2026, semestr 3
 
-### R5-19 ✗ — inna osoba / inny kierunek: Inżynieria materiałowa — dopytanie i wybór
+### R5-19 ✓ — inna osoba / inny kierunek: Inżynieria materiałowa — dopytanie i wybór
 
 Profil USOS: Inżynieria i analiza danych, II st., WMiFS, rocznik 2025/2026.
 
 1. **Osoba pytająca:** Jakie zajęcia ma w tym semestrze współlokator z inżynierii materiałowej?
-   - Pytanie rozumiane jako: „Jakie zajęcia ma w tym semestrze mój współlokator z inżynierii materiałowej I stopnia?”
-   - **Asystent** (dopytanie, 1,4 s): Na którym semestrze jest ta osoba? Kierunek „Inżynieria materiałowa” (I stopień, stacjonarne) ma 7 semestrów, a każdy ma inny plan zajęć.
+   - **Asystent** (dopytanie, 2,6 s): Kierunek „Inżynieria materiałowa” ma studia pierwszego stopnia i drugiego stopnia, a plan zajęć zależy od wariantu. Pytanie dotyczy innej osoby albo innego kierunku niż w Twoim profilu USOS, więc nie przyjmuję stopnia ani formy studiów z profilu. Wybierz, o który wariant chodzi:
+   - Przyciski: „I stopień, stacjonarne”; „II stopień, stacjonarne”; „II stopień, niestacjonarne”
+2. **Osoba pytająca:** [przycisk: I stopień, stacjonarne]
+   - **Asystent** (dopytanie, 0,2 s): Na którym semestrze jest ta osoba? Kierunek „Inżynieria materiałowa” (I stopień, stacjonarne) ma 7 semestrów, a każdy ma inny plan zajęć.
    - Przyciski: „1. semestr”; „2. semestr”; „3. semestr”; „4. semestr”; „5. semestr”; „6. semestr”; „7. semestr”
-   - ✗ brak przycisku „I stopień” (są: ['1. semestr', '2. semestr', '3. semestr', '4. semestr', '5. semestr', '6. semestr', '7. semestr'])
-2. **Osoba pytająca:** [przycisk „I stopień”]
-   - **Asystent** (brak, 0,0 s): 
-   - Przyciski: „1. semestr”; „2. semestr”; „3. semestr”; „4. semestr”; „5. semestr”; „6. semestr”; „7. semestr”
-   - ✗ brak przycisku „I stopień” (są: ['1. semestr', '2. semestr', '3. semestr', '4. semestr', '5. semestr', '6. semestr', '7. semestr'])
+3. **Osoba pytająca:** [przycisk: 5. semestr]
+   - **Asystent** (odpowiedz, 0,0 s): 5. semestr: 6 przedmiotów wspólnych dla wszystkich specjalności (w tabeli poniżej). Reszta zależy od specjalności — kierunek ma ich 2. Wybierz specjalność przyciskiem poniżej, a pokażę jej pełny plan. Egzaminy (2): - Materiały ceramiczne - Obróbka cieplna i cieplno-chemiczna Pytanie nie podaje rocznika — to plan cyklu 2024/2025; dla innego rocznika może się różnić.
+   - Przyciski: „Materiały specjalne”; „Technologie materiałowe”
+   - Karty: Program studiów: Inżynieria materiałowa, pierwszego stopnia, stacjonarne, 2024/2025, semestr 5
+4. **Osoba pytająca:** a na 6 semestrze?
+   - Pytanie rozumiane jako: „Jakie zajęcia ma na 6. semestrze współlokator z inżynierii materiałowej (kierunek Inżynieria materiałowa, studia pierwszego stopnia, stacjonarne)?”
+   - **Asystent** (odpowiedz, 0,0 s): Inżynieria materiałowa (I st., stacjonarne, cykl 2024/2025), 6. semestr: 3 przedmioty wspólnych dla wszystkich specjalności (w tabeli poniżej). Reszta zależy od specjalności — kierunek ma ich 2. Wybierz specjalność przyciskiem poniżej, a pokażę jej pełny plan. Egzaminy (2): - Język obcy - Metody analizy składu chemicznego i fazowego Pytanie nie podaje rocznika — to plan cyklu 2024/2025; dla innego rocznika może się różnić.
+   - Przyciski: „Materiały specjalne”; „Technologie materiałowe”
+   - Karty: Program studiów: Inżynieria materiałowa, pierwszego stopnia, stacjonarne, 2024/2025, semestr 6
 
 ### R5-20 ✓ — inna osoba / inny kierunek: Matematyka — dopytanie i wybór
 
@@ -1765,16 +1765,16 @@ Profil USOS: Budownictwo, I st., WBIŚiA, rocznik 2024/2025.
 | P7-05 | Gdzie jest wniosek o przedłużenie terminu złożenia pracy dyplomowej? | odpowiedz | 1,3 | Formularze: 1 | ✓ |
 | P7-06 | Skąd pobrać podanie o urlop zdrowotny? | odpowiedz | 1,0 | Formularze: 1 | ✓ |
 | P7-07 | Gdzie znajdę wniosek o zmianę tematu pracy dyplomowej? | odpowiedz | 11,6 | Formularze: 1 | ✓ |
-| P8-01 | Jak dostać zwolnienie z WF? | wyjątek | 3,8 |  | ✗ wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account. |
-| P8-02 | Ile wynosi kara za przetrzymanie książki z biblioteki? | wyjątek | 0,1 |  | ✗ wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account. |
-| P8-03 | Gdzie załatwić obiegówkę po obronie? | wyjątek | 0,3 |  | ✗ wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account. |
-| P8-04 | Czy CJO prowadzi lektorat z angielskiego dla studentów II stopnia? | wyjątek | 0,3 |  | ✗ wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account. |
-| P8-05 | Ile semestrów trwa kształcenie w Szkole Doktorskiej? | wyjątek | 0,1 |  | ✗ wyjątek: Error code: 402 - Insufficient wallet balance. Please add credits to your account. |
-| P9-01 | Ile zapłacę za powtarzanie baz danych? | odpowiedz | 0,5 | Program studiów: Informatyka, pierwszego stopnia, stacjonarne, 2024/2025; Wyliczenie opłaty | ✓ |
-| P9-02 | Ile kosztuje powtarzanie statystyki wielowymiarowej? | odpowiedz | 0,5 | Program studiów: Inżynieria i analiza danych, drugiego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
-| P9-03 | Ile zapłacę za powtarzanie logistyki produkcji? | odpowiedz | 0,6 | Program studiów: Logistyka, pierwszego stopnia, stacjonarne, 2024/2025; Wyliczenie opłaty | ✓ |
-| P9-04 | Ile wynosi opłata za powtarzanie chemii fizycznej? | odpowiedz | 0,5 | Program studiów: Technologia chemiczna, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
-| P9-05 | Ile zapłacę, jeśli będę powtarzać wytrzymałość materiałów? | odpowiedz | 0,4 | Program studiów: Budownictwo, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
-| P9-06 | Ile kosztuje powtórka podstaw zarządzania? | odpowiedz | 0,4 | Program studiów: Zarządzanie i inżynieria produkcji, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
-| P9-07 | Ile zapłacę za powtarzanie fizyki 1? | odpowiedz | 0,5 | Program studiów: Lotnictwo i kosmonautyka, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
-| P9-08 | Ile zapłacę za powtarzanie 30 godzin wykładu? | odpowiedz | 0,3 | Program studiów: Informatyka, pierwszego stopnia, stacjonarne, 2024/2025; Wyliczenie opłaty | ✓ |
+| P8-01 | Jak dostać zwolnienie z WF? | odpowiedz | 13,9 |  | ✓ |
+| P8-02 | Ile wynosi kara za przetrzymanie książki z biblioteki? | odpowiedz | 10,7 |  | ✓ |
+| P8-03 | Gdzie załatwić obiegówkę po obronie? | odpowiedz | 9,0 |  | ✓ |
+| P8-04 | Czy CJO prowadzi lektorat z angielskiego dla studentów II stopnia? | odpowiedz | 13,2 |  | ✓ |
+| P8-05 | Ile semestrów trwa kształcenie w Szkole Doktorskiej? | odpowiedz | 8,0 | Program studiów: Szkoła Doktorska, szkoła doktorska, stacjonarne, 2026/2027 | ✓ |
+| P9-01 | Ile zapłacę za powtarzanie baz danych? | odpowiedz | 2,1 | Program studiów: Informatyka, pierwszego stopnia, stacjonarne, 2024/2025; Wyliczenie opłaty | ✓ |
+| P9-02 | Ile kosztuje powtarzanie statystyki wielowymiarowej? | odpowiedz | 2,1 | Program studiów: Inżynieria i analiza danych, drugiego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
+| P9-03 | Ile zapłacę za powtarzanie logistyki produkcji? | odpowiedz | 1,7 | Program studiów: Logistyka, pierwszego stopnia, stacjonarne, 2024/2025; Wyliczenie opłaty | ✓ |
+| P9-04 | Ile wynosi opłata za powtarzanie chemii fizycznej? | odpowiedz | 1,5 | Program studiów: Technologia chemiczna, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
+| P9-05 | Ile zapłacę, jeśli będę powtarzać wytrzymałość materiałów? | odpowiedz | 1,8 | Program studiów: Budownictwo, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
+| P9-06 | Ile kosztuje powtórka podstaw zarządzania? | odpowiedz | 1,5 | Program studiów: Zarządzanie i inżynieria produkcji, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
+| P9-07 | Ile zapłacę za powtarzanie fizyki 1? | odpowiedz | 1,4 | Program studiów: Lotnictwo i kosmonautyka, pierwszego stopnia, stacjonarne, 2025/2026; Wyliczenie opłaty | ✓ |
+| P9-08 | Ile zapłacę za powtarzanie 30 godzin wykładu? | odpowiedz | 1,5 | Program studiów: Informatyka, pierwszego stopnia, stacjonarne, 2024/2025; Wyliczenie opłaty | ✓ |
