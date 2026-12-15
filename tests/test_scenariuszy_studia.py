@@ -39,6 +39,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / "src") not in sys.path:  # uruchomienie skryptem (raport) bez instalacji pakietu
     sys.path.insert(0, str(ROOT / "src"))
 
+import tasma  # noqa: E402
+
 from prz_asystent.answering.assistant import Assistant  # noqa: E402
 from prz_asystent.answering.checks import Metadata  # noqa: E402
 from prz_asystent.answering.prompt import Draft  # noqa: E402
@@ -79,6 +81,8 @@ class ScriptedLLM:
         self.standalone: list[str] = []
 
     def structured(self, messages, schema, **kwargs):
+        if schema.__name__ == "Zrozumienie":  # rozumienie wiadomości: nagranie Bielika (tests/tasma.py)
+            return tasma.understanding(messages, schema)
         content = messages[-1]["content"]
         if schema is Analysis:
             question = content.split("Pytanie: ", 1)[-1]
@@ -324,7 +328,7 @@ def build() -> None:
                       question="Jakie zajęcia są na 6 semestrze?", source="pytanie"))
     add(Case("S1-30", 1, "WMiFS", "korekta w rozmowie: „ja jestem na 2 semestrze”", [NOW, "ja jestem na 2 semestrze"],
              profile(FDP2, "WMiFS", "II", cycle="2025/2026", code="FDP"),
-             expect={"semester": 2, "source": "pytanie", "asked_contains": ["2. semestrze"],
+             expect={"semester": 2, "source": "pytanie",
                      "plan": plan("FDP", "II", "stacjonarne", "2025/2026", [FDP_PLAN], ["Podgrupa modułów wybieralnych"])}))
     add(semester_case("S1-31", "WEiI", "etap z USOS (semestr 4) ma pierwszeństwo przed kalendarzem", "Informatyka", "EF",
                       "I", "stacjonarne", "2024/2025", AA, 4, semester=4, source="profil"))
@@ -532,11 +536,13 @@ def build() -> None:
     for ident, faculty, title, question, course in (
             ("S4-20", "WMiFS", "przedmiot bez kierunku — karty o tej nazwie", "Kto prowadzi historię matematyki?",
              "Historia matematyki"),
-            ("S4-21", "WEiI", "„bazy danych” bez kierunku — tylko karty o dokładnie tej nazwie",
-             "Kto jest koordynatorem przedmiotu bazy danych?", "Bazy danych"),
             ("S4-22", "WMiFS", "koordynator bez kierunku", "Kto uczy statystyki wielowymiarowej?",
              "Statystyka wielowymiarowa")):
         add(Case(ident, 4, faculty, title, [question], expect={"course_teachers": course}))
+    # Plan 5.1: przedmiot w więcej niż 4 programach zakresu — dopytanie o kierunek z przyciskami (nie lista kart).
+    add(Case("S4-21", 4, "WEiI", "„bazy danych” bez kierunku — na 5 kierunkach: dopytanie o kierunek",
+             ["Kto jest koordynatorem przedmiotu bazy danych?"],
+             expect={"kind": "dopytanie", "choices_min": 4, "none": ["subjects"]}))
 
     # 5. Opłaty za powtarzanie zajęć (godziny z planu × stawka wydziału z zał. 4).
     c5 = [
@@ -659,7 +665,7 @@ def build() -> None:
     t3 = "Ile płaciłem za drugi semestr na kierunku Informatyka, rocznik 2024/2025?"
     add(Case("S7-01", 7, "PRz", "czesne bez rocznika — dopytanie", tuition[:1], expect={"kind": "dopytanie"}))
     add(Case("S7-02", 7, "WEiI", "odpowiedź na dopytanie: kierunek i rocznik", tuition[:2],
-             expect={"kind_not": "dopytanie", "cohort": "2024/2025", "asked_contains": ["Ile płacę za semestr?",
+             expect={"kind_not": "dopytanie", "cohort": "2024/2025", "asked_contains": ["płacę za semestr",
                                                                                     "Informatyka"]}))
     add(Case("S7-03", 7, "WEiI", "trzecia tura: inny semestr bez zgubienia kierunku i rocznika", tuition,
              expect={"kind_not": "dopytanie", "cohort": "2024/2025", "asked_contains": ["Informatyka", "2024/2025"],
@@ -943,18 +949,22 @@ def running_now(mk: str, cycle: str, day: date) -> bool:
 
 
 def course_teacher_problems(course: str, response) -> list[str]:
-    card = response.teachers
-    if card is None or not card.courses:
+    """„Kto prowadzi X?” bez kierunku: karty przedmiotów o tej nazwie (operacja „kto_prowadzi”), koordynator z karty
+    KRK tego rocznika."""
+    subjects = response.subjects
+    if subjects is None or not subjects.cards:
         return ["brak koordynatorów przedmiotu"]
     problems = []
     db = environment().db
-    for item in card.courses:
-        if course.lower() not in item.name.lower():
-            problems.append(f"inny przedmiot: „{item.name}”")
+    for item in subjects.cards:
+        name, cycle = item.course.name, item.program.cycle
+        if course.lower() not in name.lower():
+            problems.append(f"inny przedmiot: „{name}”")
+        coordinator = item.card.coordinator if item.card is not None else None
         found = {row[0] for row in db.execute("SELECT koordynator FROM karty WHERE nazwa = ? AND cykl = ?",
-                                              (item.name, item.cycle))}
-        if item.coordinators and not any(all(name in text for name in item.coordinators) for text in found if text):
-            problems.append(f"„{item.name}” ({item.programme}): koordynatorzy {item.coordinators} spoza karty")
+                                              (name, cycle))}
+        if coordinator and not any(coordinator in text for text in found if text):
+            problems.append(f"„{name}” ({item.program.name}): koordynator {coordinator} spoza karty")
     return problems
 
 
@@ -1117,8 +1127,12 @@ def api_checks() -> list[tuple[str, str, Callable[[], list[str]]]]:
         return problems
 
     def teachers_course() -> list[str]:
-        data = teachers_json(ask("Kto prowadzi historię matematyki?").teachers)
-        return [] if data["przedmioty"] and data["przedmioty"][0]["koordynatorzy"] else [f"dane {data}"]
+        # Operacja „kto_prowadzi”: karty przedmiotu z koordynatorem (JSON jak w aplikacji).
+        from prz_asystent.api.views import subjects_json
+
+        response = ask("Kto prowadzi historię matematyki?")
+        data = subjects_json(response.subjects) if response.subjects is not None else []
+        return [] if data and data[0].get("koordynator") else [f"dane {data}"]
 
     def validation() -> list[str]:
         from pydantic import ValidationError
@@ -1171,13 +1185,15 @@ def run(case: Case) -> list[str]:
             return [f"{error.__class__.__name__}: {error}"]
     helper = assistant(case.rewrites)
     history: list[Turn] = []
+    state = None  # jak aplikacja: stan rozmowy z poprzedniej odpowiedzi wraca z kolejnym pytaniem
     try:
         for question in case.turns[:-1]:
             before = helper.ask(question, case.day, cohort=case.cohort, history=list(history) or None,
-                                profile=case.profile)
+                                profile=case.profile, state=state)
             history.append(Turn(question, before.kind, before.text, case.day))
+            state = before.state
         response = helper.ask(case.turns[-1], case.day, cohort=case.cohort, history=history or None,
-                              profile=case.profile)
+                              profile=case.profile, state=state)
         return verify(case, response, helper)
     except Exception as error:  # noqa: BLE001 — błąd scenariusza to wynik negatywny, nie przerwanie audytu
         return [f"{error.__class__.__name__}: {error}"]

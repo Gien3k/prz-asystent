@@ -11,135 +11,12 @@ import re
 from dataclasses import dataclass, field, replace
 from datetime import date
 
-from ..programs.match import Studies, best_programme, matching_courses, numbered_match, programs_for
+from ..programs.match import Studies, programs_for
 from ..studia.store import CourseRow, ProgramRow, SemesterPlan, Studia as Programs
 
-# Pytanie o parametr programu: liczba godzin, ECTS, semestrów, wymiar praktyki, czas trwania studiów, plan studiów.
-_PROGRAM = re.compile(r"\bile\s+(?:godzin|semestr\w*|punkt\w*|ECTS|trwa\w*)|\bliczb\w+\s+(?:godzin|semestr\w*|punkt\w*)"
-                      r"|\bwymiar\w*\s+(?:praktyk\w*|godzin)|\bpraktyk\w*\s+zawodow\w*|\bjak\s+długo\s+trwa\w*"
-                      r"|\bplan\w*\s+studiów|\bw\s+którym\s+semestrze|\btytuł\w*\s+zawodow\w*|\bgodzin\w*\s+ma\b",
-                      re.IGNORECASE)
 MAX_COURSES = 6
 MAX_SEMESTER = 45  # przedmioty semestru („jakie mam przedmioty w tym semestrze?”) — pełna lista (bez specjalności: wszystkich)
 MAX_OPTIONS = 24  # warianty do wyboru w semestrze
-# Pytanie o bieżący semestr osoby: przedmioty „w tym semestrze”, „teraz”.
-_CURRENT = re.compile(r"\b(?:w|na|o)\s+(?:tym|bieżącym|obecnym|aktualnym|tegorocznym)\s+semestr\w*|\bteraz\s+mam\b"
-                      r"|\bmam\s+teraz\b|\bco\s+mam\s+w\s+tym\s+semestrze|\bktóry\s+(?:to\s+)?(?:mam\s+)?semestr",
-                      re.IGNORECASE)
-
-
-def asks_program(question: str) -> bool:
-    return bool(_PROGRAM.search(question))
-
-
-def asks_current_semester(question: str) -> bool:
-    return bool(_CURRENT.search(question))
-
-
-# Pytanie o listę przedmiotów programu („jakie są przedmioty w szkole doktorskiej?”): pełna lista tylko dla małych
-# programów (Szkoła Doktorska ma 13 przedmiotów; kierunek — kilkadziesiąt, wtedy sama karta programu).
-_HAVE = (r"(?:są|były|będą|mam|ma|mają|masz|miał\w*|mieli\w*|będę\s+mi\w+|będzie\s+mi\w+|będą\s+mi\w+|czekają\s+mnie"
-         r"|mnie\s+czekają|trzeba\s+zaliczyć|muszę\s+zaliczyć|realizuj\w+)")
-_LIST = re.compile(rf"\b(?:jakie|które|jakich)\s+(?:{_HAVE}\s+)?(?:przedmio\w*|zaj[eę]ci\w*)|\bco\s+(?:jest\s+)?w\s+programie"
-                   r"|\bwykaz\w*\s+(?:zajęć|przedmiotów)|\blist\w*\s+przedmiot\w*|\bplan\w*\s+(?:zajęć|kształcenia)",
-                   re.IGNORECASE)
-MAX_LISTED = 30
-
-
-_ADMISSION = re.compile(r"\bmatur\w*|\brekrutac\w*|\bkandyd\w*", re.IGNORECASE)
-
-
-def asks_course_list(question: str) -> bool:
-    """„Jakie przedmioty są w programie…” — ale nie „jakie przedmioty maturalne” (rekrutacja, ewaluacja: G005)."""
-    return bool(_LIST.search(question)) and not _ADMISSION.search(question)
-
-
-_ORDINALS = {"pierwsz": 1, "drug": 2, "trzec": 3, "czwart": 4, "piąt": 5, "szóst": 6, "siódm": 7, "ósm": 8,
-             "dziewiąt": 9, "dziesiąt": 10}
-_ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
-_ORDINAL = r"(pierwsz|drug|trzec|czwart|piąt|szóst|siódm|ósm|dziewiąt|dziesiąt)\w*"
-_NUMBER = r"(\d{1,2}|(?-i:[IVX]{1,4}))"
-# Numer semestru w pytaniu: „na 2 semestrze”, „2. semestr”, „2-gim semestrze”, „semestr II”, „w semestrze 3”,
-# „na drugim semestrze”.
-_SEMESTER_NUMBER = re.compile(rf"\b{_NUMBER}\s*\.?\s*(?:-\s*[a-ząęó]{{1,4}}\s+)?semestr\w*"
-                              rf"|\bsemestr\w*\s+(?:nr\s+)?{_NUMBER}\b|\b{_ORDINAL}\s+semestr\w*", re.IGNORECASE)
-# Krótka korekta semestru w rozmowie: „ja jestem na 2 semestrze”, „chodzi o 2 semestr”, „a na pierwszym?”,
-# „a dla 3?”, „mam drugi semestr”.
-_CORRECTION = re.compile(rf"^\W*(?:a\s+|ale\s+|nie,?\s+)?(?:ja\s+)?(?:jestem\s+(?:teraz\s+)?(?:na|w)\s+|chodzi\s+(?:mi\s+)?o\s+"
-                         rf"|mam\s+|(?:na|w|dla|o)\s+)?(?:{_NUMBER}\s*\.?\s*(?:-\s*[a-ząęó]{{1,4}})?|{_ORDINAL})"
-                         rf"(?:\s+semestr\w*)?(?:\s+(?:semestr\w*|teraz|obecnie))?\W*$", re.IGNORECASE)
-# Pytanie o własne zajęcia bez wskazania semestru („jakie mam zajęcia?”) — zajęcia bieżącego semestru.
-_MINE = re.compile(r"\bjakie\s+(?:mam\s+(?:teraz\s+)?(?:zaj[eę]ci\w*|przedmio\w*)|(?:zaj[eę]ci\w*|przedmio\w*)\s+"
-                   r"(?:teraz\s+)?mam)\b", re.IGNORECASE)
-_WHOLE = re.compile(r"\bw\s+(?:całym\s+)?programie|\bna\s+(?:całych\s+)?studiach|\bwszystkie|\bprzez\s+całe", re.IGNORECASE)
-
-
-# Rok studiów z porą semestru: „na pierwszym roku w semestrze zimowym”, „2 rok, semestr letni”, „zimowy semestr III roku”.
-_YEAR_TERM = re.compile(rf"\b(?:{_NUMBER}|{_ORDINAL})\s*\.?\s*rok\w*\b[^?.]{{0,25}}?\b(?:zimow|letni)\w*"
-                        rf"|\b(?:zimow|letni)\w*\s+semestr\w*\s+(?:{_NUMBER}|{_ORDINAL})\s*\.?\s*rok\w*", re.IGNORECASE)
-
-
-def _number(match: re.Match[str]) -> int | None:
-    for value in match.groups():
-        if not value:
-            continue
-        if value.isdigit():
-            return int(value)
-        if value.upper() in _ROMAN and value == value.upper():
-            return _ROMAN[value]
-        stem = next((key for key in _ORDINALS if value.lower().startswith(key)), None)
-        if stem:
-            return _ORDINALS[stem]
-    return None
-
-
-def asked_semester(question: str) -> int | None:
-    """Numer semestru podany w pytaniu („na 2 semestrze”, „semestr II”, „drugim semestrze”); None — nie podaje."""
-    match = _SEMESTER_NUMBER.search(question)
-    number = _number(match) if match else None
-    if year := _YEAR_TERM.search(question):  # rok z porą semestru ma pierwszeństwo („zimowy semestr III roku” → 5)
-        # „Na pierwszym roku w semestrze zimowym” → semestr 1, „na 2 roku w letnim” → semestr 4.
-        which = _number(year)
-        winter = bool(re.search(r"zimow", year.group(0), re.IGNORECASE))
-        number = (which - 1) * 2 + (1 if winter else 2) if which else None
-    return number if number and 1 <= number <= 12 else None
-
-
-def semester_correction(question: str) -> int | None:
-    """Krótka wiadomość, która tylko podaje albo poprawia semestr („jestem na 2 semestrze”, „a na pierwszym?”)."""
-    match = _CORRECTION.match(question.strip())
-    number = _number(match) if match else None
-    return number if number and 1 <= number <= 12 else None
-
-
-_STUDY_SUBJECT = re.compile(r"\bzaj[eę]ci\w*|\bzajęć\b|\bprzedmio\w*|\bplan\w*|\begzamin\w*|\bsesj\w*|\bkolokwi\w*"
-                            r"|\b(?:mam|ma|masz|mają|miał\w*|mieli\w*)\b|\bktóry\b", re.IGNORECASE)
-
-
-def asks_semester_list(question: str) -> bool:
-    return semester_request(question)[0]
-
-
-def semester_request(question: str) -> tuple[bool, int | None]:
-    """(czy pytanie o zajęcia semestru, numer semestru z pytania — None: bieżący semestr osoby). Pytanie o listę
-    zajęć z numerem semestru („jakie zajęcia są na 2 semestrze?”) i o własne zajęcia („jakie mam zajęcia w tym
-    semestrze?”, „jakie mam przedmioty?”) daje pełną listę semestru — nigdy dopasowanie pojedynczych przedmiotów po
-    słowach pytania."""
-    number = asked_semester(question)
-    # „W tym semestrze” samo nie wystarcza („Ile wynosi stypendium rektora w tym semestrze?”): pytanie musi dotyczyć
-    # zajęć, przedmiotów, planu albo egzaminów, albo tego, co osoba „ma”.
-    if asks_current_semester(question) and _STUDY_SUBJECT.search(question):
-        return True, number
-    # „co mam na 2 semestrze?”, „co jest na 3 semestrze?”, „jestem na 2 semestrze”, „chodzi o 2 semestr”.
-    if number and (asks_course_list(question) or re.search(
-            r"\bjestem\s+na\b|\bjest\s+na\b|\bchodzi\s+(?:mi\s+)?o\b"
-            r"|\bco\s+(?:mam|ma|mają|masz|miał\w*|mieli\w*|było|były|będę\s+mi\w*|będzie\s+mi\w*|jest|będzie|są"
-            r"|się\s+dzieje|mnie\s+czeka)\b",
-            question, re.IGNORECASE)):
-        return True, number
-    if _MINE.search(question) and not _WHOLE.search(question) and not _ADMISSION.search(question):
-        return True, None
-    return False, None
 
 
 EXAM_TAIL = " — z których przedmiotów jest egzamin?"
@@ -228,21 +105,9 @@ def program_card(question: str, programs: Programs, found: Studies,
                            semester_source, block=row.speciality(found.block))
     if semester_list:
         return ProgramCard(row, [], assumed, semester_unknown=True, block=row.speciality(found.block))
-    chosen = courses if courses is not None else matching_courses(question, row, exclude=found.name)
-    if courses is None and not found.level and len(rows) > 1 and not numbered_match(question, chosen):
-        # Bez stopnia w pytaniu: program kierunku, w którego planie jest przedmiot z pytania („fizyka 1 na LiK” —
-        # na I stopniu, a nie na II, który ma tylko „Fizykę współczesną”).
-        best = best_programme(question, rows, lambda candidate: matching_courses(question, candidate,
-                                                                                exclude=found.name))
-        if best is not None and (not chosen or numbered_match(question, best[1])):
-            row, chosen = best
-    if not chosen and asks_course_list(question):
-        unique: dict[str, CourseRow] = {}
-        for course in row.courses_in(found.block):
-            unique.setdefault(course.name, course)
-        if len(unique) <= MAX_LISTED:
-            return ProgramCard(row, list(unique.values()), assumed)
-    return ProgramCard(row, chosen[:MAX_COURSES], assumed)
+    # Metryczka kierunku (operacja „program”) albo przedmioty wskazane wprost (wyliczenie opłaty) — przedmiotów po
+    # słowach pytania karta już nie dobiera (`question` zostaje dla zgodności).
+    return ProgramCard(row, list(courses or [])[:MAX_COURSES], assumed)
 
 
 def course_text(course: CourseRow) -> str:

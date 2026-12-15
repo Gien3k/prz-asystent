@@ -1,18 +1,21 @@
 {
-  "razem": 224,
+  "przed_planem": 224,
+  "razem": 133,
   "pliki": {
-    "answering/studies.py": 13,
-    "answering/people.py": 27,
-    "answering/subjects.py": 18,
-    "answering/faculty.py": 11,
-    "answering/fees.py": 10,
-    "answering/tools.py": 19,
+    "answering/studies.py": 1,
+    "answering/people.py": 5,
+    "answering/subjects.py": 1,
+    "answering/faculty.py": 6,
+    "answering/fees.py": 5,
+    "answering/tools.py": 12,
     "answering/question.py": 32,
     "answering/courses.py": 7,
     "answering/hints.py": 16,
     "answering/legaltext.py": 5,
+    "answering/odczyt.py": 2,
     "programs/match.py": 32,
-    "dialog/lexicon.py": 32,
-    "dialog/interpret.py": 2
+    "dialog/linker.py": 5,
+    "dialog/jezyk.py": 1,
+    "dialog/narrator.py": 3
   }
 }

@@ -12,7 +12,10 @@ from typing import Any, Literal
 
 from ..programs.match import Studies
 
-STATE_VERSION = 1
+STATE_VERSION = 2
+VERSIONS = (1, 2)  # wersja 1 (przed planem prawdziwe-ai) — bez historii i migawki
+HISTORY_LIMIT = 2  # wymian w bloku kontekstu dla modelu („Poprzednio: …”)
+HISTORY_TEXT = 200
 Origin = Literal["pytanie", "wybor", "profil", "rozmowa", "domyslny", "wyliczony"]
 SLOTS = ("programme", "code", "faculty", "level", "form", "cycle", "semester", "speciality")
 SLOT_NAMES = {"programme": "kierunek", "code": "kod", "faculty": "wydzial", "level": "stopien", "form": "forma",
@@ -136,6 +139,8 @@ class ConversationState:
     pending: Pending | None = None
     other_frame: Frame | None = None
     other_subject: Subject | None = None
+    history: tuple[tuple[str, str], ...] = ()  # (wiadomość osoby, opis operacji) — dwie ostatnie wymiany
+    previous: "ConversationState | None" = field(default=None, compare=False)  # migawka sprzed ostatniej tury
 
     @property
     def empty(self) -> bool:
@@ -204,6 +209,10 @@ def to_json(state: ConversationState) -> dict[str, Any]:
     if state.other_frame is not None:
         data["inna_rama"] = _frame_json(state.other_frame)
         data["inny_podmiot"] = _subject_json(state.other_subject)
+    if state.history:
+        data["historia"] = [[question, summary] for question, summary in state.history]
+    if state.previous is not None:
+        data["poprzedni"] = to_json(replace(state.previous, previous=None))
     return data
 
 
@@ -251,33 +260,47 @@ def _subject_from(data: Any) -> Subject | None:
     return Subject(data["tryb"], _text(data.get("etykieta"), 40), gender)
 
 
+def _lists_from(data: Any) -> dict[str, tuple[Entity, ...]]:
+    lists = {}
+    for kind, items in (data or {}).items():
+        if kind in ENTITY_KINDS and isinstance(items, list):
+            found = [entity for number, item in enumerate(items[:LIST_LIMIT], 1)
+                     if (entity := _entity_from(item, number)) is not None and entity.kind == kind]
+            if found:
+                lists[kind] = tuple(found)
+    return lists
+
+
+def _pending_from(raw: Any) -> Pending | None:
+    if not isinstance(raw, dict) or (act := _act_from(raw.get("akt"))) is None:
+        return None
+    return Pending(act, tuple(str(item)[:30] for item in raw.get("brakuje") or [])[:6],
+                   tuple(entity for item in (raw.get("opcje") or [])[:12] if (entity := _entity_from(item)) is not None),
+                   _text(raw.get("pytanie"), TEXT_LIMIT))
+
+
+def _history_from(data: Any) -> tuple[tuple[str, str], ...]:
+    return tuple((_text(item[0], HISTORY_TEXT) or "", _text(item[1], 120) or "")
+                 for item in (data or [])[-HISTORY_LIMIT:]
+                 if isinstance(item, list) and len(item) == 2 and isinstance(item[0], str))
+
+
 def from_json(data: Any) -> ConversationState | None:
     """Stan z JSON od klienta; None — inna wersja albo niepoprawny zapis (wtedy stan z historii rozmowy)."""
-    if not isinstance(data, dict) or data.get("wersja") != STATE_VERSION:
+    if not isinstance(data, dict) or data.get("wersja") not in VERSIONS:
         return None
     try:
-        lists = {}
-        for kind, items in (data.get("listy") or {}).items():
-            if kind in ENTITY_KINDS and isinstance(items, list):
-                found = [entity for number, item in enumerate(items[:LIST_LIMIT], 1)
-                         if (entity := _entity_from(item, number)) is not None and entity.kind == kind]
-                if found:
-                    lists[kind] = tuple(found)
         focus = {kind: entity for kind, item in (data.get("fokus") or {}).items()
                  if kind in ENTITY_KINDS and (entity := _entity_from(item)) is not None and entity.kind == kind}
-        pending = None
-        if isinstance(data.get("dopytanie"), dict) and (act := _act_from(data["dopytanie"].get("akt"))) is not None:
-            raw = data["dopytanie"]
-            pending = Pending(act, tuple(str(item)[:30] for item in raw.get("brakuje") or [])[:6],
-                              tuple(entity for item in (raw.get("opcje") or [])[:12]
-                                    if (entity := _entity_from(item)) is not None),
-                              _text(raw.get("pytanie"), TEXT_LIMIT))
         turn = data.get("tura")
+        previous = from_json(data["poprzedni"]) if isinstance(data.get("poprzedni"), dict) else None
         return ConversationState(
             STATE_VERSION, turn if isinstance(turn, int) and turn >= 0 else 0,
-            _subject_from(data.get("podmiot")) or Subject(), _frame_from(data.get("rama")) or Frame(), lists, focus,
-            _act_from(data.get("ostatnia")), _act_from(data.get("ostatnia_rama")), pending,
-            _frame_from(data.get("inna_rama")), _subject_from(data.get("inny_podmiot")))
+            _subject_from(data.get("podmiot")) or Subject(), _frame_from(data.get("rama")) or Frame(),
+            _lists_from(data.get("listy")), focus, _act_from(data.get("ostatnia")), _act_from(data.get("ostatnia_rama")),
+            _pending_from(data.get("dopytanie")), _frame_from(data.get("inna_rama")),
+            _subject_from(data.get("inny_podmiot")), _history_from(data.get("historia")),
+            replace(previous, previous=None) if previous is not None else None)
     except (TypeError, ValueError, AttributeError):
         return None
 
@@ -324,75 +347,81 @@ def find_course(store: Any, key: str, frame: Frame | None = None) -> tuple[Any, 
     return index.get((mk, cycle))
 
 
-def rehydrate(state: ConversationState, store: Any, catalog: Any = None,
-              persons: set[str] | None = None) -> ConversationState:
-    """Stan od klienta po sprawdzeniu w magazynie: nieznany kierunek czyści ramę, nieznane encje wypadają, nazwy
-    są odtwarzane z magazynu. `persons` — dozwolone etykiety innej osoby (lematy z leksykonu)."""
-    names = {row.name for row in getattr(store, "rows", [])}
-    cycles = {row.cycle for row in getattr(store, "rows", [])}
-    codes = set(getattr(store, "faculty_of", {}) or {})
-    faculties = set((getattr(store, "faculty_of", {}) or {}).values())
-    people = {full for _, _, full in store.people()} if hasattr(store, "people") else set()
+class _Sprawdzenie:
+    """Sprawdzenie stanu od klienta w magazynie (kierunki, roczniki, wydziały, osoby, przedmioty, przepisy)."""
 
-    def clean_frame(frame: Frame | None) -> Frame | None:
+    def __init__(self, store: Any, catalog: Any, persons: set[str] | None) -> None:
+        rows = getattr(store, "rows", [])
+        self.store, self.catalog, self.persons = store, catalog, persons
+        self.names = {row.name for row in rows}
+        self.cycles = {row.cycle for row in rows}
+        self.codes = set(getattr(store, "faculty_of", {}) or {})
+        self.faculties = set((getattr(store, "faculty_of", {}) or {}).values())
+        self.people = {full for _, _, full in store.people()} if hasattr(store, "people") else set()
+
+    def frame(self, frame: Frame | None) -> Frame | None:
         if frame is None:
             return None
-        if frame.programme not in names:
+        if frame.programme not in self.names:
             return Frame()
-        rows = [row for row in store.rows if row.name == frame.programme]
-        slots = {
-            "code": frame.code if frame.code in codes else None,
-            "faculty": frame.faculty if frame.faculty in faculties else None,
-            "level": frame.level if frame.level in LEVELS and any(row.level == frame.level for row in rows) else None,
-            "form": frame.form if frame.form in FORMS else None,
-            "cycle": frame.cycle if frame.cycle in cycles else None,
-            "speciality": frame.speciality if frame.speciality and any(frame.speciality in row.blocks for row in rows)
-            else None,
-        }
-        cleaned = replace(frame, **slots)
+        rows = [row for row in self.store.rows if row.name == frame.programme]
+        speciality = (frame.speciality if frame.speciality and any(frame.speciality in row.blocks for row in rows)
+                      else None)
+        level = frame.level if frame.level in LEVELS and any(row.level == frame.level for row in rows) else None
+        cleaned = replace(frame, code=frame.code if frame.code in self.codes else None,
+                          faculty=frame.faculty if frame.faculty in self.faculties else None, level=level,
+                          form=frame.form if frame.form in FORMS else None,
+                          cycle=frame.cycle if frame.cycle in self.cycles else None, speciality=speciality)
         return replace(cleaned, origin={slot: origin for slot, origin in frame.origin.items()
                                         if cleaned.get(slot) is not None})
 
-    def clean_entity(entity: Entity) -> Entity | None:
+    def _law(self, entity: Entity) -> Entity | None:
+        titles = getattr(self.catalog, "titles", None) if self.catalog is not None else None
+        work = entity.key.partition("|")[0]
+        return replace(entity, label=titles.get(work, work)) if titles and work in titles else None
+
+    def entity(self, entity: Entity) -> Entity | None:
         if entity.kind == "przedmiot":
-            found = find_course(store, entity.key)
+            found = find_course(self.store, entity.key)
             return replace(entity, label=found[1].name) if found else None
         if entity.kind == "osoba":
-            return replace(entity, label=entity.key) if entity.key in people else None
+            return replace(entity, label=entity.key) if entity.key in self.people else None
         if entity.kind == "przepis":
-            titles = getattr(catalog, "titles", None) if catalog is not None else None
-            work = entity.key.split("|", 1)[0]
-            return replace(entity, label=titles.get(work, work)) if titles and work in titles else None
-        if entity.kind in ("specjalnosc", "wariant"):
-            return replace(entity, label=None) if len(entity.key) < 120 else None
-        return replace(entity, label=None) if len(entity.key) < 300 else None
+            return self._law(entity)
+        limit = 120 if entity.kind in ("specjalnosc", "wariant") else 300
+        return replace(entity, label=None) if len(entity.key) < limit else None
 
-    lists = {}
-    for kind, items in state.lists.items():
-        kept = tuple(entity for entity in (clean_entity(item) for item in items) if entity is not None)
-        if kept:
-            lists[kind] = kept
-    focus = {kind: entity for kind, item in state.focus.items() if (entity := clean_entity(item)) is not None}
+    def entities(self, items: tuple[Entity, ...]) -> tuple[Entity, ...]:
+        return tuple(entity for entity in (self.entity(item) for item in items) if entity is not None)
 
-    def clean_act(act: Act | None) -> Act | None:
+    def act(self, act: Act | None) -> Act | None:
         if act is None:
             return None
-        courses = tuple(key for key in act.courses if find_course(store, key) is not None)
-        return replace(act, courses=courses, people=tuple(key for key in act.people if key in people))
+        courses = tuple(key for key in act.courses if find_course(self.store, key) is not None)
+        return replace(act, courses=courses, people=tuple(key for key in act.people if key in self.people))
 
-    def clean_subject(subject: Subject | None) -> Subject | None:
-        if subject is None:
-            return None
-        if subject.label and persons is not None and subject.label not in persons:
+    def subject(self, subject: Subject | None) -> Subject | None:
+        if subject is not None and subject.label and self.persons is not None and subject.label not in self.persons:
             return replace(subject, label=None, gender=None)
         return subject
 
-    pending = state.pending
-    if pending is not None:
-        pending = replace(pending, act=clean_act(pending.act) or pending.act,
-                          options=tuple(entity for entity in (clean_entity(item) for item in pending.options)
-                                        if entity is not None))
-    return replace(state, frame=clean_frame(state.frame) or Frame(), lists=lists, focus=focus,
-                   last_act=clean_act(state.last_act), last_frame_act=clean_act(state.last_frame_act),
-                   pending=pending, other_frame=clean_frame(state.other_frame),
-                   subject=clean_subject(state.subject) or Subject(), other_subject=clean_subject(state.other_subject))
+    def pending(self, pending: Pending | None) -> Pending | None:
+        if pending is None:
+            return None
+        return replace(pending, act=self.act(pending.act) or pending.act, options=self.entities(pending.options))
+
+
+def rehydrate(state: ConversationState, store: Any, catalog: Any = None,
+              persons: set[str] | None = None) -> ConversationState:
+    """Stan od klienta po sprawdzeniu w magazynie: nieznany kierunek czyści ramę, nieznane encje wypadają, nazwy
+    są odtwarzane z magazynu. `persons` — dozwolone etykiety innej osoby (lematy ze słownika osób)."""
+    check = _Sprawdzenie(store, catalog, persons)
+    lists = {kind: kept for kind, items in state.lists.items() if (kept := check.entities(items))}
+    focus = {kind: entity for kind, item in state.focus.items() if (entity := check.entity(item)) is not None}
+    previous = (rehydrate(replace(state.previous, previous=None), store, catalog, persons)
+                if state.previous is not None else None)
+    return replace(state, frame=check.frame(state.frame) or Frame(), lists=lists, focus=focus,
+                   last_act=check.act(state.last_act), last_frame_act=check.act(state.last_frame_act),
+                   pending=check.pending(state.pending), other_frame=check.frame(state.other_frame),
+                   subject=check.subject(state.subject) or Subject(), other_subject=check.subject(state.other_subject),
+                   previous=previous)

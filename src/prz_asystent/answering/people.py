@@ -12,34 +12,15 @@ Dane z kart to nie przepis: model dostaje je jako wskazówkę, a aplikacja pokaz
 from __future__ import annotations
 
 import re
-import sqlite3
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import date
 
-from ..programs.match import Studies, without_program, without_study_period
+from ..programs.match import Studies
 from ..studia import osoby
-from ..studia.store import ProgramRow, Studia, _connect
+from ..studia.store import ProgramRow, Studia
 from .hints import Hint
 
-# Pytanie o zajęcia osoby: „jakie przedmioty prowadzi dr X”, „czego uczy prof. X”, „z czym ma zajęcia mgr X”,
-# „zajęcia dr X”, „kim jest dr X i co prowadzi”.
-_PERSON_ASK = re.compile(r"\b(?:jakie|które|co|czego|z\s+czym|jakich|ile)\b[^?]{0,60}?\b(?:prowadzi|uczy|wykłada"
-                         r"|koordynuje|ma\s+zajęcia|ma\s+przedmiot)\w*|\b(?:zajęcia|przedmioty|kursy)\s+(?:z\s+|u\s+)?"
-                         r"(?:dr|prof|mgr|doc)\b|\b(?:jakie|które)\s+(?:zajęcia|przedmioty)\s+(?:ma|prowadzi|uczy)\b"
-                         r"|\bkonsultacj\w*|\bdyżur\w*",
-                         re.IGNORECASE)
-# „Kto prowadzi …?”, „kto jest koordynatorem …?”, „kto uczy …?”
-_WHO = re.compile(r"\bkto\s+(?:prowadzi|uczy|wykłada|ma\s+zajęcia|jest\s+koordynator\w*|koordynuje)"
-                  r"|\bkoordynator\w*\s+(?:przedmiotu\s+)?\w", re.IGNORECASE)
-_TITLES = {"prof", "dr", "mgr", "hab", "inż", "doc", "lic", "arch"}
-_TITLE = r"(?i:prof|dr|mgr|hab|inż|doc|lic|arch)\.?"
-_CAPITAL = r"[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+(?:-[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+)?"
-# Wyrazy z wielkiej litery, które nie są nazwiskami (początek zdania, skróty, nazwy uczelni i wydziałów).
-_NOT_NAMES = {"jakie", "które", "kto", "co", "czego", "czy", "jaki", "jaka", "ile", "gdzie", "kiedy", "jak", "prz",
-              "politechnika", "politechniki", "rzeszowska", "rzeszowskiej", "wydział", "wydziału", "katedra",
-              "zakład", "pan", "pani", "pana", "panią", "panem", "doktor", "doktora", "profesor", "profesora",
-              "magister", "na", "w", "z", "u", "a", "i", "oraz", "albo", "proszę", "podaj", "powiedz"}
 MAX_PEOPLE = 3
 MAX_COURSES = 25
 
@@ -92,17 +73,6 @@ class TeachersCard:
     consultations: list[str] = field(default_factory=list)  # godziny konsultacji albo strona z nimi (z kart)
 
 
-def asks_person_courses(question: str) -> bool:
-    return bool(_PERSON_ASK.search(question))
-
-
-_NOW = re.compile(r"\bw\s+(?:tym|bieżącym|obecnym)\s+semestrze|\bteraz\b|\bobecnie\b|\baktualnie\b", re.IGNORECASE)
-_WINTER = re.compile(r"\bzimow\w*", re.IGNORECASE)
-_SUMMER = re.compile(r"\bletni\w*|\b(?:w\s+)?(?:przyszłym|następnym|kolejnym)\s+semestrze|\bw\s+lecie\b", re.IGNORECASE)
-_MINE = re.compile(r"\bu\s+mnie\b|\bmo(?:im|jego|jej)\s+kierunk\w*|\bna\s+moich\s+studiach", re.IGNORECASE)
-_OTHERS = re.compile(r"\binnych\s+kierunk\w*|\bpoza\s+moim\s+kierunk\w*|\bgdzie\s+jeszcze\b", re.IGNORECASE)
-_ALL = re.compile(r"\bwe?\s+wszystkich\s+semestr\w*|\bw\s+całym\s+roku\b|\bogółem\b|\błącznie\b|\bw\s+ogóle\b"
-                  r"|\bwszystkie\b|\bnic\s+więcej\b|\btylko\s+tyle\b|\bcoś\s+więcej\b|\bwięcej\b", re.IGNORECASE)
 _ROMAN_NAME = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5", "VI": "6", "VII": "7", "VIII": "8"}
 
 
@@ -120,62 +90,6 @@ def _arabic(name: str) -> str:
     """Nazwa do pokazania: numer arabski zamiast rzymskiego na końcu, bez oznaczenia wariantu w nawiasie."""
     return re.sub(r"(?<=\s)(VIII|VII|VI|IV|V|III|II|I)$", lambda match: _ROMAN_NAME[match.group(1)],
                   _VARIANT.sub("", name))
-
-
-def teacher_phrase(question: str) -> str | None:
-    """Osoba z pytania w jego brzmieniu („dr Kowalik”, „dr. hab. Strzałki”, „Paszkiewicz”)."""
-    match = re.search(rf"(?:{_TITLE}\s+)+(?:{_CAPITAL}(?:\s+|$|(?=[?.,!]))){{1,3}}", question)
-    if match:
-        return match.group(0).strip()
-    names = asked_names(question)
-    return " ".join(names[:2]) if names else None
-
-
-def asks_who_teaches(question: str) -> bool:
-    return bool(_WHO.search(question))
-
-
-def asked_names(question: str) -> list[str]:
-    """Wyrazy z pytania, które mogą być imieniem albo nazwiskiem: po tytule („dr hab. Strzałki”) i inne wyrazy
-    z wielkiej litery poza początkiem zdania i wyrazami pytania."""
-    found: list[str] = []
-    for match in re.finditer(rf"(?:{_TITLE}\s+)+((?:{_CAPITAL}\s*){{1,3}})", question):
-        found += re.findall(_CAPITAL, match.group(1))
-    sentences = re.split(r"(?<=[.?!])\s+", question.strip())
-    for sentence in sentences:
-        words = list(re.finditer(_CAPITAL, sentence))
-        for match in words:
-            if match.start() == 0 and match.group() not in found:
-                continue  # pierwszy wyraz zdania („Jakie…”) — chyba że po tytule
-            found.append(match.group())
-    names = []
-    for word in found:
-        if word.lower() not in _NOT_NAMES and word.lower() not in _TITLES and word not in names:
-            names.append(word)
-    return names
-
-
-def _people(question: str, store: Studia) -> tuple[list[str], list[tuple[str, str, str]], bool]:
-    """Osoby z kart pasujące do nazwisk z pytania; przy kilku osobach o tym nazwisku — zawężenie imieniem i tytułem.
-    Trzeci element: czy imię albo tytuł z pytania zawęziły wybór (bez tego kilka osób to niejednoznaczność)."""
-    words = asked_names(question)
-    if not words:
-        return words, [], False
-    matched = [(first, last, full) for first, last, full in store.people()
-               if any(osoby.same_surname(word, last) for word in words)]
-    with_first = [(first, last, full) for first, last, full in matched
-                  if any(osoby.fold(osoby.stem(word)) == osoby.fold(osoby.stem(first)) for word in words)]
-    narrowed = bool(with_first) and len(with_first) < len(matched)
-    matched = with_first or matched
-    # Tytuł z pytania („dr hab. Strzałka”, „prof. Górnicki”, „mgr Rysz”) zawęża osoby o tym samym nazwisku.
-    titles = [title for title, pattern in (("dr hab", r"\bdr\.?\s+hab\b"), ("prof", r"\bprof\b"), ("mgr", r"\bmgr\b"),
-                                           ("dr", r"\bdr\b\.?(?!\s+hab)")) if re.search(pattern, question, re.IGNORECASE)]
-    if titles and len(matched) > 1:
-        titled = [person for person in matched
-                  if all(re.search(rf"\b{re.escape(title)}\b", person[2], re.IGNORECASE) for title in titles)]
-        narrowed = narrowed or (bool(titled) and len(titled) < len(matched))
-        matched = titled or matched
-    return words, matched, narrowed or len(matched) == 1
 
 
 def _programme_label(row: ProgramRow) -> str:
@@ -196,23 +110,6 @@ def _merged(labels: list[str]) -> list[str]:
     return [f"{name} ({level}, {' i '.join(found)})" if found else name for (name, level), found in forms.items()]
 
 
-def _term(question: str, store: Studia, day: date | None) -> tuple[str, str] | None:
-    """Semestr kalendarza z pytania: „w semestrze letnim” — letni bieżącego roku akademickiego, „zimowym” — zimowy,
-    „w tym semestrze”, „teraz” — trwający; None — bez zawężenia (wszystkie semestry)."""
-    if day is None or not hasattr(store, "term_of_year"):
-        return None
-    if _SUMMER.search(question):
-        return store.term_of_year(day, "L")
-    if _WINTER.search(question):
-        return store.term_of_year(day, "Z")
-    if _NOW.search(question):
-        current = store.current_term(day)
-        if current is not None and re.match(r"\d{4}/\d{2}-[ZL]$", current.id):
-            return current.id, f"semestr {'zimowy' if current.id.endswith('Z') else 'letni'} {current.id[:7]}"
-        return store.term_of_year(day, "Z" if day.month >= 10 or day.month <= 1 else "L")
-    return None
-
-
 def _term_named(term: str, store: Studia, day: date | None) -> tuple[str, str] | None:
     """Zakres zajęć osoby wskazany w rozmowie: teraz | letni | zimowy | wszystkie (None — bez zawężenia)."""
     if day is None or not hasattr(store, "term_of_year") or term == "wszystkie":
@@ -222,14 +119,17 @@ def _term_named(term: str, store: Studia, day: date | None) -> tuple[str, str] |
     if term == "zimowy":
         return store.term_of_year(day, "Z")
     if term == "teraz":
-        return _term("w tym semestrze", store, day)
+        current = store.current_term(day)
+        if current is not None and current.id[-2:] in ("-Z", "-L") and current.id[:4].isdigit():
+            return current.id, f"semestr {'zimowy' if current.id.endswith('Z') else 'letni'} {current.id[:7]}"
+        return store.term_of_year(day, "Z" if day.month >= 10 or day.month <= 1 else "L")
     return None
 
 
 def teachers_card(question: str, store: Studia, found: Studies | None = None,
                   day: date | None = None, people: list[tuple[str, str, str]] | None = None,
                   term: str | None = None, programme: str | None = None,
-                  level: str | None = None) -> TeachersCard | None:
+                  level: str | None = None, skip: str | None = None) -> TeachersCard | None:
     """Karta „Prowadzący” dla pytania o zajęcia osoby; None — pytanie nie o to albo nikt nie pasuje.
 
     Zakres czasu z pytania („w tym semestrze”, „w semestrze letnim”): tylko przedmioty, które w tym semestrze
@@ -239,35 +139,15 @@ def teachers_card(question: str, store: Studia, found: Studies | None = None,
     Przedmioty różniące się tylko numeracją rzymską i arabską („Sieci komputerowe II” i „2”) są jednym wierszem.
     Liczby przedmiotów (wszystkie, w semestrze zimowym i letnim) i niepełne karty wydziałów są w karcie zawsze.
 
-    `people`, `term`, `programme`: osoby, zakres (teraz | letni | zimowy | wszystkie) i kierunek wskazane w rozmowie
-    (resolver) — wtedy bez szukania nazwisk w tekście."""
-    from ..programs.match import asked_level, mentioned_programs
-
-    if not getattr(store, "rows", None):
+    `people`, `term`, `programme`, `level`: osoby (z linkera albo z odwołania), zakres (teraz | letni | zimowy |
+    wszystkie) i kierunek wskazane przez operację rozmowy — bez czytania pytania (`question` zostaje dla zgodności)."""
+    if not getattr(store, "rows", None) or not people:
         return None
-    if people is None:
-        if not asks_person_courses(question):
-            return None
-        words, people, _ = _people(question, store)
-        if not people:
-            return None
-        card = TeachersCard(asked=words)
-        if len(people) > 1:
-            card.ambiguous = people  # kilka osób o tym nazwisku, a imię ani tytuł z pytania ich nie rozróżniają
-    else:
-        if not people:
-            return None
-        card = TeachersCard(asked=[last for _, last, _ in people])
-    span = _term_named(term, store, day) if term is not None else _term(question, store, day)
-    term = span
+    card = TeachersCard(asked=[last for _, last, _ in people])
+    term = _term_named(term, store, day) if term is not None else None
     card.term = term[1] if term else None
-    named = [programme] if programme else (mentioned_programs(question, store) if hasattr(store, "names") else [])
     mine = found.name if found is not None else None
-    only = named[0] if named else (mine if _MINE.search(question) else None)
-    # „U mnie na kierunku” — kierunek i stopień osoby pytającej (I i II stopień to różne plany); kierunek z pytania —
-    # stopień tylko, gdy pytanie go podaje.
-    level = (level or asked_level(question)) if named else (found.level if only and found is not None else None)
-    skip = mine if _OTHERS.search(question) and not named else None
+    only = programme
     short = {"pierwszego stopnia": "I st.", "drugiego stopnia": "II st."}.get(level or "", level)
     card.where = (f"na kierunku {only}" + (f" ({short})" if short else "") if only
                   else f"poza kierunkiem {skip}" if skip else None)
@@ -323,59 +203,6 @@ def teachers_card(question: str, store: Studia, found: Studies | None = None,
         card.coverage = [f"{short}: {have} z {total}" for short, (have, total) in sorted(store.card_coverage().items())
                          if total and have < total]
     return card
-
-
-def course_teachers_card(question: str, store: Studia, found: Studies | None = None) -> TeachersCard | None:
-    """Kto prowadzi przedmiot, gdy kierunek jest nieznany: karty o nazwie z pytania (wszystkie wyrazy nazwy) w
-    najnowszym cyklu każdego kierunku."""
-    if not asks_who_teaches(question) or not store.path.exists():
-        return None
-    text = without_study_period(without_program(question, found.name if found else None))
-    text = re.sub(r"\bkto\s+(?:prowadzi|uczy|wykłada|ma\s+zajęcia|jest\s+koordynator\w*|koordynuje)\b|\bkoordynator\w*"
-                  r"|\bprzedmio\w*|\bzajęci\w*|\bna\s+kierunku\b", " ", text, flags=re.IGNORECASE)
-    words = [word for word in re.findall(r"[^\W\d_]{4,}", text.lower())]
-    if not words:
-        return None
-    terms = " AND ".join(f'nazwa : "{word[:6]}"*' for word in words)
-    db = _connect(store.path)
-    try:
-        rows = db.execute(f"SELECT DISTINCT k.mk, k.cykl, k.nazwa FROM karty_fts f JOIN karty k ON k.mk = f.mk "
-                          f"AND k.zrodlo_cykl = f.cykl WHERE karty_fts MATCH ? ORDER BY k.cykl DESC LIMIT 60",
-                          (terms,)).fetchall()
-        card = TeachersCard()
-        seen: set[tuple[str, str]] = set()
-        # Najpierw karty o nazwie dokładnie z pytania („Bazy danych”, wariant „… - Historia matematyki”), a gdy są —
-        # tylko one (bez „Technologie internetowe i bazy danych”).
-        asked = {word[:5] for word in words}
-
-        def exact(name: str) -> bool:
-            own = re.split(r"\s+[-–:]\s+|:\s*", name)[-1]
-            return {word[:5] for word in re.findall(r"[^\W\d_]{4,}", own.lower())} == asked
-
-        if any(exact(name) for _, _, name in rows):
-            rows = [row for row in rows if exact(row[2])]
-        for mk, cycle, name in rows:
-            # Nazwa karty z wszystkimi wyrazami pytania i nie dłuższa niż dwa razy (nie „… historia … w matematyce”).
-            if len(re.findall(r"\w+", name)) > 2 * len(words) + 2:
-                continue
-            programmes = store.programmes_of(mk, cycle)
-            label = _programme_label(programmes[0]) if programmes else "kierunek nieznany"
-            if (name, label) in seen:
-                continue
-            seen.add((name, label))
-            people = db.execute("SELECT rola, osoba, semestr FROM prowadzacy WHERE mk = ? AND cykl = ? ORDER BY rowid",
-                                (mk, cycle)).fetchall()
-            card.courses.append(CourseTeachers(
-                name, label, cycle, [full for role, full, _ in people if role == osoby.COORDINATOR],
-                [f"semestr {semester}: {full}" if semester else full for role, full, semester in people
-                 if role == osoby.TEACHER]))
-            if len(card.courses) >= 6:
-                break
-    except sqlite3.Error:
-        return None
-    finally:
-        db.close()
-    return card if card.courses else None
 
 
 TEACHERS_INSTRUCTION = (

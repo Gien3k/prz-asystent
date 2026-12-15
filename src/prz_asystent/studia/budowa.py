@@ -231,9 +231,13 @@ def _faculty_data(db: sqlite3.Connection, faculty_short: dict[str, str]) -> dict
 
     config = wydzialy.load_config()
     forms = wydzialy.forms(config)
-    db.executemany("INSERT INTO formularze VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+    from .tytuly import display_title, overrides
+
+    known = overrides()
+    db.executemany("INSERT INTO formularze VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                    [(form.wydzial, form.tytul, form.sprawa, form.kategoria, form.plik, form.format, form.url,
-                     form.strona, form.kierunek, form.stopien, int(form.uczelniany)) for form in forms])
+                     form.strona, form.kierunek, form.stopien, int(form.uczelniany),
+                     display_title(form.tytul, form.plik, form.sprawa, form.kategoria, known)) for form in forms])
     topics = wydzialy.topics(config, faculty_short)
     db.executemany("INSERT INTO zagadnienia VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                    [(topic.kierunek, topic.stopien, topic.blok, topic.sekcja, topic.numer, topic.tresc, topic.wydzial,

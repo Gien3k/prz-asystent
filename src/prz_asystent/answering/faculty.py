@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from ..programs.match import Studies, asked_level, programs_for
+from ..programs.match import Studies, programs_for
 from ..studia.store import FormRow, Studia, TopicRow, key
 from .hints import Hint
 
@@ -78,21 +78,7 @@ def faculty_of(question: str, found: Studies, store: Studia) -> str | None:
 
 # --- formularze --------------------------------------------------------------------------------------------------------
 
-# Pytanie o sam formularz (nazwa, skąd go pobrać), a nie o zasady sprawy: „Jak tworzona jest lista rankingowa na
-# podstawie wniosków o stypendium?” albo „Kiedy można złożyć wniosek…?” to pytania o przepisy (ewaluacja: P020, P030).
-FORM_TRIGGER = re.compile(
-    r"\bjak\w*\s+(?:wniosek|wnioski|wniosku|podani\w*|formularz\w*|druk\w*|pism\w*)"
-    r"|\bjak\w*\s+dokument\w*\s+(?:\w+\s+){0,2}(?:złożyć|wypełnić|dostarczyć|przynieść)"
-    r"|\bskąd\s+(?:\w+\s+){0,2}(?:wziąć|pobrać|ściągnąć)|\bgdzie\s+(?:\w+\s+){0,1}(?:znajdę|znaleźć|jest|są|pobrać)"
-    r"\s+(?:\w+\s+){0,2}(?:wnios|podani|formularz|druk|wz[oó]r|oświadczeni|skierowani)"
-    r"|\bwz[oó]r\w*\s+(?:wniosku|podania|oświadczenia|umowy|skierowania|pisma)|\bformularz\w*|\bdruk(?:i|u|iem|ów)?\b"
-    r"|\bdo\s+pobrania|\bjak\s+(?:napisać|wypełnić)\s+(?:wniosek|podanie|pismo)|\bna\s+jakim\s+(?:druku|formularzu)"
-    r"|\bco\s+(?:mam|trzeba|należy|muszę)\s+(?:złożyć|wypełnić|napisać)", re.IGNORECASE)
 MAX_FORMS = 6
-_FORM_NOUN = re.compile(r"\bwnios\w*|\bpodani\w*|\bformularz\w*|\bdruk\w*|\bwz[oó]r\w*|\bpism\w*|\boświadczeni\w*",
-                        re.IGNORECASE)
-ALL_FORMS = 40  # wykaz wszystkich formularzy wydziału
-_ALL_FORMS = re.compile(r"\bwnioski\b|\bformularze\b|\bdruki\b|\bwszystkie\b", re.IGNORECASE)
 
 
 def matters(path: Path = CONFIG_PATH) -> dict[str, dict[str, str]]:
@@ -129,23 +115,9 @@ class FormsCard:
         return faculties().get(self.faculty or "", {}).get("nazwa")
 
 
-def forms_card(question: str, store: Studia, faculty: str | None, programme: str | None = None,
-               level: str | None = None) -> FormsCard | None:
-    """Karta formularzy dla pytania o wniosek, podanie albo druk w sprawie rozpoznanej w pytaniu. `programme` (kod
-    KRK) i `level`: formularze ze stron kierunku (praktyki na WZ) — tylko kierunku i stopnia osoby."""
-    wanted = asked_matters(question)
-    # Druk wymieniony razem z rozpoznaną sprawą („potrzebuję wniosek o podanie na IOS”) — karta z plikiem także bez
-    # słów „skąd pobrać”.
-    if not FORM_TRIGGER.search(question) and not (wanted and _FORM_NOUN.search(question)):
-        return None
-    if not wanted and faculty and _ALL_FORMS.search(question):
-        # „Wnioski do dziekanatu mojego wydziału” (kafelek pulpitu): wszystkie formularze ze strony wydziału.
-        rows = [row for row in store.forms(faculty) if row.faculty == faculty]
-        pages = {short: item.get("sekcje", {}).get("formularze") for short, item in faculties().items()
-                 if item.get("sekcje", {}).get("formularze")}
-        return FormsCard(["wnioski i formularze wydziału"], faculty, rows[:ALL_FORMS], pages) if rows else None
-    if not wanted:
-        return None
+def forms_for(store: Studia, faculty: str | None, wanted: list[str], programme: str | None = None,
+              level: str | None = None) -> FormsCard | None:
+    """Karta formularzy dla spraw wskazanych wprost (klucze z `corpus/wydzialy.yaml`) — bez czytania pytania."""
     rows = store.forms(faculty, wanted)
     if faculty and not any(row.faculty == faculty for row in rows):
         rows = store.forms(None, wanted)  # wydział nie ma takiego formularza na stronie — wzór ogólnouczelniany
@@ -176,7 +148,7 @@ def forms_data(card: FormsCard) -> str:
         where = (f"{faculties().get(form.faculty, {}).get('nazwa', 'strona uczelni')}" if form.faculty != "PRz"
                  else "strona uczelni (świadczenia)")
         shared = ", wzór ogólnouczelniany (taki sam na stronach wydziałów)" if form.shared else ""
-        lines.append(f"„{form.title}” — plik {form.format.upper()}, {where}{shared}.")
+        lines.append(f"„{form.shown}” — plik {form.format.upper()}, {where}{shared}.")
     if not card.faculty:
         lines.append("Wydział osoby pytającej nie jest znany: plik jest na stronie „do pobrania” jej wydziału "
                      "(na karcie są strony wszystkich wydziałów).")
@@ -195,14 +167,14 @@ def forms_hint(card: FormsCard) -> Hint:
     i odsyła do poprawki nazwy formularzy spoza niego."""
     data = forms_data(card)
     return Hint("formularz", data + "\n" + FORMS_INSTRUCTION, 0, basis=data,
-                expected=[form.title for form in card.forms])
+                expected=[form.shown for form in card.forms])
 
 
 def missing_form(text: str, card: FormsCard) -> str | None:
     """Tytuł pierwszego formularza, którego odpowiedź nie nazywa (najważniejsze wyrazy tytułu)."""
     if not card.forms:
         return None
-    title = card.forms[0].title
+    title = card.forms[0].shown
     words = [word for word in re.findall(r"\w{4,}", title.lower()) if word not in {"wniosek", "oświadczenie", "podanie"}]
     lowered = text.lower()
     return None if all(word[:5] in lowered for word in words[:3]) else title
@@ -210,18 +182,7 @@ def missing_form(text: str, card: FormsCard) -> str | None:
 
 # --- zagadnienia na egzamin dyplomowy -----------------------------------------------------------------------------
 
-TOPIC_TRIGGER = re.compile(
-    r"\bzagadnie\w*|\bpyta\w*\s+(?:na|do|z)\s+(?:egzamin\w*|obron\w*)|\bco\s+(?:jest|będzie|obowiązuje|trzeba\s+umieć)"
-    r"\s+na\s+(?:egzamin\w*\s+(?:dyplomow|inżynier|magister|licencjac)\w*|obron\w*)|\bz\s+czego\s+(?:jest|będzie|"
-    r"pytaj\w*)|\bczego\s+(?:się\s+)?uczyć\s+(?:na|do|przed)\s+(?:obron|egzamin\w*\s+(?:dyplom|inżynier|magister))"
-    r"|\bzakres\w*\s+(?:egzamin\w*\s+dyplomow|obron)", re.IGNORECASE)
-_DIPLOMA = re.compile(r"\bdyplomow\w*|\bobron\w*|\binżyniersk\w*|\bmagistersk\w*|\blicencjack\w*|\bweryfikac\w*",
-                      re.IGNORECASE)
 MAX_TOPICS = 40
-
-
-def asks_topics(question: str) -> bool:
-    return bool(TOPIC_TRIGGER.search(question) and _DIPLOMA.search(question))
 
 
 @dataclass
@@ -242,14 +203,15 @@ class TopicsCard:
         return list(found.items())
 
 
-def topics_card(question: str, store: Studia, found: Studies) -> TopicsCard | None:
-    if not asks_topics(question) or not found.name:
+def topics_for(store: Studia, found: Studies, level: str | None = None) -> TopicsCard | None:
+    """Zagadnienia na egzamin dyplomowy kierunku i stopnia ze studiów wskazanych wprost (bez czytania pytania)."""
+    if not found.name:
         return None
     rows = programs_for(found, store) or store.find(found.name, code=found.code)
     codes = [row.code for row in rows]
     if not codes:
         return None
-    level = asked_level(question) or found.level
+    level = level or found.level
     for code in dict.fromkeys(codes):
         topics = store.topics(code, level)
         if not topics and level:

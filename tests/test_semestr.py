@@ -8,14 +8,15 @@ from datetime import date
 from prz_asystent.answering.assistant import Assistant
 from prz_asystent.answering.checks import Metadata, semester_problems
 from prz_asystent.answering.hints import Hint
-from prz_asystent.answering.people import asked_names, course_teachers_card, teachers_card, teachers_data
+from prz_asystent.answering.people import teachers_card, teachers_data
 from prz_asystent.answering.prompt import Draft
 from prz_asystent.answering.question import Analysis, Turn
-from prz_asystent.answering.studies import current_semester, program_card, program_text, semester_request
+from prz_asystent.answering.studies import current_semester, program_card, program_text
 from prz_asystent.api.app import profile_json
 from prz_asystent.config import Settings
 from prz_asystent.profile import Profile, Programme
-from prz_asystent.programs.match import Studies, matching_courses
+from prz_asystent.dialog.linker import Brak, Linker, ZakresSzukania
+from prz_asystent.programs.match import Studies
 from prz_asystent.studia import bloki, osoby
 from prz_asystent.studia.karta import Card
 from prz_asystent.studia.store import SCHEMA, Studia, insert_card
@@ -127,36 +128,9 @@ def test_current_semester_of_second_cycle_starting_in_summer(tmp_path):
     assert current_semester(Studies(**{**found.__dict__, "semester": 1}), store, DAY) == (1, "profil")
 
 
-def test_semester_requests_and_corrections(tmp_path):
-    from prz_asystent.dialog.resolver import resolve_turn_intent_and_state
-    from prz_asystent.dialog.state import Act, ConversationState, Frame
-
-    assert semester_request("jakie zajęcia mam w tym semestrze?") == (True, None)
-    assert semester_request("Jakie zajęcia mam na drugim semestrze na kierunku Inżynieria i analiza danych II "
-                            "stopnia?") == (True, 2)
-    assert semester_request("ja jestem na 2 semestrze") == (True, 2)
-    assert semester_request("Jakie przedmioty są w programie Szkoły Doktorskiej?") == (False, None)
-    assert semester_request("Czy na 3 semestrze jest egzamin z fizyki?") == (False, None)
-    # Korekta semestru w rozmowie: stan (rama i ostatnia intencja), a nie doklejanie numeru do tekstu pytania.
-    store = store_fdp(tmp_path)
-    row = store.rows[0]
-    plan = Act("plan_semestru")
-    state = ConversationState(turn=1, frame=Frame(programme=row.name, level=row.level, form=row.form, cycle=row.cycle,
-                                                  semester=3, origin={"programme": "pytanie"}),
-                              last_act=plan, last_frame_act=plan)
-    first = resolve_turn_intent_and_state(state, "ja jestem na 2 semestrze", None, None, DAY, store)
-    assert first.act.intent == "plan_semestru" and first.reading.semester == 2 and first.state.frame.semester == 2
-    assert "2. semestrze" in first.text and first.via == "leksykon"
-    second = resolve_turn_intent_and_state(first.state, "a na pierwszym?", None, None, DAY, store)
-    assert second.reading.semester == 1 and second.state.frame.programme == row.name
-    legal = ConversationState(turn=1, last_act=Act("przepisy", topic="Ile kosztuje powtarzanie?"))
-    assert resolve_turn_intent_and_state(legal, "chodzi o 2 semestr", None, None, DAY, store).route == "przepisy"
-
-
 def test_semester_words_and_programme_name_do_not_pick_courses(tmp_path):
     row = store_fdp(tmp_path).rows[0]
     question = "Jakie zajęcia mam na drugim semestrze na kierunku Inżynieria i analiza danych II stopnia?"
-    assert matching_courses(question, row, exclude=row.name) == []
     found = Studies(name=row.name, level=row.level, cycle=row.cycle, code="FDP")
     card = program_card(question, _Store(row), found, semester_list=True)
     assert card.semester_unknown and card.courses == []  # bez numeru semestru — żadnych przedmiotów z pytania
@@ -208,7 +182,7 @@ def test_assistant_lists_current_semester_and_follows_correction(tmp_path):
     second = helper.ask("ja jestem na 1 semestrze", DAY, profile=profile,
                         history=[Turn("jakie zajęcia mam w tym semestrze?", "odpowiedz", first.text)])
     # Pełne brzmienie z intencji i ramy (opis do historii), nie doklejony numer.
-    assert second.asked == "Jakie zajęcia mam na 1. semestrze?" and second.program.semester == 1
+    assert second.program.semester == 1  # korekta semestru zrozumiana z rozmowy (stan), nie z doklejonego tekstu
     assert [course.name for course in second.program.courses][0] == "Metody matematyki dyskretnej w analizie danych"
 
 
@@ -240,17 +214,19 @@ def test_people_from_cards_and_inflected_surnames(tmp_path):
                            ("Nowaka", "Nowak"), ("Olszowego", "Olszowy"), ("Sochackiej", "Sochacka-Piętal")):
         assert osoby.same_surname(asked, surname), asked
     assert not osoby.same_surname("Kowalskiej", "Kowalski") and not osoby.same_surname("Nowicka", "Nowak")
-    assert asked_names("Jakie przedmioty prowadzi dr hab. Strzałka?") == ["Strzałka"]
     store = store_fdp(tmp_path)
-    card = teachers_card("Jakie przedmioty prowadzi prof. Strzałki?", store)
+    linker = Linker(store)
+    found = linker.osoby("prof. Strzałki")
+    card = teachers_card("", store, people=[hit.osoba for hit in found.trafienia])
     assert [person.name for person in card.people] == ["Dominik Strzałka"]
     taught = card.people[0].courses[0]
     assert taught.name == "Przedmiot wybieralny II - Historia idei i odkryć naukowych"
     assert taught.roles == ["koordynator"] and taught.semesters == [2]
     assert "Inżynieria i analiza danych (II st., stacjonarne)" in teachers_data(card)
-    assert teachers_card("Jakie przedmioty prowadzi dr Kowalski?", store) is None
-    course = course_teachers_card("Kto prowadzi historię matematyki?", store)
-    assert course.courses[0].coordinators == ["dr hab. prof. PRz Jarosław Górnicki"]
+    assert isinstance(linker.osoby("dr Kowalski"), Brak)
+    course = linker.przedmioty("historię matematyki", ZakresSzukania(programy=tuple(store.rows)))
+    hit = course.trafienia[0]
+    assert store.card(hit.kurs.mk, hit.program.cycle, fetch=False).coordinator == "dr hab. prof. PRz Jarosław Górnicki"
 
 
 def test_list_numbering_typos_and_specialities_in_semester_answer():

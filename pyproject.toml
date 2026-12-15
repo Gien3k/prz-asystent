@@ -33,8 +33,10 @@ dev = ["pytest>=8.3"]
 where = ["src"]
 
 [tool.setuptools.package-data]
-# Strona aplikacji (HTML, CSS, JavaScript, fonty z licencjami OFL) i strona „Stan danych”.
-prz_asystent = ["api/static/*", "api/static/fonts/*", "api/static/img/*", "status/static/*"]
+# Strona aplikacji (HTML, CSS, JavaScript, fonty z licencjami OFL), strona „Stan danych” i dane rozmowy (słownik osób,
+# pamięć szkieletów `szkielety.jsonl`, bank przykładów `przyklady.jsonl`).
+prz_asystent = ["api/static/*", "api/static/fonts/*", "api/static/img/*", "status/static/*", "dialog/*.yaml",
+                "dialog/*.jsonl"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

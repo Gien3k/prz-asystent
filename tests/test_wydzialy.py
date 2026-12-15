@@ -8,8 +8,8 @@ from types import SimpleNamespace
 
 from prz_asystent.answering.assistant import Assistant
 from prz_asystent.answering.checks import Metadata
-from prz_asystent.answering.faculty import (asked_faculty, asked_matters, asks_topics, faculty_of, forms_card,
-                                            missing_form, topics_card, topics_data)
+from prz_asystent.answering.faculty import (asked_faculty, asked_matters, faculty_of, forms_for, missing_form,
+                                            topics_data, topics_for)
 from prz_asystent.answering.prompt import Draft
 from prz_asystent.answering.question import Analysis
 from prz_asystent.config import Settings
@@ -124,7 +124,7 @@ def store_with_data(tmp_path):
             ("2025/26-Z", "Semestr zimowy 2025/26", "2025-10-01", "2026-02-02", "2026-03-31"),
             ("2025/26-L", "Semestr letni 2025/26", "2026-02-28", "2026-06-22", "2026-09-30"),
             ("2026/27-Z", "Semestr zimowy 2026/27", "2026-10-01", "2027-02-01", "2027-03-31")])
-        db.executemany("INSERT INTO formularze VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", [
+        db.executemany("INSERT INTO formularze (wydzial, tytul, sprawa, kategoria, plik, format, url, strona, kierunek, stopien, uczelniany) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", [
             ("WEiI", "Wniosek o urlop dziekański", "urlop", "dziekanat", "04_wniosek_o_urlop_260109_2.docx", "docx",
              "https://weii.example/urlop.docx", "https://weii.example/do-pobrania", None, None, 1),
             ("WZ", "Wniosek o urlop", "urlop", "dziekanat", "wniosek_o_urlop.docx", "docx",
@@ -156,34 +156,29 @@ def test_store_calendar_forms_and_topics(tmp_path):
     assert faculty_of("Kiedy jest dziekanat Wydziału Zarządzania?", Studies(), store) == "WZ"
     assert asked_faculty("Godziny pracy dziekanatu WEiI") == "WEiI" and asked_faculty("dziekanat wz") is None
     # Praktyki: formularze ze strony kierunku osoby (Logistyka), nie z innych kierunków wydziału.
-    card = forms_card("Jakie dokumenty złożyć przed praktyką?", store, "WZ", "ZL")
+    card = forms_for(store, "WZ", ["praktyki"], programme="ZL")
     assert [form.title for form in card.forms] == ["Skierowanie"]
-    urlop = forms_card("Skąd pobrać wniosek o urlop dziekański?", store, "WEiI")
+    urlop = forms_for(store, "WEiI", ["urlop"])
     assert urlop.matters == ["urlop"] and urlop.forms[0].title == "Wniosek o urlop dziekański"
     assert missing_form("Złóż „Wniosek o urlop dziekański” w dziekanacie.", urlop) is None
     assert missing_form("Złóż wniosek w dziekanacie.", urlop) == "Wniosek o urlop dziekański"
-    assert forms_card("Ile trwa urlop dziekański?", store, "WEiI") is None  # pytanie o zasady, nie o formularz
     assert asked_matters("Mam warunek z matematyki, jaki wniosek?")[0] == "dlug"
-    assert asks_topics("Jakie są zagadnienia na egzamin dyplomowy?") and not asks_topics("Jakie są zagadnienia?")
 
 
 def test_topics_card_and_answer_with_form_name(tmp_path):
     store = store_with_data(tmp_path)
     store.rows[0].blocks = {"70": "AA"}
     found = Studies(name="Informatyka", level="pierwszego stopnia", cycle="2024/2025", code="EF")
-    card = topics_card("Jakie są zagadnienia na egzamin dyplomowy?", store, found)
+    card = topics_for(store, found)
     assert card.code == "EF" and card.sources == [("Lista zagadnień - kierunek Informatyka", "https://krk.example")]
     assert "[Bazy danych]\n1. Normalizacja relacji." in topics_data(card)
-    # Odpowiedź bez nazwy formularza: nazwa z wykazu dopisana na końcu, bez odmowy (karta „Formularze”).
-    helper = Assistant(searcher=FeeSearcher(), llm=RecordingLLM([Analysis(), *[Draft(przepisy=[], podstawa="pelna",
-                                                                      odpowiedz="Wniosek składa się w dziekanacie.")] * 2]),
-                       db_path=tmp_path / "brak.sqlite", settings=Settings(_env_file=None, search_verifier=None),
-                       metadata=Metadata({}, {}))
+    # Operacja „formularz”: wykaz z magazynu i tekst kompozytora — bez szkicu modelu (model tylko rozumie wiadomość).
+    helper = Assistant(searcher=FeeSearcher(), llm=RecordingLLM([]), db_path=tmp_path / "brak.sqlite",
+                       settings=Settings(_env_file=None, search_verifier=None), metadata=Metadata({}, {}))
     helper.programs = store
-    response = helper.ask("Skąd pobrać wniosek o urlop dziekański na WEiI?", DAY, instant=False)
-    assert response.kind == "odpowiedz" and response.forms.faculty == "WEiI"
-    assert response.text.endswith("Formularz: „Wniosek o urlop dziekański” — do pobrania na stronie WEiI (link poniżej).")
-    assert "Wykaz formularzy" in helper.llm.messages[-1][1]["content"]
+    response = helper.ask("Skąd pobrać wniosek o urlop dziekański na WEiI?", DAY)
+    assert response.kind == "odpowiedz" and response.forms.faculty == "WEiI" and not helper.llm.messages
+    assert "Wniosek o urlop dziekański" in response.text and ".docx" not in response.text
 
 
 def test_form_from_another_matter_is_sent_back_and_removed():

@@ -8,9 +8,9 @@ from datetime import date
 
 import httpx
 
-from prz_asystent.answering.subjects import asks_course, subject_cards, subject_text, wanted_sections
+from prz_asystent.answering.subjects import subject_cards, subject_text
 from prz_asystent.api.views import subjects_json
-from prz_asystent.programs.match import Studies, studies
+from prz_asystent.programs.match import Studies, programs_for, studies
 from prz_asystent.studia import pobieranie
 from prz_asystent.studia.budowa import build
 from prz_asystent.studia.karta import parse_card
@@ -211,7 +211,8 @@ def test_build_store_with_dedup_search_and_on_demand_card(tmp_path, monkeypatch)
 def test_subject_cards_for_course_questions(tmp_path, monkeypatch):
     store = Studia(project(tmp_path, monkeypatch), fetch=None)
     mine = Studies(name="Informatyka", level="pierwszego stopnia", form="stacjonarne", cycle="2026/2027")
-    passed = subject_cards("Jak zaliczyć bazy danych?", store, mine)
+    databases = [course for course in programs_for(mine, store)[0].courses if course.name == "Bazy danych"]
+    passed = subject_cards("", store, mine, courses=databases, intents=["zaliczenie"])
     assert [item.course.name for item in passed.cards] == ["Bazy danych"] and passed.cards[0].sections[0] == "ocenianie"
     text = subject_text(passed)
     assert "Sposób ustalania ocen" in text and "ocena z egzaminu pisemnego" in text and "5 ECTS" in text
@@ -221,17 +222,15 @@ def test_subject_cards_for_course_questions(tmp_path, monkeypatch):
     kept, removed = strip_course_rules("Trzeba zdać egzamin pisemny. W przypadku niezaliczenia student ma prawo do "
                                        "jednego terminu poprawkowego.", subject_hint(passed))
     assert kept == "Trzeba zdać egzamin pisemny." and len(removed) == 1
-    teacher = subject_cards("Kto jest koordynatorem baz danych?", store, mine)
+    teacher = subject_cards("", store, mine, courses=databases, intents=["prowadzący"])
     assert teacher.cards[0].sections == ["prowadzacy"]
     shown = subjects_json(teacher)[0]
     assert shown["koordynator"] == "dr inż. Jan Przykładowy" and shown["pokazane"] == ["prowadzacy"]
     assert shown["url"].startswith("https://krk.prz.edu.pl/karta.pl?mk=1000&format=v1_html&C=2026")
-    which = subject_cards("Na którym przedmiocie są drzewa binarne?", store, mine)
-    assert which.searched and [item.course.name for item in which.cards] == ["Bazy danych"]
-    # Pytanie o regulamin bez nazwy przedmiotu — bez karty.
-    assert subject_cards("Czy prowadzący może nie dopuścić mnie do egzaminu?", store, mine) is None
-    assert not asks_course("Ile wynosi stypendium rektora?")
-    assert wanted_sections("Jaka jest literatura do baz danych?")[0] == ["literatura"]
+    literature = subject_cards("", store, mine, courses=databases, intents=["literatura"])
+    assert literature.cards[0].sections == ["literatura"]
+    # Bez przedmiotu wskazanego przez operację — bez karty (przedmiotu po słowach pytania karta nie szuka).
+    assert subject_cards("Jak zaliczyć bazy danych?", store, mine) is None
 
 
 def test_subject_answer_check_flags_rules_without_basis():

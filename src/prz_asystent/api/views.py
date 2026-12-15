@@ -75,6 +75,9 @@ def response_json(response: Response, library: Library) -> dict[str, Any]:
         "tekst": text,
         "pytanie": response.question,
         "pytanie_rozumiane": asked,
+        # „Rozumiem: …” nad odpowiedzią: prośba łączona albo przyjęte założenie (decyzja 5 planu); zawsze też
+        # w pierwszym kroku rozumowania.
+        "rozumiem": getattr(response, "understood", None),
         "dzien": response.day.isoformat(),
         "dzien_slownie": polish_date(response.day),
         "rocznik": response.cohort,
@@ -215,7 +218,7 @@ def forms_json(card: Any) -> dict[str, Any]:
     return {
         "sprawy": [matters().get(matter, {}).get("nazwa", matter) for matter in card.matters],
         "wydzial": card.faculty, "wydzial_nazwa": card.faculty_name,
-        "formularze": [{"tytul": form.title, "wydzial": form.faculty, "format": form.format, "url": form.url,
+        "formularze": [{"tytul": form.shown, "wydzial": form.faculty, "format": form.format, "url": form.url,
                         "strona": form.page, "uczelniany": form.shared,
                         "wydzial_nazwa": known.get(form.faculty, {}).get("nazwa", "Politechnika Rzeszowska")}
                        for form in card.forms],
@@ -723,11 +726,17 @@ def teacher_json(store: Any, name: str, day: date) -> dict[str, Any] | None:
     """Profil prowadzącego (kliknięcie w nazwisko na karcie przedmiotu): przedmioty w bieżącym semestrze, wszystkie
     przedmioty i konsultacje z kart."""
     from ..answering.people import teachers_card
+    from ..dialog.linker import Pewne, linker_for
 
-    now = teachers_card(f"Jakie przedmioty prowadzi {name} w tym semestrze?", store, None, day)
+    exact = [person for person in store.people() if person[2] == name] if hasattr(store, "people") else []
+    found = linker_for(store).osoby(name) if not exact else None
+    people = exact or ([hit.osoba for hit in found.trafienia] if isinstance(found, Pewne) else [])
+    if len(people) != 1:
+        return None
+    now = teachers_card("", store, None, day, people=people, term="teraz")
     if now is None or len(now.people) != 1:
         return None
-    every = teachers_card(f"Jakie przedmioty prowadzi {now.people[0].full}?", store, None, day)
+    every = teachers_card("", store, None, day, people=people)
     data = teachers_json(now)
     person = data["osoby"][0]
     return {"nazwa": person["nazwa"], "pelna": person["pelna"], "semestr": now.term, "teraz": person["przedmioty"],

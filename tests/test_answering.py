@@ -8,11 +8,11 @@ from prz_asystent.answering.checks import (Metadata, _act_list, check, contains,
                                           partial_conditions)
 from prz_asystent.answering.prompt import Draft, Evidence, Source, partial_string, sources, validity
 from prz_asystent.answering.question import Analysis, Turn, cohort_of, interpret, legal_day
-from prz_asystent.dialog.interpret import TurnDelta
 from prz_asystent.config import Settings
 from prz_asystent.llm import LLMError
 from prz_asystent.retrieval.catalog import Catalog, Entry
 from prz_asystent.retrieval.search import Hit, SearchResult
+from prz_asystent.dialog.rozumienie import Zadanie, Zrozumienie
 
 TODAY = date(2026, 10, 27)
 
@@ -229,8 +229,10 @@ def test_act_list_is_readable_and_short():
 
 
 def rewrite(question: str):
-    """Atrapa interpretera tury: pytanie o przepisy w pełnym brzmieniu (dawniej przepisanie pytania z rozmowy)."""
-    return lambda state, text, profile, history: TurnDelta(intencja="przepisy", pytanie_samodzielne=question)
+    """Zrozumienie wiadomości (atrapa modelu): pytanie o przepisy w pełnym brzmieniu z rozmowy."""
+    from prz_asystent.dialog.rozumienie import Zadanie, Zrozumienie
+
+    return Zrozumienie(rozumiem=question, akt="prosba", zadania=[Zadanie(co="przepisy", pytanie=question)])
 
 
 class FakeLLM:
@@ -238,8 +240,15 @@ class FakeLLM:
 
     def __init__(self, replies: list) -> None:
         self.replies = list(replies)
+        self.understanding = None  # zrozumienie podane w teście (inaczej — taśma z nagraniem Bielika)
 
     def structured(self, messages, schema, **kwargs):
+        if schema.__name__ == "Zrozumienie":  # rozumienie wiadomości: nagranie Bielika (tests/tasma.py)
+            if self.understanding is not None:
+                return self.understanding
+            import tasma
+
+            return tasma.understanding(messages, schema)
         reply = self.replies.pop(0)
         if isinstance(reply, Exception):
             raise reply
@@ -282,7 +291,7 @@ def test_assistant_asks_for_cohort_and_survives_model_errors():
 
     hit = Hit(entry(2, "§2/ust1", "treść"), 1.0, "")
     result = SearchResult("q", TODAY, None, [], [], [hit], [], [], 1.0, {})
-    response = assistant(result, [LLMError("analiza"), LLMError("odpowiedź")]).ask("Pytanie?", TODAY)
+    response = assistant(result, [LLMError("analiza"), LLMError("odpowiedź")]).ask("Czy mogę iść na dziekankę?", TODAY)
     assert response.kind == "blad" and len(response.problems) == 2
 
 
@@ -338,25 +347,36 @@ def test_reply_to_cohort_question_completes_previous_question_and_progress_is_re
     result = SearchResult("q", TODAY, "2024/2025", [], [], [fee], [], [], 3.0, {})
     draft = Draft(przepisy=[Evidence(nr=1, cytat="Budownictwo 3650 3100")], podstawa="pelna",
                   odpowiedz="Opłata za semestr wynosi 3650 zł [1].")
-    helper = assistant(result, [Analysis(), draft])
+    needs = SearchResult("q", TODAY, None, [], [], [], [], [fee], None, {})
+    helper = assistant(result, [Analysis(), Analysis(), draft])
     asked: list[tuple] = []
-    helper.searcher.search = lambda question, day, cohort=None, **options: asked.append((question, cohort)) or result
+    helper.searcher.search = lambda question, day, cohort=None, **options: asked.append((question, cohort)) or (
+        result if cohort else needs)
+    question = "Ile płacę za semestr zaocznego budownictwa?"
+    helper.llm.understanding = Zrozumienie(rozumiem=question, akt="prosba", zadania=[Zadanie(co="przepisy")])
+    first = helper.ask(question, TODAY)
+    assert first.kind == "dopytanie" and first.state.pending is not None
+    # Odpowiedź na dopytanie: model wskazuje pytanie z rozmowy i rocznik z wiadomości (ma w niej oparcie).
+    helper.llm.understanding = Zrozumienie(rozumiem=f"{question} Rocznik 2024/2025.", akt="prosba",
+                                           zadania=[Zadanie(co="przepisy", pytanie=question, rocznik="2024/2025")])
     events: list[tuple[str, dict]] = []
+    response = helper.ask("2024/2025", TODAY, state=first.state,
+                          progress=lambda event, data: events.append((event, data)))
 
-    history = [Turn("Ile płacę za semestr zaocznego budownictwa?", "dopytanie")]
-    response = helper.ask("2024/2025", TODAY, history=history, progress=lambda event, data: events.append((event, data)))
-
-    assert asked == [("Ile płacę za semestr zaocznego budownictwa?", "2024/2025")]
+    # Pytanie z dopytania uzupełnione brzmieniem odpowiedzi (droga prawna dostaje oba), rocznik z wiadomości.
+    assert asked[-1] == ("Ile płacę za semestr zaocznego budownictwa? 2024/2025", "2024/2025")
     assert response.kind == "odpowiedz" and response.cohort == "2024/2025"
     # Etapy dla wskaźnika postępu i kroki rozumowania po kolei; szkic płynie przed kontrolą.
     order = [data.get("nazwa") or data.get("etap") for event, data in events if event in ("etap", "krok")]
     assert order == ["analiza", "analiza", "wyszukiwanie", "wyszukiwanie", "odpowiedz", "szkic", "sprawdzanie",
                      "kontrola"]
     assert "szkic" in [event for event, _ in events]
-    assert [step.stage for step in response.steps] == ["analiza", "wyszukiwanie", "szkic", "kontrola"]
-    assert "Cykl kształcenia: 2024/2025." in response.steps[0].details
-    assert response.steps[2].text == "Opłata za semestr wynosi 3650 zł."  # szkic bez numerów z listy dla modelu
-    assert response.steps[3].details[0] == "Potwierdzone cytaty: 1 z 1 wskazanych przepisów."
+    # Pierwszy krok rozumowania: rozumienie wiadomości (decyzja 5 — „rozumiem” zawsze w „Pokaż rozumowanie”).
+    assert [step.stage for step in response.steps] == ["analiza", "analiza", "wyszukiwanie", "szkic", "kontrola"]
+    assert response.steps[0].title == "Rozumienie wiadomości"
+    assert "Cykl kształcenia: 2024/2025." in response.steps[1].details
+    assert response.steps[3].text == "Opłata za semestr wynosi 3650 zł."  # szkic bez numerów z listy dla modelu
+    assert response.steps[4].details[0] == "Potwierdzone cytaty: 1 z 1 wskazanych przepisów."
 
 
 def test_day_changed_in_app_wins_over_period_carried_from_conversation():
@@ -372,8 +392,7 @@ def test_day_changed_in_app_wins_over_period_carried_from_conversation():
     def run(selected: date, replies: list) -> tuple:
         helper = assistant(result, replies)
         # Interpreter tury (atrapa): pytanie o przepisy z okresem przeniesionym z rozmowy.
-        helper.interpreter = lambda state, text, profile, history: TurnDelta(intencja="przepisy",
-                                                                             pytanie_samodzielne=carried)
+        helper.llm.understanding = rewrite(carried)
         searched: list[tuple] = []
         helper.searcher.search = lambda question, day, cohort=None: searched.append((question, day)) or result
         return helper.ask("Ile wynosi stypendium rektora", selected, history=history), searched
@@ -885,7 +904,7 @@ def test_rewritten_question_keeps_the_periods_the_person_named():
     hit = porozumienie(1, "zimowym 2024/2025", 1300, date(2024, 10, 1), date(2025, 3, 1))
     draft = Draft(przepisy=[], podstawa="brak", odpowiedz="Nie ma danych.")
     helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}), [Analysis(), draft])
-    helper.interpreter = rewrite("Jakie są różnice w stypendium w roku 2024/2025 w porównaniu do 2023/2024?")
+    helper.llm.understanding = rewrite("Jakie są różnice w stypendium w roku 2024/2025 w porównaniu do 2023/2024?")
     history = [Turn("Ile kosztuje informatyka?", "odpowiedz", "3870 zł.", date(2026, 11, 8))]
     response = helper.ask("Porównaj stypendium rektora w 2024 i 2025 roku", date(2026, 11, 8), history=history)
     assert response.asked == "Porównaj stypendium rektora w 2024 i 2025 roku"
@@ -967,7 +986,7 @@ def test_conversation_keeps_relative_comparison_when_rewrite_turns_it_into_years
     history = [Turn("Ile wynosi stypendium rektora?", "odpowiedz", "1400 zł.", date(2026, 11, 8))]
     # Dopowiedzenie: przepisanie dodaje temat, ale zamienia „teraz a rok wcześniej” na lata — okresy z jej słów.
     helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}), [Analysis(), draft, draft])
-    helper.interpreter = rewrite("Ile wynosi stypendium rektora w roku 2026 i 2025?")
+    helper.llm.understanding = rewrite("Ile wynosi stypendium rektora w roku 2026 i 2025?")
     response = helper.ask("A teraz a rok wcześniej?", date(2026, 11, 8), history=history)
     assert response.asked == "Ile wynosi stypendium rektora w roku 2026 i 2025?"
     assert [period.label for period in response.periods] == [
@@ -975,7 +994,7 @@ def test_conversation_keeps_relative_comparison_when_rewrite_turns_it_into_years
         "semestr zimowy 2026/2027 (obecnie)"]
     # Pytanie z własnym tematem: przepisanie zmieniające okresy jest cofane.
     helper = assistant(SearchResult("q", TODAY, None, [], [], [hit], [], [], 3.0, {}), [Analysis(), draft, draft])
-    helper.interpreter = rewrite("Ile wynosi stypendium rektora w 2026/2027 i 2025/2026?")
+    helper.llm.understanding = rewrite("Ile wynosi stypendium rektora w 2026/2027 i 2025/2026?")
     response = helper.ask("Ile wynosi stypendium rektora teraz a rok wcześniej?", date(2026, 11, 8), history=history)
     assert response.asked == "Ile wynosi stypendium rektora teraz a rok wcześniej?" and len(response.periods) == 3
 

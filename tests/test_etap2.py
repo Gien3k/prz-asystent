@@ -27,22 +27,6 @@ from prz_asystent.profile import Profile  # noqa: E402
 needs_data = pytest.mark.skipif(not DATA, reason="brak data/studia.sqlite albo data/korpus.sqlite")
 
 
-def test_rozpoznanie_pytan_do_narzedzi() -> None:
-    assert tools.asks_fail("co jeśli nie zdam analizy statystycznej i drzew decyzyjnych?")
-    assert tools.asks_fail("mam warunek z fizyki 1 i matematyki 2") and tools.asks_fail("Kalkulator: co jeśli nie zdam?")
-    assert not tools.asks_fail("Jak zaliczyć bazy danych?")
-    assert tools.asks_content("gdzie na moim kierunku jest Python?")
-    assert tools.asks_content("na jakich przedmiotach są sieci neuronowe?")
-    assert tools.asks_content("Na jakim kierunku na PRz jest Docker?")
-    assert not tools.asks_content("Gdzie jest dziekanat Wydziału Zarządzania?")
-    assert not tools.asks_content("Gdzie znajdę wniosek o urlop?")
-    assert tools.asks_compare("jaką specjalność wybrać?") and tools.asks_compare("Porównaj specjalności na informatyce")
-    assert tools.asks_compare("czym różnią się specjalności na moim kierunku?")
-    assert tools.asks_compare("Jakie mam przedmioty do wyboru i czym się różnią?")
-    # Wybór specjalności przyciskiem pod listą zajęć to nie prośba o porównanie.
-    assert not tools.asks_compare("Jakie mam zajęcia w tym semestrze (specjalność: Awionika)?")
-
-
 def test_suma_kalkulatora_i_limit_dlugu() -> None:
     data = {"limit": 8, "przedmioty": [
         {"nazwa": "A", "ects": 5, "oplata": 690.0, "kontynuacja": None, "wybrany": True},

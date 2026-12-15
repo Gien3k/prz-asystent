@@ -60,6 +60,9 @@ def main(argv: list[str] | None = None) -> int:
     outcomes.add_argument("--wydzialy", nargs="*", default=None, help="kody wydziałów w KRK albo skróty")
     outcomes.add_argument("--limit", type=int, default=None, help="najwyżej tyle nowych pobrań")
     commands.add_parser("buduj", help="zbuduj data/studia.sqlite z pobranych plików")
+    titles = commands.add_parser("tytuly", help="tytuły formularzy wzięte z nazw plików: propozycje Bielika do "
+                                                "corpus/formularze-tytuly.yaml (przegląd) albo --zastosuj")
+    titles.add_argument("--zastosuj", action="store_true", help="nałóż tytuły na magazyn (bez przebudowy)")
     commands.add_parser("powiazania", help="powiąż zagadnienia dyplomowe z przedmiotami kierunków (trener obrony)")
     show = commands.add_parser("pokaz", help="programy, bloki i przedmioty kierunku")
     show.add_argument("kierunek")
@@ -138,6 +141,24 @@ def main(argv: list[str] | None = None) -> int:
         return build_mapping()
     if args.command == "powiazania":
         return link_topics()
+    if args.command == "tytuly":
+        from ..config import Settings
+        from . import tytuly
+
+        settings = Settings()
+        if args.zastosuj:
+            print(f"Tytuły do wyświetlania: {tytuly.apply(settings.studia_db)} formularzy")
+            return 0
+        from ..llm import LLMClient
+
+        rows = tytuly.candidates(settings.studia_db)
+        llm = LLMClient(settings)
+        proposals = tytuly.propose(llm, rows)
+        tytuly.write(proposals)
+        changed = sum(item["tytul"] != item["bylo"] for item in proposals)
+        print(f"Tytułów z nazw plików: {len(rows)}, zmienionych przez model: {changed} → {tytuly.TITLES_PATH} "
+              f"(koszt ok. {llm.usage.cost_usd(settings.llm_price_usd_per_mtok):.3f} USD)")
+        return 0
     if args.command == "buduj":
         from .budowa import build
 

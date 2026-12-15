@@ -1,0 +1,28 @@
+# Inne osoby w rozmowie (pole „kto” zrozumienia: „współlokator”, „mojej siostry”) — lemat do tekstu odpowiedzi
+# („Twoja siostra”), dopełniacz do przycisków („Wróć do kierunku siostry”) i rodzaj gramatyczny. Wzmiankę z wiadomości
+# łączy z lematem `dialog/jezyk.osoba` (początek wyrazu bez znaków diakrytycznych).
+osoby:
+  - {lemat: współlokatorka, dopelniacz: współlokatorki, rodzaj: f, poczatki: [wspollokatork, wspolokatork]}
+  - {lemat: współlokator, dopelniacz: współlokatora, rodzaj: m, poczatki: [wspollokator, wspolokator]}
+  - {lemat: współmieszkanka, dopelniacz: współmieszkanki, rodzaj: f, poczatki: [wspolmieszkank]}
+  - {lemat: współmieszkaniec, dopelniacz: współmieszkańca, rodzaj: m, poczatki: [wspolmieszka]}
+  - {lemat: koleżanka, dopelniacz: koleżanki, rodzaj: f, poczatki: [kolezank]}
+  - {lemat: kolega, dopelniacz: kolegi, rodzaj: m, poczatki: [koleg, koledz]}
+  - {lemat: znajoma, dopelniacz: znajomej, rodzaj: f, poczatki: [znajoma, znajomej]}
+  - {lemat: znajomy, dopelniacz: znajomego, rodzaj: m, poczatki: [znajom]}
+  - {lemat: przyjaciółka, dopelniacz: przyjaciółki, rodzaj: f, poczatki: [przyjaciolk]}
+  - {lemat: przyjaciel, dopelniacz: przyjaciela, rodzaj: m, poczatki: [przyjaci]}
+  - {lemat: ziomek, dopelniacz: ziomka, rodzaj: m, poczatki: [ziom]}
+  - {lemat: dziewczyna, dopelniacz: dziewczyny, rodzaj: f, poczatki: [dziewczyn]}
+  - {lemat: chłopak, dopelniacz: chłopaka, rodzaj: m, poczatki: [chlopa]}
+  - {lemat: kuzynka, dopelniacz: kuzynki, rodzaj: f, poczatki: [kuzynk]}
+  - {lemat: kuzyn, dopelniacz: kuzyna, rodzaj: m, poczatki: [kuzyn]}
+  - {lemat: partnerka, dopelniacz: partnerki, rodzaj: f, poczatki: [partnerk, partnerce]}
+  - {lemat: partner, dopelniacz: partnera, rodzaj: m, poczatki: [partner]}
+  - {lemat: brat, dopelniacz: brata, rodzaj: m, poczatki: [brat]}
+  - {lemat: siostra, dopelniacz: siostry, rodzaj: f, poczatki: [siostr]}
+  - {lemat: syn, dopelniacz: syna, rodzaj: m, poczatki: [syn]}
+  - {lemat: córka, dopelniacz: córki, rodzaj: f, poczatki: [cork, corce]}
+  - {lemat: mąż, dopelniacz: męża, rodzaj: m, poczatki: [maz, meza]}
+  - {lemat: żona, dopelniacz: żony, rodzaj: f, poczatki: [zon]}
+  - {lemat: ta osoba, dopelniacz: tej osoby, rodzaj: null, poczatki: [ktos, kogos, komus]}

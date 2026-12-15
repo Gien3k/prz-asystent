@@ -188,8 +188,9 @@
   zakres: przedmioty osoby z kart (nazwisko, tytuł zawęża osoby o tym samym nazwisku)
 - id: S026
   pytanie: Kto prowadzi historię matematyki?
-  karta: prowadzacy
-  przedmiot: Przedmiot wybieralny II - Historia matematyki
+  # Od 11.11.2026 (operacja „kto_prowadzi”, reports/plan-prawdziwe-ai.md): karta przedmiotu z koordynatorem — edycja,
+  # która teraz jest na semestrze przedmiotu — zamiast dawnej karty „Prowadzący”.
+  karta: Przedmiot wybieralny II - Historia matematyki
   kluczowe: [Górnicki]
   zakres: prowadzący przedmiotu bez kierunku w pytaniu i profilu
 - id: S027

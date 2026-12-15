@@ -171,7 +171,7 @@ def form_choices(found: Studies, programs: Studia, row: ProgramRow) -> list[Choi
             for form in sorted(others)]
 
 
-def person_clarification(people: list[tuple[str, str, str]], intent: str = "przedmioty_osoby",
+def person_clarification(people: list[tuple[str, str, str]], intent: str = "zajecia_osoby",
                          term: str | None = None) -> Clarification | None:
     """Kilka osób o nazwisku z pytania (bez imienia, które by je rozróżniło): przyciski z osobami."""
     if len(people) < 2:

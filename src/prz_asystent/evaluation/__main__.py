@@ -62,11 +62,53 @@ def main(argv: list[str] | None = None) -> int:
     paraphrases = commands.add_parser("parafrazy", help="audyt parafraz: intencje w wielu sformułowaniach, z Bielikiem")
     paraphrases.add_argument("--kontrola", action="store_true", help="zbiór kontrolny (bez dopasowywania kodu)")
     commands.add_parser("rozmowy", help="audyt rozmów wieloturowych (dialogi D1–D12 i pytania łączone), z Bielikiem")
+    commands.add_parser("przeglad", help="przegląd ręczny 30 rozmów z ostatnich przebiegów (bez modelu)")
+    record = commands.add_parser("nagraj", help="nagranie taśmy rozumienia dla pytest (prawdziwy Bielik)")
+    record.add_argument("testy", nargs="*", help="pliki testów (domyślnie wszystkie)")
+    understanding = commands.add_parser("rozumienie", help="zbiór rozumienia eval/rozumienie.yaml")
+    understanding.add_argument("--zaburzenia", action="store_true", help="dopisz przypadki z generatora zaburzeń")
+    understanding.add_argument("--sprawdz", action="store_true", help="tylko kontrola zbioru")
+    understanding.add_argument("--czesc", choices=["K", "S"], default=None, help="tylko część kontrolna albo strojeniowa")
+    understanding.add_argument("--tylko", default=None, help="wyrażenie regularne identyfikatorów przypadków")
+    understanding.add_argument("--przelicz", default=None, help="porównaj od nowa zapisany przebieg (plik .jsonl)")
+    understanding.add_argument("--szkielety", nargs="+", default=None,
+                               help="zbuduj pamięć szkieletów z przebiegów (pliki .jsonl ewaluacji rozumienia)")
+    skeletons = commands.add_parser("szkielety", help="pamięć szkieletów: propozycje wpisów z dziennika produkcji")
+    skeletons.add_argument("--z-dziennika", nargs="*", default=None, help="pliki data/logs/rozumienie-*.jsonl")
+    understanding.add_argument("--bank", nargs="?", const="", default=None,
+                               help="zbuduj bank przykładów (opcjonalnie: przebieg .jsonl z `rozumiem` modelu)")
     args = parser.parse_args(argv)
+    if args.command == "szkielety":
+        from .rozumienie import from_log
+
+        logs = args.z_dziennika or sorted(str(path) for path in Path("data/logs").glob("rozumienie-*.jsonl"))
+        return from_log([Path(path) for path in logs])
+    if args.command == "rozumienie" and args.szkielety:
+        from .rozumienie import build_skeletons
+
+        return build_skeletons([Path(path) for path in args.szkielety])
+    if args.command == "rozumienie" and args.bank is not None:
+        from .rozumienie import build_bank
+
+        return build_bank(Path(args.bank) if args.bank else None)
+    if args.command == "rozumienie" and args.przelicz:
+        from .rozumienie import rescore
+
+        return rescore(Path(args.przelicz))
+    if args.command == "nagraj":
+        return record_tape(args.testy)
+    if args.command == "rozumienie":
+        from .rozumienie import main as understanding_main
+
+        return understanding_main(perturb=args.zaburzenia, check_only=args.sprawdz, part=args.czesc, only=args.tylko)
     if args.command == "rozmowy":
         from .rozmowy import main as conversations_main
 
         return conversations_main()
+    if args.command == "przeglad":
+        from .przeglad import main as review_main
+
+        return review_main()
     if args.command == "parafrazy":
         from .parafrazy import main as paraphrases_main
 
@@ -84,6 +126,21 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "freeze":
         return freeze(db)
     return run(db, args.system, args.split)
+
+
+def record_tape(tests: list[str]) -> int:
+    """Taśma rozumienia (tests/data/tasmy/rozumienie.jsonl): testy z `TASMA_NAGRAJ=1` — brakujące wpisy pisze prawdziwy
+    Bielik (temperatura 0, pamięć podręczna). Jeden proces modeli naraz; KRK bez pobierania w locie."""
+    import os
+    import subprocess
+
+    tape = Path("tests/data/tasmy/rozumienie.jsonl")
+    before = len(tape.read_text(encoding="utf-8").splitlines()) if tape.exists() else 0
+    env = {**os.environ, "TASMA_NAGRAJ": "1", "KRK_ON_DEMAND": "false"}
+    result = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", *tests], env=env)
+    after = len(tape.read_text(encoding="utf-8").splitlines()) if tape.exists() else 0
+    print(f"Taśma rozumienia: {after} wpisów (nowych {after - before}) → {tape}")
+    return result.returncode
 
 
 def freeze(db: sqlite3.Connection) -> int:

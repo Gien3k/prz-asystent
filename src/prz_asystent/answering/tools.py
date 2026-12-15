@@ -20,7 +20,7 @@ from datetime import date
 from functools import lru_cache
 from typing import Any
 
-from ..programs.match import Studies, matching_courses, programs_for, speciality_core, without_program
+from ..programs.match import Studies, programs_for, speciality_core, without_program
 from ..retrieval.catalog import Catalog, Entry
 from ..studia.store import CourseRow, ProgramRow, Studia, _connect
 from . import fees
@@ -34,37 +34,9 @@ LEVELS = {"pierwszego stopnia": "I st.", "drugiego stopnia": "II st."}
 CALC_RULES = (("regulamin-studiow", "§42/ust2"), ("regulamin-studiow", "§42/ust3"), ("regulamin-studiow", "§42/ust9"),
               ("zasady-oplat", "§16"))
 
-_FAIL = re.compile(r"\bco\s+(?:je[śs]li|jak|gdy|będzie|mnie\s+czeka|się\s+stanie|grozi)\b[^?]*\b(?:nie\s+zda|nie\s+zalicz"
-                   r"|oblej|obla|uwal)\w*|\bmam\s+warun\w*\s+z\b|\bkalkulator\w*|\b(?:nie\s+zda(?:m|łem|łam)|oblał[ae]m"
-                   r"|uwalił[ae]m)\b[^?]*\bco\b|\bdług\w*\s+ECTS\b.*\b(?:ile|limit|mogę)", re.IGNORECASE)
-_CONTENT = re.compile(r"\bgdzie\b[^?]{0,60}\b(?:jest|są|będzie|uczą|ucz[ęy]\s+się|naucz\w*|mam)\b"
-                      r"|\bna\s+(?:jakich|których|jakim|którym)\s+(?:przedmio|zajęci)\w*"
-                      r"|\b(?:jakie|które|jaki|który)\s+przedmio\w*\s+(?:uczą|uczy|dotycz|obejmuj|zawiera)\w*"
-                      r"|\bczego\s+(?:się\s+)?naucz\w*\s+o\b|\bna\s+(?:jakim|którym|jakich|których)\s+kierunk\w*",
-                      re.IGNORECASE)
-_EVERYWHERE = re.compile(r"\bna\s+(?:jakim|którym|jakich|których)\s+kierunk\w*|\bna\s+PRz\b|\bna\s+politechnice\b",
-                         re.IGNORECASE)
-_COMPARE = re.compile(r"\bspecjalnoś\w*\b[^?:]*\b(?:porówn|różni|wybra|wybier|lepsz)\w*"
-                      r"|\b(?:porówn|różni|wybra|wybier)\w*\b[^?:]*\bspecjalnoś\w*"
-                      r"|\b(?:jak[aąi]|któr[aąe]|jakie\s+są)\s+specjalnoś\w*", re.IGNORECASE)
 _ELECTIVES = re.compile(r"\b(?:do\s+wyboru|obieraln\w*|wybieraln\w*)\b", re.IGNORECASE)
 _ASK_WORDS = {"gdzie", "kieru", "moim", "mojej", "moich", "naucz", "nauce", "ucza", "uczą", "jest", "bedzi", "będzi",
               "polit", "jakim", "ktory", "który", "jakic", "czego", "temat", "zagad", "cos", "coś"}
-
-
-def asks_fail(question: str) -> bool:
-    return bool(_FAIL.search(question))
-
-
-def asks_content(question: str) -> bool:
-    return bool(_CONTENT.search(question)) and not re.search(r"\bformularz|\bwnios|\bpodani|\bdziekanat", question, re.I)
-
-
-def asks_compare(question: str) -> bool:
-    if re.search(r"\(specjalność:", question):  # wybór specjalności przyciskiem — to pytanie o listę zajęć
-        return False
-    return bool(_COMPARE.search(question)) or bool(_ELECTIVES.search(question) and re.search(
-        r"\bczym\b|\bróżni\w*|\bporówn\w*|\bjakie\s+(?:mam|są)\b", question, re.IGNORECASE))
 
 
 def _program(store: Studia, found: Studies) -> ProgramRow | None:
@@ -137,9 +109,7 @@ def calculator(store: Studia, catalog: Catalog, found: Studies, day: date, quest
     later = [course for course in row.courses_in(found.block) if course.semester == number + 1]
     rates = fees.rates(catalog, row.cycle) if row.cycle not in fees.OLD_CYCLES else None
     rate = rates.of(row.faculty) if rates is not None and row.form == "stacjonarne" else None
-    chosen = chosen_names if chosen_names is not None else (
-        {course.name for course in matching_courses(question, replace(row, courses=list(courses.values())),
-                                                    exclude=found.name)} if question else set())
+    chosen = chosen_names or set()  # przedmioty wskazane przez operację (linker albo odwołanie)
     items = []
     for course in courses.values():
         items.append({**_course(course), "oplata": round(course.hours * rate, 2) if rate else None,
@@ -324,7 +294,7 @@ def linked_topics(store: Studia, code: str, level: str | None) -> dict[int, list
 def _terms(question: str, exclude: str | None) -> list[str]:
     from ..programs.match import without_study_period
 
-    text = re.sub(_EVERYWHERE, " ", without_study_period(without_program(question, exclude)))
+    text = without_study_period(without_program(question, exclude))
     text = re.sub(r"\b(?:rocznik\w*|cykl\w*)?\s*20\d{2}\s*/\s*(?:20)?\d{2}|\b(?:I{1,3}|IV|V)\b|\bstopni\w*|\brocznik\w*"
                   r"|\b(?:nie)?stacjonarn\w*", " ", text)
     words = [word for word in _content_words(text, None) if word[:5] not in _ASK_WORDS and word not in _ASK_WORDS]
@@ -342,7 +312,7 @@ def _teacher(store: Studia, mk: str, cycle: str) -> str | None:
 def content_search(question: str, store: Studia, found: Studies, limit: int = 8) -> dict[str, Any] | None:
     """„Gdzie na moim kierunku jest Python?” — przedmioty programu osoby (albo kierunku z pytania), w których nazwie
     albo treściach, celach i efektach karty jest temat; „na jakim kierunku…” — cała baza (najnowszy cykl)."""
-    everywhere = bool(_EVERYWHERE.search(question)) or not found.name
+    everywhere = not found.name  # bez kierunku w rozmowie — cała baza (najnowszy cykl każdego kierunku)
     words = _terms(question, found.name)
     if not words:
         return None
@@ -514,20 +484,17 @@ class ToolAnswer:
 
 def answer(question: str, store: Studia, catalog: Catalog, found: Studies, day: date, tool: str | None = None,
            semester: int | None = None, chosen: set[str] | None = None) -> ToolAnswer | None:
-    """Narzędzie dla pytania; None — pytanie nie jest do narzędzia albo brakuje danych (zwykła droga odpowiedzi).
-    `tool` (kalkulator | specjalnosci | tresci), `semester`, `chosen`: wskazane w rozmowie (resolver)."""
-    if (tool == "kalkulator" if tool else asks_fail(question)) and found.name:
-        from .studies import asked_semester
-
-        number = semester if tool else asked_semester(question)
-        data = calculator(store, catalog, found, day, question if chosen is None else "", number, chosen)
+    """Narzędzie wskazane przez operację rozmowy (`tool`: kalkulator | specjalnosci | tresci); None — brak danych.
+    `question`: przy treściach kształcenia — temat od osoby, przy specjalnościach — temat („obieralne”)."""
+    if tool == "kalkulator" and found.name:
+        data = calculator(store, catalog, found, day, "", semester, chosen)
         if data is not None:
             return ToolAnswer(calculator_text(data), data, calc_entries(catalog, day))
-    if (tool == "specjalnosci" if tool else asks_compare(question)) and found.name:
+    if tool == "specjalnosci" and found.name:
         data = compare(store, found, day, question)
         if data is not None:
             return ToolAnswer(compare_text(data), data)
-    if tool == "tresci" if tool else asks_content(question):
+    if tool == "tresci":
         data = content_search(question, store, found)
         if data is not None and (data["wyniki"] or data["kierunki"]):
             return ToolAnswer(content_text(data), data)

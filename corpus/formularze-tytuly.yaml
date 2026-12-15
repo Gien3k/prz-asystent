@@ -1,0 +1,166 @@
+# Tytuły formularzy do wyświetlania (reports/plan-prawdziwe-ai.md, 7.2): tytuły wzięte z nazw plików po
+# normalizacji Bielikiem i przeglądzie. `bylo` — tytuł z wykazu wydziału, `tytul` — do wyświetlania.
+# Nakładane przy `studia buduj` albo `studia tytuly --zastosuj` (kolumna formularze.tytul_wyswietlany).
+tytuly:
+- plik: 03_wniosek_o_egzamin_komisyjny_260109_2.docx
+  bylo: Wniosek o egzamin komisyjny
+  tytul: Wniosek o egzamin komisyjny
+- plik: 12_wniosek_o_ponowne_rozpatrzenie_sprawy_260109_2.docx
+  bylo: Wniosek o ponowne rozpatrzenie sprawy
+  tytul: Wniosek o ponowne rozpatrzenie sprawy
+- plik: wniosek_dopuszczenie_do_egzaminu_dyplomowego_250409.pdf
+  bylo: Wniosek o dopuszczenie do egzaminu dyplomowego
+  tytul: Wniosek o dopuszczenie do egzaminu dyplomowego
+- plik: wniosek_o_dopuszczenie_do_obrony_pracy_dyplomowej_251217a.pdf
+  bylo: Wniosek o dopuszczenie do obrony pracy dyplomowej
+  tytul: Wniosek o dopuszczenie do obrony pracy dyplomowej
+- plik: wniosek_o_egzamin_komisyjny.docx
+  bylo: Wniosek o egzamin komisyjny
+  tytul: Wniosek o egzamin komisyjny
+- plik: wniosek_o_ponowne_rozpatrzenie_sprawy.docx
+  bylo: Wniosek o ponowne rozpatrzenie sprawy
+  tytul: Wniosek o ponowne rozpatrzenie sprawy
+- plik: wniosek_o_urlop.docx
+  bylo: Wniosek o urlop
+  tytul: Wniosek o urlop
+- plik: wniosek_o_wydanie_duplikatu_dyplomu_skladany_przez_absolwenta.docx
+  bylo: Wniosek o wydanie duplikatu dyplomu składany przez absolwenta
+  tytul: Wniosek o wydanie duplikatu dyplomu składany przez absolwenta
+- plik: wniosek_o_wydanie_zaswiadczenia_na_wzorze_ustalonym_przez_inny_podmiot_niz_uczelnia.docx
+  bylo: Wniosek o wydanie zaświadczenia na wzorze ustalonym przez inny podmiot niż Uczelnia
+  tytul: Wniosek o wydanie zaświadczenia na wzorze ustalonym przez inny podmiot niż Uczelnia
+- plik: wniosek_o_zmiane_tematu_pracy_dyplomowej.docx
+  bylo: Wniosek o zmianę tematu pracy dyplomowej
+  tytul: Wniosek o zmianę tematu pracy dyplomowej
+- plik: wniosek_o_zwolnienie_z_oplat_jm_rektor.docx
+  bylo: Wniosek o zwolnienie z opłat JM Rektor
+  tytul: Wniosek o zwolnienie z opłat JM Rektor
+- plik: bw_informacja_o_praktykancie.doc
+  bylo: Informacja o praktykancie
+  tytul: Informacja o praktykancie
+- plik: prosba_o_wczesniejsze_odbycie_praktyki.docx
+  bylo: Prosba o wczesniejsze odbycie praktyki
+  tytul: Prośba o wcześniejsze odbycie praktyki
+- plik: skierowanie_na_praktyki.docx
+  bylo: Skierowanie
+  tytul: Skierowanie
+- plik: zalacznik_nr_1_do_zarzadzenia_nr_39-skierowanie.docx
+  bylo: Skierowanie
+  tytul: Skierowanie
+- plik: zalacznik_nr_1_do_zarzadzenia_nr_39_-_skierowanie_pl.docx
+  bylo: Skierowanie
+  tytul: Skierowanie
+- plik: ipb_informacja_o_praktykancie.docx
+  bylo: Informacja o praktykancie
+  tytul: Informacja o praktykancie
+- plik: informacja_o_praktykancie.doc
+  bylo: Informacja o praktykancie
+  tytul: Informacja o praktykancie
+- plik: formularz_oceny_miejsca_odbywania_praktyk_z1.pdf
+  bylo: Formularz oceny miejsca odbywania praktyk Z1
+  tytul: Formularz oceny miejsca odbywania praktyk Z1
+- plik: zaswiadczenie_o_odbyciu_praktyki_zawodowej.docx
+  bylo: Zaswiadczenie o odbyciu praktyki zawodowej
+  tytul: Zaświadczenie o odbyciu praktyki zawodowej
+- plik: sprawozdanie_z_odbycia_praktyk_studenckich.doc
+  bylo: Sprawozdanie z odbycia praktyk studenckich
+  tytul: Sprawozdanie z odbycia praktyk studenckich
+- plik: ocena_praktykanta_przez_opiekuna_praktyk_z3.pdf
+  bylo: Ocena praktykanta przez opiekuna praktyk Z3
+  tytul: Ocena praktykanta przez opiekuna praktyk Z3
+- plik: ocena_praktykanta_przez_kierownika_praktyk_z2.pdf
+  bylo: Ocena praktykanta przez kierownika praktyk Z2
+  tytul: Ocena praktykanta przez kierownika praktyk Z2
+- plik: skierowanie_nowe72.docx
+  bylo: Skierowanie
+  tytul: Skierowanie
+- plik: wniosek_o_wydanie_dyplomu_2022_di-1.doc
+  bylo: Wniosek o wydanie dyplomu
+  tytul: Wniosek o wydanie dyplomu
+- plik: podanie_o_indywidualna_organizacje_studiow_-_pdf_18.pdf
+  bylo: Podanie o indywidualna organizacje studiow pdf
+  tytul: Podanie o indywidualną organizację studiów
+- plik: odwolanie_od_rozstrzygniecia.docx
+  bylo: Odwolanie od rozstrzygniecia
+  tytul: Odwołanie od rozstrzygnięcia
+- plik: oswiadczenie_o_rezygnacji_ze_studiow.docx
+  bylo: Oswiadczenie o rezygnacji ze studiow
+  tytul: Oświadczenie o rezygnacji ze studiów
+- plik: oswiadczenie_o_zrzeczeniu_sie_prawa_do_odwolania.docx
+  bylo: Oswiadczenie o zrzeczeniu sie prawa do odwolania
+  tytul: Oświadczenie o zrzeczeniu się prawa do odwołania
+- plik: wniosek_o_powtarzanie_zajec.docx
+  bylo: Wniosek o powtarzanie zajec
+  tytul: Wniosek o powtarzanie zajęć
+- plik: wniosek_o_przedluzenie_terminu_na_zlozenie_pracy_dyplomowej.docx
+  bylo: Wniosek o przedluzenie terminu na zlozenie pracy dyplomowej
+  tytul: Wniosek o przedłużenie terminu na złożenie pracy dyplomowej
+- plik: wniosek_o_przeniesienie_zmiane_kierunku.docx
+  bylo: Wniosek o przeniesienie zmiane kierunku
+  tytul: Wniosek o przeniesienie albo zmianę kierunku
+- plik: wniosek_o_rejestracje_z_dlugiem_dopuszczalnym.docx
+  bylo: Wniosek o rejestracje z dlugiem dopuszczalnym
+  tytul: Wniosek o rejestrację z długiem dopuszczalnym
+- plik: wniosek_o_rozlozenie_oplaty_na_raty.docx
+  bylo: Wniosek o rozlozenie oplaty na raty
+  tytul: Wniosek o rozłożenie opłaty na raty
+- plik: wniosek_o_wydanie_zaswiadczenia_na_wzorze_wynikajacym_z_rozporzadzenia_cudz.docx
+  bylo: Wniosek o wydanie zaswiadczenia na wzorze wynikajacym z rozporzadzenia cudz
+  tytul: Wniosek o wydanie zaświadczenia na wzorze wynikającym z rozporządzenia (dla cudzoziemców)
+- plik: wniosek_o_wydanie_zaswiadczenia_o_przebiegu_lub_ukonczeniu_studiow.docx
+  bylo: Wniosek o wydanie zaswiadczenia o przebiegu lub ukonczeniu studiow
+  tytul: Wniosek o wydanie zaświadczenia o przebiegu lub ukończeniu studiów
+- plik: wniosek_o_wznowienie_studiow.docx
+  bylo: Wniosek o wznowienie studiow
+  tytul: Wniosek o wznowienie studiów
+- plik: wniosek_o_zmiane_danych_osobowych.docx
+  bylo: Wniosek o zmiane danych osobowych
+  tytul: Wniosek o zmianę danych osobowych
+- plik: wniosek_o_zwrot_oplaty.docx
+  bylo: Wniosek o zwrot oplaty
+  tytul: Wniosek o zwrot opłaty
+- plik: wniosek_w_sprawie_uwierzytelnienia_dokumentow.doc
+  bylo: Wniosek w sprawie uwierzytelnienia dokumentow
+  tytul: Wniosek w sprawie uwierzytelnienia dokumentów
+- plik: dyplom_-_wniosek_o_dodatkowy_odpis_2021_absolwent_4.doc
+  bylo: (dla absolwenta).
+  tytul: Wniosek o dodatkowy odpis dyplomu (dla absolwenta)
+- plik: zal_deklaracja_badanie_losow_absolwentow.docx
+  bylo: Deklaracja
+  tytul: Deklaracja
+- plik: szablon_pracy_dyplomowej_2025-1.pdf
+  bylo: Szablon pracy dyplomowej pdf
+  tytul: Szablon pracy dyplomowej
+- plik: zal_22_wniosek__stypendium_dla_studenta_drugiego_kolejnych_lat.docx
+  bylo: Wniosek o przyznanie stypendium dla studenta drugiego i kolejnych lat
+  tytul: Wniosek o przyznanie stypendium dla studenta drugiego i kolejnych lat
+- plik: zal_1wniosek_stypendium_dla_studenta_pierwszego_roku.docx
+  bylo: Wniosek o przyznanie stypendium dla studenta pierwszego roku
+  tytul: Wniosek o przyznanie stypendium dla studenta pierwszego roku
+- plik: podanie_o_zwrot_nadplaty_za_czesne.docx
+  bylo: Podanie o zwrot nadpłaty za czesne
+  tytul: Podanie o zwrot nadpłaty za czesne
+- plik: podanie_o_przeprowadzenie_zaliczenia_komisyjnego.docx
+  bylo: Podanie o przeprowadzenie zaliczenia komisyjnego
+  tytul: Podanie o przeprowadzenie zaliczenia komisyjnego
+- plik: wniosek_o_egzamin_komisyjny-1.docx
+  bylo: Wniosek o egzamin komisyjny
+  tytul: Wniosek o egzamin komisyjny
+- plik: karta_przebiegu_realizacji_pracy_przejsciowej.doc
+  bylo: Karta przebiegu realizacji pracy przejściowej
+  tytul: Karta przebiegu realizacji pracy przejściowej
+- plik: oswiadczenie_o_samodzielnym_wykonaniu_pracy_dyplomowej.pdf
+  bylo: Oświadczenie o samodzielnym wykonaniu pracy dyplomowej
+  tytul: Oświadczenie o samodzielnym wykonaniu pracy dyplomowej
+- plik: szablon_pracy_dyplomowej_word.docx
+  bylo: Szablon pracy dyplomowej Microsoft Word
+  tytul: Szablon pracy dyplomowej Microsoft Word
+- plik: wniosek_o_wydanie_dodatkowego_odpisu_dyplomu_lub_suplementu_w_jezyku_obcym.pdf
+  bylo: Wniosek o wydanie dodatkowego odpisu dyplomu lub suplementu w języku obcym
+  tytul: Wniosek o wydanie dodatkowego odpisu dyplomu lub suplementu w języku obcym
+- plik: wniosek_o_wydanie_kompletu_dyplomu-bezplatne.pdf
+  bylo: Wniosek o wydanie kompletu dyplomu
+  tytul: Wniosek o wydanie kompletu dyplomu
+- plik: wzor_tabeli_-_wykaz_obszarow_i_narzedzi_genai_wykorzystanych_przez_autora_w_trakcie_wykonywania_pracy_dyplomowej.pdf
+  bylo: Wykaz obszarów i narzędzi GenAI wykorzystanych przez autora w trakcie wykonywania pracy dyplomowej
+  tytul: Wykaz obszarów i narzędzi GenAI wykorzystanych przez autora w trakcie wykonywania pracy dyplomowej

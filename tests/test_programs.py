@@ -5,7 +5,8 @@ i przedmiotów. Testy na prawdziwych danych (WEiI, WMiFS) działają, gdy baza m
 import pytest
 
 from prz_asystent.programs.__main__ import faculty_name, resolution_info
-from prz_asystent.programs.match import Studies, matching_courses, mentioned_programs, studies, without_program
+from prz_asystent.dialog.linker import Brak, Linker, ZakresSzukania
+from prz_asystent.programs.match import Studies, mentioned_programs, studies, without_program
 from prz_asystent.programs.parse import ELECTIVE, parse_courses, parse_program
 from prz_asystent.studia.store import STUDIA_PATH, CourseRow, ProgramRow
 from prz_asystent.studia.store import Studia as Programs
@@ -153,12 +154,17 @@ def test_programme_and_course_matching():
     assert mentioned_programs("Ile kosztuje warunek na zaocznej matematyce?", store) == ["Matematyka"]
     assert without_program("Analizy matematycznej 1 na matematyce I stopnia", "Matematyka").split() == [
         "Analizy", "matematycznej", "1", "I", "stopnia"]
-    names = lambda question, row, exclude=None: [c.name for c in matching_courses(question, row, exclude)]  # noqa: E731
-    assert names("powtarzanie matematyki", informatics) == ["Analiza matematyczna i algebra liniowa",
-                                                           "Matematyka dyskretna"]
-    assert names("warunek z baz danych", informatics) == ["Bazy danych"]
+    linker = Linker(store)
+
+    def names(mention, row):
+        found = linker.przedmioty(mention, ZakresSzukania(programy=(row,)))
+        return [] if isinstance(found, Brak) else sorted(found.nazwy)
+
+    # Wzmianka przedmiotu od modelu (bez „powtarzanie”, „warunek z”): linker w programie kierunku.
+    assert names("matematyki", informatics) == ["Analiza matematyczna i algebra liniowa", "Matematyka dyskretna"]
+    assert names("baz danych", informatics) == ["Bazy danych"]
     assert names("sieci komputerowych 1", informatics) == ["Sieci komputerowe 1"]
-    assert names("Analizy matematycznej 1 na matematyce", mathematics, "Matematyka") == ["Analiza matematyczna 1"]
+    assert names("Analizy matematycznej 1", mathematics) == ["Analiza matematyczna 1"]
     assert names("fizyki kwantowej", informatics) == []
     found = studies("Ile godzin ma bazy danych?", store, Studies("Informatyka", "pierwszego stopnia", "stacjonarne",
                                                                  "2026/2027"))

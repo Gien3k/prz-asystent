@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import re
-from collections.abc import Callable
 from dataclasses import dataclass, replace
 from functools import lru_cache
 from pathlib import Path
@@ -382,7 +381,6 @@ _NOT_COURSE = {"powta", "powtó", "opłat", "zapła", "płacę", "koszt", "przed
                "jeśli", "czy", "muszę", "będzi", "trzeb"}
 
 
-MAX_SINGLE = 4  # najwięcej przedmiotów pasujących jednym wyrazem, które pokazujemy
 _SHORT = {"ile", "mam", "czy", "jak", "się", "dla", "nie", "ich", "jej", "mój", "moj", "tak", "albo", "lub", "oraz",
           "też", "ten", "tej", "tym", "jest", "był"}
 
@@ -393,61 +391,3 @@ def _words(text: str) -> set[str]:
             if word not in _SHORT and word[:5] not in _NOT_COURSE}
 
 
-def _same(asked: str, own: str) -> bool:
-    """„baz” (z „baz danych”) pasuje do „bazy”; dłuższe — pierwsze 5 liter."""
-    return own.startswith(asked) if len(asked) < 5 else asked == own
-
-
-def numbered_match(question: str, courses: list[CourseRow]) -> bool:
-    """Któryś z dopasowanych przedmiotów ma numer z pytania („fizyka 1” → „Fizyka 1”, nie „Fizyka współczesna”)."""
-    asked = _numbers(without_study_period(question))
-    return bool(asked) and any(asked & _numbers(course.name) for course in courses)
-
-
-def best_programme(question: str, rows: list[ProgramRow], match: Callable[[ProgramRow], list[CourseRow]],
-                   ) -> tuple[ProgramRow, list[CourseRow]] | None:
-    """Bez stopnia w pytaniu: program kierunku, którego przedmiot pasuje do pytania — najpierw z numerem z pytania,
-    potem stacjonarne."""
-    found = [(row, courses) for row in sorted(rows, key=lambda row: row.form != "stacjonarne")
-             if (courses := match(row))]
-    if not found:
-        return None
-    return max(found, key=lambda item: numbered_match(question, item[1]))
-
-
-def matching_courses(question: str, program: ProgramRow, exclude: str | None = None,
-                     block: str | None = None, single_limit: int | None = MAX_SINGLE) -> list[CourseRow]:
-    """Przedmioty programu, których nazwy mają najwięcej wspólnych wyrazów z pytaniem (rdzenie 5 liter): „Ile zapłacę
-    za powtarzanie matematyki?” na informatyce → „Analiza matematyczna i algebra liniowa”, „Matematyka dyskretna”.
-    Wzmianka o kierunku `exclude` („na matematyce”) się nie liczy, a numer z pytania („Analiza matematyczna 1”)
-    zawęża wybór do przedmiotów z tym numerem. Puste, gdy żaden przedmiot nie pasuje."""
-    text = expand_course_aliases(without_study_period(without_program(question, exclude)), program.courses_in(block))
-    asked = _words(text)
-    numbers = _numbers(text)
-    if not asked:
-        return []
-    scored = []
-    for course in program.courses_in(block):
-        own = _words(course.name)
-        matched = sum(1 for word in own if any(_same(question_word, word) for question_word in asked))
-        if matched:
-            # Najwięcej wspólnych wyrazów, a przy remisie — nazwa pokryta w największej części („Bazy danych” przed
-            # „Integrowanie aplikacji .NET z systemami baz danych”).
-            scored.append(((matched, matched / len(own)), course))
-    if not scored:
-        return []
-    best = max(score for score, _ in scored)
-    if best[0] >= 2:
-        chosen = [course for score, course in scored if score == best]
-    else:
-        # Jeden wspólny wyraz („matematyki”): wszystkie takie przedmioty, a gdy jest ich więcej niż MAX_SINGLE —
-        # żadnego (lepiej zapytać o nazwę niż zgadywać).
-        chosen = [course for score, course in scored if score[0] == 1]
-        if single_limit is not None and len({course.name for course in chosen}) > single_limit:
-            return []
-    numbered = [course for course in chosen if numbers & _numbers(course.name)]
-    chosen = numbered or chosen
-    unique: dict[tuple[str, int], CourseRow] = {}
-    for course in chosen:
-        unique.setdefault((course.name, course.semester), course)
-    return list(unique.values())

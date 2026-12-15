@@ -14,7 +14,7 @@ if str(ROOT / "tests") not in sys.path:
 
 from test_studia import card_page  # noqa: E402
 
-from prz_asystent.answering import instant  # noqa: E402
+from prz_asystent.dialog import redakcja  # noqa: E402
 from prz_asystent.answering.subjects import subject_cards  # noqa: E402
 from prz_asystent.programs.match import Studies  # noqa: E402
 from prz_asystent.studia import pobieranie  # noqa: E402
@@ -59,6 +59,14 @@ def test_odnosnik_z_cyklem_wiersza_i_karta_pozyczona(tmp_path) -> None:
     assert store.borrowed_cards([("14796", "2025/2026"), ("14796", "2026/2027")]) == [("14796", "2025/2026")]
 
 
+def _quantum(store, found):
+    """Przedmiot wskazany przez operację „kto_prowadzi” (linker w programie ramy) — karta nie czyta pytania."""
+    from prz_asystent.programs.match import programs_for
+
+    return [course for row in programs_for(found, store) for course in row.courses
+            if course.name == "Informatyka kwantowa"][:1]
+
+
 def test_pobranie_w_locie_karty_rocznika(tmp_path) -> None:
     calls = []
 
@@ -80,7 +88,7 @@ def test_pobranie_w_locie_karty_rocznika(tmp_path) -> None:
     # Karta przedmiotu dla pytania o prowadzącego bierze kartę rocznika z ramy.
     found = Studies(name="Inżynieria i analiza danych", level="drugiego stopnia", form="stacjonarne",
                     cycle="2025/2026")
-    subjects = subject_cards("kto prowadzi informatykę kwantową?", store, found)
+    subjects = subject_cards("", store, found, courses=_quantum(store, found), intents=["prowadzący"])
     assert subjects.cards[0].card.coordinator == STAGRACZYNSKI
 
 
@@ -91,10 +99,10 @@ def test_bez_sieci_zastrzezenie_i_znaczek(tmp_path) -> None:
     store = quantum_store(tmp_path, broken)
     found = Studies(name="Inżynieria i analiza danych", level="drugiego stopnia", form="stacjonarne",
                     cycle="2025/2026")
-    subjects = subject_cards("kto prowadzi informatykę kwantową?", store, found)
+    subjects = subject_cards("", store, found, courses=_quantum(store, found), intents=["prowadzący"])
     card = subjects.cards[0].card
     assert card.borrowed and card.coordinator == KOWALIK
-    text = instant.subject_teachers_answer(subjects)
+    text = redakcja.subject_teachers_answer(subjects)
     assert "rocznik 2026/2027" in text and "karty rocznika 2025/2026 nie mam" in text
     from prz_asystent.api.views import subjects_json
 

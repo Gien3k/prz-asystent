@@ -709,6 +709,9 @@ async function renderAnswer(turn, data, { animate = false } = {}) {
 
   const meta = element("p", "message-meta", answerContext(data));
   turn.reasoning.root.after(meta);
+  // Przeformułowanie prośby nad odpowiedzią tylko przy prośbie łączonej albo nieoczywistym założeniu (serwer
+  // wysyła wtedy `rozumiem`); w pozostałych turach jest w pierwszym kroku rozumowania.
+  if (data.rozumiem) meta.after(element("p", "message-understood", `Rozumiem: ${data.rozumiem}`));
 
   const numbers = new Set(data.podstawa.map((source) => source.numer));
   const onReference = (number, button) => {

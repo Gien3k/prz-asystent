@@ -21,27 +21,11 @@ for path in (ROOT / "src", ROOT / "tests"):
 from test_scenariuszy_studia import DATA, KORPUS, assistant  # noqa: E402
 
 from prz_asystent.answering.assistant import related_indexes  # noqa: E402
-from prz_asystent.dialog.lexicon import plain, read  # noqa: E402
 from prz_asystent.answering.prompt import Draft  # noqa: E402
 from prz_asystent.api.views import literature, structured  # noqa: E402
 from prz_asystent.evaluation.audyt import DAY, PROFILE_EF, PROFILE_FDP, make_profile  # noqa: E402
 
 needs_data = pytest.mark.skipif(not DATA, reason="brak data/studia.sqlite albo data/korpus.sqlite")
-
-
-def candidate(question: str) -> bool:
-    return read(question).candidate
-
-
-def test_pytania_proste_i_zlozone() -> None:
-    assert plain("Jakie mam zajęcia w tym semestrze?") and candidate("Jakie mam zajęcia w tym semestrze?")
-    assert candidate("Jakie przedmioty prowadzi dr Kowalik?") and candidate("Kiedy ma konsultacje dr Kowalik?")
-    assert candidate("Ile zapłacę za powtarzanie baz danych?")
-    # Daty, zmiany przepisów, interpretacja — analizuje i pisze model.
-    assert not plain("Jakie zajęcia miałem w 2024 roku?")
-    assert not candidate("Czy mogę wziąć urlop dziekański na pierwszym semestrze?")
-    assert not candidate("Jak zaliczyć bazy danych?")
-    assert not candidate("Jak zmieniły się opłaty za powtarzanie zajęć?")
 
 
 def test_reguła_zobacz_tez() -> None:
@@ -75,6 +59,10 @@ class NoDraft:
     """Model, którego nie wolno wołać: odpowiedź natychmiastowa nie analizuje pytania i nie pisze tekstu modelem."""
 
     def structured(self, messages, schema, **kwargs):
+        if schema.__name__ == "Zrozumienie":  # rozumienie wiadomości: nagranie Bielika (tests/tasma.py)
+            import tasma
+
+            return tasma.understanding(messages, schema)
         raise AssertionError(f"wywołanie modelu ({schema.__name__}) przy odpowiedzi natychmiastowej")
 
 
@@ -100,10 +88,7 @@ def test_lista_semestru_natychmiast_bez_modelu() -> None:
     assert [choice.action for choice in response.suggestions] == [{"typ": "intencja", "intencja": "egzaminy"},
                                                                 {"typ": "sloty", "ustaw": {"semestr": 3}}]
     # Kolejna tura: bez powtarzania metryczki kierunku.
-    from prz_asystent.answering.question import Turn
-
-    follow = helper.ask("a z czego mam egzamin?", DAY, profile=make_profile(PROFILE_FDP),
-                        history=[Turn(response.asked, response.kind, response.text, DAY)])
+    follow = helper.ask("a z czego mam egzamin?", DAY, profile=make_profile(PROFILE_FDP), state=response.state)
     assert follow.instant and follow.text.startswith("2. semestr — egzaminem kończą się:\n- Język Python")
 
 

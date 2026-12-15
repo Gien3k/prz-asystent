@@ -205,25 +205,34 @@ modelu i wyszukiwania; wzorce liczy SQL na tabelach magazynu. Bez `data/studia.s
 pominięte. Audyt z Bielikiem ładuje modele wyszukiwania, więc na czas przebiegu zatrzymaj kontener aplikacji
 (`docker stop prz-asystent-dev-app-1`); czasy tur są mierzone bez pamięci podręcznej odpowiedzi modelu.
 
-Pytania proste o dane studiów (lista zajęć semestru, przedmioty i konsultacje prowadzącego, zagadnienia, formularz,
-opłata za powtarzanie) dostają odpowiedź natychmiastową złożoną w kodzie (`answering/instant.py`, pole `natychmiastowa`),
-bez modelu. Karty przedmiotów i profile prowadzących otwiera też API: `/api/przedmiot?mk=…&cykl=…` i
-`/api/prowadzacy?osoba=…`. Przepisy poboczne odpowiedzi są w polu `zobacz_tez`, podpowiedzi kolejnych pytań w `sugestie`.
+Karty przedmiotów i profile prowadzących otwiera też API: `/api/przedmiot?mk=…&cykl=…` i `/api/prowadzacy?osoba=…`.
+Przepisy poboczne odpowiedzi są w polu `zobacz_tez`, podpowiedzi kolejnych pytań w `sugestie`.
 
 Narzędzia z danych (`answering/tools.py`, pole `narzedzie` odpowiedzi): kalkulator „co, jeśli nie zdam?”, wyszukiwarka
 treści kształcenia, porównanie specjalności; pulpit startowy według roli — `/api/pulpit`; trener obrony na karcie
 zagadnień. Powiązania zagadnień z przedmiotami buduje `python -I -m prz_asystent.studia powiazania` (także `buduj`).
 
-Rozmowa ma stan (`src/prz_asystent/dialog/`, specyfikacja: `reports/plan-naprawy-konwersacji.md`): podmiot (osoba
-pytająca, inna osoba, inny kierunek), rama studiów ze slotami i ich pochodzeniem, pokazane encje w kolejności z tabeli
-i ostatnia intencja. Turę rozumie `resolve_turn_intent_and_state` przed wyborem drogi odpowiedzi: przycisk to akcja
-na stanie (pole `akcja`), a wiadomość czyta leksykon (`dialog/leksykon.yaml`, `dialog/lexicon.py` — jedyne miejsce
-czytania tekstu obok interpretera). Model (`dialog/interpret.py`) jest pytany tylko wtedy, gdy kod nie rozumie całej
-wiadomości, i zwraca deltę slotów pilnowaną przez kod. Rozmowa o innej osobie nie wraca do profilu USOS bez wyraźnego
-„u mnie” albo przycisku „Wróć do moich studiów”. Stan wędruje w polu `stan` (API sprawdza każdy klucz w magazynie);
-pytanie z kilkoma intencjami („jakie mam zajęcia i skąd pobrać wniosek o IOS?”) dostaje odpowiedź z każdej części.
-Odporność na sformułowania mierzy `python -I -m prz_asystent.evaluation parafrazy` (`--kontrola` — zbiór kontrolny),
-rozmowy wieloturowe — `python -I -m prz_asystent.evaluation rozmowy` (raport `reports/audyt-rozmow.md`).
+Rozmowa (`src/prz_asystent/dialog/`, specyfikacja: `reports/plan-prawdziwe-ai.md`): **model rozumie, kod wykonuje,
+redaktor mówi**. Turę rozumie jedno wywołanie Bielika (`dialog/rozumienie.py`: `rozumiem`, akt rozmowy i do 3 zadań
+— operacja z rejestru i wzmianki w brzmieniu z wiadomości), z przykładami dobranymi do wiadomości z banku
+(`dialog/przyklady.jsonl`). Wiadomość o kształcie zrozumianym już wcześniej rozpoznaje bez modelu pamięć szkieletów
+(`dialog/pamiec.py`, `dialog/szkielety.jsonl`; nietrafione wiadomości trafiają do `data/logs/rozumienie-RRRR-MM.jsonl`,
+propozycje wpisów: `python -I -m prz_asystent.evaluation szkielety --z-dziennika`), a przycisk to akcja na stanie
+(`dialog/akcje.py`). Kod ugruntowuje zadanie (`dialog/ugruntowanie.py`): linker łączy wzmianki z magazynem odpornie
+na literówki i odmianę (`dialog/linker.py` — jedyne obok redakcji miejsce czytania tekstu), zakres i czas względny
+liczy `dialog/czas.py` („w tamtym roku” — poprzednia edycja przedmiotu, z drugą interpretacją), wartości bez oparcia
+w wiadomości odrzuca. Operacje z rejestru (`dialog/operacje.py`) zwracają karty i fakty; tekst składa kompozytor
+(`dialog/redakcja.py`), a w trybie `NARRATOR=auto` (domyślnie) prośby łączone, braki i założenia przechodzą przez
+narratora pod kontrolą wierności faktom (`dialog/narrator.py`; liczba, nazwisko albo zdanie spoza faktów — tekst
+kompozytora). Pytania o przepisy idą dotychczasową drogą prawną (`answering/prawo.py`). Stan rozmowy (wersja 2: ramy,
+pokazane listy, historia, migawka do korekty) wędruje w polu `stan`; przeformułowanie prośby („Rozumiem: …”) jest
+zawsze w pierwszym kroku rozumowania, a nad odpowiedzią — przy prośbie łączonej albo przyjętym założeniu (pole
+`rozumiem`). Zasady architektury pilnuje strażnik AST (`tests/test_straznik.py`). Rozumienie mierzy
+`python -I -m prz_asystent.evaluation rozumienie` (zbiór `eval/rozumienie.yaml`, raport
+`reports/ewaluacja-rozumienia.md`); pytest nie woła modelu — zrozumienie scenariuszy daje taśma nagrana z Bielikiem
+(`tests/data/tasmy/rozumienie.jsonl`, brakujące wpisy: `python -I -m prz_asystent.evaluation nagraj`). Odporność na
+sformułowania mierzy `python -I -m prz_asystent.evaluation parafrazy` (`--kontrola` — zbiór kontrolny), rozmowy
+wieloturowe — `python -I -m prz_asystent.evaluation rozmowy` (raport `reports/audyt-rozmow.md`).
 
 Gdy pytanie jest niejednoznaczne albo brakuje parametru, od którego zależy odpowiedź (kierunek na dwóch wydziałach,
 stopień, specjalność, kilka osób o tym samym nazwisku, kilka przedmiotów pasujących do słowa z pytania, odwołanie

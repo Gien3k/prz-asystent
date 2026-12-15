@@ -59,7 +59,7 @@ CREATE VIRTUAL TABLE karty_fts USING fts5(mk UNINDEXED, cykl UNINDEXED, sekcja U
 CREATE TABLE efekty_kierunkowe (blok TEXT, cykl TEXT, symbol TEXT, tresc TEXT, prk TEXT);
 CREATE INDEX efekty_blok ON efekty_kierunkowe (blok, cykl);
 CREATE TABLE formularze (wydzial TEXT, tytul TEXT, sprawa TEXT, kategoria TEXT, plik TEXT, format TEXT, url TEXT,
-                         strona TEXT, kierunek TEXT, stopien TEXT, uczelniany INTEGER);
+                         strona TEXT, kierunek TEXT, stopien TEXT, uczelniany INTEGER, tytul_wyswietlany TEXT);
 CREATE TABLE zagadnienia (kierunek TEXT, stopien TEXT, blok TEXT, sekcja TEXT, numer INTEGER, tresc TEXT, wydzial TEXT,
                           tytul TEXT, url TEXT, strona TEXT, zrodlo TEXT, mk TEXT);
 CREATE INDEX zagadnienia_kierunek ON zagadnienia (kierunek, stopien);
@@ -283,6 +283,11 @@ class FormRow:
     programme: str | None
     level: str | None
     shared: bool
+    display: str | None = None  # tytuł do wyświetlania (corpus/formularze-tytuly.yaml, reports/plan-prawdziwe-ai.md 7.2)
+
+    @property
+    def shown(self) -> str:
+        return self.display or self.title
 
 
 @dataclass
@@ -777,8 +782,10 @@ class Studia:
             return []
         db = _connect(self.path)
         try:
+            columns = {row[1] for row in db.execute("PRAGMA table_info(formularze)")}
+            shown = "tytul_wyswietlany" if "tytul_wyswietlany" in columns else "NULL"
             query = ("SELECT wydzial, tytul, sprawa, kategoria, plik, format, url, strona, kierunek, stopien, "
-                     "uczelniany FROM formularze WHERE 1 = 1")
+                     f"uczelniany, {shown} FROM formularze WHERE 1 = 1")
             values: list[Any] = []
             if matters:
                 query += f" AND sprawa IN ({', '.join('?' * len(matters))})"
@@ -786,7 +793,7 @@ class Studia:
             if faculty:
                 query += " AND (wydzial = ? OR wydzial = 'PRz')"
                 values.append(faculty)
-            rows = [FormRow(*row[:10], bool(row[10])) for row in db.execute(query + " ORDER BY rowid", values)]
+            rows = [FormRow(*row[:10], bool(row[10]), row[11]) for row in db.execute(query + " ORDER BY rowid", values)]
         except sqlite3.Error:
             return []
         finally:

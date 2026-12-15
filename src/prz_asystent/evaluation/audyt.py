@@ -652,6 +652,9 @@ class TurnResult:
     clicked: str | None = None
     laps: dict[str, float] = field(default_factory=dict)  # czas etapów (analiza, wyszukiwanie, odpowiedź…)
     notes: list[str] = field(default_factory=list)  # uwagi kontroli odpowiedzi (diagnostyka: poprawki, dopiski)
+    via: str = ""  # źródło zrozumienia tury: akcja (przycisk) | pamiec (szkielety) | model | brak
+    cards_s: float | None = None  # czas do wysłania kart do aplikacji (zdarzenie „karty”)
+    legal: bool = False  # tura z drogą prawną (tekst modelu z przepisów)
 
 
 def buttons(response: Any) -> list[Any]:
@@ -693,9 +696,14 @@ def run(scenario: Scenario, helper: Any, store: Any, real: bool = False) -> list
         else:
             question = step.text or ""
         start = time.perf_counter()
+        marks: dict[str, float] = {}
+
+        def progress(event: str, data: Any, marks: dict[str, float] = marks, start: float = start) -> None:
+            marks.setdefault(event, time.perf_counter() - start)
+
         try:
             response = helper.ask(question, scenario.day, history=list(history) or None, profile=profile,
-                                  state=state, action=action)
+                                  state=state, action=action, progress=progress)
         except Exception as error:  # noqa: BLE001 — błąd tury to wynik negatywny, nie przerwanie audytu
             results.append(TurnResult(question, "", "wyjątek", f"{error.__class__.__name__}: {error}",
                                       time.perf_counter() - start, [], [], [f"wyjątek: {error}"], clicked))
@@ -705,7 +713,9 @@ def run(scenario: Scenario, helper: Any, store: Any, real: bool = False) -> list
         results.append(TurnResult(question, response.asked or question, response.kind, response.text, round(seconds, 1),
                                   [choice.label for choice in response.choices], cards(response), problems, clicked,
                                   {name: round(value, 1) for name, value in (response.seconds or {}).items()},
-                                  list(response.problems)[:8]))
+                                  list(response.problems)[:8], getattr(response, "via", ""),
+                                  round(marks["karty"], 2) if "karty" in marks else None,
+                                  any(step.stage == "szkic" for step in response.steps)))
         history.append(Turn(response.asked or question, response.kind, response.text, scenario.day))
         previous, state = response, response.state
     return results
@@ -808,8 +818,9 @@ def verify(expect: dict[str, Any], response: Any, scenario: Scenario, store: Any
     if expect.get("subject_any") and not (response.subjects and response.subjects.cards) and not (
             response.teachers and (response.teachers.courses or response.teachers.people)):
         fail("brak karty przedmiotu")
-    if expect.get("course_teachers") and not (response.teachers and response.teachers.courses):
-        fail("brak kart przedmiotu z prowadzącymi")
+    if expect.get("course_teachers") and not (response.subjects and any(
+            item.card is not None and item.card.coordinator for item in response.subjects.cards)):
+        fail("brak kart przedmiotu z prowadzącymi")  # operacja „kto_prowadzi”: karty przedmiotu z koordynatorem
     if expect.get("fee") and response.fee is None:
         fail("brak wyliczenia opłaty")
     if expect.get("forms") and response.forms is None:
@@ -925,6 +936,10 @@ def main(limit: int | None = None, only: str | None = None) -> int:
     report(rows, scenarios)
     failed = [row["id"] for row in rows if any(turn["problems"] for turn in row["tury"])]
     print(f"Raport: {REPORT_PATH}; scenariusze z problemami: {len(failed)} {failed[:20]}")
+    usage = getattr(helper.llm, "usage", None)
+    if usage is not None:
+        print(f"Model: {usage.calls} wywołań, tokeny {usage.prompt_tokens} / {usage.completion_tokens}, "
+              f"koszt ok. {usage.cost_usd(0.4):.2f} USD")
     return 0 if not failed else 1
 
 
@@ -973,6 +988,11 @@ FIXES = [
     "które zamiast przedmiotów odsyłały do programu studiów („dane z programu nie są przepisami”, R2-02, R5-22, "
     "R5-30): odpowiedź pomijająca co najmniej połowę przedmiotów wspólnych (przy pytaniu o egzaminy — przedmiotów "
     "z egzaminem) jest zastępowana listą z danych karty; te 3 scenariusze powtórzone po poprawce.",
+    "Audyt 11.11.2026 po przebudowie rozmowy (reports/plan-prawdziwe-ai.md: model rozumie, kod wykonuje, redaktor "
+    "mówi): przebieg 1 — 252/252 (`data/eval_runs/audyt-2026-11-11-przebieg1.jsonl`); po poprawkach z ewaluacji "
+    "przedmiotów przebieg 2 — 251/252 (`…-przebieg2.jsonl`): w K1-18m rozumienie przekroczyło termin 6 s (6,1 s, "
+    "chwilowo wolne API; zgodnie z zasadą A5 — pytanie doprecyzowujące zamiast zgadywania), scenariusz powtórzony bez "
+    "zmian w kodzie — bez problemów.",
     "Audyt, atrapy: „Co ma na 4 semestrze mój brat…” nie było pytaniem o zajęcia semestru; po wyborze osoby ginęło "
     "imię w kontynuacji; dopytanie o przedmiot przy ogólnym słowie („rysunek techniczny” → „Czynnik ludzki "
     "w technice”); „powtórka” nie była pytaniem o opłatę; „u mnie na kierunku” obejmowało oba stopnie kierunku.",
@@ -981,6 +1001,46 @@ FIXES = [
 
 def _pl(value: float) -> str:
     return f"{value:.1f}".replace(".", ",")
+
+
+def _pct(values: list[float], share: float) -> float:
+    ordered = sorted(values)
+    return ordered[min(len(ordered) - 1, int(share * len(ordered)))] if ordered else 0.0
+
+
+SOURCES = {"akcja": "przycisk (akcja na stanie)", "pamiec": "pamięć szkieletów", "model": "model (rozumienie)",
+           "brak": "bez zrozumienia"}
+
+
+def timing_lines(turns: list[dict[str, Any]]) -> list[str]:
+    """Czasy i udział tur bez modelu (reports/plan-prawdziwe-ai.md, 9.4): źródło zrozumienia, czas do kart, czas tury;
+    bramki — przycisk i pamięć poniżej 0,3 s (tury z danych), karty tury z rozumieniem p50 do 2,5 s."""
+    known = [turn for turn in turns if turn.get("via")]
+    if not known:
+        return ["Przebieg bez zapisanego źródła zrozumienia tur (starszy format) — brak pomiaru."]
+    lines = [f"Tury z zapisanym źródłem zrozumienia: {len(known)}. Bez modelu na zrozumienie (przycisk albo pamięć): "
+             f"**{sum(1 for turn in known if turn['via'] in ('akcja', 'pamiec'))}** "
+             f"({100 * sum(1 for turn in known if turn['via'] in ('akcja', 'pamiec')) / len(known):.0f}%).", "",
+             "| Źródło zrozumienia | Tury | Udział | Czas tury z danych p50 / p90 | Karty p50 / p90 | Tury z drogą "
+             "prawną |", "|---|---:|---:|---:|---:|---:|"]
+    for source, name in SOURCES.items():
+        mine = [turn for turn in known if turn["via"] == source]
+        if not mine:
+            continue
+        data = [turn["seconds"] for turn in mine if not turn.get("legal")]
+        cards = [turn["cards_s"] for turn in mine if turn.get("cards_s") is not None]
+        lines.append(f"| {name} | {len(mine)} | {100 * len(mine) / len(known):.0f}% | "
+                     f"{_pl(_pct(data, 0.5))} / {_pl(_pct(data, 0.9))} s | "
+                     f"{_pl(_pct(cards, 0.5)) if cards else '—'} / {_pl(_pct(cards, 0.9)) if cards else '—'} s | "
+                     f"{sum(1 for turn in mine if turn.get('legal'))} |")
+    fast = [turn["seconds"] for turn in known if turn["via"] in ("akcja", "pamiec") and not turn.get("legal")]
+    model_cards = [turn["cards_s"] for turn in known if turn["via"] == "model" and turn.get("cards_s") is not None]
+    lines += ["", f"- Bramka „przycisk i pamięć poniżej 0,3 s” (tury z danych, bez drogi prawnej): "
+                  f"{sum(1 for value in fast if value < 0.3)}/{len(fast)} poniżej 0,3 s, p50 {_pct(fast, 0.5):.2f} s, "
+                  f"p90 {_pct(fast, 0.9):.2f} s.",
+              f"- Bramka „tura z rozumieniem: karty p50 do 2,5 s”: p50 {_pct(model_cards, 0.5):.2f} s "
+              f"({len(model_cards)} tur z kartami) — {'spełniona' if _pct(model_cards, 0.5) <= 2.5 else 'NIESPEŁNIONA'}."]
+    return lines
 
 
 def report_only() -> int:
@@ -1034,6 +1094,7 @@ def report(rows: list[dict[str, Any]], scenarios: list[Scenario], path: Path = R
         mine = [row for row in rows if row["kategoria"] == category]
         lines.append(f"| {category}. {name} | {len(mine)} | {sum(1 for row in mine if row in passed)} | "
                      f"{sum(len(row['tury']) for row in mine)} |")
+    lines += ["", "## Czasy i udział tur bez modelu", ""] + timing_lines(turns)
     lines += ["", "## Wydziały", "", "| Wydział | Scenariusze | Bez problemów |", "|---|---:|---:|"]
     faculties = defaultdict(list)
     for row in rows:

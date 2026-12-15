@@ -1,9 +1,11 @@
-"""Stan rozmowy (dialog/state.py, memory.py, resolver.py): serializacja, `rehydrate` (stan od klienta po sprawdzeniu
-w magazynie), odtworzenie stanu z samej historii, pamięć pokazanych encji i łączenie ramy."""
+"""Stan rozmowy (dialog/state.py, pamiec_rozmowy.py): serializacja (wersja 2 — historia wymian i migawka do korekty),
+`rehydrate` (stan od klienta po sprawdzeniu w magazynie), dawna rozmowa bez stanu (historia tylko w bloku kontekstu
+modelu) i pamięć pokazanych encji."""
 
 from __future__ import annotations
 
 import sys
+from dataclasses import replace
 from datetime import date
 from pathlib import Path
 
@@ -17,7 +19,7 @@ for path in (ROOT / "src", ROOT / "tests"):
 from test_scenariuszy_studia import DATA, assistant  # noqa: E402
 
 from prz_asystent.answering.question import Turn  # noqa: E402
-from prz_asystent.dialog.lexicon import person_lemmas  # noqa: E402
+from prz_asystent.dialog.jezyk import person_lemmas  # noqa: E402
 from prz_asystent.dialog.state import (STATE_VERSION, Act, ConversationState, Entity, Frame, Pending, Subject,  # noqa
                                        from_json, rehydrate, to_json)
 from prz_asystent.evaluation.audyt import PROFILE_FDP, make_profile  # noqa: E402
@@ -33,8 +35,8 @@ def sample() -> ConversationState:
     listed = (Entity("przedmiot", "1511|2025/2026", 1, ("wspolne",), "Dynamika maszyn"),
               Entity("przedmiot", "999|2025/2026", 2, ("egzaminy",), "Nieistniejący przedmiot"))
     return ConversationState(STATE_VERSION, 3, Subject("other_person", "współlokator", "m"), frame,
-                             {"przedmiot": listed}, {"przedmiot": listed[0]}, Act("prowadzacy", ("1511|2025/2026",)),
-                             Act("plan_semestru"), Pending(Act("plan_semestru"), ("wariant",)),
+                             {"przedmiot": listed}, {"przedmiot": listed[0]}, Act("kto_prowadzi", ("1511|2025/2026",)),
+                             Act("plan"), Pending(Act("plan"), ("wariant",)),
                              Frame(programme="Inżynieria i analiza danych"), Subject("self"))
 
 
@@ -78,19 +80,21 @@ def test_rehydrate_sprawdza_klucze_w_magazynie() -> None:
     assert rehydrate(from_json(unknown), store).frame.empty
 
 
-@needs_data
-def test_stan_z_samej_historii() -> None:
-    """Dawna rozmowa bez stanu: stan odtwarza resolver (bez modelu) i karty z danych dla kolejnych wymian."""
-    helper = assistant()
-    profile = make_profile({**PROFILE_FDP, "semestr": 2})
-    first = helper.ask("jakie zajęcia ma mój współlokator z mechaniki i budowy maszyn", DAY, profile=profile)
-    choice = next(choice for choice in first.choices if "WBMiL" in choice.label and "II stopień, stacjonarne" in
-                  choice.label)
-    second = helper.ask(choice.label, DAY, profile=profile, state=first.state, action=choice.action)
-    history = [Turn(first.asked, first.kind, first.text, DAY), Turn(second.asked, second.kind, second.text, DAY)]
-    third = helper.ask("a na 3?", DAY, profile=profile, history=history)
-    assert third.program.program.name == "Mechanika i budowa maszyn" and third.program.semester == 3
-    assert third.state.subject.mode == "other_person"
+def test_dawna_rozmowa_bez_stanu() -> None:
+    """Rozmowa bez stanu (dawne wpisy historii): nowy stan z ramą z profilu, a ostatnie wymiany idą do bloku
+    kontekstu modelu („Poprzednio”) — bez odtwarzania tur kodem."""
+    from prz_asystent.answering.assistant import Assistant
+
+    history = [Turn("jakie zajęcia ma mój współlokator z mechaniki i budowy maszyn", "dopytanie", "…", DAY)]
+    state = Assistant.conversation(None, None, history, None, DAY)
+    assert state.turn == 1 and state.history[-1][0].startswith("jakie zajęcia ma mój współlokator")
+    restored = from_json(to_json(replace(sample(), history=(("a na 3?", "plan (3. semestr)"),),
+                                         previous=sample())))
+    assert restored.version == 2 and restored.history == (("a na 3?", "plan (3. semestr)"),)
+    assert restored.previous is not None and restored.previous.previous is None
+    old = to_json(sample())
+    old["wersja"] = 1
+    assert from_json(old) is not None  # zapis z wersji 1 (bez historii i migawki) wciąż czytany
 
 
 @needs_data
@@ -102,7 +106,7 @@ def test_pamiec_pokazanych_encji_i_kierunku() -> None:
     assert [entity.position for entity in listed] == list(range(1, len(listed) + 1))
     assert {entity.label for entity in listed if "egzaminy" in entity.groups} == {
         course.name for course in plan.program.courses if course.assessment == "egzamin"}
-    assert plan.state.last_frame_act.intent == "plan_semestru" and plan.state.frame.semester == 2
+    assert plan.state.last_frame_act.intent == "plan" and plan.state.frame.semester == 2
     card = helper.ask("kto prowadzi informatykę kwantową?", DAY, profile=profile, state=plan.state)
     # Pojedyncza karta nie kasuje listy semestru (po „kto prowadzi ten pierwszy?” działa „a ten drugi?”).
     assert card.state.lists["przedmiot"] == listed and card.state.focus["przedmiot"].label == "Informatyka kwantowa"

@@ -1,11 +1,14 @@
-"""Stan rozmowy i rozumienie tury (reports/plan-naprawy-konwersacji.md).
+"""Rozmowa: model rozumie, kod wykonuje, redaktor mówi (reports/plan-prawdziwe-ai.md).
 
-- `state`: `ConversationState` — podmiot rozmowy, rama studiów ze slotami i ich pochodzeniem, pokazane encje,
-  ostatnia intencja, dopytanie; serializacja do JSON i `rehydrate` (klucze sprawdzone w magazynie).
-- `lexicon`: jedyne (obok interpretera modelu) miejsce czytania surowego tekstu wiadomości — wzmianki i ich reszta.
-- `intents`: rejestr intencji (sloty, argumenty, droga).
-- `resolver`: `resolve_turn_intent_and_state` — zrozumienie tury przed wyborem drogi odpowiedzi.
-- `interpret`: jedno wywołanie Bielika zwracające deltę slotów (`TurnDelta`), pilnowane przez kod (`guard`).
-- `memory`: zapamiętanie pokazanych encji po odpowiedzi.
-- `bridge`, `suggest`, `render`: nawiązanie do rozmowy, przełączniki i podpowiedzi z akcjami, opisy ramy.
+- `tura`: orkiestrator tury — przycisk (`akcje`) albo wiadomość (szybki pas `pamiec`, inaczej `rozumienie`), potem
+  `ugruntowanie`, operacje z rejestru (`operacje.REJESTR`) i pamięć rozmowy (`pamiec_rozmowy`);
+- `rozumienie`: jedno wywołanie Bielika — `rozumiem` i lista zadań; `przyklady`: bank przykładów dobieranych do
+  wiadomości; `pamiec`: szkielety wiadomości zrozumianych już przez model (bez wywołania modelu);
+- `linker`: wzmianki z wiadomości → encje magazynu (literówki, odmiana, numer części); `czas`: rok akademicki,
+  edycje przedmiotu, przesunięcia; `ugruntowanie`: zakres, czas, encje bez cichego podstawiania (zasada A3);
+- `operacje`: rejestr operacji na magazynie studiów i drodze prawnej; `plan`: typy zadań po ugruntowaniu;
+- `redakcja`: kompozytor tekstu z wyników; `narrator`: naturalne brzmienie pod kontrolą wierności; `jezyk`: odmiana,
+  liczebniki, lematy osób;
+- `state`: `ConversationState` (wersja 2: historia wymian, migawka do korekty) z serializacją i `rehydrate`;
+  `suggest`, `render`: przełączniki i podpowiedzi z akcjami, pasek „Rozmawiamy o: …”.
 """

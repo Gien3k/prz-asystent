@@ -673,6 +673,14 @@ button {
   color: var(--ink-faint);
 }
 
+.message-understood {
+  margin: 0 0 0.5rem;
+  padding-left: 0.6rem;
+  border-left: 2px solid var(--accent-soft);
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
 .answer-text {
   font-size: var(--text-lg);
   line-height: 1.65;

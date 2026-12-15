@@ -49,6 +49,18 @@ def dialogs() -> list[Dialog]:
                 Step(click=VARIANT, expect={"programme": MIBM, "semester": 1, "fast": True, "text_has": ["współlokator"],
                                             "text_not": ["Twoje studia"]})]
     return [
+        # Rozmowa zgłoszona jako test odbioru (reports/plan-prawdziwe-ai.md, 9.3).
+        Dialog("Z1", "rozmowa zgłoszona 9.3: powitanie, IOS, pracownia, „w tamtym roku”, prośba łączona", PROFILE_P, [
+            Step("cześć", expect={"text_has": ["Inżynieria i analiza danych"], "text_not": ["Proszę bardzo"],
+                                  "fast": True}),
+            Step("potrzebuje wniosku o IOS", expect={"forms": True, "text_has": [
+                "Podanie o indywidualną organizację studiów"], "text_not": ["pdf (pdf)", ".pdf", "_"]}),
+            Step("a kto prowadzi pracownię problemową 2?", expect={"coordinator": "dr inż. Andrzej Paszkiewicz"}),
+            Step("a w tamtym roku", expect={"kind": "odpowiedz", "no_legal": True,
+                                            "text_has": ["Pracownia problemowa II", "2025/2026", "2026/2027"]}),
+            Step("a kto prowadzi sztuczną inteligęcję na moim wydziale ale na studiach inżynierskich, dodatkowo daj "
+                 "mi wniosek o IOS", expect={"parts": 2, "forms": True, "coordinators_has": "Marcin Kowalik",
+                                             "levels": ["pierwszego stopnia"], "text_not": ["Paszkiewicz"]})]),
         Dialog("D1", "zgłoszona rozmowa: współlokator z MiBM, odwołania, powrót do siebie", PROFILE_P, roommate + [
             Step("a jakie zajęcia ma w 2 semestrze?", expect={"programme": MIBM, "semester": 2, "fast": True}),
             Step("a kto prowadzi ten pierwszy?", expect={"subject_card": True, "position": 1}),
@@ -106,7 +118,7 @@ def dialogs() -> list[Dialog]:
                  expect={"parts": 2, "semester": 2, "forms": True})]),
         Dialog("M2", "pytanie łączone: prowadzący + egzaminy", PROFILE_P, [
             Step("kto prowadzi analizę statystyczną i z czego mam egzaminy?",
-                 expect={"parts": 2, "subject_card": True, "text_has": ["egzaminem"]})]),
+                 expect={"parts": 2, "subject_card": True, "text_has": ["egzamin"]})]),
         Dialog("M3", "pytanie łączone: formularz + przepis", PROFILE_P, [
             Step("skąd pobrać formularz o IOS i jakie są warunki stypendium rektora?",
                  expect={"parts": 2, "forms": True, "legal": True})]),
@@ -183,7 +195,21 @@ def verify(expect: dict[str, Any], response: Any, seconds: float, state: dict) -
         problems.append("brak karty „Formularze”")
     if expect.get("legal") and not any(step.stage == "wyszukiwanie" for step in response.steps):
         problems.append("część o przepisy bez drogi prawnej")
+    if expect.get("no_legal") and any(step.stage == "wyszukiwanie" for step in response.steps):
+        problems.append("droga prawna (wyszukiwanie przepisów) zamiast odpowiedzi z danych")
+    if "coordinators_has" in expect:
+        people = [item.card.coordinator for item in subjects if item.card is not None and item.card.coordinator]
+        if not any(expect["coordinators_has"] in person for person in people):
+            problems.append(f"koordynatorzy {people}, oczekiwany {expect['coordinators_has']}")
+    if "levels" in expect and sorted({item.program.level for item in subjects}) != sorted(expect["levels"]):
+        problems.append(f"stopnie kart {sorted({item.program.level for item in subjects})}, oczekiwane {expect['levels']}")
     return problems
+
+
+def _cards(response: Any) -> list[str]:
+    from .audyt import cards
+
+    return cards(response) if response is not None else []
 
 
 def run(dialog: Dialog, helper: Any) -> list[dict[str, Any]]:
@@ -219,7 +245,8 @@ def run(dialog: Dialog, helper: Any) -> list[dict[str, Any]]:
                      "dane": response.route_data if hasattr(response, "route_data") else bool(
                          response.program or response.subjects or response.teachers or response.forms or response.tool),
                      "rozumiane": response.asked, "tekst": " ".join(response.text.split())[:240],
-                     "problemy": problems})
+                     "tekst_pelny": response.text, "przyciski": [choice.label for choice in buttons(response)],
+                     "karty": _cards(response), "problemy": problems})
         history.append(Turn(response.asked or question, response.kind, response.text, DAY))
         state, previous = response.state, response
     return rows

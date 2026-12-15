@@ -69,6 +69,11 @@ class Settings(BaseSettings):
     krk_on_demand: bool = True
     # Kolejka dociągania kart rocznika w tle dla list (semestr, karta osoby) — do 40 kart z pytania; domyślnie
     # wyłączona (hurtowe pobieranie części wydziałów czeka na decyzję; polecenie `studia karty-rocznikow`).
+    # Narrator odpowiedzi (reports/plan-prawdziwe-ai.md, 7.3): auto — bez narratora przycisk i pojedyncze trafienie
+    # pamięci szkieletów ze statusem „ok”; zawsze; nigdy (same szablony kompozytora).
+    narrator: Literal["auto", "zawsze", "nigdy"] = "auto"
+    # Dziennik nietrafionych wiadomości (pamięć szkieletów): data/logs/rozumienie-RRRR-MM.jsonl.
+    memory_log: bool = True
     krk_backfill: bool = False
     krk_user_agent: str = ""  # pusty — nagłówek przeglądarki (studia/pobieranie.py: BROWSER_UA)
     history_days: int = 90

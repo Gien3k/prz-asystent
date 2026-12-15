@@ -12,34 +12,17 @@ Godziny przedmiotu bierzemy z magazynu programów (tabela `courses`) tylko dla p
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass, field, replace
+from dataclasses import dataclass, field
 
-from ..programs.match import Studies, asked_form, matching_courses, programs_for
+from ..programs.match import Studies, programs_for
 from ..studia.store import CourseRow, ProgramRow, Studia as Programs
 from ..retrieval.catalog import Catalog, Entry
 
-# Pytanie o opłatę za powtarzanie: słowo powtarzania (albo warunku, niezaliczenia) i słowo opłaty. Bez „warunki”
-# i „złożenia”: same te wyrazy nie mówią o powtarzaniu ani o złotówkach.
-_REPEAT = re.compile(r"\bpowtarza\w*|\bpowtórz\w*|\bpowtór(?:k|ek)\w*|\bwarun(?:ek|ku|kiem)?\s+z\b|\bwarun\b|\bniezdan\w*|\bnie\s+zda\w*"
-                     r"|\bniezalicz\w*|\bnie\s+zalicz\w*|\bdług\w*\s+(?:ECTS|dopuszczaln\w*)", re.IGNORECASE)
-_FEE = re.compile(r"\bopłat\w*|\bzapłac\w*|\bpłac\w*|\bkoszt\w*|\bzł\b|\bzłotych\b", re.IGNORECASE)
-# Pytanie o kwotę („ile zapłacę”, „jaki koszt”), a nie o sposób liczenia („jak oblicza się opłatę”).
-_AMOUNT = re.compile(r"\bile\b|\bkwot\w*|\bjaki\w*\s+koszt|\bkosztuj\w*|\bzapłac\w*", re.IGNORECASE)
-_ECTS = re.compile(r"\bECTS\b|\bpunkt\w*\s+ECTS", re.IGNORECASE)
-_HOURS = re.compile(r"\b(\d{1,3})\s*(?:godz\w*|h)\b", re.IGNORECASE)  # „30 godzin wykładów”, „45 h”
 _RATE = re.compile(r"(Wydział\s+[^\d]+?)\s+(\d+,\d{2})")
 _UNIVERSITY = re.compile(r"STAWKA GODZINOWA UCZELNIANA\s+(\d+,\d{2})", re.IGNORECASE)
 OLD_CYCLES = ("2019/2020", "2020/2021")
 OLD_FORMULA = ("opłata za semestr × liczba godzin powtarzanych zajęć / łączna liczba godzin zajęć w tym semestrze "
                "(proporcjonalnie)")
-
-
-def asks_repeat_fee(question: str) -> bool:
-    return bool(_REPEAT.search(question) and _FEE.search(question))
-
-
-def asks_amount(question: str) -> bool:
-    return bool(_AMOUNT.search(question))
 
 
 def money(value: float) -> str:
@@ -146,15 +129,12 @@ def asked_faculty(question: str) -> str | None:
 
 
 def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies,
-             courses: list[CourseRow] | None = None) -> FeeCase:
+             courses: list[CourseRow] | None = None, asked_hours: int | None = None, ects: bool = False) -> FeeCase:
     """Wyliczenie opłaty za powtarzanie dla pytania i znanych studiów (pytanie ma pierwszeństwo przed profilem).
     `courses`: przedmioty wskazane w rozmowie („jak go nie zdam”) — zamiast dopasowania po słowach pytania."""
-    form = asked_form(question) or found.form  # forma z pytania ma pierwszeństwo przed profilem
-    if form != found.form:
-        found = replace(found, form=form)
-    hours = _HOURS.search(question)
-    case = FeeCase(found.cycle, form, asked_faculty(question) or found.faculty,
-                   ects_in_question=bool(_ECTS.search(question)), asked_hours=int(hours.group(1)) if hours else None)
+    # Kierunek, forma, rocznik i przedmioty z ramy i odwołania (operacja „oplata”) — bez czytania pytania.
+    form = found.form
+    case = FeeCase(found.cycle, form, found.faculty, ects_in_question=ects, asked_hours=asked_hours)
     candidates = programs_for(found, programs)
     if not case.faculty and found.name:
         # Wydział kierunku nie zależy od cyklu: także z programu innego cyklu niż cykl osoby pytającej.
@@ -176,16 +156,14 @@ def fee_case(question: str, catalog: Catalog, programs: Programs, found: Studies
             if program.form != "stacjonarne":
                 continue
             # Specjalność z profilu: bez przedmiotów o tej nazwie z innych specjalności (inne godziny).
-            chosen = ([own for own in program.courses if any((own.mk and own.mk == given.mk) or own.name == given.name
-                                                             for given in courses)] if courses is not None
-                      else matching_courses(question, program, exclude=found.name, block=found.block))
+            chosen = [own for own in program.courses if any((own.mk and own.mk == given.mk) or own.name == given.name
+                                                            for given in courses or [])]
             for course in chosen:
                 case.courses.append((course, course.hours * case.rate))
                 case.program = program
     if not found.cycle:
         # Bez cyklu nie liczymy kwoty, ale przedmiotu z pytania nie trzeba już podawać (dopytanie tylko o cykl).
-        case.named = bool(courses) or any(matching_courses(question, program, exclude=found.name)
-                                          for program in candidates)
+        case.named = bool(courses)
     case.text, case.allowed, case.expected = _describe(case, found)
     return case
 

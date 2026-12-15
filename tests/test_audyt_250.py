@@ -59,28 +59,31 @@ def test_liczba_scenariuszy() -> None:
 
 
 class SlowLLM:
-    """Model, który nie odpowiada w czasie na szkic odpowiedzi (analiza pytania działa)."""
+    """Model, który nie odpowiada w czasie na szkic odpowiedzi (rozumienie działa — z taśmy); liczy prośby o szkic."""
 
     def __init__(self, base) -> None:
         self.base = base
+        self.drafts = 0
 
     def structured(self, messages, schema, **kwargs):
         from prz_asystent.answering.prompt import Draft
         from prz_asystent.llm import LLMError
 
         if schema is Draft:
-            assert kwargs.get("deadline"), "odpowiedź z kart danych bez limitu czasu"
+            self.drafts += 1
             raise LLMError("przekroczony czas odpowiedzi modelu (15 s)")
         return self.base.structured(messages, schema, **kwargs)
 
 
-def test_odpowiedz_z_danych_gdy_model_nie_zdazy() -> None:
+def test_odpowiedz_z_danych_bez_szkicu_modelu() -> None:
+    """Odpowiedzi z danych (zajęcia prowadzącego, plan semestru) składa kompozytor z kart: szkic modelu nie jest
+    potrzebny, więc model, który nie zdąży, nie opóźnia ani nie zmienia takiej odpowiedzi."""
     from prz_asystent.evaluation.audyt import DAY, PROFILE_FDP, make_profile
 
     helper = assistant()
     helper.llm = SlowLLM(helper.llm)
-    teachers = helper.ask("Jakie przedmioty prowadzi dr Paszkiewicz w tym semestrze?", DAY, instant=False)
+    teachers = helper.ask("Jakie przedmioty prowadzi dr Paszkiewicz w tym semestrze?", DAY)
     assert teachers.kind == "odpowiedz" and teachers.text.startswith("dr inż. Andrzej Paszkiewicz prowadzi w semestrze")
-    plan = helper.ask("Jakie mam zajęcia w tym semestrze?", DAY, profile=make_profile(PROFILE_FDP), instant=False)
+    plan = helper.ask("Jakie mam zajęcia w tym semestrze?", DAY, profile=make_profile(PROFILE_FDP))
     assert plan.kind == "odpowiedz" and "2. semestr: w planie jest 11 przedmiotów" in plan.text
-    assert any("nie zmieściła się w czasie" in problem for problem in plan.problems)
+    assert helper.llm.drafts == 0
