@@ -1,0 +1,2555 @@
+{
+ "document": "dyplom-wbmil/wytyczne_do_pracy_dyplomowej_08-04-2025",
+ "work": "dyplom-wbmil",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYTYCZNE DO OPRACOWANIAI REDAKCJI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRACYDYPLOMOWEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Budowy Maszyn i Lotnictwa PRz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów 2025",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Spis treści",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Wstęp............................................................................................................................................ 3",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Ogólna charakterystyka prac dyplomowych................................................................................. 4",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.1. Prace projektowe i konstrukcyjne.......................................................................................... 5",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.2. Prace technologiczne............................................................................................................. 5",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.3. Prace eksperymentalne.......................................................................................................... 5",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.4. Prace badawcze...................................................................................................................... 5",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.5. Prace informatyczne...............................................................................................................6",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.6. Prace monograficzne..............................................................................................................6",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Ogólna struktura pracy dyplomowej............................................................................................. 7",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.1. Wprowadzenie (wstęp)...........................................................................................................8",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.2. Analiza aktualnego stanu wiedzy o zagadnieniach dotyczących pracy.................................. 8",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.3. Sformułowanie założeń oraz nakreślenie celu pracy.............................................................9",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.4. Omówienie metodyki pracy oraz stosowanych narzędzi i/lub oprogramowania....................9",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.5. Opis zrealizowanej pracy....................................................................................................... 9",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.6. Analiza i omówienie wyników pracy...................................................................................10",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.7. Podsumowanie i wnioski końcowe...................................................................................... 10",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Źródła literaturowe w pracy dyplomowej................................................................................... 11",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Wymogi redakcyjne pracy dyplomowej......................................................................................13",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.1. Elementy pracy dyplomowej............................................................................................... 13",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.2. Język pracy dyplomowej......................................................................................................13",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.3. Formatowanie pracy dyplomowej........................................................................................14",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.4. Inne uwagi do pracy.............................................................................................................16",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Wstęp",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa wraz ze zdanym egzaminem dyplomowym jest etapem kończącym studia",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyższe, dlatego jej wykonanie, a następnie obrona są czynnikami warunkującymi ukończenie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów na Politechnice Rzeszowskiej. W zależności od stopnia studiów student realizuje pracę: • inżynierską na studiach stacjonarnych i niestacjonarnych I stopnia, którą powinno",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyróżniać to, że jej istotną część stanowi realizacja zadania inżynierskiego (próba",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozwiązania problemu praktycznego) w postaci np. projektu, prototypu, systemu, programu; • magisterską na studiach stacjonarnych i niestacjonarnych II stopnia, w której autor",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinien wykazać się umiejętnością wykorzystania metod naukowych w rozwiązaniu",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "postawionego przed nim problemu. Zarówno praca dyplomowa inżynierska, jak i magisterska są pracami promocyjnymi, stanowiącymi podstawę do nadania jej autorowi stopnia inżyniera lub magistra inżyniera oraz",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wpływającymi na ocenę końcową ukończenia studiów. Poradnik ten ma za zadanie pomóc studentowi kończącemu studia na Politechnice",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej na Wydziale Budowy Maszyn i Lotnictwa w realizacji pracy dyplomowej poprzez",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podanie wskazówek metodycznych.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Ogólna charakterystyka prac dyplomowych",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tematy prac dyplomowych powinny wynikać ze studiowanego kierunku i specjalności, niemniej jednak mogą mieć różny charakter. W tym względzie prace dyplomowe na studiach",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "technicznych ogólnie można podzielić na: • prace projektowe i konstrukcyjne, których celem jest wykonanie projektu określonego",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "urządzenia lub systemu i/lub wykonanie prototypu, • prace technologiczne, których celem jest opracowanie zadanej technologii wykonania",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyrobu lub prowadzenia procesu, • prace eksperymentalne, których celem jest przeprowadzenie eksperymentu i analiza",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskanych wyników w zestawieniu z oczekiwanymi rezultatami, założeniami, • prace badawcze, których celem jest zebranie danych w zakresie wybranego problemu",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczego, ich analiza i opracowanie rozwiązań, • prace informatyczne, których celem jest opracowanie oryginalnego, autorskiego",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "algorytmu i/lub programu pozwalającego na rozwiązanie określonego problemu",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczego lub wykorzystanie istniejącego oprogramowania w celu rozwiązania",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zadania badawczego lub konstrukcyjnego, • prace monograficzne opisujące stan zagadnienia określonej dziedziny w oparciu",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o aktualny stan wiedzy (studia II-go stopnia). Temat pracy jest ustalany wspólnie przez uprawnionego nauczyciela akademickiego",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(promotora) i studenta, a następnie zatwierdzany przez Kierownika Jednostki i Dziekana. Wybór tematu i charakteru pracy dyplomowej jest bardzo istotny dla studenta. Powinien on",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wynikać z obszaru zainteresowań w obrębie studiowanej dyscypliny i kierunku studiów, a realizacja pracy powinna umożliwić mu poszerzenie i ugruntowanie wiedzy zdobytej w czasie",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów. Należy podkreślić że, w wielu przypadkach praca dyplomowa jest istotnym czynnikiem",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w procesie rekrutacji do przyszłej pracy zawodowej oraz może wpływać na dalszy rozwój kariery",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowej. Zatem wybrany temat pracy dyplomowej powinien być inspiracją do działań",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w kierunku rozwoju potencjału intelektualnego studenta tak, aby wysiłek włożony w jej realizację",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przynosił mu korzyści poznawcze i utylitarne. Tematy prac dyplomowych powinny zostać wydane studentom w terminie określonym",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w regulaminie studiów.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.1. Prace projektowe i konstrukcyjne",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem prac projektowych i konstrukcyjnych jest wykonanie projektu konstrukcyjnego i/lub",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prototypu określonego urządzenia lub systemu. Praca może obejmować opracowanie jednego lub",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kilku etapów projektowania tj. projektu koncepcyjnego, technicznego, wykonawczego i realizację",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prototypu w zależności od tematu i zakresu pracy. 2.2. Prace technologiczne",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem prac technologicznych jest opracowanie zadanej technologii wykonania przedmiotu, lub prowadzenia procesu. Prace technologiczne są z reguły pracami doświadczalnymi. Często ich",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "charakter odpowiada pracom badawczym. 2.3. Prace eksperymentlane",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem prac eksperymentalnych jest przeprowadzenie własnych badań związanych",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z eksperymentem lub symulacją. Praca powinna obejmować sformułowanie tez i założeń",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczych oraz ich weryfikację. W przypadku prac badawczych doświadczalnych istnieje ryzyko, że koncepcja pracy może",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawieść i w wyniku przeprowadzonych badań nie uzyska się potwierdzenia założeń oraz",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "postawionej hipotezy. Nie należy tego uznać za niezrealizowanie tematu pracy. W takiej sytuacji",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "należy wskazać przyczyny uzyskanych wyników odbiegających od oczekiwanych w założeniach. 2.4. Prace badawcze",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem prac badawczych jest przeprowadzenie analizy problemu będącego przedmiotem badań. Należy zgromadzić dane dotyczące badanego problemu, przeprowadzić ich analizę",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z wykorzystaniem odpowiednio dobranych metod i narzędzi, znaleźć przyczyny problemu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zaproponować rozwiązania. Należy wskazać, w jaki sposób zaproponowane rozwiązania",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyeliminują problem. Pracę może uzupełniać analiza ryzyka i analiza kosztów wdrożenia",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozwiązania.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.5. Prace informatyczne",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem prac informatycznych jest opracowanie oryginalnego, autorskiego algorytmu i/lub",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "programu komputerowego, pozwalającego na rozwiązanie określonego problemu badawczego",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub wykorzystanie gotowego oprogramowania do rozwiązania problemu ze szczególnym",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uwzględnieniem sposobów/metod rozwiązania postawionego zadania. 2.6. Prace monograficzne",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prace monograficzne są metodycznym, szczegółowo udokumentowanym i syntetyzującym",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opracowaniem naukowym poświęconym jednemu zagadnieniu w określonej dziedzinie. Prace te, są pracami przeglądowymi i opisują stan wybranego zagadnienia. Wymaga się, aby w zakresie",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tych prac szczególny nacisk został położony na analizę literatury omawianego zagadnienia",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z wykorzystaniem metodyki opracowanej na potrzeby systematycznego przeglądu literatury.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Ogólna struktura pracy dyplomowej",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa powinna być zbudowana z rozdziałów, które dzielą się na podrozdziały. Zwykle przyjmuje się następujący układ pracy dyplomowej:",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Spis treści",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykazy ważniejszych oznaczeń, rysunków, tabel i załączników",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Wprowadzenie (wstęp)",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Analiza aktualnego stanu wiedzy o zagadnieniach dotyczących pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Sformułowanie założeń oraz nakreślenie celu pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Omówienie metodyki pracy oraz stosowanych narzędzi i/lub oprogramowania",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Opis zrealizowanej pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Analiza i omówienie wyników pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Podsumowanie i wnioski końcowe",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Literatura",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załączniki",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Treść planu pracy dyplomowej wynika z podjętej problematyki oraz indywidualnych",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wskazówek promotora. Podany układ pracy może ulec modyfikacji w poszczególnych",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozdziałach i punktach w zależności od specyfiki, wynikającej z tematu i rodzaju pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowej. Ogólnie można podać następujące wskazówki do redagowania poszczególnych",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozdziałów pracy. Spis treści powinien być umieszczony na początku pracy, czyli na trzeciej stronie pracy. Spis",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "treści powinien być kompletny, tj. powinien zawierać informacje o wszystkich elementach",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "składowych pracy (rozdziały numerowane z ich podziałem, elementach nienumerowanych, takich",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jak: wstęp, wnioski, literatura, spis tabel, rysunków). W spisie treści należy podać numery stron, od których rozpoczynają się poszczególne części pracy, w tym tytuły rozdziałów",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i podrozdziałów. Zalecane jest korzystanie z automatycznego opcji tworzenia spisów",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w MS WORD z wykorzystaniem przypisania stylów typu nagłówek dla wszystkich wymienionych",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elementów spisu treści.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.1. Wprowadzenie (wstęp)",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wprowadzenie/wstęp jest pierwszym i bardzo istotnym rozdziałem pracy, który",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinien zawierać: • przedmiot i genezę pracy – główne motywacje powodujące wybór określonego tematu, • syntetyczne omówienie stanu wiedzy na temat zagadnienia, które stanowi temat pracy –",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzasadnienie dlaczego podejmowany temat jest istotny i wart podjęcia go w pracy, • sformułowanie celu i zakresu pracy oraz metod, które zostaną w niej zastosowane –",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określenie jakie są oczekiwane wyniki pracy, • przedstawienie struktury i planu pracy, czyli krótkie streszczenie zawartości",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poszczególnych rozdziałów. 3.2. Analiza aktualnego stanu wiedzy o zagadnieniach dotyczących pracy",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opracowanie tego rozdziału wymaga zebrania i przeanalizowania literatury dotyczącej",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tematu, zarówno od strony merytorycznej (tematycznej), jak i metodologicznej",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(ukierunkowującej na sposób rozwiązania problemu). Analizę literatury, dotyczącej tematu pracy dyplomowej, należy prowadzić w taki sposób, aby w zależności od rodzaju pracy: • wykazać dotychczasowy stan wiedzy, który dotyczy tematu pracy, • ocenić różne metody stosowane dotychczas, a następnie wybrać metodykę",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozwiązywania problemu pracy, • określić wytyczne do własnych działań. Celem przeglądu literatury jest wykazanie, że: • student potrafi samodzielnie dotrzeć do źródeł literaturowych istotnych z punktu",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "widzenia realizacji pracy, • student posiada wiedzę (w tym o metodach i narzędziach, które będą w pracy",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zastosowane), umożliwiającą mu podjęcie określonego tematu. Należy zwrócić szczególną uwagę na prawa autorskie, a w szczególności: • student nie powinien stosować niedozwolonych zapożyczeń, • student powinien podawać źródła literaturowe, • student może tworzyć opracowania własne na podstawie opublikowanych rysunków, tabel, schematów z zastosowaniem przywołania bibliograficznego, ale nie powinien",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykorzystywać rysunków, tabel, schematów w swojej pracy poprzez ich skopiowanie bez",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgody autora.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.3. Sformułowanie założeń",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W rozdziale tym, na podstawie przeprowadzonej analizy literatury formułuje się podstawowe",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "założenia, określone tematem pracy oraz przedstawia ogólną koncepcję rozwiązania postawionego",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "problemu. 3.4. Omówienie metodyki pracy oraz stosowanych narzędzi i/lub",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oprogramowania",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tym rozdziale należy przedstawić: • metodykę pracy wraz z opisem zastosowanych metod badawczych, technik i/lub narzędzi",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badań, • stanowisko i wykorzystywaną aparaturę badawczą albo właściwości oprogramowania",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub algorytmu, • opis elementów charakteryzujących środowisko, w którym badania przeprowadzano, rzutujących na wyniki badań, • charakterystykę firmy w części istotnej z punktu widzenia realizowanej pracy, jeżeli praca",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "była realizowana dla przemysłu, • sposób zbierania i przetwarzania danych pomiarowych lub obliczeniowych. 3.5. Opis zrealizowanej pracy",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tym rozdziale należy odpowiedzieć na pytanie, w jaki sposób postawiony w temacie",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "problem badawczy lub techniczny został rozwiązany. W zależności od rodzaju pracy, podaje się:",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "charakterystykę wykonanych doświadczeń, przebieg przeprowadzonych analiz, opis wykonanych",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obliczeń, omówienie zrealizowanej konstrukcji, opis działania wykonanego urządzenia itp. Jeżeli",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pracy prowadzony był eksperyment, należy go tak opisać, aby była możliwość jego odtworzenia. 3.6. Analiza i omówienie wyników pracy",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rozdział ten powinien zawierać omówienie wyników badań oraz sformułowanie wynikających",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stąd wniosków. Analizę należy przedstawić w formie dyskusji. Należy omówić własne",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "interpretacje, ewentualne niezgodności i niejasności oraz sugestie i postulaty, a także",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zasygnalizować możliwości wykorzystania wyników. Zaleca się, aby analiza wyników zawierała",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "również porównanie ich z rezultatami zamieszczonymi w literaturze przedmiotu. W szczególnych przypadkach bieżący rozdział można połączyć z poprzednim i omówić",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "łącznie.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.7. Podsumowanie i wnioski końcowe",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rozdział ten zamyka pracę. Należy w nim zamieścić syntetyczne podsumowanie pracy oraz",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "główne wnioski wynikające z jej realizacji. Należy wyraźnie podkreślić pracę własną autora.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Źródła literaturowe w pracy dyplomowej",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jednym z kryteriów oceny pracy dyplomowej jest właściwy dobór i wykorzystanie przez",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "autora źródeł literaturowych. Literatura przedmiotu powinna być odpowiednio dobrana do",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowanego tematu oraz wykorzystana w pracy w postaci powoływania się w tekście na",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpowiednie pozycje literatury. Nie powinno się zamieszczać w wykazie literatury pozycji, do",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "których autor nie odnosi się w tekście. Źródłami literaturowymi wykazanymi w pracy mogą być: • książki, • czasopisma, • normy, • akty prawne, • dokumentacja techniczna, • materiały konferencyjne, • sprawozdania i raporty naukowe, • strony internetowe z podaniem odnośnika do strony i daty dostępu. Zalecanym jest, aby przede wszystkim powoływać się na podstawowe źródła - podręczniki, skrypty, normy, itp. W pracy magisterskiej wymaganym jest, aby także wykorzystać artykuły",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawarte w recenzowanych czasopismach naukowych. Nie należy bezkrytycznie powoływać się na źródła internetowe (np. Wikipedia). Warto jest",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podjąć próbę weryfikacji prawdziwości zawartych tam stwierdzeń. W przypadku informacji",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaczerpniętych z takich źródeł należy poszukać podstawowego źródła. Nie powinno się powoływać na materiały z wykładów, bowiem nie ma możliwości ich",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zweryfikowania, chyba że są one zawarte w postaci prezentacji zamieszczonych np. w stronach",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "internetowych prowadzącego. Chcąc wykorzystać treści z wykładów, przede wszystkim powinno",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się sprawdzić, czy nie są one zawarte w literaturze obowiązującej dla danego modułu. Zaleca się, aby wykaz literatury został zredagowany w kolejności alfabetycznej wg nazwisk",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "autorów, ale dopuszcza się układ według kolejności cytowania. W przypadku układu",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "alfabetycznego wykaz stron internetowych (WWW) powinien zostać zamieszczony na końcu",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "spisu.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przykłady cytowania różnych typów źródeł literatury:",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "[1] Lefebvre, A. H. (2010). Gas Turbine Combustion 3th ed. Boca Raton: Taylor and Francis Group. [2] Liew, K. H.; Urip, E.; Yang S. L. (2015). Parametric Cycle Analysis of a Turbofan",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "withInterstage Turbine Burner. Journal of Propulsion and Power, 21(3), 546-551. [3] Ochęduszko, S. (1970). Termodynamika stosowana. Warszawa: Wydawnictwa Naukowo- Techniczne. [4] PN-EN ISO 4287 - Specyfikacje geometrii wyrobów - Struktura geometryczna powierzchni:",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "metoda profilowa - Terminy, definicje i parametry struktury geometrycznej powierzchni;1999. [5] Jagiełowicz, M. (2020). Symulator do spawania na Wydziale Mechaniczno-Technologicznym. Pobrano z: https://w.prz.edu.pl/uczelnia/aktualnosci/symulator-do-spawania-na-wydziale- mechaniczno-technologicznym-1797.html dnia (13.01.2025). Zaleca się formatowanie bibliografii zgodnie z powszechnie używanym standardem, np. APA, MLA, ISO 690, Vancouver (AMA). Decyzję o sposobie formatowania bibliografii należy uzgodnić",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z promotorem pracy. Powoływanie się w tekście na pozycję literaturową, np. 4 powinno wyglądać następująco: …tekst pracy [4]. W przypadku, gdy powołuje się na kilka pozycji jednocześnie, należy to",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zrobić tak: … tekst pracy [1,5-7,12].",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Wymogi redakcyjne pracy dyplomowej",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa powinna być zredagowana w sposób czytelny i staranny, bez zbędnych",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ozdobników i wymyślnej czcionki. Poniżej przedstawiono zalecany sposób redakcji pracy",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowej. 5.1. Elementy pracy dyplomowej",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca powinna się składać z następujących części w podanej kolejności (wg Zarządzenia",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nr 11/2025 Rektora PRz): • Strona tytułowa (karta przebiegu pracy dyplomowej - KPPD); • Zasadnicza część pracy wraz ze spisem treści, według zaleceń przedstawionych",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pkt. 3.; • Streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oryginału jest inny niż język polski); • Nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w języku polskim, jeżeli język oryginału jest inny niż język polski; • Tabela zawierająca wykaz obszarów i narzędzi GenAI wykorzystanych przez studenta",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w trakcie wykonywania pracy dyplomowej (obowiązuje studentów wybierających tematy",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prac dyplomowych od semestru letniego roku akademickiego 2024/2025). Pracę dyplomową student powinien wgrać do APD zgodnie z wytycznymi zawartymi",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w „PK7-2 - Procedurze składania pracy dyplomowej i jej badania antyplagiatowego”. 5.2. Język pracy dyplomowej",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca powinna zostać napisana w sposób zrozumiały, z wykorzystaniem słownictwa",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązującego dla danej dziedziny wiedzy. Praca powinna zostać napisana poprawnie językowo pod względem ortograficznym, gramatycznym i stylistycznym. Zalecanym językiem pracy dyplomowej jest język polski, ale",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dopuszczalny jest inny język, po uzgodnieniu z promotorem. W przypadku prac dyplomowych",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "napisanych w języku polskim, wszystkie zawarte w nich obcojęzyczne zwroty powinny być",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przetłumaczone. Praca powinna zostać napisana z użyciem form bezosobowych (np.: zrealizowano, wykonano, przedstawiono itp.) lub w stronie biernej (np.: zostało zrobione, zostało wykonane). Czas teraźniejszy powinien występować w części początkowej pracy dotyczącej przeglądu",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "literatury. Dalsza część pracy powinna zostać napisana w czasie przeszłym. W uzasadnionych",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przypadkach dopuszcza się odstępstwa od podanych reguł.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.3. Formatowanie pracy dyplomowej",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca powinna zostać napisana na kartach formatu A4 z zastosowaniem marginesów: • 2,5 cm górny, • 2,5 cm dolny, • 3 cm wewnętrzny (z uwzględnieniem miejsca na oprawę), • 2 cm zewnętrzny. Praca powinna zostać sformatowana jak dla wydruku dwustronnego, co należy uwzględnić",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przy ustawieniu marginesów. Zalecane jest, aby praca dyplomowa została napisana czcionką Times New Roman. W tekście zasadniczym pracy wielkość czcionki powinna wynosić 12 pt z odstępem 1,5 między",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wierszami. Tekst powinien zostać wyrównany do lewej i prawej strony, a nowy akapit powinien",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozpoczynać się wcięciem pierwszego wiersza o 0,7 cm. Tytuły rozdziałów zaleca się pisać czcionką pogrubioną w rozmiarze 16 pt, podrozdziały",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "14 pt. Rozdziały główne mogą być napisane z wykorzystaniem wszystkich wielkich liter",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w tytule. Rozdziały główne powinny rozpoczynać się od nowej strony, natomiast podrozdziały",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinny być usytuowane, jak wynika z tekstu pracy. Nie powinno się pozostawiać tytułu",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podrozdziału na końcu strony. Rysunki zamieszczone w pracy powinny zostać opatrzone podpisem czcionką o rozmiarze",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mniejszym od podstawowego np. 10, 11 pt. Podpis powinien być wyśrodkowany i zamieszczony",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pod rysunkiem. Zaleca się, aby rysunki były oznaczone skrótem „Rys.” oraz numerem",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "składającym się z numeru rozdziału i po kropce numeru rysunku w obrębie rozdziału np.:",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 5.1. Podpis rysunku",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tabele powinny być opatrzone podpisem czcionką wielkości takiej jak podpisy rysunków. Podpis powinien być wyrównany do lewego marginesu i zamieszczony powyżej tabeli. Zaleca",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się, aby tabele były oznaczone skrótem „Tab.” oraz numerem składającym się",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z numeru rozdziału i po kropce numeru tabeli w obrębie rozdziału np.:",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tab. 5.1. Podpis tabeli",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie tabele i rysunki powinny mieć odwołanie w tekście zasadniczym pracy. Odwołując się, należy powołać się na numer danego rysunku czy tabeli np. \"Wyniki",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedstawione w tab. 5.1 ...\". \"Graficzna prezentacja wyników badań została przedstawiona",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na rys. 5.1 ...\". Nie należy odwoływać się do tabel i rysunków wykorzystując",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sformułowania: \"... rysunek powyżej ...\", \"...tabela poniżej ...\". Tabele i rysunki powinny zostać zamieszczone w bezpośrednim sąsiedztwie pierwszego",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odwołania. Odwołanie do rysunku/tabeli powinno się pojawić w tekście wcześniej niż dany",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rysunek/tabela. Rysunki i tabele o wymiarach większych niż format pracy powinny zostać",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zamieszczone w załącznikach i odpowiednio złożone do formatu pracy. Tabele, które są",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kontynuacją tabeli z poprzedniej strony powinny być opatrzone u góry stosownym opisem typu:",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kontynuacja Tab. 5.1. Tytułów rozdziałów, podpisów rysunków i tabel nie kończy się kropką. Wzory i formuły matematyczne zawarte w pracy powinny zostać zapisane w edytorze",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "równań. Nie dopuszcza się zamieszczania wzorów w postaci obrazów",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zeskanowanych/skopiowanych",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z innych opracowań. Wielkość czcionki formuł matematycznych powinna być dostosowana do",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wielkości czcionki w pracy. Wzory powinny być numerowane dwuczłonowo - numer rozdziału",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kropka numer wzoru w rozdziale. Numer powinien być zamieszczony w nawiasie okrągłym",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i wyrównany do prawego marginesu strony np.:",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(5.1)",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku odwołania się do określonej zależności w tekście pracy należy powołać się na",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "numer formuły np. \"po przekształceniu zależności (5.1) otrzymuje się ...”. Wypunktowania należy formułować z zachowaniem zasad interpunkcji. Punkty powinny się",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kończyć jakimś znakiem interpunkcyjnym. Gdy punkty są krótkie rozpoczyna się je małą literą",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i kończy przecinkiem lub średnikiem w przypadku jeśli punkty są nieco dłuższe. Ostatni punkt",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawsze kończy się kropką. Jeżeli punkty są długie rozpoczyna się je wielką literą i kończy kropką. Wypunktowanie musi być poprawne stylistycznie – punkty powinny stylistycznie odpowiadać",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zdaniu wprowadzającemu, np.: “Zakres pracy obejmował: - opracowanie analizy literatury, - wykonanie pomiarów, - analizę wyników, (analizę wyników, a nie “analiza wyników’)",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- podsumowanie.” Wypunktowane i numerowane listy, jak również tabele i rysunki nie powinny kończyć",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozdziału. Należy dodać krótkie podsumowanie treści rozdziału i/lub przedstawić wnioski. 5.4. Inne uwagi do pracy",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pracy dyplomowej należy podawać wartości zgodne z układem SI. Dopuszcza się",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stosowanie jednostek spoza układu SI tylko w uzasadnionych przypadkach. Tekst źródłowy w postaci oryginalnej, zamieszczany w tekście pracy, należy opatrzyć",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "cudzysłowem i odnośnikiem do odpowiedniej pozycji literatury. Nie należy pozostawiać na końcu linii pojedynczych liter (np.: i, w, z). Dodatkowe informacje dotyczące opracowania pracy dyplomowej można znaleźć w:",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Wisłocki, K. (2013). Metodologia i redakcja prac naukowych. Poznań: Wydawnictwo",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Poznańskiej. 2. Sydor, M. (2014). Wskazówki dla piszących prace dyplomowe. Poznań: Wydawnictwo",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uniwersytetu Przyrodniczego w Poznaniu. 3. Boć, J. (2006). Jak pisać pracę magisterską. Wrocław: Kolonia Limited. 4. Zenderowski, R. (2020). Technika pisania prac magisterskich i licencjackich. Warszawa:",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CeDeWu",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "WYTYCZNE DO OPRACOWANIAI REDAKCJI\nPRACYDYPLOMOWEJ\nWydział Budowy Maszyn i Lotnictwa PRz\nRzeszów 2025\nSpis treści\n1. Wstęp............................................................................................................................................ 3\n2. Ogólna charakterystyka prac dyplomowych................................................................................. 4\n2.1. Prace projektowe i konstrukcyjne.......................................................................................... 5\n2.2. Prace technologiczne............................................................................................................. 5\n2.3. Prace eksperymentalne.......................................................................................................... 5\n2.4. Prace badawcze...................................................................................................................... 5\n2.5. Prace informatyczne...............................................................................................................6",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "2.6. Prace monograficzne..............................................................................................................6\n3. Ogólna struktura pracy dyplomowej............................................................................................. 7\n3.1. Wprowadzenie (wstęp)...........................................................................................................8\n3.2. Analiza aktualnego stanu wiedzy o zagadnieniach dotyczących pracy.................................. 8\n3.3. Sformułowanie założeń oraz nakreślenie celu pracy.............................................................9\n3.4. Omówienie metodyki pracy oraz stosowanych narzędzi i/lub oprogramowania....................9\n3.5. Opis zrealizowanej pracy....................................................................................................... 9\n3.6. Analiza i omówienie wyników pracy...................................................................................10\n3.7. Podsumowanie i wnioski końcowe...................................................................................... 10",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "4. Źródła literaturowe w pracy dyplomowej................................................................................... 11\n5. Wymogi redakcyjne pracy dyplomowej......................................................................................13\n5.1. Elementy pracy dyplomowej............................................................................................... 13\n5.2. Język pracy dyplomowej......................................................................................................13\n5.3. Formatowanie pracy dyplomowej........................................................................................14\n5.4. Inne uwagi do pracy.............................................................................................................16\n1. Wstęp\nPraca dyplomowa wraz ze zdanym egzaminem dyplomowym jest etapem kończącym studia\nwyższe, dlatego jej wykonanie, a następnie obrona są czynnikami warunkującymi ukończenie\nstudiów na Politechnice Rzeszowskiej. W zależności od stopnia studiów student realizuje pracę: • inżynierską na studiach stacjonarnych i niestacjonarnych I stopnia, którą powinno",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "wyróżniać to, że jej istotną część stanowi realizacja zadania inżynierskiego (próba\nrozwiązania problemu praktycznego) w postaci np. projektu, prototypu, systemu, programu; • magisterską na studiach stacjonarnych i niestacjonarnych II stopnia, w której autor\npowinien wykazać się umiejętnością wykorzystania metod naukowych w rozwiązaniu\npostawionego przed nim problemu. Zarówno praca dyplomowa inżynierska, jak i magisterska są pracami promocyjnymi, stanowiącymi podstawę do nadania jej autorowi stopnia inżyniera lub magistra inżyniera oraz\nwpływającymi na ocenę końcową ukończenia studiów. Poradnik ten ma za zadanie pomóc studentowi kończącemu studia na Politechnice\nRzeszowskiej na Wydziale Budowy Maszyn i Lotnictwa w realizacji pracy dyplomowej poprzez\npodanie wskazówek metodycznych.\n2. Ogólna charakterystyka prac dyplomowych\nTematy prac dyplomowych powinny wynikać ze studiowanego kierunku i specjalności, niemniej jednak mogą mieć różny charakter. W tym względzie prace dyplomowe na studiach\ntechnicznych ogólnie można podzielić na: • prace projektowe i konstrukcyjne, których celem jest wykonanie projektu określonego",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "urządzenia lub systemu i/lub wykonanie prototypu, • prace technologiczne, których celem jest opracowanie zadanej technologii wykonania\nwyrobu lub prowadzenia procesu, • prace eksperymentalne, których celem jest przeprowadzenie eksperymentu i analiza\nuzyskanych wyników w zestawieniu z oczekiwanymi rezultatami, założeniami, • prace badawcze, których celem jest zebranie danych w zakresie wybranego problemu\nbadawczego, ich analiza i opracowanie rozwiązań, • prace informatyczne, których celem jest opracowanie oryginalnego, autorskiego\nalgorytmu i/lub programu pozwalającego na rozwiązanie określonego problemu\nbadawczego lub wykorzystanie istniejącego oprogramowania w celu rozwiązania\nzadania badawczego lub konstrukcyjnego, • prace monograficzne opisujące stan zagadnienia określonej dziedziny w oparciu\no aktualny stan wiedzy (studia II-go stopnia). Temat pracy jest ustalany wspólnie przez uprawnionego nauczyciela akademickiego\n(promotora) i studenta, a następnie zatwierdzany przez Kierownika Jednostki i Dziekana. Wybór tematu i charakteru pracy dyplomowej jest bardzo istotny dla studenta. Powinien on",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "wynikać z obszaru zainteresowań w obrębie studiowanej dyscypliny i kierunku studiów, a realizacja pracy powinna umożliwić mu poszerzenie i ugruntowanie wiedzy zdobytej w czasie\nstudiów. Należy podkreślić że, w wielu przypadkach praca dyplomowa jest istotnym czynnikiem\nw procesie rekrutacji do przyszłej pracy zawodowej oraz może wpływać na dalszy rozwój kariery\nzawodowej. Zatem wybrany temat pracy dyplomowej powinien być inspiracją do działań\nw kierunku rozwoju potencjału intelektualnego studenta tak, aby wysiłek włożony w jej realizację\nprzynosił mu korzyści poznawcze i utylitarne. Tematy prac dyplomowych powinny zostać wydane studentom w terminie określonym\nw regulaminie studiów.\n2.1. Prace projektowe i konstrukcyjne\nCelem prac projektowych i konstrukcyjnych jest wykonanie projektu konstrukcyjnego i/lub\nprototypu określonego urządzenia lub systemu. Praca może obejmować opracowanie jednego lub\nkilku etapów projektowania tj. projektu koncepcyjnego, technicznego, wykonawczego i realizację\nprototypu w zależności od tematu i zakresu pracy. 2.2. Prace technologiczne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Celem prac technologicznych jest opracowanie zadanej technologii wykonania przedmiotu, lub prowadzenia procesu. Prace technologiczne są z reguły pracami doświadczalnymi. Często ich\ncharakter odpowiada pracom badawczym. 2.3. Prace eksperymentlane\nCelem prac eksperymentalnych jest przeprowadzenie własnych badań związanych\nz eksperymentem lub symulacją. Praca powinna obejmować sformułowanie tez i założeń\nbadawczych oraz ich weryfikację. W przypadku prac badawczych doświadczalnych istnieje ryzyko, że koncepcja pracy może\nzawieść i w wyniku przeprowadzonych badań nie uzyska się potwierdzenia założeń oraz\npostawionej hipotezy. Nie należy tego uznać za niezrealizowanie tematu pracy. W takiej sytuacji\nnależy wskazać przyczyny uzyskanych wyników odbiegających od oczekiwanych w założeniach. 2.4. Prace badawcze\nCelem prac badawczych jest przeprowadzenie analizy problemu będącego przedmiotem badań. Należy zgromadzić dane dotyczące badanego problemu, przeprowadzić ich analizę\nz wykorzystaniem odpowiednio dobranych metod i narzędzi, znaleźć przyczyny problemu\ni zaproponować rozwiązania. Należy wskazać, w jaki sposób zaproponowane rozwiązania",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "wyeliminują problem. Pracę może uzupełniać analiza ryzyka i analiza kosztów wdrożenia\nrozwiązania.\n2.5. Prace informatyczne\nCelem prac informatycznych jest opracowanie oryginalnego, autorskiego algorytmu i/lub\nprogramu komputerowego, pozwalającego na rozwiązanie określonego problemu badawczego\nlub wykorzystanie gotowego oprogramowania do rozwiązania problemu ze szczególnym\nuwzględnieniem sposobów/metod rozwiązania postawionego zadania. 2.6. Prace monograficzne\nPrace monograficzne są metodycznym, szczegółowo udokumentowanym i syntetyzującym\nopracowaniem naukowym poświęconym jednemu zagadnieniu w określonej dziedzinie. Prace te, są pracami przeglądowymi i opisują stan wybranego zagadnienia. Wymaga się, aby w zakresie\ntych prac szczególny nacisk został położony na analizę literatury omawianego zagadnienia\nz wykorzystaniem metodyki opracowanej na potrzeby systematycznego przeglądu literatury.\n3. Ogólna struktura pracy dyplomowej\nPraca dyplomowa powinna być zbudowana z rozdziałów, które dzielą się na podrozdziały. Zwykle przyjmuje się następujący układ pracy dyplomowej:\nSpis treści\nWykazy ważniejszych oznaczeń, rysunków, tabel i załączników\n1. Wprowadzenie (wstęp)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "2. Analiza aktualnego stanu wiedzy o zagadnieniach dotyczących pracy\n3. Sformułowanie założeń oraz nakreślenie celu pracy\n4. Omówienie metodyki pracy oraz stosowanych narzędzi i/lub oprogramowania\n5. Opis zrealizowanej pracy\n6. Analiza i omówienie wyników pracy\n7. Podsumowanie i wnioski końcowe\nLiteratura\nZałączniki\nTreść planu pracy dyplomowej wynika z podjętej problematyki oraz indywidualnych\nwskazówek promotora. Podany układ pracy może ulec modyfikacji w poszczególnych\nrozdziałach i punktach w zależności od specyfiki, wynikającej z tematu i rodzaju pracy\ndyplomowej. Ogólnie można podać następujące wskazówki do redagowania poszczególnych\nrozdziałów pracy. Spis treści powinien być umieszczony na początku pracy, czyli na trzeciej stronie pracy. Spis\ntreści powinien być kompletny, tj. powinien zawierać informacje o wszystkich elementach\nskładowych pracy (rozdziały numerowane z ich podziałem, elementach nienumerowanych, takich\njak: wstęp, wnioski, literatura, spis tabel, rysunków). W spisie treści należy podać numery stron, od których rozpoczynają się poszczególne części pracy, w tym tytuły rozdziałów\ni podrozdziałów. Zalecane jest korzystanie z automatycznego opcji tworzenia spisów",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "w MS WORD z wykorzystaniem przypisania stylów typu nagłówek dla wszystkich wymienionych\nelementów spisu treści.\n3.1. Wprowadzenie (wstęp)\nWprowadzenie/wstęp jest pierwszym i bardzo istotnym rozdziałem pracy, który\npowinien zawierać: • przedmiot i genezę pracy – główne motywacje powodujące wybór określonego tematu, • syntetyczne omówienie stanu wiedzy na temat zagadnienia, które stanowi temat pracy –\nuzasadnienie dlaczego podejmowany temat jest istotny i wart podjęcia go w pracy, • sformułowanie celu i zakresu pracy oraz metod, które zostaną w niej zastosowane –\nokreślenie jakie są oczekiwane wyniki pracy, • przedstawienie struktury i planu pracy, czyli krótkie streszczenie zawartości\nposzczególnych rozdziałów. 3.2. Analiza aktualnego stanu wiedzy o zagadnieniach dotyczących pracy\nOpracowanie tego rozdziału wymaga zebrania i przeanalizowania literatury dotyczącej\ntematu, zarówno od strony merytorycznej (tematycznej), jak i metodologicznej",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "(ukierunkowującej na sposób rozwiązania problemu). Analizę literatury, dotyczącej tematu pracy dyplomowej, należy prowadzić w taki sposób, aby w zależności od rodzaju pracy: • wykazać dotychczasowy stan wiedzy, który dotyczy tematu pracy, • ocenić różne metody stosowane dotychczas, a następnie wybrać metodykę\nrozwiązywania problemu pracy, • określić wytyczne do własnych działań. Celem przeglądu literatury jest wykazanie, że: • student potrafi samodzielnie dotrzeć do źródeł literaturowych istotnych z punktu\nwidzenia realizacji pracy, • student posiada wiedzę (w tym o metodach i narzędziach, które będą w pracy\nzastosowane), umożliwiającą mu podjęcie określonego tematu. Należy zwrócić szczególną uwagę na prawa autorskie, a w szczególności: • student nie powinien stosować niedozwolonych zapożyczeń, • student powinien podawać źródła literaturowe, • student może tworzyć opracowania własne na podstawie opublikowanych rysunków, tabel, schematów z zastosowaniem przywołania bibliograficznego, ale nie powinien\nwykorzystywać rysunków, tabel, schematów w swojej pracy poprzez ich skopiowanie bez\nzgody autora.\n3.3. Sformułowanie założeń",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "W rozdziale tym, na podstawie przeprowadzonej analizy literatury formułuje się podstawowe\nzałożenia, określone tematem pracy oraz przedstawia ogólną koncepcję rozwiązania postawionego\nproblemu. 3.4. Omówienie metodyki pracy oraz stosowanych narzędzi i/lub\noprogramowania\nW tym rozdziale należy przedstawić: • metodykę pracy wraz z opisem zastosowanych metod badawczych, technik i/lub narzędzi\nbadań, • stanowisko i wykorzystywaną aparaturę badawczą albo właściwości oprogramowania\nlub algorytmu, • opis elementów charakteryzujących środowisko, w którym badania przeprowadzano, rzutujących na wyniki badań, • charakterystykę firmy w części istotnej z punktu widzenia realizowanej pracy, jeżeli praca\nbyła realizowana dla przemysłu, • sposób zbierania i przetwarzania danych pomiarowych lub obliczeniowych. 3.5. Opis zrealizowanej pracy\nW tym rozdziale należy odpowiedzieć na pytanie, w jaki sposób postawiony w temacie\nproblem badawczy lub techniczny został rozwiązany. W zależności od rodzaju pracy, podaje się:\ncharakterystykę wykonanych doświadczeń, przebieg przeprowadzonych analiz, opis wykonanych\nobliczeń, omówienie zrealizowanej konstrukcji, opis działania wykonanego urządzenia itp. Jeżeli",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment13",
+   "segment": "",
+   "unit": "fragment 13",
+   "path": [],
+   "text": "w pracy prowadzony był eksperyment, należy go tak opisać, aby była możliwość jego odtworzenia. 3.6. Analiza i omówienie wyników pracy\nRozdział ten powinien zawierać omówienie wyników badań oraz sformułowanie wynikających\nstąd wniosków. Analizę należy przedstawić w formie dyskusji. Należy omówić własne\ninterpretacje, ewentualne niezgodności i niejasności oraz sugestie i postulaty, a także\nzasygnalizować możliwości wykorzystania wyników. Zaleca się, aby analiza wyników zawierała\nrównież porównanie ich z rezultatami zamieszczonymi w literaturze przedmiotu. W szczególnych przypadkach bieżący rozdział można połączyć z poprzednim i omówić\nłącznie.\n3.7. Podsumowanie i wnioski końcowe\nRozdział ten zamyka pracę. Należy w nim zamieścić syntetyczne podsumowanie pracy oraz\ngłówne wnioski wynikające z jej realizacji. Należy wyraźnie podkreślić pracę własną autora.\n4. Źródła literaturowe w pracy dyplomowej\nJednym z kryteriów oceny pracy dyplomowej jest właściwy dobór i wykorzystanie przez\nautora źródeł literaturowych. Literatura przedmiotu powinna być odpowiednio dobrana do\nrealizowanego tematu oraz wykorzystana w pracy w postaci powoływania się w tekście na",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment14",
+   "segment": "",
+   "unit": "fragment 14",
+   "path": [],
+   "text": "odpowiednie pozycje literatury. Nie powinno się zamieszczać w wykazie literatury pozycji, do\nktórych autor nie odnosi się w tekście. Źródłami literaturowymi wykazanymi w pracy mogą być: • książki, • czasopisma, • normy, • akty prawne, • dokumentacja techniczna, • materiały konferencyjne, • sprawozdania i raporty naukowe, • strony internetowe z podaniem odnośnika do strony i daty dostępu. Zalecanym jest, aby przede wszystkim powoływać się na podstawowe źródła - podręczniki, skrypty, normy, itp. W pracy magisterskiej wymaganym jest, aby także wykorzystać artykuły\nzawarte w recenzowanych czasopismach naukowych. Nie należy bezkrytycznie powoływać się na źródła internetowe (np. Wikipedia). Warto jest\npodjąć próbę weryfikacji prawdziwości zawartych tam stwierdzeń. W przypadku informacji\nzaczerpniętych z takich źródeł należy poszukać podstawowego źródła. Nie powinno się powoływać na materiały z wykładów, bowiem nie ma możliwości ich\nzweryfikowania, chyba że są one zawarte w postaci prezentacji zamieszczonych np. w stronach\ninternetowych prowadzącego. Chcąc wykorzystać treści z wykładów, przede wszystkim powinno",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment15",
+   "segment": "",
+   "unit": "fragment 15",
+   "path": [],
+   "text": "się sprawdzić, czy nie są one zawarte w literaturze obowiązującej dla danego modułu. Zaleca się, aby wykaz literatury został zredagowany w kolejności alfabetycznej wg nazwisk\nautorów, ale dopuszcza się układ według kolejności cytowania. W przypadku układu\nalfabetycznego wykaz stron internetowych (WWW) powinien zostać zamieszczony na końcu\nspisu.\nPrzykłady cytowania różnych typów źródeł literatury:\n[1] Lefebvre, A. H. (2010). Gas Turbine Combustion 3th ed. Boca Raton: Taylor and Francis Group. [2] Liew, K. H.; Urip, E.; Yang S. L. (2015). Parametric Cycle Analysis of a Turbofan\nwithInterstage Turbine Burner. Journal of Propulsion and Power, 21(3), 546-551. [3] Ochęduszko, S. (1970). Termodynamika stosowana. Warszawa: Wydawnictwa Naukowo- Techniczne. [4] PN-EN ISO 4287 - Specyfikacje geometrii wyrobów - Struktura geometryczna powierzchni:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment16",
+   "segment": "",
+   "unit": "fragment 16",
+   "path": [],
+   "text": "metoda profilowa - Terminy, definicje i parametry struktury geometrycznej powierzchni;1999. [5] Jagiełowicz, M. (2020). Symulator do spawania na Wydziale Mechaniczno-Technologicznym. Pobrano z: https://w.prz.edu.pl/uczelnia/aktualnosci/symulator-do-spawania-na-wydziale- mechaniczno-technologicznym-1797.html dnia (13.01.2025). Zaleca się formatowanie bibliografii zgodnie z powszechnie używanym standardem, np. APA, MLA, ISO 690, Vancouver (AMA). Decyzję o sposobie formatowania bibliografii należy uzgodnić\nz promotorem pracy. Powoływanie się w tekście na pozycję literaturową, np. 4 powinno wyglądać następująco: …tekst pracy [4]. W przypadku, gdy powołuje się na kilka pozycji jednocześnie, należy to\nzrobić tak: … tekst pracy [1,5-7,12].\n5. Wymogi redakcyjne pracy dyplomowej\nPraca dyplomowa powinna być zredagowana w sposób czytelny i staranny, bez zbędnych\nozdobników i wymyślnej czcionki. Poniżej przedstawiono zalecany sposób redakcji pracy\ndyplomowej. 5.1. Elementy pracy dyplomowej\nPraca powinna się składać z następujących części w podanej kolejności (wg Zarządzenia",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment17",
+   "segment": "",
+   "unit": "fragment 17",
+   "path": [],
+   "text": "nr 11/2025 Rektora PRz): • Strona tytułowa (karta przebiegu pracy dyplomowej - KPPD); • Zasadnicza część pracy wraz ze spisem treści, według zaleceń przedstawionych\nw pkt. 3.; • Streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język\noryginału jest inny niż język polski); • Nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także\nw języku polskim, jeżeli język oryginału jest inny niż język polski; • Tabela zawierająca wykaz obszarów i narzędzi GenAI wykorzystanych przez studenta\nw trakcie wykonywania pracy dyplomowej (obowiązuje studentów wybierających tematy\nprac dyplomowych od semestru letniego roku akademickiego 2024/2025). Pracę dyplomową student powinien wgrać do APD zgodnie z wytycznymi zawartymi\nw „PK7-2 - Procedurze składania pracy dyplomowej i jej badania antyplagiatowego”. 5.2. Język pracy dyplomowej\nPraca powinna zostać napisana w sposób zrozumiały, z wykorzystaniem słownictwa\nobowiązującego dla danej dziedziny wiedzy. Praca powinna zostać napisana poprawnie językowo pod względem ortograficznym, gramatycznym i stylistycznym. Zalecanym językiem pracy dyplomowej jest język polski, ale",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment18",
+   "segment": "",
+   "unit": "fragment 18",
+   "path": [],
+   "text": "dopuszczalny jest inny język, po uzgodnieniu z promotorem. W przypadku prac dyplomowych\nnapisanych w języku polskim, wszystkie zawarte w nich obcojęzyczne zwroty powinny być\nprzetłumaczone. Praca powinna zostać napisana z użyciem form bezosobowych (np.: zrealizowano, wykonano, przedstawiono itp.) lub w stronie biernej (np.: zostało zrobione, zostało wykonane). Czas teraźniejszy powinien występować w części początkowej pracy dotyczącej przeglądu\nliteratury. Dalsza część pracy powinna zostać napisana w czasie przeszłym. W uzasadnionych\nprzypadkach dopuszcza się odstępstwa od podanych reguł.\n5.3. Formatowanie pracy dyplomowej\nPraca powinna zostać napisana na kartach formatu A4 z zastosowaniem marginesów: • 2,5 cm górny, • 2,5 cm dolny, • 3 cm wewnętrzny (z uwzględnieniem miejsca na oprawę), • 2 cm zewnętrzny. Praca powinna zostać sformatowana jak dla wydruku dwustronnego, co należy uwzględnić\nprzy ustawieniu marginesów. Zalecane jest, aby praca dyplomowa została napisana czcionką Times New Roman. W tekście zasadniczym pracy wielkość czcionki powinna wynosić 12 pt z odstępem 1,5 między\nwierszami. Tekst powinien zostać wyrównany do lewej i prawej strony, a nowy akapit powinien",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment19",
+   "segment": "",
+   "unit": "fragment 19",
+   "path": [],
+   "text": "rozpoczynać się wcięciem pierwszego wiersza o 0,7 cm. Tytuły rozdziałów zaleca się pisać czcionką pogrubioną w rozmiarze 16 pt, podrozdziały\n14 pt. Rozdziały główne mogą być napisane z wykorzystaniem wszystkich wielkich liter\nw tytule. Rozdziały główne powinny rozpoczynać się od nowej strony, natomiast podrozdziały\npowinny być usytuowane, jak wynika z tekstu pracy. Nie powinno się pozostawiać tytułu\npodrozdziału na końcu strony. Rysunki zamieszczone w pracy powinny zostać opatrzone podpisem czcionką o rozmiarze\nmniejszym od podstawowego np. 10, 11 pt. Podpis powinien być wyśrodkowany i zamieszczony\npod rysunkiem. Zaleca się, aby rysunki były oznaczone skrótem „Rys.” oraz numerem\nskładającym się z numeru rozdziału i po kropce numeru rysunku w obrębie rozdziału np.:\nRys. 5.1. Podpis rysunku\nTabele powinny być opatrzone podpisem czcionką wielkości takiej jak podpisy rysunków. Podpis powinien być wyrównany do lewego marginesu i zamieszczony powyżej tabeli. Zaleca\nsię, aby tabele były oznaczone skrótem „Tab.” oraz numerem składającym się\nz numeru rozdziału i po kropce numeru tabeli w obrębie rozdziału np.:\nTab. 5.1. Podpis tabeli",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment20",
+   "segment": "",
+   "unit": "fragment 20",
+   "path": [],
+   "text": "Wszystkie tabele i rysunki powinny mieć odwołanie w tekście zasadniczym pracy. Odwołując się, należy powołać się na numer danego rysunku czy tabeli np. \"Wyniki\nprzedstawione w tab. 5.1 ...\". \"Graficzna prezentacja wyników badań została przedstawiona\nna rys. 5.1 ...\". Nie należy odwoływać się do tabel i rysunków wykorzystując\nsformułowania: \"... rysunek powyżej ...\", \"...tabela poniżej ...\". Tabele i rysunki powinny zostać zamieszczone w bezpośrednim sąsiedztwie pierwszego\nodwołania. Odwołanie do rysunku/tabeli powinno się pojawić w tekście wcześniej niż dany\nrysunek/tabela. Rysunki i tabele o wymiarach większych niż format pracy powinny zostać\nzamieszczone w załącznikach i odpowiednio złożone do formatu pracy. Tabele, które są\nkontynuacją tabeli z poprzedniej strony powinny być opatrzone u góry stosownym opisem typu:\nKontynuacja Tab. 5.1. Tytułów rozdziałów, podpisów rysunków i tabel nie kończy się kropką. Wzory i formuły matematyczne zawarte w pracy powinny zostać zapisane w edytorze\nrównań. Nie dopuszcza się zamieszczania wzorów w postaci obrazów\nzeskanowanych/skopiowanych\nz innych opracowań. Wielkość czcionki formuł matematycznych powinna być dostosowana do",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment21",
+   "segment": "",
+   "unit": "fragment 21",
+   "path": [],
+   "text": "wielkości czcionki w pracy. Wzory powinny być numerowane dwuczłonowo - numer rozdziału\nkropka numer wzoru w rozdziale. Numer powinien być zamieszczony w nawiasie okrągłym\ni wyrównany do prawego marginesu strony np.:\n(5.1)\nW przypadku odwołania się do określonej zależności w tekście pracy należy powołać się na\nnumer formuły np. \"po przekształceniu zależności (5.1) otrzymuje się ...”. Wypunktowania należy formułować z zachowaniem zasad interpunkcji. Punkty powinny się\nkończyć jakimś znakiem interpunkcyjnym. Gdy punkty są krótkie rozpoczyna się je małą literą\ni kończy przecinkiem lub średnikiem w przypadku jeśli punkty są nieco dłuższe. Ostatni punkt\nzawsze kończy się kropką. Jeżeli punkty są długie rozpoczyna się je wielką literą i kończy kropką. Wypunktowanie musi być poprawne stylistycznie – punkty powinny stylistycznie odpowiadać\nzdaniu wprowadzającemu, np.: “Zakres pracy obejmował: - opracowanie analizy literatury, - wykonanie pomiarów, - analizę wyników, (analizę wyników, a nie “analiza wyników’)\n- podsumowanie.” Wypunktowane i numerowane listy, jak również tabele i rysunki nie powinny kończyć",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment22",
+   "segment": "",
+   "unit": "fragment 22",
+   "path": [],
+   "text": "rozdziału. Należy dodać krótkie podsumowanie treści rozdziału i/lub przedstawić wnioski. 5.4. Inne uwagi do pracy\nW pracy dyplomowej należy podawać wartości zgodne z układem SI. Dopuszcza się\nstosowanie jednostek spoza układu SI tylko w uzasadnionych przypadkach. Tekst źródłowy w postaci oryginalnej, zamieszczany w tekście pracy, należy opatrzyć\ncudzysłowem i odnośnikiem do odpowiedniej pozycji literatury. Nie należy pozostawiać na końcu linii pojedynczych liter (np.: i, w, z). Dodatkowe informacje dotyczące opracowania pracy dyplomowej można znaleźć w:\n1. Wisłocki, K. (2013). Metodologia i redakcja prac naukowych. Poznań: Wydawnictwo\nPolitechniki Poznańskiej. 2. Sydor, M. (2014). Wskazówki dla piszących prace dyplomowe. Poznań: Wydawnictwo\nUniwersytetu Przyrodniczego w Poznaniu. 3. Boć, J. (2006). Jak pisać pracę magisterską. Wrocław: Kolonia Limited. 4. Zenderowski, R. (2020). Technika pisania prac magisterskich i licencjackich. Warszawa:\nCeDeWu",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,842 @@
+{
+ "document": "bon/zal_regul_wypozycz_urzadzen",
+ "work": "bon",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "REGULAMIN WYPOŻYCZALNI URZĄDZEŃ SPECJALISTYCZNYCH DLA OSÓB",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Z NIEPEŁNOSPRAWNOŚCIAMI PROWADZONEJ PRZEZ BIURO DS. OSÓB Z NIEPEŁNOSPRAWNOŚCIAMI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami, zwanych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dalej „Sprzętem”, określa zasady oraz sposób wypożyczania Sprzętu znajdującego się w zasobach",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypożyczalni prowadzonej przez Biuro ds. Osób z Niepełnosprawnościami (BON) Politechniki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej im. I. Łukasiewicza, zwanej dalej „Wypożyczalnią BON”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Celem działania Wypożyczalni BON jest ograniczenie skutków niepełnosprawności poprzez",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nieodpłatne udostępnianie Sprzętu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Wykaz Sprzętu będącego na wyposażeniu wypożyczalni znajduje się na stronie http://bon.prz.edu.pl/",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Prawo do wypożyczenia Sprzętu przysługuje osobie z niepełnosprawnościami, zarejestrowanej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w BON, będącej studentem, doktorantem lub pracownikiem Politechniki Rzeszowskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "im. Ignacego Łukasiewicza, zwanej dalej Wypożyczającym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Podstawą ubiegania się o wypożyczenie Sprzętu jest złożenie w BON pisemnego wniosku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o wypożyczenie Sprzętu. Wzór wniosku o wypożyczenie Sprzętu określa Załącznik nr 1 do niniejszego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Regulaminu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Złożone wnioski, o których mowa w pkt. 5 są rozpatrywane przez Komisję. Skład Komisji określa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pełnomocnik Rektora ds. Osób z Niepełnosprawnościami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Komisja ma prawo odmowy wypożyczenia Sprzętu osobie wnioskującej która, w szczególności:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) złożyła wniosek niespełniający wymogów formalnych;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) korzystała wcześniej z Wypożyczalni BON i zwróciła sprzęt uszkodzony zniszczony lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niepełny;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) korzystała wcześniej z Wypożyczalni BON i nie zwróciła Sprzętu lub zwróciła",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z opóźnieniem;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4) była stroną umowy o użyczenie Sprzętu zawartej z Wypożyczalnią BON, rozwiązaną",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z przyczyn leżących po jej stronie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. W przypadku pozytywnej decyzji Komisji, o której mowa w pkt. 6 zawierana jest z osobą wnioskującą",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Umowa użyczenia Sprzętu określająca szczegółowe warunki i okres wypożyczenia Sprzętu, zwana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dalej „Umową”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Sprzęt wypożyczany jest na okres, w którym Sprzęt jest niezbędny do realizacji nauki lub nauczania,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie dłużej jednak niż na okres studiów realizowanych przez studenta/doktoranta lub do czasu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakończenia umowy o pracę w PRz w przypadku pracowników, nie dłużej jednak, niż na okres 2 lat.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Wydanie Sprzętu następuje niezwłocznie po podpisaniu umowy przez strony, w ustalonym terminie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "11. Wypożyczający ponosi pełną odpowiedzialność za wypożyczony Sprzęt przez cały okres",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypożyczenia, w tym za jego uszkodzenie lub utratę na skutek działania osób trzecich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12. Wypożyczający zobowiązuje się do użytkowania Sprzętu zgodnie z jego przeznaczeniem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i jednocześnie ponosi pełną odpowiedzialność za ewentualne zdarzenia wynikłe z jego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nieodpowiedniego korzystania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "13. Przed rozpoczęciem korzystania ze Sprzętu, Wypożyczający zobowiązany jest zapoznać się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z instrukcją obsługi Sprzętu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik do zarządzenia nr 54/2021",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz z dnia 19 maja 2021 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "14. BON nie ponosi odpowiedzialności za dane elektroniczne przechowywane na wypożyczonym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sprzęcie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "15. Zakazane jest samodzielne instalowanie na wypożyczonym Sprzęcie jakiegokolwiek oprogramowania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oraz odinstalowywania i usuwania oprogramowania będącego na jego wyposażeniu w momencie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jego wypożyczenia, bez zgody BON.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "16. Wypożyczany Sprzęt objęty jest ubezpieczeniem na okres jego wypożyczenia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "17. W wypadku zaginięcia lub kradzieży Sprzętu Wypożyczający zobowiązany jest do bezzwłocznego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poinformowania BON o tym fakcie, nie później jednak niż w terminie 3 dni od stwierdzenia zaginięcia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub kradzieży. Ponadto Wypożyczający zobowiązany jest do bezzwłocznego zgłoszenia tego faktu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organom ścigania oraz poinformowania BON o tym fakcie i dostarczenia do BON kopiizawiadomienia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "złożonego organom ścigania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "18. W przypadku gdy działania organów ścigania nie doprowadzą do odzyskania skradzionego Sprzętu,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wypożyczający ma obowiązek dostarczenia do BON dokumentu wydanego przez właściwe organy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ścigania w sprawie zakończania postępowania dotyczącego skradzionego Sprzętu.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "19. Wszelkie uszkodzenia Sprzętu Wypożyczający zobowiązany jest bezzwłocznie zgłosić do BON, nie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "później jednak niż w terminie 3 dni od ich stwierdzenia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "20. Zwrot wypożyczonego Sprzętu następuje po sporządzeniu i podpisaniu protokołu zwrotu, który",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stanowi Załącznik nr 2 do niniejszego Regulaminu, w ustalonym terminie zwrotu.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "21. Wypożyczający po okresie wypożyczenia Sprzętu lub gdy ustała konieczność korzystania z niego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązany jest zwrócić do Wypożyczalni BON Sprzęt, który będzie oczyszczony, kompletny, sprawny",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i w stanie niepogorszonym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "22. Wypożyczający nie może korzystać ze Sprzętu w celach zarobkowych, innych niż w jakich został",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypożyczony, ani też udostępniać go osobom trzecim.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "23. Wypożyczalnia BON zastrzega sobie prawo do kontroli stanu i sposobu wykorzystania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypożyczonego Sprzętu.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "24. Wypożyczalnia ma prawo żądania natychmiastowego zwrotu Sprzętu w sytuacji korzystania ze",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sprzętu niezgodnie z przeznaczeniem lub niniejszym Regulaminem, a także w przypadkach",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określonych w Umowie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "25. W przypadku rozwiązania Umowy przez Wypożyczającego zobowiązany jest on do zwrotu Sprzętu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednocześnie ze złożonym oświadczeniem w przedmiocie rozwiązania Umowy.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "26. W przypadku rozwiązania Umowy przez Wypożyczalnię BON, Wypożyczający zobowiązany jest do",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zwrotu Sprzętu w ciągu 3 dni od otrzymania oświadczenia o rozwiązaniu Umowy, pod rygorem",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naliczenia opłaty za bezumowne korzystanie ze Sprzętu.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "27. Wypożyczalnia BON nie ponosi odpowiedzialności za szkody powstałe w wyniku użytkowania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypożyczonego Sprzętu.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "28. Niniejszy Regulamin obowiązuje od dnia jego ustanowienia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "REGULAMIN WYPOŻYCZALNI URZĄDZEŃ SPECJALISTYCZNYCH DLA OSÓB\nZ NIEPEŁNOSPRAWNOŚCIAMI PROWADZONEJ PRZEZ BIURO DS. OSÓB Z NIEPEŁNOSPRAWNOŚCIAMI\n1. Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami, zwanych\ndalej „Sprzętem”, określa zasady oraz sposób wypożyczania Sprzętu znajdującego się w zasobach\nwypożyczalni prowadzonej przez Biuro ds. Osób z Niepełnosprawnościami (BON) Politechniki\nRzeszowskiej im. I. Łukasiewicza, zwanej dalej „Wypożyczalnią BON”.\n2. Celem działania Wypożyczalni BON jest ograniczenie skutków niepełnosprawności poprzez\nnieodpłatne udostępnianie Sprzętu.\n3. Wykaz Sprzętu będącego na wyposażeniu wypożyczalni znajduje się na stronie http://bon.prz.edu.pl/\n4. Prawo do wypożyczenia Sprzętu przysługuje osobie z niepełnosprawnościami, zarejestrowanej\nw BON, będącej studentem, doktorantem lub pracownikiem Politechniki Rzeszowskiej\nim. Ignacego Łukasiewicza, zwanej dalej Wypożyczającym.\n5. Podstawą ubiegania się o wypożyczenie Sprzętu jest złożenie w BON pisemnego wniosku\no wypożyczenie Sprzętu. Wzór wniosku o wypożyczenie Sprzętu określa Załącznik nr 1 do niniejszego\nRegulaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "6. Złożone wnioski, o których mowa w pkt. 5 są rozpatrywane przez Komisję. Skład Komisji określa\nPełnomocnik Rektora ds. Osób z Niepełnosprawnościami.\n7. Komisja ma prawo odmowy wypożyczenia Sprzętu osobie wnioskującej która, w szczególności:\n1) złożyła wniosek niespełniający wymogów formalnych;\n2) korzystała wcześniej z Wypożyczalni BON i zwróciła sprzęt uszkodzony zniszczony lub\nniepełny;\n3) korzystała wcześniej z Wypożyczalni BON i nie zwróciła Sprzętu lub zwróciła\nz opóźnieniem;\n4) była stroną umowy o użyczenie Sprzętu zawartej z Wypożyczalnią BON, rozwiązaną\nz przyczyn leżących po jej stronie.\n8. W przypadku pozytywnej decyzji Komisji, o której mowa w pkt. 6 zawierana jest z osobą wnioskującą\nUmowa użyczenia Sprzętu określająca szczegółowe warunki i okres wypożyczenia Sprzętu, zwana\ndalej „Umową”.\n9. Sprzęt wypożyczany jest na okres, w którym Sprzęt jest niezbędny do realizacji nauki lub nauczania,\nnie dłużej jednak niż na okres studiów realizowanych przez studenta/doktoranta lub do czasu\nzakończenia umowy o pracę w PRz w przypadku pracowników, nie dłużej jednak, niż na okres 2 lat.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "10. Wydanie Sprzętu następuje niezwłocznie po podpisaniu umowy przez strony, w ustalonym terminie.\n11. Wypożyczający ponosi pełną odpowiedzialność za wypożyczony Sprzęt przez cały okres\nwypożyczenia, w tym za jego uszkodzenie lub utratę na skutek działania osób trzecich.\n12. Wypożyczający zobowiązuje się do użytkowania Sprzętu zgodnie z jego przeznaczeniem\ni jednocześnie ponosi pełną odpowiedzialność za ewentualne zdarzenia wynikłe z jego\nnieodpowiedniego korzystania.\n13. Przed rozpoczęciem korzystania ze Sprzętu, Wypożyczający zobowiązany jest zapoznać się\nz instrukcją obsługi Sprzętu.\nZałącznik do zarządzenia nr 54/2021\nRektora PRz z dnia 19 maja 2021 r.\n14. BON nie ponosi odpowiedzialności za dane elektroniczne przechowywane na wypożyczonym\nSprzęcie.\n15. Zakazane jest samodzielne instalowanie na wypożyczonym Sprzęcie jakiegokolwiek oprogramowania\noraz odinstalowywania i usuwania oprogramowania będącego na jego wyposażeniu w momencie\njego wypożyczenia, bez zgody BON.\n16. Wypożyczany Sprzęt objęty jest ubezpieczeniem na okres jego wypożyczenia.\n17. W wypadku zaginięcia lub kradzieży Sprzętu Wypożyczający zobowiązany jest do bezzwłocznego",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "poinformowania BON o tym fakcie, nie później jednak niż w terminie 3 dni od stwierdzenia zaginięcia\nlub kradzieży. Ponadto Wypożyczający zobowiązany jest do bezzwłocznego zgłoszenia tego faktu\norganom ścigania oraz poinformowania BON o tym fakcie i dostarczenia do BON kopiizawiadomienia\nzłożonego organom ścigania.\n18. W przypadku gdy działania organów ścigania nie doprowadzą do odzyskania skradzionego Sprzętu,\nWypożyczający ma obowiązek dostarczenia do BON dokumentu wydanego przez właściwe organy\nścigania w sprawie zakończania postępowania dotyczącego skradzionego Sprzętu.\n19. Wszelkie uszkodzenia Sprzętu Wypożyczający zobowiązany jest bezzwłocznie zgłosić do BON, nie\npóźniej jednak niż w terminie 3 dni od ich stwierdzenia.\n20. Zwrot wypożyczonego Sprzętu następuje po sporządzeniu i podpisaniu protokołu zwrotu, który\nstanowi Załącznik nr 2 do niniejszego Regulaminu, w ustalonym terminie zwrotu.\n21. Wypożyczający po okresie wypożyczenia Sprzętu lub gdy ustała konieczność korzystania z niego\nobowiązany jest zwrócić do Wypożyczalni BON Sprzęt, który będzie oczyszczony, kompletny, sprawny\ni w stanie niepogorszonym.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "22. Wypożyczający nie może korzystać ze Sprzętu w celach zarobkowych, innych niż w jakich został\nwypożyczony, ani też udostępniać go osobom trzecim.\n23. Wypożyczalnia BON zastrzega sobie prawo do kontroli stanu i sposobu wykorzystania\nwypożyczonego Sprzętu.\n24. Wypożyczalnia ma prawo żądania natychmiastowego zwrotu Sprzętu w sytuacji korzystania ze\nSprzętu niezgodnie z przeznaczeniem lub niniejszym Regulaminem, a także w przypadkach\nokreślonych w Umowie.\n25. W przypadku rozwiązania Umowy przez Wypożyczającego zobowiązany jest on do zwrotu Sprzętu\njednocześnie ze złożonym oświadczeniem w przedmiocie rozwiązania Umowy.\n26. W przypadku rozwiązania Umowy przez Wypożyczalnię BON, Wypożyczający zobowiązany jest do\nzwrotu Sprzętu w ciągu 3 dni od otrzymania oświadczenia o rozwiązaniu Umowy, pod rygorem\nnaliczenia opłaty za bezumowne korzystanie ze Sprzętu.\n27. Wypożyczalnia BON nie ponosi odpowiedzialności za szkody powstałe w wyniku użytkowania\nwypożyczonego Sprzętu.\n28. Niniejszy Regulamin obowiązuje od dnia jego ustanowienia.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

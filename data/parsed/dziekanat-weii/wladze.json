@@ -1,0 +1,96 @@
+{
+ "document": "dziekanat-weii/wladze",
+ "work": "dziekanat-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Władze Wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Władze Wydziału Elektrotechniki i Informatyki - kadencja 2024-2028",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekan dr hab. inż. Roman Zajdel, prof. PRz tel. 17 865 1688 e-mail: rzajdel@prz.edu.pl p. A102 (wejście z p.104) Godziny dyżurów w sem. zimowym 2026/27: środa 12.15 - 13.15",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "środa 12.15 - 13.15: Prodziekan ds. rozwoju dr hab. inż. Dominik Strzałka, prof. PRz tel. 17 743 2432 e-mail: strzalka@prz.edu.pl p. A108 Godziny dyżurów w sem. zimowym 2026/27: środa 10:00 – 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "środa 12.15 - 13.15: Prodziekan ds. kształcenia dr inż. Mirosław Mazurek tel. 17 743 2431 e-mail: mirekmaz@prz.edu.pl p. A108 Godziny przyjęć w sem. zimowym 2026/27: wtorek 10:30 - 12:00 środa 10:00 – 11:30 Kierunki: automatyka i robotyka informatyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "środa 12.15 - 13.15: Prodziekan ds. kształcenia dr inż. Mariusz Trojnar tel. 17 865 1761 e-mail: trojnar@prz.edu.pl p. A108 Godziny przyjęć w sem. zimowym 2026/27: wtorek 10:30 – 12:00 czwartek 10:30 – 12:00 Kierunki: elektrotechnika elektronika i telekomunikacja elektromobilność czwartek 10:30 – 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Władze Wydziału\nWładze Wydziału Elektrotechniki i Informatyki - kadencja 2024-2028\nDziekan dr hab. inż. Roman Zajdel, prof. PRz tel. 17 865 1688 e-mail: rzajdel@prz.edu.pl p. A102 (wejście z p.104) Godziny dyżurów w sem. zimowym 2026/27: środa 12.15 - 13.15\nśroda 12.15 - 13.15: Prodziekan ds. rozwoju dr hab. inż. Dominik Strzałka, prof. PRz tel. 17 743 2432 e-mail: strzalka@prz.edu.pl p. A108 Godziny dyżurów w sem. zimowym 2026/27: środa 10:00 – 12:00\nśroda 12.15 - 13.15: Prodziekan ds. kształcenia dr inż. Mirosław Mazurek tel. 17 743 2431 e-mail: mirekmaz@prz.edu.pl p. A108 Godziny przyjęć w sem. zimowym 2026/27: wtorek 10:30 - 12:00 środa 10:00 – 11:30 Kierunki: automatyka i robotyka informatyka\nśroda 12.15 - 13.15: Prodziekan ds. kształcenia dr inż. Mariusz Trojnar tel. 17 865 1761 e-mail: trojnar@prz.edu.pl p. A108 Godziny przyjęć w sem. zimowym 2026/27: wtorek 10:30 – 12:00 czwartek 10:30 – 12:00 Kierunki: elektrotechnika elektronika i telekomunikacja elektromobilność czwartek 10:30 – 12:00",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

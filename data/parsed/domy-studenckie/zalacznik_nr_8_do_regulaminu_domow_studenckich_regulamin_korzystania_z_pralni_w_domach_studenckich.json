@@ -1,0 +1,786 @@
+{
+ "document": "domy-studenckie/zalacznik_nr_8_do_regulaminu_domow_studenckich_regulamin_korzystania_z_pralni_w_domach_studenckich",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 8 do Regulaminu domów studenckich",
+    "(zarządzenie nr 70/2025 Rektora PRz z dnia 15 lipca 2025 r.)",
+    "REGULAMIN KORZYSTANIA Z PRALNI",
+    "W DOMACH STUDENCKCH POLITECHNIKI RZESZOWSKIEJ"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Postanowienia ogólne",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Do korzystania z pralni ma prawo tylko i wyłącznie mieszkaniec zameldowany w domu studenckim Politechniki Rzeszowskiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Pralnia w każdym domu studenckim czynna jest codziennie w godzinach od 08:00 do 22:00.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Pralnie wyposażone są w pralki, które służą wyłącznie do prania odzieży i suszarki automatyczne, które służą jedynie do suszenia wypranej odzieży.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Wszelkie awarie i usterki należy zgłaszać przed przystąpieniem do korzystania z pralki lub suszarki niezwłocznie po ich zauważeniu (w portierni lub administracji DS.), w przeciwnym razie odpowiedzialnością za wywołane szkody może być obciążona osoba, która jako ostatnia korzystała z uszkodzonej pralki lub suszarki automatycznej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Osoba korzystająca z pralni ponosi odpowiedzialność za użytkowane urządzenie.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Podczas korzystania z pralki i suszarki automatycznej, należy przestrzegać instrukcji ich obsługi oraz wszelkich przepisów bhp i p.poż.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zasady korzystania z pralek i suszarek automatycznych do ubrań",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Korzystanie z pralki lub suszarki automatycznej jest płatne.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Odpłatność za korzystanie z pralki i suszarki ustalana jest przez kierownika domów studenckich w porozumieniu z przedstawicielami Samorządu Studentów i Samorządu Doktorantów i jest uzależniona od cen mediów tj. wody, odprowadzania ścieków, energii elektrycznej i kosztów naprawy pralek i suszarek wynikłych z racji ich nieprawidłowego użytkowania. Wysokość opłat za korzystanie z pralni w danym roku akademickim oraz w okresie wakacyjnym określa Cennik korzystania z pralni w domach studenckich Politechniki Rzeszowskiej umieszczony w pomieszczeniach pralni domów studenckich oraz na stronie internetowej miasteczka akademickiego pod adresem https://os.prz.edu.pl/ .",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Opłata za korzystanie z pralki lub suszarki uiszczana jest w administracji domu studenckiego (gotówką lub kartą płatniczą).",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Korzystanie z pralni w DS. Akapit, Pingwin i Promień możliwe jest tylko i wyłącznie po uprzednim zakupie żetonu, który po umieszczeniu w zamontowanym w pomieszczeniu pralni urządzeniu do poboru opłaty udostępnieni zasilanie wybranego urządzenia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Podczas korzystania z pralni w DS. Akapit, Pingwin i Promień, rozpoczęcie prania lub suszenia odzieży należy tak dostosować, aby cykl prania lub suszenia został zakończony przed godziną 22:00. Po godz. 22:00 drzwi wejściowe do pralni blokowane są automatycznie przez system Kontroli Dostępu (KD), bez możliwości wejścia do pomieszczenia po godz. 22:00. Ponowne wejście do pomieszczenia możliwe jest w dniu następnym o godz. 8:00.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "W domach studenckich Akapit, Pingwin i Promień nie jest prowadzona wcześniejsza rezerwacja korzystania z pralki lub suszarki automatycznej do ubrań.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Rezerwacja korzystania z pralek i suszarek prowadzona jest w DS. Nestor, Ikar i Alchemik. Rezerwacji można dokonać w administracji lub na portierni danego domu studenckiego.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Rezerwacja urządzeń w DS. Nestor, Ikar i Alchemik możliwa jest po wcześniejszym dokonaniu płatności za pranie lub suszenie (gotówką lub kartą płatniczą), poprzez okazanie potwierdzenia wniesienia opłaty jakim jest paragon fiskalny. Paragon fiskalny potwierdzający dokonanie płatności należy zachować do kontroli.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Przed rozpoczęciem korzystania z pralni należy zapoznać się z niniejszym regulaminem. Każdorazowe korzystanie z pralni jest jednoznaczne z oświadczeniem o jego znajomości i respektowaniu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Chęć skorzystania z pralki lub suszarki w zarezerwowanym terminie należy zgłosić u pracownika administracji lub na portierni DS. Nestor, Ikar lub Alchemik.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Przed przystąpieniem do prania lub suszenia odzieży należy zapoznać się z instrukcją obsługi pralki i suszarki automatycznej. Instrukcje dostępne są w każdej pralni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "12",
+        "title": "",
+        "text": "Każdy użytkownik pralni zobowiązany jest do :",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wyjęcia odzieży niezwłocznie po zakończeniu prania lub suszenia w celu udostępnienia pralki lub suszarki kolejnemu mieszkańcowi;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "utrzymywania czystości i porządku w pomieszczeniu (wyrzucania do koszy na śmieci pustych opakowań po proszkach, płynach do prania oraz płukania itp.);",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "umieszczania znalezionych części garderoby w specjalnym pojemniku „ZGUBIONE, ZNALEZIONE”;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "korzystania z pralki i suszarki zgodnie z instrukcją obsługi, aby nie dopuścić do ich uszkodzenia;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "włączać pralkę zasadnie, tj. jedynie w przypadku jej pełnego załadowania;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "wietrzenia pomieszczenia pralni, jeśli zachodzi taka potrzeba.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "13",
+        "title": "",
+        "text": "Zaleca się stosowanie detergentów w ilościach podanych przez producenta środków piorących i wsypywanie lub wlewanie ich do odpowiednich przegród. Stosowanie nadmiernej ilości detergentów prowadzi do uszkodzenia urządzeń.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "14",
+        "title": "",
+        "text": "Przed włożeniem odzieży do pralki lub suszarki zaleca się sprawdzenie odzieży (zawartość kieszeni, odpadające guziki, sprzączki, fiszbiny, itp.) aby zapobiec uszkodzeniu pralki lub suszarki.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "15",
+        "title": "",
+        "text": "Zabrania się prania w pralkach i suszenia w suszarkach wszelkiego rodzaju obuwia.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "16",
+        "title": "",
+        "text": "W przypadku podejrzenia, że jakaś część odzieży utknęła w pralce lub suszarce, należy o tym niezwłocznie powiadomić pracownika portierni lub administracji w domu studenckim.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "17",
+        "title": "",
+        "text": "Po zakończeniu prania należy odczekać chwilę, do momentu odblokowania się drzwi.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "18",
+        "title": "",
+        "text": "Po zakończeniu prania należy umyć szuflady pralek i wyczyścić przestrzeń w gumowej uszczelce pralki. Po zakończeniu suszenia odzieży w suszarce należy opróżnić pojemnik z wodą i wyczyścić filtr.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "19",
+        "title": "",
+        "text": "Odzież nieodebrana i pozostawiona w pralni zostaje umieszczona w koszu na okres do 30 dni. Po upływie tego okresu traktuje się ją jako porzuconą i może zostać poddana utylizacji.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "20",
+        "title": "",
+        "text": "Zabrania się udostępniania pralni w celu dokonania prania lub suszenia odzieży osobom postronnym, nie będącym mieszkańcami domu studenckiego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Postanowienia końcowe",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Za nieprzestrzeganie regulaminu, w szczególności za:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "niszczenie oraz dewastacje zarówno pomieszczeń pralni jak i sprzętu, w tym przede wszystkim za pranie obuwia, pranie odzieży w ilości przekraczającej dozwoloną ilość kg wsadu jednorazowego, pozostawienie używanej pralki bez wyczyszczenia pojemników na detergenty lub nie opróżnienie pojemnika na wodę lub nie wyczyszczenie filtrów na kłaczki pozostających po cyklu suszenia w suszarce automatycznej,",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "nieprzestrzeganie zasad czystości w pomieszczeniu pralni,",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "nieprzestrzeganie przepisów ppoż. i bhp",
+          "page": 4,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "użytkownicy pralni mogą zostać pociągnięci do odpowiedzialności finansowej za wyrządzone szkody oraz mogą zostać pozbawieni możliwości korzystania z pralni na okres od 1 do 3 miesięcy.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Politechnika Rzeszowska nie ponosi odpowiedzialności za:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "szkody powstałe w wyniku niewłaściwego korzystania z urządzeń;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "pozostawione przedmioty wartościowe.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W kwestiach spornych należy kontaktować się z kierownikiem domów studenckich.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W nagłych przypadkach należy kontaktować się z portiernią lub pracownikiem administracji w domu studenckim.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Postanowienia ogólne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Do korzystania z pralni ma prawo tylko i wyłącznie mieszkaniec zameldowany w domu studenckim Politechniki Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Pralnia w każdym domu studenckim czynna jest codziennie w godzinach od 08:00 do 22:00.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Pralnie wyposażone są w pralki, które służą wyłącznie do prania odzieży i suszarki automatyczne, które służą jedynie do suszenia wypranej odzieży.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Wszelkie awarie i usterki należy zgłaszać przed przystąpieniem do korzystania z pralki lub suszarki niezwłocznie po ich zauważeniu (w portierni lub administracji DS.), w przeciwnym razie odpowiedzialnością za wywołane szkody może być obciążona osoba, która jako ostatnia korzystała z uszkodzonej pralki lub suszarki automatycznej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. Osoba korzystająca z pralni ponosi odpowiedzialność za użytkowane urządzenie.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust6",
+   "segment": "",
+   "unit": "§ 1 ust. 6",
+   "path": [],
+   "text": "6. Podczas korzystania z pralki i suszarki automatycznej, należy przestrzegać instrukcji ich obsługi oraz wszelkich przepisów bhp i p.poż.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zasady korzystania z pralek i suszarek automatycznych do ubrań",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Korzystanie z pralki lub suszarki automatycznej jest płatne.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Odpłatność za korzystanie z pralki i suszarki ustalana jest przez kierownika domów studenckich w porozumieniu z przedstawicielami Samorządu Studentów i Samorządu Doktorantów i jest uzależniona od cen mediów tj. wody, odprowadzania ścieków, energii elektrycznej i kosztów naprawy pralek i suszarek wynikłych z racji ich nieprawidłowego użytkowania. Wysokość opłat za korzystanie z pralni w danym roku akademickim oraz w okresie wakacyjnym określa Cennik korzystania z pralni w domach studenckich Politechniki Rzeszowskiej umieszczony w pomieszczeniach pralni domów studenckich oraz na stronie internetowej miasteczka akademickiego pod adresem https://os.prz.edu.pl/ .",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Opłata za korzystanie z pralki lub suszarki uiszczana jest w administracji domu studenckiego (gotówką lub kartą płatniczą).",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Korzystanie z pralni w DS. Akapit, Pingwin i Promień możliwe jest tylko i wyłącznie po uprzednim zakupie żetonu, który po umieszczeniu w zamontowanym w pomieszczeniu pralni urządzeniu do poboru opłaty udostępnieni zasilanie wybranego urządzenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Podczas korzystania z pralni w DS. Akapit, Pingwin i Promień, rozpoczęcie prania lub suszenia odzieży należy tak dostosować, aby cykl prania lub suszenia został zakończony przed godziną 22:00. Po godz. 22:00 drzwi wejściowe do pralni blokowane są automatycznie przez system Kontroli Dostępu (KD), bez możliwości wejścia do pomieszczenia po godz. 22:00. Ponowne wejście do pomieszczenia możliwe jest w dniu następnym o godz. 8:00.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. W domach studenckich Akapit, Pingwin i Promień nie jest prowadzona wcześniejsza rezerwacja korzystania z pralki lub suszarki automatycznej do ubrań.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [],
+   "text": "7. Rezerwacja korzystania z pralek i suszarek prowadzona jest w DS. Nestor, Ikar i Alchemik. Rezerwacji można dokonać w administracji lub na portierni danego domu studenckiego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust8",
+   "segment": "",
+   "unit": "§ 2 ust. 8",
+   "path": [],
+   "text": "8. Rezerwacja urządzeń w DS. Nestor, Ikar i Alchemik możliwa jest po wcześniejszym dokonaniu płatności za pranie lub suszenie (gotówką lub kartą płatniczą), poprzez okazanie potwierdzenia wniesienia opłaty jakim jest paragon fiskalny. Paragon fiskalny potwierdzający dokonanie płatności należy zachować do kontroli.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust9",
+   "segment": "",
+   "unit": "§ 2 ust. 9",
+   "path": [],
+   "text": "9. Przed rozpoczęciem korzystania z pralni należy zapoznać się z niniejszym regulaminem. Każdorazowe korzystanie z pralni jest jednoznaczne z oświadczeniem o jego znajomości i respektowaniu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust10",
+   "segment": "",
+   "unit": "§ 2 ust. 10",
+   "path": [],
+   "text": "10. Chęć skorzystania z pralki lub suszarki w zarezerwowanym terminie należy zgłosić u pracownika administracji lub na portierni DS. Nestor, Ikar lub Alchemik.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust11",
+   "segment": "",
+   "unit": "§ 2 ust. 11",
+   "path": [],
+   "text": "11. Przed przystąpieniem do prania lub suszenia odzieży należy zapoznać się z instrukcją obsługi pralki i suszarki automatycznej. Instrukcje dostępne są w każdej pralni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust12",
+   "segment": "",
+   "unit": "§ 2 ust. 12",
+   "path": [],
+   "text": "12. Każdy użytkownik pralni zobowiązany jest do :\n1) wyjęcia odzieży niezwłocznie po zakończeniu prania lub suszenia w celu udostępnienia pralki lub suszarki kolejnemu mieszkańcowi;\n2) utrzymywania czystości i porządku w pomieszczeniu (wyrzucania do koszy na śmieci pustych opakowań po proszkach, płynach do prania oraz płukania itp.);\n3) umieszczania znalezionych części garderoby w specjalnym pojemniku „ZGUBIONE, ZNALEZIONE”;\n4) korzystania z pralki i suszarki zgodnie z instrukcją obsługi, aby nie dopuścić do ich uszkodzenia;\n5) włączać pralkę zasadnie, tj. jedynie w przypadku jej pełnego załadowania;\n6) wietrzenia pomieszczenia pralni, jeśli zachodzi taka potrzeba.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust13",
+   "segment": "",
+   "unit": "§ 2 ust. 13",
+   "path": [],
+   "text": "13. Zaleca się stosowanie detergentów w ilościach podanych przez producenta środków piorących i wsypywanie lub wlewanie ich do odpowiednich przegród. Stosowanie nadmiernej ilości detergentów prowadzi do uszkodzenia urządzeń.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust14",
+   "segment": "",
+   "unit": "§ 2 ust. 14",
+   "path": [],
+   "text": "14. Przed włożeniem odzieży do pralki lub suszarki zaleca się sprawdzenie odzieży (zawartość kieszeni, odpadające guziki, sprzączki, fiszbiny, itp.) aby zapobiec uszkodzeniu pralki lub suszarki.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust15",
+   "segment": "",
+   "unit": "§ 2 ust. 15",
+   "path": [],
+   "text": "15. Zabrania się prania w pralkach i suszenia w suszarkach wszelkiego rodzaju obuwia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust16",
+   "segment": "",
+   "unit": "§ 2 ust. 16",
+   "path": [],
+   "text": "16. W przypadku podejrzenia, że jakaś część odzieży utknęła w pralce lub suszarce, należy o tym niezwłocznie powiadomić pracownika portierni lub administracji w domu studenckim.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust17",
+   "segment": "",
+   "unit": "§ 2 ust. 17",
+   "path": [],
+   "text": "17. Po zakończeniu prania należy odczekać chwilę, do momentu odblokowania się drzwi.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust18",
+   "segment": "",
+   "unit": "§ 2 ust. 18",
+   "path": [],
+   "text": "18. Po zakończeniu prania należy umyć szuflady pralek i wyczyścić przestrzeń w gumowej uszczelce pralki. Po zakończeniu suszenia odzieży w suszarce należy opróżnić pojemnik z wodą i wyczyścić filtr.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust19",
+   "segment": "",
+   "unit": "§ 2 ust. 19",
+   "path": [],
+   "text": "19. Odzież nieodebrana i pozostawiona w pralni zostaje umieszczona w koszu na okres do 30 dni. Po upływie tego okresu traktuje się ją jako porzuconą i może zostać poddana utylizacji.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust20",
+   "segment": "",
+   "unit": "§ 2 ust. 20",
+   "path": [],
+   "text": "20. Zabrania się udostępniania pralni w celu dokonania prania lub suszenia odzieży osobom postronnym, nie będącym mieszkańcami domu studenckiego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Postanowienia końcowe",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Za nieprzestrzeganie regulaminu, w szczególności za:\n1) niszczenie oraz dewastacje zarówno pomieszczeń pralni jak i sprzętu, w tym przede wszystkim za pranie obuwia, pranie odzieży w ilości przekraczającej dozwoloną ilość kg wsadu jednorazowego, pozostawienie używanej pralki bez wyczyszczenia pojemników na detergenty lub nie opróżnienie pojemnika na wodę lub nie wyczyszczenie filtrów na kłaczki pozostających po cyklu suszenia w suszarce automatycznej,\n2) nieprzestrzeganie zasad czystości w pomieszczeniu pralni,\n3) nieprzestrzeganie przepisów ppoż. i bhp\n– użytkownicy pralni mogą zostać pociągnięci do odpowiedzialności finansowej za wyrządzone szkody oraz mogą zostać pozbawieni możliwości korzystania z pralni na okres od 1 do 3 miesięcy.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Politechnika Rzeszowska nie ponosi odpowiedzialności za:\n1) szkody powstałe w wyniku niewłaściwego korzystania z urządzeń;\n2) pozostawione przedmioty wartościowe.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. W kwestiach spornych należy kontaktować się z kierownikiem domów studenckich.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. W nagłych przypadkach należy kontaktować się z portiernią lub pracownikiem administracji w domu studenckim.",
+   "page": 4,
+   "note": ""
+  }
+ ]
+}

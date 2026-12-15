@@ -1,0 +1,823 @@
+{
+ "document": "domy-studenckie/cennik_oplat_na_rok_ak_2021-22",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DS/434/8/2021",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów, 24.05.2021 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CENNIK OPŁAT ZA ZAMIESZKANIE W DOMACH STUDENCKICH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POLITECHNIKI RZESZOWSKIEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązujący w roku akademickim 2021/2022 tj. od 01.10.2021 r. do 30.06.2022 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Ustala się dla studentów i doktorantów studiów stacjonarnych i niestacjonarnych Politechniki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej następujące odpłatności za 1 miejsce w domu studenckim Uczelni:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS.: „Nestor”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 3-osobowym – odpłatność wynosi 300 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 370 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 500 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS.: „Akapit”, „Pingwin”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 1-osobowym – odpłatność wynosi 400 zł miesięcznie + opłaty za zużycie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mediów (woda + ścieki, podgrzanie wody zimnej, energia elektryczna) od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – 370 zł miesięcznie + opłaty za zużycie mediów (woda",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ ścieki, podgrzanie wody zimnej, energia elektryczna) od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 450 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie + opłaty za zużycie mediów (woda + ścieki, podgrzanie wody zimnej,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "energia elektryczna) od 1 osoby.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w segmencie mieszkalnym 2-osobowym – odpłatność wynosi 500 zł miesięcznie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ opłaty za zużycie mediów (woda + ścieki, podgrzanie wody zimnej, energia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektryczna) od 1 osoby.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku kwaterowania 1 osoby w segmencie mieszkalnym 2-osobowym –",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpłatność wynosi 700 zł miesięcznie + opłaty za zużycie mediów (woda + ścieki,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podgrzanie wody zimnej, energia elektryczna) od 1 osoby.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS. „Ikar”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 3-osobowym – odpłatność wynosi 320 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 370 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 500 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – odpłatność wynosi 360 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 430 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania w pokoju 3-osobowym małżeństwa z dzieckiem –",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpłatność wynosi 2 x 400 zł miesięcznie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania w pokoju 2-osobowym matki z dzieckiem lub ojca",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z dzieckiem – odpłatność wynosi 500 zł miesięcznie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS. „Alchemik”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 3-osobowym – odpłatność wynosi 340 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – odpłatność wynosi 360 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 1-osobowym – odpłatność wynosi 390 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 420 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 530 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 470 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS. „Aviata”:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – odpłatność wynosi 300 zł miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 480 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. W przypadku wolnych miejsc, odpłatność dla studentów i doktorantów studiów stacjonarnych",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i niestacjonarnych innych Uczelni oraz absolwentów PRz oraz innych osób (w tym pracowników",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz) ustala się w wysokości jak wyżej podwyższonej o 40 zł + VAT od 1 osoby.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. W przypadku wolnych miejsc w trakcie roku akademickiego 2021/2022, ustala się odpłatność",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za zakwaterowanie doraźne dla studentów i doktorantów studiów stacjonarnych",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i niestacjonarnych PRz – 30,00 zł za dobę, dla studentów innych Uczelni oraz innych osób",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym pracowników PRz) – 40,00 zł za dobę + 8% VAT.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Należne opłaty za miejsce w domu studenckim, studenci, doktoranci i inni mieszkańcy domów",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenckich PRz zobowiązani są regulować w terminie do 15-tego dnia każdego miesiąca.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Odpłatność za zakwaterowanie w domu studenckim studenta lub doktoranta jako osoby",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z niepełnosprawnością określana jest wg oddzielnych zasad, na podstawie złożonego przez",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osobę z niepełnosprawnością indywidualnego wniosku i decyzji Prorektora ds. studenckich.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. W okresie letniej poprawkowej sesji egzaminacyjnej obowiązują odrębne stawki określone",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w Zasadach odpłatności za doraźne zakwaterowanie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przewodniczący Samorządu Studenckiego Politechniki Rzeszowskiej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przewodniczący Samorządu Doktorantów Politechniki Rzeszowskiej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prorektor ds. Studenckich",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prof. dr hab. Grzegorz Ostasz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kanclerz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Andrzej Sowa",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Domów Studenckich",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Beata Staroń",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "DS/434/8/2021\nRzeszów, 24.05.2021 r.\nCENNIK OPŁAT ZA ZAMIESZKANIE W DOMACH STUDENCKICH\nPOLITECHNIKI RZESZOWSKIEJ\nobowiązujący w roku akademickim 2021/2022 tj. od 01.10.2021 r. do 30.06.2022 r.\n1. Ustala się dla studentów i doktorantów studiów stacjonarnych i niestacjonarnych Politechniki\nRzeszowskiej następujące odpłatności za 1 miejsce w domu studenckim Uczelni:\n- w DS.: „Nestor”:\nw pokoju 3-osobowym – odpłatność wynosi 300 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 370 zł\nmiesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 500 zł\nmiesięcznie.\n- w DS.: „Akapit”, „Pingwin”:\nw pokoju 1-osobowym – odpłatność wynosi 400 zł miesięcznie + opłaty za zużycie\nmediów (woda + ścieki, podgrzanie wody zimnej, energia elektryczna) od 1 osoby,\nw pokoju 2-osobowym – 370 zł miesięcznie + opłaty za zużycie mediów (woda\n+ ścieki, podgrzanie wody zimnej, energia elektryczna) od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 450 zł\nmiesięcznie + opłaty za zużycie mediów (woda + ścieki, podgrzanie wody zimnej,\nenergia elektryczna) od 1 osoby.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "w segmencie mieszkalnym 2-osobowym – odpłatność wynosi 500 zł miesięcznie\n+ opłaty za zużycie mediów (woda + ścieki, podgrzanie wody zimnej, energia\nelektryczna) od 1 osoby.\nW przypadku kwaterowania 1 osoby w segmencie mieszkalnym 2-osobowym –\nodpłatność wynosi 700 zł miesięcznie + opłaty za zużycie mediów (woda + ścieki,\npodgrzanie wody zimnej, energia elektryczna) od 1 osoby.\n- w DS. „Ikar”:\nw pokoju 3-osobowym – odpłatność wynosi 320 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 370 zł\nmiesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 500 zł\nmiesięcznie od 1 osoby,\nw pokoju 2-osobowym – odpłatność wynosi 360 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 430 zł\nmiesięcznie,\nw przypadku kwaterowania w pokoju 3-osobowym małżeństwa z dzieckiem –\nodpłatność wynosi 2 x 400 zł miesięcznie,\nw przypadku kwaterowania w pokoju 2-osobowym matki z dzieckiem lub ojca\nz dzieckiem – odpłatność wynosi 500 zł miesięcznie.\n- w DS. „Alchemik”:\nw pokoju 3-osobowym – odpłatność wynosi 340 zł miesięcznie od 1 osoby,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "w pokoju 2-osobowym – odpłatność wynosi 360 zł miesięcznie od 1 osoby,\nw pokoju 1-osobowym – odpłatność wynosi 390 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 420 zł\nmiesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 530 zł\nmiesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 470 zł\nmiesięcznie od 1 osoby.\n- w DS. „Aviata”:\nw pokoju 2-osobowym – odpłatność wynosi 300 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 480 zł\nmiesięcznie.\n2. W przypadku wolnych miejsc, odpłatność dla studentów i doktorantów studiów stacjonarnych\ni niestacjonarnych innych Uczelni oraz absolwentów PRz oraz innych osób (w tym pracowników\nPRz) ustala się w wysokości jak wyżej podwyższonej o 40 zł + VAT od 1 osoby.\n3. W przypadku wolnych miejsc w trakcie roku akademickiego 2021/2022, ustala się odpłatność\nza zakwaterowanie doraźne dla studentów i doktorantów studiów stacjonarnych\ni niestacjonarnych PRz – 30,00 zł za dobę, dla studentów innych Uczelni oraz innych osób",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "(w tym pracowników PRz) – 40,00 zł za dobę + 8% VAT.\n4. Należne opłaty za miejsce w domu studenckim, studenci, doktoranci i inni mieszkańcy domów\nstudenckich PRz zobowiązani są regulować w terminie do 15-tego dnia każdego miesiąca.\n5. Odpłatność za zakwaterowanie w domu studenckim studenta lub doktoranta jako osoby\nz niepełnosprawnością określana jest wg oddzielnych zasad, na podstawie złożonego przez\nosobę z niepełnosprawnością indywidualnego wniosku i decyzji Prorektora ds. studenckich.\n6. W okresie letniej poprawkowej sesji egzaminacyjnej obowiązują odrębne stawki określone\nw Zasadach odpłatności za doraźne zakwaterowanie.\nPrzewodniczący Samorządu Studenckiego Politechniki Rzeszowskiej\nPrzewodniczący Samorządu Doktorantów Politechniki Rzeszowskiej\nProrektor ds. Studenckich\nprof. dr hab. Grzegorz Ostasz\nKanclerz\nmgr inż. Andrzej Sowa\nKierownik Domów Studenckich\nmgr inż. Beata Staroń",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

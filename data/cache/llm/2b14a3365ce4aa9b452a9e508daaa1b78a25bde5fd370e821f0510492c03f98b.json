@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Pokaż mi, z których przedmiotów są egzaminy w 2. semestrze Inżynierii i analizy danych na studiach stacjonarnych i daj wniosek o egzamin komisyjny.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\"}, {\"co\": \"formularz\", \"temat\": \"egzamin komisyjny\"}]}", "prompt_tokens": 7364, "completion_tokens": 113, "finish_reason": "stop"}

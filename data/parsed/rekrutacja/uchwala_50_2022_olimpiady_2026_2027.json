@@ -1,0 +1,330 @@
+{
+ "document": "rekrutacja/uchwala_50_2022_olimpiady_2026_2027",
+ "work": "rekrutacja",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "akt",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Uchwała Nr 50/2022",
+    "Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "z dnia 30 czerwca 2022 r.",
+    "w sprawie zasad przyjmowania na studia na Politechnice Rzeszowskiej laureatów",
+    "oraz finalistów olimpiad stopnia centralnego w roku akademickim 2026/2027.",
+    "Na podstawie art. 70 ust. 6 pkt 1 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2022 r. poz. 574 z późn. zm.) oraz § 31 ust. 1 pkt 1 lit. c)",
+    "Statutu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 27 czerwca 2019 r.",
+    "(t.j. z dnia 29.04.2021 r.) Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza,",
+    "uchwala co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego, w roku akademickim 2026/2027 stanowiące załącznik do niniejszej uchwały.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "",
+   "heading": "Załącznik do uchwały nr ………….",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Senatu Politechniki Rzeszowskiej\nz dnia ………… 2022 r.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "1",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kandydat na studia prowadzone na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, będący laureatem lub finalistą olimpiady stopnia centralnego jest przyjmowany na pierwszy rok studiów pierwszego stopnia z pominięciem zasad postępowania rekrutacyjnego obowiązujących na dany rok akademicki, z zastrzeżeniem ust. 2.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Na kierunku architektura warunkiem koniecznym do skorzystania z uprawnienia, o którym mowa w ust. 1, jest złożenie egzaminu wstępnego z uzdolnień artystycznych z wynikiem pozytywnym – min. 3,0 (dostatecznym) z każdego etapu egzaminu.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wykaz olimpiad stopnia centralnego z przyporządkowanymi do tych olimpiad kierunkami studiów przyznających kandydatom uprawnienie, o którym mowa w ust. 1, określa załącznik do zasad przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Podstawą przyznania kandydatowi na studia uprawnienia, o którym mowa w § 1 ust. 1, jest dokument wydany przez komitet główny olimpiady, stwierdzający uzyskanie przez kandydata tytułu laureata lub finalisty danej olimpiady stopnia centralnego.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Kandydat na studia będący laureatem lub finalistą olimpiady stopnia centralnego może skorzystać z uprawnienia określonego w niniejszej uchwale tylko jeden raz, w roku uzyskania świadectwa dojrzałości, niezależnie od roku uzyskania tytułu laureata lub finalisty olimpiady stopnia centralnego.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Kandydat na studia będący laureatem lub finalistą olimpiady stopnia centralnego ubiegający się o przyjęcie na studia na zasadach określonych w niniejszej uchwale jest zobowiązany w terminie określonym w harmonogramie rekrutacji na dany rok akademicki:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "zrejestrować się w Systemie Internetowej Rekrutacji na zasadach określonych w uchwale w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji przyjętej przez Senat Politechniki Rzeszowskiej na dany rok akademicki, wprowadzić informację o posiadanym tytule laureata lub finalisty olimpiady stopnia centralnego, o roku uzyskania tego tytułu i roku uzyskania świadectwa dojrzałości oraz dokonać wyboru kierunku studiów;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "przedłożyć kopię oryginału dokumentu wydanego przez komitet główny olimpiady, stwierdzającego uzyskanie przez kandydata tytułu laureata lub finalisty danej olimpiady stopnia centralnego − oryginał dokumentu należy przedstawić do wglądu Międzywydziałowej Komisji Rekrutacyjnej w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem.",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "czesc",
+   "heading": "Załącznik do zasad",
+   "page": 4,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przyjmowania na studia laureatów\noraz finalistów olimpiad stopnia centralnego\nWykaz olimpiad stopnia centralnego\nz przyporządkowanymi do tych olimpiad kierunkami studiów, na które przyjmowani\nsą kandydaci z pominięciem postępowania rekrutacyjnego\nNazwa olimpiady Organizator olimpiady Kierunki studiów\nOgólnopolska\nOlimpiada Historyczna\nPolskie Towarzystwo\nHistoryczne\nw Warszawie\n− architektura\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOgólnopolska\nOlimpiada Języka\nAngielskiego\nWyższa Szkoła Języków\nObcych im. Samuela\nLindego w Poznaniu\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOgólnopolska\nOlimpiada Języka\nNiemieckiego\nWyższa Szkoła Języków\nObcych im. Samuela\nLindego w Poznaniu\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOgólnopolska\nOlimpiada Logistyczna\nWyższa Szkoła Logistyki\nw Poznaniu\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− inżynieria środków transportu\n− logistyka\n− transport\nprodukcji\nOgólnopolska\nOlimpiada Wiedzy\nElektrycznej\ni Elektronicznej\nAkademia GórniczoHutnicza\nw Krakowie\n− automatyka i robotyka\n− elektronika i telekomunikacja\n− elektromobilość\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− transport\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Artystyczna\nSekcja Historii Sztuki\nStowarzyszenie Przyjaciół\nOlimpiady Artystycznej w\nWarszawie\n− architektura\nOlimpiada\nAstronomiczna\nPlanetarium i\nObserwatorium\nAstronomiczne im. Mikołaja\nKopernika w Chorzowie\n− automatyka i robotyka\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie i inżynieria\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Biologiczna Polskie Towarzystwo\nPrzyrodników w Krakowie\n− biotechnologia\n− inżynieria farmaceutyczna\n− inżynieria środowiska\n− inżynieria w medycynie\nOlimpiada Chemiczna Polskie Towarzystwo\nChemiczne\nw Warszawie\n− biotechnologia\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środowiska\n− inżynieria w medycynie\n− matematyka\n− technologia chemiczna\nOlimpiada Filozoficzna Polskie Towarzystwo\nFilozoficzne\nw Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOlimpiada Fizyczna Polskie Towarzystwo\nFizyczne\nw Warszawie\n− architektura\n− automatyka i robotyka\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie i inżynieria\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Geograficzna Polskie Towarzystwo\nGeograficzne\nw Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOlimpiada\nInformatyczna\nFundacja Rozwoju\nInformatyki\nw Warszawie\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie\n− zarządzanie i inżynieria\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Innowacji\nTechnicznych i\nWynalazczości\nPolski Związek\nStowarzyszeń Wynalazców\ni Racjonalizatorów\nw Warszawie\n− architektura\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Języka\nBiałoruskiego\nUniwersytet Warszawski\nKatedra Białorutenistyki\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Języka\nFrancuskiego\nPROF − EUROPE\nStowarzyszenie\nNauczycieli Języka\nFrancuskiego\nw Polsce w Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Języka\nRosyjskiego\nUniwersytet Warszawski\nWydział Lingwistyki\nStosowanej\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Literatury\ni Języka Polskiego\nInstytut Badań Literackich\nPAN\nw Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOlimpiada\nMatematyczna\nStowarzyszenie na Rzecz\nEdukacji Matematycznej w\nWarszawie\n− architektura\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Lingwistyki\nMatematycznej\nWydział Matematyki\ni Informatyki Uniwersytetu\nWrocławskiego\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− transport\n− zarządzanie i inżynieria\nprodukcji\nOlimpiada Techniki\nSamochodowej\nWydawnictwo Komunikacji\ni Łączności oraz Redakcja\nMiesięcznika Auto Moto\nSerwis\n− inżynieria środków transportu\n− mechanika i budowa maszyn\n− transport\nOlimpiada Wiedzy\nEkologicznej\nLiga Ochrony Przyrody w\nWarszawie\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− finanse i rachunkowość\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− logistyka\n− lotnictwo i kosmonautyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\nprodukcji\nOlimpiada Wiedzy\nEkonomicznej\nPolskie Towarzystwo\nEkonomiczne w Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− inżynieria i analiza danych\n− inżynieria w medycynie\n− logistyka\n− matematyka\nprodukcji\nOlimpiada Wiedzy\nElektrycznej\ni Elektronicznej\n„Euroelektra”\nStowarzyszenie Elektryków\nPolskich w Warszawie\n− automatyka i robotyka\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− transport\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Wiedzy i\nUmiejętności\nBudowlanych\nPolitechnika Warszawska − architektura\n− budownictwo\n− inżynieria środowiska\nOlimpiada Wiedzy o\nPolsce i Świecie\nWspółczesnym\nUniwersytet Warszawski − bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Wiedzy o\nŻywieniu i Żywności\nUniwersytet Przyrodniczy\nw Poznaniu\n− biotechnologia\n− inżynieria farmaceutyczna\nOlimpiada Wiedzy\nTechnicznej\nNaczelna Organizacja\nTechniczna Federacja\nStowarzyszeń NaukowoTechnicznych\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada\nPrzedsiębiorczości\nFundacja Promocji\ni Akredytacji Kierunków\nEkonomicznych\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Statystyczna Główny Urząd Statystyczny\noraz Polskie Towarzystwo\nStatystyczne\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada SpedycyjnoLogistyczna\nWydział Ekonomiczny\nUniwersytetu Gdańskiego\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "akt/§1",
+   "segment": "akt",
+   "unit": "akt § 1",
+   "path": [],
+   "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego, w roku akademickim 2026/2027 stanowiące załącznik do niniejszej uchwały.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§2",
+   "segment": "akt",
+   "unit": "akt § 2",
+   "path": [],
+   "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "tekst1",
+   "segment": "",
+   "unit": "tekst 1",
+   "path": [],
+   "text": "Senatu Politechniki Rzeszowskiej\nz dnia ………… 2022 r.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [
+    "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego"
+   ],
+   "text": "1. Kandydat na studia prowadzone na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, będący laureatem lub finalistą olimpiady stopnia centralnego jest przyjmowany na pierwszy rok studiów pierwszego stopnia z pominięciem zasad postępowania rekrutacyjnego obowiązujących na dany rok akademicki, z zastrzeżeniem ust. 2.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [
+    "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego"
+   ],
+   "text": "2. Na kierunku architektura warunkiem koniecznym do skorzystania z uprawnienia, o którym mowa w ust. 1, jest złożenie egzaminu wstępnego z uzdolnień artystycznych z wynikiem pozytywnym – min. 3,0 (dostatecznym) z każdego etapu egzaminu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [
+    "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego"
+   ],
+   "text": "3. Wykaz olimpiad stopnia centralnego z przyporządkowanymi do tych olimpiad kierunkami studiów przyznających kandydatom uprawnienie, o którym mowa w ust. 1, określa załącznik do zasad przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [
+    "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego"
+   ],
+   "text": "1. Podstawą przyznania kandydatowi na studia uprawnienia, o którym mowa w § 1 ust. 1, jest dokument wydany przez komitet główny olimpiady, stwierdzający uzyskanie przez kandydata tytułu laureata lub finalisty danej olimpiady stopnia centralnego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [
+    "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego"
+   ],
+   "text": "2. Kandydat na studia będący laureatem lub finalistą olimpiady stopnia centralnego może skorzystać z uprawnienia określonego w niniejszej uchwale tylko jeden raz, w roku uzyskania świadectwa dojrzałości, niezależnie od roku uzyskania tytułu laureata lub finalisty olimpiady stopnia centralnego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [
+    "Zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów oraz finalistów olimpiad stopnia centralnego"
+   ],
+   "text": "3. Kandydat na studia będący laureatem lub finalistą olimpiady stopnia centralnego ubiegający się o przyjęcie na studia na zasadach określonych w niniejszej uchwale jest zobowiązany w terminie określonym w harmonogramie rekrutacji na dany rok akademicki:\n1) zrejestrować się w Systemie Internetowej Rekrutacji na zasadach określonych w uchwale w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji przyjętej przez Senat Politechniki Rzeszowskiej na dany rok akademicki, wprowadzić informację o posiadanym tytule laureata lub finalisty olimpiady stopnia centralnego, o roku uzyskania tego tytułu i roku uzyskania świadectwa dojrzałości oraz dokonać wyboru kierunku studiów;\n2) przedłożyć kopię oryginału dokumentu wydanego przez komitet główny olimpiady, stwierdzającego uzyskanie przez kandydata tytułu laureata lub finalisty danej olimpiady stopnia centralnego − oryginał dokumentu należy przedstawić do wglądu Międzywydziałowej Komisji Rekrutacyjnej w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/fragment1",
+   "segment": "czesc",
+   "unit": "czesc fragment 1",
+   "path": [
+    "Załącznik do zasad"
+   ],
+   "text": "Przyjmowania na studia laureatów\noraz finalistów olimpiad stopnia centralnego\nWykaz olimpiad stopnia centralnego\nz przyporządkowanymi do tych olimpiad kierunkami studiów, na które przyjmowani\nsą kandydaci z pominięciem postępowania rekrutacyjnego\nNazwa olimpiady Organizator olimpiady Kierunki studiów\nOgólnopolska\nOlimpiada Historyczna\nPolskie Towarzystwo\nHistoryczne\nw Warszawie\n− architektura\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOgólnopolska\nOlimpiada Języka\nAngielskiego\nWyższa Szkoła Języków\nObcych im. Samuela\nLindego w Poznaniu\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOgólnopolska\nOlimpiada Języka\nNiemieckiego\nWyższa Szkoła Języków\nObcych im. Samuela\nLindego w Poznaniu\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOgólnopolska\nOlimpiada Logistyczna\nWyższa Szkoła Logistyki\nw Poznaniu\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− inżynieria środków transportu\n− logistyka\n− transport\nprodukcji\nOgólnopolska\nOlimpiada Wiedzy\nElektrycznej\ni Elektronicznej\nAkademia GórniczoHutnicza\nw Krakowie\n− automatyka i robotyka\n− elektronika i telekomunikacja\n− elektromobilość\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− transport\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Artystyczna\nSekcja Historii Sztuki\nStowarzyszenie Przyjaciół\nOlimpiady Artystycznej w\nWarszawie\n− architektura\nOlimpiada\nAstronomiczna\nPlanetarium i\nObserwatorium\nAstronomiczne im. Mikołaja\nKopernika w Chorzowie\n− automatyka i robotyka\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie i inżynieria\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Biologiczna Polskie Towarzystwo\nPrzyrodników w Krakowie\n− biotechnologia\n− inżynieria farmaceutyczna\n− inżynieria środowiska\n− inżynieria w medycynie\nOlimpiada Chemiczna Polskie Towarzystwo\nChemiczne\nw Warszawie\n− biotechnologia\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środowiska\n− inżynieria w medycynie\n− matematyka\n− technologia chemiczna\nOlimpiada Filozoficzna Polskie Towarzystwo\nFilozoficzne\nw Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOlimpiada Fizyczna Polskie Towarzystwo\nFizyczne\nw Warszawie\n− architektura\n− automatyka i robotyka\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie i inżynieria\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Geograficzna Polskie Towarzystwo\nGeograficzne\nw Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOlimpiada\nInformatyczna\nFundacja Rozwoju\nInformatyki\nw Warszawie\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie\n− zarządzanie i inżynieria\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Innowacji\nTechnicznych i\nWynalazczości\nPolski Związek\nStowarzyszeń Wynalazców\ni Racjonalizatorów\nw Warszawie\n− architektura\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Języka\nBiałoruskiego\nUniwersytet Warszawski\nKatedra Białorutenistyki\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Języka\nFrancuskiego\nPROF − EUROPE\nStowarzyszenie\nNauczycieli Języka\nFrancuskiego\nw Polsce w Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Języka\nRosyjskiego\nUniwersytet Warszawski\nWydział Lingwistyki\nStosowanej\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Literatury\ni Języka Polskiego\nInstytut Badań Literackich\nPAN\nw Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\nOlimpiada\nMatematyczna\nStowarzyszenie na Rzecz\nEdukacji Matematycznej w\nWarszawie\n− architektura\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− budownictwo\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\n− zarządzanie\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Lingwistyki\nMatematycznej\nWydział Matematyki\ni Informatyki Uniwersytetu\nWrocławskiego\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− transport\n− zarządzanie i inżynieria\nprodukcji\nOlimpiada Techniki\nSamochodowej\nWydawnictwo Komunikacji\ni Łączności oraz Redakcja\nMiesięcznika Auto Moto\nSerwis\n− inżynieria środków transportu\n− mechanika i budowa maszyn\n− transport\nOlimpiada Wiedzy\nEkologicznej\nLiga Ochrony Przyrody w\nWarszawie\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− finanse i rachunkowość\n− inżynieria chemiczna\ni procesowa\n− inżynieria farmaceutyczna\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria środowiska\n− logistyka\n− lotnictwo i kosmonautyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\nprodukcji\nOlimpiada Wiedzy\nEkonomicznej\nPolskie Towarzystwo\nEkonomiczne w Warszawie\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− inżynieria i analiza danych\n− inżynieria w medycynie\n− logistyka\n− matematyka\nprodukcji\nOlimpiada Wiedzy\nElektrycznej\ni Elektronicznej\n„Euroelektra”\nStowarzyszenie Elektryków\nPolskich w Warszawie\n− automatyka i robotyka\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− informatyka\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria w medycynie\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− transport\n− zarządzanie i inżynieria\nprodukcji\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada Wiedzy i\nUmiejętności\nBudowlanych\nPolitechnika Warszawska − architektura\n− budownictwo\n− inżynieria środowiska\nOlimpiada Wiedzy o\nPolsce i Świecie\nWspółczesnym\nUniwersytet Warszawski − bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Wiedzy o\nŻywieniu i Żywności\nUniwersytet Przyrodniczy\nw Poznaniu\n− biotechnologia\n− inżynieria farmaceutyczna\nOlimpiada Wiedzy\nTechnicznej\nNaczelna Organizacja\nTechniczna Federacja\nStowarzyszeń NaukowoTechnicznych\n− automatyka i robotyka\n− bezpieczeństwo wewnętrzne\n− biotechnologia\n− elektronika i telekomunikacja\n− elektromobilność\n− elektrotechnika\n− energetyka\n− finanse i rachunkowość\n− informatyka\n− inżynieria chemiczna i\nprocesowa\n− inżynieria farmaceutyczna\n− inżynieria i analiza danych\n− inżynieria materiałowa\n− inżynieria środków transportu\n− inżynieria w medycynie\n− logistyka\n− lotnictwo i kosmonautyka\n− matematyka\n− mechanika i budowa maszyn\n− mechatronika\n− technologia chemiczna\n− transport\nprodukcji\n− zarządzanie i inżynieria\nprodukcji - studia prowadzone\nw Stalowej Woli\nOlimpiada\nPrzedsiębiorczości\nFundacja Promocji\ni Akredytacji Kierunków\nEkonomicznych\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada Statystyczna Główny Urząd Statystyczny\noraz Polskie Towarzystwo\nStatystyczne\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka\n− zarządzanie\nOlimpiada SpedycyjnoLogistyczna\nWydział Ekonomiczny\nUniwersytetu Gdańskiego\n− bezpieczeństwo wewnętrzne\n− finanse i rachunkowość\n− logistyka",
+   "page": 4,
+   "note": ""
+  }
+ ]
+}

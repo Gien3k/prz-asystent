@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba zaczęła studia w 2018 roku i nadal studiuje. Według jakiego programu kontynuuje studia?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"program\", \"rok\": 2018}]}", "prompt_tokens": 6958, "completion_tokens": 73, "finish_reason": "stop"}

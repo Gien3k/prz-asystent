@@ -1,0 +1,1 @@
+{"text": "{\"przepisy\": [\n    {\n        \"nr\": 1,\n        \"cytat\": \"Wysokość stypendium rektora wynosi miesięcznie 1300,00 zł.\"\n    }\n],\n\"podstawa\": \"pelna\",\n\"odpowiedz\": \"Stypendium rektora w semestrze zimowym 2024/2025 wynosi 1300,00 zł miesięcznie.\"\n}", "prompt_tokens": 10608, "completion_tokens": 122, "finish_reason": "stop"}

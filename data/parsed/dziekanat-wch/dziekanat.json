@@ -1,0 +1,326 @@
+{
+ "document": "dziekanat-wch/dziekanat",
+ "work": "dziekanat-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanat",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Harmonogram pracy dziekanatu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanat jest czynny w dniach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poniedziałek, wtorek, czwartek i piątek w godzinach: 10.00 - 13.00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W środy Dziekanat nieczynny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: chemia@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pracownicy dziekanatu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Małgorzata Gabryel-Raus",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Administracyjny Wydziału Chemicznego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "p. H101A,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. (+48 17) 865 16 52,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: chemia@prz.edu.pl , mgraus@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Elżbieta Gancarz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria chemiczna i procesowa, I stopień (CP-DI)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria Farmaceutyczna, I i II stopień (CF-DI, CF-DU)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "p. H101C,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. (+48 17) 865 13 75,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: egancarz@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Barbara Masłoń",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Biotechnologia, I i II stopień (CH-DI, CH-DU)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Technologia chemiczna, I i II stopień (CC-DI, CC-DU)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "p. H101D,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. (+48 17) 865 12 70,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: bmaslon@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Elżbieta Pieniążek",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowy koordynator ds. systemu USOS",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "p. H102,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. (+48 17) 865 15 86,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: nykiele@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dziekanat\nHarmonogram pracy dziekanatu\nDziekanat jest czynny w dniach:\nponiedziałek, wtorek, czwartek i piątek w godzinach: 10.00 - 13.00\nW środy Dziekanat nieczynny\nemail: chemia@prz.edu.pl\nPracownicy dziekanatu\nmgr inż. Małgorzata Gabryel-Raus\nKierownik Administracyjny Wydziału Chemicznego,\np. H101A,\ntel. (+48 17) 865 16 52,\nemail: chemia@prz.edu.pl , mgraus@prz.edu.pl\nmgr Elżbieta Gancarz\nInżynieria chemiczna i procesowa, I stopień (CP-DI)\nInżynieria Farmaceutyczna, I i II stopień (CF-DI, CF-DU)\np. H101C,\ntel. (+48 17) 865 13 75,\nemail: egancarz@prz.edu.pl\nmgr Barbara Masłoń\nBiotechnologia, I i II stopień (CH-DI, CH-DU)\nTechnologia chemiczna, I i II stopień (CC-DI, CC-DU)\np. H101D,\ntel. (+48 17) 865 12 70,\nemail: bmaslon@prz.edu.pl\ndr inż. Elżbieta Pieniążek\nWydziałowy koordynator ds. systemu USOS\np. H102,\ntel. (+48 17) 865 15 86,\nemail: nykiele@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy dr inż. Andrzej Paszkiewicz prowadzi jeszcze jakieś przedmioty w tym semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"to_samo\": true, \"okres\": \"teraz\"}]}", "prompt_tokens": 7180, "completion_tokens": 83, "finish_reason": "stop"}

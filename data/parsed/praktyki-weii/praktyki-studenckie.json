@@ -1,0 +1,850 @@
+{
+ "document": "praktyki-weii/praktyki-studenckie",
+ "work": "praktyki-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki studenckie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informacje ogólne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska organizuje przewidziane w programie studiów praktyki zawodowe, zwane dalej „praktykami”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymiar, zasady i formę odbywania praktyk oraz liczbę punktów ECTS, jaką student musi uzyskać w ramach tych praktyk określa program studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student jest zobowiązany do odbycia praktyki w wymiarze, formie i na zasadach określonych w programie studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nadzór nad procesem organizacji i realizacji praktyk na Uczelni sprawuje rektor, a na wydziale dziekan.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Za organizację i dokumentację praktyk na wydziale odpowiadają wydziałowy kierownik praktyk i kierownicy praktyk dla kierunku.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki dla studiów o profilu praktycznym odbywają się w trakcie trwania roku akademickiego, jeżeli tak wynika z programu studiów, lub w miesiącach wakacyjnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki dla studiów o profilu ogólnoakademickim odbywają się w miesiącach wakacyjnych lub w trakcie trwania roku akademickiego, o ile ich organizacja nie zakłóci realizacji zajęć.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki mogą się odbywać w krajowych lub zagranicznych jednostkach w szczególności w zakładach pracy, instytucjach publicznych, instytucjach naukowo-badawczych, zwanych również „miejscem odbywania praktyki”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W miejscu odbywania praktyki student powinien wykonywać zadania, które są związane ze studiowanym kierunkiem i gwarantują uzyskanie efektów uczenia się określonych w programie studiów dla zajęć praktyka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci mogą odbywać praktyki indywidualnie lub grupowo na podstawie skierowania z Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skierowanie wydaje studentowi wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pracodawca wyraża zgodę na przyjęcie studenta na praktyki wypełniając oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka odbywa się na podstawie zawartej przed rozpoczęciem praktyk umowy trójstronnej zawieranej pomiędzy Uczelnią, pracodawcą a studentem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Umowa trójstronna jest zawierana przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku na podstawie pisemnego pełnomocnictwa udzielonego przez rektora.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student jest zobowiązany w szczególności do:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uczestniczenia w spotkaniach organizacyjnych dla praktykantów;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyboru miejsca odbywania praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskania zgody kierownika praktyk dla kierunku na realizację praktyki w wybranym miejscu;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskania zgody dziekana na uznanie w poczet praktyki pracy zawodowej lub stażu;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "terminowego dostarczenia dokumentów wymaganych do odbycia praktyki w szczególności skierowania, umowy, zaświadczeń;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizacji wszystkich zadań wynikających z programu praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rzetelnego wywiązywania się z powierzonych obowiązków w miejscu odbywania praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "utrzymania stałego kontaktu z kierownikiem praktyk dla kierunku, w tym zgłaszania odstępstw i nieprawidłowości w procesie realizacji praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "złożenia w wymaganym terminie kompletu dokumentów potwierdzających odbycie praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uczelnia nie pokrywa kosztów związanych z organizacją praktyk w tym wyżywienia, zakwaterowania oraz dojazdu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student nie otrzymuje ze strony Uczelni wynagrodzenia za odbywanie praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli praktyka stanowi element programu studiów to podlega obowiązkowemu zaliczeniu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Warunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań wyznaczonych przez osobę odpowiedzialną za realizację praktyki w miejscu jej odbywania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zaliczenia praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku na podstawie przedłożonego przez studenta zaświadczenia o odbyciu praktyki, zwanym dalej „zaświadczeniem o odbyciu praktyki” oraz informacji o osiągniętych efektach uczenia się i oceny końcowej zwanej dalej „informacją o osiągniętych efektach uczenia się wraz z oceną końcową”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do zaliczania praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uznanie pracy zawodowej, stażu lub wolontariatu w poczet praktyki odbywa się na zasadach określonych w Regulaminie studiów wyższych na Politechnice Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka odbywana w trakcie nauki w szkole średniej nie może być podstawą do zaliczenia praktyki przewidzianej programem studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka odbyta na studiach pierwszego stopnia nie może być podstawą zaliczenia praktyki na studiach drugiego stopnia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady kierowania na badania lekarskie studentów odbywających praktyki określa zarządzenie rektora.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informatyczny System Obsługi Studenckich Praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wejście do systemu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowe Biuro Praktyk (WBP)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sprawy organizacyjne dotyczące studenckich praktyk zawodowych dla wszystkich kierunków studiów można załatwiać w/w Biurze, bud. A, pok. 114, tel.: 17 743 2062, e-mail: praktyki@prz.edu.pl, w dniach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wtorek - w godz. 11:00 - 13:00 (kierunki: elektrotechnika, elektronika i telekomunikacja, elektromobilność)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "piątek - w godz. 14:00 - 16:00 (kierunki: automatyka i robotyka, informatyka)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poza godzinami pracy WBP dokumenty można pozostawić na portierni w bud. A lub przesłać pocztą na adres kontaktowy. Ewentualne problemy można wyjaśniać drogą e-mailową z właściwym Kierownikiem praktyk dla kierunku.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowe Biuro Praktyk jest także czynne w godzinach dyżurów za pośrednictwem platformy Microsoft Teams pod adresem: link do kanału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skład osobowy WBP",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowy Kierownik Praktyk oraz Kierownik Praktyk dla kierunku: Elektromobilność - dr inż. Grzegorz Błąd (gblad@prz.edu.pl)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Praktyk dla kierunku: Informatyka oraz Automatyka i robotyka - dr inż. Andrzej Stec (astec@kia.prz.edu.pl)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Praktyk dla kierunku: Elektronika i Telekomunikacja oraz Elektrotechnika - dr inż. Dariusz Klepacki (dklepa@prz.edu.pl)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady odbywania wakacyjnych praktyk zawodowych przez studentów Wydziału Elektrotechniki i Informatyki na Politechnice Rzeszowskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki KRK WEiI procedura.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ramowy Program Praktyk i efekty uczenia się dla kierunku:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Automatyka i robotyka: RPP_automatyka_i_robotyka.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Elektronika i Telekomunikacja: RPP_elektronika_i_telekomunikacja.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Elektrotechnika: RPP_elektrotechnika.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informatyka: RPP_informatyka.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Elektromobilność: RPP_elektromobilność.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skierowanie na badania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA! Jeżeli zakład pracy w którym realizowana będzie praktyka wymaga badań lekarskich na działanie czynników szkodliwych, uciążliwych lub niebezpiecznych dla zdrowia, to należy zapoznać się z poniższymi informacjami, a po skierowanie zgłosić się do Wydziałowego Biura Praktyk.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Badanie studentów - link do szczegółowych informacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykaz podmiotów, które w 2026 r. będą wykonywać badania lekarskie - link do wykazu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podstawy prawne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZARZĄDZENIE Nr 2/2024 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 9 stycznia 2024 r. zmieniające zarządzenie nr 39/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji i zaliczania praktyk zawodowych dla studentów Politechniki Rzeszowskiej. (ZARZĄDZENIE Nr 2/2024, Załączniki do zarządzenia w wersji angielskiej)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZARZĄDZENIE Nr 39/2021 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji i zaliczania praktyk zawodowych dla studentów Politechniki Rzeszowskiej. (ZARZĄDZENIE Nr 39/2021, Załączniki do zarządzenia w wersji angielskiej)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uchwała nr 52/2019 Senatu PRz z dnia 27 czerwca 2019r. w sprawie przyjęcia Regulaminu studiów wyższych w Politechnice Rzeszowskiej (par. 41)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KONTAKT:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WBP: bud. A, p. A114",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel.: 17 743 2062",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: praktyki@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Adres do korespondencji:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Elektrotechniki i Informatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowe Biuro Praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Wincentego Pola 2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "35-021 Rzeszów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Praktyki studenckie\nInformacje ogólne\nPolitechnika Rzeszowska organizuje przewidziane w programie studiów praktyki zawodowe, zwane dalej „praktykami”.\nWymiar, zasady i formę odbywania praktyk oraz liczbę punktów ECTS, jaką student musi uzyskać w ramach tych praktyk określa program studiów.\nStudent jest zobowiązany do odbycia praktyki w wymiarze, formie i na zasadach określonych w programie studiów.\nNadzór nad procesem organizacji i realizacji praktyk na Uczelni sprawuje rektor, a na wydziale dziekan.\nZa organizację i dokumentację praktyk na wydziale odpowiadają wydziałowy kierownik praktyk i kierownicy praktyk dla kierunku.\nPraktyki dla studiów o profilu praktycznym odbywają się w trakcie trwania roku akademickiego, jeżeli tak wynika z programu studiów, lub w miesiącach wakacyjnych.\nPraktyki dla studiów o profilu ogólnoakademickim odbywają się w miesiącach wakacyjnych lub w trakcie trwania roku akademickiego, o ile ich organizacja nie zakłóci realizacji zajęć.\nPraktyki mogą się odbywać w krajowych lub zagranicznych jednostkach w szczególności w zakładach pracy, instytucjach publicznych, instytucjach naukowo-badawczych, zwanych również „miejscem odbywania praktyki”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "W miejscu odbywania praktyki student powinien wykonywać zadania, które są związane ze studiowanym kierunkiem i gwarantują uzyskanie efektów uczenia się określonych w programie studiów dla zajęć praktyka.\nStudenci mogą odbywać praktyki indywidualnie lub grupowo na podstawie skierowania z Uczelni.\nSkierowanie wydaje studentowi wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku.\nPracodawca wyraża zgodę na przyjęcie studenta na praktyki wypełniając oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe.\nPraktyka odbywa się na podstawie zawartej przed rozpoczęciem praktyk umowy trójstronnej zawieranej pomiędzy Uczelnią, pracodawcą a studentem.\nUmowa trójstronna jest zawierana przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku na podstawie pisemnego pełnomocnictwa udzielonego przez rektora.\nStudent jest zobowiązany w szczególności do:\nuczestniczenia w spotkaniach organizacyjnych dla praktykantów;\nwyboru miejsca odbywania praktyki;\nuzyskania zgody kierownika praktyk dla kierunku na realizację praktyki w wybranym miejscu;\nuzyskania zgody dziekana na uznanie w poczet praktyki pracy zawodowej lub stażu;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "terminowego dostarczenia dokumentów wymaganych do odbycia praktyki w szczególności skierowania, umowy, zaświadczeń;\nrealizacji wszystkich zadań wynikających z programu praktyki;\nrzetelnego wywiązywania się z powierzonych obowiązków w miejscu odbywania praktyki;\nutrzymania stałego kontaktu z kierownikiem praktyk dla kierunku, w tym zgłaszania odstępstw i nieprawidłowości w procesie realizacji praktyki;\nzłożenia w wymaganym terminie kompletu dokumentów potwierdzających odbycie praktyki.\nUczelnia nie pokrywa kosztów związanych z organizacją praktyk w tym wyżywienia, zakwaterowania oraz dojazdu.\nStudent nie otrzymuje ze strony Uczelni wynagrodzenia za odbywanie praktyki.\nJeżeli praktyka stanowi element programu studiów to podlega obowiązkowemu zaliczeniu.\nWarunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań wyznaczonych przez osobę odpowiedzialną za realizację praktyki w miejscu jej odbywania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Zaliczenia praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku na podstawie przedłożonego przez studenta zaświadczenia o odbyciu praktyki, zwanym dalej „zaświadczeniem o odbyciu praktyki” oraz informacji o osiągniętych efektach uczenia się i oceny końcowej zwanej dalej „informacją o osiągniętych efektach uczenia się wraz z oceną końcową”.\nDo zaliczania praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej.\nUznanie pracy zawodowej, stażu lub wolontariatu w poczet praktyki odbywa się na zasadach określonych w Regulaminie studiów wyższych na Politechnice Rzeszowskiej.\nPraktyka odbywana w trakcie nauki w szkole średniej nie może być podstawą do zaliczenia praktyki przewidzianej programem studiów.\nPraktyka odbyta na studiach pierwszego stopnia nie może być podstawą zaliczenia praktyki na studiach drugiego stopnia.\nZasady kierowania na badania lekarskie studentów odbywających praktyki określa zarządzenie rektora.\nInformatyczny System Obsługi Studenckich Praktyk\nWejście do systemu\nWydziałowe Biuro Praktyk (WBP)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "Sprawy organizacyjne dotyczące studenckich praktyk zawodowych dla wszystkich kierunków studiów można załatwiać w/w Biurze, bud. A, pok. 114, tel.: 17 743 2062, e-mail: praktyki@prz.edu.pl, w dniach:\nwtorek - w godz. 11:00 - 13:00 (kierunki: elektrotechnika, elektronika i telekomunikacja, elektromobilność)\npiątek - w godz. 14:00 - 16:00 (kierunki: automatyka i robotyka, informatyka)\nPoza godzinami pracy WBP dokumenty można pozostawić na portierni w bud. A lub przesłać pocztą na adres kontaktowy. Ewentualne problemy można wyjaśniać drogą e-mailową z właściwym Kierownikiem praktyk dla kierunku.\nUWAGA!\nWydziałowe Biuro Praktyk jest także czynne w godzinach dyżurów za pośrednictwem platformy Microsoft Teams pod adresem: link do kanału\nSkład osobowy WBP\nWydziałowy Kierownik Praktyk oraz Kierownik Praktyk dla kierunku: Elektromobilność - dr inż. Grzegorz Błąd (gblad@prz.edu.pl)\nKierownik Praktyk dla kierunku: Informatyka oraz Automatyka i robotyka - dr inż. Andrzej Stec (astec@kia.prz.edu.pl)\nKierownik Praktyk dla kierunku: Elektronika i Telekomunikacja oraz Elektrotechnika - dr inż. Dariusz Klepacki (dklepa@prz.edu.pl)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Zasady odbywania wakacyjnych praktyk zawodowych przez studentów Wydziału Elektrotechniki i Informatyki na Politechnice Rzeszowskiej\nProcedura:\nPraktyki KRK WEiI procedura.pdf\nRamowy Program Praktyk i efekty uczenia się dla kierunku:\nAutomatyka i robotyka: RPP_automatyka_i_robotyka.pdf\nElektronika i Telekomunikacja: RPP_elektronika_i_telekomunikacja.pdf\nElektrotechnika: RPP_elektrotechnika.pdf\nInformatyka: RPP_informatyka.pdf\nElektromobilność: RPP_elektromobilność.pdf\nSkierowanie na badania\nUWAGA! Jeżeli zakład pracy w którym realizowana będzie praktyka wymaga badań lekarskich na działanie czynników szkodliwych, uciążliwych lub niebezpiecznych dla zdrowia, to należy zapoznać się z poniższymi informacjami, a po skierowanie zgłosić się do Wydziałowego Biura Praktyk.\nBadanie studentów - link do szczegółowych informacji\nWykaz podmiotów, które w 2026 r. będą wykonywać badania lekarskie - link do wykazu\nPodstawy prawne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "ZARZĄDZENIE Nr 2/2024 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 9 stycznia 2024 r. zmieniające zarządzenie nr 39/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji i zaliczania praktyk zawodowych dla studentów Politechniki Rzeszowskiej. (ZARZĄDZENIE Nr 2/2024, Załączniki do zarządzenia w wersji angielskiej)\nZARZĄDZENIE Nr 39/2021 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji i zaliczania praktyk zawodowych dla studentów Politechniki Rzeszowskiej. (ZARZĄDZENIE Nr 39/2021, Załączniki do zarządzenia w wersji angielskiej)\nUchwała nr 52/2019 Senatu PRz z dnia 27 czerwca 2019r. w sprawie przyjęcia Regulaminu studiów wyższych w Politechnice Rzeszowskiej (par. 41)\nKONTAKT:\nWBP: bud. A, p. A114\ntel.: 17 743 2062\ne-mail: praktyki@prz.edu.pl\nAdres do korespondencji:\nPolitechnika Rzeszowska\nWydział Elektrotechniki i Informatyki\nWydziałowe Biuro Praktyk\nul. Wincentego Pola 2\n35-021 Rzeszów",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

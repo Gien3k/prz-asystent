@@ -1,0 +1,899 @@
+{
+ "document": "prace-dyplomowe/zarzadzenie_nr_4_rektora_prz_z_12_01_2021_w_spr_zasad_i_trybu_wykon_oraz_archiw_prac_dypl_na_prz",
+ "work": "prace-dyplomowe",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE NR 4/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 12 stycznia 2021 r.",
+    "w sprawie zasad i trybu wykonania oraz archiwizacji prac dyplomowych na Politechnice",
+    "Rzeszowskiej",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2020 r. poz. 85) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Zasady i tryb wykonania pracy dyplomowej określa Regulamin studiów wyższych, niniejsze zarządzenie oraz procedura obowiązująca na wydziale zatwierdzona przez dziekana.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uczelnia prowadzi bazę pisemnych prac dyplomowych zwaną Archiwum Prac Dyplomowych (APD).",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Proces składania, zatwierdzania prac dyplomowych odbywa się za pomocą APD.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Studenci oraz pracownicy Uczelni zaangażowani w proces dyplomowania wykonują zadania wskazane w instrukcji użytkownika systemu APD odpowiednio dla studenta, promotora i recenzenta oraz pracownika dziekanatu.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "System APD wraz z instrukcjami jest dostępny pod adresem https://apd.prz.edu.pl.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Student studiów drugiego stopnia, a w przypadku studiów pierwszego stopnia, o ile przewiduje to program studiów, jest zobowiązany do wykonania i złożenia pracy dyplomowej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Praca dyplomowa może być realizowana na Politechnice Rzeszowskiej zwanej dalej „Uczelnią” lub poza Politechniką Rzeszowską.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Realizacja pracy dyplomowej poza Uczelnią wymaga zawarcia stosownej umowy lub/i porozumienia, według wzoru zatwierdzonego przez rektora.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Student składa pracę dyplomową w formie elektronicznej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Praca dyplomowa jest składana w APD, z uwzględnieniem ust 6.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Student może przekazać po jednym egzemplarzu pracy dyplomowej w formie drukowanej promotorowi i recenzentowi, w porozumieniu z nimi. Pisemny egzemplarz pracy dyplomowej jest drukowany z APD.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wzór okładki pracy dyplomowej jest zgodny z Systemem Identyfikacji Wizualnej Politechniki Rzeszowskiej.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wymagania dotyczące w szczególności: formy, układu, treści, minimalnej i maksymalnej liczby stron, określa procedura, o której mowa w § 1 ust. 1.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Integralną część pracy dyplomowej stanowi:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "oświadczenie studenta o samodzielnym wykonaniu pracy stanowiące załącznik nr 1 do niniejszego zarządzenia - składane w APD w postaci elektronicznej.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Pisemna praca dyplomowa jest sprawdzana z wykorzystaniem Jednolitego Systemu Antyplagiatowego zwanego dalej „JSA”, z zastrzeżeniem ust. 2.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Przepisu ust. 1 nie stosuje się w przypadku pracy dyplomowej, której przedmiot jest objęty tajemnicą prawnie chronioną.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Dziekan w procedurze, o której mowa w § 1 ust. 1 określa:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "format pliku, w jakim ma zostać złożona praca;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "termin składania prac w APD;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zasady dopuszczenia pracy do obrony biorąc pod uwagę zalecenia wskazane w JSA;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "sposób sporządzania protokołu z egzaminu dyplomowego (forma papierowa/elektroniczna);",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "sposób występowania do rektora z wnioskiem o wszczęcie postępowania dyscyplinarnego.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Protokół kontroli samodzielności wykonania pracy (strona raportu z uzyskanymi wskaźnikami podobieństwa podpisany przez promotora) jest przechowywany w teczce akt osobowych studenta.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Uczelni przysługuje pierwszeństwo w opublikowaniu pracy dyplomowej studenta. Jeżeli Uczelnia nie opublikuje pracy dyplomowej w terminie 6 miesięcy od dnia jej obrony, autor może ją publikować chyba, że praca jest częścią utworu zbiorowego.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Archiwizacja elektronicznego egzemplarza pracy dyplomowej odbywa się za pomocą systemu APD, z uwzględnieniem ust. 2.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W teczce akt osobowych studenta przechowuje się informację o sposobie elektronicznej archiwizacji pracy dyplomowej studenta, stanowiącą załącznik nr 2 do niniejszego zarządzenia (informacja drukowana w Dziekanacie - system USOS->Dyplomy i egzaminy- >Raporty lokalne BIRT).",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "System APD pełni funkcję repozytorium prac dyplomowych w Politechnice Rzeszowskiej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Po obronie pracy dyplomowej z wynikiem pozytywnym, praca przesyłana jest do Repozytorium Pisemnych Prac Dyplomowych (RPPD), z zastrzeżeniem ust. 5.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W Repozytorium Pisemnych Prac Dyplomowych nie zamieszcza się prac zawierających informacje podlegające ochronie na podstawie przepisów o ochronie informacji niejawnych oraz prac, których przedmiot jest objęty tajemnicą prawnie chronioną.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "Bazą elektronicznych egzemplarzy prac dyplomowych administruje Sekcja Informatyzacji Toku Studiów.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Zobowiązuje się wszystkich nauczycieli akademickich, studentów i pracowników dziekanatów do stosowania instrukcji obsługi APD zamieszczonej na stronach internetowych wydziałów.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wydziały w terminie do dnia 20 stycznia 2021 roku dostosują procedurę, o której mowa w § 1 ust. 1 do wymagań określonych niniejszym zarządzeniem.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "9",
+      "title": "",
+      "text": "Realizację postanowień niniejszego zarządzenia powierzam dziekanom, a nadzór prorektorowi ds. kształcenia.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "10",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Traci moc Zarządzenie Nr 72/2019 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 grudnia 2019 r. w sprawie zasad i trybu wykonania oraz archiwizacji prac dyplomowych w Politechnice Rzeszowskiej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 3,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do zarządzenia nr 4/2021",
+   "page": 4,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz z dnia 12 stycznia 2021 r.\n…………………………………\nImię i nazwisko studenta (-ki)\n……………………………………\nNr albumu\nOŚWIADCZENIE O SAMODZIELNYM WYKONANIU PRACY\nŚwiadomy (-a) odpowiedzialności karnej z tytułu naruszenia ustawy z dnia 4 lutego 1994 r.\no prawie autorskim i prawach pokrewnych (Dz. U. z 2019 r. poz. 1231, z późn. zm.)\ni konsekwencji dyscyplinarnych określonych w ustawie Prawo o szkolnictwie wyższym i nauce\n(Dz. U. z 2020 r. poz. 85), a także odpowiedzialności cywilnoprawnej oświadczam, że\nprzedkładana praca dyplomowa została napisana przeze mnie samodzielnie.\nJednocześnie oświadczam, że:",
+      "page": 4,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "ww. praca nie narusza praw autorskich innych osób w rozumieniu ustawy o prawie autorskim i prawach pokrewnych, oraz dóbr chronionych prawem cywilnym;",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "wszystkie informacje umieszczone w pracy, uzyskane ze źródeł pisanych i elektronicznych, zostały udokumentowane w wykazie literatury z odpowiednimi odnośnikami. Oświadczam ponadto, że przedstawiona praca dyplomowa nie była wcześniej przedmiotem innej procedury związanej z uzyskaniem tytułu zawodowego w innej Uczelni.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do zarządzenia nr 4/2021",
+   "page": 5,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz z dnia 12 stycznia 2021 r.\nRzeszów, dn. ………………… r.\nZARCHIWIZOWANO\n(Status pracy)\nInformacja o przechowywaniu pracy dyplomowej\nPoniższa praca dyplomowa przechowywana jest w wersji elektronicznej w Uczelnianym\nArchiwum Prac Dyplomowych (APD) dostępnym pod adresem https://apd.prz.edu.pl\n„Bezpośredni link do pracy dyplomowej: https://apd.prz.edu.pl/diplomas/identyfikator pracy\nw systemie APD”\nImiona:\nNazwisko:\nNumer albumu:\nForma studiów:\nWydział:\nTytuł zawodowy:\nPromotor:\nTytuł pracy:\nTytuł pracy w j.ang.:\nSłowa kluczowe:\nKrótkie streszczenie:\nData złożenia pracy:\nData egzaminu:\nSkład komisji:\nPrzewodniczący:\nPromotor:\nRecenzent:\n…………………………………………..\n(data i podpis pracownika Dziekanatu)",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Zasady i tryb wykonania pracy dyplomowej określa Regulamin studiów wyższych, niniejsze zarządzenie oraz procedura obowiązująca na wydziale zatwierdzona przez dziekana.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Uczelnia prowadzi bazę pisemnych prac dyplomowych zwaną Archiwum Prac Dyplomowych (APD).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Proces składania, zatwierdzania prac dyplomowych odbywa się za pomocą APD.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Studenci oraz pracownicy Uczelni zaangażowani w proces dyplomowania wykonują zadania wskazane w instrukcji użytkownika systemu APD odpowiednio dla studenta, promotora i recenzenta oraz pracownika dziekanatu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. System APD wraz z instrukcjami jest dostępny pod adresem https://apd.prz.edu.pl.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Student studiów drugiego stopnia, a w przypadku studiów pierwszego stopnia, o ile przewiduje to program studiów, jest zobowiązany do wykonania i złożenia pracy dyplomowej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Praca dyplomowa może być realizowana na Politechnice Rzeszowskiej zwanej dalej „Uczelnią” lub poza Politechniką Rzeszowską.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Realizacja pracy dyplomowej poza Uczelnią wymaga zawarcia stosownej umowy lub/i porozumienia, według wzoru zatwierdzonego przez rektora.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Student składa pracę dyplomową w formie elektronicznej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Praca dyplomowa jest składana w APD, z uwzględnieniem ust 6.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. Student może przekazać po jednym egzemplarzu pracy dyplomowej w formie drukowanej promotorowi i recenzentowi, w porozumieniu z nimi. Pisemny egzemplarz pracy dyplomowej jest drukowany z APD.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Wzór okładki pracy dyplomowej jest zgodny z Systemem Identyfikacji Wizualnej Politechniki Rzeszowskiej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Wymagania dotyczące w szczególności: formy, układu, treści, minimalnej i maksymalnej liczby stron, określa procedura, o której mowa w § 1 ust. 1.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Integralną część pracy dyplomowej stanowi:\n1) streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);\n2) nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);\n3) oświadczenie studenta o samodzielnym wykonaniu pracy stanowiące załącznik nr 1 do niniejszego zarządzenia - składane w APD w postaci elektronicznej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Pisemna praca dyplomowa jest sprawdzana z wykorzystaniem Jednolitego Systemu Antyplagiatowego zwanego dalej „JSA”, z zastrzeżeniem ust. 2.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Przepisu ust. 1 nie stosuje się w przypadku pracy dyplomowej, której przedmiot jest objęty tajemnicą prawnie chronioną.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Dziekan w procedurze, o której mowa w § 1 ust. 1 określa:\n1) format pliku, w jakim ma zostać złożona praca;\n2) termin składania prac w APD;\n3) zasady dopuszczenia pracy do obrony biorąc pod uwagę zalecenia wskazane w JSA;\n4) sposób sporządzania protokołu z egzaminu dyplomowego (forma papierowa/elektroniczna);\n5) sposób występowania do rektora z wnioskiem o wszczęcie postępowania dyscyplinarnego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Protokół kontroli samodzielności wykonania pracy (strona raportu z uzyskanymi wskaźnikami podobieństwa podpisany przez promotora) jest przechowywany w teczce akt osobowych studenta.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Uczelni przysługuje pierwszeństwo w opublikowaniu pracy dyplomowej studenta. Jeżeli Uczelnia nie opublikuje pracy dyplomowej w terminie 6 miesięcy od dnia jej obrony, autor może ją publikować chyba, że praca jest częścią utworu zbiorowego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Archiwizacja elektronicznego egzemplarza pracy dyplomowej odbywa się za pomocą systemu APD, z uwzględnieniem ust. 2.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. W teczce akt osobowych studenta przechowuje się informację o sposobie elektronicznej archiwizacji pracy dyplomowej studenta, stanowiącą załącznik nr 2 do niniejszego zarządzenia (informacja drukowana w Dziekanacie - system USOS->Dyplomy i egzaminy- >Raporty lokalne BIRT).",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. System APD pełni funkcję repozytorium prac dyplomowych w Politechnice Rzeszowskiej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [],
+   "text": "4. Po obronie pracy dyplomowej z wynikiem pozytywnym, praca przesyłana jest do Repozytorium Pisemnych Prac Dyplomowych (RPPD), z zastrzeżeniem ust. 5.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [],
+   "text": "5. W Repozytorium Pisemnych Prac Dyplomowych nie zamieszcza się prac zawierających informacje podlegające ochronie na podstawie przepisów o ochronie informacji niejawnych oraz prac, których przedmiot jest objęty tajemnicą prawnie chronioną.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [],
+   "text": "Bazą elektronicznych egzemplarzy prac dyplomowych administruje Sekcja Informatyzacji Toku Studiów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [],
+   "text": "1. Zobowiązuje się wszystkich nauczycieli akademickich, studentów i pracowników dziekanatów do stosowania instrukcji obsługi APD zamieszczonej na stronach internetowych wydziałów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [],
+   "text": "2. Wydziały w terminie do dnia 20 stycznia 2021 roku dostosują procedurę, o której mowa w § 1 ust. 1 do wymagań określonych niniejszym zarządzeniem.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [],
+   "text": "Realizację postanowień niniejszego zarządzenia powierzam dziekanom, a nadzór prorektorowi ds. kształcenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [],
+   "text": "1. Traci moc Zarządzenie Nr 72/2019 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 grudnia 2019 r. w sprawie zasad i trybu wykonania oraz archiwizacji prac dyplomowych w Politechnice Rzeszowskiej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [],
+   "text": "2. Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do zarządzenia nr 4/2021"
+   ],
+   "text": "Rektora PRz z dnia 12 stycznia 2021 r.\n…………………………………\nImię i nazwisko studenta (-ki)\n……………………………………\nNr albumu\nOŚWIADCZENIE O SAMODZIELNYM WYKONANIU PRACY\nŚwiadomy (-a) odpowiedzialności karnej z tytułu naruszenia ustawy z dnia 4 lutego 1994 r.\no prawie autorskim i prawach pokrewnych (Dz. U. z 2019 r. poz. 1231, z późn. zm.)\ni konsekwencji dyscyplinarnych określonych w ustawie Prawo o szkolnictwie wyższym i nauce\n(Dz. U. z 2020 r. poz. 85), a także odpowiedzialności cywilnoprawnej oświadczam, że\nprzedkładana praca dyplomowa została napisana przeze mnie samodzielnie.\nJednocześnie oświadczam, że:\n1) ww. praca nie narusza praw autorskich innych osób w rozumieniu ustawy o prawie autorskim i prawach pokrewnych, oraz dóbr chronionych prawem cywilnym;\n2) wszystkie informacje umieszczone w pracy, uzyskane ze źródeł pisanych i elektronicznych, zostały udokumentowane w wykazie literatury z odpowiednimi odnośnikami. Oświadczam ponadto, że przedstawiona praca dyplomowa nie była wcześniej przedmiotem innej procedury związanej z uzyskaniem tytułu zawodowego w innej Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do zarządzenia nr 4/2021"
+   ],
+   "text": "Rektora PRz z dnia 12 stycznia 2021 r.\nRzeszów, dn. ………………… r.\nZARCHIWIZOWANO\n(Status pracy)\nInformacja o przechowywaniu pracy dyplomowej\nPoniższa praca dyplomowa przechowywana jest w wersji elektronicznej w Uczelnianym\nArchiwum Prac Dyplomowych (APD) dostępnym pod adresem https://apd.prz.edu.pl\n„Bezpośredni link do pracy dyplomowej: https://apd.prz.edu.pl/diplomas/identyfikator pracy\nw systemie APD”\nImiona:\nNazwisko:\nNumer albumu:\nForma studiów:\nWydział:\nTytuł zawodowy:\nPromotor:\nTytuł pracy:\nTytuł pracy w j.ang.:\nSłowa kluczowe:\nKrótkie streszczenie:\nData złożenia pracy:\nData egzaminu:\nSkład komisji:\nPrzewodniczący:\nPromotor:\nRecenzent:\n…………………………………………..\n(data i podpis pracownika Dziekanatu)",
+   "page": 5,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzi dr inż. Andrzej Paszkiewicz na innych kierunkach?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr inż. Andrzej Paszkiewicz\", \"kierunek\": \"inne\"}]}", "prompt_tokens": 7458, "completion_tokens": 89, "finish_reason": "stop"}

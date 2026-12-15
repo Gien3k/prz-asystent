@@ -1,0 +1,723 @@
+{
+ "document": "praktyki-weii/rpp_informatyka",
+ "work": "praktyki-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział: Elektrotechniki i Informatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: Informatyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Cel i zakres praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem praktyki jest uzupełnienie wiedzy, umiejętności i kompetencji społecznych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zdobywanych w czasie studiów o komponenty praktyczne, zapoznanie z działalnością",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i organizacją jednostek stosujących zaawansowane technologie i systemy informatyczne lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telekomunikacyjne, zapoznanie studentów z funkcjonowanie firm IT lub komórek",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informatycznych firm o profilu działalności niezwiązanym bezpośrednio z IT. Efektem odbytej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki będzie nabycie umiejętności zastosowania wiedzy i umiejętności analitycznych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projektowych i programistycznych w realnym środowisku; poznanie podstawowych metod,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "form, oraz narzędzi pracy, organizacji i sposobu planowania pracy oraz prowadzenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokumentacji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Ramowy program praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zarządzania stosowanymi w miejscu odbywania praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zgodnymi z aktualnym Kodeksem Pracy).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Informatyka,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "występujące w miejscu odbywania praktyki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Zapoznanie się z poziomem i zakresem informatyzacji zakładu pracy,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Zapoznanie się z technologią i topologią sieci komputerowej w zakładzie pracy oraz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z funkcjonowaniem serwerów,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Zapoznanie się z zakresem obowiązków i specyfiką pracy informatyka w zakładzie pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Udział w procesie serwisowania sprzętu komputerowego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z administrowaniem systemami operacyjnymi oraz sieciami",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "komputerowymi: instalacja systemów operacyjnych, nowego oprogramowania,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sterowników urządzeń np. kart sieciowych, graficznych, muzycznych, współudział",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w administrowaniu siecią, tworzenie użytkowników sieciowych i nadawanie im praw,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udostępnianie urządzeń sieciowych i zasobów dyskowych, wykonywanie kopii zawartości",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dysku,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Udział w instalowaniu nowych lub uaktualnionych wersji oprogramowania,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Współpraca przy tworzeniu oprogramowania, opracowywania dokumentacji oraz instrukcji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "użytkowania,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Współpraca w konserwacji serwisów WWW, pocztowego oraz innych występujących",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zakładzie pracy,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektować i zakładać bazy danych na użytek przedsiębiorstwa,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Współpraca przy archiwizowaniu danych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Pomoc w administrowaniu siecią komputerową,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Udział w szkoleniach specjalistycznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Realizując cel i program praktyki w wybranej firmie (zakładzie, przedsiębiorstwie), student zdobywa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyczne umiejętności i doświadczenie, które pomaga rozwiązywać problemy z zakresu Informatyki,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykorzystując wiedzę nabytą w czasie studiów. Dodatkową zaletą takich praktyk jest możliwość",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poznania przez pracodawcę potencjalnego, przyszłego pracownika.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA ZAJĘĆ PRAKTYKA ZAWODOWA",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi pracować indywidualnie i w zespole informatyków, w tym także potrafi zarządzać",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "swoim czasem oraz podejmować zobowiązania i dotrzymywać terminów.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi porozumiewać się przy użyciu różnych technik, w tym z wykorzystaniem narzędzi",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informatycznych, w środowisku zawodowym oraz w innych środowiskach.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Zna i potrafi wykorzystać zasady bezpieczeństwa związane z pracą w środowisku",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przemysłowym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi ocenić - na podstawowym poziomie - przydatność rutynowych metod i narzędzi",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informatycznych oraz wybrać i zastosować właściwą metodę i narzędzia do typowych zadań",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informatycznych.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Rozumie potrzebę zachowań profesjonalnych i przestrzegania zasad etyki, w tym uczciwości.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji, potrafi podporządkować",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się zasadom pracy w grupie w roli lidera i członka zespołu, jest odpowiedzialny za wspólnie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowane zadania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi wykazać się skutecznością w realizacji projektów o charakterze społecznym, naukowobadawczym lub programistyczno-wdrożeniowym, wchodzących w program studiów lub",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowanych poza studiami.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": ".........................................",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Data, Podpis Dyrektora Zakładu Pracy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub Osoby Upoważnionej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Politechnika Rzeszowska\nWydział: Elektrotechniki i Informatyki\nKierunek: Informatyka\nRAMOWY PROGRAM\nPRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)\nI. Cel i zakres praktyki\nCelem praktyki jest uzupełnienie wiedzy, umiejętności i kompetencji społecznych\nzdobywanych w czasie studiów o komponenty praktyczne, zapoznanie z działalnością\ni organizacją jednostek stosujących zaawansowane technologie i systemy informatyczne lub\ntelekomunikacyjne, zapoznanie studentów z funkcjonowanie firm IT lub komórek\ninformatycznych firm o profilu działalności niezwiązanym bezpośrednio z IT. Efektem odbytej\npraktyki będzie nabycie umiejętności zastosowania wiedzy i umiejętności analitycznych,\nprojektowych i programistycznych w realnym środowisku; poznanie podstawowych metod,\nform, oraz narzędzi pracy, organizacji i sposobu planowania pracy oraz prowadzenia\ndokumentacji.\nII. Ramowy program praktyki\n1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy\ni zarządzania stosowanymi w miejscu odbywania praktyki.\n2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę\n(zgodnymi z aktualnym Kodeksem Pracy).\n3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Informatyka,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "występujące w miejscu odbywania praktyki:\n– Zapoznanie się z poziomem i zakresem informatyzacji zakładu pracy,\n– Zapoznanie się z technologią i topologią sieci komputerowej w zakładzie pracy oraz\nz funkcjonowaniem serwerów,\n– Zapoznanie się z zakresem obowiązków i specyfiką pracy informatyka w zakładzie pracy.\n– Udział w procesie serwisowania sprzętu komputerowego,\n– zapoznanie się z administrowaniem systemami operacyjnymi oraz sieciami\nkomputerowymi: instalacja systemów operacyjnych, nowego oprogramowania,\nsterowników urządzeń np. kart sieciowych, graficznych, muzycznych, współudział\nw administrowaniu siecią, tworzenie użytkowników sieciowych i nadawanie im praw,\nudostępnianie urządzeń sieciowych i zasobów dyskowych, wykonywanie kopii zawartości\ndysku,\n– Udział w instalowaniu nowych lub uaktualnionych wersji oprogramowania,\n– Współpraca przy tworzeniu oprogramowania, opracowywania dokumentacji oraz instrukcji\nużytkowania,\n– Współpraca w konserwacji serwisów WWW, pocztowego oraz innych występujących\nw zakładzie pracy,\n– Projektować i zakładać bazy danych na użytek przedsiębiorstwa,\n– Współpraca przy archiwizowaniu danych,\n– Pomoc w administrowaniu siecią komputerową,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "– Udział w szkoleniach specjalistycznych.\nRealizując cel i program praktyki w wybranej firmie (zakładzie, przedsiębiorstwie), student zdobywa\npraktyczne umiejętności i doświadczenie, które pomaga rozwiązywać problemy z zakresu Informatyki,\nwykorzystując wiedzę nabytą w czasie studiów. Dodatkową zaletą takich praktyk jest możliwość\npoznania przez pracodawcę potencjalnego, przyszłego pracownika.\nEFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW\nDLA ZAJĘĆ PRAKTYKA ZAWODOWA\n– Potrafi pracować indywidualnie i w zespole informatyków, w tym także potrafi zarządzać\nswoim czasem oraz podejmować zobowiązania i dotrzymywać terminów.\n– Potrafi porozumiewać się przy użyciu różnych technik, w tym z wykorzystaniem narzędzi\ninformatycznych, w środowisku zawodowym oraz w innych środowiskach.\n– Zna i potrafi wykorzystać zasady bezpieczeństwa związane z pracą w środowisku\nprzemysłowym.\n– Potrafi ocenić - na podstawowym poziomie - przydatność rutynowych metod i narzędzi\ninformatycznych oraz wybrać i zastosować właściwą metodę i narzędzia do typowych zadań\ninformatycznych.\n– Rozumie potrzebę zachowań profesjonalnych i przestrzegania zasad etyki, w tym uczciwości.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji, potrafi podporządkować\nsię zasadom pracy w grupie w roli lidera i członka zespołu, jest odpowiedzialny za wspólnie\nrealizowane zadania.\n– Potrafi wykazać się skutecznością w realizacji projektów o charakterze społecznym, naukowobadawczym lub programistyczno-wdrożeniowym, wchodzących w program studiów lub\nrealizowanych poza studiami.\n.........................................\nData, Podpis Dyrektora Zakładu Pracy\nlub Osoby Upoważnionej",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

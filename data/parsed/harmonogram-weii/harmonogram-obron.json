@@ -1,0 +1,335 @@
+{
+ "document": "harmonogram-weii/harmonogram-obron",
+ "work": "harmonogram-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Harmonogram obron",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy obron wg podziału na katedry i zakłady:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "02.07.2026 (czwartek) - komisje z jednostek: EA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "03.07.2026 (piątek) - komisje z jednostek: ES",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "04.07.2026 (sobota) - brak obron",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "05.07.2026 (niedziela) - brak obron",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "06.07.2026 (poniedziałek) - komisje z jednostek: EA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "07.07.2026 (wtorek) - komisje z jednostek: ET, EM",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "08.07.2026 (środa) - komisje z jednostek: EA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "09.07.2026 (czwartek) - komisje z jednostek: EA, EM",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10.07.2026 (piątek) - komisje z jednostek: ES",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "11.07.2026 (sobota) - brak obron",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12.07.2026 (niedziela) - brak obron",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "13.07.2026 (poniedziałek) - komisje z jednostek: ED",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "14.07.2026 (wtorek) - komisje z jednostek: EE, EP",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "15.07.2026 (środa) - komisje z jednostek: ET",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "16.07.2026 (czwartek) - komisje z jednostek: EU",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "17.07.2026 (piątek) - komisje z jednostek: EA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Symbole jednostek",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EA - Katedra Informatyki i Automatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ED - Zakład Elektrodynamiki i Systemów Elektromaszynowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EE - Katedra Energoelektroniki i Elektroenergetyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EM - Katedra Metrologii i Systemów Diagnostycznych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EP - Katedra Podstaw Elektroniki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ES - Zakład Systemów Złożonych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ET - Katedra Elektrotechniki i Podstaw Informatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EU - Zakład Systemów Elektronicznych i Telekomunikacyjnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowy harmonogram",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowe harmonogramy obron prac dyplomowych na dany dzień będą rozsyłane członkom komisji i studentom pocztą elektroniczną co najmniej dwa dni przed jego terminem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Harmonogram obron\nTerminy obron wg podziału na katedry i zakłady:\n02.07.2026 (czwartek) - komisje z jednostek: EA\n03.07.2026 (piątek) - komisje z jednostek: ES\n04.07.2026 (sobota) - brak obron\n05.07.2026 (niedziela) - brak obron\n06.07.2026 (poniedziałek) - komisje z jednostek: EA\n07.07.2026 (wtorek) - komisje z jednostek: ET, EM\n08.07.2026 (środa) - komisje z jednostek: EA\n09.07.2026 (czwartek) - komisje z jednostek: EA, EM\n10.07.2026 (piątek) - komisje z jednostek: ES\n11.07.2026 (sobota) - brak obron\n12.07.2026 (niedziela) - brak obron\n13.07.2026 (poniedziałek) - komisje z jednostek: ED\n14.07.2026 (wtorek) - komisje z jednostek: EE, EP\n15.07.2026 (środa) - komisje z jednostek: ET\n16.07.2026 (czwartek) - komisje z jednostek: EU\n17.07.2026 (piątek) - komisje z jednostek: EA\nSymbole jednostek\nEA - Katedra Informatyki i Automatyki\nED - Zakład Elektrodynamiki i Systemów Elektromaszynowych\nEE - Katedra Energoelektroniki i Elektroenergetyki\nEM - Katedra Metrologii i Systemów Diagnostycznych\nEP - Katedra Podstaw Elektroniki\nES - Zakład Systemów Złożonych\nET - Katedra Elektrotechniki i Podstaw Informatyki\nEU - Zakład Systemów Elektronicznych i Telekomunikacyjnych\nSzczegółowy harmonogram",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Szczegółowe harmonogramy obron prac dyplomowych na dany dzień będą rozsyłane członkom komisji i studentom pocztą elektroniczną co najmniej dwa dni przed jego terminem.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

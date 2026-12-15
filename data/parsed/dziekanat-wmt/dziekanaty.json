@@ -1,0 +1,306 @@
+{
+ "document": "dziekanat-wmt/dziekanaty",
+ "work": "dziekanat-wmt",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanaty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanat studiów stacjonarnych i niestacjonarnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Mechaniczno-Technologiczny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Rzeszowskiej w Stalowej Woli",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Kwiatkowskiego 4, 37-450 Stalowa Wola",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel.: (15) 814 80 01",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Monika Karwan",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godziny przyjęć: poniedziałek - czwartek 1000 - 1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w piątki dziekanat dla studentów nieczynny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studia niestacjonarne: pierwsza i trzecia sobota miesiąca 800 - 1200 (tylko podczas zjazdów)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pozostałych dniach (od poniedziałku do piątku) zachęcamy do załatwiania spraw drogą telefoniczną bądź mailową",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 15 844 89 12",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: m.karwan@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Patrycja Kuziora",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: p.kuziora@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 15 814 80 01",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lic. Angelika Górz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: angelika@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 26 12",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pomoc materialna",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Monika Karwan",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godziny przyjęć: poniedziałek - czwartek 1000 - 1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w piątki dziekanat dla studentów nieczynny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studia niestacjonarne: druga sobota miesiąca 800 - 1200 (tylko podczas zjazdów)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 15 814 80 01",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: m.karwan@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jak nas znaleźć?",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dziekanaty\nDziekanat studiów stacjonarnych i niestacjonarnych\nWydział Mechaniczno-Technologiczny\nPolitechniki Rzeszowskiej w Stalowej Woli\nul. Kwiatkowskiego 4, 37-450 Stalowa Wola\ntel.: (15) 814 80 01\nmgr Monika Karwan\ngodziny przyjęć: poniedziałek - czwartek 1000 - 1300\nw piątki dziekanat dla studentów nieczynny\nstudia niestacjonarne: pierwsza i trzecia sobota miesiąca 800 - 1200 (tylko podczas zjazdów)\nw pozostałych dniach (od poniedziałku do piątku) zachęcamy do załatwiania spraw drogą telefoniczną bądź mailową\ntel. 15 844 89 12\ne-mail: m.karwan@prz.edu.pl\nmgr Patrycja Kuziora\ne-mail: p.kuziora@prz.edu.pl\ntel: 15 814 80 01\nlic. Angelika Górz\ne-mail: angelika@prz.edu.pl\ntel. 17 743 26 12\nPomoc materialna\nmgr Monika Karwan\ngodziny przyjęć: poniedziałek - czwartek 1000 - 1300\nw piątki dziekanat dla studentów nieczynny\nstudia niestacjonarne: druga sobota miesiąca 800 - 1200 (tylko podczas zjazdów)\ntel. 15 814 80 01\ne-mail: m.karwan@prz.edu.pl\nJak nas znaleźć?",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

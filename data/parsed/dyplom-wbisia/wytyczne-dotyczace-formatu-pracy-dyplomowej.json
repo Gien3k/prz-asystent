@@ -1,0 +1,156 @@
+{
+ "document": "dyplom-wbisia/wytyczne-dotyczace-formatu-pracy-dyplomowej",
+ "work": "dyplom-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wytyczne dotyczące formatu pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wytyczne dotyczące formatu pracy są podane w poniższych plikach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opis szablonu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "szablon w formacie Microsoft Office Word",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "szablon w formacie LibreOffice Wri",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obowiązkowym elementem pracy dyplomowej na każdym kierunku i stopniu studiów są:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oświadczenie zawierające wykaz obszarów i narzędzi GenAI wykorzystanych w pracy, wg wzorca dostępnego w załączniku (plik DOCX)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oświadczenie zawarte w tekście pracy dyplomowej jako ostatnia strona pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "identyczny plakat w dwóch formatach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w formacie A2 (wersja elektroniczna, PDF jako załącznik do pracy w APD) na nośniku załączanym do drukowanej wersji pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w formacie A4 (w tekście pracy dyplomowej jako ostatnia strona pracy)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Plakat powinien być wizytówką pracy dyplomowej, zawierać krótki wstęp, zarys metody, wyniki (projekt, analiza), podsumowanie (wzbogacone rysunkami, tabelami, wykresami) - czyli rozszerzone graficzne streszczenie pracy. Nie powinno to być jedynie streszczenie, w formie jakiej jest zamieszczane na końcu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Wytyczne dotyczące formatu pracy dyplomowej\nWytyczne dotyczące formatu pracy są podane w poniższych plikach:\nopis szablonu\nszablon w formacie Microsoft Office Word\nszablon w formacie LibreOffice Wri\nObowiązkowym elementem pracy dyplomowej na każdym kierunku i stopniu studiów są:\noświadczenie zawierające wykaz obszarów i narzędzi GenAI wykorzystanych w pracy, wg wzorca dostępnego w załączniku (plik DOCX)\nOświadczenie zawarte w tekście pracy dyplomowej jako ostatnia strona pracy.\nidentyczny plakat w dwóch formatach:\nw formacie A2 (wersja elektroniczna, PDF jako załącznik do pracy w APD) na nośniku załączanym do drukowanej wersji pracy.\nw formacie A4 (w tekście pracy dyplomowej jako ostatnia strona pracy)\nPlakat powinien być wizytówką pracy dyplomowej, zawierać krótki wstęp, zarys metody, wyniki (projekt, analiza), podsumowanie (wzbogacone rysunkami, tabelami, wykresami) - czyli rozszerzone graficzne streszczenie pracy. Nie powinno to być jedynie streszczenie, w formie jakiej jest zamieszczane na końcu pracy.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

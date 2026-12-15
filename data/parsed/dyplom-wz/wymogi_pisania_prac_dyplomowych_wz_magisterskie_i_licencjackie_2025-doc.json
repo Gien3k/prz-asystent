@@ -1,0 +1,2758 @@
+{
+ "document": "dyplom-wz/wymogi_pisania_prac_dyplomowych_wz_magisterskie_i_licencjackie_2025-doc",
+ "work": "dyplom-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYMOGI DOTYCZĄCE REDAKCJI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAC DYPLOMOWYCH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(magisterskich i licencjackich)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przygotowywanych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na Wydziale Zarządzania PRz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(aktualizacja 01.02.2025 r.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowe zasady dotyczące pracy dyplomowej oraz egzaminu dyplomowego określa Regulamin Studiów PRz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pracę dyplomową wykonuje samodzielnie student pod opieką promotora – nauczyciela akademickiego z tytułem profesora, lub ze stopniem doktora habilitowanego/doktora. Promotora wyznacza dziekan, zgodnie z zasadami określonymi w regulaminie studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymogi ogólne pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa (magisterska, licencjacka) powinna mieć charakter:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczy (np. rozwiązanie problemu praktycznego, badania empiryczne w administracji, przedsiębiorstwach, instytucjach oparte na aktualnie zebranych danych w konkretnych jednostkach, przedsiębiorstwach),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "analityczno-porównawczy (np. w formie omówienia, usystematyzowania i opatrzenia wnioskami oraz komentarzami materiału teoretycznego – przepisy prawne, strategie, koncepcje itp. odnoszące się do danej sytuacji obecnej lub mogącej wystąpić",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w rzeczywistości),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projektowy lub projekcyjny (np. projekt organizacji, projekt systemu zarządzania, projekt systemu ekonomicznego, projekt systemu informacyjnego dla zarządzania, biznes plan przedsięwzięcia, plan marketingowy, projekcja ekonomiczno-finansowa, projekt rozwiązania technicznego, np. projekt organizacji magazynu),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "aplikacyjny (projekt rozwiązania i propozycja jego wdrożenia u konkretnego adresata).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pracy licencjackiej student powinien się wykazać podstawową znajomością literatury badanego obszaru i umiejętnością zastosowania narzędzi analitycznych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub projektowych w praktyce. Tematyka pracy powinna dotyczyć wąskiego zakresu zagadnień, z wyraźnym ukierunkowaniem zawodowym, zdeterminowanym kierunkiem studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pracy magisterskiej student powinien się wykazać umiejętnością określenia problemu badawczego, znajomością metod i technik badawczych oraz aktualnej literatury dotyczącej podjętego tematu. Student powinien dążyć do rozwiązania sformułowanego problemu badawczego z wykorzystaniem wiedzy zdobytej podczas studiów, ale także starać się je uzupełnić w odniesieniu do szczegółowych problemów związanych z tematyką pracy. Ważna jest umiejętność krytycznej analizy treści wynikającej ze źródeł, prawidłowej syntezy, a także interpretacji wyników i formułowania wniosków.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa powinna zawierać wyraźnie wydzieloną część, która stanowi wkład własny przygotowującego ją studenta. Obszar tematyczny pracy powinien się mieścić w dyscyplinie naukowej, w której prowadzony jest dany kierunek studiów, ze szczególnym uwzględnieniem tego kierunku studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bibliografia powinna zawierać wszystkie pozycje, z których autor korzystał, pisząc pracę. Bibliografia pracy licencjackiej powinna obejmować co najmniej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "20 pozycji zwartych, a bibliografia pracy magisterskiej co najmniej 30 pozycji zwartych. Należy wykorzystywać najnowsze wydania każdej z publikacji. Pisząc pracę dyplomową, koniecznie należy korzystać z pozycji bibliograficznych obcojęzycznych. Należy zacytować co najmniej 10-15 pozycji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ze względu na często występujący problem autoplagiatu rekomenduje się, aby",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pracach magisterskich nie kontynuować pracy badawczej rozpoczętej na etapie pisania pracy licencjackiej. Należy również pamiętać, że nie jest dopuszczalne kilkakrotne wykorzystywanie danej pracy (lub jej obszernych fragmentów) do uzyskania różnych tytułów naukowych i zawodowych, co jest szczególnie istotne przy kontynuacji badań podjętych podczas opracowywania np. pracy licencjackiej. Zasady funkcjonowania procedury antyplagiatowej na Wydziale Zarządzania PRz są dostępne na stronie w zakładce procedura dyplomowania: http://wz.prz.edu.pl/pl/studenci/praca-dyplomowa .",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Strona tytułowa pracy dyplomowej musi zawierać informację o uczelni, wydziale, kierunku studiów, tytuł pracy (wyróżniony rozmiarem czcionki), imię i nazwisko autora, tytuł i stopnie naukowe oraz imię i nazwisko promotora, rodzaj pracy (magisterska, licencjacka), miejsce (Rzeszów) oraz rok powstania pracy (wzór strony tytułowej).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Objętościowo praca licencjacka powinna liczyć co najmniej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "40 znormalizowanych stron wydruku komputerowego. Praca magisterska powinna liczyć",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "co najmniej 65 stron tekstu przygotowanego poprawnie pod względem merytorycznym i formalnym oraz sformatowanego według wytycznych. Do podanych wielkości nie wlicza się dodatków, aneksów i załączników.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tekst pracy dyplomowej musi być spójny merytorycznie. Kolejne kwestie, wątki powinny się wyraźnie wiązać ze sobą. Musi istnieć między nimi merytoryczna łączność.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W żadnym wypadku tekst nie może być zbiorem rwanych, niepowiązanych ze sobą myśli.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przy omawianiu różnych metod, technik, sposobów, okoliczności itp. pożądane jest stosowanie wyliczenia punktowego (zaleca się przyjęcie i konsekwentne stosowanie w całej pracy jednego sposobu wyliczania, przede wszystkim korzystając z: 1., 2., 3., ...; a), b), c) ...; ...). Do oddzielania kolejnych punktów stosuje się przecinki, średniki lub kropki, w zależności od rodzaju wypunktowania:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "średniki zamiast przecinków stosuje się w przypadku obszernego tekstu, rozdzielanego przecinkami (wewnątrz takiego tekstu nie należy stosować kropek i zapisów dużymi literami);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "po wyliczeniu punktowym typu: 1., 2. tekst należy rozpoczynać dużą literą i kończyć kropką (zastosowana tutaj kreska – dłuższa, ze spacjami przed i po, ma charakter myślnika i należy ją odróżnić od łącznika, czyli krótkiej kreski – np. 5-7 lub dr hab. Janina Małecka-Nowak, prof. PRz,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1), 2) można zaczynać małą literą i kończyć przecinkami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poszczególne punkty wyliczenia muszą być tak sformułowane, aby każdy kolejny punkt był rozumiany jako ciąg dalszy zdania zapowiadającego wyliczenie. Cała praca powinna być pisana krótkimi, jasnymi, poprawnie sformułowanymi zdaniami. Należy unikać zdań długich o skomplikowanej, niejasnej treści.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akapitów nie należy zaczynać od słów: jeśli, dlatego, jeżeli, niech, żeby, nawet,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "właśnie itp.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie zaleca się rozpoczynania akapitów od nazwisk: Kołodko, G. Kołodko, G.W. Kołodko, Grzegorz W. Kołodko – należy dodać określenie, np.: Były dwukrotny minister finansów Grzegorz W. Kołodko...",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tekst należy redagować, używając form bezosobowych czasowników w czasie przeszłym, np. wyszukano, poddano analizie, obliczono, ustalono, przedstawiono, omówiono, zilustrowano.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tekście nie można stosować zwrotów frazeologicznych informujących o zamierzeniach,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "np. „spróbuję przedstawić”, „chciałbym zacząć od”. Należy od razu przejść do prezentacji i omówienia wyników badań oraz analiz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wnioski prezentowane zarówno w kolejnych rozdziałach (szczególnie w części badawczej), jak i w zakończeniu pracy powinny stanowić ustalenia własne studenta, autora pracy dyplomowej. Wnioski i komentarze muszą być jednoznaczne (nie ogólnikowe) i oparte na badanym materiale.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosków nie stanowią: definicje, objaśnienia, postulaty, zestawienia ustaleń faktycznych i statystycznych (ustalenia faktyczne i statystyczne są wynikami badań,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a wnioski mają być budowane na podstawie tych wyników).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa może zawierać indeks skrótów oraz aneksy (załączniki).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa (licencjacka, magisterska) powinna liczyć co najmniej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 rozdziały. Tekst poszczególnych rozdziałów pracy nie może być „ciągły”, lecz podzielony na podrozdziały i punkty (te z kolei, ewentualnie, na podpunkty). Zaleca się stosowanie podziału co najmniej drugiego stopnia. Gdy dane zagadnienie jest szczególnie obszerne lub omawiane bardzo szczegółowo, można wprowadzić do tekstu tytuły niższego rzędu. Należy jednak dążyć do zachowania w poszczególnych rozdziałach identycznej głębokości podziału omawianej problematyki. Rozdziału nie powinny kończyć rysunki, tabele, wypunktowania itp. – niezbędny jest komentarz do nich znajdujący się poniżej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Całą pracę należy pisać używając czcionki Times New Roman. Tytuły (każdego stopnia) powinny być krótkie, komunikatywne, napisane pogrubioną czcionką, a tytuły rozdziałów – czcionką DRUKOWANĄ. Ranga, rząd i stopień ważności tytułów powinny być w tekście zaznaczone (wyróżnione) wielkością czcionki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuły rozdziałów (1. stopień podziału) – rozmiar czcionki 16,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuły podrozdziałów, np. 4.1 (2. stopień podziału) – rozmiar czcionki 14,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuły punktów np. 4.1.1 (3. stopień podziału) – rozmiar czcionki 12.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku konieczności zastosowania podrozdziałów niższego stopnia (np. 4.1.1.1) należy zastosować czcionkę o rozmiarze 12.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie tytuły (każdego stopnia) należy pisać bez kropki na końcu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tytuł główny rozdziału należy wyśrodkować i poprzedzić go słowem „rozdział”",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(z odpowiednim numerem), również wyśrodkowanym, napisanym czcionką Times New Roman (rozmiar 18, bold).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pozostałe tytuły mają być wyrównane do lewej, z zachowaniem akapitu 0,75.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRZYKŁAD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ROZDZIAŁ III",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TYTUŁ ROZDZIAŁU",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.1. Tytuł podrozdziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie główne elementy struktury pracy dyplomowej, czyli wstęp (wprowadzenie), kolejne rozdziały, spisy rysunków, tabel, wykresów, inne spisy, bibliografia, ewentualne aneksy oraz streszczenie muszą się rozpoczynać od nowej strony, a w przypadku spisu treści, wstępu, zakończenia, bibliografii dodatkowo powinny rozpoczynać się od nieparzystej strony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wstęp do pracy dyplomowej (magisterskiej, licencjackiej) ma stanowić wprowadzenie do badanych i analizowanych zagadnień. Proponowana objętość wstępu: 1-3 strony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pierwszych 2-3 akapitach należy zasygnalizować (wskazać) wybrany obszar (problem) badawczy i uzasadnić wybór tematu (np. wymieniając powody podjęcia danego tematu pracy dyplomowej).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W kolejnym akapicie w kilku zdaniach należy podać: cel pracy (przyjęty cel zostanie powtórzony w zakończeniu, przy ocenie stopnia jego realizacji, a także w streszczeniu pracy), przedmiot badań (co jest badane) i zakres badań (głównie czasowy). Dodatkowo warto w pracy licencjackiej, a w pracy magisterskiej obowiązkowo należy określić problem badawczy (w postaci jednego pytania głównego lub pytania głównego i pytań szczegółowych). Można również sformułować hipotezę lub hipotezę główną i hipotezy szczegółowe. Hipoteza oznacza przypuszczenie, mające ułatwić (naukowe) wyjaśnienie zjawiska. Hipoteza jest próbą odpowiedzi na postawiony problem badawczy i stanowi przypuszczalne rozwiązanie problemu badawczego. W przypadku stawiania hipotez należy pamiętać o ich weryfikacji przez wykorzystanie odpowiednich testów statystycznych. Zamiast hipotezy/hipotez można postawić tezę, która jest zdaniem, założeniem, twierdzeniem zawsze prawdziwym. Tezę należy udowodnić.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Omówienie treści poszczególnych rozdziałów (zgodnie z zasadą: przynajmniej jeden akapit na opis danego rozdziału) należy poprzedzić określeniem charakteru pracy (patrz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "s. 2.) i informacją o liczbie rozdziałów w pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przedostatni akapit wstępu powinien wskazywać metody, które zastosowano podczas realizacji pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakończeniem pracy jest podsumowanie (zakończenie) obejmujące 1-3 strony. W zakończeniu student powinien się odnieść do stopnia realizacji celu wyartykułowanego we wstępie i uzasadnić jego osiągnięcie. Oprócz tego zakończenie musi zawierać syntetyczne wnioski z badań przeprowadzonych na potrzeby pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa musi mieć numerowane strony (numeru strony nie podaje się na stronie tytułowej oraz na pierwszych stronach wstępu, rozdziałów oraz zakończenia). Pierwszą stroną jest strona tytułowa pracy dyplomowej. Numery stron należy podawać",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w dolnym zewnętrznym rogu (rozmiar czcionki 12 pkt).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Treść pracy dyplomowej powinna być napisana przy użyciu czcionki Times New Roman o rozmiarze 12 pkt i normalnej grubości, z zastosowaniem automatycznego wyrównania tekstu do prawego i lewego marginesu (wyjustowanie). Pomiędzy wierszami wewnątrz akapitu należy stosować odstępy 1,5 wiersza, nie zaleca się dzielenia wyrazów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie należy stosować dodatkowych odstępów pomiędzy poszczególnymi akapitami, ma być zachowany standardowy odstęp 1,5 wiersza w całej pracy (wyjątek stanowią podpisy pod rysunkami, wykresami itp., gdzie odstęp powinien wynosić 1 wiersz).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Omawiane kolejno kwestie, wątki, przykłady itp. powinny być od siebie oddzielone. Nowy wątek należy rozpoczynać od nowego akapitu. Akapit powinien się zaczynać jednolitym dla całej pracy wcięciem (zalecane 0,75 cm). Ustawienia strony mają być następujące: wszystkie marginesy 2,5, na oprawę 0, nagłówek i stopka 1,25.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Należy zwrócić uwagę, by każda zasadnicza część pracy (spis treści, wstęp, zakończenie, bibliografia) rozpoczynała się od strony nieparzystej (z wyłączeniem początków rozdziałów).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pracy dyplomowej mogą być zastosowane nagłówki i stopki. W takim wypadku odległość nagłówka i stopki od krawędzi strony powinna wynosić 1,25 cm. Nagłówki rozdziałów powinny być czcionką drukowaną i pogrubioną Times New Roman o rozmiarze",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8-10 pkt. Nagłówek powinien zawierać temat rozdziału. Nagłówki nie powinny występować na stronie tytułowej, na stronie ze spisem treści oraz na pierwszych stronach kolejnych rozdziałów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zaakceptowaniu pracy przez promotora wersję elektroniczną pracy (wyłącznie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w jednym z formatów: .doc, .docx, .odt lub .rtf.) student zamieszcza w Archiwum Prac Dyplomowych. Plik z pracą zamieszczoną w APD musi być zatytułowany wg wzoru: nazwisko_imię_nr albumu_rodzaj studiów (tj.: mgr, lic).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przykładowo:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- Kowalska_Joanna_112125_mgr",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- Kowal_Tomasz_112125_lic",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wzory",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wzory stosowane w pracy dyplomowej powinny być umieszczane centralnie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w osobnych liniach. Należy je oznaczyć etykietą w postaci liczby arabskiej w nawiasie okrągłym, umiejscowionej w pobliżu prawego marginesu. Odstęp przed wzorem i za nim powinien mieć szerokość 6 pkt. W przypadku odwołania się w tekście do wzoru należy używać numeru etykiety (wzoru) w nawiasach, np. (7).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rysunki, tabele i odsyłacze",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rysunki i tabele należy umieszczać centralnie względem lewego i prawego marginesu (podobnie jak ich tytuły). Muszą być umieszczone wewnątrz tekstu dokładnie w wymaganych miejscach. Zarówno rysunki, jak i tabele powinny być numerowane kolejno (w całej pracy)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za pomocą liczb arabskich (rys. 1., tabela 1. itd. – dotyczy to numeracji podawanej przy rysunku, tabeli itp.). Dopuszcza się także numerację ciągłą w ramach danego rozdziału ze wskazaniem numeru rozdziału np. 1.1, 1.2, lub 2.1, 2.2 itd. W tekście muszą się znajdować powołania odpowiedniej tabeli lub rysunku, ze wskazaniem ich numeru, np. (tab. 3.) lub …przedstawiono w tabeli 1. W powołaniach nie należy stosować „personifikacji” tabel, rysunków, wykresów itp. takich jak np. przedstawia tabela 1, powinno się stosować powołania: przedstawiono w tabeli 1.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie należy stosować sformułowań „poniższa” lub „powyższa” tabela. Tytuły należy pisać pogrubioną czcionką Times New Roman o rozmiarze 10 pkt (Uwaga: kropki w skrócie pkt nie stawia się nawet w przypadkach zależnych, tj. wszystkich poza mianownikiem, inaczej niż w przypadku dr. (czyt. doktora), alternatywy „dra”).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podpis rysunku, wykresu i innych podobnych elementów powinien się znajdować pod nimi (jednolity odstęp pomiędzy liniami – pojedynczy). Wyjątkiem jest tytuł tabeli, który powinien się znajdować nad tabelą.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pod rysunkami (tabelami, wykresami) należy podać źródło (czcionka Times New Roman 10 pkt bez pogrubienia, z zachowaniem ustaleń dotyczących przypisów i bibliografii, wyrównanie wyśrodkowane z zachowaniem pojedynczego odstępu). Zaleca się, aby wewnątrz tabeli stosować czcionkę Times New Roman o rozmiarze 10 pkt.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRZYKŁAD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 1.1. Tytuł rysunku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Źródło: opracowanie własne na podstawie: K. Jajuga, T. Jajuga, Instrumenty finansowe, aktywa niefinansowe, ryzyko finansowe, inżynieria finansowa, Wydawnictwo Naukowe PWN, Warszawa 2015, s. 390.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Spisy rysunków, wykresów, tabel powinny zawierać numer rysunku (tabeli, wykresu), podpis (opis) oraz numer strony, na której dany element występuje w tekście.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poszczególne punkty pracy nie powinny się rozpoczynać od zapowiedzi rysunku, tabeli, wykresu. Element graficzny pracy musi być poprzedzony odpowiednim wprowadzeniem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy rysunek, tabela czy wykres musi być właściwie skomentowany (zinterpretowany). Komentarz powinien zawierać próbę analizy danych przedstawionych w elemencie graficznym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cytaty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cytaty, czyli fragmenty dokumentów, tekstów źródłowych bądź opracowań naukowych, muszą być ujmowane w cudzysłów. Cytaty dłuższe (kilkuzdaniowe) można wyróżnić specjalnym akapitem lub kursywą. Cytaty nie mogą dominować w ramach rozdziałów czy podrozdziałów. Każdy cytat musi mieć odpowiedni przypis źródłowy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przypisy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie przypisy muszą być umieszczone na dole strony, na której się pojawiły. Ich numeracja wyraża kontynuację, od pierwszego do ostatniego w całej pracy dyplomowej. Przypisy mogą mieć różny charakter, np. źródłowy, dopowiadający, wyjaśniający (użyte skróty), polemiczny wobec umieszczonych cytatów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pracy należy zamieścić przypisy do wszystkich wykorzystywanych fragmentów pochodzących z innych opracowań. Odsyłacze przypisów należy umieszczać przed znakiem interpunkcyjnym w zdaniu, którego dotyczą. Nie mogą one obejmować więcej niż jednego akapitu pracy. W przypadku gdy kolejne akapity zostały opracowane na podstawie tego samego źródła, odsyłacze przypisów należy zamieścić przy każdym z nich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przypis źródłowy zaczyna się od inicjału imienia i nazwiska (nazwisk) autora, następnie (po przecinku, kursywą) podaje się tytuł pracy (książki, artykułu), wydawnictwo, miejsce",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i rok wydania (bez skrótu „r.”), numery stron, z których korzystano. Każdy przypis musi się kończyć kropką. W przypisach opartych na źródłach internetowych kropka jest stawiana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za datą korzystania ze źródła, np. (10.10.2024). W obrębie jednego przypisu można podać kilka różnych źródeł (oddziela się je średnikiem). Przypisy pisze się czcionką Times New Roman w rozmiarze 10 pkt z pojedynczym odstępem między liniami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przykłady przypisów źródłowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Z reguły w przypisach są podawane numery wykorzystywanych stron, a inicjał imienia (imion) autora (autorów) znajduje się przed nazwiskiem, odwrotnie niż w Bibliografii.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydawnictwo zwarte",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 D. Romer, Makroekonomia dla zaawansowanych, Wydawnictwo Naukowe PWN, Warszawa 2013, s. 68.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Artykuł w czasopiśmie (dwa w jednym przypisie)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 A. Gaweł, M. Pietrzykowski, „Studium przypadku” jako metoda nauczania studentów ekonomii",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zarządzania, Zarządzanie Zasobami Ludzkimi, 2014, nr 1, s. 85; G.P. Pisano, Paradoksy kultury innowacyjności, Harvard Business Review Polska, 2019, lipiec–sierpień, s. 60.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca zbiorowa – w przykładowych pozycjach prac zbiorowych nie podano stron, co oznacza, że książki te przytoczono w przypisach jako zasługujące na wskazanie; strony zostaną podane wówczas, gdy wpisany będzie artykuł autorski (zob. artykuł w pracy zbiorowej); pozycje te w podanym opisie bibliograficznym zostaną zamieszczone",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w Bibliografii:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 R. Krystek, (red.), Zintegrowany System Bezpieczeństwa Transportu. Tom 3. Koncepcja Zintegrowanego Systemu Bezpieczeństwa Transportu w Polsce, Wydawnictwa Komunikacji i Łączności, Warszawa 2010.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 B. Gregor, D. Kaczorowska-Spychalska, (red.), Marketing w erze technologii cyfrowych. Nowoczesne koncepcje i wyzwania, Wydawnictwo Naukowe PWN, Warszawa 2018.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Artykuł w pracy zbiorowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 R. Krystek, Integracja systemów bezpieczeństwa transportu na świecie, [w:] R. Krystek, (red.), Zintegrowany system bezpieczeństwa transportu. Tom III. Koncepcja Zintegrowanego Systemu Bezpieczeństwa Transportu w Polsce, Wydawnictwa Komunikacji i Łączności, Warszawa 2010, s. 165-188.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Strona internetowa – wszędzie, gdzie to możliwe, należy podać inicjał imienia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i nazwisko autora (autorów) oraz obowiązkowo tytuł opracowania (z news-ów bez tytułów nie korzysta się w pracy dyplomowej), a następnie datę korzystania, tj. dzień, miesiąc oraz rok:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 A. Davies, D. Fidler, M. Gorbis, Future Work Skills 2020, Institute for the Future for the University of Phoenix, https://www.iftf.org/uploads/media/SR-1382A_UPRI_future_work_skills_sm.pdf (10.10.2020).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Schronisko Hajstra w Hucie Polańskiej, http://www.hutapolanska.krak.pl/piesza.php (10.10.2020).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Identyczny zapis powinien być stosowany w informacji źródłowej do rysunków, tabel, wykresów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W odniesieniu do wypunktowań opracowanych na podstawie danego źródła, odsyłacz przypisu należy umieścić przy zdaniu wprowadzającym, przed dwukropkiem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRZYKŁAD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formułując strategię rozwoju SWOT, należy1:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Określić silne i słabe strony firmy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Znaleźć w otoczeniu zewnętrznym możliwości dla rozwoju firmy oraz zagrożenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Określić dopuszczalne kombinacje działań wykorzystujące mocne strony oraz okazje.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku powtarzania się tego samego źródła w przypisach stosuje się zapis skrócony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przykładowo podczas cytowania tej samej pracy kilka razy bezpośrednio po sobie:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 T. Oleksyn, Zarządzanie kompetencjami. Teoria i praktyka, wyd. 3, Wolters Kluwer Polska, Warszawa 2018, s. 31-34.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Tamże, s. 276. (lub Ibidem, s. 276.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku cytowania źródła odnotowanego już kilka przypisów wcześniej, należy używać skrótu dz. cyt., jeżeli stosuje się Tamże (lub op. cit., jeżeli stosuje się Ibidem), podając jedno lub dwa słowa z tytułu – a nie cały tytuł, np.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 T.J. Sejnowski, Deep lerning. Głęboka rewolucja. Kiedy sztuczna inteligencja spotyka się z ludzką, Poltext, Warszawa 2019, s. 235-244.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 G.W. Kołodko, Zarządzanie makroekonomiczne i polityka makroekonomiczna a wzrost gospodarczy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i rozwój społeczny, [w:] G. W. Kołodko, (red.), Zarządzanie i polityka gospodarcza dla rozwoju, Poltext, Warszawa 2014, s. 10-11.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 T.J. Sejnowski, Deep lerning…, op. cit., s. 27.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli w pracy jest przytaczanych kilka opracowań tego samego autora, to przy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kolejnym cytowaniu można skrócić tytuł (jednak w taki sposób, aby nie było wątpliwości,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o którą pozycję chodzi), bez potrzeby ponownego podawania wydawnictwa oraz miejsca",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i roku wydania, np.:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 I. Pietrzyk, Polityka regionalna Unii Europejskiej i regiony w państwach członkowskich, Wydawnictwo Naukowe PWN, Warszawa 2011, s. 59-62.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 T.J. Marion, G. Brown, S.K Fixson, Cztery kompetencje innowatorów przyszłości, „MIT Sloan Management Review Polska”, 2020, czerwiec, nr 5, s. 84.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 I. Pietrzyk, Traktat o Unii Europejskiej a samorząd terytorialny, Gospodarka Narodowa, 2014, nr 12, s. 42.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 I. Pietrzyk, Polityka regionalna..., op. cit., s. 55.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 P. Blaik, Logistyka. Koncepcja zintegrowanego zarządzania, wyd. 4, PWE, Warszawa 2017.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6 I. Pietrzyk, Traktat o Unii..., op. cit., s. 40-41.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akty normatywne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odnotowując przepisy prawa w danych bibliograficznych, należy wskazać: pełny tytuł aktu prawnego, datę jego uchwalenia, publikator (np. Dziennik Ustaw, Monitor Polski, Dziennik Urzędowy UE seria L, Dziennik Urzędowy UE seria C itp.), w którym akt normatywny został opublikowany w całości po raz ostatni. Prawidłowe oznaczenie publikatora aktu prawnego zawiera skrót nazwy (np. Dz.U., M.P., Dz.U. L,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dz.U. C), rok, numer oraz pozycję lub stronę (np. Dz.U. z 2004 r., poz. 1010 lub Dz.U. L z 2016 r., s. 1).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku gdy od ostatniej publikacji aktu normatywnego zostały w nim dokonane zmiany, można pominąć wyliczenie wszystkich „Dzienników Ustaw”, w których zmiany te opublikowano, pisząc „z późn. zm.” Rok wydania zamieszcza się tylko wtedy, gdy różni się on od daty samego aktu normatywnego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRZYKŁAD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz.U. Nr 78, poz. 483 z późn. zm.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Ustawa z dnia 29 września 1994 r. o rachunkowości (Dz.U. z 2023 r., poz. 120 z późn. zm.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz.U. z 2019 r., poz. 1231",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z późn. zm.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 Ustawa z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz.U. z 2020 r., poz. 1320).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 Rozporządzenie Rady (EWG) Nr 3072/95 z 22.12.1995 r. w sprawie wspólnej organizacji rynku ryżu (Dz.Urz. WE L z 1995 r. Nr 329, s. 18).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.U. L Nr 119, s. 1).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odnotowując tezy orzecznictwa sądowego w danych bibliograficznych, należy wskazać rodzaj orzeczenia, datę jego podjęcia, sygnaturę akt, a w nawiasie miejsce publikacji:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Uchwała SN z 27 kwietnia 2005 r. II UZP 1/05 (OSNP z 2005 r. Nr 14, poz. 213).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Wyrok SN z 1 kwietnia 2004 r. III SK 21/04 (OSNP z 2005 r. Nr 2, poz. 27).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 Wyrok NSA z 21 maja 2002 r. II SA 4033/01 (LEX nr 79030).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bibliografia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bibliografię umieszcza się na końcu pracy (po tekście głównym i zakończeniu). W bibliografii można wydzielić – przez wyśrodkowane tytuły – pozycje zwarte (książki), artykuły naukowe, akty prawne, dokumenty (materiały firmowe) oraz netografię (bibliografię wykorzystanych tytułów i stron internetowych). W bibliografii (lub jej wydzielonych częściach) należy stosować układ alfabetyczny. O miejscu w bibliografii decyduje zatem pierwsza litera nazwiska autora lub w wypadku opracowania bez podanego autora/autorów pierwsza litera tytułu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W wydzielonej (ewentualnie) części bibliografii zawierającej akty prawne należy stosować układ hierarchiczny (akty prawne najwyższej rangi powinny się znaleźć na początku) i chronologiczny (w grupie aktów prawnych tej samej rangi najpierw należy umieścić akty najstarsze).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Hierarchia aktów prawnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prawo unijne:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prawo pierwotne UE (traktaty),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prawo wtórne UE (rozporządzenia, dyrektywy, decyzje, zalecenia, opinie).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prawo polskie:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konstytucja,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ustawy,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rektyfikowane umowy międzynarodowe,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozporządzenia,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wewnętrzne źródła prawa pochodzące od organów centralnych (uchwały, zarządzenia),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akty prawa miejscowego (uchwały organów kolegialnych jst, zarządzenia organów wykonawczych jst),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inne.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W bibliografii inicjał imienia (imion) autora powinien się znajdować po nazwisku (inaczej niż w przypisach). W bibliografii numery stron podaje się przy artykułach naukowych (pełny zakres stron, a nie tylko stronę wcześniej cytowanego fragmentu) oraz obowiązkowo numery stron rozdziałów autorskich w pracach zbiorowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRZYKŁAD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Blaik P., Logistyka. Koncepcja zintegrowanego zarządzania, wyd. 4, PWE, Warszawa 2017.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Davies A., Fidler D., Gorbis M., Future Work Skills 2020, Institute for the Future for the University of Phoenix, https://www.iftf.org/uploads/media/SR-1382A_UPRI_future_ work_skills_sm.pdf.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Gaweł A., Pietrzykowski M., „Studium przypadku” jako metoda nauczania studentów ekonomii i zarządzania, Zarządzanie Zasobami Ludzkimi, 2014, nr 1, s. 83-94.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Gregor B., D. Kaczorowska-Spychalska, (red.), Marketing w erze technologii cyfrowych. Nowoczesne koncepcje i wyzwania, Wydawnictwo Naukowe PWN, Warszawa 2018.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jajuga K., Jajuga T., Instrumenty finansowe, aktywa niefinansowe, ryzyko finansowe, inżynieria finansowa, Wydawnictwo Naukowe PWN, Warszawa 2015.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kołodko G.W., Zarządzanie makroekonomiczne i polityka makroekonomiczna a wzrost gospodarczy i rozwój społeczny, [w:] G.W. Kołodko, (red.), Zarządzanie i polityka gospodarcza dla rozwoju, Poltext, Warszawa 2014, s. 7-14.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krystek R., Integracja systemów bezpieczeństwa transportu na świecie, [w:] R. Krystek, (red.), Zintegrowany system bezpieczeństwa transportu. Tom III. Koncepcja zintegrowanego systemu bezpieczeństwa transportu w Polsce, Wydawnictwa Komunikacji i Łączności, Warszawa 2010, s. 165-188.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Marion T.J., Brown G., Fixson S.K., Cztery kompetencje innowatorów przyszłości, MIT Sloan Management Review Polska, 2020, czerwiec, nr 5, s. 83-91.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oleksyn T., Zarządzanie kompetencjami. Teoria i praktyka, wyd. 3, Wolters Kluwer Polska, Warszawa 2018.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pisano G.P., Paradoksy kultury innowacyjności, Harvard Business Review Polska 2019, lipiec–sierpień, s. 56-68.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Romer D., Makroekonomia dla zaawansowanych, Wydawnictwo Naukowe PWN, Warszawa 2013.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Schronisko Hajstra w Hucie Polańskiej, http://www.hutapolanska.krak.pl/piesza.php.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sejnowski T.J., Deep lerning. Głęboka rewolucja. Kiedy sztuczna inteligencja spotyka się z ludzką, Poltext, Warszawa 2019.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Streszczenie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krótkie, kilkuzdaniowe, streszczenie w języku polskim oraz angielskim, sporządzone według załączonego wzoru, należy pisać czcionką Times New Roman bez pogrubień",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i kursywy (rozmiar 12 pkt). Streszczenie i jego wersja angielska obejmują także tytuł pracy oraz charakterystyczne dla niej „słowa kluczowe”. „Słowa kluczowe” to 2-4 podstawowe hasła związane z tematem pracy dyplomowej, np. marketing, reklama, reklama internetowa. Objętość całego streszczenia (jednocześnie w wersji polskiej, jak i angielskiej) nie może przekraczać 1 strony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek studiów: ……………….",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IMIĘ I NAZWISKO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "[nr albumu]",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TYTUŁ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca licencjacka/magisterska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "................................................",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów 20....",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRZYKŁAD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SPIS TREŚCI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WSTĘP X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ROZDZIAŁ 1. (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.1. Podrozdział pierwszy rozdziału pierwszego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.1.1. Punkt pierwszy podrozdziału pierwszego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.1.2. Punkt drugi podrozdziału pierwszego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.2. Podrozdział drugi rozdziału pierwszego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.2.1. Punkt pierwszy podrozdziału drugiego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.2.2. Punkt drugi podrozdziału drugiego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ROZDZIAŁY 2-5 (tytuły) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.1. Podrozdział pierwszy rozdziału drugiego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.1.1. Punkt pierwszy podrozdziału pierwszego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.1.2. Punkt drugi podrozdziału pierwszego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.2. Podrozdział drugi rozdziału drugiego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.2.1. Punkt pierwszy podrozdziału drugiego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2.2.2. Punkt drugi podrozdziału drugiego (tytuł) X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZAKOŃCZENIE X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "BIBLIOGRAFIA X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SPIS TABEL X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SPIS RYSUNKÓW X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SPIS WYKRESÓW X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZAŁĄCZNIKI X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STRESZCZENIE X",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POLITECHNIKA RZESZOWSKA Rzeszów 20….",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Im. Ignacego Łukasiewicza",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYDZIAŁ ZARZĄDZANIA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek studiów…………..",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STRESZCZENIE PRACY",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tytuł: tytuł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Autor: imię i nazwisko",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Słowa klucze:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(tekst streszczenia)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RZESZÓW UNIVERSITY OF TECHNOLOGY Rzeszów 20….",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "FACULTY OF MANAGEMENT",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Field of study……………….",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DIPLOMA THESIS ABSTRACT",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Title: tytuł po angielsku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Author: imię i nazwisko",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Supervisor:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Key words:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(tekst streszczenia po angielsku)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "WYMOGI DOTYCZĄCE REDAKCJI\nPRAC DYPLOMOWYCH\n(magisterskich i licencjackich)\nprzygotowywanych\nna Wydziale Zarządzania PRz\n(aktualizacja 01.02.2025 r.)\nSzczegółowe zasady dotyczące pracy dyplomowej oraz egzaminu dyplomowego określa Regulamin Studiów PRz.\nPracę dyplomową wykonuje samodzielnie student pod opieką promotora – nauczyciela akademickiego z tytułem profesora, lub ze stopniem doktora habilitowanego/doktora. Promotora wyznacza dziekan, zgodnie z zasadami określonymi w regulaminie studiów.\nWymogi ogólne pracy dyplomowej\nPraca dyplomowa (magisterska, licencjacka) powinna mieć charakter:\nbadawczy (np. rozwiązanie problemu praktycznego, badania empiryczne w administracji, przedsiębiorstwach, instytucjach oparte na aktualnie zebranych danych w konkretnych jednostkach, przedsiębiorstwach),\nanalityczno-porównawczy (np. w formie omówienia, usystematyzowania i opatrzenia wnioskami oraz komentarzami materiału teoretycznego – przepisy prawne, strategie, koncepcje itp. odnoszące się do danej sytuacji obecnej lub mogącej wystąpić\nw rzeczywistości),",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "projektowy lub projekcyjny (np. projekt organizacji, projekt systemu zarządzania, projekt systemu ekonomicznego, projekt systemu informacyjnego dla zarządzania, biznes plan przedsięwzięcia, plan marketingowy, projekcja ekonomiczno-finansowa, projekt rozwiązania technicznego, np. projekt organizacji magazynu),\naplikacyjny (projekt rozwiązania i propozycja jego wdrożenia u konkretnego adresata).\nW pracy licencjackiej student powinien się wykazać podstawową znajomością literatury badanego obszaru i umiejętnością zastosowania narzędzi analitycznych\nlub projektowych w praktyce. Tematyka pracy powinna dotyczyć wąskiego zakresu zagadnień, z wyraźnym ukierunkowaniem zawodowym, zdeterminowanym kierunkiem studiów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "W pracy magisterskiej student powinien się wykazać umiejętnością określenia problemu badawczego, znajomością metod i technik badawczych oraz aktualnej literatury dotyczącej podjętego tematu. Student powinien dążyć do rozwiązania sformułowanego problemu badawczego z wykorzystaniem wiedzy zdobytej podczas studiów, ale także starać się je uzupełnić w odniesieniu do szczegółowych problemów związanych z tematyką pracy. Ważna jest umiejętność krytycznej analizy treści wynikającej ze źródeł, prawidłowej syntezy, a także interpretacji wyników i formułowania wniosków.\nPraca dyplomowa powinna zawierać wyraźnie wydzieloną część, która stanowi wkład własny przygotowującego ją studenta. Obszar tematyczny pracy powinien się mieścić w dyscyplinie naukowej, w której prowadzony jest dany kierunek studiów, ze szczególnym uwzględnieniem tego kierunku studiów.\nBibliografia powinna zawierać wszystkie pozycje, z których autor korzystał, pisząc pracę. Bibliografia pracy licencjackiej powinna obejmować co najmniej",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "20 pozycji zwartych, a bibliografia pracy magisterskiej co najmniej 30 pozycji zwartych. Należy wykorzystywać najnowsze wydania każdej z publikacji. Pisząc pracę dyplomową, koniecznie należy korzystać z pozycji bibliograficznych obcojęzycznych. Należy zacytować co najmniej 10-15 pozycji.\nZe względu na często występujący problem autoplagiatu rekomenduje się, aby\nw pracach magisterskich nie kontynuować pracy badawczej rozpoczętej na etapie pisania pracy licencjackiej. Należy również pamiętać, że nie jest dopuszczalne kilkakrotne wykorzystywanie danej pracy (lub jej obszernych fragmentów) do uzyskania różnych tytułów naukowych i zawodowych, co jest szczególnie istotne przy kontynuacji badań podjętych podczas opracowywania np. pracy licencjackiej. Zasady funkcjonowania procedury antyplagiatowej na Wydziale Zarządzania PRz są dostępne na stronie w zakładce procedura dyplomowania: http://wz.prz.edu.pl/pl/studenci/praca-dyplomowa .",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "Strona tytułowa pracy dyplomowej musi zawierać informację o uczelni, wydziale, kierunku studiów, tytuł pracy (wyróżniony rozmiarem czcionki), imię i nazwisko autora, tytuł i stopnie naukowe oraz imię i nazwisko promotora, rodzaj pracy (magisterska, licencjacka), miejsce (Rzeszów) oraz rok powstania pracy (wzór strony tytułowej).\nObjętościowo praca licencjacka powinna liczyć co najmniej\n40 znormalizowanych stron wydruku komputerowego. Praca magisterska powinna liczyć\nco najmniej 65 stron tekstu przygotowanego poprawnie pod względem merytorycznym i formalnym oraz sformatowanego według wytycznych. Do podanych wielkości nie wlicza się dodatków, aneksów i załączników.\nTekst pracy dyplomowej musi być spójny merytorycznie. Kolejne kwestie, wątki powinny się wyraźnie wiązać ze sobą. Musi istnieć między nimi merytoryczna łączność.\nW żadnym wypadku tekst nie może być zbiorem rwanych, niepowiązanych ze sobą myśli.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Przy omawianiu różnych metod, technik, sposobów, okoliczności itp. pożądane jest stosowanie wyliczenia punktowego (zaleca się przyjęcie i konsekwentne stosowanie w całej pracy jednego sposobu wyliczania, przede wszystkim korzystając z: 1., 2., 3., ...; a), b), c) ...; ...). Do oddzielania kolejnych punktów stosuje się przecinki, średniki lub kropki, w zależności od rodzaju wypunktowania:\nśredniki zamiast przecinków stosuje się w przypadku obszernego tekstu, rozdzielanego przecinkami (wewnątrz takiego tekstu nie należy stosować kropek i zapisów dużymi literami);\npo wyliczeniu punktowym typu: 1., 2. tekst należy rozpoczynać dużą literą i kończyć kropką (zastosowana tutaj kreska – dłuższa, ze spacjami przed i po, ma charakter myślnika i należy ją odróżnić od łącznika, czyli krótkiej kreski – np. 5-7 lub dr hab. Janina Małecka-Nowak, prof. PRz,\n1), 2) można zaczynać małą literą i kończyć przecinkami.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Poszczególne punkty wyliczenia muszą być tak sformułowane, aby każdy kolejny punkt był rozumiany jako ciąg dalszy zdania zapowiadającego wyliczenie. Cała praca powinna być pisana krótkimi, jasnymi, poprawnie sformułowanymi zdaniami. Należy unikać zdań długich o skomplikowanej, niejasnej treści.\nAkapitów nie należy zaczynać od słów: jeśli, dlatego, jeżeli, niech, żeby, nawet,\nwłaśnie itp.\nNie zaleca się rozpoczynania akapitów od nazwisk: Kołodko, G. Kołodko, G.W. Kołodko, Grzegorz W. Kołodko – należy dodać określenie, np.: Były dwukrotny minister finansów Grzegorz W. Kołodko...\nTekst należy redagować, używając form bezosobowych czasowników w czasie przeszłym, np. wyszukano, poddano analizie, obliczono, ustalono, przedstawiono, omówiono, zilustrowano.\nW tekście nie można stosować zwrotów frazeologicznych informujących o zamierzeniach,\nnp. „spróbuję przedstawić”, „chciałbym zacząć od”. Należy od razu przejść do prezentacji i omówienia wyników badań oraz analiz.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "Wnioski prezentowane zarówno w kolejnych rozdziałach (szczególnie w części badawczej), jak i w zakończeniu pracy powinny stanowić ustalenia własne studenta, autora pracy dyplomowej. Wnioski i komentarze muszą być jednoznaczne (nie ogólnikowe) i oparte na badanym materiale.\nWniosków nie stanowią: definicje, objaśnienia, postulaty, zestawienia ustaleń faktycznych i statystycznych (ustalenia faktyczne i statystyczne są wynikami badań,\na wnioski mają być budowane na podstawie tych wyników).\nPraca dyplomowa może zawierać indeks skrótów oraz aneksy (załączniki).\nPraca dyplomowa (licencjacka, magisterska) powinna liczyć co najmniej",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "3 rozdziały. Tekst poszczególnych rozdziałów pracy nie może być „ciągły”, lecz podzielony na podrozdziały i punkty (te z kolei, ewentualnie, na podpunkty). Zaleca się stosowanie podziału co najmniej drugiego stopnia. Gdy dane zagadnienie jest szczególnie obszerne lub omawiane bardzo szczegółowo, można wprowadzić do tekstu tytuły niższego rzędu. Należy jednak dążyć do zachowania w poszczególnych rozdziałach identycznej głębokości podziału omawianej problematyki. Rozdziału nie powinny kończyć rysunki, tabele, wypunktowania itp. – niezbędny jest komentarz do nich znajdujący się poniżej.\nCałą pracę należy pisać używając czcionki Times New Roman. Tytuły (każdego stopnia) powinny być krótkie, komunikatywne, napisane pogrubioną czcionką, a tytuły rozdziałów – czcionką DRUKOWANĄ. Ranga, rząd i stopień ważności tytułów powinny być w tekście zaznaczone (wyróżnione) wielkością czcionki:\ntytuły rozdziałów (1. stopień podziału) – rozmiar czcionki 16,\ntytuły podrozdziałów, np. 4.1 (2. stopień podziału) – rozmiar czcionki 14,\ntytuły punktów np. 4.1.1 (3. stopień podziału) – rozmiar czcionki 12.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "W przypadku konieczności zastosowania podrozdziałów niższego stopnia (np. 4.1.1.1) należy zastosować czcionkę o rozmiarze 12.\nWszystkie tytuły (każdego stopnia) należy pisać bez kropki na końcu.\nTytuł główny rozdziału należy wyśrodkować i poprzedzić go słowem „rozdział”\n(z odpowiednim numerem), również wyśrodkowanym, napisanym czcionką Times New Roman (rozmiar 18, bold).\nPozostałe tytuły mają być wyrównane do lewej, z zachowaniem akapitu 0,75.\nPRZYKŁAD\nROZDZIAŁ III\nTYTUŁ ROZDZIAŁU\n3.1. Tytuł podrozdziału\nWszystkie główne elementy struktury pracy dyplomowej, czyli wstęp (wprowadzenie), kolejne rozdziały, spisy rysunków, tabel, wykresów, inne spisy, bibliografia, ewentualne aneksy oraz streszczenie muszą się rozpoczynać od nowej strony, a w przypadku spisu treści, wstępu, zakończenia, bibliografii dodatkowo powinny rozpoczynać się od nieparzystej strony.\nWstęp do pracy dyplomowej (magisterskiej, licencjackiej) ma stanowić wprowadzenie do badanych i analizowanych zagadnień. Proponowana objętość wstępu: 1-3 strony.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "W pierwszych 2-3 akapitach należy zasygnalizować (wskazać) wybrany obszar (problem) badawczy i uzasadnić wybór tematu (np. wymieniając powody podjęcia danego tematu pracy dyplomowej).\nW kolejnym akapicie w kilku zdaniach należy podać: cel pracy (przyjęty cel zostanie powtórzony w zakończeniu, przy ocenie stopnia jego realizacji, a także w streszczeniu pracy), przedmiot badań (co jest badane) i zakres badań (głównie czasowy). Dodatkowo warto w pracy licencjackiej, a w pracy magisterskiej obowiązkowo należy określić problem badawczy (w postaci jednego pytania głównego lub pytania głównego i pytań szczegółowych). Można również sformułować hipotezę lub hipotezę główną i hipotezy szczegółowe. Hipoteza oznacza przypuszczenie, mające ułatwić (naukowe) wyjaśnienie zjawiska. Hipoteza jest próbą odpowiedzi na postawiony problem badawczy i stanowi przypuszczalne rozwiązanie problemu badawczego. W przypadku stawiania hipotez należy pamiętać o ich weryfikacji przez wykorzystanie odpowiednich testów statystycznych. Zamiast hipotezy/hipotez można postawić tezę, która jest zdaniem, założeniem, twierdzeniem zawsze prawdziwym. Tezę należy udowodnić.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "Omówienie treści poszczególnych rozdziałów (zgodnie z zasadą: przynajmniej jeden akapit na opis danego rozdziału) należy poprzedzić określeniem charakteru pracy (patrz\ns. 2.) i informacją o liczbie rozdziałów w pracy.\nPrzedostatni akapit wstępu powinien wskazywać metody, które zastosowano podczas realizacji pracy.\nZakończeniem pracy jest podsumowanie (zakończenie) obejmujące 1-3 strony. W zakończeniu student powinien się odnieść do stopnia realizacji celu wyartykułowanego we wstępie i uzasadnić jego osiągnięcie. Oprócz tego zakończenie musi zawierać syntetyczne wnioski z badań przeprowadzonych na potrzeby pracy.\nPraca dyplomowa musi mieć numerowane strony (numeru strony nie podaje się na stronie tytułowej oraz na pierwszych stronach wstępu, rozdziałów oraz zakończenia). Pierwszą stroną jest strona tytułowa pracy dyplomowej. Numery stron należy podawać\nw dolnym zewnętrznym rogu (rozmiar czcionki 12 pkt).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment13",
+   "segment": "",
+   "unit": "fragment 13",
+   "path": [],
+   "text": "Treść pracy dyplomowej powinna być napisana przy użyciu czcionki Times New Roman o rozmiarze 12 pkt i normalnej grubości, z zastosowaniem automatycznego wyrównania tekstu do prawego i lewego marginesu (wyjustowanie). Pomiędzy wierszami wewnątrz akapitu należy stosować odstępy 1,5 wiersza, nie zaleca się dzielenia wyrazów.\nNie należy stosować dodatkowych odstępów pomiędzy poszczególnymi akapitami, ma być zachowany standardowy odstęp 1,5 wiersza w całej pracy (wyjątek stanowią podpisy pod rysunkami, wykresami itp., gdzie odstęp powinien wynosić 1 wiersz).\nOmawiane kolejno kwestie, wątki, przykłady itp. powinny być od siebie oddzielone. Nowy wątek należy rozpoczynać od nowego akapitu. Akapit powinien się zaczynać jednolitym dla całej pracy wcięciem (zalecane 0,75 cm). Ustawienia strony mają być następujące: wszystkie marginesy 2,5, na oprawę 0, nagłówek i stopka 1,25.\nNależy zwrócić uwagę, by każda zasadnicza część pracy (spis treści, wstęp, zakończenie, bibliografia) rozpoczynała się od strony nieparzystej (z wyłączeniem początków rozdziałów).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment14",
+   "segment": "",
+   "unit": "fragment 14",
+   "path": [],
+   "text": "W pracy dyplomowej mogą być zastosowane nagłówki i stopki. W takim wypadku odległość nagłówka i stopki od krawędzi strony powinna wynosić 1,25 cm. Nagłówki rozdziałów powinny być czcionką drukowaną i pogrubioną Times New Roman o rozmiarze\n8-10 pkt. Nagłówek powinien zawierać temat rozdziału. Nagłówki nie powinny występować na stronie tytułowej, na stronie ze spisem treści oraz na pierwszych stronach kolejnych rozdziałów.\nPo zaakceptowaniu pracy przez promotora wersję elektroniczną pracy (wyłącznie\nw jednym z formatów: .doc, .docx, .odt lub .rtf.) student zamieszcza w Archiwum Prac Dyplomowych. Plik z pracą zamieszczoną w APD musi być zatytułowany wg wzoru: nazwisko_imię_nr albumu_rodzaj studiów (tj.: mgr, lic).\nPrzykładowo:\n- Kowalska_Joanna_112125_mgr\n- Kowal_Tomasz_112125_lic\nWzory\nWzory stosowane w pracy dyplomowej powinny być umieszczane centralnie,\nw osobnych liniach. Należy je oznaczyć etykietą w postaci liczby arabskiej w nawiasie okrągłym, umiejscowionej w pobliżu prawego marginesu. Odstęp przed wzorem i za nim powinien mieć szerokość 6 pkt. W przypadku odwołania się w tekście do wzoru należy używać numeru etykiety (wzoru) w nawiasach, np. (7).\nRysunki, tabele i odsyłacze",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment15",
+   "segment": "",
+   "unit": "fragment 15",
+   "path": [],
+   "text": "Rysunki i tabele należy umieszczać centralnie względem lewego i prawego marginesu (podobnie jak ich tytuły). Muszą być umieszczone wewnątrz tekstu dokładnie w wymaganych miejscach. Zarówno rysunki, jak i tabele powinny być numerowane kolejno (w całej pracy)\nza pomocą liczb arabskich (rys. 1., tabela 1. itd. – dotyczy to numeracji podawanej przy rysunku, tabeli itp.). Dopuszcza się także numerację ciągłą w ramach danego rozdziału ze wskazaniem numeru rozdziału np. 1.1, 1.2, lub 2.1, 2.2 itd. W tekście muszą się znajdować powołania odpowiedniej tabeli lub rysunku, ze wskazaniem ich numeru, np. (tab. 3.) lub …przedstawiono w tabeli 1. W powołaniach nie należy stosować „personifikacji” tabel, rysunków, wykresów itp. takich jak np. przedstawia tabela 1, powinno się stosować powołania: przedstawiono w tabeli 1.\nNie należy stosować sformułowań „poniższa” lub „powyższa” tabela. Tytuły należy pisać pogrubioną czcionką Times New Roman o rozmiarze 10 pkt (Uwaga: kropki w skrócie pkt nie stawia się nawet w przypadkach zależnych, tj. wszystkich poza mianownikiem, inaczej niż w przypadku dr. (czyt. doktora), alternatywy „dra”).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment16",
+   "segment": "",
+   "unit": "fragment 16",
+   "path": [],
+   "text": "Podpis rysunku, wykresu i innych podobnych elementów powinien się znajdować pod nimi (jednolity odstęp pomiędzy liniami – pojedynczy). Wyjątkiem jest tytuł tabeli, który powinien się znajdować nad tabelą.\nPod rysunkami (tabelami, wykresami) należy podać źródło (czcionka Times New Roman 10 pkt bez pogrubienia, z zachowaniem ustaleń dotyczących przypisów i bibliografii, wyrównanie wyśrodkowane z zachowaniem pojedynczego odstępu). Zaleca się, aby wewnątrz tabeli stosować czcionkę Times New Roman o rozmiarze 10 pkt.\nPRZYKŁAD\nRys. 1.1. Tytuł rysunku\nŹródło: opracowanie własne na podstawie: K. Jajuga, T. Jajuga, Instrumenty finansowe, aktywa niefinansowe, ryzyko finansowe, inżynieria finansowa, Wydawnictwo Naukowe PWN, Warszawa 2015, s. 390.\nSpisy rysunków, wykresów, tabel powinny zawierać numer rysunku (tabeli, wykresu), podpis (opis) oraz numer strony, na której dany element występuje w tekście.\nPoszczególne punkty pracy nie powinny się rozpoczynać od zapowiedzi rysunku, tabeli, wykresu. Element graficzny pracy musi być poprzedzony odpowiednim wprowadzeniem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment17",
+   "segment": "",
+   "unit": "fragment 17",
+   "path": [],
+   "text": "Każdy rysunek, tabela czy wykres musi być właściwie skomentowany (zinterpretowany). Komentarz powinien zawierać próbę analizy danych przedstawionych w elemencie graficznym.\nCytaty\nCytaty, czyli fragmenty dokumentów, tekstów źródłowych bądź opracowań naukowych, muszą być ujmowane w cudzysłów. Cytaty dłuższe (kilkuzdaniowe) można wyróżnić specjalnym akapitem lub kursywą. Cytaty nie mogą dominować w ramach rozdziałów czy podrozdziałów. Każdy cytat musi mieć odpowiedni przypis źródłowy.\nPrzypisy\nWszystkie przypisy muszą być umieszczone na dole strony, na której się pojawiły. Ich numeracja wyraża kontynuację, od pierwszego do ostatniego w całej pracy dyplomowej. Przypisy mogą mieć różny charakter, np. źródłowy, dopowiadający, wyjaśniający (użyte skróty), polemiczny wobec umieszczonych cytatów.\nW pracy należy zamieścić przypisy do wszystkich wykorzystywanych fragmentów pochodzących z innych opracowań. Odsyłacze przypisów należy umieszczać przed znakiem interpunkcyjnym w zdaniu, którego dotyczą. Nie mogą one obejmować więcej niż jednego akapitu pracy. W przypadku gdy kolejne akapity zostały opracowane na podstawie tego samego źródła, odsyłacze przypisów należy zamieścić przy każdym z nich.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment18",
+   "segment": "",
+   "unit": "fragment 18",
+   "path": [],
+   "text": "Przypis źródłowy zaczyna się od inicjału imienia i nazwiska (nazwisk) autora, następnie (po przecinku, kursywą) podaje się tytuł pracy (książki, artykułu), wydawnictwo, miejsce\ni rok wydania (bez skrótu „r.”), numery stron, z których korzystano. Każdy przypis musi się kończyć kropką. W przypisach opartych na źródłach internetowych kropka jest stawiana\nza datą korzystania ze źródła, np. (10.10.2024). W obrębie jednego przypisu można podać kilka różnych źródeł (oddziela się je średnikiem). Przypisy pisze się czcionką Times New Roman w rozmiarze 10 pkt z pojedynczym odstępem między liniami.\nPrzykłady przypisów źródłowych\nZ reguły w przypisach są podawane numery wykorzystywanych stron, a inicjał imienia (imion) autora (autorów) znajduje się przed nazwiskiem, odwrotnie niż w Bibliografii.\nWydawnictwo zwarte\n1 D. Romer, Makroekonomia dla zaawansowanych, Wydawnictwo Naukowe PWN, Warszawa 2013, s. 68.\nArtykuł w czasopiśmie (dwa w jednym przypisie)\n1 A. Gaweł, M. Pietrzykowski, „Studium przypadku” jako metoda nauczania studentów ekonomii",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment19",
+   "segment": "",
+   "unit": "fragment 19",
+   "path": [],
+   "text": "i zarządzania, Zarządzanie Zasobami Ludzkimi, 2014, nr 1, s. 85; G.P. Pisano, Paradoksy kultury innowacyjności, Harvard Business Review Polska, 2019, lipiec–sierpień, s. 60.\nPraca zbiorowa – w przykładowych pozycjach prac zbiorowych nie podano stron, co oznacza, że książki te przytoczono w przypisach jako zasługujące na wskazanie; strony zostaną podane wówczas, gdy wpisany będzie artykuł autorski (zob. artykuł w pracy zbiorowej); pozycje te w podanym opisie bibliograficznym zostaną zamieszczone\nw Bibliografii:\n1 R. Krystek, (red.), Zintegrowany System Bezpieczeństwa Transportu. Tom 3. Koncepcja Zintegrowanego Systemu Bezpieczeństwa Transportu w Polsce, Wydawnictwa Komunikacji i Łączności, Warszawa 2010.\n1 B. Gregor, D. Kaczorowska-Spychalska, (red.), Marketing w erze technologii cyfrowych. Nowoczesne koncepcje i wyzwania, Wydawnictwo Naukowe PWN, Warszawa 2018.\nArtykuł w pracy zbiorowej\n1 R. Krystek, Integracja systemów bezpieczeństwa transportu na świecie, [w:] R. Krystek, (red.), Zintegrowany system bezpieczeństwa transportu. Tom III. Koncepcja Zintegrowanego Systemu Bezpieczeństwa Transportu w Polsce, Wydawnictwa Komunikacji i Łączności, Warszawa 2010, s. 165-188.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment20",
+   "segment": "",
+   "unit": "fragment 20",
+   "path": [],
+   "text": "Strona internetowa – wszędzie, gdzie to możliwe, należy podać inicjał imienia\ni nazwisko autora (autorów) oraz obowiązkowo tytuł opracowania (z news-ów bez tytułów nie korzysta się w pracy dyplomowej), a następnie datę korzystania, tj. dzień, miesiąc oraz rok:\n1 A. Davies, D. Fidler, M. Gorbis, Future Work Skills 2020, Institute for the Future for the University of Phoenix, https://www.iftf.org/uploads/media/SR-1382A_UPRI_future_work_skills_sm.pdf (10.10.2020).\n1 Schronisko Hajstra w Hucie Polańskiej, http://www.hutapolanska.krak.pl/piesza.php (10.10.2020).\nIdentyczny zapis powinien być stosowany w informacji źródłowej do rysunków, tabel, wykresów.\nW odniesieniu do wypunktowań opracowanych na podstawie danego źródła, odsyłacz przypisu należy umieścić przy zdaniu wprowadzającym, przed dwukropkiem.\nPRZYKŁAD\nFormułując strategię rozwoju SWOT, należy1:\nOkreślić silne i słabe strony firmy.\nZnaleźć w otoczeniu zewnętrznym możliwości dla rozwoju firmy oraz zagrożenia.\nOkreślić dopuszczalne kombinacje działań wykorzystujące mocne strony oraz okazje.\nW przypadku powtarzania się tego samego źródła w przypisach stosuje się zapis skrócony.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment21",
+   "segment": "",
+   "unit": "fragment 21",
+   "path": [],
+   "text": "Przykładowo podczas cytowania tej samej pracy kilka razy bezpośrednio po sobie:\n1 T. Oleksyn, Zarządzanie kompetencjami. Teoria i praktyka, wyd. 3, Wolters Kluwer Polska, Warszawa 2018, s. 31-34.\n2 Tamże, s. 276. (lub Ibidem, s. 276.)\nW przypadku cytowania źródła odnotowanego już kilka przypisów wcześniej, należy używać skrótu dz. cyt., jeżeli stosuje się Tamże (lub op. cit., jeżeli stosuje się Ibidem), podając jedno lub dwa słowa z tytułu – a nie cały tytuł, np.\n1 T.J. Sejnowski, Deep lerning. Głęboka rewolucja. Kiedy sztuczna inteligencja spotyka się z ludzką, Poltext, Warszawa 2019, s. 235-244.\n2 G.W. Kołodko, Zarządzanie makroekonomiczne i polityka makroekonomiczna a wzrost gospodarczy\ni rozwój społeczny, [w:] G. W. Kołodko, (red.), Zarządzanie i polityka gospodarcza dla rozwoju, Poltext, Warszawa 2014, s. 10-11.\n3 T.J. Sejnowski, Deep lerning…, op. cit., s. 27.\nJeżeli w pracy jest przytaczanych kilka opracowań tego samego autora, to przy\nkolejnym cytowaniu można skrócić tytuł (jednak w taki sposób, aby nie było wątpliwości,\no którą pozycję chodzi), bez potrzeby ponownego podawania wydawnictwa oraz miejsca\ni roku wydania, np.:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment22",
+   "segment": "",
+   "unit": "fragment 22",
+   "path": [],
+   "text": "1 I. Pietrzyk, Polityka regionalna Unii Europejskiej i regiony w państwach członkowskich, Wydawnictwo Naukowe PWN, Warszawa 2011, s. 59-62.\n2 T.J. Marion, G. Brown, S.K Fixson, Cztery kompetencje innowatorów przyszłości, „MIT Sloan Management Review Polska”, 2020, czerwiec, nr 5, s. 84.\n3 I. Pietrzyk, Traktat o Unii Europejskiej a samorząd terytorialny, Gospodarka Narodowa, 2014, nr 12, s. 42.\n4 I. Pietrzyk, Polityka regionalna..., op. cit., s. 55.\n5 P. Blaik, Logistyka. Koncepcja zintegrowanego zarządzania, wyd. 4, PWE, Warszawa 2017.\n6 I. Pietrzyk, Traktat o Unii..., op. cit., s. 40-41.\nAkty normatywne\nOdnotowując przepisy prawa w danych bibliograficznych, należy wskazać: pełny tytuł aktu prawnego, datę jego uchwalenia, publikator (np. Dziennik Ustaw, Monitor Polski, Dziennik Urzędowy UE seria L, Dziennik Urzędowy UE seria C itp.), w którym akt normatywny został opublikowany w całości po raz ostatni. Prawidłowe oznaczenie publikatora aktu prawnego zawiera skrót nazwy (np. Dz.U., M.P., Dz.U. L,\nDz.U. C), rok, numer oraz pozycję lub stronę (np. Dz.U. z 2004 r., poz. 1010 lub Dz.U. L z 2016 r., s. 1).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment23",
+   "segment": "",
+   "unit": "fragment 23",
+   "path": [],
+   "text": "W przypadku gdy od ostatniej publikacji aktu normatywnego zostały w nim dokonane zmiany, można pominąć wyliczenie wszystkich „Dzienników Ustaw”, w których zmiany te opublikowano, pisząc „z późn. zm.” Rok wydania zamieszcza się tylko wtedy, gdy różni się on od daty samego aktu normatywnego.\nPRZYKŁAD\n1 Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz.U. Nr 78, poz. 483 z późn. zm.).\n2 Ustawa z dnia 29 września 1994 r. o rachunkowości (Dz.U. z 2023 r., poz. 120 z późn. zm.).\n3 Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz.U. z 2019 r., poz. 1231\nz późn. zm.).\n4 Ustawa z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz.U. z 2020 r., poz. 1320).\n5 Rozporządzenie Rady (EWG) Nr 3072/95 z 22.12.1995 r. w sprawie wspólnej organizacji rynku ryżu (Dz.Urz. WE L z 1995 r. Nr 329, s. 18).\n4 Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.U. L Nr 119, s. 1).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment24",
+   "segment": "",
+   "unit": "fragment 24",
+   "path": [],
+   "text": "Odnotowując tezy orzecznictwa sądowego w danych bibliograficznych, należy wskazać rodzaj orzeczenia, datę jego podjęcia, sygnaturę akt, a w nawiasie miejsce publikacji:\n1 Uchwała SN z 27 kwietnia 2005 r. II UZP 1/05 (OSNP z 2005 r. Nr 14, poz. 213).\n2 Wyrok SN z 1 kwietnia 2004 r. III SK 21/04 (OSNP z 2005 r. Nr 2, poz. 27).\n3 Wyrok NSA z 21 maja 2002 r. II SA 4033/01 (LEX nr 79030).\nBibliografia\nBibliografię umieszcza się na końcu pracy (po tekście głównym i zakończeniu). W bibliografii można wydzielić – przez wyśrodkowane tytuły – pozycje zwarte (książki), artykuły naukowe, akty prawne, dokumenty (materiały firmowe) oraz netografię (bibliografię wykorzystanych tytułów i stron internetowych). W bibliografii (lub jej wydzielonych częściach) należy stosować układ alfabetyczny. O miejscu w bibliografii decyduje zatem pierwsza litera nazwiska autora lub w wypadku opracowania bez podanego autora/autorów pierwsza litera tytułu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment25",
+   "segment": "",
+   "unit": "fragment 25",
+   "path": [],
+   "text": "W wydzielonej (ewentualnie) części bibliografii zawierającej akty prawne należy stosować układ hierarchiczny (akty prawne najwyższej rangi powinny się znaleźć na początku) i chronologiczny (w grupie aktów prawnych tej samej rangi najpierw należy umieścić akty najstarsze).\nHierarchia aktów prawnych\nPrawo unijne:\nprawo pierwotne UE (traktaty),\nprawo wtórne UE (rozporządzenia, dyrektywy, decyzje, zalecenia, opinie).\nPrawo polskie:\nkonstytucja,\nustawy,\nrektyfikowane umowy międzynarodowe,\nrozporządzenia,\nwewnętrzne źródła prawa pochodzące od organów centralnych (uchwały, zarządzenia),\nakty prawa miejscowego (uchwały organów kolegialnych jst, zarządzenia organów wykonawczych jst),\ninne.\nW bibliografii inicjał imienia (imion) autora powinien się znajdować po nazwisku (inaczej niż w przypisach). W bibliografii numery stron podaje się przy artykułach naukowych (pełny zakres stron, a nie tylko stronę wcześniej cytowanego fragmentu) oraz obowiązkowo numery stron rozdziałów autorskich w pracach zbiorowych.\nPRZYKŁAD\nBlaik P., Logistyka. Koncepcja zintegrowanego zarządzania, wyd. 4, PWE, Warszawa 2017.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment26",
+   "segment": "",
+   "unit": "fragment 26",
+   "path": [],
+   "text": "Davies A., Fidler D., Gorbis M., Future Work Skills 2020, Institute for the Future for the University of Phoenix, https://www.iftf.org/uploads/media/SR-1382A_UPRI_future_ work_skills_sm.pdf.\nGaweł A., Pietrzykowski M., „Studium przypadku” jako metoda nauczania studentów ekonomii i zarządzania, Zarządzanie Zasobami Ludzkimi, 2014, nr 1, s. 83-94.\nGregor B., D. Kaczorowska-Spychalska, (red.), Marketing w erze technologii cyfrowych. Nowoczesne koncepcje i wyzwania, Wydawnictwo Naukowe PWN, Warszawa 2018.\nJajuga K., Jajuga T., Instrumenty finansowe, aktywa niefinansowe, ryzyko finansowe, inżynieria finansowa, Wydawnictwo Naukowe PWN, Warszawa 2015.\nKołodko G.W., Zarządzanie makroekonomiczne i polityka makroekonomiczna a wzrost gospodarczy i rozwój społeczny, [w:] G.W. Kołodko, (red.), Zarządzanie i polityka gospodarcza dla rozwoju, Poltext, Warszawa 2014, s. 7-14.\nKrystek R., Integracja systemów bezpieczeństwa transportu na świecie, [w:] R. Krystek, (red.), Zintegrowany system bezpieczeństwa transportu. Tom III. Koncepcja zintegrowanego systemu bezpieczeństwa transportu w Polsce, Wydawnictwa Komunikacji i Łączności, Warszawa 2010, s. 165-188.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment27",
+   "segment": "",
+   "unit": "fragment 27",
+   "path": [],
+   "text": "Marion T.J., Brown G., Fixson S.K., Cztery kompetencje innowatorów przyszłości, MIT Sloan Management Review Polska, 2020, czerwiec, nr 5, s. 83-91.\nOleksyn T., Zarządzanie kompetencjami. Teoria i praktyka, wyd. 3, Wolters Kluwer Polska, Warszawa 2018.\nPisano G.P., Paradoksy kultury innowacyjności, Harvard Business Review Polska 2019, lipiec–sierpień, s. 56-68.\nRomer D., Makroekonomia dla zaawansowanych, Wydawnictwo Naukowe PWN, Warszawa 2013.\nSchronisko Hajstra w Hucie Polańskiej, http://www.hutapolanska.krak.pl/piesza.php.\nSejnowski T.J., Deep lerning. Głęboka rewolucja. Kiedy sztuczna inteligencja spotyka się z ludzką, Poltext, Warszawa 2019.\nStreszczenie\nKrótkie, kilkuzdaniowe, streszczenie w języku polskim oraz angielskim, sporządzone według załączonego wzoru, należy pisać czcionką Times New Roman bez pogrubień",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment28",
+   "segment": "",
+   "unit": "fragment 28",
+   "path": [],
+   "text": "i kursywy (rozmiar 12 pkt). Streszczenie i jego wersja angielska obejmują także tytuł pracy oraz charakterystyczne dla niej „słowa kluczowe”. „Słowa kluczowe” to 2-4 podstawowe hasła związane z tematem pracy dyplomowej, np. marketing, reklama, reklama internetowa. Objętość całego streszczenia (jednocześnie w wersji polskiej, jak i angielskiej) nie może przekraczać 1 strony.\nWydział Zarządzania\nKierunek studiów: ……………….\nIMIĘ I NAZWISKO\n[nr albumu]\nTYTUŁ\nPraca licencjacka/magisterska\nPromotor:\n................................................\nRzeszów 20....\nPRZYKŁAD\nSPIS TREŚCI\nWSTĘP X\nROZDZIAŁ 1. (tytuł) X\n1.1. Podrozdział pierwszy rozdziału pierwszego (tytuł) X\n1.1.1. Punkt pierwszy podrozdziału pierwszego (tytuł) X\n1.1.2. Punkt drugi podrozdziału pierwszego (tytuł) X\n1.2. Podrozdział drugi rozdziału pierwszego (tytuł) X\n1.2.1. Punkt pierwszy podrozdziału drugiego (tytuł) X\n1.2.2. Punkt drugi podrozdziału drugiego (tytuł) X\nROZDZIAŁY 2-5 (tytuły) X\n2.1. Podrozdział pierwszy rozdziału drugiego (tytuł) X\n2.1.1. Punkt pierwszy podrozdziału pierwszego (tytuł) X\n2.1.2. Punkt drugi podrozdziału pierwszego (tytuł) X\n2.2. Podrozdział drugi rozdziału drugiego (tytuł) X",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment29",
+   "segment": "",
+   "unit": "fragment 29",
+   "path": [],
+   "text": "2.2.1. Punkt pierwszy podrozdziału drugiego (tytuł) X\n2.2.2. Punkt drugi podrozdziału drugiego (tytuł) X\nZAKOŃCZENIE X\nBIBLIOGRAFIA X\nSPIS TABEL X\nSPIS RYSUNKÓW X\nSPIS WYKRESÓW X\nZAŁĄCZNIKI X\nSTRESZCZENIE X\nPOLITECHNIKA RZESZOWSKA Rzeszów 20….\nIm. Ignacego Łukasiewicza\nWYDZIAŁ ZARZĄDZANIA\nKierunek studiów…………..\nSTRESZCZENIE PRACY\nTytuł: tytuł\nAutor: imię i nazwisko\nPromotor:\nSłowa klucze:\n(tekst streszczenia)\nRZESZÓW UNIVERSITY OF TECHNOLOGY Rzeszów 20….\nFACULTY OF MANAGEMENT\nField of study……………….\nDIPLOMA THESIS ABSTRACT\nTitle: tytuł po angielsku\nAuthor: imię i nazwisko\nSupervisor:\nKey words:\n(tekst streszczenia po angielsku)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

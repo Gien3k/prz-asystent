@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma brat na 4. semestrze studiów na kierunku Energetyka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"brat\", \"kierunek\": \"energetyki\", \"semestr\": 4}]}", "prompt_tokens": 7027, "completion_tokens": 97, "finish_reason": "stop"}

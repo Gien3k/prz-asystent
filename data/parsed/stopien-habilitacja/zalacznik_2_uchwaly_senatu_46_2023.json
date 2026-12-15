@@ -1,0 +1,1742 @@
+{
+ "document": "stopien-habilitacja/zalacznik_2_uchwaly_senatu_46_2023",
+ "work": "stopien-habilitacja",
+ "role": "tekst",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 2 do uchwały nr 46/2023",
+    "Senatu PRz z dnia 25 maja 2023 r.",
+    "Sposób postępowania w sprawie nadania stopnia doktora habilitowanego",
+    "na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza",
+    "Przepisy ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Przedmiotem niniejszej regulacji jest określenie sposobu postępowania w sprawie nadania stopnia doktora habilitowanego na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Użyte w niniejszym dokumencie określenia oznaczają:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742 z późn. zm.);",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "Uczelnia – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "Rektor – Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "komisja habilitacyjna – komisję powołaną przez radę dyscypliny działającą na Uczelni właściwą do dokonywania czynności w postępowaniu w sprawie nadania stopnia naukowego doktora habilitowanego;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "rada dyscypliny – właściwą radę dyscypliny działającą na Uczelni;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "RDN – Radę Doskonałości Naukowej w znaczeniu określonym ustawą;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "kandydat – osobę ubiegająca się o nadanie stopnia naukowego doktora habilitowanego.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Na Uczelni uprawnienia do nadawania stopnia doktora habilitowanego w poszczególnych dyscyplinach realizowane są przez właściwe rady dyscypliny.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rada dyscypliny nadaje albo odmawia nadania stopnia doktora habilitowanego w drodze decyzji administracyjnej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Stopień naukowy doktora habilitowanego nadaje się osobie, która:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "posiada stopień doktora;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "posiada w dorobku osiągnięcia naukowe albo artystyczne, stanowiące znaczny wkład w rozwój określonej dyscypliny, w tym, co najmniej:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "1 monografię naukową wydaną przez wydawnictwo, które w roku opublikowania monografii w ostatecznej formie było ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. a ustawy, lub",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "1 cykl powiązanych tematycznie artykułów naukowych opublikowanych w czasopismach naukowych lub w recenzowanych materiałach z konferencji międzynarodowych, które w roku opublikowania artykułu w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy, lub",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "1 zrealizowane oryginalne osiągnięcie projektowe, konstrukcyjne, technologiczne lub artystyczne;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "wykazuje się istotną aktywnością naukową albo artystyczną realizowaną w więcej niż jednej uczelni, instytucji naukowej lub instytucji kultury, w szczególności zagranicznej.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Osiągnięcie, o którym mowa w ust. 1 pkt 2, może stanowić część pracy zbiorowej, jeżeli opracowanie wydzielonego zagadnienia jest indywidualnym wkładem osoby ubiegającej się o stopień doktora habilitowanego.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Obowiązek publikacji nie dotyczy osiągnięć, których przedmiot jest objęty ochroną informacji niejawnych.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Postępowanie w sprawie nadania stopnia doktora habilitowanego wszczyna się na wniosek kandydata, składany do Uczelni za pośrednictwem RDN.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wniosek, o którym mowa w ust. 1 zawiera:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "opis kariery zawodowej kandydata potwierdzający spełnienie przesłanki, o której mowa w § 3 ust. 1 pkt 3;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wykaz osiągnięć naukowych albo artystycznych kandydata, o których mowa w § 3 ust. 1 pkt 2;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "wskazanie Uczelni jako podmiotu habilitującego wybranego do przeprowadzenia postępowania w sprawie nadania stopnia doktora habilitowanego.",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku gdy osiągnięcie kandydata, o którym mowa w § 3 ust. 1 pkt 2, stanowi samodzielna i wyodrębniona część pracy zbiorowej kandydat dołącza do wniosku również oświadczenia pozostałych współautorów określające indywidualny wkład każdego z nich w jej powstanie. W przypadku, gdy praca zbiorowa ma więcej niż pięciu współautorów, do wniosku dołącza się oświadczenie określające indywidualny wkład kandydata w powstanie tej pracy oraz oświadczenia co najmniej czterech pozostałych współautorów. W szczególnie uzasadnionych przypadkach, w szczególności śmierci współautora, uznania go za zmarłego albo jego trwałego uszczerbku na zdrowiu uniemożliwiającego uzyskanie oświadczenia, kandydat nie ma obowiązku jego przedłożenia.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "RDN dokonuje oceny formalnej wniosku i przekazuje go do Uczelni w terminie 4 tygodni od dnia jego otrzymania.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W terminie 4 tygodni od dnia otrzymania przez Uczelnię wniosku o wszczęcie postępowania w sprawie nadania stopnia naukowego doktora habilitowanego, rada dyscypliny:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "wyraża zgodę na przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego i informuje o wyrażeniu zgody RDN, albo",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "nie wyraża zgody na przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego i zwraca wniosek do RDN.",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Rada dyscypliny nie może odmówić wyrażenia zgody na przeprowadzenia postępowania habilitacyjnego w przypadku, gdy Uczelnia została wskazana przez RDN jako drugi w kolejności podmiot habilitujący, ze względu na odmowę przeprowadzenia postępowania habilitacyjnego przez pierwszy podmiot habilitujący.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Komisja habilitacyjna",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rada dyscypliny w terminie 6 tygodni od dnia otrzymania informacji o członkach komisji habilitacyjnej wyznaczonych przez RDN powołuje komisję habilitacyjną w składzie:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "4 członków wyznaczonych przez RDN, w tym przewodniczącego i 3 recenzentów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "2 członków zatrudnionych na Uczelni posiadających stopień doktora habilitowanego lub tytuł profesora, w tym sekretarza;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "1 recenzenta posiadającego stopień doktora habilitowanego lub tytuł profesora i uznaną renomę, w tym międzynarodową, niebędącego pracownikiem Uczelni.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Członków komisji, o których mowa w ust. 1 pkt 2 i 3 rada dyscypliny powołuje na wniosek przewodniczącego rady dyscypliny lub co najmniej 5 członków rady.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Do zadań przewodniczącego komisji habilitacyjnej należy organizowanie i koordynowanie prac komisji.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Osoba, w stosunku do której zachodzą uzasadnione wątpliwości co do jej bezstronności, nie może być członkiem komisji habilitacyjnej.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Recenzentem może być osoba niespełniająca warunków określonych w ust. 1 pkt 3, jeżeli osoba ta jest pracownikiem zagranicznej uczelni lub instytucji naukowej oraz rada dyscypliny uzna, że osoba ta posiada znaczący dorobek w zakresie zagadnień związanych z osiągnięciami osoby ubiegającej się o stopień doktora habilitowanego.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Recenzentem nie może być osoba, która w okresie ostatnich 5 lat dwukrotnie nie dochowała terminu na sporządzenie recenzji w postępowaniu habilitacyjnym.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Posiedzenia komisji habilitacyjnej mogą być przeprowadzane przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy posiedzenia mogą wypowiadać się w jego toku",
+            "page": 4,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "z zachowaniem niezbędnych zasad bezpieczeństwa, w tym w szczególności w zakresie ochrony danych osobowych i tajności głosowań.",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "W uzasadnionych przypadkach posiedzenia komisji habilitacyjnej mogą być przeprowadzane w sposób umożliwiający części ich uczestników udział w nich za pomocą środków komunikacji elektronicznej. Przepis stosuje się również do posiedzeń rady dyscypliny.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Posiedzenia komisji habilitacyjnej są protokołowane.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Protokoły są podpisywane przez przewodniczącego oraz sekretarza komisji.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Po wyznaczeniu komisji habilitacyjnej:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "przewodniczący rady dyscypliny zwraca się do kandydata o dostarczenie wniosku o wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego wraz z załącznikami w 7 egzemplarzach oraz w wersji elektronicznej w formacie pdf zapisanym na trwałym nośniku danych;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "po otrzymaniu dokumentów, o których mowa w pkt 1, przewodniczący rady dyscypliny przesyła wniosek kandydata recenzentom oraz pozostałym członkom komisji.",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Recenzenci, w terminie 8 tygodni od dnia doręczenia wniosku, oceniają, czy osiągnięcia naukowe kandydata odpowiadają wymaganiom określonym w art. 219 ust. 1 pkt 2 ustawy i przygotowują recenzje.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Komisja habilitacyjna przeprowadza kolokwium habilitacyjne w zakresie osiągnięć naukowych lub artystycznych osoby ubiegającej się o stopień doktora habilitowanego.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Sekretarz komisji habilitacyjnej powiadamia osobę ubiegającą się o nadanie stopnia doktora habilitowanego o terminie i miejscu przeprowadzenia kolokwium habilitacyjnego, na co najmniej 14 dni przed wyznaczonym terminem przeprowadzenia kolokwium.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Kolokwium habilitacyjne ma charakter publiczny, z wyłączeniem kolokwium w zakresie osiągnięć, o których mowa w § 3 ust. 3.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Kolokwium habilitacyjne prowadzi przewodniczący komisji habilitacyjnej lub osoba przez niego upoważniona spośród członków komisji.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Kandydat, w trakcie kolokwium habilitacyjnego, przedstawia autoreferat oraz wykaz osiągnięć naukowych albo artystycznych, a następnie recenzenci przedstawiają recenzje i odbywa się dyskusja. W przypadku nieobecności recenzenta, jego recenzję w całości odczytuje wskazany przez prowadzącego kolokwium członek komisji habilitacyjnej.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Po zakończeniu kolokwium habilitacyjnego komisja habilitacyjna na posiedzeniu niejawnym podejmuje uchwałę, o której mowa w § 8 ust. 1.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Kolokwium habilitacyjnego nie przeprowadza się, jeżeli co najmniej 2 recenzje są negatywne.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Kolokwium habilitacyjne może być przeprowadzone poza siedzibą Uczelni przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "transmisję kolokwium w czasie rzeczywistym między jego uczestnikami;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy kolokwium mogą wypowiadać się w jego toku",
+            "page": 6,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "z zachowaniem niezbędnych zasad bezpieczeństwa.",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Nadanie stopnia doktora habilitowanego",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Uchwałę zawierającą opinię w sprawie nadania stopnia doktora habilitowanego podejmuje komisja habilitacyjna w głosowaniu jawnym. Na wniosek osoby ubiegającej się o stopień, komisja podejmuje uchwałę w głosowaniu tajnym. Opinia nie może być pozytywna, jeżeli co najmniej 2 recenzje są negatywne.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisja habilitacyjna w terminie 6 tygodni od dnia otrzymania recenzji przekazuje radzie dyscypliny uchwałę, o której mowa w ust. 1, wraz z uzasadnieniem i dokumentacją postępowania w sprawie nadania stopnia doktora habilitowanego.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Na podstawie uchwały, o której mowa w ust. 1, rada dyscypliny w terminie miesiąca od dnia jej otrzymania, wydaje decyzję w formie uchwały w sprawie nadania lub odmowy nadania stopnia doktora habilitowanego. Rada dyscypliny odmawia nadania stopnia w przypadku, gdy opinia, o której mowa w ust. 1, jest negatywna.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Decyzja o odmowie nadania stopnia doktora habilitowanego wymaga uzasadnienia, w zakresie wszystkich przesłanek, na podstawie których ją wydano.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Decyzję w przedmiocie nadania stopnia naukowego doktora habilitowanego podpisuje przewodniczący rady dyscypliny i doręcza się ją niezwłocznie kandydatowi.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Od decyzji o odmowie nadania stopnia doktora habilitowanego przysługuje odwołanie do RDN. Termin na wniesienie odwołania wynosi 30 dni od dnia doręczenia decyzji. Rada dyscypliny przekazuje odwołanie RDN wraz ze swoją opinią i aktami sprawy w terminie 3 miesięcy od dnia złożenia odwołania.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady podejmowania uchwał",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "Jeżeli ustawa nie stanowi inaczej, w sprawach dotyczących nadawania stopnia doktora habilitowanego, w tym:",
+        "page": 7,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wyrażenia zgody na przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "powoływania komisji habilitacyjnych;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "przeprowadzania kolokwiów habilitacyjnych;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "nadania stopnia doktora habilitowanego",
+          "page": 7,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "odpowiednio rada dyscypliny lub komisja habilitacyjna podejmują uchwały w głosowaniu tajnym, bezwzględną większością głosów, w obecności, co najmniej połowy ogólnej liczby jej członków.",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Osoba, która ubiega się o nadanie stopnia doktora habilitowanego, wnosi na rzecz Uczelni opłatę za przeprowadzenie postępowania w tej sprawie. Opłaty nie pobiera od osoby będącej nauczycielem akademickim Uczelni.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Opłata za przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego obejmuje w szczególności:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "koszty wynagrodzenia członków komisji habilitacyjnej;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "koszty podróży służbowych członków komisji habilitacyjnej;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "koszty pośrednie naliczane w wysokości wynikającej z odrębnych przepisów.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wysokość i warunki wypłacania wynagrodzenia recenzentom oraz pozostałym członkom komisji habilitacyjnej określa ustawa.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wysokość i warunki wnoszenia opłaty za przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego określa umowa pomiędzy Uczelnią i kandydatem, zawierana przed wszczęciem postępowania.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku, gdy opłatę za przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego wnosi pracodawca kandydata, umowa określająca wysokość i warunki wnoszenia opłaty jest zawierana między Uczelnią i pracodawcą tej osoby.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W przypadku podjęcia uchwały o umorzeniu postępowania w sprawie nadania stopnia doktora habilitowanego, kandydat albo pracodawca tej osoby wnosi opłatę w części odpowiadającej poniesionym przez Uczelnię rzeczywistym kosztom przeprowadzania postępowania w sprawie nadania stopnia doktora habilitowanego.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W uzasadnionych przypadkach Rektor może zwolnić z opłaty w całości lub w części kandydata, na jego wniosek złożony w terminie 30 dni od dnia wszczęcia postępowania w sprawie nadania stopnia doktora habilitowanego. Wnioski złożone po upływie terminu określonego w zdaniu uprzednim postawia się bez rozpoznania.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Wniosek o zwolnienie z opłaty wymaga zaopiniowania przez właściwa radę dyscypliny.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Obowiązki Uczelni",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Sekretarz komisji habilitacyjnej przekazuje przewodniczącemu rady dyscypliny niezbędne materiały i informacje, celem zapewnienia udostępnienia w Biuletynie Informacji Publicznej Uczelni materiałów i informacji wskazanych w ust. 2",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przewodniczący rady dyscypliny zapewnia udostępnienie w Biuletynie Informacji Publicznej Uczelni:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "wniosku osoby ubiegającej się o stopień doktora habilitowanego;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "informacji o składzie komisji habilitacyjnej;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "recenzji;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "informacji o terminie, miejscu i sposobie przeprowadzenia kolokwium habilitacyjnego;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "uchwały zawierającej opinię w sprawie nadania stopnia doktora habilitowanego wraz z uzasadnieniem;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "decyzji o nadaniu stopnia doktora habilitowanego albo o odmowie jego nadania.",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Informację, o której mowa w ust. 2 pkt 4, udostępnia się nie później niż w terminie 10 dni przed wyznaczonym terminem przeprowadzenia kolokwium habilitacyjnego.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wniosek osoby ubiegającej się o stopień doktora habilitowanego, informację o składzie komisji habilitacyjnej oraz recenzje niezwłocznie po ich udostępnieniu zamieszczane są w Zintegrowanym Systemie Informacji o Szkolnictwie Wyższym i Nauce POL-on przez właściwą jednostkę Uczelni.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Przedmiotem niniejszej regulacji jest określenie sposobu postępowania w sprawie nadania stopnia doktora habilitowanego na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Użyte w niniejszym dokumencie określenia oznaczają:\n1) ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742 z późn. zm.);\n2) Uczelnia – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;\n3) Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n4) Rektor – Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n5) komisja habilitacyjna – komisję powołaną przez radę dyscypliny działającą na Uczelni właściwą do dokonywania czynności w postępowaniu w sprawie nadania stopnia naukowego doktora habilitowanego;\n6) rada dyscypliny – właściwą radę dyscypliny działającą na Uczelni;\n7) RDN – Radę Doskonałości Naukowej w znaczeniu określonym ustawą;\n8) kandydat – osobę ubiegająca się o nadanie stopnia naukowego doktora habilitowanego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Na Uczelni uprawnienia do nadawania stopnia doktora habilitowanego w poszczególnych dyscyplinach realizowane są przez właściwe rady dyscypliny.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Rada dyscypliny nadaje albo odmawia nadania stopnia doktora habilitowanego w drodze decyzji administracyjnej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Stopień naukowy doktora habilitowanego nadaje się osobie, która:\n1) posiada stopień doktora;\n2) posiada w dorobku osiągnięcia naukowe albo artystyczne, stanowiące znaczny wkład w rozwój określonej dyscypliny, w tym, co najmniej:\na) 1 monografię naukową wydaną przez wydawnictwo, które w roku opublikowania monografii w ostatecznej formie było ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. a ustawy, lub\nb) 1 cykl powiązanych tematycznie artykułów naukowych opublikowanych w czasopismach naukowych lub w recenzowanych materiałach z konferencji międzynarodowych, które w roku opublikowania artykułu w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy, lub\nc) 1 zrealizowane oryginalne osiągnięcie projektowe, konstrukcyjne, technologiczne lub artystyczne;\n3) wykazuje się istotną aktywnością naukową albo artystyczną realizowaną w więcej niż jednej uczelni, instytucji naukowej lub instytucji kultury, w szczególności zagranicznej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Osiągnięcie, o którym mowa w ust. 1 pkt 2, może stanowić część pracy zbiorowej, jeżeli opracowanie wydzielonego zagadnienia jest indywidualnym wkładem osoby ubiegającej się o stopień doktora habilitowanego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Obowiązek publikacji nie dotyczy osiągnięć, których przedmiot jest objęty ochroną informacji niejawnych.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego"
+   ],
+   "text": "1. Postępowanie w sprawie nadania stopnia doktora habilitowanego wszczyna się na wniosek kandydata, składany do Uczelni za pośrednictwem RDN.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego"
+   ],
+   "text": "2. Wniosek, o którym mowa w ust. 1 zawiera:\n1) opis kariery zawodowej kandydata potwierdzający spełnienie przesłanki, o której mowa w § 3 ust. 1 pkt 3;\n2) wykaz osiągnięć naukowych albo artystycznych kandydata, o których mowa w § 3 ust. 1 pkt 2;\n3) wskazanie Uczelni jako podmiotu habilitującego wybranego do przeprowadzenia postępowania w sprawie nadania stopnia doktora habilitowanego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego"
+   ],
+   "text": "3. W przypadku gdy osiągnięcie kandydata, o którym mowa w § 3 ust. 1 pkt 2, stanowi samodzielna i wyodrębniona część pracy zbiorowej kandydat dołącza do wniosku również oświadczenia pozostałych współautorów określające indywidualny wkład każdego z nich w jej powstanie. W przypadku, gdy praca zbiorowa ma więcej niż pięciu współautorów, do wniosku dołącza się oświadczenie określające indywidualny wkład kandydata w powstanie tej pracy oraz oświadczenia co najmniej czterech pozostałych współautorów. W szczególnie uzasadnionych przypadkach, w szczególności śmierci współautora, uznania go za zmarłego albo jego trwałego uszczerbku na zdrowiu uniemożliwiającego uzyskanie oświadczenia, kandydat nie ma obowiązku jego przedłożenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego"
+   ],
+   "text": "4. RDN dokonuje oceny formalnej wniosku i przekazuje go do Uczelni w terminie 4 tygodni od dnia jego otrzymania.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego"
+   ],
+   "text": "5. W terminie 4 tygodni od dnia otrzymania przez Uczelnię wniosku o wszczęcie postępowania w sprawie nadania stopnia naukowego doktora habilitowanego, rada dyscypliny:\n1) wyraża zgodę na przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego i informuje o wyrażeniu zgody RDN, albo\n2) nie wyraża zgody na przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego i zwraca wniosek do RDN.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust6",
+   "segment": "",
+   "unit": "§ 4 ust. 6",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego"
+   ],
+   "text": "6. Rada dyscypliny nie może odmówić wyrażenia zgody na przeprowadzenia postępowania habilitacyjnego w przypadku, gdy Uczelnia została wskazana przez RDN jako drugi w kolejności podmiot habilitujący, ze względu na odmowę przeprowadzenia postępowania habilitacyjnego przez pierwszy podmiot habilitujący.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "1. Rada dyscypliny w terminie 6 tygodni od dnia otrzymania informacji o członkach komisji habilitacyjnej wyznaczonych przez RDN powołuje komisję habilitacyjną w składzie:\n1) 4 członków wyznaczonych przez RDN, w tym przewodniczącego i 3 recenzentów;\n2) 2 członków zatrudnionych na Uczelni posiadających stopień doktora habilitowanego lub tytuł profesora, w tym sekretarza;\n3) 1 recenzenta posiadającego stopień doktora habilitowanego lub tytuł profesora i uznaną renomę, w tym międzynarodową, niebędącego pracownikiem Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "2. Członków komisji, o których mowa w ust. 1 pkt 2 i 3 rada dyscypliny powołuje na wniosek przewodniczącego rady dyscypliny lub co najmniej 5 członków rady.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "3. Do zadań przewodniczącego komisji habilitacyjnej należy organizowanie i koordynowanie prac komisji.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "4. Osoba, w stosunku do której zachodzą uzasadnione wątpliwości co do jej bezstronności, nie może być członkiem komisji habilitacyjnej.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "5. Recenzentem może być osoba niespełniająca warunków określonych w ust. 1 pkt 3, jeżeli osoba ta jest pracownikiem zagranicznej uczelni lub instytucji naukowej oraz rada dyscypliny uzna, że osoba ta posiada znaczący dorobek w zakresie zagadnień związanych z osiągnięciami osoby ubiegającej się o stopień doktora habilitowanego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust6",
+   "segment": "",
+   "unit": "§ 5 ust. 6",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "6. Recenzentem nie może być osoba, która w okresie ostatnich 5 lat dwukrotnie nie dochowała terminu na sporządzenie recenzji w postępowaniu habilitacyjnym.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust7",
+   "segment": "",
+   "unit": "§ 5 ust. 7",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "7. Posiedzenia komisji habilitacyjnej mogą być przeprowadzane przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:\n1) transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami;\n2) wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy posiedzenia mogą wypowiadać się w jego toku\n– z zachowaniem niezbędnych zasad bezpieczeństwa, w tym w szczególności w zakresie ochrony danych osobowych i tajności głosowań.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust8",
+   "segment": "",
+   "unit": "§ 5 ust. 8",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "8. W uzasadnionych przypadkach posiedzenia komisji habilitacyjnej mogą być przeprowadzane w sposób umożliwiający części ich uczestników udział w nich za pomocą środków komunikacji elektronicznej. Przepis stosuje się również do posiedzeń rady dyscypliny.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust9",
+   "segment": "",
+   "unit": "§ 5 ust. 9",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "9. Posiedzenia komisji habilitacyjnej są protokołowane.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust10",
+   "segment": "",
+   "unit": "§ 5 ust. 10",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "10. Protokoły są podpisywane przez przewodniczącego oraz sekretarza komisji.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "1. Po wyznaczeniu komisji habilitacyjnej:\n1) przewodniczący rady dyscypliny zwraca się do kandydata o dostarczenie wniosku o wszczęcie postępowania w sprawie nadania stopnia doktora habilitowanego wraz z załącznikami w 7 egzemplarzach oraz w wersji elektronicznej w formacie pdf zapisanym na trwałym nośniku danych;\n2) po otrzymaniu dokumentów, o których mowa w pkt 1, przewodniczący rady dyscypliny przesyła wniosek kandydata recenzentom oraz pozostałym członkom komisji.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "2. Recenzenci, w terminie 8 tygodni od dnia doręczenia wniosku, oceniają, czy osiągnięcia naukowe kandydata odpowiadają wymaganiom określonym w art. 219 ust. 1 pkt 2 ustawy i przygotowują recenzje.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "1. Komisja habilitacyjna przeprowadza kolokwium habilitacyjne w zakresie osiągnięć naukowych lub artystycznych osoby ubiegającej się o stopień doktora habilitowanego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "2. Sekretarz komisji habilitacyjnej powiadamia osobę ubiegającą się o nadanie stopnia doktora habilitowanego o terminie i miejscu przeprowadzenia kolokwium habilitacyjnego, na co najmniej 14 dni przed wyznaczonym terminem przeprowadzenia kolokwium.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "3. Kolokwium habilitacyjne ma charakter publiczny, z wyłączeniem kolokwium w zakresie osiągnięć, o których mowa w § 3 ust. 3.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "4. Kolokwium habilitacyjne prowadzi przewodniczący komisji habilitacyjnej lub osoba przez niego upoważniona spośród członków komisji.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust5",
+   "segment": "",
+   "unit": "§ 7 ust. 5",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "5. Kandydat, w trakcie kolokwium habilitacyjnego, przedstawia autoreferat oraz wykaz osiągnięć naukowych albo artystycznych, a następnie recenzenci przedstawiają recenzje i odbywa się dyskusja. W przypadku nieobecności recenzenta, jego recenzję w całości odczytuje wskazany przez prowadzącego kolokwium członek komisji habilitacyjnej.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust6",
+   "segment": "",
+   "unit": "§ 7 ust. 6",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "6. Po zakończeniu kolokwium habilitacyjnego komisja habilitacyjna na posiedzeniu niejawnym podejmuje uchwałę, o której mowa w § 8 ust. 1.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust7",
+   "segment": "",
+   "unit": "§ 7 ust. 7",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "7. Kolokwium habilitacyjnego nie przeprowadza się, jeżeli co najmniej 2 recenzje są negatywne.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust8",
+   "segment": "",
+   "unit": "§ 7 ust. 8",
+   "path": [
+    "Komisja habilitacyjna"
+   ],
+   "text": "8. Kolokwium habilitacyjne może być przeprowadzone poza siedzibą Uczelni przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:\n1) transmisję kolokwium w czasie rzeczywistym między jego uczestnikami;\n2) wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy kolokwium mogą wypowiadać się w jego toku\n– z zachowaniem niezbędnych zasad bezpieczeństwa.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Nadanie stopnia doktora habilitowanego"
+   ],
+   "text": "1. Uchwałę zawierającą opinię w sprawie nadania stopnia doktora habilitowanego podejmuje komisja habilitacyjna w głosowaniu jawnym. Na wniosek osoby ubiegającej się o stopień, komisja podejmuje uchwałę w głosowaniu tajnym. Opinia nie może być pozytywna, jeżeli co najmniej 2 recenzje są negatywne.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Nadanie stopnia doktora habilitowanego"
+   ],
+   "text": "2. Komisja habilitacyjna w terminie 6 tygodni od dnia otrzymania recenzji przekazuje radzie dyscypliny uchwałę, o której mowa w ust. 1, wraz z uzasadnieniem i dokumentacją postępowania w sprawie nadania stopnia doktora habilitowanego.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Nadanie stopnia doktora habilitowanego"
+   ],
+   "text": "3. Na podstawie uchwały, o której mowa w ust. 1, rada dyscypliny w terminie miesiąca od dnia jej otrzymania, wydaje decyzję w formie uchwały w sprawie nadania lub odmowy nadania stopnia doktora habilitowanego. Rada dyscypliny odmawia nadania stopnia w przypadku, gdy opinia, o której mowa w ust. 1, jest negatywna.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Nadanie stopnia doktora habilitowanego"
+   ],
+   "text": "4. Decyzja o odmowie nadania stopnia doktora habilitowanego wymaga uzasadnienia, w zakresie wszystkich przesłanek, na podstawie których ją wydano.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [
+    "Nadanie stopnia doktora habilitowanego"
+   ],
+   "text": "5. Decyzję w przedmiocie nadania stopnia naukowego doktora habilitowanego podpisuje przewodniczący rady dyscypliny i doręcza się ją niezwłocznie kandydatowi.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust6",
+   "segment": "",
+   "unit": "§ 8 ust. 6",
+   "path": [
+    "Nadanie stopnia doktora habilitowanego"
+   ],
+   "text": "6. Od decyzji o odmowie nadania stopnia doktora habilitowanego przysługuje odwołanie do RDN. Termin na wniesienie odwołania wynosi 30 dni od dnia doręczenia decyzji. Rada dyscypliny przekazuje odwołanie RDN wraz ze swoją opinią i aktami sprawy w terminie 3 miesięcy od dnia złożenia odwołania.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [
+    "Zasady podejmowania uchwał"
+   ],
+   "text": "Jeżeli ustawa nie stanowi inaczej, w sprawach dotyczących nadawania stopnia doktora habilitowanego, w tym:\n1) wyrażenia zgody na przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego;\n2) powoływania komisji habilitacyjnych;\n3) przeprowadzania kolokwiów habilitacyjnych;\n4) nadania stopnia doktora habilitowanego\n– odpowiednio rada dyscypliny lub komisja habilitacyjna podejmują uchwały w głosowaniu tajnym, bezwzględną większością głosów, w obecności, co najmniej połowy ogólnej liczby jej członków.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "1. Osoba, która ubiega się o nadanie stopnia doktora habilitowanego, wnosi na rzecz Uczelni opłatę za przeprowadzenie postępowania w tej sprawie. Opłaty nie pobiera od osoby będącej nauczycielem akademickim Uczelni.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "2. Opłata za przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego obejmuje w szczególności:\n1) koszty wynagrodzenia członków komisji habilitacyjnej;\n2) koszty podróży służbowych członków komisji habilitacyjnej;\n3) koszty pośrednie naliczane w wysokości wynikającej z odrębnych przepisów.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "3. Wysokość i warunki wypłacania wynagrodzenia recenzentom oraz pozostałym członkom komisji habilitacyjnej określa ustawa.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§10/ust4",
+   "segment": "",
+   "unit": "§ 10 ust. 4",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "4. Wysokość i warunki wnoszenia opłaty za przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego określa umowa pomiędzy Uczelnią i kandydatem, zawierana przed wszczęciem postępowania.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§10/ust5",
+   "segment": "",
+   "unit": "§ 10 ust. 5",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "5. W przypadku, gdy opłatę za przeprowadzenie postępowania w sprawie nadania stopnia doktora habilitowanego wnosi pracodawca kandydata, umowa określająca wysokość i warunki wnoszenia opłaty jest zawierana między Uczelnią i pracodawcą tej osoby.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§10/ust6",
+   "segment": "",
+   "unit": "§ 10 ust. 6",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "6. W przypadku podjęcia uchwały o umorzeniu postępowania w sprawie nadania stopnia doktora habilitowanego, kandydat albo pracodawca tej osoby wnosi opłatę w części odpowiadającej poniesionym przez Uczelnię rzeczywistym kosztom przeprowadzania postępowania w sprawie nadania stopnia doktora habilitowanego.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§10/ust7",
+   "segment": "",
+   "unit": "§ 10 ust. 7",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "7. W uzasadnionych przypadkach Rektor może zwolnić z opłaty w całości lub w części kandydata, na jego wniosek złożony w terminie 30 dni od dnia wszczęcia postępowania w sprawie nadania stopnia doktora habilitowanego. Wnioski złożone po upływie terminu określonego w zdaniu uprzednim postawia się bez rozpoznania.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§10/ust8",
+   "segment": "",
+   "unit": "§ 10 ust. 8",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora habilitowanego oraz zwalniania z tej opłaty"
+   ],
+   "text": "8. Wniosek o zwolnienie z opłaty wymaga zaopiniowania przez właściwa radę dyscypliny.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Obowiązki Uczelni"
+   ],
+   "text": "1. Sekretarz komisji habilitacyjnej przekazuje przewodniczącemu rady dyscypliny niezbędne materiały i informacje, celem zapewnienia udostępnienia w Biuletynie Informacji Publicznej Uczelni materiałów i informacji wskazanych w ust. 2",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Obowiązki Uczelni"
+   ],
+   "text": "2. Przewodniczący rady dyscypliny zapewnia udostępnienie w Biuletynie Informacji Publicznej Uczelni:\n1) wniosku osoby ubiegającej się o stopień doktora habilitowanego;\n2) informacji o składzie komisji habilitacyjnej;\n3) recenzji;\n4) informacji o terminie, miejscu i sposobie przeprowadzenia kolokwium habilitacyjnego;\n5) uchwały zawierającej opinię w sprawie nadania stopnia doktora habilitowanego wraz z uzasadnieniem;\n6) decyzji o nadaniu stopnia doktora habilitowanego albo o odmowie jego nadania.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Obowiązki Uczelni"
+   ],
+   "text": "3. Informację, o której mowa w ust. 2 pkt 4, udostępnia się nie później niż w terminie 10 dni przed wyznaczonym terminem przeprowadzenia kolokwium habilitacyjnego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [
+    "Obowiązki Uczelni"
+   ],
+   "text": "4. Wniosek osoby ubiegającej się o stopień doktora habilitowanego, informację o składzie komisji habilitacyjnej oraz recenzje niezwłocznie po ich udostępnieniu zamieszczane są w Zintegrowanym Systemie Informacji o Szkolnictwie Wyższym i Nauce POL-on przez właściwą jednostkę Uczelni.",
+   "page": 9,
+   "note": ""
+  }
+ ]
+}

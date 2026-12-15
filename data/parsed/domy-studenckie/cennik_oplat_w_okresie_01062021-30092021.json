@@ -1,0 +1,912 @@
+{
+ "document": "domy-studenckie/cennik_oplat_w_okresie_01062021-30092021",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DS-434/7/2021",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów, 24.05.2021 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odpłatność za zakwaterowanie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w domach studenckich Politechniki Rzeszowskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w okresie wakacyjnym tj. od 1-go lipca 2021 r. do 30-go września 2021 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Odpłatność za zakwaterowanie doraźne podczas okresu wakacyjnego:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych Politechniki Rzeszowskiej – odpłatność:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "30,00 zł za 1 dobę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych innych uczelni, pracownicy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i absolwenci Politechniki Rzeszowskiej oraz inne osoby – odpłatność: 40,00 zł + 8% Vat (3,20 zł)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za 1 dobę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Odpłatność miesięczna za zakwaterowanie podczas okresu wakacyjnego w DS. Ikar:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych Politechniki Rzeszowskiej, zakwaterowani",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez cały miesiąc w okresie wakacyjnym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 3 osób w pokoju 3-os. – odpłatność wynosi 340,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 3-os. – odpłatność wynosi 390,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 3-os. – odpłatność wynosi 470,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 2-os. – odpłatność wynosi 360,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 2-os. – odpłatność wynosi 430,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania w pokoju 3-os. małżeństwa z dzieckiem – odpłatność wynosi 2 x 420,00 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie tj. 840,00 zł miesięcznie za 1 pokój,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania w pokoju 2-os. matki z dzieckiem lub ojca z dzieckiem – odpłatność wynosi",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "520,00 zł miesięcznie za 1 pokój.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Pracownicy Politechniki Rzeszowskiej i inni mieszkańcy zakwaterowani przez cały miesiąc",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w okresie wakacyjnym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 3 osób w pokoju 3-osobowym – odpłatność wynosi 340,00 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (27,20 zł) miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 390,00 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (31,20 zł) miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 470,00 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (37,60 zł) miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 2-osobowym – odpłatność wynosi 360,00 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (28,80 zł) miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 430,00 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (34,40 zł) miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania w pokoju 3-osobowym małżeństwa z dzieckiem – odpłatność wynosi 2 x",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "420,00 zł + 8% Vat miesięcznie tj. 840,00 zł + 8% Vat (67,20 zł) miesięcznie za 1 pokój,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania w pokoju 2-osobowym matki z dzieckiem lub ojca z dzieckiem – odpłatność",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wynosi 520,00 zł + 8% Vat (41,60 zł) miesięcznie za 1 pokój.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "III. Odpłatność miesięczna za zakwaterowanie podczas okresu wakacyjnego w DS. Alchemik:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych Politechniki Rzeszowskiej, zakwaterowani",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez cały miesiąc w okresie wakacyjnym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 3 osób w pokoju 3-os. – odpłatność wynosi 350,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 3-os. – odpłatność wynosi 420,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 3-os. – odpłatność wynosi 520,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 2-os. – odpłatność wynosi 370,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 2-os. – odpłatność wynosi 470,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 1-os. – odpłatność wynosi 400,00 zł miesięcznie od 1 os.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Pracownicy Politechniki Rzeszowskiej i inni mieszkańcy zakwaterowani przez cały miesiąc",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w okresie wakacyjnym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 3 osób w pokoju 3-osobowym – odpłatność wynosi 350,00 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (28,00 zł) miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 420,00 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (33,60 zł) miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 520,00 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (41,60 zł) miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 2 osób w pokoju 2-osobowym – odpłatność wynosi 370,00 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (29,60 zł) miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 470,00 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (37,60 zł) miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 1-osobowym – odpłatność wynosi 400,00 zł",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "+ 8% Vat (32,00 zł) miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IV. Odpłatność miesięczna za zakwaterowanie podczas okresu wakacyjnego w DS. Aviata:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w pokoju 2-osobowym – odpłatność wynosi 320,00 zł miesięcznie od 1 osoby,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 500,00 zł miesięcznie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "V. Odpłatność za ½ miesiąca za zakwaterowanie podczas okresu wakacyjnego:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. W przypadku zakwaterowania studenta/doktoranta studiów stacjonarnych i niestacjonarnych oraz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracowników Politechniki Rzeszowskiej, oraz innych mieszkańców przez okres ½ miesiąca – odpłatność",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za zakwaterowanie wynosi ½ odpłatności miesięcznej ustalonej na okres wakacyjny w danym domu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenckim.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "VI. Odpłatność za zakwaterowanie uczestników kursu przygotowawczego oraz studentów",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Rzeszowskiej odbywających praktyki zawodowe: 30,00 zł/1 dobę.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "VII. Odpłatność za zakwaterowanie grup zorganizowanych podczas okresu wakacyjnego (konferencje,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "seminaria, kursy, wycieczki itp.) – 40,00 zł + 8% Vat (3,20 zł)/1 osoby.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prorektor ds. studenckich",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prof. dr hab. Grzegorz Ostasz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kanclerz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Andrzej Sowa",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik domów studenckich",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Beata Staroń",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kwestor",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Joanna Chwostek",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przewodniczący Samorządu Studenckiego Politechniki Rzeszowskiej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przewodniczący Samorządu Doktorantów Politechniki Rzeszowskiej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "DS-434/7/2021\nRzeszów, 24.05.2021 r.\nOdpłatność za zakwaterowanie\nw domach studenckich Politechniki Rzeszowskiej\nw okresie wakacyjnym tj. od 1-go lipca 2021 r. do 30-go września 2021 r.\nI. Odpłatność za zakwaterowanie doraźne podczas okresu wakacyjnego:\n1. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych Politechniki Rzeszowskiej – odpłatność:\n30,00 zł za 1 dobę.\n2. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych innych uczelni, pracownicy\ni absolwenci Politechniki Rzeszowskiej oraz inne osoby – odpłatność: 40,00 zł + 8% Vat (3,20 zł)\nza 1 dobę.\nII. Odpłatność miesięczna za zakwaterowanie podczas okresu wakacyjnego w DS. Ikar:\n1. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych Politechniki Rzeszowskiej, zakwaterowani\nprzez cały miesiąc w okresie wakacyjnym:\n- w przypadku kwaterowania 3 osób w pokoju 3-os. – odpłatność wynosi 340,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 2 osób w pokoju 3-os. – odpłatność wynosi 390,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 1 osoby w pokoju 3-os. – odpłatność wynosi 470,00 zł miesięcznie od 1 os.,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "- w przypadku kwaterowania 2 osób w pokoju 2-os. – odpłatność wynosi 360,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 1 osoby w pokoju 2-os. – odpłatność wynosi 430,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania w pokoju 3-os. małżeństwa z dzieckiem – odpłatność wynosi 2 x 420,00 zł\nmiesięcznie tj. 840,00 zł miesięcznie za 1 pokój,\n- w przypadku kwaterowania w pokoju 2-os. matki z dzieckiem lub ojca z dzieckiem – odpłatność wynosi\n520,00 zł miesięcznie za 1 pokój.\n2. Pracownicy Politechniki Rzeszowskiej i inni mieszkańcy zakwaterowani przez cały miesiąc\nw okresie wakacyjnym:\n- w przypadku kwaterowania 3 osób w pokoju 3-osobowym – odpłatność wynosi 340,00 zł\n+ 8% Vat (27,20 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 390,00 zł\n+ 8% Vat (31,20 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 470,00 zł\n+ 8% Vat (37,60 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 2 osób w pokoju 2-osobowym – odpłatność wynosi 360,00 zł\n+ 8% Vat (28,80 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 430,00 zł",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "+ 8% Vat (34,40 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania w pokoju 3-osobowym małżeństwa z dzieckiem – odpłatność wynosi 2 x\n420,00 zł + 8% Vat miesięcznie tj. 840,00 zł + 8% Vat (67,20 zł) miesięcznie za 1 pokój,\n- w przypadku kwaterowania w pokoju 2-osobowym matki z dzieckiem lub ojca z dzieckiem – odpłatność\nwynosi 520,00 zł + 8% Vat (41,60 zł) miesięcznie za 1 pokój.\nIII. Odpłatność miesięczna za zakwaterowanie podczas okresu wakacyjnego w DS. Alchemik:\n1. Studenci/doktoranci studiów stacjonarnych i niestacjonarnych Politechniki Rzeszowskiej, zakwaterowani\nprzez cały miesiąc w okresie wakacyjnym:\n- w przypadku kwaterowania 3 osób w pokoju 3-os. – odpłatność wynosi 350,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 2 osób w pokoju 3-os. – odpłatność wynosi 420,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 1 osoby w pokoju 3-os. – odpłatność wynosi 520,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 2 osób w pokoju 2-os. – odpłatność wynosi 370,00 zł miesięcznie od 1 os.,\n- w przypadku kwaterowania 1 osoby w pokoju 2-os. – odpłatność wynosi 470,00 zł miesięcznie od 1 os.,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "- w przypadku kwaterowania 1 osoby w pokoju 1-os. – odpłatność wynosi 400,00 zł miesięcznie od 1 os.,\n2. Pracownicy Politechniki Rzeszowskiej i inni mieszkańcy zakwaterowani przez cały miesiąc\nw okresie wakacyjnym:\n- w przypadku kwaterowania 3 osób w pokoju 3-osobowym – odpłatność wynosi 350,00 zł\n+ 8% Vat (28,00 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 420,00 zł\n+ 8% Vat (33,60 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 1 osoby w pokoju 3-osobowym – odpłatność wynosi 520,00 zł\n+ 8% Vat (41,60 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 2 osób w pokoju 2-osobowym – odpłatność wynosi 370,00 zł\n+ 8% Vat (29,60 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 470,00 zł\n+ 8% Vat (37,60 zł) miesięcznie od 1 osoby,\n- w przypadku kwaterowania 1 osoby w pokoju 1-osobowym – odpłatność wynosi 400,00 zł\n+ 8% Vat (32,00 zł) miesięcznie od 1 osoby,\nIV. Odpłatność miesięczna za zakwaterowanie podczas okresu wakacyjnego w DS. Aviata:\n- w pokoju 2-osobowym – odpłatność wynosi 320,00 zł miesięcznie od 1 osoby,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "- w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 500,00 zł miesięcznie.\nV. Odpłatność za ½ miesiąca za zakwaterowanie podczas okresu wakacyjnego:\n1. W przypadku zakwaterowania studenta/doktoranta studiów stacjonarnych i niestacjonarnych oraz\npracowników Politechniki Rzeszowskiej, oraz innych mieszkańców przez okres ½ miesiąca – odpłatność\nza zakwaterowanie wynosi ½ odpłatności miesięcznej ustalonej na okres wakacyjny w danym domu\nstudenckim.\nVI. Odpłatność za zakwaterowanie uczestników kursu przygotowawczego oraz studentów\nPolitechniki Rzeszowskiej odbywających praktyki zawodowe: 30,00 zł/1 dobę.\nVII. Odpłatność za zakwaterowanie grup zorganizowanych podczas okresu wakacyjnego (konferencje,\nseminaria, kursy, wycieczki itp.) – 40,00 zł + 8% Vat (3,20 zł)/1 osoby.\nProrektor ds. studenckich\nprof. dr hab. Grzegorz Ostasz\nKanclerz\nmgr inż. Andrzej Sowa\nKierownik domów studenckich\nmgr inż. Beata Staroń\nKwestor\nmgr Joanna Chwostek\nPrzewodniczący Samorządu Studenckiego Politechniki Rzeszowskiej\nPrzewodniczący Samorządu Doktorantów Politechniki Rzeszowskiej",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

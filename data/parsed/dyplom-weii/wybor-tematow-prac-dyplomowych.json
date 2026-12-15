@@ -1,0 +1,76 @@
+{
+ "document": "dyplom-weii/wybor-tematow-prac-dyplomowych",
+ "work": "dyplom-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wybór tematów prac dyplomowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wybór tematów prac dyplomowych (§ 48 regulaminu studiów) realizowany jest w cyklicznych okresach w systemie KRK i kończy się rejestracją tematów w systemie USOS - link do panelu wyboru tematów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tematy prac dyplomowych proponowane są w każdym roku akademickim przez poszczególne jednostki organizacyjne Wydziału i zatwierdzane przez dziekana. Liczba tematów jest ustalana tak, aby umożliwiała swobodny wybór studentom.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zmiana tematu pracy dyplomowej możliwa jest na wniosek studenta za zgodą dziekana - link do wniosku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Wybór tematów prac dyplomowych\nWybór tematów prac dyplomowych (§ 48 regulaminu studiów) realizowany jest w cyklicznych okresach w systemie KRK i kończy się rejestracją tematów w systemie USOS - link do panelu wyboru tematów\nTematy prac dyplomowych proponowane są w każdym roku akademickim przez poszczególne jednostki organizacyjne Wydziału i zatwierdzane przez dziekana. Liczba tematów jest ustalana tak, aby umożliwiała swobodny wybór studentom.\nZmiana tematu pracy dyplomowej możliwa jest na wniosek studenta za zgodą dziekana - link do wniosku",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

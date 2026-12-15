@@ -1,0 +1,156 @@
+{
+ "document": "organizacja-roku/zarz_68_2023_z_15_09_2023_w_spr_organ_roku_akad_2023_2024_dla_stud_weii",
+ "work": "organizacja-roku",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 68/2023",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 15 września 2023 r.",
+    "w sprawie szczegółowej organizacji roku akademickiego 2023/2024 dla",
+    "studentów siódmego semestru studiów stacjonarnych pierwszego stopnia na",
+    "Wydziale Elektrotechniki i Informatyki.",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2023 r. poz.742 z późn. zm.), § 4 ust. 1 i 2 zarządzenia nr",
+    "maja 2023 r. w sprawie szczegółowej organizacji roku akademickiego 2023/2024 dla",
+    "studentów studiów stacjonarnych i niestacjonarnych oraz doktorantów na",
+    "Politechnice Rzeszowskiej zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Semestr zimowy dla studentów siódmego semestru studiów stacjonarnych pierwszego stopnia na Wydziale Elektrotechniki i Informatyki trwa od 1 października 2023 r. i obejmuje:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "zajęcia dydaktyczne od 01.10.2023 do 15.12.2023,",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "zimową sesję egzaminacyjną zasadniczą od 16.12.2023 do 9.01.2024,",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "zimową przerwę świąteczną od 23.12.2023 do 02.01.2024,",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "zimową sesję egzaminacyjną poprawkową od 10.01.2024 do 16.01.2024.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Semestr zimowy dla studentów siódmego semestru studiów stacjonarnych pierwszego stopnia na Wydziale Elektrotechniki i Informatyki trwa od 1 października 2023 r. i obejmuje:\n1) zajęcia dydaktyczne od 01.10.2023 do 15.12.2023,\n2) zimową sesję egzaminacyjną zasadniczą od 16.12.2023 do 9.01.2024,\n3) zimową przerwę świąteczną od 23.12.2023 do 02.01.2024,\n4) zimową sesję egzaminacyjną poprawkową od 10.01.2024 do 16.01.2024.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

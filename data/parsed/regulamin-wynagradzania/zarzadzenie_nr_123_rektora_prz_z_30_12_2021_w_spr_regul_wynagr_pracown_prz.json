@@ -1,0 +1,168 @@
+{
+ "document": "regulamin-wynagradzania/zarzadzenie_nr_123_rektora_prz_z_30_12_2021_w_spr_regul_wynagr_pracown_prz",
+ "work": "regulamin-wynagradzania",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 123/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 30 grudnia 2021 r.",
+    "w sprawie Regulaminu wynagradzania pracowników Politechniki Rzeszowskiej",
+    "im. I. Łukasiewicza",
+    "Na podstawie art. 126 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie",
+    "wyższym i nauce (t.j. Dz.U. z 2021 r. poz. 478 z późn. zm.) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadza się Regulamin wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do zarządzenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Dodatek projektowy przyznany pracownikowi przed dniem wejścia w życie zarządzenia, staje się dodatkiem zadaniowym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Do spraw związanych z przyznawaniem nagród rektora dla nauczycieli akademickich za rok 2021 stosuje się szczegółowe zasady i tryb przyznawania nagród rektora dla nauczycieli akademickich za całokształt dorobku lub osiągnięcia uzyskane w 2021 r. w brzmieniu ustalonym zarządzeniem nr 117/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 17 grudnia 2021 r. w sprawie zmiany w Regulaminie wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Traci moc: Zarządzenie nr 28/2020 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 29 kwietnia 2020 r. w sprawie Regulaminu wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z późn. zm.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie po upływie dwóch tygodni od dnia podania go do wiadomości pracowników.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Wprowadza się Regulamin wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Dodatek projektowy przyznany pracownikowi przed dniem wejścia w życie zarządzenia, staje się dodatkiem zadaniowym.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Do spraw związanych z przyznawaniem nagród rektora dla nauczycieli akademickich za rok 2021 stosuje się szczegółowe zasady i tryb przyznawania nagród rektora dla nauczycieli akademickich za całokształt dorobku lub osiągnięcia uzyskane w 2021 r. w brzmieniu ustalonym zarządzeniem nr 117/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 17 grudnia 2021 r. w sprawie zmiany w Regulaminie wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Traci moc: Zarządzenie nr 28/2020 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 29 kwietnia 2020 r. w sprawie Regulaminu wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z późn. zm.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie po upływie dwóch tygodni od dnia podania go do wiadomości pracowników.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

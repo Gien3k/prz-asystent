@@ -1,0 +1,773 @@
+{
+ "document": "rekrutacja/uchwala_nr_73_2023",
+ "work": "rekrutacja",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "akt",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Uchwała Nr 73/2023",
+    "Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "z dnia 29 czerwca 2023 r.",
+    "w sprawie zasad przyjmowania na studia na Politechnice Rzeszowskiej",
+    "laureatów konkursów międzynarodowych oraz ogólnopolskich, w tym",
+    "organizowanych przez Politechnikę Rzeszowską w roku akademickim",
+    "2027/2028.",
+    "Na podstawie art. 70 ust. 6 pkt 2 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2023 r. poz. 742 z póżn. zm.) oraz § 31 ust. 1 pkt 1 lit. d)",
+    "Statutu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 27 czerwca",
+    "2019 r. (t.j. z dnia 27.04.2023 r.) Senat Politechniki Rzeszowskiej im. Ignacego",
+    "Łukasiewicza, uchwala co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów konkursów międzynarodowych oraz ogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską w roku akademickim 2027/2028, stanowiące załącznik do niniejszej uchwały.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "czesc",
+   "heading": "Załącznik do uchwały nr 73/2023",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Senatu Politechniki Rzeszowskiej\nz dnia 29 czerwca 2023 r.\nZasady\nprzyjmowania na studia laureatów konkursów międzynarodowych oraz\nogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Uchwała określa szczegółowe zasady przyjęć na pierwszy rok studiów pierwszego stopnia laureatów konkursów międzynarodowych oraz ogólnopolskich organizowanych przez:",
+      "page": 2,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "Politechnikę Rzeszowską;",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "szkoły ponadpodstawowe;",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "instytucje naukowe;",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "stowarzyszenia naukowe i naukowo-techniczne;",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "5",
+        "title": "",
+        "text": "inne podmioty.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kandydatom na określony kierunek studiów pierwszego stopnia prowadzony przez Politechnikę Rzeszowską, będącymi laureatami konkursów międzynarodowych oraz ogólnopolskich, o których mowa w § 1, przyznaje się dodatkowo 100 punktów w postępowaniu rekrutacyjnym, z zastrzeżeniem § 3.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Dla kandydatów na kierunek architektura warunkiem koniecznym do uzyskania uprawnienia, o którym mowa w ust. 1 jest uzyskanie pozytywnej oceny – min. 3,0 (dostatecznej) z każdego etapu egzaminu wstępnego z uzdolnień artystycznych.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Postępowanie rekrutacyjne jest prowadzone zgodnie z zasadami określonymi w uchwale Senatu Politechniki Rzeszowskiej w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów przyjętej na dany rok akademicki.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Status laureata konkursu ustala się zgodnie z regulaminem danego konkursu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Uprawnienie, o którym mowa w ust. 1, przysługuje wyłącznie w roku uzyskania przez laureata konkursu świadectwa dojrzałości.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Międzywydziałowa Komisja Rekrutacyjna przyznaje uprawnienie, o którym mowa w ust. 1, na podstawie zaświadczenia potwierdzającego status laureata konkursu wydanego przez jego organizatora.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Podstawą do przyznania laureatom konkursów organizowanych przez podmioty, o których mowa w § 1 pkt 2-5, uprawnienia określonego w § 2 ust. 1 jest porozumienie zawarte pomiędzy Politechniką Rzeszowską a organizatorem konkursu. Wzór porozumienia stanowi załącznik do zasad przyjmowania na pierwszy rok studiów pierwszego stopnia laureatów konkursów międzynarodowych oraz ogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Porozumienie zawierane jest na wniosek organizatora konkursu.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Instytucje, o których mowa w § 1 pkt 2-5 zainteresowane uzyskaniem określonych uprawnień dla laureatów organizowanych przez siebie konkursów są zobowiązane wystąpić z pisemnym wnioskiem o zawarcie porozumienia, o którym mowa w ust. 1 do Rektora Politechniki Rzeszowskiej w terminie do końca lutego danego roku kalendarzowego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Wniosek, o którym mowa w ust. 3 powinien zawierać w szczególności informacje o:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "organizatorze konkursu;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakresie tematycznym konkursu;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "warunkach koniecznych do uzyskania statusu laureata konkursu;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "liczbie laureatów konkursu.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Do wniosku należy dołączyć regulamin konkursu oraz przykłady tematów konkursowych lub nagrodzonych prac.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "",
+   "heading": "Załącznik do zasad",
+   "page": 4,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przyjmowania na studia\nlaureatów konkursów międzynarodowych oraz ogólnopolskich,\nw tym organizowanych przez Politechnikę Rzeszowską\nPOROZUMIENIE\nZawarte w dniu …………. r. pomiędzy Politechniką Rzeszowską im. Ignacego\nŁukasiewicza, zwaną dalej „Politechniką Rzeszowską”, reprezentowaną przez\nRektora\n…………………………………………………………………………………………………..,\na\n………………………………………………………………………………………………..…,\nzwanego dalej „Organizatorem”,\nreprezentowanym przez\nPanią/Pana.............................…….................................................................................\nw sprawie przyznania uprawnień laureatom konkursu pn.:\n…………………………………………………………………………………………………...\nobowiązujących przy postępowaniu rekrutacyjnym na pierwszy rok studiów\npierwszego stopnia na określony kierunek (kierunki) w latach akademickich od\n……… do ………………",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Działając na podstawie uchwały nr ………….. Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia …………………… r. w sprawie określenia zasad przyjmowania na pierwszy rok studiów pierwszego stopnia laureatów konkursów międzynarodowych i ogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską w latach akademickich od …………. do …………. oraz w oparciu o decyzję Rektora Politechniki Rzeszowskiej, Politechnika Rzeszowska zobowiązuje się przyznać laureatom wyżej wymienionego konkursu, ubiegającym się o przyjęcie na pierwszy rok studiów pierwszego stopnia, dodatkowo 100 punktów w postępowaniu rekrutacyjnym.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uprawnienie, o którym mowa w ust. 1 przysługuje kandydatom na studia ubiegającym się o przyjęcie na niżej wymienione kierunki:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "……………….",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "……………….",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Uprawnienie przysługuje wyłącznie w roku uzyskania przez laureata konkursu świadectwa dojrzałości.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Organizator konkursu zobowiązuje się do:",
+      "page": 5,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "wydania zaświadczenia potwierdzającego uzyskanie przez kandydata na studia statusu laureata. Wzór zaświadczenia stanowi załącznik do niniejszego Porozumienia;",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "zgłaszania wszelkich zmian wnoszonych do Regulaminu konkursu i zakresu tematycznego, w terminie do końca miesiąca marca roku, w którym odbywa się rekrutacja na dany rok akademicki.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zaświadczenie, o którym mowa w § 2 pkt 1 stanowi dla Międzywydziałowej Komisji Rekrutacyjnej podstawę do przyznania kandydatom na studia, na kierunki określone w § 1 ust. 2 uprawnień określonych w niniejszym porozumieniu.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Niniejsze porozumienie obowiązuje przy postępowaniach rekrutacyjnych na pierwszy rok studiów pierwszego stopnia prowadzonych na Politechnice Rzeszowskiej w latach akademickich od …………….. do ……………..",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Wszelkie zmiany w niniejszym porozumieniu wymagają formy pisemnej w postaci aneksu i są skuteczne po podpisaniu przez obie Strony.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Strona może rozwiązać porozumienie po uprzednim trzymiesięcznym powiadomieniu drugiej Strony.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "Wszelkie spory mogące wyniknąć z niniejszego porozumienia będą rozstrzygane polubownie.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "Porozumienie sporządza się w dwóch jednobrzmiących egzemplarzach, po jednym dla każdej ze Stron. Organizator ………………………………… Rektor ……………………………………",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "czesc-2",
+   "heading": "Załącznik do Porozumienia",
+   "page": 7,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "....................................................\n(nazwa organizatora konkursu)\n....................................................\n(siedziba organizatora konkursu)\nZ A Ś W I A D C Z E N I E\nNr ...............\n........................................................................................................................................\n(imię i nazwisko)\nurodzony(a) dnia ................................................... ........ r. w ........................................\nuczeń/uczennica klasy ...................................................................................................\n(nazwa i adres szkoły)\n........................................................................................................................................\nbrał(a) udział w ……......................................................................................................\n(nazwa konkursu)\nprzeprowadzonym w dniu ..............................................................................................\n(dzień, miesiąc, rok)\nw ....................................................................................................................................\n(miejscowość)\ni uzyskał(a) tytuł laureata\n…………………………………… .....................................................\n(miejscowość, data) (podpis i pieczęć\norganizatora konkursu)",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "akt/§1",
+   "segment": "akt",
+   "unit": "akt § 1",
+   "path": [],
+   "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala zasady przyjmowania na studia na Politechnice Rzeszowskiej laureatów konkursów międzynarodowych oraz ogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską w roku akademickim 2027/2028, stanowiące załącznik do niniejszej uchwały.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§2",
+   "segment": "akt",
+   "unit": "akt § 2",
+   "path": [],
+   "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "czesc/tekst1",
+   "segment": "czesc",
+   "unit": "czesc tekst 1",
+   "path": [],
+   "text": "Senatu Politechniki Rzeszowskiej\nz dnia 29 czerwca 2023 r.\nZasady\nprzyjmowania na studia laureatów konkursów międzynarodowych oraz\nogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§1",
+   "segment": "czesc",
+   "unit": "czesc § 1",
+   "path": [],
+   "text": "Uchwała określa szczegółowe zasady przyjęć na pierwszy rok studiów pierwszego stopnia laureatów konkursów międzynarodowych oraz ogólnopolskich organizowanych przez:\n1) Politechnikę Rzeszowską;\n2) szkoły ponadpodstawowe;\n3) instytucje naukowe;\n4) stowarzyszenia naukowe i naukowo-techniczne;\n5) inne podmioty.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust1",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 1",
+   "path": [],
+   "text": "1. Kandydatom na określony kierunek studiów pierwszego stopnia prowadzony przez Politechnikę Rzeszowską, będącymi laureatami konkursów międzynarodowych oraz ogólnopolskich, o których mowa w § 1, przyznaje się dodatkowo 100 punktów w postępowaniu rekrutacyjnym, z zastrzeżeniem § 3.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust2",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 2",
+   "path": [],
+   "text": "2. Dla kandydatów na kierunek architektura warunkiem koniecznym do uzyskania uprawnienia, o którym mowa w ust. 1 jest uzyskanie pozytywnej oceny – min. 3,0 (dostatecznej) z każdego etapu egzaminu wstępnego z uzdolnień artystycznych.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust3",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 3",
+   "path": [],
+   "text": "3. Postępowanie rekrutacyjne jest prowadzone zgodnie z zasadami określonymi w uchwale Senatu Politechniki Rzeszowskiej w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów przyjętej na dany rok akademicki.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust4",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 4",
+   "path": [],
+   "text": "4. Status laureata konkursu ustala się zgodnie z regulaminem danego konkursu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust5",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 5",
+   "path": [],
+   "text": "5. Uprawnienie, o którym mowa w ust. 1, przysługuje wyłącznie w roku uzyskania przez laureata konkursu świadectwa dojrzałości.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust6",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 6",
+   "path": [],
+   "text": "6. Międzywydziałowa Komisja Rekrutacyjna przyznaje uprawnienie, o którym mowa w ust. 1, na podstawie zaświadczenia potwierdzającego status laureata konkursu wydanego przez jego organizatora.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "czesc/§3/ust1",
+   "segment": "czesc",
+   "unit": "czesc § 3 ust. 1",
+   "path": [],
+   "text": "1. Podstawą do przyznania laureatom konkursów organizowanych przez podmioty, o których mowa w § 1 pkt 2-5, uprawnienia określonego w § 2 ust. 1 jest porozumienie zawarte pomiędzy Politechniką Rzeszowską a organizatorem konkursu. Wzór porozumienia stanowi załącznik do zasad przyjmowania na pierwszy rok studiów pierwszego stopnia laureatów konkursów międzynarodowych oraz ogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "czesc/§3/ust2",
+   "segment": "czesc",
+   "unit": "czesc § 3 ust. 2",
+   "path": [],
+   "text": "2. Porozumienie zawierane jest na wniosek organizatora konkursu.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "czesc/§3/ust3",
+   "segment": "czesc",
+   "unit": "czesc § 3 ust. 3",
+   "path": [],
+   "text": "3. Instytucje, o których mowa w § 1 pkt 2-5 zainteresowane uzyskaniem określonych uprawnień dla laureatów organizowanych przez siebie konkursów są zobowiązane wystąpić z pisemnym wnioskiem o zawarcie porozumienia, o którym mowa w ust. 1 do Rektora Politechniki Rzeszowskiej w terminie do końca lutego danego roku kalendarzowego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "czesc/§3/ust4",
+   "segment": "czesc",
+   "unit": "czesc § 3 ust. 4",
+   "path": [],
+   "text": "4. Wniosek, o którym mowa w ust. 3 powinien zawierać w szczególności informacje o:\n1) organizatorze konkursu;\n2) zakresie tematycznym konkursu;\n3) warunkach koniecznych do uzyskania statusu laureata konkursu;\n4) liczbie laureatów konkursu.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "czesc/§3/ust5",
+   "segment": "czesc",
+   "unit": "czesc § 3 ust. 5",
+   "path": [],
+   "text": "5. Do wniosku należy dołączyć regulamin konkursu oraz przykłady tematów konkursowych lub nagrodzonych prac.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "tekst1",
+   "segment": "",
+   "unit": "tekst 1",
+   "path": [],
+   "text": "przyjmowania na studia\nlaureatów konkursów międzynarodowych oraz ogólnopolskich,\nw tym organizowanych przez Politechnikę Rzeszowską\nPOROZUMIENIE\nZawarte w dniu …………. r. pomiędzy Politechniką Rzeszowską im. Ignacego\nŁukasiewicza, zwaną dalej „Politechniką Rzeszowską”, reprezentowaną przez\nRektora\n…………………………………………………………………………………………………..,\na\n………………………………………………………………………………………………..…,\nzwanego dalej „Organizatorem”,\nreprezentowanym przez\nPanią/Pana.............................…….................................................................................\nw sprawie przyznania uprawnień laureatom konkursu pn.:\n…………………………………………………………………………………………………...\nobowiązujących przy postępowaniu rekrutacyjnym na pierwszy rok studiów\npierwszego stopnia na określony kierunek (kierunki) w latach akademickich od\n……… do ………………",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Działając na podstawie uchwały nr ………….. Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia …………………… r. w sprawie określenia zasad przyjmowania na pierwszy rok studiów pierwszego stopnia laureatów konkursów międzynarodowych i ogólnopolskich, w tym organizowanych przez Politechnikę Rzeszowską w latach akademickich od …………. do …………. oraz w oparciu o decyzję Rektora Politechniki Rzeszowskiej, Politechnika Rzeszowska zobowiązuje się przyznać laureatom wyżej wymienionego konkursu, ubiegającym się o przyjęcie na pierwszy rok studiów pierwszego stopnia, dodatkowo 100 punktów w postępowaniu rekrutacyjnym.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Uprawnienie, o którym mowa w ust. 1 przysługuje kandydatom na studia ubiegającym się o przyjęcie na niżej wymienione kierunki:\n1) ……………….\n2) ……………….",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Uprawnienie przysługuje wyłącznie w roku uzyskania przez laureata konkursu świadectwa dojrzałości.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Organizator konkursu zobowiązuje się do:\n1) wydania zaświadczenia potwierdzającego uzyskanie przez kandydata na studia statusu laureata. Wzór zaświadczenia stanowi załącznik do niniejszego Porozumienia;\n2) zgłaszania wszelkich zmian wnoszonych do Regulaminu konkursu i zakresu tematycznego, w terminie do końca miesiąca marca roku, w którym odbywa się rekrutacja na dany rok akademicki.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zaświadczenie, o którym mowa w § 2 pkt 1 stanowi dla Międzywydziałowej Komisji Rekrutacyjnej podstawę do przyznania kandydatom na studia, na kierunki określone w § 1 ust. 2 uprawnień określonych w niniejszym porozumieniu.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Niniejsze porozumienie obowiązuje przy postępowaniach rekrutacyjnych na pierwszy rok studiów pierwszego stopnia prowadzonych na Politechnice Rzeszowskiej w latach akademickich od …………….. do ……………..",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Wszelkie zmiany w niniejszym porozumieniu wymagają formy pisemnej w postaci aneksu i są skuteczne po podpisaniu przez obie Strony.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "Strona może rozwiązać porozumienie po uprzednim trzymiesięcznym powiadomieniu drugiej Strony.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [],
+   "text": "Wszelkie spory mogące wyniknąć z niniejszego porozumienia będą rozstrzygane polubownie.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8",
+   "segment": "",
+   "unit": "§ 8",
+   "path": [],
+   "text": "Porozumienie sporządza się w dwóch jednobrzmiących egzemplarzach, po jednym dla każdej ze Stron. Organizator ………………………………… Rektor ……………………………………",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "czesc-2/fragment1",
+   "segment": "czesc-2",
+   "unit": "czesc-2 fragment 1",
+   "path": [
+    "Załącznik do Porozumienia"
+   ],
+   "text": "....................................................\n(nazwa organizatora konkursu)\n....................................................\n(siedziba organizatora konkursu)\nZ A Ś W I A D C Z E N I E\nNr ...............\n........................................................................................................................................\n(imię i nazwisko)\nurodzony(a) dnia ................................................... ........ r. w ........................................\nuczeń/uczennica klasy ...................................................................................................\n(nazwa i adres szkoły)\n........................................................................................................................................\nbrał(a) udział w ……......................................................................................................\n(nazwa konkursu)\nprzeprowadzonym w dniu ..............................................................................................\n(dzień, miesiąc, rok)\nw ....................................................................................................................................\n(miejscowość)\ni uzyskał(a) tytuł laureata\n…………………………………… .....................................................\n(miejscowość, data) (podpis i pieczęć\norganizatora konkursu)",
+   "page": 7,
+   "note": ""
+  }
+ ]
+}

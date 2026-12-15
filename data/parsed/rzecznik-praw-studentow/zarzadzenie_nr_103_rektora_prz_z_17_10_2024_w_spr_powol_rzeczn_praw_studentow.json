@@ -1,0 +1,131 @@
+{
+ "document": "rzecznik-praw-studentow/zarzadzenie_nr_103_rektora_prz_z_17_10_2024_w_spr_powol_rzeczn_praw_studentow",
+ "work": "rzecznik-praw-studentow",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 103/2024",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 17 października 2024 r.",
+    "w sprawie powołania Rzecznika Praw Studentów.",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2023 r. poz. 742 ze zm.), w uzgodnieniu z Samorządem",
+    "Studentów i Samorządem Doktorantów oraz po zaopiniowaniu przez prorektora ds.",
+    "kształcenia, zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Powołuje się do pełnienia funkcji Rzecznika Praw Studentów na okres od dnia wejścia w życie zarządzenia do dnia 30 września 2028 r. dr inż. Martę Żyłkę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zasady i tryb działania Rzecznika Praw Studenta określa zarządzenie nr 92/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 września 2021 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem ogłoszenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Powołuje się do pełnienia funkcji Rzecznika Praw Studentów na okres od dnia wejścia w życie zarządzenia do dnia 30 września 2028 r. dr inż. Martę Żyłkę.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zasady i tryb działania Rzecznika Praw Studenta określa zarządzenie nr 92/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 września 2021 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem ogłoszenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

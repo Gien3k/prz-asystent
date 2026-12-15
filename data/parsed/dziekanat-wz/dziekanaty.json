@@ -1,0 +1,465 @@
+{
+ "document": "dziekanat-wz/dziekanaty",
+ "work": "dziekanat-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanaty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik administracyjny Wydziału Zarządzania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. BEATA HRYŃ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 121, tel. 17 865 1383, rz@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć dziekanatów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia stacjonarne/niestacjonarne: poniedziałek-czwartek 1000 - 1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia niestacjonarne - soboty zjazdowe 800 - 1200, w sem. zimowym 2026/27 w następujących terminach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "17, 24 października 2026 r.;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7, 21 listopada 2026 r.;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12 grudnia 2026 r.;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "16 stycznia 2027 r.;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bezpieczeństwo wewnętrzne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr JOANNA SALACH (studia stacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 36, tel. 17 865 1824, jsalach@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr MARTA WARZYBOK (studia niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 39, tel. 17 865 1099, martaw@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Finanse i rachunkowość",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr AGNIESZKA ŚWIDER (studia stacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 38, tel. 17 865 1600, agas@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. BEATA RADZYNIAK (studia niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 39, tel. 17 865 1182, beatar@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria procesów biznesowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr JOANNA SALACH (studia stacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 36, tel. 17 865 1824, jsalach@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr MARTA WARZYBOK (studia niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 39, tel. 17 865 1099, martaw@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Logistyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr IWONA BATSCH (studia stacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 36, tel. 17 743 2433, ibatsch@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. BEATA RADZYNIAK (studia niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 39, tel. 17 865 1182, beatar@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Modern Management",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr JOANNA SUDOŁ-PUSZ (studia stacjonarne I-go stopnia)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 135, tel. 17 743 2427, jsudol@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr MARIA KUCZERA-MRÓZ (studia stacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 38, tel. 17 865 1932, mariakm@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr MARTA WARZYBOK (studia niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 39, tel. 17 865 1099, martaw@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Koordynator USOS",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. WITOLD MAZUR",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. S, pok. 134, tel. 17 865 1899, witekmaz@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dziekanaty\nKierownik administracyjny Wydziału Zarządzania\nmgr inż. BEATA HRYŃ\nbud. S, pok. 121, tel. 17 865 1383, rz@prz.edu.pl\nGodziny przyjęć dziekanatów:\nStudia stacjonarne/niestacjonarne: poniedziałek-czwartek 1000 - 1300\nStudia niestacjonarne - soboty zjazdowe 800 - 1200, w sem. zimowym 2026/27 w następujących terminach:\n17, 24 października 2026 r.;\n7, 21 listopada 2026 r.;\n12 grudnia 2026 r.;\n16 stycznia 2027 r.;\nBezpieczeństwo wewnętrzne\nmgr JOANNA SALACH (studia stacjonarne)\nbud. S, pok. 36, tel. 17 865 1824, jsalach@prz.edu.pl\nmgr MARTA WARZYBOK (studia niestacjonarne)\nbud. S, pok. 39, tel. 17 865 1099, martaw@prz.edu.pl\nFinanse i rachunkowość\nmgr AGNIESZKA ŚWIDER (studia stacjonarne)\nbud. S, pok. 38, tel. 17 865 1600, agas@prz.edu.pl\nmgr inż. BEATA RADZYNIAK (studia niestacjonarne)\nbud. S, pok. 39, tel. 17 865 1182, beatar@prz.edu.pl\nInżynieria procesów biznesowych\nmgr JOANNA SALACH (studia stacjonarne)\nbud. S, pok. 36, tel. 17 865 1824, jsalach@prz.edu.pl\nmgr MARTA WARZYBOK (studia niestacjonarne)\nbud. S, pok. 39, tel. 17 865 1099, martaw@prz.edu.pl\nLogistyka\nmgr IWONA BATSCH (studia stacjonarne)\nbud. S, pok. 36, tel. 17 743 2433, ibatsch@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "mgr inż. BEATA RADZYNIAK (studia niestacjonarne)\nbud. S, pok. 39, tel. 17 865 1182, beatar@prz.edu.pl\nModern Management\nmgr JOANNA SUDOŁ-PUSZ (studia stacjonarne I-go stopnia)\nbud. S, pok. 135, tel. 17 743 2427, jsudol@prz.edu.pl\nZarządzanie\nmgr MARIA KUCZERA-MRÓZ (studia stacjonarne)\nbud. S, pok. 38, tel. 17 865 1932, mariakm@prz.edu.pl\nmgr MARTA WARZYBOK (studia niestacjonarne)\nbud. S, pok. 39, tel. 17 865 1099, martaw@prz.edu.pl\nKoordynator USOS\nmgr inż. WITOLD MAZUR\nbud. S, pok. 134, tel. 17 865 1899, witekmaz@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

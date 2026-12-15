@@ -1,0 +1,326 @@
+{
+ "document": "dziekanat-wmifs/dziekanaty",
+ "work": "dziekanat-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanaty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik administracyjny Wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Agnieszka Kozłowska-Bogusz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pok. L-27.102",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 865 1918",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: dwmifs@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: abogusz@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zastępca kierownika administracyjnego ds. organizacji kształcenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria w medycynie –studia stacjonarne I i II stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Alan Głód – starszy specjalista",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godziny przyjęć: poniedziałek - piątek 9:00 - 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pok. L-27.104",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 2440",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: alang@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowy koordynator ds. systemu USOS",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria i analiza danych – studia stacjonarne I i II stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Halina Tendera – starszy specjalista",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godziny przyjęć: poniedziałek - piątek 9:00 - 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pok. L-27.101",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 865 1785",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: halina@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Matematyka –studia stacjonarne I i II stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Adrianna Jaczewska – starszy specjalista",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godziny przyjęć: poniedziałek - piątek 9:00 - 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pok. L-27.101 A",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 2441",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: ajaczew@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sekretariat Zakładu Modelowania Matematycznego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sekretariat Katedry Analizy Nieliniowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dziekanaty\nKierownik administracyjny Wydziału\nmgr inż. Agnieszka Kozłowska-Bogusz\npok. L-27.102\ntel. 17 865 1918\ne-mail: dwmifs@prz.edu.pl\ne-mail: abogusz@prz.edu.pl\nZastępca kierownika administracyjnego ds. organizacji kształcenia\nInżynieria w medycynie –studia stacjonarne I i II stopnia\nmgr Alan Głód – starszy specjalista\ngodziny przyjęć: poniedziałek - piątek 9:00 - 12:00\npok. L-27.104\ntel. 17 743 2440\ne-mail: alang@prz.edu.pl\nWydziałowy koordynator ds. systemu USOS\nInżynieria i analiza danych – studia stacjonarne I i II stopnia\nmgr Halina Tendera – starszy specjalista\ngodziny przyjęć: poniedziałek - piątek 9:00 - 12:00\npok. L-27.101\ntel. 17 865 1785\ne-mail: halina@prz.edu.pl\nMatematyka –studia stacjonarne I i II stopnia\nmgr Adrianna Jaczewska – starszy specjalista\ngodziny przyjęć: poniedziałek - piątek 9:00 - 12:00\npok. L-27.101 A\ntel. 17 743 2441\ne-mail: ajaczew@prz.edu.pl\nSekretariat Zakładu Modelowania Matematycznego\nSekretariat Katedry Analizy Nieliniowej",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

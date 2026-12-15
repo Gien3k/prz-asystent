@@ -1,0 +1,2852 @@
+{
+ "document": "praktyki-studenckie/zarzadzenie_nr_39_rektora_prz_z_07_04_2021_w_spr_zasad_organizacji_i_zwalniania_z_praktyk",
+ "work": "praktyki-studenckie",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE NR 39/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. I. ŁUKASIEWICZA",
+    "z dnia 7 kwietnia 2021 r.",
+    "w sprawie zasad organizacji i zaliczania praktyk zawodowych dla studentów",
+    "Politechniki Rzeszowskiej.",
+    "Na podstawie art. 23 ust. 1 oraz art. 67 ust. 5 ustawy z dnia 20 lipca 2018 r. Prawo",
+    "o szkolnictwie wyższym i nauce (Dz. U. z 2021 r. poz. 478) zarządza się, co następuje:",
+    "Postanowienia ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Politechnika Rzeszowska organizuje przewidziane w programie studiów praktyki zawodowe, zwane dalej „praktykami”.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wymiar, zasady i formę odbywania praktyk oraz liczbę punktów ECTS, jaką student musi uzyskać w ramach tych praktyk określa program studiów, przy czym:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "w programie studiów o profilu praktycznym należy uwzględnić praktyki w wymiarze co najmniej:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "6 miesięcy – w przypadku studiów pierwszego stopnia,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "3 miesięcy – w przypadku studiów drugiego stopnia;",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "program studiów o profilu ogólnoakademickim może przewidywać realizację praktyk.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Student jest zobowiązany do odbycia praktyki w wymiarze, formie i na zasadach określonych w programie studiów.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Nadzór nad procesem organizacji i realizacji praktyk na Uczelni sprawuje rektor, a na wydziale dziekan.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Za organizację i dokumentację praktyk na wydziale odpowiadają wydziałowy kierownik praktyk i kierownicy praktyk dla kierunku według kompetencji określonych w § 5.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Organizacja praktyk",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "",
+        "page": 1,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Praktyki dla studiów o profilu praktycznym odbywają się w trakcie trwania roku akademickiego, jeżeli tak wynika z programu studiów, lub w miesiącach wakacyjnych.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Praktyki dla studiów o profilu ogólnoakademickim odbywają się w miesiącach wakacyjnych lub w trakcie trwania roku akademickiego, o ile ich organizacja nie zakłóci realizacji zajęć.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Praktyki mogą się odbywać w krajowych lub zagranicznych jednostkach w szczególności w zakładach pracy, instytucjach publicznych, instytucjach naukowo-badawczych, zwanych również „miejscem odbywania praktyki”.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Praktyki mogą się odbywać w jednostkach organizacyjnych Uczelni.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W miejscu odbywania praktyki student powinien wykonywać zadania, które są związane ze studiowanym kierunkiem i gwarantują uzyskanie efektów uczenia się określonych w programie studiów dla zajęć praktyka.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W uzasadnionych przypadkach w poczet praktyki na zasadach określonych w § 9 może zostać uznana praca zawodowa lub staż zawodowy odbywany w trakcie studiów w kraju lub za granicą, o ile wykonywana praca zawodowa lub staż zawodowy są związane ze studiowanym kierunkiem i gwarantują uzyskanie efektów uczenia się określonych w programie studiów dla zajęć praktyka.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Studenci mogą odbywać praktyki indywidualnie lub grupowo na podstawie skierowania z Uczelni. Wzór skierowania na praktyki zawodowe określa załącznik nr 1 do niniejszego zarządzenia. Skierowanie wydaje studentowi wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracodawca wyraża zgodę na przyjęcie studenta na praktyki wypełniając oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe, którego wzór stanowi załącznik nr 2 do niniejszego zarządzenia.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku wykonywania pracy zawodowej przez studenta pracodawca potwierdza możliwość osiągnięcia efektów uczenia się określonych dla praktyki wypełniając oświadczenie, którego wzór stanowi załącznik nr 4 do niniejszego zarządzenia.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Praktyka odbywa się na podstawie zawartej przed rozpoczęciem praktyk umowy trójstronnej zawieranej pomiędzy Uczelnią, pracodawcą a studentem, której wzór stanowi załącznik nr 3 do niniejszego zarządzenia, zwanej dalej „umową trójstronną”.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Umowa trójstronna jest zawierana przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku na podstawie pisemnego pełnomocnictwa udzielonego przez rektora.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W przypadku uznania na zasadach określonych w § 9 pracy zawodowej w poczet praktyki umowy nie zawiera się.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W uzasadnionych przypadkach, na wniosek zakładu pracy treść umowy trójstronnej może ulec zmianie. Zmieniona treść umowy trójstronnej wymaga zaopiniowania przez radcę prawnego i Inspektora Ochrony Danych.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rektor na wniosek dziekana powołuje i odwołuje jednego dla danego wydziału wydziałowego kierownika praktyk oraz kierownika lub kierowników praktyk dla kierunku.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wydziałowym kierownikiem praktyk lub kierownikiem praktyk dla kierunku może być wyłącznie nauczyciel akademicki zatrudniony w grupie pracowników dydaktycznych lub badawczo - dydaktycznych.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku długotrwałej nieobecności wydziałowego kierownika praktyk albo kierownika praktyk dla kierunku, rektor na wniosek dziekana wyznacza jego zastępcę.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wydziałowy kierownik praktyk może być jednocześnie kierownikiem praktyk dla jednego kierunku. Łączenie funkcji wymaga zgody rektora.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Dopuszcza się możliwość kierowania praktykami maksymalnie dwóch kierunków studiów. Zwiększenie liczby kierunków wymaga zgody rektora.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Ramowy zakres obowiązków wydziałowego kierownika praktyk i kierownika praktyk dla kierunku określa dziekan, z uwzględnieniem w szczególności obowiązków, o których mowa w § 5 niniejszego zarządzenia.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Za kierowanie praktykami może być przyznane wynagrodzenie na zasadach określonych odrębnymi przepisami.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Obowiązki wydziałowego kierownika praktyk i kierownika praktyk dla kierunku",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wydziałowy kierownik praktyk, w szczególności:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "organizuje i koordynuje praktyki na wydziale;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "nawiązuje kontakty z zakładami pracy, instytucjami publicznymi oraz instytucjami naukowo-badawczymi w sprawie przyjęcia studentów na praktykę;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "na wniosek kierownika praktyk dla kierunku weryfikuje niestandardowe umowy praktyk we współpracy z radcą prawnym i Inspektorem Ochrony Danych;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "pośredniczy w kontaktach z kierownikami praktyk dla kierunku, a władzami wydziału i Uczelni;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "podpisuje umowy trójstronne z upoważnienia rektora;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "ustala zapotrzebowanie na miejsca w domu studenckim;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "prowadzi sprawy związane z ubezpieczeniem od następstw nieszczęśliwych wypadków;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "zalicza praktyki;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "przedkłada sprawozdania z przebiegu praktyk dziekanowi i prorektorowi ds. kształcenia;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "wykonuje inne bieżące zadania związane z realizacją praktyk w tym zlecone przez dziekana wydziału.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Kierownik praktyk dla kierunku, w szczególności:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "organizuje i koordynuje praktyki na danym kierunku, w tym organizuje spotkania informacyjne dla studentów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "współpracuje z wydziałowym kierownikiem praktyk w nawiązywaniu kontaktów z zakładami pracy, instytucjami publicznymi oraz instytucjami naukowo-badawczymi w sprawie przyjęcia studentów na praktykę;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "współpracuje z kierownictwem zakładu pracy i wydziałowym kierownikiem praktyk w zakresie realizacji programu praktyki;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "sprawuje nadzór dydaktyczny oraz w uzasadnionych przypadkach może kontrolować przebieg praktyki w miejscu jej odbywania;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "kieruje studentów na badania lekarskie poprzez wydanie studentowi skierowania na badania, jeżeli są wymagane, na podstawie informacji z zakładu pracy;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "przygotowuje i podpisuje umowy trójstronne z upoważnienia rektora;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "uzupełnia wpisy w systemie USOS, w szczególności wymagane informacje dotyczące odbytej praktyki;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "zalicza praktyki;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "prowadzi dokumentację praktyk;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "przedkłada pisemne sprawozdanie z przebiegu praktyk wydziałowemu kierownikowi praktyk;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "11",
+            "title": "",
+            "text": "wykonuje inne bieżące zadania związane z realizacją praktyk w tym zlecone przez dziekana wydziału.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Skierowanie na praktykę podpisuje wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Obowiązki studenta",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Student jest zobowiązany w szczególności do:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "uczestniczenia w spotkaniach organizacyjnych dla praktykantów;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wyboru miejsca odbywania praktyki;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "uzyskania zgody kierownika praktyk dla kierunku na realizację praktyki w wybranym miejscu;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "uzyskania zgody dziekana na uznanie w poczet praktyki pracy zawodowej lub stażu;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "terminowego dostarczenia dokumentów wymaganych do odbycia praktyki w szczególności skierowania, umowy, zaświadczeń;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "realizacji wszystkich zadań wynikających z programu praktyki;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "rzetelnego wywiązywania się z powierzonych obowiązków w miejscu odbywania praktyki;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "utrzymania stałego kontaktu z kierownikiem praktyk dla kierunku, w tym zgłaszania odstępstw i nieprawidłowości w procesie realizacji praktyki;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "złożenia w wymaganym terminie kompletu dokumentów potwierdzających odbycie praktyki.",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Finansowanie praktyk",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Uczelnia nie pokrywa kosztów związanych z organizacją praktyk w tym wyżywienia, zakwaterowania oraz dojazdu.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Student nie otrzymuje ze strony Uczelni wynagrodzenia za odbywanie praktyki.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Uczelnia ze środków przeznaczonych na utrzymanie i rozwój potencjału dydaktycznego może, na pisemny wniosek studenta mającego odbyć praktykę, pokrywać koszty ubezpieczenia od następstw nieszczęśliwych wypadków w okresie realizacji praktyki. Wzór wniosku stanowi załącznik nr 8 do zarządzenia.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady zaliczania praktyk",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Jeżeli praktyka stanowi element programu studiów to podlega obowiązkowemu zaliczeniu.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Warunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań wyznaczonych przez osobę odpowiedzialną za realizację praktyki w miejscu jej odbywania.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zaliczenia praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku na podstawie przedłożonego przez studenta zaświadczenia o odbyciu praktyki, zwanym dalej „zaświadczeniem o odbyciu praktyki” oraz informacji o osiągniętych efektach uczenia się i oceny końcowej zwanej dalej „informacją o osiągniętych efektach uczenia się wraz z oceną końcową”.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wzór zaświadczenia o odbyciu praktyki stanowi załącznik nr 5 do niniejszego zarządzenia.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wzór informacji o osiągniętych efektach uczenia się wraz z oceną końcową stanowi załącznik nr 6 do niniejszego zarządzenia.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Do zaliczania praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Uznanie pracy zawodowej w poczet praktyki odbywa się na pisemny wniosek studenta złożony do dziekana za pośrednictwem kierownika praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wraz z wnioskiem o uznanie pracy zawodowej w poczet praktyki student przedkłada oświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą zawodową potwierdzone przez bezpośredniego przełożonego w miejscu pracy.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Ubiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "doświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku, gdy okres doświadczenia zawodowego jest krótszy od obowiązującego wymiaru praktyki, student może się ubiegać o zaliczenie części praktyki.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Decyzje w sprawie zaliczenia praktyki zrealizowanej w sposób, o którym mowa w ust. 1 podejmuje dziekan na podstawie przedłożonego przez studenta zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej oraz informacji o osiągniętych efektach uczenia się wraz z oceną końcową.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Wzór zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej stanowi załącznik nr 7 do niniejszego zarządzenia.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Do uznania stażu zawodowego w poczet praktyki przepisy ust. 1-6 stosuje się odpowiednio.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Praktyka odbywana w trakcie nauki w szkole średniej nie może być podstawą do zaliczenia praktyki przewidzianej programem studiów.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Praktyka odbyta na studiach pierwszego stopnia nie może być podstawą zaliczenia praktyki na studiach drugiego stopnia.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Organizacja praktyk nieobowiązkowych",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dopuszcza się możliwość odbywania przez studentów praktyk nieobowiązkowych, nieujętych w obowiązującym dla danego kierunku programie studiów.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Decyzję w sprawie realizacji praktyk nieobowiązkowych podejmuje dziekan.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zasady odbywania, formę oraz zakres praktyk nieobowiązkowych ustala wydziałowy kierownik praktyk w uzgodnieniu z dziekanem.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku realizacji praktyki nieobowiązkowej koszty ubezpieczenia od następstw nieszczęśliwych wypadków pokrywa student.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Postanowienia końcowe",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dokumentacja z przebiegu praktyk, w tym w szczególności umowy trójstronne jest archiwizowana zgodnie z obowiązującą w tym zakresie instrukcją kancelaryjną.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dokumentacja jest archiwizowana przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku po zakończeniu danego roku akademickiego i zaliczeniu praktyk.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zaświadczenie o odbyciu praktyki oraz informacja o osiągniętych efektach uczenia się wraz z oceną końcową są przechowywane w teczce akt osobowych studenta.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku uznania pracy zawodowej w poczet praktyki w teczce akt osobowych jest przechowywana dokumentacja stanowiąca podstawę zaliczenia w szczególności informacja o osiągniętych efektach uczenia się wraz z oceną końcową oraz zaświadczenie o odbyciu praktyki w ramach wykonywanej pracy zawodowej.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "Zasady kierowania na badania lekarskie studentów odbywających praktyki określa zarządzenie rektora.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wydawanie skierowań na praktyki jest obowiązkowe w przypadku praktyk przewidzianych do realizacji w roku akademickim 2021/2022 i w latach następnych z zastrzeżeniem ust. 2.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Włączanie do dokumentacji z przebiegu studiów oświadczenia w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą zawodową jest obowiązkowe od dnia wejścia w życie niniejszego zarządzenia.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wydziały nie później niż do dnia 30 kwietnia 2021 roku dostosują strukturę organizacyjną w zakresie kierowania praktykami do wymagań określonych w § 4 ust. 1-2, 4-6.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Do ustalenia wynagrodzenia za kierowanie praktykami stosuje się zasady określone w Regulaminie wynagradzania pracowników Politechniki Rzeszowskiej, przy czym wynagrodzenie dla kierownika praktyk dla kierunku jest obliczane na podstawie stawek określonych dla opiekuna praktyk.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "Realizację postanowień niniejszego zarządzenia powierzam dziekanom, a nadzór prorektorowi ds. kształcenia.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Traci moc Zarządzenie nr 54/2019 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 20 listopada 2019 r. w sprawie zasad organizacji praktyk zawodowych dla studentów Politechniki Rzeszowskiej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 8,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do zarządzenia nr 39/2021",
+   "page": 9,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………\n(pieczęć uczelni)\nSkierowanie na praktyki zawodowe\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza wnosi o wyrażenie zgody na odbycie\nprzez Panią/Pana ………………………………………………………………...….……….….\nstudentkę/studenta wydziału, kierunku, roku studiów,\n…………………………………………………………………………………………...………\nnr albumu …………………………………………………………………………………….…\npraktyki zawodowej w .................................................................................................................\nw wymiarze (tygodnie/godziny) ………………w terminie ………………………………........\nPolitechnika Rzeszowska wnosi o potwierdzenie możliwości osiągnięcia określonych\nw programie studiów efektów uczenia się oraz wyznaczenie opiekuna na czas realizacji\npraktyki zawodowej.\nWykaz efektów uczenia się w zakresie wiedzy, umiejętności i kompetencji społecznych\nokreślonych w programie studiów dla zajęć praktyka zawodowa*:",
+      "page": 9,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "………………..",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "………………..",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "……………….. ……………………………………. Podpis wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku Uwaga: w przypadku kierowania do jednego miejsca odbywania praktyki więcej niż jednego studenta każdy z nich otrzymuje odrębne skierowanie. * - nie dotyczy praktyk nieobowiązkowych.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do zarządzenia nr 39/2021",
+   "page": 10,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………\n(pieczęć zakładu pracy)\nOświadczenie w sprawie przyjęcia studenta na praktyki zawodowe\nWyrażam zgodę na odbycie przez Panią/Pana…………………………………………………\nstudentkę/studenta wydziału, kierunku, roku studiów\n……………………………………………………………………………………………...……\nnr albumu………………………………………………………………………………………..\npraktyki w ………………………………………………….…………………………………...\nw wymiarze (tygodnie/godziny)………………………………………………………...………\nPotwierdzam, że w trakcie praktyki student ma możliwość osiągnięcia przedłożonych wraz\nze skierowaniem efektów uczenia się.\nOpiekunem studenta będzie: Pani/Pan .........................................................................................\nKlauzula informacyjna dla reprezentantów, pracowników oraz współpracowników Zakładu\nPracy znajduje się na stronie internetowej Inspektoratu Ochrony Danych Osobowych\nPolitechniki Rzeszowskiej (iodo.prz.edu.pl) w zakładce RODO.\n……………………………………………………\nPodpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do zarządzenia nr 39/2021",
+   "page": 11,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UMOWA Nr …./[rok]/[symbol wydziału]\nW SPRAWIE ORGANIZACJI PRAKTYKI ZAWODOWEJ\nZawarta dnia .................................. w …………………………………………... pomiędzy:",
+      "page": 11,
+      "children": [
+       {
+        "kind": "litera",
+        "number": "a",
+        "title": "",
+        "text": "Politechniką Rzeszowską im. Ignacego Łukasiewicza w Rzeszowie, al. Powstańców Warszawy 12, 35-959 Rzeszów, NIP: 8130266999, REGON: 000001749, reprezentowaną przez: ...................................................................... - Wydziałowego Kierownika Praktyk Wydziału/Kierownika praktyk dla kierunku ........................................................................ działającego na podstawie pełnomocnictwa Rektora a",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "b",
+        "title": "",
+        "text": ".........................................................................................................................................., (nazwa zakładu pracy) z siedzibą ................................................................................................................................................, (adres zakładu pracy) NIP ........................................, REGON ........................................, zwanym dalej „Zakładem Pracy”, reprezentowanym przez Dyrektora (Kierownika, Prezesa, Właściciela) lub upoważnionego w tej sprawie pracownika: ........................................................................................................................................ (imię i nazwisko, stanowisko przedstawiciela Zakładu Pracy) oraz",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "c",
+        "title": "",
+        "text": "Panem/Panią…………………..………………………………………………………… studentem/studentką Wydziału ........................................................................................ Politechniki Rzeszowskiej kierunek ........................................................................................................................... Nr albumu ............................................ zwanym/zwaną w dalszej części umowy „Praktykantem”, zwanymi dalej łącznie „Stronami” o następującej treści:",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 12,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Politechnika Rzeszowska kieruje do Zakładu Pracy Praktykanta w celu odbycia przez niego praktyk zawodowych organizowanych w ramach programu studiów, Praktykant zobowiązuje się do odbycia praktyki w Zakładzie Pracy, a Zakład Pracy zobowiązuje się do przyjęcia Praktykanta i umożliwienia mu odbycia praktyki.",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zakład Pracy zobowiązuje się przyjąć Praktykanta na praktykę w okresie od .…....……….... do …………….........",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Strony wskazują miejsce wykonywania praktyki: ………………………......................………",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zakład Pracy zobowiązuje się do sprawowania nadzoru nad Praktykantem oraz zapewnienia warunków niezbędnych do przeprowadzenia praktyki, a w szczególności:",
+        "page": 12,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zapewnienia odpowiednich stanowisk pracy, pomieszczeń, warsztatów, urządzeń, narzędzi i materiałów zgodnych z programem praktyki;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zapoznania Praktykanta z zakładowym regulaminem pracy, oraz przepisami o ochronie tajemnicy państwowej i służbowej;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "przeprowadzenia szkolenia instruktażu ogólnego oraz instruktażu stanowiskowego w zakresie bezpieczeństwa i higieny pracy (Rozporządzenie Ministra Gospodarki i Pracy z dnia 27 lipca 2004 r. w sprawie szkolenia w dziedzinie bezpieczeństwa i higieny pracy Dz. U. z 2004 r. Nr 180, poz. 1860 z późn. zm.);",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zapewnienia Praktykantowi na czas odbywania praktyki odzieży roboczej i ochronnej oraz sprzętu ochrony osobistej, przewidzianych w przepisach o bezpieczeństwie i higienie pracy;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "nadzoru nad wykonaniem zadań wynikających z ramowego programu praktyki;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "umożliwienia Praktykantowi korzystania z biblioteki zakładowej oraz innych źródeł informacji potrzebnych do realizacji programu praktyki;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "wydania Praktykantowi (po zakończeniu praktyki) zaświadczenia o odbyciu praktyki.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Politechnika Rzeszowska zobowiązuje się do:",
+        "page": 12,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "opracowania w porozumieniu z Zakładem Pracy ramowego programu praktyki;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "sprawowania nadzoru dydaktycznego nad przebiegiem praktyki;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zapoznania Praktykanta z programem praktyki oraz uprawnieniami i obowiązkami praktykantów.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Praktykant zobowiązuje się do:",
+        "page": 12,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "odbycia praktyki w miejscu oraz zgodnie z zasadami i programem określonymi przez Zakład Pracy, używając do tego materiałów i narzędzi powierzonych przez Zakład Pracy,",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "bezwzględnego przestrzegania obowiązujących w Zakładzie Pracy przepisów związanych z organizacją pracy, przepisów i zasad BHP i ochrony przeciwpożarowej oraz innych przepisów (w tym regulaminów - ze szczególnym uwzględnieniem regulaminu pracy – oraz zasad obowiązujących w Zakładzie Pracy), których przestrzeganie jest niezbędne do odbycia praktyki, a także obowiązujących przepisów prawa,",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "c",
+          "title": "",
+          "text": "rzetelnego wywiązywania się z powierzonych obowiązków zgodnie z poleceniami przełożonych.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Inne dodatkowe ustalenia:",
+        "page": 13,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "........................................................................................................................................ ..............................................................................................................................................",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "........................................................................................................................................ .............................................................................................................................................",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "........................................................................................................................................ ..............................................................................................................................................",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "........................................................................................................................................ ..............................................................................................................................................",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Rozwiązanie umowy może nastąpić w następujących przypadkach:",
+      "page": 13,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "naruszenia przez Praktykanta podstawowych obowiązków określonych w § 1 ust. 6,",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "nierealizowaniu przez Zakład Pracy warunków i programu praktyki,",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "za porozumieniem stron.",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Osobami wyznaczonymi do koordynacji działań wynikających z postanowień niniejszej Umowy są: Ze strony Politechniki Rzeszowskiej: ................................................................................... Ze strony Zakładu Pracy: ...................................................................................................... Klauzula informacyjna dla reprezentantów, pracowników oraz współpracowników Zakładu Pracy znajduje się na stronie internetowej Inspektoratu Ochrony Danych Osobowych Politechniki Rzeszowskiej (iodo.prz.edu.pl) w zakładce RODO.",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "O każdej zmianie wyznaczonych w ust. 1 osób Strony będą się niezwłocznie informować na piśmie.",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W sprawach nieuregulowanych niniejszą umową mają zastosowanie odpowiednie przepisy Kodeksu Cywilnego.",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wszelkie zmiany niniejszej umowy wymagają zachowania formy pisemnej pod rygorem nieważności.",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Ewentualne spory mogące powstać w wyniku wykonywania postanowień Umowy będą rozstrzygane polubownie. W przypadku braku porozumienia spór będzie podlegał rozstrzygnięciu przez sąd właściwy dla siedziby Politechniki Rzeszowskiej.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Umowę sporządzono w trzech jednobrzmiących egzemplarzach, po jednym dla każdej ze Stron. .................................................................... .................................................................... ...................................................................... Podpis Praktykanta Podpis Rektora Podpis Dyrektora Zakładu Pracy lub osoby upoważnionej lub osoby upoważnionej",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do zarządzenia nr 39/2021",
+   "page": 15,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………\n(pieczęć zakładu pracy)\nOświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku\nz wykonywaną pracą zawodową\nPotwierdzam, że w trakcie wykonywania pracy zawodowej w …………………………….\nPani/Pan …………………… studentka/student wydziału, kierunku, roku studiów, nr albumu\n……………………………………………………………………………………………...……\nosiąga przedłożone wraz ze skierowaniem efekty uczenia się.\n……………………………………………………\nPodpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal5",
+   "heading": "Załącznik nr 5 do zarządzenia nr 39/2021",
+   "page": 16,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………\n(pieczęć zakładu pracy)\nZAŚWIADCZENIE\no odbyciu praktyki zawodowej\nZaświadcza się, że Pani/Pan .........................................................................................................\nnr albumu …………......…………………………………….............…… student Politechniki\nRzeszowskiej im. Ignacego Łuksiewicza odbył w naszym zakładzie pracy praktykę\nzawodową w okresie od ....................................... do ....................................... .\nPraktyka odbywała się na podstawie skierowania z Uczelni.\nPodczas praktyki student zapoznał się z następującymi zagadnieniami związanymi\nz kierunkiem jego studiów:\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\nPonadto został zapoznany z prawami i obowiązkami pracownika wynikającymi z umowy\no pracę (zgodnymi z obowiązującymi przepisami prawnymi), oraz z zasadami organizacji\ni zarządzania stosowanym zakładzie.\n……………………………………………………\nData i podpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal6",
+   "heading": "Załącznik nr 6 do zarządzenia nr 39/2021",
+   "page": 17,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informacja o efektach uczenia się\nw zakresie wiedzy, umiejętności i kompetencji społecznych\nokreślonych w programie studiów dla zajęć praktyka zawodowa\nEfekty uczenia się w zakresie wiedzy, umiejętności\ni kompetencji społecznych1\nOsiągnięcie efektów\nuczenia się2\nTak Nie\n......................................................................\nPodpis Dyrektora Zakładu Pracy\nlub osoby upoważnionej\nOcena końcowa …………………………\n......................................................................\nPodpis wydziałowego kierownika praktyk lub\nkierownika praktyk dla kierunku lub dziekana\n1 wypełnia wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku\n2 wypełnia osoba odpowiedzialna za realizację praktyk ze strony zakładu pracy",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal7",
+   "heading": "Załącznik nr 7 do zarządzenia nr 39/2021",
+   "page": 18,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………\n(pieczęć zakładu pracy)\nZAŚWIADCZENIE\no odbyciu praktyki w ramach wykonywanej pracy zawodowej\nZaświadcza się, że Pani/Pan .........................................................................................................\nnr albumu …………......…………………………………….............…… student Politechniki\nRzeszowskiej im. Ignacego Łuksiewicza odbył w naszym zakładzie pracy praktykę\nwykonując pracę zawodową w okresie od .................................... do ................................... .\nPraktyka odbywała się na podstawie skierowania z Uczelni.\nPodczas praktyki student zapoznał się z następującymi zagadnieniami związanymi\nz kierunkiem jego studiów:\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n……………………………………………………\nData i podpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+      "page": 18,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal8",
+   "heading": "Załącznik nr 8 do zarządzenia nr 39/2021",
+   "page": 19,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………..………………\n(imię i nazwisko)\n…………………………..…………\n(wydział/kierunek/stopień i forma studiów)\n…………………….………………\n(nr albumu)\nWnioskuję o objęcie mnie przez Politechnikę Rzeszowską ubezpieczeniem od następstw\nnieszczęśliwych wypadków w związku z odbywaniem w terminie od …………. do\n………………………………… praktyki zawodowej w …………………………………..….\nW związku z obowiązkiem odbycia praktyk studenckich oraz możliwością pokrycia przez\nPolitechnikę Rzeszowską kosztów ubezpieczenia mnie od następstw nieszczęśliwych\nwypadków, WYRAŻAM ZGODĘ na udostępnienie towarzystwu ubezpieczeniowemu\n[nazwa towarzystwa ubezpieczeniowego] moich danych osobowych w zakresie: imię\n(imiona), nazwisko, nr albumu, okres odbywania praktyki [należy wymienić wszystkie dane,\nktóre zostaną udostępnione], w celu ubezpieczenia mnie w ww. towarzystwie od następstw\nnieszczęśliwych wypadków w okresie realizacji praktyki.\nJednocześnie PRZYJMUJĘ DO WIADOMOŚCI, że posiadam prawo do cofnięcia zgody\nw dowolnym momencie, poprzez wysłanie żądania na adres korespondencyjny Politechniki\nRzeszowskiej im. Ignacego Łuksiewicza lub na adres poczty elektronicznej:\nxxxxxx@prz.edu.pl Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania,\nktórego dokonano na podstawie tej zgody przed jej wycofaniem.\n……………………………………………………\nData i podpis studenta",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Politechnika Rzeszowska organizuje przewidziane w programie studiów praktyki zawodowe, zwane dalej „praktykami”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Wymiar, zasady i formę odbywania praktyk oraz liczbę punktów ECTS, jaką student musi uzyskać w ramach tych praktyk określa program studiów, przy czym:\n1) w programie studiów o profilu praktycznym należy uwzględnić praktyki w wymiarze co najmniej:\na) 6 miesięcy – w przypadku studiów pierwszego stopnia,\nb) 3 miesięcy – w przypadku studiów drugiego stopnia;\n2) program studiów o profilu ogólnoakademickim może przewidywać realizację praktyk.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Student jest zobowiązany do odbycia praktyki w wymiarze, formie i na zasadach określonych w programie studiów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Nadzór nad procesem organizacji i realizacji praktyk na Uczelni sprawuje rektor, a na wydziale dziekan.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. Za organizację i dokumentację praktyk na wydziale odpowiadają wydziałowy kierownik praktyk i kierownicy praktyk dla kierunku według kompetencji określonych w § 5.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "1. Praktyki dla studiów o profilu praktycznym odbywają się w trakcie trwania roku akademickiego, jeżeli tak wynika z programu studiów, lub w miesiącach wakacyjnych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "2. Praktyki dla studiów o profilu ogólnoakademickim odbywają się w miesiącach wakacyjnych lub w trakcie trwania roku akademickiego, o ile ich organizacja nie zakłóci realizacji zajęć.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "3. Praktyki mogą się odbywać w krajowych lub zagranicznych jednostkach w szczególności w zakładach pracy, instytucjach publicznych, instytucjach naukowo-badawczych, zwanych również „miejscem odbywania praktyki”.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "4. Praktyki mogą się odbywać w jednostkach organizacyjnych Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "5. W miejscu odbywania praktyki student powinien wykonywać zadania, które są związane ze studiowanym kierunkiem i gwarantują uzyskanie efektów uczenia się określonych w programie studiów dla zajęć praktyka.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "6. W uzasadnionych przypadkach w poczet praktyki na zasadach określonych w § 9 może zostać uznana praca zawodowa lub staż zawodowy odbywany w trakcie studiów w kraju lub za granicą, o ile wykonywana praca zawodowa lub staż zawodowy są związane ze studiowanym kierunkiem i gwarantują uzyskanie efektów uczenia się określonych w programie studiów dla zajęć praktyka.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "1. Studenci mogą odbywać praktyki indywidualnie lub grupowo na podstawie skierowania z Uczelni. Wzór skierowania na praktyki zawodowe określa załącznik nr 1 do niniejszego zarządzenia. Skierowanie wydaje studentowi wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "2. Pracodawca wyraża zgodę na przyjęcie studenta na praktyki wypełniając oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe, którego wzór stanowi załącznik nr 2 do niniejszego zarządzenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "3. W przypadku wykonywania pracy zawodowej przez studenta pracodawca potwierdza możliwość osiągnięcia efektów uczenia się określonych dla praktyki wypełniając oświadczenie, którego wzór stanowi załącznik nr 4 do niniejszego zarządzenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "4. Praktyka odbywa się na podstawie zawartej przed rozpoczęciem praktyk umowy trójstronnej zawieranej pomiędzy Uczelnią, pracodawcą a studentem, której wzór stanowi załącznik nr 3 do niniejszego zarządzenia, zwanej dalej „umową trójstronną”.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "5. Umowa trójstronna jest zawierana przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku na podstawie pisemnego pełnomocnictwa udzielonego przez rektora.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "6. W przypadku uznania na zasadach określonych w § 9 pracy zawodowej w poczet praktyki umowy nie zawiera się.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "7. W uzasadnionych przypadkach, na wniosek zakładu pracy treść umowy trójstronnej może ulec zmianie. Zmieniona treść umowy trójstronnej wymaga zaopiniowania przez radcę prawnego i Inspektora Ochrony Danych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "1. Rektor na wniosek dziekana powołuje i odwołuje jednego dla danego wydziału wydziałowego kierownika praktyk oraz kierownika lub kierowników praktyk dla kierunku.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "2. Wydziałowym kierownikiem praktyk lub kierownikiem praktyk dla kierunku może być wyłącznie nauczyciel akademicki zatrudniony w grupie pracowników dydaktycznych lub badawczo - dydaktycznych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "3. W przypadku długotrwałej nieobecności wydziałowego kierownika praktyk albo kierownika praktyk dla kierunku, rektor na wniosek dziekana wyznacza jego zastępcę.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "4. Wydziałowy kierownik praktyk może być jednocześnie kierownikiem praktyk dla jednego kierunku. Łączenie funkcji wymaga zgody rektora.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "5. Dopuszcza się możliwość kierowania praktykami maksymalnie dwóch kierunków studiów. Zwiększenie liczby kierunków wymaga zgody rektora.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust6",
+   "segment": "",
+   "unit": "§ 4 ust. 6",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "6. Ramowy zakres obowiązków wydziałowego kierownika praktyk i kierownika praktyk dla kierunku określa dziekan, z uwzględnieniem w szczególności obowiązków, o których mowa w § 5 niniejszego zarządzenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust7",
+   "segment": "",
+   "unit": "§ 4 ust. 7",
+   "path": [
+    "Organizacja praktyk"
+   ],
+   "text": "7. Za kierowanie praktykami może być przyznane wynagrodzenie na zasadach określonych odrębnymi przepisami.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Obowiązki wydziałowego kierownika praktyk i kierownika praktyk dla kierunku"
+   ],
+   "text": "1. Wydziałowy kierownik praktyk, w szczególności:\n1) organizuje i koordynuje praktyki na wydziale;\n2) nawiązuje kontakty z zakładami pracy, instytucjami publicznymi oraz instytucjami naukowo-badawczymi w sprawie przyjęcia studentów na praktykę;\n3) na wniosek kierownika praktyk dla kierunku weryfikuje niestandardowe umowy praktyk we współpracy z radcą prawnym i Inspektorem Ochrony Danych;\n4) pośredniczy w kontaktach z kierownikami praktyk dla kierunku, a władzami wydziału i Uczelni;\n5) podpisuje umowy trójstronne z upoważnienia rektora;\n6) ustala zapotrzebowanie na miejsca w domu studenckim;\n7) prowadzi sprawy związane z ubezpieczeniem od następstw nieszczęśliwych wypadków;\n8) zalicza praktyki;\n9) przedkłada sprawozdania z przebiegu praktyk dziekanowi i prorektorowi ds. kształcenia;\n10) wykonuje inne bieżące zadania związane z realizacją praktyk w tym zlecone przez dziekana wydziału.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Obowiązki wydziałowego kierownika praktyk i kierownika praktyk dla kierunku"
+   ],
+   "text": "2. Kierownik praktyk dla kierunku, w szczególności:\n1) organizuje i koordynuje praktyki na danym kierunku, w tym organizuje spotkania informacyjne dla studentów;\n2) współpracuje z wydziałowym kierownikiem praktyk w nawiązywaniu kontaktów z zakładami pracy, instytucjami publicznymi oraz instytucjami naukowo-badawczymi w sprawie przyjęcia studentów na praktykę;\n3) współpracuje z kierownictwem zakładu pracy i wydziałowym kierownikiem praktyk w zakresie realizacji programu praktyki;\n4) sprawuje nadzór dydaktyczny oraz w uzasadnionych przypadkach może kontrolować przebieg praktyki w miejscu jej odbywania;\n5) kieruje studentów na badania lekarskie poprzez wydanie studentowi skierowania na badania, jeżeli są wymagane, na podstawie informacji z zakładu pracy;\n6) przygotowuje i podpisuje umowy trójstronne z upoważnienia rektora;\n7) uzupełnia wpisy w systemie USOS, w szczególności wymagane informacje dotyczące odbytej praktyki;\n8) zalicza praktyki;\n9) prowadzi dokumentację praktyk;\n10) przedkłada pisemne sprawozdanie z przebiegu praktyk wydziałowemu kierownikowi praktyk;\n11) wykonuje inne bieżące zadania związane z realizacją praktyk w tym zlecone przez dziekana wydziału.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Obowiązki wydziałowego kierownika praktyk i kierownika praktyk dla kierunku"
+   ],
+   "text": "3. Skierowanie na praktykę podpisuje wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Obowiązki studenta"
+   ],
+   "text": "1. Student jest zobowiązany w szczególności do:\n1) uczestniczenia w spotkaniach organizacyjnych dla praktykantów;\n2) wyboru miejsca odbywania praktyki;\n3) uzyskania zgody kierownika praktyk dla kierunku na realizację praktyki w wybranym miejscu;\n4) uzyskania zgody dziekana na uznanie w poczet praktyki pracy zawodowej lub stażu;\n5) terminowego dostarczenia dokumentów wymaganych do odbycia praktyki w szczególności skierowania, umowy, zaświadczeń;\n6) realizacji wszystkich zadań wynikających z programu praktyki;\n7) rzetelnego wywiązywania się z powierzonych obowiązków w miejscu odbywania praktyki;\n8) utrzymania stałego kontaktu z kierownikiem praktyk dla kierunku, w tym zgłaszania odstępstw i nieprawidłowości w procesie realizacji praktyki;\n9) złożenia w wymaganym terminie kompletu dokumentów potwierdzających odbycie praktyki.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Finansowanie praktyk"
+   ],
+   "text": "1. Uczelnia nie pokrywa kosztów związanych z organizacją praktyk w tym wyżywienia, zakwaterowania oraz dojazdu.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Finansowanie praktyk"
+   ],
+   "text": "2. Student nie otrzymuje ze strony Uczelni wynagrodzenia za odbywanie praktyki.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Finansowanie praktyk"
+   ],
+   "text": "3. Uczelnia ze środków przeznaczonych na utrzymanie i rozwój potencjału dydaktycznego może, na pisemny wniosek studenta mającego odbyć praktykę, pokrywać koszty ubezpieczenia od następstw nieszczęśliwych wypadków w okresie realizacji praktyki. Wzór wniosku stanowi załącznik nr 8 do zarządzenia.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "1. Jeżeli praktyka stanowi element programu studiów to podlega obowiązkowemu zaliczeniu.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "2. Warunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań wyznaczonych przez osobę odpowiedzialną za realizację praktyki w miejscu jej odbywania.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "3. Zaliczenia praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku na podstawie przedłożonego przez studenta zaświadczenia o odbyciu praktyki, zwanym dalej „zaświadczeniem o odbyciu praktyki” oraz informacji o osiągniętych efektach uczenia się i oceny końcowej zwanej dalej „informacją o osiągniętych efektach uczenia się wraz z oceną końcową”.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "4. Wzór zaświadczenia o odbyciu praktyki stanowi załącznik nr 5 do niniejszego zarządzenia.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "5. Wzór informacji o osiągniętych efektach uczenia się wraz z oceną końcową stanowi załącznik nr 6 do niniejszego zarządzenia.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust6",
+   "segment": "",
+   "unit": "§ 8 ust. 6",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "6. Do zaliczania praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "1. Uznanie pracy zawodowej w poczet praktyki odbywa się na pisemny wniosek studenta złożony do dziekana za pośrednictwem kierownika praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "2. Wraz z wnioskiem o uznanie pracy zawodowej w poczet praktyki student przedkłada oświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą zawodową potwierdzone przez bezpośredniego przełożonego w miejscu pracy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "3. Ubiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:\n1) doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;\n2) doświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust4",
+   "segment": "",
+   "unit": "§ 9 ust. 4",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "4. W przypadku, gdy okres doświadczenia zawodowego jest krótszy od obowiązującego wymiaru praktyki, student może się ubiegać o zaliczenie części praktyki.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust5",
+   "segment": "",
+   "unit": "§ 9 ust. 5",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "5. Decyzje w sprawie zaliczenia praktyki zrealizowanej w sposób, o którym mowa w ust. 1 podejmuje dziekan na podstawie przedłożonego przez studenta zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej oraz informacji o osiągniętych efektach uczenia się wraz z oceną końcową.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust6",
+   "segment": "",
+   "unit": "§ 9 ust. 6",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "6. Wzór zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej stanowi załącznik nr 7 do niniejszego zarządzenia.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust7",
+   "segment": "",
+   "unit": "§ 9 ust. 7",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "7. Do uznania stażu zawodowego w poczet praktyki przepisy ust. 1-6 stosuje się odpowiednio.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "1. Praktyka odbywana w trakcie nauki w szkole średniej nie może być podstawą do zaliczenia praktyki przewidzianej programem studiów.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Zasady zaliczania praktyk"
+   ],
+   "text": "2. Praktyka odbyta na studiach pierwszego stopnia nie może być podstawą zaliczenia praktyki na studiach drugiego stopnia.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Organizacja praktyk nieobowiązkowych"
+   ],
+   "text": "1. Dopuszcza się możliwość odbywania przez studentów praktyk nieobowiązkowych, nieujętych w obowiązującym dla danego kierunku programie studiów.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Organizacja praktyk nieobowiązkowych"
+   ],
+   "text": "2. Decyzję w sprawie realizacji praktyk nieobowiązkowych podejmuje dziekan.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Organizacja praktyk nieobowiązkowych"
+   ],
+   "text": "3. Zasady odbywania, formę oraz zakres praktyk nieobowiązkowych ustala wydziałowy kierownik praktyk w uzgodnieniu z dziekanem.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [
+    "Organizacja praktyk nieobowiązkowych"
+   ],
+   "text": "4. W przypadku realizacji praktyki nieobowiązkowej koszty ubezpieczenia od następstw nieszczęśliwych wypadków pokrywa student.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "1. Dokumentacja z przebiegu praktyk, w tym w szczególności umowy trójstronne jest archiwizowana zgodnie z obowiązującą w tym zakresie instrukcją kancelaryjną.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "2. Dokumentacja jest archiwizowana przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku po zakończeniu danego roku akademickiego i zaliczeniu praktyk.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "3. Zaświadczenie o odbyciu praktyki oraz informacja o osiągniętych efektach uczenia się wraz z oceną końcową są przechowywane w teczce akt osobowych studenta.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "4. W przypadku uznania pracy zawodowej w poczet praktyki w teczce akt osobowych jest przechowywana dokumentacja stanowiąca podstawę zaliczenia w szczególności informacja o osiągniętych efektach uczenia się wraz z oceną końcową oraz zaświadczenie o odbyciu praktyki w ramach wykonywanej pracy zawodowej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§13",
+   "segment": "",
+   "unit": "§ 13",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "Zasady kierowania na badania lekarskie studentów odbywających praktyki określa zarządzenie rektora.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§14/ust1",
+   "segment": "",
+   "unit": "§ 14 ust. 1",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "1. Wydawanie skierowań na praktyki jest obowiązkowe w przypadku praktyk przewidzianych do realizacji w roku akademickim 2021/2022 i w latach następnych z zastrzeżeniem ust. 2.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§14/ust2",
+   "segment": "",
+   "unit": "§ 14 ust. 2",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "2. Włączanie do dokumentacji z przebiegu studiów oświadczenia w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą zawodową jest obowiązkowe od dnia wejścia w życie niniejszego zarządzenia.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§14/ust3",
+   "segment": "",
+   "unit": "§ 14 ust. 3",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "3. Wydziały nie później niż do dnia 30 kwietnia 2021 roku dostosują strukturę organizacyjną w zakresie kierowania praktykami do wymagań określonych w § 4 ust. 1-2, 4-6.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§14/ust4",
+   "segment": "",
+   "unit": "§ 14 ust. 4",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "4. Do ustalenia wynagrodzenia za kierowanie praktykami stosuje się zasady określone w Regulaminie wynagradzania pracowników Politechniki Rzeszowskiej, przy czym wynagrodzenie dla kierownika praktyk dla kierunku jest obliczane na podstawie stawek określonych dla opiekuna praktyk.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§15",
+   "segment": "",
+   "unit": "§ 15",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "Realizację postanowień niniejszego zarządzenia powierzam dziekanom, a nadzór prorektorowi ds. kształcenia.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§16/ust1",
+   "segment": "",
+   "unit": "§ 16 ust. 1",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "1. Traci moc Zarządzenie nr 54/2019 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 20 listopada 2019 r. w sprawie zasad organizacji praktyk zawodowych dla studentów Politechniki Rzeszowskiej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§16/ust2",
+   "segment": "",
+   "unit": "§ 16 ust. 2",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "2. Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do zarządzenia nr 39/2021"
+   ],
+   "text": "………………………………\n(pieczęć uczelni)\nSkierowanie na praktyki zawodowe\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza wnosi o wyrażenie zgody na odbycie\nprzez Panią/Pana ………………………………………………………………...….……….….\nstudentkę/studenta wydziału, kierunku, roku studiów,\n…………………………………………………………………………………………...………\nnr albumu …………………………………………………………………………………….…\npraktyki zawodowej w .................................................................................................................\nw wymiarze (tygodnie/godziny) ………………w terminie ………………………………........\nPolitechnika Rzeszowska wnosi o potwierdzenie możliwości osiągnięcia określonych\nw programie studiów efektów uczenia się oraz wyznaczenie opiekuna na czas realizacji\npraktyki zawodowej.\nWykaz efektów uczenia się w zakresie wiedzy, umiejętności i kompetencji społecznych\nokreślonych w programie studiów dla zajęć praktyka zawodowa*:\n1. ………………..\n2. ………………..\n3. ……………….. ……………………………………. Podpis wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku Uwaga: w przypadku kierowania do jednego miejsca odbywania praktyki więcej niż jednego studenta każdy z nich otrzymuje odrębne skierowanie. * - nie dotyczy praktyk nieobowiązkowych.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do zarządzenia nr 39/2021"
+   ],
+   "text": "………………………………\n(pieczęć zakładu pracy)\nOświadczenie w sprawie przyjęcia studenta na praktyki zawodowe\nWyrażam zgodę na odbycie przez Panią/Pana…………………………………………………\nstudentkę/studenta wydziału, kierunku, roku studiów\n……………………………………………………………………………………………...……\nnr albumu………………………………………………………………………………………..\npraktyki w ………………………………………………….…………………………………...\nw wymiarze (tygodnie/godziny)………………………………………………………...………\nPotwierdzam, że w trakcie praktyki student ma możliwość osiągnięcia przedłożonych wraz\nze skierowaniem efektów uczenia się.\nOpiekunem studenta będzie: Pani/Pan .........................................................................................\nKlauzula informacyjna dla reprezentantów, pracowników oraz współpracowników Zakładu\nPracy znajduje się na stronie internetowej Inspektoratu Ochrony Danych Osobowych\nPolitechniki Rzeszowskiej (iodo.prz.edu.pl) w zakładce RODO.\n……………………………………………………\nPodpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "zal3/tekst1",
+   "segment": "zal3",
+   "unit": "zal3 tekst 1",
+   "path": [],
+   "text": "UMOWA Nr …./[rok]/[symbol wydziału]\nW SPRAWIE ORGANIZACJI PRAKTYKI ZAWODOWEJ\nZawarta dnia .................................. w …………………………………………... pomiędzy:\na) Politechniką Rzeszowską im. Ignacego Łukasiewicza w Rzeszowie, al. Powstańców Warszawy 12, 35-959 Rzeszów, NIP: 8130266999, REGON: 000001749, reprezentowaną przez: ...................................................................... - Wydziałowego Kierownika Praktyk Wydziału/Kierownika praktyk dla kierunku ........................................................................ działającego na podstawie pełnomocnictwa Rektora a\nb) .........................................................................................................................................., (nazwa zakładu pracy) z siedzibą ................................................................................................................................................, (adres zakładu pracy) NIP ........................................, REGON ........................................, zwanym dalej „Zakładem Pracy”, reprezentowanym przez Dyrektora (Kierownika, Prezesa, Właściciela) lub upoważnionego w tej sprawie pracownika: ........................................................................................................................................ (imię i nazwisko, stanowisko przedstawiciela Zakładu Pracy) oraz\nc) Panem/Panią…………………..………………………………………………………… studentem/studentką Wydziału ........................................................................................ Politechniki Rzeszowskiej kierunek ........................................................................................................................... Nr albumu ............................................ zwanym/zwaną w dalszej części umowy „Praktykantem”, zwanymi dalej łącznie „Stronami” o następującej treści:",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust1",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 1",
+   "path": [],
+   "text": "1. Politechnika Rzeszowska kieruje do Zakładu Pracy Praktykanta w celu odbycia przez niego praktyk zawodowych organizowanych w ramach programu studiów, Praktykant zobowiązuje się do odbycia praktyki w Zakładzie Pracy, a Zakład Pracy zobowiązuje się do przyjęcia Praktykanta i umożliwienia mu odbycia praktyki.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust2",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 2",
+   "path": [],
+   "text": "2. Zakład Pracy zobowiązuje się przyjąć Praktykanta na praktykę w okresie od .…....……….... do …………….........",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust3",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 3",
+   "path": [],
+   "text": "3. Strony wskazują miejsce wykonywania praktyki: ………………………......................………",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust4",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 4",
+   "path": [],
+   "text": "4. Zakład Pracy zobowiązuje się do sprawowania nadzoru nad Praktykantem oraz zapewnienia warunków niezbędnych do przeprowadzenia praktyki, a w szczególności:\n1) zapewnienia odpowiednich stanowisk pracy, pomieszczeń, warsztatów, urządzeń, narzędzi i materiałów zgodnych z programem praktyki;\n2) zapoznania Praktykanta z zakładowym regulaminem pracy, oraz przepisami o ochronie tajemnicy państwowej i służbowej;\n3) przeprowadzenia szkolenia instruktażu ogólnego oraz instruktażu stanowiskowego w zakresie bezpieczeństwa i higieny pracy (Rozporządzenie Ministra Gospodarki i Pracy z dnia 27 lipca 2004 r. w sprawie szkolenia w dziedzinie bezpieczeństwa i higieny pracy Dz. U. z 2004 r. Nr 180, poz. 1860 z późn. zm.);\n4) zapewnienia Praktykantowi na czas odbywania praktyki odzieży roboczej i ochronnej oraz sprzętu ochrony osobistej, przewidzianych w przepisach o bezpieczeństwie i higienie pracy;\n5) nadzoru nad wykonaniem zadań wynikających z ramowego programu praktyki;\n6) umożliwienia Praktykantowi korzystania z biblioteki zakładowej oraz innych źródeł informacji potrzebnych do realizacji programu praktyki;\n7) wydania Praktykantowi (po zakończeniu praktyki) zaświadczenia o odbyciu praktyki.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust5",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 5",
+   "path": [],
+   "text": "5. Politechnika Rzeszowska zobowiązuje się do:\n1) opracowania w porozumieniu z Zakładem Pracy ramowego programu praktyki;\n2) sprawowania nadzoru dydaktycznego nad przebiegiem praktyki;\n3) zapoznania Praktykanta z programem praktyki oraz uprawnieniami i obowiązkami praktykantów.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust6",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 6",
+   "path": [],
+   "text": "6. Praktykant zobowiązuje się do:\na) odbycia praktyki w miejscu oraz zgodnie z zasadami i programem określonymi przez Zakład Pracy, używając do tego materiałów i narzędzi powierzonych przez Zakład Pracy,\nb) bezwzględnego przestrzegania obowiązujących w Zakładzie Pracy przepisów związanych z organizacją pracy, przepisów i zasad BHP i ochrony przeciwpożarowej oraz innych przepisów (w tym regulaminów - ze szczególnym uwzględnieniem regulaminu pracy – oraz zasad obowiązujących w Zakładzie Pracy), których przestrzeganie jest niezbędne do odbycia praktyki, a także obowiązujących przepisów prawa,\nc) rzetelnego wywiązywania się z powierzonych obowiązków zgodnie z poleceniami przełożonych.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/§1/ust7",
+   "segment": "zal3",
+   "unit": "zal3 § 1 ust. 7",
+   "path": [],
+   "text": "7. Inne dodatkowe ustalenia:\n1) ........................................................................................................................................ ..............................................................................................................................................\n2) ........................................................................................................................................ .............................................................................................................................................\n3) ........................................................................................................................................ ..............................................................................................................................................\n4) ........................................................................................................................................ ..............................................................................................................................................",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "zal3/§2",
+   "segment": "zal3",
+   "unit": "zal3 § 2",
+   "path": [],
+   "text": "Rozwiązanie umowy może nastąpić w następujących przypadkach:\n1) naruszenia przez Praktykanta podstawowych obowiązków określonych w § 1 ust. 6,\n2) nierealizowaniu przez Zakład Pracy warunków i programu praktyki,\n3) za porozumieniem stron.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "zal3/§3/ust1",
+   "segment": "zal3",
+   "unit": "zal3 § 3 ust. 1",
+   "path": [],
+   "text": "1. Osobami wyznaczonymi do koordynacji działań wynikających z postanowień niniejszej Umowy są: Ze strony Politechniki Rzeszowskiej: ................................................................................... Ze strony Zakładu Pracy: ...................................................................................................... Klauzula informacyjna dla reprezentantów, pracowników oraz współpracowników Zakładu Pracy znajduje się na stronie internetowej Inspektoratu Ochrony Danych Osobowych Politechniki Rzeszowskiej (iodo.prz.edu.pl) w zakładce RODO.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "zal3/§3/ust2",
+   "segment": "zal3",
+   "unit": "zal3 § 3 ust. 2",
+   "path": [],
+   "text": "2. O każdej zmianie wyznaczonych w ust. 1 osób Strony będą się niezwłocznie informować na piśmie.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "zal3/§4/ust1",
+   "segment": "zal3",
+   "unit": "zal3 § 4 ust. 1",
+   "path": [],
+   "text": "1. W sprawach nieuregulowanych niniejszą umową mają zastosowanie odpowiednie przepisy Kodeksu Cywilnego.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "zal3/§4/ust2",
+   "segment": "zal3",
+   "unit": "zal3 § 4 ust. 2",
+   "path": [],
+   "text": "2. Wszelkie zmiany niniejszej umowy wymagają zachowania formy pisemnej pod rygorem nieważności.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "zal3/§5",
+   "segment": "zal3",
+   "unit": "zal3 § 5",
+   "path": [],
+   "text": "Ewentualne spory mogące powstać w wyniku wykonywania postanowień Umowy będą rozstrzygane polubownie. W przypadku braku porozumienia spór będzie podlegał rozstrzygnięciu przez sąd właściwy dla siedziby Politechniki Rzeszowskiej.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "zal3/§6",
+   "segment": "zal3",
+   "unit": "zal3 § 6",
+   "path": [],
+   "text": "Umowę sporządzono w trzech jednobrzmiących egzemplarzach, po jednym dla każdej ze Stron. .................................................................... .................................................................... ...................................................................... Podpis Praktykanta Podpis Rektora Podpis Dyrektora Zakładu Pracy lub osoby upoważnionej lub osoby upoważnionej",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do zarządzenia nr 39/2021"
+   ],
+   "text": "………………………………\n(pieczęć zakładu pracy)\nOświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku\nz wykonywaną pracą zawodową\nPotwierdzam, że w trakcie wykonywania pracy zawodowej w …………………………….\nPani/Pan …………………… studentka/student wydziału, kierunku, roku studiów, nr albumu\n……………………………………………………………………………………………...……\nosiąga przedłożone wraz ze skierowaniem efekty uczenia się.\n……………………………………………………\nPodpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "zal5/fragment1",
+   "segment": "zal5",
+   "unit": "zal5 fragment 1",
+   "path": [
+    "Załącznik nr 5 do zarządzenia nr 39/2021"
+   ],
+   "text": "………………………………\n(pieczęć zakładu pracy)\nZAŚWIADCZENIE\no odbyciu praktyki zawodowej\nZaświadcza się, że Pani/Pan .........................................................................................................\nnr albumu …………......…………………………………….............…… student Politechniki\nRzeszowskiej im. Ignacego Łuksiewicza odbył w naszym zakładzie pracy praktykę\nzawodową w okresie od ....................................... do ....................................... .\nPraktyka odbywała się na podstawie skierowania z Uczelni.\nPodczas praktyki student zapoznał się z następującymi zagadnieniami związanymi\nz kierunkiem jego studiów:\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\nPonadto został zapoznany z prawami i obowiązkami pracownika wynikającymi z umowy\no pracę (zgodnymi z obowiązującymi przepisami prawnymi), oraz z zasadami organizacji\ni zarządzania stosowanym zakładzie.\n……………………………………………………\nData i podpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "zal6/fragment1",
+   "segment": "zal6",
+   "unit": "zal6 fragment 1",
+   "path": [
+    "Załącznik nr 6 do zarządzenia nr 39/2021"
+   ],
+   "text": "Informacja o efektach uczenia się\nw zakresie wiedzy, umiejętności i kompetencji społecznych\nokreślonych w programie studiów dla zajęć praktyka zawodowa\nEfekty uczenia się w zakresie wiedzy, umiejętności\ni kompetencji społecznych1\nOsiągnięcie efektów\nuczenia się2\nTak Nie\n......................................................................\nPodpis Dyrektora Zakładu Pracy\nlub osoby upoważnionej\nOcena końcowa …………………………\n......................................................................\nPodpis wydziałowego kierownika praktyk lub\nkierownika praktyk dla kierunku lub dziekana\n1 wypełnia wydziałowy kierownik praktyk lub kierownik praktyk dla kierunku\n2 wypełnia osoba odpowiedzialna za realizację praktyk ze strony zakładu pracy",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "zal7/fragment1",
+   "segment": "zal7",
+   "unit": "zal7 fragment 1",
+   "path": [
+    "Załącznik nr 7 do zarządzenia nr 39/2021"
+   ],
+   "text": "………………………………\n(pieczęć zakładu pracy)\nZAŚWIADCZENIE\no odbyciu praktyki w ramach wykonywanej pracy zawodowej\nZaświadcza się, że Pani/Pan .........................................................................................................\nnr albumu …………......…………………………………….............…… student Politechniki\nRzeszowskiej im. Ignacego Łuksiewicza odbył w naszym zakładzie pracy praktykę\nwykonując pracę zawodową w okresie od .................................... do ................................... .\nPraktyka odbywała się na podstawie skierowania z Uczelni.\nPodczas praktyki student zapoznał się z następującymi zagadnieniami związanymi\nz kierunkiem jego studiów:\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n.......................................................................................................................................................\n……………………………………………………\nData i podpis Dyrektora Zakładu Pracy lub osoby upoważnionej",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "zal8/fragment1",
+   "segment": "zal8",
+   "unit": "zal8 fragment 1",
+   "path": [
+    "Załącznik nr 8 do zarządzenia nr 39/2021"
+   ],
+   "text": "……………………..………………\n(imię i nazwisko)\n…………………………..…………\n(wydział/kierunek/stopień i forma studiów)\n…………………….………………\n(nr albumu)\nWnioskuję o objęcie mnie przez Politechnikę Rzeszowską ubezpieczeniem od następstw\nnieszczęśliwych wypadków w związku z odbywaniem w terminie od …………. do\n………………………………… praktyki zawodowej w …………………………………..….\nW związku z obowiązkiem odbycia praktyk studenckich oraz możliwością pokrycia przez\nPolitechnikę Rzeszowską kosztów ubezpieczenia mnie od następstw nieszczęśliwych\nwypadków, WYRAŻAM ZGODĘ na udostępnienie towarzystwu ubezpieczeniowemu\n[nazwa towarzystwa ubezpieczeniowego] moich danych osobowych w zakresie: imię\n(imiona), nazwisko, nr albumu, okres odbywania praktyki [należy wymienić wszystkie dane,\nktóre zostaną udostępnione], w celu ubezpieczenia mnie w ww. towarzystwie od następstw\nnieszczęśliwych wypadków w okresie realizacji praktyki.\nJednocześnie PRZYJMUJĘ DO WIADOMOŚCI, że posiadam prawo do cofnięcia zgody\nw dowolnym momencie, poprzez wysłanie żądania na adres korespondencyjny Politechniki\nRzeszowskiej im. Ignacego Łuksiewicza lub na adres poczty elektronicznej:\nxxxxxx@prz.edu.pl Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania,\nktórego dokonano na podstawie tej zgody przed jej wycofaniem.\n……………………………………………………\nData i podpis studenta",
+   "page": 19,
+   "note": ""
+  }
+ ]
+}

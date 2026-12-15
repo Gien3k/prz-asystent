@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jaki jest program i czego uczą na przedmiocie Pracownia problemowa 1?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"program\", \"przedmiot\": \"pracownię problemową 1\"}, {\"co\": \"przedmiot\", \"przedmiot\": \"pracownię problemową 1\", \"aspekt\": \"tresci\"}]}", "prompt_tokens": 4805, "completion_tokens": 105, "finish_reason": "stop"}

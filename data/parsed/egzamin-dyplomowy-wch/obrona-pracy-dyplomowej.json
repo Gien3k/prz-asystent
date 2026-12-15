@@ -1,0 +1,194 @@
+{
+ "document": "egzamin-dyplomowy-wch/obrona-pracy-dyplomowej",
+ "work": "egzamin-dyplomowy-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy dyplomowej odbywa się przed Komisją Egzaminu Dyplomowego w składzie: przewodniczący, promotor pracy, recenzent. W skład komisji egzaminacyjnej dziekan może powołać dodatkowych członków komisji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy dyplomowej polega na przedstawieniu przez dyplomanta autoreferatu pracy dyplomowej (do 10 minut) oraz dyskusji nad pracą. Pytania promotora i recenzenta powinny być związane z wykonaną pracą dyplomową.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplomant przystępujący do obrony stacjonarnie jest zobowiązany do wcześniejszego przesłania prezentacji na adres prezentacjewch@prz.edu.pl (min. jeden dzień przed obroną). Prezentację należy przesłać w pliku pdf.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy dyplomowej może być prowadzona w trybie zdalnym poza siedzibą Uczelni przy użyciu środków komunikacji elektronicznej. Organizację obrony realizowanej poza siedzibą Uczelni z wykorzystaniem technologii informatycznych reguluje Procedura zdalnego egzaminu dyplomowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona zdalna jest realizowana przez połączenie audio i wideo za pomocą serwera obron zdalnych. Student uzyskuje dostęp do serwera obron zdalnych korzystając z linku umieszczonego na stronie internetowej wydziału, natomiast członkowie komisji poprzez platformę krk.edu.pl.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowy sposób postępowania studenta i członków komisji są zawarte w Instrukcji obsługi obron zdalnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena z obrony pracy dyplomowej jest średnią arytmetyczną z ocen wystawionych za autoreferat oraz ocen wystawionych przez promotora pracy i recenzenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Protokół z egzaminu dyplomowego sporządza się w formie elektronicznej. Protokół zatwierdza elektronicznie komisja egzaminacyjna. Wydruk protokołu podpisany przez dziekana przechowuje się w teczce akt osobowych studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dopuszcza się możliwość utajnienia pracy i jej obrony. Osoby uczestniczące w obronie utajnionej podpisują klauzulę poufności. W aktach studenta umieszczane są podpisane oświadczenia promotora pracy, recenzenta i pozostałych członków komisji egzaminu dyplomowego. Szczegółowy tok postępowania zawiera Zarządzenie nr 5/2017 Dziekana Wydziału Chemicznego PRz z dnia 15 czerwca 2017 r. w sprawie procedury objęcia pracy dyplomowej zasadą poufności.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po złożeniu egzaminu dyplomowego uczelnia może wystawić zaświadczenie o ukończeniu studiów, przy czym należy złożyć w tej sprawie odpowiedni wniosek.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplom ukończenia studiów wydaje się do 30 dni od dnia ukończenia studiów. Informacja o możliwości odbioru dyplomu ukończenia studiów zostaje umieszczona w systemie USOSweb.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W celu osobistego odbioru dyplomu ukończenia studiów należy umówić spotkanie z pracownikiem dziekanatu, na konkretny termin w godzinach pracy dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W uzasadnionych przypadkach, na pisemny wniosek absolwenta, dyplom ukończenia studiów może być wydany osobie przez niego upoważnionej (upoważnienie musi być potwierdzone przez notariusza) lub przesłany na adres wskazany przez absolwenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Obrona pracy dyplomowej\nObrona pracy dyplomowej odbywa się przed Komisją Egzaminu Dyplomowego w składzie: przewodniczący, promotor pracy, recenzent. W skład komisji egzaminacyjnej dziekan może powołać dodatkowych członków komisji.\nObrona pracy dyplomowej polega na przedstawieniu przez dyplomanta autoreferatu pracy dyplomowej (do 10 minut) oraz dyskusji nad pracą. Pytania promotora i recenzenta powinny być związane z wykonaną pracą dyplomową.\nDyplomant przystępujący do obrony stacjonarnie jest zobowiązany do wcześniejszego przesłania prezentacji na adres prezentacjewch@prz.edu.pl (min. jeden dzień przed obroną). Prezentację należy przesłać w pliku pdf.\nObrona pracy dyplomowej może być prowadzona w trybie zdalnym poza siedzibą Uczelni przy użyciu środków komunikacji elektronicznej. Organizację obrony realizowanej poza siedzibą Uczelni z wykorzystaniem technologii informatycznych reguluje Procedura zdalnego egzaminu dyplomowego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Obrona zdalna jest realizowana przez połączenie audio i wideo za pomocą serwera obron zdalnych. Student uzyskuje dostęp do serwera obron zdalnych korzystając z linku umieszczonego na stronie internetowej wydziału, natomiast członkowie komisji poprzez platformę krk.edu.pl.\nSzczegółowy sposób postępowania studenta i członków komisji są zawarte w Instrukcji obsługi obron zdalnych.\nOcena z obrony pracy dyplomowej jest średnią arytmetyczną z ocen wystawionych za autoreferat oraz ocen wystawionych przez promotora pracy i recenzenta.\nProtokół z egzaminu dyplomowego sporządza się w formie elektronicznej. Protokół zatwierdza elektronicznie komisja egzaminacyjna. Wydruk protokołu podpisany przez dziekana przechowuje się w teczce akt osobowych studenta.\nDopuszcza się możliwość utajnienia pracy i jej obrony. Osoby uczestniczące w obronie utajnionej podpisują klauzulę poufności. W aktach studenta umieszczane są podpisane oświadczenia promotora pracy, recenzenta i pozostałych członków komisji egzaminu dyplomowego. Szczegółowy tok postępowania zawiera Zarządzenie nr 5/2017 Dziekana Wydziału Chemicznego PRz z dnia 15 czerwca 2017 r. w sprawie procedury objęcia pracy dyplomowej zasadą poufności.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Po złożeniu egzaminu dyplomowego uczelnia może wystawić zaświadczenie o ukończeniu studiów, przy czym należy złożyć w tej sprawie odpowiedni wniosek.\nDyplom ukończenia studiów wydaje się do 30 dni od dnia ukończenia studiów. Informacja o możliwości odbioru dyplomu ukończenia studiów zostaje umieszczona w systemie USOSweb.\nW celu osobistego odbioru dyplomu ukończenia studiów należy umówić spotkanie z pracownikiem dziekanatu, na konkretny termin w godzinach pracy dziekanatu.\nW uzasadnionych przypadkach, na pisemny wniosek absolwenta, dyplom ukończenia studiów może być wydany osobie przez niego upoważnionej (upoważnienie musi być potwierdzone przez notariusza) lub przesłany na adres wskazany przez absolwenta.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

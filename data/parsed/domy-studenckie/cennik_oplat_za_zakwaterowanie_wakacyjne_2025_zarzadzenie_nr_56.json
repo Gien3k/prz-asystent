@@ -1,0 +1,960 @@
+{
+ "document": "domy-studenckie/cennik_oplat_za_zakwaterowanie_wakacyjne_2025_zarzadzenie_nr_56",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 56/2025",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 13 czerwca 2025 r.",
+    "w sprawie opłat za zakwaterowania stałe i doraźne w domach studenckich",
+    "Politechniki Rzeszowskiej w okresie wakacyjnym 2025 tj. od 1 lipca 2025 r. do",
+    "30 września 2025 r.",
+    "Na podstawie art. 95 ust. 2 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz.U z 2024 r. poz. 1571 z późn. zm.), po zasięgnięciu opinii",
+    "Samorządu Studenckiego Politechniki Rzeszowskiej i Samorządu Doktorantów",
+    "Politechniki Rzeszowskiej, zarządzam, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Postanowienia ogólne Ustala się wysokość opłat za zakwaterowanie doraźne (dobowe) i stałe (miesięczne) w domach studenckich Politechniki Rzeszowskiej w okresie wakacyjnym tj. od 1 lipca 2025 r. do 30 września 2025 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zakwaterowanie doraźne (dobowe)",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie doraźne (dobowe) obowiązujące w domach studenckich w trakcie trwania letniej sesji egzaminacyjnej tj. od 1 lipca 2025 r. do 12 lipca 2025 r.",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci programu Erasmus – 50,00 zł za 1 dobę;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci programu Erasmus pozostający w domu studenckim „Promień”, „Nestor”, „Alchemik” i „Ikar” po zakończeniu umowy na zakwaterowanie, która ulega rozwiązaniu z dniem 30.06.2025 r., na czas trwania letniej sesji egzaminacyjnej przez okres minimum 10-ciu kolejno następujących po sobie dni kalendarzowych, lecz nie dłużej niż do 12 lipca 2025 r. – ½ odpłatności miesięcznej obowiązującej w miesiącu czerwcu 2025 r. lecz nie mniej niż 350,00 zł od 1 osoby;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci programu Erasmus pozostający w domu studenckim „Akapit” i „Pingwin” po zakończeniu umowy na zakwaterowanie, która ulega rozwiązaniu z dniem 30.06.2025 r., na czas trwania letniej sesji egzaminacyjnej przez okres minimum 10-ciu kolejno następujących po sobie dni kalendarzowych, lecz nie dłużej niż do 12 lipca 2025 r. – ½ odpłatności miesięcznej obowiązującej w miesiącu czerwcu 2025 r. lecz nie mniej niż 350,00 zł od 1 osoby;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie doraźne (dobowe) nie związane z letnią sesją egzaminacyjną, obowiązujące w domach studenckich w okresie wakacyjnym tj. od 13 lipca 2025 r. do 30 września 2025 r.",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci odbywający praktyki studenckie, staże – 60,00 zł / 1 os. / 1 dobę;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie doraźne (dobowe) nie związane z letnią sesją egzaminacyjną, obowiązujące w domach studenckich w okresie wakacyjnym tj. od 1 lipca 2025 r. do 30 września 2025 r.",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "uczestnicy kursu języka polskiego oraz kursu przygotowawczego w Politechnice Rzeszowskiej – 64,80 zł brutto/ 1 os. / 1 dobę;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "studenci / doktoranci studiów stacjonarnych i niestacjonarnych innych uczelni – 86,40 zł brutto/ 1 os. / 1 dobę;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "pracownicy i absolwenci Politechniki Rzeszowskiej oraz inne osoby fizyczne – 86,40 zł brutto/ 1 os. / 1 dobę;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "grupy zorganizowane do 50 osób (konferencje, seminaria, kursy, wycieczki itp.)",
+          "page": 2,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "108,00 zł brutto/ 1 os. / 1 dobę;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "grupy zorganizowane powyżej 50 osób (konferencje, seminaria, kursy, wycieczki itp.) – 129,60 zł brutto/ 1 os. / 1 dobę.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zakwaterowanie doraźne (dobowe) świadczone na rzecz studentów i doktorantów Politechniki Rzeszowskiej podlega zwolnieniu od podatku od towarów i usług.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Zakwaterowanie doraźne (dobowe) świadczone na rzecz pozostałych osób opodatkowane jest podatkiem VAT w wysokości 8%.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zakwaterowanie stałe (miesięczne)",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, zakwaterowani w DS. Akapit i DS. Pingwin przez cały miesiąc w okresie wakacyjnym:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie w pokoju 1 – osobowym – 830,00 zł / 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie w pokoju 2 – osobowym – 710,00 zł / 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uczestnicy kursu języka polskiego w Politechnice Rzeszowskiej zakwaterowani w DS. Akapit i DS. Pingwin przez cały miesiąc w okresie wakacyjnym:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie w pokoju 1 – osobowym – 972,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie w pokoju 2 – osobowym – 810,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Pracownicy i absolwenci Politechniki Rzeszowskiej, studenci / doktoranci innych Uczelni oraz inne osoby zakwaterowane w DS. Akapit i DS. Pingwin przez cały miesiąc w okresie wakacyjnym:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie w pokoju 1 – osobowym – 1188,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie w pokoju 2 – osobowym – 1026,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zakwaterowanie stałe (miesięczne) studentów studiów stacjonarnych i niestacjonarnych / doktorantów Politechniki Rzeszowskiej w DS. Promień, Nestor, Ikar i Alchemik w okresie od 15.09.2025 r. do 30.09.2025 r.:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "w pokoju 3 – osobowym – 350,00 zł / 1 os. / ½ m – ca;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "w pokoju 2 – osobowym – 410,00 zł / 1 os. / ½ m – ca;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "w pokoju 1 – osobowym – 470,00 zł / 1 os. / ½ m – ca.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W przypadku zakwaterowania w DS. Akapit i DS. Pingwin studentów studiów stacjonarnych i niestacjonarnych / doktorantów, pracowników i absolwentów Politechniki Rzeszowskiej oraz innych osób przez okres ½ miesiąca tj. przez następujących po sobie nieprzerwanie min. 14 dni kalendarzowych – odpłatność wynosi ½ odpłatności miesięcznej za zakwaterowanie stałe ustalonej na okres wakacyjny 2025 w DS. Akapit i DS. Pingwin.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Zakwaterowanie stałe (miesięczne) świadczone na rzecz studentów i doktorantów Politechniki Rzeszowskiej podlega zwolnieniu od podatku od towarów i usług.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Zakwaterowanie stałe (miesięczne) świadczone na rzecz pozostałych osób opodatkowane jest podatkiem VAT w wysokości 8%.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Inne opłaty",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Opłaty pobierane za powstałe szkody, zniszczenia i braki w wyposażeniu pokoju/segmentu mieszkalnego w domu studenckim:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "za nieuzasadnione wywołanie alarmu p.poż. – 200 zł za przyjazd 1 zastępu straży pożarnej;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "za zniszczenie, zbicie szybki w ROP – 100 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "za uszkodzenie czujki p.poż. lub głośnika systemu nagłaśniania DSO – 500 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "za zniszczenie, zbicie szyby ognioodpornej w drzwiach p.poż. – 500 zł za 1 m2 szyby;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "za zgubienie, zniszczenie i wykonanie nowego klucza do pokoju/segmentu mieszkalnego w DS. ALCHEMIK, AKAPIT, IKAR i PINGWIN – 120 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "za zgubienie, zniszczenie i wykonanie nowego klucza do pokoju w DS. NESTOR, PROMIEŃ – 250 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie lub zagubienie karty wejściowej Mifare – 100 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "za zniszczenie, brak koca podczas wykwaterowania – 150 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "za zniszczenie, brak kołdry podczas wykwaterowania – 200 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "10",
+          "title": "",
+          "text": "za zniszczenie, brak poduszki podczas wykwaterowania – 150 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "11",
+          "title": "",
+          "text": "za zniszczenie, brak poszwy, poszewki lub prześcieradła – 100 zł / 1 sztukę;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "12",
+          "title": "",
+          "text": "za zniszczenie, brak firanki – 150 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "13",
+          "title": "",
+          "text": "za zniszczenie, brak zasłon/y – 200 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "14",
+          "title": "",
+          "text": "za zniszczenie, brak rolety okiennej – 300 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "15",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii umywalkowej – 200 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "16",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii zlewozmywakowej – 300 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "17",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii prysznicowej – 600 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "18",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie samozamykacza drzwiowego z szyną ślizgową – 300 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "19",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie samozamykacza drzwiowego ramieniowego – 200 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "20",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie skrzydła drzwiowego wejściowego do segmentu lub pokoju mieszkalnego - wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "21",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie płyty indukcyjnej – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "22",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie kuchenki mikrofalowej - wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "23",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie umywalki – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "24",
+          "title": "",
+          "text": "za konieczność wykonania gruntownego sprzątania w przypadku pozostawienia podczas wykwaterowania miejsca/pokoju/segmentu mieszkalnego w niezadowalającym stanie czystości, w wysokości:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "150 zł od 1 osoby/mieszkańca – za sprzątanie miejsca w pokoju wieloosobowym,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "300 zł – za sprzątanie miejsca w pokoju jednoosobowym,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "200 zł od 1 osoby/mieszkańca – za sprzątanie aneksu kuchennego / kuchni / przedpokoju,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "250 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową w segmencie mieszkalnym,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "e",
+            "title": "",
+            "text": "350 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową i WC w segmencie mieszkalnym,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "f",
+            "title": "",
+            "text": "200 zł od 1 osoby/mieszkańca – za sprzątanie pomieszczenia WC w segmencie mieszkalnym.",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "25",
+          "title": "",
+          "text": "opłata za korzystanie z pralki automatycznej – 4,00 zł / 1 cykl prania trwający max. 70 minut;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "26",
+          "title": "",
+          "text": "opłata za korzystanie z suszarki automatycznej – 4,00 zł / 1 cykl suszenia trwający max. 70 minut.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "W sprawach nieuregulowanych niniejszym zarządzeniem mają zastosowanie przepisy Kodeksu cywilnego.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 5,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Postanowienia ogólne Ustala się wysokość opłat za zakwaterowanie doraźne (dobowe) i stałe (miesięczne) w domach studenckich Politechniki Rzeszowskiej w okresie wakacyjnym tj. od 1 lipca 2025 r. do 30 września 2025 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zakwaterowanie doraźne (dobowe)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Opłaty za zakwaterowanie doraźne (dobowe) obowiązujące w domach studenckich w trakcie trwania letniej sesji egzaminacyjnej tj. od 1 lipca 2025 r. do 12 lipca 2025 r.\n1) studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci programu Erasmus – 50,00 zł za 1 dobę;\n2) studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci programu Erasmus pozostający w domu studenckim „Promień”, „Nestor”, „Alchemik” i „Ikar” po zakończeniu umowy na zakwaterowanie, która ulega rozwiązaniu z dniem 30.06.2025 r., na czas trwania letniej sesji egzaminacyjnej przez okres minimum 10-ciu kolejno następujących po sobie dni kalendarzowych, lecz nie dłużej niż do 12 lipca 2025 r. – ½ odpłatności miesięcznej obowiązującej w miesiącu czerwcu 2025 r. lecz nie mniej niż 350,00 zł od 1 osoby;\n3) studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci programu Erasmus pozostający w domu studenckim „Akapit” i „Pingwin” po zakończeniu umowy na zakwaterowanie, która ulega rozwiązaniu z dniem 30.06.2025 r., na czas trwania letniej sesji egzaminacyjnej przez okres minimum 10-ciu kolejno następujących po sobie dni kalendarzowych, lecz nie dłużej niż do 12 lipca 2025 r. – ½ odpłatności miesięcznej obowiązującej w miesiącu czerwcu 2025 r. lecz nie mniej niż 350,00 zł od 1 osoby;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Opłaty za zakwaterowanie doraźne (dobowe) nie związane z letnią sesją egzaminacyjną, obowiązujące w domach studenckich w okresie wakacyjnym tj. od 13 lipca 2025 r. do 30 września 2025 r.\n1) studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, w tym studenci odbywający praktyki studenckie, staże – 60,00 zł / 1 os. / 1 dobę;",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Opłaty za zakwaterowanie doraźne (dobowe) nie związane z letnią sesją egzaminacyjną, obowiązujące w domach studenckich w okresie wakacyjnym tj. od 1 lipca 2025 r. do 30 września 2025 r.\n1) uczestnicy kursu języka polskiego oraz kursu przygotowawczego w Politechnice Rzeszowskiej – 64,80 zł brutto/ 1 os. / 1 dobę;\n2) studenci / doktoranci studiów stacjonarnych i niestacjonarnych innych uczelni – 86,40 zł brutto/ 1 os. / 1 dobę;\n3) pracownicy i absolwenci Politechniki Rzeszowskiej oraz inne osoby fizyczne – 86,40 zł brutto/ 1 os. / 1 dobę;\n4) grupy zorganizowane do 50 osób (konferencje, seminaria, kursy, wycieczki itp.)\n– 108,00 zł brutto/ 1 os. / 1 dobę;\n5) grupy zorganizowane powyżej 50 osób (konferencje, seminaria, kursy, wycieczki itp.) – 129,60 zł brutto/ 1 os. / 1 dobę.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Zakwaterowanie doraźne (dobowe) świadczone na rzecz studentów i doktorantów Politechniki Rzeszowskiej podlega zwolnieniu od podatku od towarów i usług.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Zakwaterowanie doraźne (dobowe) świadczone na rzecz pozostałych osób opodatkowane jest podatkiem VAT w wysokości 8%.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zakwaterowanie stałe (miesięczne)",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Studenci studiów stacjonarnych i niestacjonarnych / doktoranci Politechniki Rzeszowskiej, zakwaterowani w DS. Akapit i DS. Pingwin przez cały miesiąc w okresie wakacyjnym:\n1) zakwaterowanie w pokoju 1 – osobowym – 830,00 zł / 1 os. / 1 m-c, w tym opłaty za zużycie mediów;\n2) zakwaterowanie w pokoju 2 – osobowym – 710,00 zł / 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Uczestnicy kursu języka polskiego w Politechnice Rzeszowskiej zakwaterowani w DS. Akapit i DS. Pingwin przez cały miesiąc w okresie wakacyjnym:\n1) zakwaterowanie w pokoju 1 – osobowym – 972,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;\n2) zakwaterowanie w pokoju 2 – osobowym – 810,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Pracownicy i absolwenci Politechniki Rzeszowskiej, studenci / doktoranci innych Uczelni oraz inne osoby zakwaterowane w DS. Akapit i DS. Pingwin przez cały miesiąc w okresie wakacyjnym:\n1) zakwaterowanie w pokoju 1 – osobowym – 1188,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;\n2) zakwaterowanie w pokoju 2 – osobowym – 1026,00 zł brutto/ 1 os. / 1 m-c, w tym opłaty za zużycie mediów;",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Zakwaterowanie stałe (miesięczne) studentów studiów stacjonarnych i niestacjonarnych / doktorantów Politechniki Rzeszowskiej w DS. Promień, Nestor, Ikar i Alchemik w okresie od 15.09.2025 r. do 30.09.2025 r.:\n1) w pokoju 3 – osobowym – 350,00 zł / 1 os. / ½ m – ca;\n2) w pokoju 2 – osobowym – 410,00 zł / 1 os. / ½ m – ca;\n3) w pokoju 1 – osobowym – 470,00 zł / 1 os. / ½ m – ca.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. W przypadku zakwaterowania w DS. Akapit i DS. Pingwin studentów studiów stacjonarnych i niestacjonarnych / doktorantów, pracowników i absolwentów Politechniki Rzeszowskiej oraz innych osób przez okres ½ miesiąca tj. przez następujących po sobie nieprzerwanie min. 14 dni kalendarzowych – odpłatność wynosi ½ odpłatności miesięcznej za zakwaterowanie stałe ustalonej na okres wakacyjny 2025 w DS. Akapit i DS. Pingwin.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [],
+   "text": "6. Zakwaterowanie stałe (miesięczne) świadczone na rzecz studentów i doktorantów Politechniki Rzeszowskiej podlega zwolnieniu od podatku od towarów i usług.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [],
+   "text": "7. Zakwaterowanie stałe (miesięczne) świadczone na rzecz pozostałych osób opodatkowane jest podatkiem VAT w wysokości 8%.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Inne opłaty",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Opłaty pobierane za powstałe szkody, zniszczenia i braki w wyposażeniu pokoju/segmentu mieszkalnego w domu studenckim:\n1) za nieuzasadnione wywołanie alarmu p.poż. – 200 zł za przyjazd 1 zastępu straży pożarnej;\n2) za zniszczenie, zbicie szybki w ROP – 100 zł;\n3) za uszkodzenie czujki p.poż. lub głośnika systemu nagłaśniania DSO – 500 zł;\n4) za zniszczenie, zbicie szyby ognioodpornej w drzwiach p.poż. – 500 zł za 1 m2 szyby;\n5) za zgubienie, zniszczenie i wykonanie nowego klucza do pokoju/segmentu mieszkalnego w DS. ALCHEMIK, AKAPIT, IKAR i PINGWIN – 120 zł;\n6) za zgubienie, zniszczenie i wykonanie nowego klucza do pokoju w DS. NESTOR, PROMIEŃ – 250 zł;\n7) za zniszczenie, uszkodzenie lub zagubienie karty wejściowej Mifare – 100 zł;\n8) za zniszczenie, brak koca podczas wykwaterowania – 150 zł;\n9) za zniszczenie, brak kołdry podczas wykwaterowania – 200 zł;\n10) za zniszczenie, brak poduszki podczas wykwaterowania – 150 zł;\n11) za zniszczenie, brak poszwy, poszewki lub prześcieradła – 100 zł / 1 sztukę;\n12) za zniszczenie, brak firanki – 150 zł;\n13) za zniszczenie, brak zasłon/y – 200 zł;\n14) za zniszczenie, brak rolety okiennej – 300 zł;\n15) za zniszczenie, uszkodzenie baterii umywalkowej – 200 zł;\n16) za zniszczenie, uszkodzenie baterii zlewozmywakowej – 300 zł;\n17) za zniszczenie, uszkodzenie baterii prysznicowej – 600 zł;\n18) za zniszczenie, uszkodzenie samozamykacza drzwiowego z szyną ślizgową – 300 zł;\n19) za zniszczenie, uszkodzenie samozamykacza drzwiowego ramieniowego – 200 zł;\n20) za zniszczenie, uszkodzenie skrzydła drzwiowego wejściowego do segmentu lub pokoju mieszkalnego - wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;\n21) za zniszczenie, uszkodzenie płyty indukcyjnej – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;\n22) za zniszczenie, uszkodzenie kuchenki mikrofalowej - wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;\n23) za zniszczenie, uszkodzenie umywalki – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;\n24) za konieczność wykonania gruntownego sprzątania w przypadku pozostawienia podczas wykwaterowania miejsca/pokoju/segmentu mieszkalnego w niezadowalającym stanie czystości, w wysokości:\na) 150 zł od 1 osoby/mieszkańca – za sprzątanie miejsca w pokoju wieloosobowym,\nb) 300 zł – za sprzątanie miejsca w pokoju jednoosobowym,\nc) 200 zł od 1 osoby/mieszkańca – za sprzątanie aneksu kuchennego / kuchni / przedpokoju,\nd) 250 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową w segmencie mieszkalnym,\ne) 350 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową i WC w segmencie mieszkalnym,\nf) 200 zł od 1 osoby/mieszkańca – za sprzątanie pomieszczenia WC w segmencie mieszkalnym.\n25) opłata za korzystanie z pralki automatycznej – 4,00 zł / 1 cykl prania trwający max. 70 minut;\n26) opłata za korzystanie z suszarki automatycznej – 4,00 zł / 1 cykl suszenia trwający max. 70 minut.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "W sprawach nieuregulowanych niniejszym zarządzeniem mają zastosowanie przepisy Kodeksu cywilnego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 5,
+   "note": ""
+  }
+ ]
+}

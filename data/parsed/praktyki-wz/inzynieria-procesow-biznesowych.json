@@ -1,0 +1,908 @@
+{
+ "document": "praktyki-wz/inzynieria-procesow-biznesowych",
+ "work": "praktyki-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria procesów biznesowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "red. Magdalena Dobrzańska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Praktyk Studenckich na kierunku:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inżynieria procesów biznesowych (studia: I-go st. stacjonarne i niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Magdalena Dobrzańska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakład Inżynierii Systemów Technicznych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 177432587",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pok. S14",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godz. dyżuru: dyżur dydaktyczny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informacje ogólne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zgodnie z planem studiów dla kierunku inżynieria procesów biznesowych do odbycia praktyki studenckiej są zobowiązani wszyscy studenci studiów pierwszego stopnia (stacjonarnych i niestacjonarnych).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka trwa 6 miesięcy, tj.120 dni roboczych i jest rozliczana w V i VII semestrze studiów. Praktyka zaplanowana jest na dwa etapy:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Etap I: po IV semestrze studiów w miesiącach wakacyjnych (od 1 lipca do 30 września br.). trwa co najmniej 8 tygodni, tj. 40 dni roboczych (240 godzin);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Etap II: po VI semestrze studiów w miesiącach wakacyjnych i w trakcie trwania semestru (od 1 lipca do 31 grudnia br.). trwa 16 tygodni, tj. 80 dni roboczych (480 godzin).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbycie praktyki w innych terminach wymaga zgody Prodziekana ds. kształcenia (wniosek wraz z uzasadnieniem składa się u Kierownika Praktyk Studenckich).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki obowiązkowe",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura organizacji i ewaluacji praktyk zawodowych realizowanych przez studentów kierunku inżynieria procesów biznesowych na Wydziale Zarządzania:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zapoznaje się z dokumentem Cele i ramowy program praktyk studenckich na kierunku IPB. Proszę zwrócić uwagę na zakres, jaki ma obejmować praktyka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki. Wyboru należy dokonać samodzielnie, przy czym należy zwrócić uwagę czy w jednostce przyjmującej na praktyki istnieje możliwość realizacji efektów uczenia się, które są opisane w dokumencie \"Cele i ramowy program praktyk studenckich na kierunku inżynieria procesów biznesowych\" oraz w skierowaniu na praktyki zawodowe (Zał. 1 – Skierowanie). Praktyki mogą odbywać się w organizacjach sektora prywatnego, publicznego oraz pozarządowego. Jeżeli Student posiada wątpliwości co do wybranej przez siebie organizacji, w której zamierza odbyć praktykę, powinien skontaktować się z Kierownikiem Praktyk Studenckich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 3",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student wypełnia i przesyła e-mailowo Kierownikowi Praktyk Studenckich następujący komplet dokumentów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację o praktykancie i miejscu odbywania praktyk (do pobrania: IPB Informacja o praktykancie: PL - tylko wersja elektroniczna tego dokumentu).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał. 1a - Ocena miejsca odbywania praktyk: PL, EN).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po otrzymaniu kompletu dokumentów Kierownik praktyk dokonuje weryfikacji dokumentów i po zatwierdzeniu miejsca odbywania praktyk oraz poprawności wypełnienia druku generuje i wysyła na skrzynkę pocztową praktykanta wypełnione dokumenty (skierowanie, oświadczenie, umowa).Praktykant ma obowiązek zweryfikować otrzymane od Kierownika praktyk dokumenty.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA! Obowiązkowy tytuł e-maila:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PR_IPB_ST/NST_OB/NIEOB_ROK_II/III_NAZWISKO_IMIĘ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kategorycznie wymagane jest, aby e-mail wysyłany był z konta uczelnianego *****@stud.prz.edu.pl. Wiadomości z innych skrzynek będą traktowane jako spam i nie będą rozpatrywane.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PR_IPB_ST_OB_ROK_II_KOWALSKI_JAN na adres: md@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczny termin składania wymienionych dokumentów to 5 dni roboczych przed planowanym terminem rozpoczęcia praktyki, nie później jednak niż 31 maja br.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli praktyka będzie się odbywać w trakcie trwania semestru student powinien złożyć podanie do Prodziekana ds. kształcenia o wyrażenie zgody na wcześniejsze odbycie praktyki (do pobrania - wzór). W trakcie trwania semestru praktyka może się odbywać najwyżej 2 dni w tygodniu!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 4",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po otrzymaniu od Kierownika praktyk maila z dokumentami, Student drukuje umowę w 3 egzemplarzach (najlepiej dwustronnie), skierowanie (1 egzemplarz), oświadczenie (1 egzemplarz), .formularz oceny miejsca odbywania praktyk (1 egzemplarz).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy z 3 egzemplarzy umowy podpisuje Student i uprawniony przedstawiciel zakładu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oświadczenie podpisuje przedstawiciel zakładu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty należy dostarczyć w koszulce.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu dokumentów Student dostarcza je do Kierownika Praktyk w ramach dyżuru dydaktycznego tj. 3 egzemplarze umowy, skierowanie, formularz oceny miejsca odbywania praktyk.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W uzasadnionych przypadkach wyżej wymienione dokumenty można wysłać pocztą wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka) na adres:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska im. Ignacego Łukasiewicza",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Magdalena Dobrzańska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "al. Powstańców Warszawy 10, bud. S,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "35-029 Rzeszów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z dopiskiem \"Praktyki: Inżynieria Procesów Biznesowych I stopień stacjonarne/niestacjonarne\"",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Istnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proszę je umieszczać w teczce/kopercie w formacie A4, którą należy opisać zgodnie ze wzorem:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jan Kowalski",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria Procesów Biznesowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I stopień, stacjonarne/niestacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Następnie proszę o informację na maila, że zostawili Państwo dokumenty w budynku S.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu dokumentów przez Kierownika Praktyk, Student odbiera osobiście lub otrzymuje pocztą 2 egzemplarze umowy oraz podpisane skierowanie (przypominam o dołączeniu przy składaniu dokumentów zaadresowanej koperty). Jeden egzemplarz umowy jest dla Studenta, a drugi dla Pracodawcy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student może rozpocząć praktykę dopiero po otrzymaniu przez Opiekuna skierowania i umowy podpisanej przez Studenta i Pracodawcę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przy ustalaniu początku odbywania praktyk proszę uwzględnić czas trwania opisanej procedury (około 10 dni).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 5",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student odbywa praktykę. Kierownik Praktyk przeprowadza hospitację przebiegu praktyk (hospitacja).. W przypadku nieuzasadnionej nieobecności studenta na praktykach może ona zostać niezaliczona!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 6",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zakończeniu praktyki programowej w celu jej zaliczenia student przedkłada Kierownikowi Praktyk w godzinach jego dyżuru, do 25 października br. wypełnione następujące dokumenty (oprawione w koszulkę):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie o odbyciu praktyki wystawione przez podmiot, w którym odbywała się praktyka (do pobrania: Zał. 5 - Zaświadczenie o odbyciu praktyki: PL, EN),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "raport z przebiegu praktyki (sporządza student, raport powinien wskazywać w jakich jednostkach podmiotu odbywała się praktyka, jakie zadania były wykonywane w trakcie praktyki, obszerność raportu: 2-4 stron formatu A4) (do pobrania: IPB_Raport),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: Zał. 6 - Ocena praktykanta: PL, EN, Zał. 3a - Ocena praktykanta: PL (pdf, docx), EN).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 7",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na podstawie przedłożonych dokumentów i rozmowy ze studentem Kierownik Praktyk dokonuje oceny, którą wprowadza do systemu USOS na koniec 5 i 7 semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uznanie pracy zawodowej w poczet praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ubiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O uznanie pracy zawodowej w poczet praktyki mogą ubiegać się studenci, którzy uzyskali umiejętności praktyczne w związku ze świadczeniem pracy pod warunkiem zgodności wykonywanej pracy z profilem kształcenia na kierunku inżynieria procesów biznesowych. W przypadku odmowy uznania pracy zawodowej w poczet praktyki student powinien odbyć praktykę na zasadach ogólnych. Zgodę na uznanie pracy zawodowej w poczet praktyki wyraża Prodziekan ds. kształcenia na wniosek studenta. Studenci, którzy odbywali praktykę w liceach i technikach nie mogą się starać o jej zaliczenie jako praktyki programowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o uznanie pracy zawodowej w poczet praktyk wraz z oświadczeniem (o którym mowa poniżej) należy składać do Prodziekana ds. kształcenia za pośrednictwem Kierownika Praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić Kierownikowi Praktyk do 31 maja (termin ostateczny!).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wniosek do Prodziekana ds. kształcenia o uznanie pracy zawodowej w poczet praktyk (do pobrania – wzór);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał. 1a - Ocena miejsca odbywania praktyk: PL, EN).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą (do pobrania: Oświadczenie);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację o praktykancie do tabeli zbiorczej (do pobrania: IPB_Informacja o praktykancie);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokument potwierdzający doświadczenie zawodowe (zaświadczenie o zatrudnieniu w oryginale lub potwierdzone za zgodność z oryginałem);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie o odbyciu praktyki w ramach wykonywanej pracy zawodowej (do pobrania: Zaświadczenie o odbyciu praktyki);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: Zał. 6 - Ocena praktykanta);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawozdanie sporządzone przez studenta, wyjaśniające na czym polegała wykonywana praca, obszerność raportu: 2-4 stron formatu A4) (do pobrania: IPB_Raport).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczny termin dostarczenia kompletu dokumentów umożliwiających uznanie pracy zawodowej w poczet praktyki to dzień 25 października br.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do uznania stażu zawodowego w poczet praktyki powyższe zasady stosuje się odpowiednio.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Inżynieria procesów biznesowych\nred. Magdalena Dobrzańska\nKierownik Praktyk Studenckich na kierunku:\ninżynieria procesów biznesowych (studia: I-go st. stacjonarne i niestacjonarne)\ndr inż. Magdalena Dobrzańska\nZakład Inżynierii Systemów Technicznych\ntel. 177432587\npok. S14\ngodz. dyżuru: dyżur dydaktyczny\nInformacje ogólne\nZgodnie z planem studiów dla kierunku inżynieria procesów biznesowych do odbycia praktyki studenckiej są zobowiązani wszyscy studenci studiów pierwszego stopnia (stacjonarnych i niestacjonarnych).\nPraktyka trwa 6 miesięcy, tj.120 dni roboczych i jest rozliczana w V i VII semestrze studiów. Praktyka zaplanowana jest na dwa etapy:\nEtap I: po IV semestrze studiów w miesiącach wakacyjnych (od 1 lipca do 30 września br.). trwa co najmniej 8 tygodni, tj. 40 dni roboczych (240 godzin);\nEtap II: po VI semestrze studiów w miesiącach wakacyjnych i w trakcie trwania semestru (od 1 lipca do 31 grudnia br.). trwa 16 tygodni, tj. 80 dni roboczych (480 godzin).\nOdbycie praktyki w innych terminach wymaga zgody Prodziekana ds. kształcenia (wniosek wraz z uzasadnieniem składa się u Kierownika Praktyk Studenckich).\nPraktyki obowiązkowe",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Procedura organizacji i ewaluacji praktyk zawodowych realizowanych przez studentów kierunku inżynieria procesów biznesowych na Wydziale Zarządzania:\nKROK 1\nStudent zapoznaje się z dokumentem Cele i ramowy program praktyk studenckich na kierunku IPB. Proszę zwrócić uwagę na zakres, jaki ma obejmować praktyka.\nKROK 2\nStudent dokonuje wyboru miejsca, w którym będzie odbywał praktyki. Wyboru należy dokonać samodzielnie, przy czym należy zwrócić uwagę czy w jednostce przyjmującej na praktyki istnieje możliwość realizacji efektów uczenia się, które są opisane w dokumencie \"Cele i ramowy program praktyk studenckich na kierunku inżynieria procesów biznesowych\" oraz w skierowaniu na praktyki zawodowe (Zał. 1 – Skierowanie). Praktyki mogą odbywać się w organizacjach sektora prywatnego, publicznego oraz pozarządowego. Jeżeli Student posiada wątpliwości co do wybranej przez siebie organizacji, w której zamierza odbyć praktykę, powinien skontaktować się z Kierownikiem Praktyk Studenckich.\nKROK 3\nStudent wypełnia i przesyła e-mailowo Kierownikowi Praktyk Studenckich następujący komplet dokumentów:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "informację o praktykancie i miejscu odbywania praktyk (do pobrania: IPB Informacja o praktykancie: PL - tylko wersja elektroniczna tego dokumentu).\nwypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał. 1a - Ocena miejsca odbywania praktyk: PL, EN).\nPo otrzymaniu kompletu dokumentów Kierownik praktyk dokonuje weryfikacji dokumentów i po zatwierdzeniu miejsca odbywania praktyk oraz poprawności wypełnienia druku generuje i wysyła na skrzynkę pocztową praktykanta wypełnione dokumenty (skierowanie, oświadczenie, umowa).Praktykant ma obowiązek zweryfikować otrzymane od Kierownika praktyk dokumenty.\nUWAGA! Obowiązkowy tytuł e-maila:\nPR_IPB_ST/NST_OB/NIEOB_ROK_II/III_NAZWISKO_IMIĘ\nKategorycznie wymagane jest, aby e-mail wysyłany był z konta uczelnianego *****@stud.prz.edu.pl. Wiadomości z innych skrzynek będą traktowane jako spam i nie będą rozpatrywane.\nPR_IPB_ST_OB_ROK_II_KOWALSKI_JAN na adres: md@prz.edu.pl\nOstateczny termin składania wymienionych dokumentów to 5 dni roboczych przed planowanym terminem rozpoczęcia praktyki, nie później jednak niż 31 maja br.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Jeżeli praktyka będzie się odbywać w trakcie trwania semestru student powinien złożyć podanie do Prodziekana ds. kształcenia o wyrażenie zgody na wcześniejsze odbycie praktyki (do pobrania - wzór). W trakcie trwania semestru praktyka może się odbywać najwyżej 2 dni w tygodniu!\nKROK 4\nPo otrzymaniu od Kierownika praktyk maila z dokumentami, Student drukuje umowę w 3 egzemplarzach (najlepiej dwustronnie), skierowanie (1 egzemplarz), oświadczenie (1 egzemplarz), .formularz oceny miejsca odbywania praktyk (1 egzemplarz).\nKażdy z 3 egzemplarzy umowy podpisuje Student i uprawniony przedstawiciel zakładu pracy.\nOświadczenie podpisuje przedstawiciel zakładu pracy.\nDokumenty należy dostarczyć w koszulce.\nPo podpisaniu dokumentów Student dostarcza je do Kierownika Praktyk w ramach dyżuru dydaktycznego tj. 3 egzemplarze umowy, skierowanie, formularz oceny miejsca odbywania praktyk.\nW uzasadnionych przypadkach wyżej wymienione dokumenty można wysłać pocztą wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka) na adres:\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nWydział Zarządzania\ndr inż. Magdalena Dobrzańska\nal. Powstańców Warszawy 10, bud. S,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "35-029 Rzeszów\nz dopiskiem \"Praktyki: Inżynieria Procesów Biznesowych I stopień stacjonarne/niestacjonarne\"\nIstnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.\nProszę je umieszczać w teczce/kopercie w formacie A4, którą należy opisać zgodnie ze wzorem:\nJan Kowalski\nInżynieria Procesów Biznesowych\nI stopień, stacjonarne/niestacjonarne\nNastępnie proszę o informację na maila, że zostawili Państwo dokumenty w budynku S.\nPo podpisaniu dokumentów przez Kierownika Praktyk, Student odbiera osobiście lub otrzymuje pocztą 2 egzemplarze umowy oraz podpisane skierowanie (przypominam o dołączeniu przy składaniu dokumentów zaadresowanej koperty). Jeden egzemplarz umowy jest dla Studenta, a drugi dla Pracodawcy.\nStudent może rozpocząć praktykę dopiero po otrzymaniu przez Opiekuna skierowania i umowy podpisanej przez Studenta i Pracodawcę.\nPrzy ustalaniu początku odbywania praktyk proszę uwzględnić czas trwania opisanej procedury (około 10 dni).\nKROK 5",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Student odbywa praktykę. Kierownik Praktyk przeprowadza hospitację przebiegu praktyk (hospitacja).. W przypadku nieuzasadnionej nieobecności studenta na praktykach może ona zostać niezaliczona!\nKROK 6\nPo zakończeniu praktyki programowej w celu jej zaliczenia student przedkłada Kierownikowi Praktyk w godzinach jego dyżuru, do 25 października br. wypełnione następujące dokumenty (oprawione w koszulkę):\nzaświadczenie o odbyciu praktyki wystawione przez podmiot, w którym odbywała się praktyka (do pobrania: Zał. 5 - Zaświadczenie o odbyciu praktyki: PL, EN),\nraport z przebiegu praktyki (sporządza student, raport powinien wskazywać w jakich jednostkach podmiotu odbywała się praktyka, jakie zadania były wykonywane w trakcie praktyki, obszerność raportu: 2-4 stron formatu A4) (do pobrania: IPB_Raport),\nocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: Zał. 6 - Ocena praktykanta: PL, EN, Zał. 3a - Ocena praktykanta: PL (pdf, docx), EN).\nKROK 7",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Na podstawie przedłożonych dokumentów i rozmowy ze studentem Kierownik Praktyk dokonuje oceny, którą wprowadza do systemu USOS na koniec 5 i 7 semestru.\nUznanie pracy zawodowej w poczet praktyki\nUbiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:\ndoświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;\ndoświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.\nO uznanie pracy zawodowej w poczet praktyki mogą ubiegać się studenci, którzy uzyskali umiejętności praktyczne w związku ze świadczeniem pracy pod warunkiem zgodności wykonywanej pracy z profilem kształcenia na kierunku inżynieria procesów biznesowych. W przypadku odmowy uznania pracy zawodowej w poczet praktyki student powinien odbyć praktykę na zasadach ogólnych. Zgodę na uznanie pracy zawodowej w poczet praktyki wyraża Prodziekan ds. kształcenia na wniosek studenta. Studenci, którzy odbywali praktykę w liceach i technikach nie mogą się starać o jej zaliczenie jako praktyki programowej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "Wniosek o uznanie pracy zawodowej w poczet praktyk wraz z oświadczeniem (o którym mowa poniżej) należy składać do Prodziekana ds. kształcenia za pośrednictwem Kierownika Praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić Kierownikowi Praktyk do 31 maja (termin ostateczny!).\nDokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki:\nwniosek do Prodziekana ds. kształcenia o uznanie pracy zawodowej w poczet praktyk (do pobrania – wzór);\nwypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał. 1a - Ocena miejsca odbywania praktyk: PL, EN).\noświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą (do pobrania: Oświadczenie);\ninformację o praktykancie do tabeli zbiorczej (do pobrania: IPB_Informacja o praktykancie);\ndokument potwierdzający doświadczenie zawodowe (zaświadczenie o zatrudnieniu w oryginale lub potwierdzone za zgodność z oryginałem);",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "zaświadczenie o odbyciu praktyki w ramach wykonywanej pracy zawodowej (do pobrania: Zaświadczenie o odbyciu praktyki);\nocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: Zał. 6 - Ocena praktykanta);\nsprawozdanie sporządzone przez studenta, wyjaśniające na czym polegała wykonywana praca, obszerność raportu: 2-4 stron formatu A4) (do pobrania: IPB_Raport).\nOstateczny termin dostarczenia kompletu dokumentów umożliwiających uznanie pracy zawodowej w poczet praktyki to dzień 25 października br.\nDo uznania stażu zawodowego w poczet praktyki powyższe zasady stosuje się odpowiednio.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

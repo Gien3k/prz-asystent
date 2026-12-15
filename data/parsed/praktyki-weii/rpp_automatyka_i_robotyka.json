@@ -1,0 +1,713 @@
+{
+ "document": "praktyki-weii/rpp_automatyka_i_robotyka",
+ "work": "praktyki-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział: Elektrotechniki i Informatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: Automatyka i Robotyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Cel i zakres praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem praktyki jest zapoznanie studenta z budową, sposobem realizacji oraz zastosowaniami układów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "automatyki przemysłowej. Zakres praktyki obejmuje zaznajomienie studenta ze specyfiką, profilem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przemysłowym oraz organizacją działalności zakładów przemysłowych, w których uwzględnia się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "możliwość praktycznej weryfikacji umiejętności w rozwiązywaniu szerokiej klasy zadań automatyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wśród nich wymienia się m.in. komputerowe projektowanie układów automatycznej regulacji,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "programowanie sterowników PLC oraz implementację i integrację rozproszonych systemów automatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na bazie sterowników PLC pracujących w czasie rzeczywistym oraz wykorzystanie metod i narzędzi do",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "diagnostyki, akwizycji danych oraz wizualizacji przebiegu procesu przemysłowego, w tym",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "automatycznych (zrobotyzowanych) linii produkcyjnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Ramowy program praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zarządzania stosowanymi w miejscu odbywania praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zgodnymi z aktualnym Kodeksem Pracy).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Automatyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i Robotyka, występujące w miejscu odbywania praktyki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się ze specyfiką i profilem działalności zakładu przemysłowego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się ze strukturą organizacyjną zakładu przemysłowego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się warstwą zarządzania i planowania produkcji oraz oceną ekonomicznej jej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "efektów,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przegląd rozwiązań dotyczących zagadnień diagnostyki, sygnalizacji, bezpieczeństwa oraz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przygotowywania i archiwizowania dokumentacji procesu,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z techniką sterowania nadrzędnego i rozproszonego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– praktyczne wykorzystanie umiejętności z zakresu programowania sterowników",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przemysłowych PLC oraz CNC, łączenie ich w sieć przemysłową,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z rozwiązaniami sieci przemysłowych na bazie protokołu TCP/IP,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przegląd rozwiązań wizualizacji działania procesu z użyciem metod i narzędzi do tworzenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ekranów synoptycznych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przegląd dokumentacji technicznej urządzeń wykonawczych oraz układów regulacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "automatycznej,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przegląd rozwiązań z użyciem komputerowych metod i narzędzi do szybkiego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prototypowania regulatorów/układów regulacji,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z metodami doboru parametrów oraz optymalnych warunków pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procesu przemysłowego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przegląd rozwiązań typu SCADA,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przegląd, diagnostyka oraz prace konserwatorskie automatycznych (zrobotyzowanych) linii",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "produkcyjnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Realizując cel i program praktyki w wybranej firmie (zakładzie, przedsiębiorstwie), student zdobywa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyczne umiejętności i doświadczenie, które pomaga rozwiązywać problemy z zakresu automatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i robotyki, wykorzystując wiedzę nabytą w czasie studiów. Dodatkową zaletą takich praktyk jest",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "możliwość poznania przez pracodawcę potencjalnego, przyszłego pracownika.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA ZAJĘĆ PRAKTYKA ZAWODOWA",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi używać języka specjalistycznego i porozumiewać się przy użyciu różnych form przekazu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacji ze specjalistami w zakresie automatyki i robotyki oraz z osobami spoza grona",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "specjalistów.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi - przy formułowaniu i rozwiązywaniu zadań obejmujących projektowanie elementów,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "układów lub systemów automatyki lub robotyki - dostrzegać ich aspekty pozatechniczne, w",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tym aspekty środowiskowe, ekonomiczne i prawne.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Stosuje zasady bezpieczeństwa i higieny pracy w zakresie niezbędnym do pracy w środowisku",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przemysłowym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Rozumie pozatechniczne aspekty i skutki działalności inżyniera-automatyka i inżynierarobotyka, w tym jej wpływ na środowisko i związaną z tym odpowiedzialność za podejmowane",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "decyzje.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji; potrafi podporządkować",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się zasadom pracy w grupie w roli lidera i członka zespołu; jest odpowiedzialny za wspólnie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowane zadania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": ".........................................",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Data, Podpis Dyrektora Zakładu Pracy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub Osoby Upoważnionej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Politechnika Rzeszowska\nWydział: Elektrotechniki i Informatyki\nKierunek: Automatyka i Robotyka\nRAMOWY PROGRAM\nPRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)\nI. Cel i zakres praktyki\nCelem praktyki jest zapoznanie studenta z budową, sposobem realizacji oraz zastosowaniami układów\nautomatyki przemysłowej. Zakres praktyki obejmuje zaznajomienie studenta ze specyfiką, profilem\nprzemysłowym oraz organizacją działalności zakładów przemysłowych, w których uwzględnia się\nmożliwość praktycznej weryfikacji umiejętności w rozwiązywaniu szerokiej klasy zadań automatyki.\nWśród nich wymienia się m.in. komputerowe projektowanie układów automatycznej regulacji,\nprogramowanie sterowników PLC oraz implementację i integrację rozproszonych systemów automatyki\nna bazie sterowników PLC pracujących w czasie rzeczywistym oraz wykorzystanie metod i narzędzi do\ndiagnostyki, akwizycji danych oraz wizualizacji przebiegu procesu przemysłowego, w tym\nautomatycznych (zrobotyzowanych) linii produkcyjnych.\nII. Ramowy program praktyki\n1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy\ni zarządzania stosowanymi w miejscu odbywania praktyki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę\n(zgodnymi z aktualnym Kodeksem Pracy).\n3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Automatyka\ni Robotyka, występujące w miejscu odbywania praktyki:\n– zapoznanie się ze specyfiką i profilem działalności zakładu przemysłowego,\n– zapoznanie się ze strukturą organizacyjną zakładu przemysłowego,\n– zapoznanie się warstwą zarządzania i planowania produkcji oraz oceną ekonomicznej jej\nefektów,\n– przegląd rozwiązań dotyczących zagadnień diagnostyki, sygnalizacji, bezpieczeństwa oraz\nprzygotowywania i archiwizowania dokumentacji procesu,\n– zapoznanie się z techniką sterowania nadrzędnego i rozproszonego,\n– praktyczne wykorzystanie umiejętności z zakresu programowania sterowników\nprzemysłowych PLC oraz CNC, łączenie ich w sieć przemysłową,\n– zapoznanie się z rozwiązaniami sieci przemysłowych na bazie protokołu TCP/IP,\n– przegląd rozwiązań wizualizacji działania procesu z użyciem metod i narzędzi do tworzenia\nekranów synoptycznych,\n– przegląd dokumentacji technicznej urządzeń wykonawczych oraz układów regulacji\nautomatycznej,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "– przegląd rozwiązań z użyciem komputerowych metod i narzędzi do szybkiego\nprototypowania regulatorów/układów regulacji,\n– zapoznanie się z metodami doboru parametrów oraz optymalnych warunków pracy\nprocesu przemysłowego,\n– przegląd rozwiązań typu SCADA,\n– przegląd, diagnostyka oraz prace konserwatorskie automatycznych (zrobotyzowanych) linii\nprodukcyjnych.\nRealizując cel i program praktyki w wybranej firmie (zakładzie, przedsiębiorstwie), student zdobywa\npraktyczne umiejętności i doświadczenie, które pomaga rozwiązywać problemy z zakresu automatyki\ni robotyki, wykorzystując wiedzę nabytą w czasie studiów. Dodatkową zaletą takich praktyk jest\nmożliwość poznania przez pracodawcę potencjalnego, przyszłego pracownika.\nEFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW\nDLA ZAJĘĆ PRAKTYKA ZAWODOWA\n– Potrafi używać języka specjalistycznego i porozumiewać się przy użyciu różnych form przekazu\ninformacji ze specjalistami w zakresie automatyki i robotyki oraz z osobami spoza grona\nspecjalistów.\n– Potrafi - przy formułowaniu i rozwiązywaniu zadań obejmujących projektowanie elementów,\nukładów lub systemów automatyki lub robotyki - dostrzegać ich aspekty pozatechniczne, w",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "tym aspekty środowiskowe, ekonomiczne i prawne.\n– Stosuje zasady bezpieczeństwa i higieny pracy w zakresie niezbędnym do pracy w środowisku\nprzemysłowym.\n– Rozumie pozatechniczne aspekty i skutki działalności inżyniera-automatyka i inżynierarobotyka, w tym jej wpływ na środowisko i związaną z tym odpowiedzialność za podejmowane\ndecyzje.\n– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji; potrafi podporządkować\nsię zasadom pracy w grupie w roli lidera i członka zespołu; jest odpowiedzialny za wspólnie\nrealizowane zadania.\n.........................................\nData, Podpis Dyrektora Zakładu Pracy\nlub Osoby Upoważnionej",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

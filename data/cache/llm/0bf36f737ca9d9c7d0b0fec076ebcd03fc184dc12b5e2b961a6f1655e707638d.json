@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Z których przedmiotów są egzaminy w tym semestrze i jak wygląda obrona magisterska?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\", \"okres\": \"teraz\"}, {\"co\": \"zagadnienia\", \"pytanie\": \"Jak wygląda obrona magisterska?\"}]}", "prompt_tokens": 6066, "completion_tokens": 100, "finish_reason": "stop"}

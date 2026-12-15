@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi sztuczną inteligencję na studiach licencjackich mojego wydziału?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"sztuczną inteligencję\", \"wydzial\": \"mój\", \"stopien\": \"I\"}]}", "prompt_tokens": 7291, "completion_tokens": 97, "finish_reason": "stop"}

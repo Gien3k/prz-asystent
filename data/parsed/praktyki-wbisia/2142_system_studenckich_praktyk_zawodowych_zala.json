@@ -1,0 +1,1300 @@
+{
+ "document": "praktyki-wbisia/2142_system_studenckich_praktyk_zawodowych_zala",
+ "work": "praktyki-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SYSTEM STUDENCKICH PRAKTYK ZAWODOWYCH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IZBY ARCHITEKTÓW RZECZPOSPOLITEJ POLSKIEJ SSPZ IARP",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki odbywają się zgodnie z niniejszym dokumentem nazywanym dalej STANDARDEM STUDENCKICH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYK ZAWODOWYCH IARP.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W odpowiedzi na:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ROZPORZĄDZENIE MINISTRA NAUKI I SZKOLNICTWA WYŻSZEGO z dnia 18 lipca 2019 r. w sprawie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "standardu kształcenia przygotowującego do wykonywania zawodu architekta (Dziennik Ustaw",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z dnia 22 lipca 2019 r. Poz. 1359)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IARP stworzyło system informatyczny do obsługi praktyk zawodowych pod patronatem IARP dla",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studentów szkół architektury określając warunki jego funkcjonowania ze strony Izby Architektów RP.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenckie praktyki zawodowe służą edukacji architektonicznej przyszłych architektów poprzez",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doskonalenie i uzupełnienie umiejętności praktycznych nabytych w trakcie zajęć akademickich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka zawodowa – architektoniczna odbywa się poza uczelnią i z udziałem Izby Architektów w oparciu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o infrastrukturę BIUR PROJEKTÓW.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie czynności związane z aplikacją do odbycia praktyki i potwierdzenie wyników praktyki odbywają",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się elektronicznie za pośrednictwem – Systemu Studenckich Praktyk Zawodowych (SSPZ) IARP.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki Studenckie z Izbą Architektów odbywają się jedynie w ramach systemu elektronicznego SSPZ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IARP.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci są ubezpieczeni przez uczelnię w czasie i miejscu odbywania praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OBSZAR TERYTORIUM:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RP",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SYSTEM PRAKTYKI:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stacjonarny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYMIAR TYGODNIOWY PRAKTYKI:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "40 godzin.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OKRES ODBYWANIA PRAKTYKI PRZEZ STUDENTÓW",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "A. 1 października – 31 stycznia z wyłączeniem dni ustawowo wolnych od pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "B. 1 marca - 30 czerwca z wyłączeniem dni ustawowo wolnych od pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TERMINY PODANIA PRZEZ UCZELNIE LISTY STUDENTÓW UPRAWNIONYCH DO ODBYCIA PRAKTYKI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "A. do 1 maja",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "B. do 1 grudnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uczelnia podaje listę studentów wpisanych na trwający semestr poprzedzający odbycie praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OKRES APLIKACJI STUDENTÓW DO ODBYCIA PRAKTYKI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "A. 1 maja – 30 czerwca",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "B. 1 grudnia – 31 stycznia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TERMINY POTWIERDZENIA LUB NIEPOTWIERDZENIA ODBYCIA PRAKTYKI",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "A. 31 stycznia B. 30 czerwca",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TERMINY ZGŁASZANIA PRZEZ ARCHITEKTÓW IARP CHĘCI PRZYJĘCIA PRAKTYKANTÓW",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki w okresie A.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do 1 maja",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki w okresie B.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do 1 grudnia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PORTFOLIO PROJEKTÓW",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prezentuje przykładowe projekty wykonane w okresie dotychczasowych studiów przez studenta. Portfolio",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "składa się z 4 plansz formatu 100x70 w układzie poziomym w wybranym jednym z formatów JPG, PNG lub",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "GIF o łącznym rozmiarze plików do 10 MB. Portfolio wgrywa i przygotowuje student aplikując na praktykę.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PORTFOLIO PRAKTYKI",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prezentuje projekty i opracowania wykonane w okresie praktyki. Portfolio składa się z 4 plansz formatu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "100x70 w układzie poziomym w wybranym jednym z formatów JPG, PNG lub GIF o łącznym rozmiarze",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plików do 10 MB. Portfolio przygotowuje i wgrywa praktykant jako podstawę zaliczenia praktyki.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IARP",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• IARP opracowała elektroniczną aplikację SSPZ IARP, umożliwiającą dostęp za pomocą serwisu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "internetowego Architektom IARP, uczelniom i studentom.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• SSPZ IARP łączy bazy danych uczelni poszukających dla swoich studentów miejsca odbycia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "semestralnej praktyki z bazą danych Architektów IARP czynnie wykonujących zawód i chcących",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawować opiekę dydaktyczną nad praktykantami",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SSPZ IARP umożliwia:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Architektom IARP - zgłoszenie chęci przyjęcia praktykanta, opieki dydaktycznej nad praktykantem",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i potwierdzania odbycia praktyki,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Uczelniom - informację, gdzie i w jakim okresie studenci odbywają praktykę oraz czy uzyskali",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzenie jej odbycia,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Studentom – aplikowanie na praktykę, odbycie praktyki i uzyskanie potwierdzanie jej odbycia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UCZELNIA BIORĄCA UDZIAŁ W SSPZ IARP",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Studenci danej uczelni uzyskują dostęp do aplikacji SSPZ IARP, po podpisaniu umowy ramowej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pomiędzy Uczelnią a IARP.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• W umowie ramowej Uczelni i IRAP regulowane są wszelkie kwestie dotyczące praktyk, w tym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RODO.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Uczelnia podaje i wprowadza do systemu listę studentów wpisanych na trwający semestr",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poprzedzający odbycie praktyki co umożliwia tym studentom złożenie aplikacji do odbycia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Praktykanci nie otrzymują wynagrodzenia w okresie praktyki i objęci są w okresie praktyki",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ubezpieczeniem przez Uczelnię.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUNOWIE PRAKTYK nie oceniają studentów jedynie potwierdzają odbycie praktyki w",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określonym wymiarze czasu i w określonym zakresie merytorycznym pokazanym w PORFOLIO",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OPIEKUN PRAKTYKI",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUNEM PRAKTYKI może być każdy czynny członek Izby Architektów RP posiadający pełne",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uprawnienia do projektowania.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUN PRAKTYKI zgłasza chęć przyjęcia PRAKTYKANTA za pomocą aplikacji SSPZ IARP, w",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "terminie do 1 maja dla praktyki w okresie A. (Październik-Styczeń) do 1 grudnia dla praktyki w",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "okresie B (Marzec – Czerwiec).",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUN PRAKTYKI przyjmuje na praktykę na podstawie PORTFOLIO PROJEKTÓW, opiekuje się",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKANTEM w całym okresie jej odbywania i potwierdza lub nie potwierdza odbycie praktyki",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w SSPZ IARP na podstawie odbytego okresu praktyki i PORTFOLIA PRAKTYKI.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Podstawą niepotwierdzenia odbycia praktyki może być nieusprawiedliwiona absencja w okresie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jej odbywania lub brak w systemie PORTFOLIA PRAKTYKI.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUN PRAKTYKI dokonuje wyboru PRAKTYKANTA w SSPZ IARP dla praktyk w okresie A. w",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "terminie 1 maja – 30 czerwca dla praktyk w okresie B w terminie 1 grudnia – 31 stycznia. Wybór",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ten jest możliwy do wyczerpania limitu miejsc wynoszącego do 2 PRAKTYKANTÓW na 1",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OPIEKUNA dla każdego okresu.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUN PRAKTYKI sprawuje opiekę dydaktyczną nad PRAKTYKANTEM przekazując mu swoje",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczania zawodowe nad jednym lub maksymalnie dwoma studentami w całym okresie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odbywania praktyki.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUN PRAKTYKI czuwa nad doskonaleniem umiejętności praktycznych nabytych w trakcie zajęć",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na uczelni.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• OPIEKUN PRAKTYKI potwierdza lub nie potwierdza w SSPZ IARP odbycie praktyki w ostatnim dniu",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jej odbywania dla okresu A jest to 31 stycznia dla okresu B jest to 30 czerwca",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "BIURO PROJEKTÓW",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "BIURO PROJEKTÓW, w którym funkcjonuje OPIEKUN PRAKTYKI, na podstawie zgody zarządzającego",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "biurem zapewnia PRAKTYKANTOWI zgodnie z wymaganiami SSPZ IARP,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Miejsce pracy (biurko, komputer, legalne oprogramowanie)",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka nie może mieć charakteru praktyki zdalnej. Miejscem odbywania praktyki jest siedziba BIURA",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PROJEKTÓW z wyłączeniem prowadzonych nadzorów nad realizacją budynków i prowadzenia postępowań",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "administracyjnych.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKANT",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant to student skierowany przez UCZELNIE do odbycia praktyki jaki został przyjęty przez OPIEKUNA",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI w ramach SSPZ IARP.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKANT zobowiązany jest do:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• złożenia aplikacji w SSPZ IARP",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• przygotowania PORTFOLIO PROJEKTÓW,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wgrania PORTFOLIO PROJEKTÓW do systemu w OKRESIE APLIKACJI STUDENTÓW DO ODBYCIA",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wybrania miejsca odbywania praktyki na interaktywnej mapie SSPZ IARP",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• skontaktowania się z OPIEKUNEM PRAKTYK (na podstawie danych otrzymanych z SSPZ IARP) po",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akceptacji swojej kandydatury",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• ponownego wybrania miejsca praktyki w wypadku braku akceptacji",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wykonywania sumiennie powierzonego przez OPIEKUNA PRAKTYKI zadania w OKRESIE",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ODBYWANIA PRAKTYKI PRZEZ STUDENTÓW w wymiarze czasu 40 godzin tygodniowo",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• przygotowania PORTFOLIO PRAKTYKI",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wgrania PORTFOLIO PRAKTYKI do systemu jako podstawy zaliczenia praktyki",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zachowania poufności informacji uzyskanych od pracodawcy i klientów podczas PRAKTYKI",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "SYSTEM STUDENCKICH PRAKTYK ZAWODOWYCH\nIZBY ARCHITEKTÓW RZECZPOSPOLITEJ POLSKIEJ SSPZ IARP\nPraktyki odbywają się zgodnie z niniejszym dokumentem nazywanym dalej STANDARDEM STUDENCKICH\nPRAKTYK ZAWODOWYCH IARP.\nW odpowiedzi na:\nROZPORZĄDZENIE MINISTRA NAUKI I SZKOLNICTWA WYŻSZEGO z dnia 18 lipca 2019 r. w sprawie\nstandardu kształcenia przygotowującego do wykonywania zawodu architekta (Dziennik Ustaw\nz dnia 22 lipca 2019 r. Poz. 1359)\nIARP stworzyło system informatyczny do obsługi praktyk zawodowych pod patronatem IARP dla\nstudentów szkół architektury określając warunki jego funkcjonowania ze strony Izby Architektów RP.\nStudenckie praktyki zawodowe służą edukacji architektonicznej przyszłych architektów poprzez\ndoskonalenie i uzupełnienie umiejętności praktycznych nabytych w trakcie zajęć akademickich.\nPraktyka zawodowa – architektoniczna odbywa się poza uczelnią i z udziałem Izby Architektów w oparciu\no infrastrukturę BIUR PROJEKTÓW.\nWszystkie czynności związane z aplikacją do odbycia praktyki i potwierdzenie wyników praktyki odbywają\nsię elektronicznie za pośrednictwem – Systemu Studenckich Praktyk Zawodowych (SSPZ) IARP.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Praktyki Studenckie z Izbą Architektów odbywają się jedynie w ramach systemu elektronicznego SSPZ\nIARP.\nStudenci są ubezpieczeni przez uczelnię w czasie i miejscu odbywania praktyki.\nOBSZAR TERYTORIUM:\nRP\nSYSTEM PRAKTYKI:\nStacjonarny\nWYMIAR TYGODNIOWY PRAKTYKI:\n40 godzin.\nOKRES ODBYWANIA PRAKTYKI PRZEZ STUDENTÓW\nA. 1 października – 31 stycznia z wyłączeniem dni ustawowo wolnych od pracy\nB. 1 marca - 30 czerwca z wyłączeniem dni ustawowo wolnych od pracy\nTERMINY PODANIA PRZEZ UCZELNIE LISTY STUDENTÓW UPRAWNIONYCH DO ODBYCIA PRAKTYKI\nA. do 1 maja\nB. do 1 grudnia\nUczelnia podaje listę studentów wpisanych na trwający semestr poprzedzający odbycie praktyki\nOKRES APLIKACJI STUDENTÓW DO ODBYCIA PRAKTYKI\nA. 1 maja – 30 czerwca\nB. 1 grudnia – 31 stycznia\nTERMINY POTWIERDZENIA LUB NIEPOTWIERDZENIA ODBYCIA PRAKTYKI\nA. 31 stycznia B. 30 czerwca\nTERMINY ZGŁASZANIA PRZEZ ARCHITEKTÓW IARP CHĘCI PRZYJĘCIA PRAKTYKANTÓW\nPraktyki w okresie A.\ndo 1 maja\nPraktyki w okresie B.\ndo 1 grudnia\nPORTFOLIO PROJEKTÓW\nPrezentuje przykładowe projekty wykonane w okresie dotychczasowych studiów przez studenta. Portfolio",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "składa się z 4 plansz formatu 100x70 w układzie poziomym w wybranym jednym z formatów JPG, PNG lub\nGIF o łącznym rozmiarze plików do 10 MB. Portfolio wgrywa i przygotowuje student aplikując na praktykę.\nPORTFOLIO PRAKTYKI\nPrezentuje projekty i opracowania wykonane w okresie praktyki. Portfolio składa się z 4 plansz formatu\n100x70 w układzie poziomym w wybranym jednym z formatów JPG, PNG lub GIF o łącznym rozmiarze\nplików do 10 MB. Portfolio przygotowuje i wgrywa praktykant jako podstawę zaliczenia praktyki.\nIARP\n• IARP opracowała elektroniczną aplikację SSPZ IARP, umożliwiającą dostęp za pomocą serwisu\ninternetowego Architektom IARP, uczelniom i studentom.\n• SSPZ IARP łączy bazy danych uczelni poszukających dla swoich studentów miejsca odbycia\nsemestralnej praktyki z bazą danych Architektów IARP czynnie wykonujących zawód i chcących\nsprawować opiekę dydaktyczną nad praktykantami\nSSPZ IARP umożliwia:\n• Architektom IARP - zgłoszenie chęci przyjęcia praktykanta, opieki dydaktycznej nad praktykantem\ni potwierdzania odbycia praktyki,\n• Uczelniom - informację, gdzie i w jakim okresie studenci odbywają praktykę oraz czy uzyskali\npotwierdzenie jej odbycia,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "• Studentom – aplikowanie na praktykę, odbycie praktyki i uzyskanie potwierdzanie jej odbycia.\nUCZELNIA BIORĄCA UDZIAŁ W SSPZ IARP\n• Studenci danej uczelni uzyskują dostęp do aplikacji SSPZ IARP, po podpisaniu umowy ramowej\npomiędzy Uczelnią a IARP.\n• W umowie ramowej Uczelni i IRAP regulowane są wszelkie kwestie dotyczące praktyk, w tym\nRODO.\n• Uczelnia podaje i wprowadza do systemu listę studentów wpisanych na trwający semestr\npoprzedzający odbycie praktyki co umożliwia tym studentom złożenie aplikacji do odbycia\npraktyki.\n• Praktykanci nie otrzymują wynagrodzenia w okresie praktyki i objęci są w okresie praktyki\nubezpieczeniem przez Uczelnię.\n• OPIEKUNOWIE PRAKTYK nie oceniają studentów jedynie potwierdzają odbycie praktyki w\nokreślonym wymiarze czasu i w określonym zakresie merytorycznym pokazanym w PORFOLIO\nPRAKTYKI.\nOPIEKUN PRAKTYKI\n• OPIEKUNEM PRAKTYKI może być każdy czynny członek Izby Architektów RP posiadający pełne\nuprawnienia do projektowania.\n• OPIEKUN PRAKTYKI zgłasza chęć przyjęcia PRAKTYKANTA za pomocą aplikacji SSPZ IARP, w\nterminie do 1 maja dla praktyki w okresie A. (Październik-Styczeń) do 1 grudnia dla praktyki w\nokresie B (Marzec – Czerwiec).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "• OPIEKUN PRAKTYKI przyjmuje na praktykę na podstawie PORTFOLIO PROJEKTÓW, opiekuje się\nPRAKTYKANTEM w całym okresie jej odbywania i potwierdza lub nie potwierdza odbycie praktyki\nw SSPZ IARP na podstawie odbytego okresu praktyki i PORTFOLIA PRAKTYKI.\n• Podstawą niepotwierdzenia odbycia praktyki może być nieusprawiedliwiona absencja w okresie\njej odbywania lub brak w systemie PORTFOLIA PRAKTYKI.\n• OPIEKUN PRAKTYKI dokonuje wyboru PRAKTYKANTA w SSPZ IARP dla praktyk w okresie A. w\nterminie 1 maja – 30 czerwca dla praktyk w okresie B w terminie 1 grudnia – 31 stycznia. Wybór\nten jest możliwy do wyczerpania limitu miejsc wynoszącego do 2 PRAKTYKANTÓW na 1\nOPIEKUNA dla każdego okresu.\n• OPIEKUN PRAKTYKI sprawuje opiekę dydaktyczną nad PRAKTYKANTEM przekazując mu swoje\ndoświadczania zawodowe nad jednym lub maksymalnie dwoma studentami w całym okresie\nodbywania praktyki.\n• OPIEKUN PRAKTYKI czuwa nad doskonaleniem umiejętności praktycznych nabytych w trakcie zajęć\nna uczelni.\n• OPIEKUN PRAKTYKI potwierdza lub nie potwierdza w SSPZ IARP odbycie praktyki w ostatnim dniu\njej odbywania dla okresu A jest to 31 stycznia dla okresu B jest to 30 czerwca\nBIURO PROJEKTÓW",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "BIURO PROJEKTÓW, w którym funkcjonuje OPIEKUN PRAKTYKI, na podstawie zgody zarządzającego\nbiurem zapewnia PRAKTYKANTOWI zgodnie z wymaganiami SSPZ IARP,\n• Miejsce pracy (biurko, komputer, legalne oprogramowanie)\nPraktyka nie może mieć charakteru praktyki zdalnej. Miejscem odbywania praktyki jest siedziba BIURA\nPROJEKTÓW z wyłączeniem prowadzonych nadzorów nad realizacją budynków i prowadzenia postępowań\nadministracyjnych.\nPRAKTYKANT\nPraktykant to student skierowany przez UCZELNIE do odbycia praktyki jaki został przyjęty przez OPIEKUNA\nPRAKTYKI w ramach SSPZ IARP.\nPRAKTYKANT zobowiązany jest do:\n• złożenia aplikacji w SSPZ IARP\n• przygotowania PORTFOLIO PROJEKTÓW,\n• wgrania PORTFOLIO PROJEKTÓW do systemu w OKRESIE APLIKACJI STUDENTÓW DO ODBYCIA\nPRAKTYKI\n• wybrania miejsca odbywania praktyki na interaktywnej mapie SSPZ IARP\n• skontaktowania się z OPIEKUNEM PRAKTYK (na podstawie danych otrzymanych z SSPZ IARP) po\nakceptacji swojej kandydatury\n• ponownego wybrania miejsca praktyki w wypadku braku akceptacji\n• wykonywania sumiennie powierzonego przez OPIEKUNA PRAKTYKI zadania w OKRESIE\nODBYWANIA PRAKTYKI PRZEZ STUDENTÓW w wymiarze czasu 40 godzin tygodniowo",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "• przygotowania PORTFOLIO PRAKTYKI\n• wgrania PORTFOLIO PRAKTYKI do systemu jako podstawy zaliczenia praktyki\n• zachowania poufności informacji uzyskanych od pracodawcy i klientów podczas PRAKTYKI",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

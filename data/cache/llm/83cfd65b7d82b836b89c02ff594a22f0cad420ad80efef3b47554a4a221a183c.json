@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma siostra na 1. semestrze kierunku Biotechnologia, I stopnia?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"siostra\", \"kierunek\": \"biotechu\"}]}", "prompt_tokens": 7032, "completion_tokens": 91, "finish_reason": "stop"}

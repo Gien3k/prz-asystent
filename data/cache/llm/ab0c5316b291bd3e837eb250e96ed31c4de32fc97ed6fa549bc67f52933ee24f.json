@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Potrzebuję wniosku o warunek i chcę wiedzieć, ile kosztuje powtarzanie przedmiotów.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"formularz\", \"temat\": \"warunek\"}, {\"co\": \"oplata\"}]}", "prompt_tokens": 6055, "completion_tokens": 84, "finish_reason": "stop"}

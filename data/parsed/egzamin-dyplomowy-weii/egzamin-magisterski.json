@@ -1,0 +1,146 @@
+{
+ "document": "egzamin-dyplomowy-weii/egzamin-magisterski",
+ "work": "egzamin-dyplomowy-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin magisterski",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jak przygotować się na egzamin dyplomowy?",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy składa się z dwóch części:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "część I – weryfikacja efektów uczenia się,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "część II – obrona pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przygotuj się na I część egzaminu dyplomowego (weryfikację efektów uczenia się) - zagadnienia na egzamin w tej części obejmują treści kształcenia zawarte w kartach modułów kształcenia ze studiów drugiego stopnia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przygotuj się na II część egzaminu dyplomowego (obronę pracy dyplomowej) - przygotuj prezentację na temat swojej pracy dyplomowej (pdf, max. 10 min).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jak przebiega egzamin dyplomowy?",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy trwa do 30 minut. Obowiązuje strój wizytowy. W części I egzaminu dyplomowego komisja weryfikuje efekty uczenia się osiągnięte podczas studiów zadając studentowi pytania (najczęściej trzy). Następnie odbywa część II egzaminu dyplomowego, która obejmuje krótką (do 10 minut) prezentację pracy dyplomowej oraz odpowiedzi studenta na pytania z zakresu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Potrzebujesz zaświadczenia, że jesteś absolwentem?",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wyślij do dziekanatu wniosek o wydanie zaświadczenia o ukończeniu studiów. Zaświadczenie odbierzesz osobiście lub otrzymasz listem na adres podany we wniosku.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Egzamin magisterski\nJak przygotować się na egzamin dyplomowy?\nEgzamin dyplomowy składa się z dwóch części:\nczęść I – weryfikacja efektów uczenia się,\nczęść II – obrona pracy dyplomowej.\nPrzygotuj się na I część egzaminu dyplomowego (weryfikację efektów uczenia się) - zagadnienia na egzamin w tej części obejmują treści kształcenia zawarte w kartach modułów kształcenia ze studiów drugiego stopnia.\nPrzygotuj się na II część egzaminu dyplomowego (obronę pracy dyplomowej) - przygotuj prezentację na temat swojej pracy dyplomowej (pdf, max. 10 min).\nJak przebiega egzamin dyplomowy?\nEgzamin dyplomowy trwa do 30 minut. Obowiązuje strój wizytowy. W części I egzaminu dyplomowego komisja weryfikuje efekty uczenia się osiągnięte podczas studiów zadając studentowi pytania (najczęściej trzy). Następnie odbywa część II egzaminu dyplomowego, która obejmuje krótką (do 10 minut) prezentację pracy dyplomowej oraz odpowiedzi studenta na pytania z zakresu pracy.\nPotrzebujesz zaświadczenia, że jesteś absolwentem?\nWyślij do dziekanatu wniosek o wydanie zaświadczenia o ukończeniu studiów. Zaświadczenie odbierzesz osobiście lub otrzymasz listem na adres podany we wniosku.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

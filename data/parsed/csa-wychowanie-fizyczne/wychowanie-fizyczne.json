@@ -1,0 +1,444 @@
+{
+ "document": "csa-wychowanie-fizyczne/wychowanie-fizyczne",
+ "work": "csa-wychowanie-fizyczne",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wychowanie fizyczne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Ogólne informacje o przedmiocie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wychowanie fizyczne realizowane jest w formie obligatoryjnych ćwiczeń grupowych, podczas których studenci Politechniki Rzeszowskiej pod opieką nauczyciela specjalisty rozwijają swoje umiejętności z zakresu rekreacyjnych form aktywności fizycznej lub sportu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci posiadający przeciwwskazania zdrowotne do wykonywania ćwiczeń fizycznych mają możliwość. realizacji Alternatywnych Form Wychowania Fizycznego w Pracowni Usprawnienia Ruchowego CSA PRz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymiar godzin i termin realizacji zajęć dydaktycznych wynika z planów studiów I-go lub II-go stopnia na poszczególnych kierunkach.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zajęcia z Wychowania fizycznego kończą się zaliczeniem na ocenę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA: Przedmiot ma przypisane 0 punktów ECTS, jednak nieuzyskanie zaliczenia skutkuje koniecznością powtarzania zajęć. Zgodnie z Regulaminem studiów na PRz student jest zobowiązany wnieść opłatę za powtarzanie z powodu niezadowalających wyników w nauce.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Główny cel kształcenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kształtowanie nawyków dbania o sprawność i kondycję fizyczną, stymulowanie do zachowań prozdrowotnych oraz aktywnego uczestnictwa w wybranych formach aktywności fizycznej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Wymagania wstępne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania formalne: Status studenta Politechniki Rzeszowskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania wstępne w kategorii Wiedzy: Brak",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania wstępne w kategorii Umiejętności: Elementarna sprawność fizyczna",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania wstępne w kategorii Kompetencji społecznych: Podstawowe umiejętności współpracy w grupie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Efekty uczenia się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "MEK01:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student, który zaliczył zajęcia: potrafi dobrać odpowiednią dla siebie formę aktywności fizycznej i wykonywać ćwiczenia fizyczne zgodnie z techniką wykonania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formy zajęć/metody dydaktyczne prowadzące do osiągnięcia danego efektu uczenia się: ćwiczenia problemowe, realizacja zleconego zadania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Metody weryfikacji: obserwacja wykonawstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "MEK02:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student, który zaliczył zajęcia: wzbogaca zasób umiejętności ruchowych, zwiększa wydolność organizmu i poprawia kondycję fizyczną.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formy zajęć/metody dydaktyczne prowadzące do osiągnięcia danego efektu uczenia się: ćwiczenia problemowe, realizacja zleconego zadania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Metody weryfikacji: obserwacja wykonawstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "MEK03:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student, który zaliczył zajęcia: posiada umiejętność pracy w grupie, pełniąc w niej różną rolę oraz rozumie i akceptuje poziom sprawności innych osób.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formy zajęć/metody dydaktyczne prowadzące do osiągnięcia danego efektu uczenia się: ćwiczenia problemowe.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Metody weryfikacji: obserwacja wykonawstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Treści programowe i odniesienie do efektów uczenia się (MEK) dla form zajęć z Wychowania fizycznego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZAJĘCIA NA HALI SPORTOWEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZAJĘCIA NA MAŁEJ SALI GIMNASTYCZNEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZAJĘCIA NA SIŁOWNI DUŻEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZAJĘCIA NA PŁYWALNI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ALTERNATYWNE FORMY WYCHOWANIA FIZYCZNEGO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Nakład pracy studenta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Forma zajęć | Udział w zajęciach w wymiarze",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "30 godz./sem. | 15 godz./sem. | 10 godz./sem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny kontaktowe | 30 godz./sem. | 15 godz./sem. | 10 godz./sem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Konsultacje | 2 godz./sem. | 1 godz./sem | 1 godz./sem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zaliczenie praktyczne | 2 godz./sem | 0 godz./sem. | 0 godz./sem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Wychowanie fizyczne\n1. Ogólne informacje o przedmiocie\nWychowanie fizyczne realizowane jest w formie obligatoryjnych ćwiczeń grupowych, podczas których studenci Politechniki Rzeszowskiej pod opieką nauczyciela specjalisty rozwijają swoje umiejętności z zakresu rekreacyjnych form aktywności fizycznej lub sportu.\nStudenci posiadający przeciwwskazania zdrowotne do wykonywania ćwiczeń fizycznych mają możliwość. realizacji Alternatywnych Form Wychowania Fizycznego w Pracowni Usprawnienia Ruchowego CSA PRz.\nWymiar godzin i termin realizacji zajęć dydaktycznych wynika z planów studiów I-go lub II-go stopnia na poszczególnych kierunkach.\nZajęcia z Wychowania fizycznego kończą się zaliczeniem na ocenę.\nUWAGA: Przedmiot ma przypisane 0 punktów ECTS, jednak nieuzyskanie zaliczenia skutkuje koniecznością powtarzania zajęć. Zgodnie z Regulaminem studiów na PRz student jest zobowiązany wnieść opłatę za powtarzanie z powodu niezadowalających wyników w nauce.\n2. Główny cel kształcenia\nKształtowanie nawyków dbania o sprawność i kondycję fizyczną, stymulowanie do zachowań prozdrowotnych oraz aktywnego uczestnictwa w wybranych formach aktywności fizycznej.\n3. Wymagania wstępne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Wymagania formalne: Status studenta Politechniki Rzeszowskiej\nWymagania wstępne w kategorii Wiedzy: Brak\nWymagania wstępne w kategorii Umiejętności: Elementarna sprawność fizyczna\nWymagania wstępne w kategorii Kompetencji społecznych: Podstawowe umiejętności współpracy w grupie.\n4. Efekty uczenia się\nMEK01:\nStudent, który zaliczył zajęcia: potrafi dobrać odpowiednią dla siebie formę aktywności fizycznej i wykonywać ćwiczenia fizyczne zgodnie z techniką wykonania.\nFormy zajęć/metody dydaktyczne prowadzące do osiągnięcia danego efektu uczenia się: ćwiczenia problemowe, realizacja zleconego zadania.\nMetody weryfikacji: obserwacja wykonawstwa.\nMEK02:\nStudent, który zaliczył zajęcia: wzbogaca zasób umiejętności ruchowych, zwiększa wydolność organizmu i poprawia kondycję fizyczną.\nFormy zajęć/metody dydaktyczne prowadzące do osiągnięcia danego efektu uczenia się: ćwiczenia problemowe, realizacja zleconego zadania.\nMetody weryfikacji: obserwacja wykonawstwa.\nMEK03:\nStudent, który zaliczył zajęcia: posiada umiejętność pracy w grupie, pełniąc w niej różną rolę oraz rozumie i akceptuje poziom sprawności innych osób.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Formy zajęć/metody dydaktyczne prowadzące do osiągnięcia danego efektu uczenia się: ćwiczenia problemowe.\nMetody weryfikacji: obserwacja wykonawstwa.\n5. Treści programowe i odniesienie do efektów uczenia się (MEK) dla form zajęć z Wychowania fizycznego\nZAJĘCIA NA HALI SPORTOWEJ\nZAJĘCIA NA MAŁEJ SALI GIMNASTYCZNEJ\nZAJĘCIA NA SIŁOWNI DUŻEJ\nZAJĘCIA NA PŁYWALNI\nALTERNATYWNE FORMY WYCHOWANIA FIZYCZNEGO\n6. Nakład pracy studenta\nForma zajęć | Udział w zajęciach w wymiarze\n30 godz./sem. | 15 godz./sem. | 10 godz./sem.\nGodziny kontaktowe | 30 godz./sem. | 15 godz./sem. | 10 godz./sem.\nKonsultacje | 2 godz./sem. | 1 godz./sem | 1 godz./sem.\nZaliczenie praktyczne | 2 godz./sem | 0 godz./sem. | 0 godz./sem.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "document": "dyplom-wbisia/dyplom-inzynierski-wytyczne",
+ "work": "dyplom-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplom inżynierski – wytyczne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obowiązuje od obron w 2026 roku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Założenia ogólne:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplom inżynierski składa się z trzech części pisemnej (opis), projektowej (plansze) i plakatu. Te trzy części muszą być zgodne i się wzajemnie uzupełniać się w zakresie prezentowanych rozwiązań projektowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplom inżynierski jest uszczegółowionym projektem koncepcyjnym, który obejmuje rozwinięte elementy techniczne oraz opis projektu, ale nie stanowi projektu technicznego ani architektoniczno-budowlanego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakres:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekt powinien dotyczyć budynku o prostym lub średnim stopniu skomplikowania, z powierzchnią użytkową do 2000 m².",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekt powinien obejmować rozwiązania dotyczące funkcji, konstrukcji, technologii budowy oraz innych kluczowych zagadnień inżynierskich ze szczególnym uwzględnieniem bezpieczeństwa, komfortu użytkowania oraz dostępności dla osób niepełnosprawnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Część pisemna:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Część pisemna pracy dyplomowej jest opisem tła badawczego oraz rozwiązań projektowych prezentowanych na planszach i powinna zawierać opis do projektu zagospodarowania terenu oraz opis techniczny budynku. Zakres części pisemnej powinien obejmować co najmniej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis idei projektu, w tym sformułowanie wytycznych projektowych oraz omówienie podstawowych rozwiązań estetycznych, kompozycyjnych i funkcjonalnych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Analizę przykładów 2-3 obiektów o podobnej funkcji do projektowanego budynku, z uwzględnieniem rozwiązań na przykład funkcjonalnych, przestrzennych oraz konstrukcyjnych - do ustalenia z promotorem w zależności od tematu projektu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis do projektu zagospodarowania terenu z bilansami i zestawieniami powierzchni ze szczególnym uwzględnieniem rozwiązań projektowanych elementów zagospodarowania terenu. Bilans terenu powinien zawierać powierzchnię zabudowy, powierzchnie utwardzone i powierzchnię biologicznie czynną.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis przyjętych rozwiązań materiałowych i technologicznych dotyczących poszczególnych elementów budynku, w tym rozwiązania konstrukcyjne, proekologiczne oraz zasady ochrony przeciwpożarowej i dostępności dla osób niepełnosprawnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bilanse i zestawienia powierzchni obejmujące część kubaturową: powierzchnia całkowita, użytkowa oraz zestawienia pomieszczeń.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bibliografia (publikacje i źródła internetowe), spis tabel i rysunków.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Minimalna długość części pisemnej to 20 stron tekstu, z wyłączeniem ilustracji, diagramów oraz zestawień powierzchni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Część projektowa:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opracowanie rysunkowe musi być wykonane w sposób umożliwiający jednoznaczne odczytanie projektowanej koncepcji architektonicznej lub urbanistycznej, a ich format oraz treść ustalona z promotorem. Dokumentacja powinna być przedstawiona na planszach o formacie 50 x 70 cm (B2) w liczbie minimum 4 do maksymalnie 8 plansz, w zależności od stopnia skomplikowania projektu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Minimalny zakres szczegółowy:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekt zagospodarowania terenu: czytelne przedstawienie projektowanego budynku (lub zespołu budynków), budynków istniejących, komunikacji, parkingów, zieleni, miejsc do gromadzenia odpadów, itp. a także połączeń z otoczeniem. Projekt zagospodarowania terenu musi zawierać czytelną legendę i bilanse powierzchni, w tym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzchnię działki/inwestycji [X m², 100%],",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzchnię zabudowy [X m², X%],",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzchnię biologicznie czynną [X m², X%],",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzchnię utwardzoną [X m², X%],",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "intensywność zabudowy netto,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzchnię całkowitą,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzchnię użytkową,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kubaturę, wysokość,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liczbę miejsc parkingowych (na terenie i w garażu podziemnym).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skala opracowania PZT: 1:500 (lub 1:1000, 1:250 (jeśli jest to uzasadnione).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekt budynku:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzuty poszczególnych kondygnacji (nadziemnych i podziemnych), rzut dachu (jeśli jest to dach użytkowy) wraz z zestawieniami pomieszczeń i ich powierzchni, skala: 1:200 lub 1:250 (jeśli jest to uzasadnionej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Minimum dwa pionowe przekroje budynku: jeden przez główną klatkę schodową, drugi w innym charakterystycznym miejscu budynku (zaleca się też aby 2 przekrój był prowadzony również przez klatkę schodową) skala: 1:200.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Elewacje, wraz z czytelnie przedstawionymi rozwiązaniami materiałowymi kolorystyką, skala: 1:200.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Perspektywy/Wizualizacje/kolaże/zdjęcia z makiety, minimum dwie perspektywy przedstawiające projektowany budynek lub zespół budynków z horyzontem na poziomie wysokości oczu „typowego” człowieka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Detal architektoniczny: wykonany w formie pionowy przekrój zewnętrznej ściany budynku w charakterystycznym miejscu, skala: 1:20.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Plakat:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Graficznie atrakcyjna prezentacja projektu inżynierskiego na planszy o formacie 50x70 cm (B2) - szczegółowy zakres plakatu do uzgodnienia z promotorem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dyplom inżynierski – wytyczne\nObowiązuje od obron w 2026 roku\nZałożenia ogólne:\nDyplom inżynierski składa się z trzech części pisemnej (opis), projektowej (plansze) i plakatu. Te trzy części muszą być zgodne i się wzajemnie uzupełniać się w zakresie prezentowanych rozwiązań projektowych.\nDyplom inżynierski jest uszczegółowionym projektem koncepcyjnym, który obejmuje rozwinięte elementy techniczne oraz opis projektu, ale nie stanowi projektu technicznego ani architektoniczno-budowlanego.\nZakres:\nProjekt powinien dotyczyć budynku o prostym lub średnim stopniu skomplikowania, z powierzchnią użytkową do 2000 m².\nProjekt powinien obejmować rozwiązania dotyczące funkcji, konstrukcji, technologii budowy oraz innych kluczowych zagadnień inżynierskich ze szczególnym uwzględnieniem bezpieczeństwa, komfortu użytkowania oraz dostępności dla osób niepełnosprawnych.\nCzęść pisemna:\nCzęść pisemna pracy dyplomowej jest opisem tła badawczego oraz rozwiązań projektowych prezentowanych na planszach i powinna zawierać opis do projektu zagospodarowania terenu oraz opis techniczny budynku. Zakres części pisemnej powinien obejmować co najmniej:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Opis idei projektu, w tym sformułowanie wytycznych projektowych oraz omówienie podstawowych rozwiązań estetycznych, kompozycyjnych i funkcjonalnych,\nAnalizę przykładów 2-3 obiektów o podobnej funkcji do projektowanego budynku, z uwzględnieniem rozwiązań na przykład funkcjonalnych, przestrzennych oraz konstrukcyjnych - do ustalenia z promotorem w zależności od tematu projektu.\nOpis do projektu zagospodarowania terenu z bilansami i zestawieniami powierzchni ze szczególnym uwzględnieniem rozwiązań projektowanych elementów zagospodarowania terenu. Bilans terenu powinien zawierać powierzchnię zabudowy, powierzchnie utwardzone i powierzchnię biologicznie czynną.\nOpis przyjętych rozwiązań materiałowych i technologicznych dotyczących poszczególnych elementów budynku, w tym rozwiązania konstrukcyjne, proekologiczne oraz zasady ochrony przeciwpożarowej i dostępności dla osób niepełnosprawnych.\nBilanse i zestawienia powierzchni obejmujące część kubaturową: powierzchnia całkowita, użytkowa oraz zestawienia pomieszczeń.\nBibliografia (publikacje i źródła internetowe), spis tabel i rysunków.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Minimalna długość części pisemnej to 20 stron tekstu, z wyłączeniem ilustracji, diagramów oraz zestawień powierzchni.\nCzęść projektowa:\nOpracowanie rysunkowe musi być wykonane w sposób umożliwiający jednoznaczne odczytanie projektowanej koncepcji architektonicznej lub urbanistycznej, a ich format oraz treść ustalona z promotorem. Dokumentacja powinna być przedstawiona na planszach o formacie 50 x 70 cm (B2) w liczbie minimum 4 do maksymalnie 8 plansz, w zależności od stopnia skomplikowania projektu.\nMinimalny zakres szczegółowy:\nProjekt zagospodarowania terenu: czytelne przedstawienie projektowanego budynku (lub zespołu budynków), budynków istniejących, komunikacji, parkingów, zieleni, miejsc do gromadzenia odpadów, itp. a także połączeń z otoczeniem. Projekt zagospodarowania terenu musi zawierać czytelną legendę i bilanse powierzchni, w tym:\npowierzchnię działki/inwestycji [X m², 100%],\npowierzchnię zabudowy [X m², X%],\npowierzchnię biologicznie czynną [X m², X%],\npowierzchnię utwardzoną [X m², X%],\nintensywność zabudowy netto,\npowierzchnię całkowitą,\npowierzchnię użytkową,\nkubaturę, wysokość,\nliczbę miejsc parkingowych (na terenie i w garażu podziemnym).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Skala opracowania PZT: 1:500 (lub 1:1000, 1:250 (jeśli jest to uzasadnione).\nProjekt budynku:\nRzuty poszczególnych kondygnacji (nadziemnych i podziemnych), rzut dachu (jeśli jest to dach użytkowy) wraz z zestawieniami pomieszczeń i ich powierzchni, skala: 1:200 lub 1:250 (jeśli jest to uzasadnionej.\nMinimum dwa pionowe przekroje budynku: jeden przez główną klatkę schodową, drugi w innym charakterystycznym miejscu budynku (zaleca się też aby 2 przekrój był prowadzony również przez klatkę schodową) skala: 1:200.\nElewacje, wraz z czytelnie przedstawionymi rozwiązaniami materiałowymi kolorystyką, skala: 1:200.\nPerspektywy/Wizualizacje/kolaże/zdjęcia z makiety, minimum dwie perspektywy przedstawiające projektowany budynek lub zespół budynków z horyzontem na poziomie wysokości oczu „typowego” człowieka.\nDetal architektoniczny: wykonany w formie pionowy przekrój zewnętrznej ściany budynku w charakterystycznym miejscu, skala: 1:20.\nPlakat:\nGraficznie atrakcyjna prezentacja projektu inżynierskiego na planszy o formacie 50x70 cm (B2) - szczegółowy zakres plakatu do uzgodnienia z promotorem.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "document": "egzamin-dyplomowy-weii/2025_12_17_procedura_egzaminu_dyplomowego_na_studiach_inzynierskich",
+ "work": "egzamin-dyplomowy-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Procedura przeprowadzania",
+    "egzaminu dyplomowego na studiach inżynierskich,",
+    "których program obejmuje realizację pracy dyplomowej,",
+    "prowadzonych na Wydziale Elektrotechniki i Informatyki",
+    "Politechniki Rzeszowskiej im. Ignacego Łukasiewicza"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Postanowienia ogólne",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Niniejsza procedura określa zasady organizacji i przeprowadzania egzaminu dyplomowego na studiach inżynierskich, których program obejmuje realizację pracy dyplomowej, na wszystkich kierunkach prowadzonych na Wydziale Elektrotechniki i Informatyki Politechniki Rzeszowskiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Podstawa prawna: • ustawa z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (t.j. Dz.U.2024, poz. 1571), • obowiązujący Regulamin studiów wyższych na Politechnice Rzeszowskiej oraz zarządzenia Rektora.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Struktura egzaminu dyplomowego",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Egzamin dyplomowy składa się z dwóch części: • część I – weryfikacja efektów uczenia się, • część II – obrona pracy dyplomowej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Dziekan wyznacza termin egzaminu dyplomowego oraz powołuje skład komisji egzaminacyjnej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Egzamin dyplomowy uważa się za zdany, jeżeli student uzyskał pozytywne wyniki z obu części.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Część I – Weryfikacja efektów uczenia się",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Dziekan ustala terminy przeprowadzenia weryfikacji efektów uczenia się i podaje do wiadomości na stronie internetowej Wydziału, na co najmniej jeden miesiąc przed ustalonym terminem egzaminu.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Student przystępujący do weryfikacji efektów uczenia się zgłasza się na egzamin z aktualnym dokumentem tożsamości.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Weryfikacja efektów uczenia się jest przeprowadzana w formie egzaminu pisemnego przez Wydziałową Komisję Egzaminacyjną powoływaną przez Dziekana.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Komisja wybiera pytania egzaminacyjne z puli pytań przygotowanych przez specjalistów, z zakresu zagadnień publikowanych na stronie Wydziału w zakładce „Wykaz zagadnień” zgodnie z zakładanymi efektami uczenia się dla danego kierunku studiów.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Czas trwania egzaminu wynosi 60 minut i obejmuje 6 zadań punktowanych po 1 pkt każde.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Warunkiem uzyskania pozytywnego wyniku z części I jest zdobycie co najmniej 50% punktów, tj. 3 punktów.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Wynik części I jest odnotowywany przez komisję w protokole egzaminacyjnym, a jego wyniki publikowane są dla studentów w systemie USOS w terminie do 3 dni od daty egzaminu.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "W przypadku uzyskania z weryfikacji efektów uczenia się wyniku negatywnego lub nieprzystąpienia do tej części egzaminu dyplomowego w ustalonym terminie stosuje się odpowiednio przepisy § 37 Regulaminu studiów wyższych na Politechnice Rzeszowskiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Warunki dopuszczenia do obrony pracy dyplomowej",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Do obrony pracy dyplomowej może być dopuszczony student, który: • uzyskał pozytywny wynik z części I – weryfikacji efektów uczenia się • uzyskał zaliczenia wszystkich zajęć objętych programem studiów oraz wymaganą liczbę punktów ECTS, • złożył pracę dyplomową w regulaminowym terminie i uzyskał jej pozytywną ocenę od promotora oraz recenzenta. • sposób postępowania z pracą dyplomową określa procedura postępowania z pracą dyplomową, która opublikowana jest na stronie WEiI w zakładce „Praca dyplomowa”.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Przed obroną pracy dyplomowej student zobowiązany jest do: • uregulowania wszystkich zobowiązań wobec Uczelni (opłaty, biblioteka, itp.). Karta obiegowa zostanie zweryfikowana przez pracownika dziekanatu przed egzaminem dyplomowym; • złożenia wymaganych dokumentów wymienionych w § 5 niniejszej procedury.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Dokumenty wymagane przed obroną pracy dyplomowej",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Student, po uzyskaniu w systemie Archiwum Prac Dyplomowych (APD) statusu pracy dyplomowej „Gotowa do obrony”, zobowiązany jest dostarczyć do dziekanatu: • wniosek o dopuszczenie do obrony pracy dyplomowej (zał. nr 1), • wniosek o wydanie dyplomu (zał. nr 2).",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Student zobowiązany jest okazać w dziekanacie aktualny dokument tożsamości zawierający informację o dacie i miejscu urodzenia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Część II – Obrona pracy dyplomowej",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Do części II dopuszczani są wyłącznie studenci, którzy uzyskali pozytywny wynik z części I.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Część II egzaminu obejmuje: • prezentację pracy dyplomowej trwającą ok. 10 min, • odpowiedzi na pytania komisji dotyczące tematyki pracy.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Czas trwania części II egzaminu dyplomowego nie powinien przekraczać 20 minut.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Komisja egzaminacyjna dokonuje oceny prezentacji pracy i odpowiedzi studenta w skali obowiązującej w uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "Postanowienia końcowe",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W sprawach nieuregulowanych niniejszą procedurą stosuje się odpowiednie przepisy regulaminu studiów wyższych na Politechnice Rzeszowskiej.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Procedura wchodzi w życie z dniem zatwierdzenia przez Dziekana Wydziału Elektrotechniki i Informatyki i obowiązuje studentów ostatnich semestrów studiów inżynierskich od cyklu dydaktycznego 2025/2026.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Nadzór nad przestrzeganiem postanowień niniejszej procedury sprawują Prodziekani ds. kształcenia i Dziekan Wydziału. Zatwierdzam:",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Postanowienia ogólne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Niniejsza procedura określa zasady organizacji i przeprowadzania egzaminu dyplomowego na studiach inżynierskich, których program obejmuje realizację pracy dyplomowej, na wszystkich kierunkach prowadzonych na Wydziale Elektrotechniki i Informatyki Politechniki Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Podstawa prawna: • ustawa z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (t.j. Dz.U.2024, poz. 1571), • obowiązujący Regulamin studiów wyższych na Politechnice Rzeszowskiej oraz zarządzenia Rektora.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Struktura egzaminu dyplomowego",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Egzamin dyplomowy składa się z dwóch części: • część I – weryfikacja efektów uczenia się, • część II – obrona pracy dyplomowej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Dziekan wyznacza termin egzaminu dyplomowego oraz powołuje skład komisji egzaminacyjnej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Egzamin dyplomowy uważa się za zdany, jeżeli student uzyskał pozytywne wyniki z obu części.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Część I – Weryfikacja efektów uczenia się",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Dziekan ustala terminy przeprowadzenia weryfikacji efektów uczenia się i podaje do wiadomości na stronie internetowej Wydziału, na co najmniej jeden miesiąc przed ustalonym terminem egzaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Student przystępujący do weryfikacji efektów uczenia się zgłasza się na egzamin z aktualnym dokumentem tożsamości.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Weryfikacja efektów uczenia się jest przeprowadzana w formie egzaminu pisemnego przez Wydziałową Komisję Egzaminacyjną powoływaną przez Dziekana.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Komisja wybiera pytania egzaminacyjne z puli pytań przygotowanych przez specjalistów, z zakresu zagadnień publikowanych na stronie Wydziału w zakładce „Wykaz zagadnień” zgodnie z zakładanymi efektami uczenia się dla danego kierunku studiów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. Czas trwania egzaminu wynosi 60 minut i obejmuje 6 zadań punktowanych po 1 pkt każde.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [],
+   "text": "6. Warunkiem uzyskania pozytywnego wyniku z części I jest zdobycie co najmniej 50% punktów, tj. 3 punktów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [],
+   "text": "7. Wynik części I jest odnotowywany przez komisję w protokole egzaminacyjnym, a jego wyniki publikowane są dla studentów w systemie USOS w terminie do 3 dni od daty egzaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust8",
+   "segment": "",
+   "unit": "§ 3 ust. 8",
+   "path": [],
+   "text": "8. W przypadku uzyskania z weryfikacji efektów uczenia się wyniku negatywnego lub nieprzystąpienia do tej części egzaminu dyplomowego w ustalonym terminie stosuje się odpowiednio przepisy § 37 Regulaminu studiów wyższych na Politechnice Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Warunki dopuszczenia do obrony pracy dyplomowej",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Do obrony pracy dyplomowej może być dopuszczony student, który: • uzyskał pozytywny wynik z części I – weryfikacji efektów uczenia się • uzyskał zaliczenia wszystkich zajęć objętych programem studiów oraz wymaganą liczbę punktów ECTS, • złożył pracę dyplomową w regulaminowym terminie i uzyskał jej pozytywną ocenę od promotora oraz recenzenta. • sposób postępowania z pracą dyplomową określa procedura postępowania z pracą dyplomową, która opublikowana jest na stronie WEiI w zakładce „Praca dyplomowa”.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Przed obroną pracy dyplomowej student zobowiązany jest do: • uregulowania wszystkich zobowiązań wobec Uczelni (opłaty, biblioteka, itp.). Karta obiegowa zostanie zweryfikowana przez pracownika dziekanatu przed egzaminem dyplomowym; • złożenia wymaganych dokumentów wymienionych w § 5 niniejszej procedury.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Dokumenty wymagane przed obroną pracy dyplomowej",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Student, po uzyskaniu w systemie Archiwum Prac Dyplomowych (APD) statusu pracy dyplomowej „Gotowa do obrony”, zobowiązany jest dostarczyć do dziekanatu: • wniosek o dopuszczenie do obrony pracy dyplomowej (zał. nr 1), • wniosek o wydanie dyplomu (zał. nr 2).",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Student zobowiązany jest okazać w dziekanacie aktualny dokument tożsamości zawierający informację o dacie i miejscu urodzenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "Część II – Obrona pracy dyplomowej",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Do części II dopuszczani są wyłącznie studenci, którzy uzyskali pozytywny wynik z części I.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. Część II egzaminu obejmuje: • prezentację pracy dyplomowej trwającą ok. 10 min, • odpowiedzi na pytania komisji dotyczące tematyki pracy.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. Czas trwania części II egzaminu dyplomowego nie powinien przekraczać 20 minut.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [],
+   "text": "4. Komisja egzaminacyjna dokonuje oceny prezentacji pracy i odpowiedzi studenta w skali obowiązującej w uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [],
+   "text": "Postanowienia końcowe",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. W sprawach nieuregulowanych niniejszą procedurą stosuje się odpowiednie przepisy regulaminu studiów wyższych na Politechnice Rzeszowskiej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. Procedura wchodzi w życie z dniem zatwierdzenia przez Dziekana Wydziału Elektrotechniki i Informatyki i obowiązuje studentów ostatnich semestrów studiów inżynierskich od cyklu dydaktycznego 2025/2026.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [],
+   "text": "3. Nadzór nad przestrzeganiem postanowień niniejszej procedury sprawują Prodziekani ds. kształcenia i Dziekan Wydziału. Zatwierdzam:",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kiedy dr hab. prof. PRz Leszek Olszowy ma konsultacje?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"konsultacje\", \"to_samo\": true, \"okres\": \"teraz\", \"pytanie\": \"dr hab. prof. PRz Leszek Olszowy\"}]}", "prompt_tokens": 6174, "completion_tokens": 92, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy na moich studiach informatycznych I stopnia na Wydziale Elektrotechniki i Informatyki uczą Dockera?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"Docker\"}]}", "prompt_tokens": 4787, "completion_tokens": 78, "finish_reason": "stop"}

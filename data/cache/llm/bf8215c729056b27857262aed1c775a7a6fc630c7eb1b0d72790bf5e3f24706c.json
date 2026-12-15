@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma współlokator na kierunku Inżynieria materiałowa w tym semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"współlokator\", \"kierunek\": \"inzynierii materialowej\", \"okres\": \"teraz\"}]}", "prompt_tokens": 6028, "completion_tokens": 105, "finish_reason": "stop"}

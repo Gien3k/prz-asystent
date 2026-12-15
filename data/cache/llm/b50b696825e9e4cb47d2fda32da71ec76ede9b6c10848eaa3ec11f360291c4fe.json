@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Co się stanie, jeśli nie zdam przedmiotu Sieci komputerowe I i ile będzie kosztować jego powtórka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kalkulator\", \"przedmiot\": \"sieci komputerowych I\"}, {\"co\": \"oplata\", \"przedmiot\": \"sieci komputerowych I\"}]}", "prompt_tokens": 7003, "completion_tokens": 109, "finish_reason": "stop"}

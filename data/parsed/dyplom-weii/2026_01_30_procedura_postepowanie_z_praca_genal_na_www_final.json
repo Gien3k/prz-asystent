@@ -1,0 +1,1026 @@
+{
+ "document": "dyplom-weii/2026_01_30_procedura_postepowanie_z_praca_genal_na_www_final",
+ "work": "dyplom-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Procedura postępowania z pracą dyplomową magisterską i inżynierską",
+    "na Wydziale Elektrotechniki i Informatyki",
+    "Politechniki Rzeszowskiej im. Ignacego Łukasiewicza"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Przepisy ogólne",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Niniejsza procedura określa zasady przygotowania, złożenia, weryfikacji oraz dopuszczenia do obrony pracy dyplomowej inżynierskiej oraz magisterskiej na Wydziale Elektrotechniki i Informatyki Politechniki Rzeszowskiej im. I. Łukasiewicza.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Procedura ma zastosowanie do studentów studiów pierwszego i drugiego stopnia, którzy wybrali temat pracy dyplomowej począwszy od semestru letniego roku akademickiego 2024/2025.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Obsługę systemu APD opisano w instrukcjach dla studenta, promotora i recenzenta, dostępnych po zalogowaniu się na stronie https://apd.prz.edu.pl/.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Tryb zamieszczania i składania pracy dyplomowej w systemie APD przez studenta",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Student zobowiązany jest do przygotowania pracy dyplomowej w sposób samodzielny, z poszanowaniem przepisów prawa autorskiego oraz zasad etyki akademickiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Po ukończeniu pracy dyplomowej oraz uzyskaniu akceptacji treści przez promotora student wprowadza wymagane dane do systemu APD oraz zamieszcza w nim kompletną, elektroniczną wersję pracy, stosując przy tym niżej wymienione wytyczne: 2.1. Pracę dyplomową należy zapisać w formacie PDF, umożliwiającym zaznaczanie i kopiowanie tekstu. 2.2. Dodatkowe pliki powiązane z pracą dyplomową, w szczególności kody źródłowe, dane badawcze lub inne materiały uzupełniające należy zamieścić w systemie APD jako część zestawu plików, wybierając przed wykonaniem „Dodaj do zestawu” rodzaj: inny. 2.3. Promotor może dodatkowo wymagać zamieszczenia w systemie APD wersji edytowalnej treści pracy dyplomowej (odt, tex, doc …). 2.4. Zakazuje się stosowania manipulacji, utrudniających przeprowadzenie procedury antyplagiatowej. 2.5. Integralną częścią pracy dyplomowej jest tabela z wykazem obszarów wykorzystania narzędzi generatywnej inteligencji (GenAl), sporządzoną zgodnie z załącznikiem nr 1 do niniejszej procedury. 2.6. W przypadku niewykorzystania narzędzi GenAl student zobowiązany jest do umieszczania w tabeli adnotacji „nie korzystano”.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Ewentualne problemy związane z dostępem do systemu APD należy zgłaszać do dziekanatu.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Dodanie plików pracy dyplomowej uaktywnia przycisk „Przekaż do zatwierdzenia przez opiekuna (promotora)”.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Promotor automatycznie otrzymuje wiadomość e-mail z informacją, że praca zmieniła status i oczekuje na akceptację.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Weryfikacja danych w systemie APD przez promotora",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Promotor dokonuje weryfikacji danych wprowadzonych przez studenta do systemu APD: tytułu pracy, streszczenia, słów kluczowych oraz dołączonych plików, w szczególności treści pracy oraz załączonej tabeli z wykazem obszarów i narzędzi generatywnej inteligencji GenAI.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Promotor ma prawo zażądać od studenta przedstawienia zastosowanych „promptów” wraz z wygenerowanymi odpowiedziami przed akceptacją ostatecznej wersji pracy.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Ocena wykorzystania systemów GenAl przez promotora",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W przypadku stwierdzenia, że: 1.1. Systemy generujące treści zostały użyte w sposób niezgodny z ustalonymi zasadami lub 1.2. Zakres ich wykorzystania jest zbyt szeroki, promotor wzywa studenta do dostarczenia wyjaśnień dotyczących celów, metod i zakresu użycia tych systemów w ramach pracy.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Podstawą podejrzenia niesamodzielności może być w szczególności wynik sprawdzenia pracy lub jej fragmentów za pomocą kilku różnych ogólnodostępnych narzędzi do detekcji treści wygenerowanych przy użyciu GenAI, np. GPTZero, Al Detector, itp.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Ostateczną decyzję w sprawie dopuszczenia pracy do dalszego procedowania podejmuje promotor.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Procedura antyplagiatowa realizowana przez promotora",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Promotor przeprowadza weryfikację pracy dyplomowej (procedurę antyplagiatową) w systemie APD.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Po wygenerowaniu raportu promotor dokonuje analizy w zakresie: 2.1. Współczynnika Procentowego Rozmiaru Podobieństwa (PRP); 2.2. Występowania ewentualnych manipulacji tekstem.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W przypadku wątpliwości promotor generuje raport szczegółowy.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Akceptacja pracy w systemie APD przez promotora",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Po stwierdzeniu braku istotnych podobieństw wykrytych w ramach procedury antyplagiatowej oraz biorąc pod uwagę wykaz obszarów i narzędzi GenAI, promotor: 1.1. Dokonuje „Akceptacji danych” w systemie APD; 1.2. Wnioskuje o dopuszczenie pracy do egzaminu dyplomowego.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Promotor sporządza wydruk raportu ogólnego z systemu antyplagiatowego, a następnie na wydruku: 2.1. Wpisuje w polu „uwagi” propozycję recenzenta pracy dyplomowej; 2.2. Składa odręczny podpis; 2.3. Uzupełniony i podpisany formularz przekazuje do dziekanatu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "Wyznaczenie recenzenta i ocena pracy",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Prodziekan ds. kształcenia akceptuje kandydata na recenzenta lub wyznacza innego recenzenta.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Po akceptacji recenzenta pracownik dziekanatu wprowadza dane do systemu USOS.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Oceny pracy dyplomowej dokonują promotor oraz jeden recenzent w terminie nie dłuższym niż 1 tydzień od daty umieszczenia pracy w systemie APD.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Po uzyskaniu informacji o sporządzeniu recenzji promotor dokonuje „Ostatecznego zatwierdzenia pracy” w systemie APD.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "Status „Gotowa do obrony” – obowiązki studenta",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Po uzyskaniu przez pracę statusu „Gotowa do obrony” w systemie APD student zobowiązany jest do: 1.1. Dostarczenia uzupełnionego i podpisanego wniosku o dopuszczenie do egzaminu dyplomowego wraz z wnioskiem o wydanie dyplomu (załącznik nr 2) do dziekanatu właściwego dla kierunku. Druk wniosku o wydanie dyplomu można pobrać w sekcji „Masz gotową pracę dyplomową – do dalej?”: https://weii.prz.edu.pl/studenci/pracadyplomowa/masz-gotowa-prace-dyplomowa-co-dalej. 1.2. Okazania przy składaniu w/w dokumentów w dziekanacie dokumentu tożsamości zawierającego datę i miejsce urodzenia.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "9",
+      "title": "",
+      "text": "Termin złożenia pracy dyplomowej",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Termin złożenia pracy dyplomowej określają Regulamin studiów wyższych oraz bieżące komunikaty umieszczane na stronie wydziału: (https://weii.prz.edu.pl/studenci/ogloszenia-dlastudentow).",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Praca dyplomowa powinna zostać umieszczona w systemie APD nie później niż na 7 dni przed zakończeniem sesji poprawkowej danego semestru lub w terminie wskazanym w indywidualnej decyzji dziekana.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Za datę złożenia pracy dyplomowej uznaje się dzień, w którym łącznie spełnione zostały warunki: 3.1. W systemie APD praca posiada status „Gotowa do obrony”; 3.2. Do dziekanatu wpłynął wniosek o dopuszczenie do egzaminu dyplomowego/obrony pracy dyplomowej wraz z wnioskiem o wydanie dyplomu. 3.3. Elektroniczna karta obiegowa posiada status „Aktywna (wypełniona)”.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "10",
+      "title": "",
+      "text": "Tryb postępowania w przypadku przekroczenia progu Procentowego Rozmiaru Podobieństwa (PRP)",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W przypadku, gdy współczynnik PRP liczony dla fraz obejmujących 10 i więcej wyrazów, przekracza 25%, a promotor wnioskuje o dopuszczenie pracy do egzaminu dyplomowego, zobowiązany jest on do odręcznego uzasadnienia swojej decyzji na ostatniej stronie raportu.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uzasadnienie, o którym mowa w ust. 1 może dotyczyć w szczególności: 2.1. Prawidłowo sporządzonych cytatów zgodnie z art. 29 ustawy o prawie autorskim i prawach pokrewnych, które nie ograniczają samodzielności pracy; 2.2. Załączników, gdy przekazanie ich treści nie może być dokonane w inny sposób (np. poprzez umieszczenie informacji w bibliografii); 2.3. Opisów bibliograficznych zawartych w przypisach i wykazie literatury.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "11",
+      "title": "",
+      "text": "Niedopuszczenie pracy do egzaminu dyplomowego",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W przypadku uznaniu pracy za plagiat lub stwierdzeniu nadużyć wykorzystania narzędzi GenAI promotor wnioskuje o niedopuszczenie pracy do egzaminu dyplomowego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Dziekan na podstawie dostarczonych przez promotora dokumentów (raport z systemu antyplagiatowego oraz elektronicznej formy raportu szczegółowego) zawiadamia Rektora w celu podjęcia stosownych działań przewidzianych w obowiązujących aktach prawa.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Dopuszczenie studenta do egzaminu dyplomowego może nastąpić wyłącznie po przygotowaniu nowej pracy na inny temat, co oznacza konieczność rozwiązania innego problemu inżynierskiego/badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być w szczególności modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki inżynierskiej/badawczej pracy. Temat nowej pracy zatwierdza dziekan.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Nowa praca może być wysłana do systemu antyplagiatowego nie wcześniej jednak niż po upływie 6 tygodni od daty otrzymania negatywnego raportu Dziekan Wydziału Elektrotechniki i Informatyki dr hab. inż. Roman Zajdel, prof. PRz",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1",
+   "page": 5,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykaz obszarów i narzędzi GenAI\nwykorzystanych przez autora w trakcie wykonywania pracy dyplomowej\nLp. Obszar wykorzystania 1) Narzędzie\nUwaga! W przypadku, gdy autor nie korzysta z obszarów i narzędzi GenAI w tabeli należy wpisać „nie\nkorzystano”.\n1)Przykładowe obszary wykorzystania:",
+      "page": 5,
+      "children": [
+       {
+        "kind": "litera",
+        "number": "a",
+        "title": "",
+        "text": "redakcja i korekta tekstu (m.in. poprawa stylistyczna i gramatyczna, synonimy i parafrazowanie, sprawdzenie spójności językowej),",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "b",
+        "title": "",
+        "text": "analiza stanu wiedzy, przegląd literatury,",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "c",
+        "title": "",
+        "text": "generowanie treści lub przykładów,",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "d",
+        "title": "",
+        "text": "tworzenie pytań do ankiet i kwestionariuszy,",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "e",
+        "title": "",
+        "text": "tworzenie schematów, diagramów i map myśli,",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "f",
+        "title": "",
+        "text": "analiza danych i wizualizacja wyników (m.in. obliczenia statystyczne, tworzenie wykresów i tabel),",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "g",
+        "title": "",
+        "text": "tworzenie podsumowań i wniosków,",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "h",
+        "title": "",
+        "text": "pisanie i testowanie kodu,",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "i",
+        "title": "",
+        "text": "tłumaczenia językowe.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2",
+   "page": 6,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów, dnia .................................\n........................................................\n(imię i nazwisko)\n........................................................\n(nr albumu)\n........................................................\n(nr tel.)\nDziekan\nWydziału Elektrotechniki i Informatyki\nPolitechniki Rzeszowskiej im. I. Łukasiewicza\nZwracam się z uprzejmą prośbą o dopuszczenie do obrony pracy dyplomowej/egzaminu\ndyplomowego.\nNa podstawie § 50 ust 4. Regulaminu studiów wyższych na Politechnice Rzeszowskiej\nim. Ignacego Łukasiewicza oświadczam, że uzyskałem zaliczenia wszystkich zajęć objętych\nprogramem studiów oraz wymaganej liczby punktów ECTS (210 punktów w przypadku studiów\npierwszego stopnia – inżynierskich lub 90 punktów w przypadku studiów drugiego stopnia) oraz\nuregulowałem wszystkie zobowiązania wobec Uczelni określone w odrębnych przepisach.\n…………………………………………..\n(podpis dyplomanta)\nDziekanat Wydziału Elektrotechniki i Informatyki:\nPotwierdzam, że student uzyskał zaliczenia wszystkich zajęć objętych programem studiów oraz\nwymaganej liczby punktów ECTS.\nPotwierdzenie rozliczenia karty obiegowej: TAK / NIE*\n…………………………………………..\n(podpis pracownika dziekanatu)\nDecyzja Prodziekana ds. kształcenia:\nDopuszczam/nie dopuszczam* do egzaminu dyplomowego.\n…………………………………………..\n(podpis prodziekana)\n* - niepotrzebne skreślić\nZałączniki:\n➢ wniosek o wydanie dyplomu",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Przepisy ogólne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Niniejsza procedura określa zasady przygotowania, złożenia, weryfikacji oraz dopuszczenia do obrony pracy dyplomowej inżynierskiej oraz magisterskiej na Wydziale Elektrotechniki i Informatyki Politechniki Rzeszowskiej im. I. Łukasiewicza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Procedura ma zastosowanie do studentów studiów pierwszego i drugiego stopnia, którzy wybrali temat pracy dyplomowej począwszy od semestru letniego roku akademickiego 2024/2025.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Obsługę systemu APD opisano w instrukcjach dla studenta, promotora i recenzenta, dostępnych po zalogowaniu się na stronie https://apd.prz.edu.pl/.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Tryb zamieszczania i składania pracy dyplomowej w systemie APD przez studenta",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Student zobowiązany jest do przygotowania pracy dyplomowej w sposób samodzielny, z poszanowaniem przepisów prawa autorskiego oraz zasad etyki akademickiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Po ukończeniu pracy dyplomowej oraz uzyskaniu akceptacji treści przez promotora student wprowadza wymagane dane do systemu APD oraz zamieszcza w nim kompletną, elektroniczną wersję pracy, stosując przy tym niżej wymienione wytyczne: 2.1. Pracę dyplomową należy zapisać w formacie PDF, umożliwiającym zaznaczanie i kopiowanie tekstu. 2.2. Dodatkowe pliki powiązane z pracą dyplomową, w szczególności kody źródłowe, dane badawcze lub inne materiały uzupełniające należy zamieścić w systemie APD jako część zestawu plików, wybierając przed wykonaniem „Dodaj do zestawu” rodzaj: inny. 2.3. Promotor może dodatkowo wymagać zamieszczenia w systemie APD wersji edytowalnej treści pracy dyplomowej (odt, tex, doc …). 2.4. Zakazuje się stosowania manipulacji, utrudniających przeprowadzenie procedury antyplagiatowej. 2.5. Integralną częścią pracy dyplomowej jest tabela z wykazem obszarów wykorzystania narzędzi generatywnej inteligencji (GenAl), sporządzoną zgodnie z załącznikiem nr 1 do niniejszej procedury. 2.6. W przypadku niewykorzystania narzędzi GenAl student zobowiązany jest do umieszczania w tabeli adnotacji „nie korzystano”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Ewentualne problemy związane z dostępem do systemu APD należy zgłaszać do dziekanatu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Dodanie plików pracy dyplomowej uaktywnia przycisk „Przekaż do zatwierdzenia przez opiekuna (promotora)”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Promotor automatycznie otrzymuje wiadomość e-mail z informacją, że praca zmieniła status i oczekuje na akceptację.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Weryfikacja danych w systemie APD przez promotora",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Promotor dokonuje weryfikacji danych wprowadzonych przez studenta do systemu APD: tytułu pracy, streszczenia, słów kluczowych oraz dołączonych plików, w szczególności treści pracy oraz załączonej tabeli z wykazem obszarów i narzędzi generatywnej inteligencji GenAI.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Promotor ma prawo zażądać od studenta przedstawienia zastosowanych „promptów” wraz z wygenerowanymi odpowiedziami przed akceptacją ostatecznej wersji pracy.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Ocena wykorzystania systemów GenAl przez promotora",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. W przypadku stwierdzenia, że: 1.1. Systemy generujące treści zostały użyte w sposób niezgodny z ustalonymi zasadami lub 1.2. Zakres ich wykorzystania jest zbyt szeroki, promotor wzywa studenta do dostarczenia wyjaśnień dotyczących celów, metod i zakresu użycia tych systemów w ramach pracy.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Podstawą podejrzenia niesamodzielności może być w szczególności wynik sprawdzenia pracy lub jej fragmentów za pomocą kilku różnych ogólnodostępnych narzędzi do detekcji treści wygenerowanych przy użyciu GenAI, np. GPTZero, Al Detector, itp.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Ostateczną decyzję w sprawie dopuszczenia pracy do dalszego procedowania podejmuje promotor.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Procedura antyplagiatowa realizowana przez promotora",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Promotor przeprowadza weryfikację pracy dyplomowej (procedurę antyplagiatową) w systemie APD.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Po wygenerowaniu raportu promotor dokonuje analizy w zakresie: 2.1. Współczynnika Procentowego Rozmiaru Podobieństwa (PRP); 2.2. Występowania ewentualnych manipulacji tekstem.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [],
+   "text": "3. W przypadku wątpliwości promotor generuje raport szczegółowy.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "Akceptacja pracy w systemie APD przez promotora",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Po stwierdzeniu braku istotnych podobieństw wykrytych w ramach procedury antyplagiatowej oraz biorąc pod uwagę wykaz obszarów i narzędzi GenAI, promotor: 1.1. Dokonuje „Akceptacji danych” w systemie APD; 1.2. Wnioskuje o dopuszczenie pracy do egzaminu dyplomowego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. Promotor sporządza wydruk raportu ogólnego z systemu antyplagiatowego, a następnie na wydruku: 2.1. Wpisuje w polu „uwagi” propozycję recenzenta pracy dyplomowej; 2.2. Składa odręczny podpis; 2.3. Uzupełniony i podpisany formularz przekazuje do dziekanatu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [],
+   "text": "Wyznaczenie recenzenta i ocena pracy",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. Prodziekan ds. kształcenia akceptuje kandydata na recenzenta lub wyznacza innego recenzenta.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. Po akceptacji recenzenta pracownik dziekanatu wprowadza dane do systemu USOS.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [],
+   "text": "3. Oceny pracy dyplomowej dokonują promotor oraz jeden recenzent w terminie nie dłuższym niż 1 tydzień od daty umieszczenia pracy w systemie APD.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [],
+   "text": "4. Po uzyskaniu informacji o sporządzeniu recenzji promotor dokonuje „Ostatecznego zatwierdzenia pracy” w systemie APD.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§8",
+   "segment": "",
+   "unit": "§ 8",
+   "path": [],
+   "text": "Status „Gotowa do obrony” – obowiązki studenta",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [],
+   "text": "1. Po uzyskaniu przez pracę statusu „Gotowa do obrony” w systemie APD student zobowiązany jest do: 1.1. Dostarczenia uzupełnionego i podpisanego wniosku o dopuszczenie do egzaminu dyplomowego wraz z wnioskiem o wydanie dyplomu (załącznik nr 2) do dziekanatu właściwego dla kierunku. Druk wniosku o wydanie dyplomu można pobrać w sekcji „Masz gotową pracę dyplomową – do dalej?”: https://weii.prz.edu.pl/studenci/pracadyplomowa/masz-gotowa-prace-dyplomowa-co-dalej. 1.2. Okazania przy składaniu w/w dokumentów w dziekanacie dokumentu tożsamości zawierającego datę i miejsce urodzenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [],
+   "text": "Termin złożenia pracy dyplomowej",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [],
+   "text": "1. Termin złożenia pracy dyplomowej określają Regulamin studiów wyższych oraz bieżące komunikaty umieszczane na stronie wydziału: (https://weii.prz.edu.pl/studenci/ogloszenia-dlastudentow).",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [],
+   "text": "2. Praca dyplomowa powinna zostać umieszczona w systemie APD nie później niż na 7 dni przed zakończeniem sesji poprawkowej danego semestru lub w terminie wskazanym w indywidualnej decyzji dziekana.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [],
+   "text": "3. Za datę złożenia pracy dyplomowej uznaje się dzień, w którym łącznie spełnione zostały warunki: 3.1. W systemie APD praca posiada status „Gotowa do obrony”; 3.2. Do dziekanatu wpłynął wniosek o dopuszczenie do egzaminu dyplomowego/obrony pracy dyplomowej wraz z wnioskiem o wydanie dyplomu. 3.3. Elektroniczna karta obiegowa posiada status „Aktywna (wypełniona)”.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10",
+   "segment": "",
+   "unit": "§ 10",
+   "path": [],
+   "text": "Tryb postępowania w przypadku przekroczenia progu Procentowego Rozmiaru Podobieństwa (PRP)",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [],
+   "text": "1. W przypadku, gdy współczynnik PRP liczony dla fraz obejmujących 10 i więcej wyrazów, przekracza 25%, a promotor wnioskuje o dopuszczenie pracy do egzaminu dyplomowego, zobowiązany jest on do odręcznego uzasadnienia swojej decyzji na ostatniej stronie raportu.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [],
+   "text": "2. Uzasadnienie, o którym mowa w ust. 1 może dotyczyć w szczególności: 2.1. Prawidłowo sporządzonych cytatów zgodnie z art. 29 ustawy o prawie autorskim i prawach pokrewnych, które nie ograniczają samodzielności pracy; 2.2. Załączników, gdy przekazanie ich treści nie może być dokonane w inny sposób (np. poprzez umieszczenie informacji w bibliografii); 2.3. Opisów bibliograficznych zawartych w przypisach i wykazie literatury.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§11",
+   "segment": "",
+   "unit": "§ 11",
+   "path": [],
+   "text": "Niedopuszczenie pracy do egzaminu dyplomowego",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [],
+   "text": "1. W przypadku uznaniu pracy za plagiat lub stwierdzeniu nadużyć wykorzystania narzędzi GenAI promotor wnioskuje o niedopuszczenie pracy do egzaminu dyplomowego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [],
+   "text": "2. Dziekan na podstawie dostarczonych przez promotora dokumentów (raport z systemu antyplagiatowego oraz elektronicznej formy raportu szczegółowego) zawiadamia Rektora w celu podjęcia stosownych działań przewidzianych w obowiązujących aktach prawa.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [],
+   "text": "3. Dopuszczenie studenta do egzaminu dyplomowego może nastąpić wyłącznie po przygotowaniu nowej pracy na inny temat, co oznacza konieczność rozwiązania innego problemu inżynierskiego/badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być w szczególności modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki inżynierskiej/badawczej pracy. Temat nowej pracy zatwierdza dziekan.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [],
+   "text": "4. Nowa praca może być wysłana do systemu antyplagiatowego nie wcześniej jednak niż po upływie 6 tygodni od daty otrzymania negatywnego raportu Dziekan Wydziału Elektrotechniki i Informatyki dr hab. inż. Roman Zajdel, prof. PRz",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1"
+   ],
+   "text": "Wykaz obszarów i narzędzi GenAI\nwykorzystanych przez autora w trakcie wykonywania pracy dyplomowej\nLp. Obszar wykorzystania 1) Narzędzie\nUwaga! W przypadku, gdy autor nie korzysta z obszarów i narzędzi GenAI w tabeli należy wpisać „nie\nkorzystano”.\n1)Przykładowe obszary wykorzystania:\na) redakcja i korekta tekstu (m.in. poprawa stylistyczna i gramatyczna, synonimy i parafrazowanie, sprawdzenie spójności językowej),\nb) analiza stanu wiedzy, przegląd literatury,\nc) generowanie treści lub przykładów,\nd) tworzenie pytań do ankiet i kwestionariuszy,\ne) tworzenie schematów, diagramów i map myśli,\nf) analiza danych i wizualizacja wyników (m.in. obliczenia statystyczne, tworzenie wykresów i tabel),\ng) tworzenie podsumowań i wniosków,\nh) pisanie i testowanie kodu,\ni) tłumaczenia językowe.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2"
+   ],
+   "text": "Rzeszów, dnia .................................\n........................................................\n(imię i nazwisko)\n........................................................\n(nr albumu)\n........................................................\n(nr tel.)\nDziekan\nWydziału Elektrotechniki i Informatyki\nPolitechniki Rzeszowskiej im. I. Łukasiewicza\nZwracam się z uprzejmą prośbą o dopuszczenie do obrony pracy dyplomowej/egzaminu\ndyplomowego.\nNa podstawie § 50 ust 4. Regulaminu studiów wyższych na Politechnice Rzeszowskiej\nim. Ignacego Łukasiewicza oświadczam, że uzyskałem zaliczenia wszystkich zajęć objętych\nprogramem studiów oraz wymaganej liczby punktów ECTS (210 punktów w przypadku studiów\npierwszego stopnia – inżynierskich lub 90 punktów w przypadku studiów drugiego stopnia) oraz\nuregulowałem wszystkie zobowiązania wobec Uczelni określone w odrębnych przepisach.\n…………………………………………..\n(podpis dyplomanta)\nDziekanat Wydziału Elektrotechniki i Informatyki:\nPotwierdzam, że student uzyskał zaliczenia wszystkich zajęć objętych programem studiów oraz\nwymaganej liczby punktów ECTS.\nPotwierdzenie rozliczenia karty obiegowej: TAK / NIE*\n…………………………………………..\n(podpis pracownika dziekanatu)\nDecyzja Prodziekana ds. kształcenia:\nDopuszczam/nie dopuszczam* do egzaminu dyplomowego.\n…………………………………………..\n(podpis prodziekana)\n* - niepotrzebne skreślić\nZałączniki:\n➢ wniosek o wydanie dyplomu",
+   "page": 6,
+   "note": ""
+  }
+ ]
+}

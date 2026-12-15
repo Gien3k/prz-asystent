@@ -1,0 +1,653 @@
+{
+ "document": "praktyki-wch/_3__ramowy__program__praktyki",
+ "work": "praktyki-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM PRAKTYKI LABORATORYJNEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA STUDENTÓW III ROKU STUDIÓW WYDZIAŁU CHEMICZNEGO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POLITECHNIKI RZESZOWSKIEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cel praktyki: Ogólne zapoznanie się z podstawowymi problemami organizacyjnymi i technologicznymi Laboratorium Badawczego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Sprawy organizacyjne praktyki. Przeszkolenie w zakresie przepisów bhp i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ppoż.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zapoznanie się z podstawową problematyką badań prowadzonych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w laboratorium analitycznym Zakładu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Rodzaje prowadzonych badań i oznaczeń analitycznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Zapoznanie się z podstawową aparaturą wykorzystywaną do badań",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prowadzonych w laboratorium analitycznym Zakładu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Metodyka prowadzenia badań i oznaczeń analitycznych z uwzględnieniem specyfiki tych oznaczeń wynikającej z:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) pochodzenia i dostępności materiału analitycznego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) rodzaju i ilości pobranego materiału analitycznego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c) wymaganej dokładności oznaczenia,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "d) wymaganej szybkości prowadzenia oznaczenia wybranej wielkości,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e) możliwości wprowadzenia nowoczesnych metodyk analiz w tym",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakresie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "f) wprowadzenia automatyzacji i komputeryzacji badań laboratoryjnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Zapoznanie się z zagadnieniami ogólnozakładowymi: schemat organizacyjny Zakładu, inne Zakłady i Laboratoria Badawcze tego typu w Polsce,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "biblioteka, plany rozwojowe Zakładu/Laboratorium Badawczego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Sprawy organizacyjne związane z potwierdzeniem odbycia praktyki i jej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakończeniem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM PRAKTYKI TECHNOLOGICZNEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA STUDENTÓW III ROKU STUDIÓW WYDZIAŁU CHEMICZNEGO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POLITECHNIKI RZESZOWSKIEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cel praktyki: Ogólne zapoznanie się z podstawowymi problemami organizacyjnymi,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "technologicznymi i gospodarką materiałową oraz energetyczną zakładu przemysłu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "chemicznego oraz zapoznanie się z procesami technologicznymi, systemami",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konwencjonalnej automatyki i układami komputerowego sterowania procesami",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "chemicznymi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Sprawy organizacyjne praktyki. Przeszkolenie w zakresie przepisów bhp i ppoż.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Szczegółowa analiza wybranej technologii według następującego schematu:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a. Dane podstawowe: nazwa wytwórni, zdolność produkcyjna (dobowa, roczna).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Program produkcji w poszczególnych latach rozwoju z podaniem ewentualnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zmian technologicznych. Charakterystyka produktów i surowców: własności",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "fizyczne, chemiczne, warunki odbioru, opakowanie, oznakowanie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Charakterystyka produktów ubocznych i odpadów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b. Dane technologiczne: charakterystyka metody produkcji. Praktyczny przebieg",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procesu technologicznego: opis przebiegu produkcji, parametry warunkujące",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "właściwy przebieg operacji i procesów jednostkowych. Bilans materiałowy. Opis",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "aparatury i charakterystyka aparatów i urządzeń. Zagadnienia automatyzacji i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mechanizacji. Kontrola produkcji. Ruchowe Laboratorium Oddziałowe.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zagadnienia materiałowe: zaopatrzenie w surowce, magazynowanie. Zagadnienia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpadów: wykaz odpadów i ścieków, sposoby wykorzystania i regeneracji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zagadnienia transportu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c. Zagadnienia energetyczne i inne: energia elektryczna, woda, para, paliwo,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprężone powietrze, gazy technologiczne, oziębianie, ogrzewanie, próżnia,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wentylacja i klimatyzacja, bhp (środki zaradcze i ochronne, urządzenia sanitarne,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ochrona ppoż.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Zapoznanie się z innymi technologiami na terenie Zakładu według następującego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "schematu: nazwa oddziału, zdolność produkcyjna, charakterystyka produktu,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "surowców, produktów ubocznych i odpadowych, krótki opis technologiczny.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Zapoznanie się z zagadnieniami ogólnozakładowymi: schemat organizacyjny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakładu, Zakładowe Laboratorium Kontroli Technicznej, Zakładowe Laboratorium",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Badawcze lub Ośrodek Badawczo-Rozwojowy, biblioteka, plany rozwojowe",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakładu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Sprawy organizacyjne związane z potwierdzeniem odbycia praktyki i jej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakończeniem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "RAMOWY PROGRAM PRAKTYKI LABORATORYJNEJ\nDLA STUDENTÓW III ROKU STUDIÓW WYDZIAŁU CHEMICZNEGO\nPOLITECHNIKI RZESZOWSKIEJ\nCel praktyki: Ogólne zapoznanie się z podstawowymi problemami organizacyjnymi i technologicznymi Laboratorium Badawczego.\n1. Sprawy organizacyjne praktyki. Przeszkolenie w zakresie przepisów bhp i\nppoż.\n2. Zapoznanie się z podstawową problematyką badań prowadzonych\nw laboratorium analitycznym Zakładu.\n3. Rodzaje prowadzonych badań i oznaczeń analitycznych.\n4. Zapoznanie się z podstawową aparaturą wykorzystywaną do badań\nprowadzonych w laboratorium analitycznym Zakładu.\n5. Metodyka prowadzenia badań i oznaczeń analitycznych z uwzględnieniem specyfiki tych oznaczeń wynikającej z:\na) pochodzenia i dostępności materiału analitycznego,\nb) rodzaju i ilości pobranego materiału analitycznego,\nc) wymaganej dokładności oznaczenia,\nd) wymaganej szybkości prowadzenia oznaczenia wybranej wielkości,\ne) możliwości wprowadzenia nowoczesnych metodyk analiz w tym\nzakresie,\nf) wprowadzenia automatyzacji i komputeryzacji badań laboratoryjnych.\n6. Zapoznanie się z zagadnieniami ogólnozakładowymi: schemat organizacyjny Zakładu, inne Zakłady i Laboratoria Badawcze tego typu w Polsce,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "biblioteka, plany rozwojowe Zakładu/Laboratorium Badawczego.\n7. Sprawy organizacyjne związane z potwierdzeniem odbycia praktyki i jej\nzakończeniem.\nRAMOWY PROGRAM PRAKTYKI TECHNOLOGICZNEJ\nDLA STUDENTÓW III ROKU STUDIÓW WYDZIAŁU CHEMICZNEGO\nPOLITECHNIKI RZESZOWSKIEJ\nCel praktyki: Ogólne zapoznanie się z podstawowymi problemami organizacyjnymi,\ntechnologicznymi i gospodarką materiałową oraz energetyczną zakładu przemysłu\nchemicznego oraz zapoznanie się z procesami technologicznymi, systemami\nkonwencjonalnej automatyki i układami komputerowego sterowania procesami\nchemicznymi.\n1. Sprawy organizacyjne praktyki. Przeszkolenie w zakresie przepisów bhp i ppoż.\n2. Szczegółowa analiza wybranej technologii według następującego schematu:\na. Dane podstawowe: nazwa wytwórni, zdolność produkcyjna (dobowa, roczna).\nProgram produkcji w poszczególnych latach rozwoju z podaniem ewentualnych\nzmian technologicznych. Charakterystyka produktów i surowców: własności\nfizyczne, chemiczne, warunki odbioru, opakowanie, oznakowanie.\nCharakterystyka produktów ubocznych i odpadów.\nb. Dane technologiczne: charakterystyka metody produkcji. Praktyczny przebieg",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "procesu technologicznego: opis przebiegu produkcji, parametry warunkujące\nwłaściwy przebieg operacji i procesów jednostkowych. Bilans materiałowy. Opis\naparatury i charakterystyka aparatów i urządzeń. Zagadnienia automatyzacji i\nmechanizacji. Kontrola produkcji. Ruchowe Laboratorium Oddziałowe.\nZagadnienia materiałowe: zaopatrzenie w surowce, magazynowanie. Zagadnienia\nodpadów: wykaz odpadów i ścieków, sposoby wykorzystania i regeneracji.\nZagadnienia transportu.\nc. Zagadnienia energetyczne i inne: energia elektryczna, woda, para, paliwo,\nsprężone powietrze, gazy technologiczne, oziębianie, ogrzewanie, próżnia,\nwentylacja i klimatyzacja, bhp (środki zaradcze i ochronne, urządzenia sanitarne,\nochrona ppoż.).\n3. Zapoznanie się z innymi technologiami na terenie Zakładu według następującego\nschematu: nazwa oddziału, zdolność produkcyjna, charakterystyka produktu,\nsurowców, produktów ubocznych i odpadowych, krótki opis technologiczny.\n4. Zapoznanie się z zagadnieniami ogólnozakładowymi: schemat organizacyjny\nZakładu, Zakładowe Laboratorium Kontroli Technicznej, Zakładowe Laboratorium\nBadawcze lub Ośrodek Badawczo-Rozwojowy, biblioteka, plany rozwojowe\nZakładu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "5. Sprawy organizacyjne związane z potwierdzeniem odbycia praktyki i jej\nzakończeniem.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

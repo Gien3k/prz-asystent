@@ -1,0 +1,275 @@
+{
+ "document": "egzamin-dyplomowy-wmt/egzamin-dyplomowy",
+ "work": "egzamin-dyplomowy-wmt",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II termin egzaminu dyplomowego weryfikującego efekty uczenia się w roku akademickim 2023/24:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek | Forma | Data/sala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn | Forma: stacjonarne | Data/sala: 12.07.2024 godz. 09:00, sala 106 .",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niestacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji | stacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niestacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy obejmuje:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "weryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu na zasadach określonych przez dziekana.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W roku akademickim 2022/2034 i 2023/24 weryfikacja efektów uczenia się odbywa się w formie testu jednokrotnego wyboru. Zakres tematyczny pytań odpowiada zagadnieniom do weryfikacji uczenia się dostępnym pod linkiem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obronę pracy dyplomowej, o ile program studiów przewiduje obowiązek jej złożenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed egzaminem dyplomowym należy złożyć wniosek o wydanie dyplomu w wersji papierowej lub elektronicznej do właściwego dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WNIOSEK O WYDANIE KOMPLETU DYPLOMU /BEZPŁATNE/- DOTYCZY STUDENTÓW PRZYJĘTYCH OD R.AK. 2019/20",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o wydanie dyplomu /PŁATNY/",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłata za dyplom /DOTYCZY STUDENTÓW PRZYJĘTYCH PRZED R.AK. 2019/20/ powinna być uiszczona na indywidualne konto studenta najpóźniej w dniu przesyłania wymaganych dokumentów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I WARIANT– 60 zł ( oryginał dyplomu i dwa odpisy w języku polskim, oryginał suplementu i dwa odpisy w języku polskim),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II WARIANT – 100 zł ( oryginał dyplomu i jeden odpis w języku polskim, oryginał suplementu i jeden odpis w języku polskim, odpis dyplomu w języku obcym i suplementu w języku angielskim)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin egzaminu dyplomowego, weryfikującego efekty uczenia się w roku akademickim 2023/24:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek | Forma | Data/sala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn | Forma: stacjonarne | Data/sala: 01.07.2024 godz. 11:00, sale 120, 118, 116, 114 .",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niestacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji | stacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niestacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Egzamin dyplomowy\nII termin egzaminu dyplomowego weryfikującego efekty uczenia się w roku akademickim 2023/24:\nKierunek | Forma | Data/sala\nMechanika i budowa maszyn | Forma: stacjonarne | Data/sala: 12.07.2024 godz. 09:00, sala 106 .\nniestacjonarne\nZarządzanie i inżynieria produkcji | stacjonarne\nniestacjonarne\nEgzamin dyplomowy obejmuje:\nweryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu na zasadach określonych przez dziekana.\nW roku akademickim 2022/2034 i 2023/24 weryfikacja efektów uczenia się odbywa się w formie testu jednokrotnego wyboru. Zakres tematyczny pytań odpowiada zagadnieniom do weryfikacji uczenia się dostępnym pod linkiem.\nObronę pracy dyplomowej, o ile program studiów przewiduje obowiązek jej złożenia.\nPrzed egzaminem dyplomowym należy złożyć wniosek o wydanie dyplomu w wersji papierowej lub elektronicznej do właściwego dziekanatu.\nWNIOSEK O WYDANIE KOMPLETU DYPLOMU /BEZPŁATNE/- DOTYCZY STUDENTÓW PRZYJĘTYCH OD R.AK. 2019/20\nWniosek o wydanie dyplomu /PŁATNY/",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Opłata za dyplom /DOTYCZY STUDENTÓW PRZYJĘTYCH PRZED R.AK. 2019/20/ powinna być uiszczona na indywidualne konto studenta najpóźniej w dniu przesyłania wymaganych dokumentów:\nI WARIANT– 60 zł ( oryginał dyplomu i dwa odpisy w języku polskim, oryginał suplementu i dwa odpisy w języku polskim),\nII WARIANT – 100 zł ( oryginał dyplomu i jeden odpis w języku polskim, oryginał suplementu i jeden odpis w języku polskim, odpis dyplomu w języku obcym i suplementu w języku angielskim)\nTermin egzaminu dyplomowego, weryfikującego efekty uczenia się w roku akademickim 2023/24:\nKierunek | Forma | Data/sala\nMechanika i budowa maszyn | Forma: stacjonarne | Data/sala: 01.07.2024 godz. 11:00, sale 120, 118, 116, 114 .\nniestacjonarne\nZarządzanie i inżynieria produkcji | stacjonarne\nniestacjonarne",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+Procedura złożenia pracy dyplomowej
+2026-09-24
+Student jest zobowiązany złożyć pracę dyplomową w roku planowego ukończenia studiów, nie później niż do końca sesji poprawkowej danego semestru.
+Student składa pracę dyplomową w formie elektronicznej w systemie Archiwum Prac Dyplomowych (APD; apd.prz.edu.pl).
+Student wprowadza elektroniczną wersję pracy (w formatach preferowany pdf lub doc lub docx lub odt lub rtf ) do Archiwum Prac Dyplomowych (APD) wybierając w APD rodzaj pliku "Praca", oraz załączniki związanie z pracą (rysunki, koniecznie plakat jako załącznik PDF, modele obliczeniowe itp.) wybierając w APD rodzaj pliku "Inny" (o dopuszczalnych formatach pdf, zip, doc, docx, rtf, odt).
+Opiekun pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzenia za pomocą Jednolitego Systemu Antyplagiatowego.
+Opiekun pracy na podstawie raportu podobieństwa podejmuje decyzję o dopuszczeniu pracy do obrony. Wydruk raportu z systemu antyplagiatowego, wraz z opinią opiekuna pracy student przekazuje do dziekanatu (podpisany skan) drogą elektroniczną.
+Student ma obowiązek wskazać w pracy, czy i w jakim zakresie korzystał z narzędzi GenAI. Wzór oświadczenia zawierającego wykaz obszarów i narzędzi GenAI wykorzystanych w pracy znajduje się w załączniku (plik DOCX).

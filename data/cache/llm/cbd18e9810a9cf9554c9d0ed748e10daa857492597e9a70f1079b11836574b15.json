@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Z których przedmiotów siostra ma egzaminy na 2. semestrze kierunku Informatyka na studiach stacjonarnych II stopnia na Wydziale Elektrotechniki i Informatyki?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\", \"semestr\": 2}]}", "prompt_tokens": 7524, "completion_tokens": 97, "finish_reason": "stop"}

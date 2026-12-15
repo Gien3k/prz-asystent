@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Pokaż dostępne specjalności na moim kierunku Logistyka oraz zagadnienia na egzamin dyplomowy.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"specjalnosci\"}, {\"co\": \"zagadnienia\"}]}", "prompt_tokens": 4789, "completion_tokens": 76, "finish_reason": "stop"}

@@ -1,0 +1,713 @@
+{
+ "document": "praktyki-weii/rpp_elektronika_i_telekomunikacja",
+ "work": "praktyki-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział: Elektrotechniki i Informatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: Elektronika i Telekomunikacja",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Cel i zakres praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem praktyki jest zapoznanie studenta z praktycznymi wykonaniami i zastosowaniami w przemyśle",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nowoczesnych urządzeń teleinformatycznych. Zakres praktyki obejmuje również zapoznanie się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z organizacją i profilem działalności zakładów przemysłowych oraz technikami produkcji i eksploatacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "urządzeń elektronicznych i telekomunikacyjnych, zastosowania nabytych umiejętności (analitycznych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projektowych i programistycznych); poznanie podstawowych metod, form oraz narzędzi pracy,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacji i sposobu planowania pracy oraz prowadzenia dokumentacji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Ramowy program praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zarządzania stosowanymi w miejscu odbywania praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zgodnymi z aktualnym Kodeksem Pracy).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Elektronika",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i Telekomunikacja, występujące w miejscu odbywania praktyki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Udział w pracy zespołowej, poznanie środowiska, procedur i metodyki pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie, montaż, oprogramowanie, pomiary, testowanie lub naprawa sprzętu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektronicznego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie, montaż, oprogramowanie, pomiary, testowanie lub naprawa urządzeń",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telekomunikacyjnych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie lub montaż płytek drukowanych, montaż lub wykrywanie błędów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w montażu elementów elektronicznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Programowanie układów cyfrowych lub mikrokontrolerów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Pomiary parametrów urządzeń mikrofalowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie, konstrukcja lub pomiary anten, pomiary pól elektromagnetycznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Prace instalacyjne kabli, urządzeń lub podzespołów sieci komputerowych i pomiarowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie, montaż, konfiguracja, pomiary lub administracja sieci przewodowych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bezprzewodowych lub światłowodowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Obsługa, konfiguracja i utrzymanie sprzętu oraz urządzeń IT.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Wykonywanie złączy światłowodowych, spawanie światłowodów, łączenie kabli",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "światłowodowych, pomiary parametrów transmisyjnych łączy światłowodowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Nagrania w studiach radiowych, telewizyjnych, nagraniowych, montaż i obsługa sprzętu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studyjnego i scenicznego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie multimediów, obróbka dźwięku i obrazu, tworzenie animacji lub grafiki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "komputerowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Prace programistyczne wysokiego lub niskiego poziomu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Projektowanie, wykorzystanie i administracja baz danych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Instalacja, konfigurowanie lub wykorzystanie specjalistycznego oprogramowania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Wykonywanie lub wykorzystanie dokumentacji technicznej, archiwizacja danych, udział",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w odbiorach lub przeglądach technicznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cel i program praktyki powinien pozwolić na praktyczną weryfikację wiedzy nabytej podczas studiów",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oraz nabycie umiejętności pracy w zespole przy wykonywaniu zadań z dziedziny elektroniki",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i telekomunikacji.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA ZAJĘĆ PRAKTYKA ZAWODOWA",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi używać języka specjalistycznego i porozumiewać się przy użyciu różnych form przekazu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacji ze specjalistami w zakresie elektroniki i telekomunikacji oraz z osobami spoza grona",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "specjalistów.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi - przy formułowaniu i rozwiązywaniu zadań obejmujących projektowanie elementów,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "układów lub systemów elektronicznych - dostrzegać ich aspekty pozatechniczne, w tym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "aspekty środowiskowe, ekonomiczne i prawne.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Stosuje zasady bezpieczeństwa i higieny pracy w zakresie niezbędnym do pracy w środowisku",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przemysłowym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Rozumie pozatechniczne aspekty i skutki działalności inżyniera elektronika, w tym jej wpływ",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na środowisko i związaną z tym odpowiedzialność za podejmowane decyzje.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji; potrafi podporządkować",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się zasadom pracy w grupie w roli lidera i członka zespołu; jest odpowiedzialny za wspólnie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowane zadania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": ".........................................",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Data, Podpis Dyrektora Zakładu Pracy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub Osoby Upoważnionej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Politechnika Rzeszowska\nWydział: Elektrotechniki i Informatyki\nKierunek: Elektronika i Telekomunikacja\nRAMOWY PROGRAM\nPRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)\nI. Cel i zakres praktyki\nCelem praktyki jest zapoznanie studenta z praktycznymi wykonaniami i zastosowaniami w przemyśle\nnowoczesnych urządzeń teleinformatycznych. Zakres praktyki obejmuje również zapoznanie się\nz organizacją i profilem działalności zakładów przemysłowych oraz technikami produkcji i eksploatacji\nurządzeń elektronicznych i telekomunikacyjnych, zastosowania nabytych umiejętności (analitycznych,\nprojektowych i programistycznych); poznanie podstawowych metod, form oraz narzędzi pracy,\norganizacji i sposobu planowania pracy oraz prowadzenia dokumentacji.\nII. Ramowy program praktyki\n1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy\ni zarządzania stosowanymi w miejscu odbywania praktyki.\n2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę\n(zgodnymi z aktualnym Kodeksem Pracy).\n3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Elektronika\ni Telekomunikacja, występujące w miejscu odbywania praktyki:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "– Udział w pracy zespołowej, poznanie środowiska, procedur i metodyki pracy.\n– Projektowanie, montaż, oprogramowanie, pomiary, testowanie lub naprawa sprzętu\nelektronicznego.\n– Projektowanie, montaż, oprogramowanie, pomiary, testowanie lub naprawa urządzeń\ntelekomunikacyjnych.\n– Projektowanie lub montaż płytek drukowanych, montaż lub wykrywanie błędów\nw montażu elementów elektronicznych.\n– Programowanie układów cyfrowych lub mikrokontrolerów.\n– Pomiary parametrów urządzeń mikrofalowych.\n– Projektowanie, konstrukcja lub pomiary anten, pomiary pól elektromagnetycznych.\n– Prace instalacyjne kabli, urządzeń lub podzespołów sieci komputerowych i pomiarowych.\n– Projektowanie, montaż, konfiguracja, pomiary lub administracja sieci przewodowych,\nbezprzewodowych lub światłowodowych.\n– Obsługa, konfiguracja i utrzymanie sprzętu oraz urządzeń IT.\n– Wykonywanie złączy światłowodowych, spawanie światłowodów, łączenie kabli\nświatłowodowych, pomiary parametrów transmisyjnych łączy światłowodowych.\n– Nagrania w studiach radiowych, telewizyjnych, nagraniowych, montaż i obsługa sprzętu\nstudyjnego i scenicznego.\n– Projektowanie multimediów, obróbka dźwięku i obrazu, tworzenie animacji lub grafiki",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "komputerowej.\n– Prace programistyczne wysokiego lub niskiego poziomu.\n– Projektowanie, wykorzystanie i administracja baz danych.\n– Instalacja, konfigurowanie lub wykorzystanie specjalistycznego oprogramowania.\n– Wykonywanie lub wykorzystanie dokumentacji technicznej, archiwizacja danych, udział\nw odbiorach lub przeglądach technicznych.\nCel i program praktyki powinien pozwolić na praktyczną weryfikację wiedzy nabytej podczas studiów\noraz nabycie umiejętności pracy w zespole przy wykonywaniu zadań z dziedziny elektroniki\ni telekomunikacji.\nEFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW\nDLA ZAJĘĆ PRAKTYKA ZAWODOWA\n– Potrafi używać języka specjalistycznego i porozumiewać się przy użyciu różnych form przekazu\ninformacji ze specjalistami w zakresie elektroniki i telekomunikacji oraz z osobami spoza grona\nspecjalistów.\n– Potrafi - przy formułowaniu i rozwiązywaniu zadań obejmujących projektowanie elementów,\nukładów lub systemów elektronicznych - dostrzegać ich aspekty pozatechniczne, w tym\naspekty środowiskowe, ekonomiczne i prawne.\n– Stosuje zasady bezpieczeństwa i higieny pracy w zakresie niezbędnym do pracy w środowisku\nprzemysłowym.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "– Rozumie pozatechniczne aspekty i skutki działalności inżyniera elektronika, w tym jej wpływ\nna środowisko i związaną z tym odpowiedzialność za podejmowane decyzje.\n– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji; potrafi podporządkować\nsię zasadom pracy w grupie w roli lidera i członka zespołu; jest odpowiedzialny za wspólnie\nrealizowane zadania.\n.........................................\nData, Podpis Dyrektora Zakładu Pracy\nlub Osoby Upoważnionej",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

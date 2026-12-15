@@ -1,0 +1,37 @@
+Dyplom magisterski – wytyczne
+Obowiązuje od obron w 2026 roku
+Założenia ogólne:
+Dyplom magisterski składa się z trzech części pisemnej (opis), projektowej (plansze) i plakatu. Te trzy części muszą być zgodne i się wzajemnie uzupełniać się w zakresie prezentowanych rozwiązań projektowych.
+Dyplom magisterski to prosta praca badawcza, na podstawie której opracowano projekt koncepcyjny.
+Zakres:
+Projekt powinien dotyczyć budynku o średnim lub wysokim stopniu skomplikowania, powierzchnia użytkowa budynku nie powinna być mniejsza niż 1000m2.
+Projekt powinien obejmować rozwiązania dotyczące funkcji, konstrukcji, technologii budowy oraz innych kluczowych zagadnień inżynierskich ze szczególnym uwzględnieniem bezpieczeństwa, komfortu użytkowania oraz dostępności dla osób niepełnosprawnych.
+Część pisemna:
+Część pisemna w postaci prostego eseju naukowego z dyscypliny architektura i urbanistyka oraz opisu technicznego do projektu, w tym do zagospodarowania terenu.
+Esej powinien stanowić praktyczne i merytoryczne wsparcie kształtowania koncepcji projektowej. Esej składa się z kilku sekcji. We wprowadzeniu należy zwięźle przedstawić temat, cele oraz główne zagadnienia, założenia, podkreślając znaczenie i aktualność podjętej problematyki, a także osadzić ją w szerszym kontekście współczesnych badań. Kolejnym elementem są podstawy teoretyczne, obejmujące na przykład zarys przeglądu literatury, kluczowe teorie naukowe, koncepcje i wyniki innych badań. Ta cześć pomoże w zrozumieniu analizowanej tematyki i jej zastosowań projektowych. Analiza przykładów zrealizowanych obiektów, przestrzeni lub projektów o podobnym charakterze, służąca jako punkt odniesienia, umożliwiająca zidentyfikowanie słabych i mocnych stron analizowanych rozwiązań. Wnioski sformułowane na podstawie przeprowadzonych wcześniej.
+Minimalna długość eseju to 15 stron tekstu, tabel.
+Opis techniczny składa się z opisu do projektu zagospodarowania terenu (z bilansami i zestawieniami powierzchni) oraz opisu części architektonicznej z uwzględnieniem drogi ideowej, przyjętych rozwiązań materiałowych, konstrukcyjnych, technologicznych, proekologicznych oraz zasad ochrony przeciwpożarowej i dostępności dla osób niepełnosprawnych.
+Bibliografia (publikacje i źródła internetowe), spis tabel i rysunków.
+Minimalna długość opisu to 10 stron tekstu, z wyłączeniem ilustracji, diagramów oraz bibliografii.
+Część projektowa:
+Opracowanie rysunkowe musi być wykonane w sposób umożliwiający jednoznaczne odczytanie projektowanej koncepcji architektonicznej lub urbanistycznej. Wszystkie rysunki powinny być oznaczone zgodnie z obowiązującymi przepisami prawa i zasadami rysunku technicznego, a ich format oraz treść ustalona z promotorem. Dokumentacja powinna być przedstawiona na planszach o formacie B2 (50 x 70 cm) w liczbie minimum 4 do maksymalnie 8 plansz, w zależności od stopnia skomplikowania projektu. W uzasadnionych przypadkach dopuszczalne są plansze o formacie B1 (70 x 100 cm).
+Minimalny zakres szczegółowy:
+Projekt zagospodarowania terenu: czytelne przedstawienie projektowanego budynku (lub zespołu budynków), budynków istniejących, komunikacji, parkingów, zieleni, miejsc gromadzenia odpadów, itp. a także połączeń z otoczeniem. Projekt zagospodarowania terenu musi zawierać czytelną legendę i bilanse powierzchni, w tym:
+powierzchnię działki/inwestycji [X m², 100%],
+powierzchnię zabudowy [X m², X%],
+powierzchnię biologicznie czynną [X m², X%],
+powierzchnię utwardzoną [X m², X%],
+intensywność zabudowy netto,
+powierzchnię całkowitą,
+powierzchnię użytkową,
+kubaturę, wysokość,
+liczbę miejsc parkingowych (na terenie i w garażu podziemnym).
+Skala opracowania PZT: 1:500 (lub 1:1000, 1:250, jeśli uzasadnione).
+Projekt budynku:
+Rzuty poszczególnych kondygnacji (nadziemnych i podziemnych), rzut dachu (jeśli jest to dach użytkowy) wraz z zestawieniami pomieszczeń i ich powierzchni, skala: 1:200 lub 1:250 (jeśli jest to uzasadnione.
+Minimum dwa pionowe przekroje budynku: jeden przez główną klatkę schodową, drugi w innym charakterystycznym miejscu budynku (zaleca się też, aby 2 przekrój był prowadzony również przez klatkę schodową) skala: 1:200 uzasadnione).
+Elewacje, wraz z czytelnie przedstawionymi rozwiązaniami materiałowymi kolorystyką, skala: 1:200 lub 1:250 (jeśli jest to uzasadnione).
+Perspektywy/Wizualizacje/kolaże/ zdjęcia z makiety, minimum dwie perspektywy przedstawiające projektowany budynek lub zespół budynków z perspektywy człowieka.
+Detal architektoniczny: wykonany w formie pionowego przekroju zewnętrznej ściany budynku w charakterystycznym miejscu, skala: 1:20.
+Plakat:
+Graficznie atrakcyjna prezentacja projektu inżynierskiego na planszy o formacie 50x70 cm (B2) - szczegółowy zakres plakatu do uzgadniania z promotorem.

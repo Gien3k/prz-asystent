@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Który przedmiot jest na 20. pozycji w planie 2. semestru?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"numery\": [20]}]}", "prompt_tokens": 6241, "completion_tokens": 63, "finish_reason": "stop"}

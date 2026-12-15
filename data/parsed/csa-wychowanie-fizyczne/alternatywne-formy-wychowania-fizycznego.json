@@ -1,0 +1,145 @@
+{
+ "document": "csa-wychowanie-fizyczne/alternatywne-formy-wychowania-fizycznego",
+ "work": "csa-wychowanie-fizyczne",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Alternatywne Formy Wychowania Fizycznego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Alternatywne Formy Wychowania Fizycznego (AFWF) to oferta stwarzająca możliwość zaliczenia obligatoryjnego Wychowania fizycznego dla studentów z niepełnosprawnością lub problemami zdrowotnymi, które uniemożliwiają uczestnictwo w innych oferowanych przez CSA PRz formach zajęć. Posiadanie orzeczenia o niepełnosprawności lub długotrwałego zwolnienia lekarskiego nie zwalnia z obowiązku realizacji i zaliczenia zajęć z Wychowania fizycznego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podstawą do realizacji Alternatywnych Form Wychowania Fizycznego są: korzystanie z form wsparcia oferowanych przez BON PRz, zwolnienie lekarskie na okres dłuższy niż 3 tygodnie lub inne wskazania zdrowotne (np. stan po przebytym urazie narządów ruchu) uzasadnione przez studenta i zaakceptowane przez nauczyciela prowadzącego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W ramach Alternatywnych Form Wychowania Fizycznego oferujemy:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zajęcia w sali ćwiczeń Pracowni Usprawnienia Ruchowego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podczas zajęć student realizuje indywidualne treści, odnoszące się do efektów kształcenia określonych dla przedmiotu Wychowanie fizyczne. Ćwiczenia polegają na realizacji indywidualnych zestawów ćwiczeń dostosowanych do aktualnego stanu zdrowia, sprawności funkcjonalnej, charakteru i zakresu przebytego urazu lub ewentualnych zaleceń lekarza prowadzącego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci PRz, zainteresowani możliwością realizowania tej formy zajęć powinni zgłosić się osobiście na początku semestru do sali ćwiczeń Pracowni Usprawniania Ruchowego CSA PRz (Bud. J, pok. 9A) w celu ustalenia indywidualnych harmonogramów ćwiczeń.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zajęcia grupowe w sekcji Zdrowy kręgosłup",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podczas zajęć student realizuje treści, odnoszące się do efektów kształcenia określonych dla przedmiotu Wychowanie fizyczne. Realizowane na zajęciach ćwiczenia grupowe, ukierunkowane są na wzmacnianie mięśni posturalnych, kompensację lub korekcję istniejących dysfunkcji w postawie ciała, zmierzające do poprawy stanu funkcjonalnego organizmu i poprawy jakości życia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci PRz, zainteresowani możliwością realizowania tej formy powinni zgłosić się osobiście na zajęcia w pierwszym lub drugim tygodniu semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Alternatywne Formy Wychowania Fizycznego\nAlternatywne Formy Wychowania Fizycznego (AFWF) to oferta stwarzająca możliwość zaliczenia obligatoryjnego Wychowania fizycznego dla studentów z niepełnosprawnością lub problemami zdrowotnymi, które uniemożliwiają uczestnictwo w innych oferowanych przez CSA PRz formach zajęć. Posiadanie orzeczenia o niepełnosprawności lub długotrwałego zwolnienia lekarskiego nie zwalnia z obowiązku realizacji i zaliczenia zajęć z Wychowania fizycznego.\nPodstawą do realizacji Alternatywnych Form Wychowania Fizycznego są: korzystanie z form wsparcia oferowanych przez BON PRz, zwolnienie lekarskie na okres dłuższy niż 3 tygodnie lub inne wskazania zdrowotne (np. stan po przebytym urazie narządów ruchu) uzasadnione przez studenta i zaakceptowane przez nauczyciela prowadzącego.\nW ramach Alternatywnych Form Wychowania Fizycznego oferujemy:\nZajęcia w sali ćwiczeń Pracowni Usprawnienia Ruchowego",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Podczas zajęć student realizuje indywidualne treści, odnoszące się do efektów kształcenia określonych dla przedmiotu Wychowanie fizyczne. Ćwiczenia polegają na realizacji indywidualnych zestawów ćwiczeń dostosowanych do aktualnego stanu zdrowia, sprawności funkcjonalnej, charakteru i zakresu przebytego urazu lub ewentualnych zaleceń lekarza prowadzącego.\nStudenci PRz, zainteresowani możliwością realizowania tej formy zajęć powinni zgłosić się osobiście na początku semestru do sali ćwiczeń Pracowni Usprawniania Ruchowego CSA PRz (Bud. J, pok. 9A) w celu ustalenia indywidualnych harmonogramów ćwiczeń.\nZajęcia grupowe w sekcji Zdrowy kręgosłup\nPodczas zajęć student realizuje treści, odnoszące się do efektów kształcenia określonych dla przedmiotu Wychowanie fizyczne. Realizowane na zajęciach ćwiczenia grupowe, ukierunkowane są na wzmacnianie mięśni posturalnych, kompensację lub korekcję istniejących dysfunkcji w postawie ciała, zmierzające do poprawy stanu funkcjonalnego organizmu i poprawy jakości życia.\nStudenci PRz, zainteresowani możliwością realizowania tej formy powinni zgłosić się osobiście na zajęcia w pierwszym lub drugim tygodniu semestru.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

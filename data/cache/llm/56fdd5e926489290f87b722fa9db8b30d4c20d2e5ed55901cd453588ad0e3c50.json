@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma znajomy na 3. semestrze studiów na kierunku Finanse i rachunkowość?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"znajomy\", \"kierunek\": \"finansów i rachunkowości\", \"semestr\": 3}]}", "prompt_tokens": 7074, "completion_tokens": 107, "finish_reason": "stop"}

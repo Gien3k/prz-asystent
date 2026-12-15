@@ -1,0 +1,494 @@
+{
+ "document": "dyplom-wmifs/procedura_dyplomowania_wmifs_mat-1",
+ "work": "dyplom-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZASADY WYBORU TEMATÓW PRAC DYPLOMOWYCH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I PRZYDZIELANIA RECENZENTÓW PRAC DYPLOMOWYCH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Matematyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Tematy prac dyplomowych dla studentów kierunku matematyka realizowane są przede",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkim w Katedrze Analizy Nieliniowej, Zakładzie Matematyki Dyskretnej,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakładzie Modelowania Matematycznego oraz Zakładzie Topologii i Algebry. Za",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgodą Dziekana Wydziału Matematyki i Fizyki Stosowanej prace dyplomowe mogą",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "być również realizowane poza wymienionymi wyżej jednostkami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Datę udostępnienia studentom tematów prac dyplomowych i termin wyboru tematu,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z zachowaniem co najmniej tygodniowego odstępu pomiędzy tymi terminami, ustala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. kształcenia. Wybór tematów prac dyplomowych powinien być",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokonany nie później niż 9 miesięcy przed planowanym terminem ukończenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Liczbę prac dyplomowych dla danego cyklu kształcenia realizowanych w każdej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostce oraz termin zgłoszenia propozycji tematów prac dyplomowych ustala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Pracownicy jednostek WMiFS wymienionych w punkcie 1 zgłaszają propozycje",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tematów wraz z krótkim opisem każdego tematu do kierownika swojej jednostki, zaś",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownik, po zatwierdzeniu propozycji tematów, przesyła zbiorczą listę",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "proponowanych tematów do Prodziekana ds. kształcenia. Przy każdym temacie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinno być podane imię i nazwisko promotora oraz krótki opis pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Za zgodność proponowanych tematów z wymaganiami stawianymi pracom",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowym odpowiada pracownik zgłaszający temat pracy, a za rozdzielenie liczby",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tematów pomiędzy pracowników jednostki odpowiada jej kierownik.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Dopuszcza się zgłoszenie tematu pracy dyplomowej wraz z nazwiskiem studenta,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "który uzyskał zgodę pracownika zgłaszającego dany temat.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Ostateczną listę proponowanych tematów prac zatwierdza Prodziekan ds. kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Lista zatwierdzonych tematów prac dyplomowych zostaje udostępniona studentom",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez Prodziekana ds. kształcenia. Wstępny wybór konkretnego tematu odbywa się w",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ustalonym przez Prodziekana ds. kształcenia terminie poprzez wpis na udostępnionej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liście tematów, która następnie jest przesyłana przez starostę do Dziekanatu. Wybór",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tematu pracy dyplomowej przez studenta powinien być wcześniej uzgodniony",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z przyszłym promotorem pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Student jest zobowiązany do złożenia pisemnej deklaracji przydziału pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowej zgodnie z załączonym wzorem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Po wyznaczonym przez Prodziekana ds. kształcenia terminie Dziekanat sporządza dla",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "każdej jednostki zbiorczą listę przydzielonych tematów prac wraz z nazwiskami",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studentów i promotorów w celu ostatecznego zatwierdzenia przez kierownika",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki i Prodziekana ds. kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "11. Listę recenzentów prac dyplomowych dla danego cyklu kształcenia ustala Prodziekan",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ds. kształcenia spośród wszystkich pracowników jednostek organizacyjnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymienionych w punkcie 1. Dopuszcza się, aby recenzentem pracy był pracownik",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "innej jednostki niż wymienione w punkcie 1.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12. Sytuacje sporne rozstrzyga Dziekan WMiFS.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "ZASADY WYBORU TEMATÓW PRAC DYPLOMOWYCH\nI PRZYDZIELANIA RECENZENTÓW PRAC DYPLOMOWYCH\nMatematyka\n1. Tematy prac dyplomowych dla studentów kierunku matematyka realizowane są przede\nwszystkim w Katedrze Analizy Nieliniowej, Zakładzie Matematyki Dyskretnej,\nZakładzie Modelowania Matematycznego oraz Zakładzie Topologii i Algebry. Za\nzgodą Dziekana Wydziału Matematyki i Fizyki Stosowanej prace dyplomowe mogą\nbyć również realizowane poza wymienionymi wyżej jednostkami.\n2. Datę udostępnienia studentom tematów prac dyplomowych i termin wyboru tematu,\nz zachowaniem co najmniej tygodniowego odstępu pomiędzy tymi terminami, ustala\nProdziekan ds. kształcenia. Wybór tematów prac dyplomowych powinien być\ndokonany nie później niż 9 miesięcy przed planowanym terminem ukończenia\nstudiów.\n3. Liczbę prac dyplomowych dla danego cyklu kształcenia realizowanych w każdej\njednostce oraz termin zgłoszenia propozycji tematów prac dyplomowych ustala\nProdziekan ds. kształcenia.\n4. Pracownicy jednostek WMiFS wymienionych w punkcie 1 zgłaszają propozycje\ntematów wraz z krótkim opisem każdego tematu do kierownika swojej jednostki, zaś\nkierownik, po zatwierdzeniu propozycji tematów, przesyła zbiorczą listę",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "proponowanych tematów do Prodziekana ds. kształcenia. Przy każdym temacie\npowinno być podane imię i nazwisko promotora oraz krótki opis pracy.\n5. Za zgodność proponowanych tematów z wymaganiami stawianymi pracom\ndyplomowym odpowiada pracownik zgłaszający temat pracy, a za rozdzielenie liczby\ntematów pomiędzy pracowników jednostki odpowiada jej kierownik.\n6. Dopuszcza się zgłoszenie tematu pracy dyplomowej wraz z nazwiskiem studenta,\nktóry uzyskał zgodę pracownika zgłaszającego dany temat.\n7. Ostateczną listę proponowanych tematów prac zatwierdza Prodziekan ds. kształcenia.\n8. Lista zatwierdzonych tematów prac dyplomowych zostaje udostępniona studentom\nprzez Prodziekana ds. kształcenia. Wstępny wybór konkretnego tematu odbywa się w\nustalonym przez Prodziekana ds. kształcenia terminie poprzez wpis na udostępnionej\nliście tematów, która następnie jest przesyłana przez starostę do Dziekanatu. Wybór\ntematu pracy dyplomowej przez studenta powinien być wcześniej uzgodniony\nz przyszłym promotorem pracy dyplomowej.\n9. Student jest zobowiązany do złożenia pisemnej deklaracji przydziału pracy\ndyplomowej zgodnie z załączonym wzorem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "10. Po wyznaczonym przez Prodziekana ds. kształcenia terminie Dziekanat sporządza dla\nkażdej jednostki zbiorczą listę przydzielonych tematów prac wraz z nazwiskami\nstudentów i promotorów w celu ostatecznego zatwierdzenia przez kierownika\njednostki i Prodziekana ds. kształcenia.\n11. Listę recenzentów prac dyplomowych dla danego cyklu kształcenia ustala Prodziekan\nds. kształcenia spośród wszystkich pracowników jednostek organizacyjnych\nwymienionych w punkcie 1. Dopuszcza się, aby recenzentem pracy był pracownik\ninnej jednostki niż wymienione w punkcie 1.\n12. Sytuacje sporne rozstrzyga Dziekan WMiFS.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

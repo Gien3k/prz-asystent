@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy są jakieś przedmioty, które razem prowadzą dr inż. Andrzej Paszkiewicz i dr Marek Bolanowski?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr inż. Andrzej Paszkiewicz\", \"kto\": \"dr Marek Bolanowski\"}]}", "prompt_tokens": 7042, "completion_tokens": 100, "finish_reason": "stop"}

@@ -1,0 +1,604 @@
+{
+ "document": "swiadczenia-ustalenia/procedura_styp_dla_osob_niepelnosprawnych_rok_akad_2025_26",
+ "work": "swiadczenia-ustalenia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dotycząca ubiegania się o przyznanie stypendium",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla osób niepełnosprawnych obowiązująca studentów w roku akademickim",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2025/2026",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stypendium dla osób niepełnosprawnych jest przyznawane na wniosek studenta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z tytułu niepełnosprawności potwierdzonej orzeczeniem właściwego organu:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) orzeczeniem o niepełnosprawności;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) orzeczeniem o stopniu niepełnosprawności;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) orzeczeniem, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "r. o rehabilitacji zawodowej i społecznej oraz o zatrudnianiu osób niepełnosprawnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(t. j. Dz. U. z 2019 r., poz. 1172 z późn. zm.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zwane dalej „Orzeczeniem”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rejestracji Orzeczenia dokonuje pracownik Biura ds. Osób",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z Niepełnosprawnościami, który jest zobowiązany wprowadzić dane z orzeczenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do systemu USOS niezwłocznie. Po migracji danych (następnego dnia po dniu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zarejestrowania Orzeczenia w systemie USOS) student może wykonać niżej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określone czynności.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informacji dotyczących rejestracji orzeczenia udziela pracownik Biura ds. Osób",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z Niepełnosprawnościami, telefonicznie: 177432372 lub mailowo:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "majak@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga – student, który zrejestrował orzeczenie o stopniu niepełnosprawności w roku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akademickim 2024/2025, 2023/2024, lub w latach poprzednich i które jest ważne po",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dniu 1 października 2025 r. nie jest zobowiązany do ponownego rejestrowania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Orzeczenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W celu złożenia wniosku należy wykonać następujące czynności:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krok 1 – Sprawdzenie dostępności złożenia wniosku w systemie USOS",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dostępność wniosku i poprawność wprowadzonych z Orzeczenia danych można",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawdzić wchodząc na stronę USOSweb https://usos.prz.edu.pl (zakładka dla",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studentów, pozycja wnioski\\wniosek o stypendium dla osób niepełnosprawnych).",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli system daje możliwość złożenia wniosku należy wprowadzić wszystkie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagane dane i przejść do pozycji Krok 2.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga – W przypadku braku w systemie USOS danych z orzeczenia należy przejść",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do pozycji Krok 3.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krok 2 – Wydrukowanie i złożenie wniosku",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po wydrukowaniu i podpisaniu wniosek w wersji papierowej należy niezwłocznie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostarczyć do Biura Pomocy Materialnej dla Studentów, ul. Podkarpacka 1, 35-082",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów, budynek „J”, pokój 101,102 lub 118. Do wniosku student jest zobowiązany",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dołączyć kopię orzeczenia (oryginał do wglądu).",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci Wydziału Mechaniczno-Technologicznego w Stalowej Woli składają",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wnioski w Dziekanacie Wydziału w godzinach przyjęć.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krok 3 – (tylko w przypadku braku danych z Orzeczenia w systemie USOS)",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informacje dotyczące ważności Orzeczenia oraz stopnia niepełnosprawności na",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podstawie orzeczenia może wprowadzić, uzupełnić lub uaktualnić tylko pracownik",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Biura ds. Osób z Niepełnosprawnościami.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stypendium dla osób niepełnosprawnych przyznawane jest na jeden semestr.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku, gdy Orzeczenie zostało wydane na czas określony, stypendium dla",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osób niepełnosprawnych jest przyznawane do ostatniego dnia miesiąca, w którym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "upływa termin ważności Orzeczenia, nie dłużej jednak niż do końca danego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "semestru.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student ubiegający się w danym roku akademickim o stypendium dla osób",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niepełnosprawnych na kolejny semestr jest zobowiązany złożyć nowy wniosek bez",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konieczności ponownego rejestrowania Orzeczenia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga – Procedurę rejestracji Orzeczenia w Biurze ds. Osób",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z Niepełnosprawnościami, (należy powtórzyć każdorazowo, jeśli dotychczasowe",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Orzeczenie straciło ważność i został wydany nowy dokument.)",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Procedura\ndotycząca ubiegania się o przyznanie stypendium\ndla osób niepełnosprawnych obowiązująca studentów w roku akademickim\n2025/2026\nStypendium dla osób niepełnosprawnych jest przyznawane na wniosek studenta\nz tytułu niepełnosprawności potwierdzonej orzeczeniem właściwego organu:\n1) orzeczeniem o niepełnosprawności;\n2) orzeczeniem o stopniu niepełnosprawności;\n3) orzeczeniem, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997\nr. o rehabilitacji zawodowej i społecznej oraz o zatrudnianiu osób niepełnosprawnych\n(t. j. Dz. U. z 2019 r., poz. 1172 z późn. zm.).\n– zwane dalej „Orzeczeniem”.\nRejestracji Orzeczenia dokonuje pracownik Biura ds. Osób\nz Niepełnosprawnościami, który jest zobowiązany wprowadzić dane z orzeczenia\ndo systemu USOS niezwłocznie. Po migracji danych (następnego dnia po dniu\nzarejestrowania Orzeczenia w systemie USOS) student może wykonać niżej\nokreślone czynności.\nInformacji dotyczących rejestracji orzeczenia udziela pracownik Biura ds. Osób\nz Niepełnosprawnościami, telefonicznie: 177432372 lub mailowo:\nmajak@prz.edu.pl\nUwaga – student, który zrejestrował orzeczenie o stopniu niepełnosprawności w roku",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "akademickim 2024/2025, 2023/2024, lub w latach poprzednich i które jest ważne po\ndniu 1 października 2025 r. nie jest zobowiązany do ponownego rejestrowania\nOrzeczenia.\nW celu złożenia wniosku należy wykonać następujące czynności:\nKrok 1 – Sprawdzenie dostępności złożenia wniosku w systemie USOS\nDostępność wniosku i poprawność wprowadzonych z Orzeczenia danych można\nsprawdzić wchodząc na stronę USOSweb https://usos.prz.edu.pl (zakładka dla\nstudentów, pozycja wnioski\\wniosek o stypendium dla osób niepełnosprawnych).\nJeżeli system daje możliwość złożenia wniosku należy wprowadzić wszystkie\nwymagane dane i przejść do pozycji Krok 2.\nUwaga – W przypadku braku w systemie USOS danych z orzeczenia należy przejść\ndo pozycji Krok 3.\nKrok 2 – Wydrukowanie i złożenie wniosku\nPo wydrukowaniu i podpisaniu wniosek w wersji papierowej należy niezwłocznie\ndostarczyć do Biura Pomocy Materialnej dla Studentów, ul. Podkarpacka 1, 35-082\nRzeszów, budynek „J”, pokój 101,102 lub 118. Do wniosku student jest zobowiązany\ndołączyć kopię orzeczenia (oryginał do wglądu).\nStudenci Wydziału Mechaniczno-Technologicznego w Stalowej Woli składają\nwnioski w Dziekanacie Wydziału w godzinach przyjęć.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Krok 3 – (tylko w przypadku braku danych z Orzeczenia w systemie USOS)\nInformacje dotyczące ważności Orzeczenia oraz stopnia niepełnosprawności na\npodstawie orzeczenia może wprowadzić, uzupełnić lub uaktualnić tylko pracownik\nBiura ds. Osób z Niepełnosprawnościami.\nStypendium dla osób niepełnosprawnych przyznawane jest na jeden semestr.\nW przypadku, gdy Orzeczenie zostało wydane na czas określony, stypendium dla\nosób niepełnosprawnych jest przyznawane do ostatniego dnia miesiąca, w którym\nupływa termin ważności Orzeczenia, nie dłużej jednak niż do końca danego\nsemestru.\nStudent ubiegający się w danym roku akademickim o stypendium dla osób\nniepełnosprawnych na kolejny semestr jest zobowiązany złożyć nowy wniosek bez\nkonieczności ponownego rejestrowania Orzeczenia.\nUwaga – Procedurę rejestracji Orzeczenia w Biurze ds. Osób\nz Niepełnosprawnościami, (należy powtórzyć każdorazowo, jeśli dotychczasowe\nOrzeczenie straciło ważność i został wydany nowy dokument.)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

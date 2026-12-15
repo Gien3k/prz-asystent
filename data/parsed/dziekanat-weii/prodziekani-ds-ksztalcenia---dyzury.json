@@ -1,0 +1,206 @@
+{
+ "document": "dziekanat-weii/prodziekani-ds-ksztalcenia---dyzury",
+ "work": "dziekanat-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekani ds. kształcenia - dyżury",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. kształcenia dr inż. Mirosław MAZUREK:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kontakt:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 2431, tel. kom. 510 794 374, e-mail: mirekmaz@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obsługiwane kierunki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informatyka, automatyka i robotyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy przyjęć w sem. zimowym 2026/27 (pokój A-108):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wtorek 10:30 - 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "środa 10:00 - 11:30",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. kształcenia dr inż. Mariusz TROJNAR:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kontakt:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 1761, tel. kom. 451 048 718, e-mail: trojnar@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obsługiwane kierunki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektrotechnika, elektronika i telekomunikacja, elektromobilność",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy przyjęć w sem. zimowym 2026/27 (pokój A-108):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wtorek 10:30 - 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czwartek 10:30 - 12:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Prodziekani ds. kształcenia - dyżury\nProdziekan ds. kształcenia dr inż. Mirosław MAZUREK:\nKontakt:\ntel. 17 743 2431, tel. kom. 510 794 374, e-mail: mirekmaz@prz.edu.pl\nObsługiwane kierunki:\ninformatyka, automatyka i robotyka\nTerminy przyjęć w sem. zimowym 2026/27 (pokój A-108):\nwtorek 10:30 - 12:00\nśroda 10:00 - 11:30\nProdziekan ds. kształcenia dr inż. Mariusz TROJNAR:\nKontakt:\ntel. 17 743 1761, tel. kom. 451 048 718, e-mail: trojnar@prz.edu.pl\nObsługiwane kierunki:\nelektrotechnika, elektronika i telekomunikacja, elektromobilność\nTerminy przyjęć w sem. zimowym 2026/27 (pokój A-108):\nwtorek 10:30 - 12:00\nczwartek 10:30 - 12:00",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

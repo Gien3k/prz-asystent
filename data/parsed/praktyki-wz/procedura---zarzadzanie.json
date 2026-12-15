@@ -1,0 +1,1175 @@
+{
+ "document": "praktyki-wz/procedura---zarzadzanie",
+ "work": "praktyki-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura - zarządzanie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie (I st.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Praktyk na kierunku \"Zarządzanie\", I stopień",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr Agnieszka Zielińska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kontakt: MS Teams",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszelkie informacje dotyczące praktyk udzielam w godzinach konsultacji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy dyżurów znajdują się w linku poniżej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "terminy konsultacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zastrzegam, że sposób organizacji i składania dokumentów może ulec zmianie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKA OBOWIĄZKOWA NA STUDIACH I-go STOPNIA (STACJONARNYCH I NIESTACJONARNYCH).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do odbycia praktyki studenckiej są zobowiązani wszyscy studenci studiów pierwszego stopnia (stacjonarnych i niestacjonarnych). Praktyka trwa 3 tygodnie, tj. 15 dni roboczych (90 godzin zajęciowych) i odbywa się w okresie od 1 lipca br. roku do 30 września br.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbycie praktyki w innych terminach wymaga zgody Dziekana Wydziału.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Praktyka obowiązkowa na studiach I-go stopnia (stacjonarnych i niestacjonarnych):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poniżej znajduje się szczegółowa instrukcja krok po kroku dla studentów mających odbyć praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zapoznaje się z dokumentem „Cele i ramowy program praktyk studenckich na kierunku Zarządzanie”. Proszę zwrócić uwagę na zakres, jaki ma obejmować praktyka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki. Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki (choć są miejsca, gdzie corocznie przyjmowani są praktykanci i jeżeli ktoś z Państwa chce, może skorzystać z tych rekomendacji). Wyboru należy dokonać samodzielnie, przy czym należy zwrócić uwagę czy w jednostce przyjmującej na praktyki istnieje możliwość realizacji efektów uczenia się, które są opisane w dokumencie \"Cele i ramowy program praktyk studenckich na kierunku Zarządzanie\" oraz w skierowaniu na praktyki zawodowe (Zał. 1 - Skierowanie). Jeżeli student posiada wątpliwości co do wybranej przez siebie jednostki, w której zamierza odbyć praktykę, powinien skontaktować się osobiście lub na czacie Ms Teams z Kierownikiem Praktyk Studenckich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 3",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student wypełnia i przesyła na MS Teams - czat (UWAGA! Na początku wiadomości obowiązkowa jest treść: PRAKTYKI_STAC_NAZWISKO I IMIĘ _Nr indeksu (dla studiów stacjonarnych), PRAKTYKI_NIESTAC_NAZWISKO I IMIĘ _Nr indeksu (dla studiów niestacjonarnych)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownikowi Praktyk Studenckich następujące dokumenty:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony druk skierowania (do pobrania: Zał 1 - Skierowanie, sposób wypełnienia Zał 1);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony druk oświadczenia (do pobrania: Zał 2 - Oświadczenie);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony druk umowy (do pobrania: Zał 3 - Umowa; sposób wypełnienia Instrukcja wypełnienia umowy)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację o praktykancie do tabeli zbiorczej (do pobrania: WZ_Informacja o praktykancie; sposób wypełnienia tabeli – wzór);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał 1a - Ocena);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny praktykanta - proszę o uzupełnienie tylko swoich danych i zapoznanie się z tym, co będzie oceniane (do pobrania: Zał 2a - Ocena praktykanta).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczny termin dostarczenia wymienionych dokumentów to 5 dni roboczych przed planowanym terminem rozpoczęcia praktyki, nie później jednak niż 31 maja br.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli praktyka będzie się odbywać w trakcie trwania semestru student powinien złożyć podanie do Prodziekana ds. Nauczania o wyrażenie zgody na wcześniejsze odbycie praktyki (do pobrania - wzór). W trakcie trwania semestru praktyka może się odbywać najwyżej 2 dni w tygodniu! Praktyka nie może kolidować z procesem dydaktycznym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 4",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun sprawdza nadesłane dokumenty i w razie wątpliwości lub błędnego wypełnienia odsyła Studentowi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po otrzymaniu od Opiekuna wiadomość na MS Teams o akceptacji dokumentów, Student drukuje umowę w 3 egzemplarzach (najlepiej dwustronnie, jeden egzemplarz nie zszyty zszywaczem) 1 egzemplarz skierowania, 1 egzemplarz formularza ocena miejsca odbywania praktyk, 1 egzemplarz oświadczenia oraz dane o praktykancie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy z 3 egzemplarzy umowy podpisuje Student i uprawniony przedstawiciel zakładu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oświadczenie podpisuje przedstawiciel zakładu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Również pozostałe dokumenty powinny być podpisane i opieczętowane przez firmę w odpowiednich miejscach (jeżeli to dotyczy danego dokumentu).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty proszę włożyć do koszulki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu dokumentów Student dostarcza je do kierownika praktyk w ramach dyżuru dydaktycznego tj. 3 egzemplarze umowy, skierowanie, oświadczenie, formularz oceny miejsca praktyk oraz dane o praktykancie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W uzasadnionych przypadkach wyżej wymienione dokumenty można wysłać pocztą wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka) na adres:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr Agnieszka Zielińska, Wydział Zarządzania, Al. Powstańców Warszawy 10, bud. S, 35-029 Rzeszów z dopiskiem \"Praktyki Zarządzanie\".",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W uzasadnionych przypadkach istnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proszę je umieszczać w kopercie w formacie A4, którą należy opisać zgodnie ze wzorem:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię Nazwisko: (Jan Kowalski)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek studiów: (Zarządzanie)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stopień studiów: (I stopień)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rodzaj studiów: (stacjonarne/niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Następnie proszę o informację na czacie MS Teams, że zostawili Państwo dokumenty w budynku S.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu dokumentów przez Kierownika Praktyk, Student odbiera osobiście lub otrzymuje pocztą 2 egzemplarze umowy oraz podpisane skierowanie (przypominamy o dołączenie przy składaniu dokumentów zaadresowanej koperty). Jeden egzemplarz umowy jest dla Studenta, a drugi dla Pracodawcy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student może rozpocząć praktykę dopiero po otrzymaniu przez Opiekuna skierowania i umowy podpisanej przez Studenta i Pracodawcę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przy ustalaniu początku odbywania praktyk proszę uwzględnić czas trwania opisanej procedury (około 10 dni roboczych).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 5",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student odbywa praktykę. Kierownik praktyk studenckich może przeprowadzić kontrolę przebiegu praktyk (patrz i zapoznaj się z: Protokół hospitacji ). W przypadku nieuzasadnionej nieobecności studenta na praktykach może ona zostać niezaliczona!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 6",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zakończeniu praktyki programowej w celu jej zaliczenia student przedkłada Kierownikowi Praktyk Studenckich w godzinach jego dyżuru, do 25 października br wypełnione następujące dokumenty (oprawione w koszulkę):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie o odbyciu praktyki wystawione przez podmiot, w którym odbywała się praktyka (do pobrania: WZ_zaswiadczenie o odbyciu praktyki),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "raport z przebiegu praktyki (sporządza student, raport powinien wskazywać w jakich jednostkach podmiotu odbywała się praktyka, jakie zadania były wykonywane w trakcie praktyki, obszerność raportu: 1-2 strona formatu A4) (do pobrania: wz_raport, instrukcja do wypełnienia raportu:instrukcja do raportu ).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Raport z przebiegu praktyki musi być spójny z zaświadczeniem o odbyciu praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (Załącznik nr 6 do pobrania: WZ_Ocena praktykanta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny praktykanta przez OPIEKUNA PRAKTYK z ramienia firmy (do pobrania: Zał. 3a - Ocena praktykanta);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 7",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na podstawie przedłożonych dokumentów i rozmowy, współpracy ze studentem Kierownik Praktyk Studenckich dokonuje oceny, którą wprowadza do systemu USOS na koniec 5 semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student może uzupełnić dobrowolną ankietę oceny miejsca odbywania praktyk oraz dobrowolną anonimową ankietę odnośnie kierownika praktyk dla kierunku i opiekuna praktyk ze strony jednostki gospodarczej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.2. Uznanie pracy zawodowej/stażu w poczet praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ubiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O uznanie pracy zawodowej w poczet praktyki mogą ubiegać się studenci, którzy uzyskali umiejętności praktyczne w związku ze świadczeniem pracy pod warunkiem zgodności wykonywanej pracy z profilem kształcenia na kierunku Zarządzanie. W przypadku odmowy uznania pracy zawodowej w poczet praktyki student powinien odbyć praktykę na zasadach ogólnych. Zgodę na uznania pracy zawodowej w poczet praktyki wyraża Prodziekan ds. Kształcenia na wniosek studenta. Studenci, którzy odbywali praktykę w liceach i technikach nie mogą się starać o jej zaliczenie jako praktyki programowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o uznanie pracy zawodowej w poczet praktyk wraz z oświadczeniem (o którym mowa poniżej) należy składać do dziekana za pośrednictwem kierownika praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić kierownikowi praktyk. Pismo należy przygotować do 31 maja br (termin ostateczny!).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki dostarczane do 31 maja:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podanie do Prodziekan ds. Kształcenia o uznania pracy zawodowej w poczet praktyk (do pobrania – wzór). Pamiętaj o odręcznym podpisie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą (do pobrania - oświadczenie),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał 1a - Ocena);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację o praktykancie do tabeli zbiorczej (do pobrania: WZ_Informacja o praktykancie; sposób wypełnienia tabeli – wzór);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokument potwierdzający doświadczenie zawodowe (zaświadczenie o zatrudnieniu, zaświadczenie o odbyciu stażu lub inny dokument w oryginale lub potwierdzony za zgodność z oryginałem)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun sprawdza nadesłane dokumenty (skierowanie, oświadczenie, informacje o praktykancie, podane do Pani Prodziekan) i w razie wątpliwości lub błędnego wypełnienia przesyła wiadomość Studentowi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po otrzymaniu od Opiekuna wiadomość na MS Teams o akceptacji dokumentów, Student drukuje skierowanie, oświadczenie i podanie do Pani Prodziekan i przekazuje je kierownikowi praktyk..",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty proszę włożyć do koszulki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki dostarczane do 25 października:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej, stażu (do pobrania – zaświadczenie nr 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: WZ_Ocena praktykanta).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony formularz oceny praktykanta przez OPIEKUNA PRAKTYK z ramienia firmy (do pobrania: Zał. 3a - Ocena praktykanta);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "raport sporządzony przez studenta, wyjaśniający na czym polegała wykonywana praca (objętość raportu 1-2 strony A-4, pismem komputerowym):Raport zgodności czynności wykonywanych w ramach pracy zawodowej z ramowym programem praktyk studenckich (wzór raportu; instrukcja do wypełnienia raportu: instrukcja)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu Student dostarcza wszystkie dokumenty do Kierownika praktyk osobiście podczas dyżuru dydaktycznego (terminy konsultacji)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty można przesłać pocztą wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka), pocztą na adres:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr Agnieszka Zielińska, Wydział Zarządzania, Al. Powstańców Warszawy 10, bud. S, 35-959 Rzeszów z dopiskiem \"Praktyki Zarządzanie\".",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Istnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proszę je umieszczać w kopertach format A4,którrą należy opisać zgodnie ze wzorem:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię Nazwisko: (Jan Kowalski)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek studiów: (Zarządzanie)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stopień studiów: (I stopień)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rodzaj studiów: (stacjonarne/niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Następnie proszę o informację na czacie MS Teams, że zostawili Państwo dokumenty w budynku S lub o ich wysyłce.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin przesłania skierowania, oświadczenia i podania do Pani Prodziekan - nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić kierownikowi praktyk do 31 maja br.(termin ostateczny!).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczny termin dostarczenia kompletu pozostałych dokumentów umożliwiających uznanie pracy zawodowej w poczet praktyki to dzień 25 października br.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do uznania stażu zawodowego w poczet praktyki powyższe zasady stosuje się odpowiednio.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student może uzupełnić dobrowolną ankietę oceny miejsca odbywania praktyk oraz dobrowolną anonimową ankietę odnośnie kierownika praktyk dla kierunku i opiekuna praktyk ze strony jednostki gospodarczej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Praktyka nieobowiązkowa:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Praktyka nieobowiązkowa:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykę mogą odbyć również studenci studiów drugiego stopnia, na wniosek studenta, po uzyskaniu zgody Prodziekana ds. Kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do praktyki nieobowiązkowej stosuje się odpowiednio zasady określone w procedurze praktyki obowiązkowej, opisane w części I pkt 1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dodatkowe dokumenty do pobrania:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzenie w sprawie zasad organizacji i zaliczania praktyk dla studentów Politechniki Rzeszowskiej nr 39/2021 z dnia 7 kwietnia 2021r",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uchwała nr 52/2019 Senatu PRz z dnia 27 czerwca 2019r. w sprawie przyjęcia Regulaminu studiów wyższych w Politechnice Rzeszowskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzenie_Rektora_w_sprawie_praktyk_od_2024_r.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Procedura - zarządzanie\nZarządzanie (I st.)\nKierownik Praktyk na kierunku \"Zarządzanie\", I stopień\ndr Agnieszka Zielińska\nkontakt: MS Teams\nWszelkie informacje dotyczące praktyk udzielam w godzinach konsultacji.\nTerminy dyżurów znajdują się w linku poniżej:\nterminy konsultacji\nZastrzegam, że sposób organizacji i składania dokumentów może ulec zmianie.\nPRAKTYKA OBOWIĄZKOWA NA STUDIACH I-go STOPNIA (STACJONARNYCH I NIESTACJONARNYCH).\nDo odbycia praktyki studenckiej są zobowiązani wszyscy studenci studiów pierwszego stopnia (stacjonarnych i niestacjonarnych). Praktyka trwa 3 tygodnie, tj. 15 dni roboczych (90 godzin zajęciowych) i odbywa się w okresie od 1 lipca br. roku do 30 września br.\nOdbycie praktyki w innych terminach wymaga zgody Dziekana Wydziału.\nI. Praktyka obowiązkowa na studiach I-go stopnia (stacjonarnych i niestacjonarnych):\n1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki\nPoniżej znajduje się szczegółowa instrukcja krok po kroku dla studentów mających odbyć praktyki.\nKROK 1\nStudent zapoznaje się z dokumentem „Cele i ramowy program praktyk studenckich na kierunku Zarządzanie”. Proszę zwrócić uwagę na zakres, jaki ma obejmować praktyka.\nKROK 2",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki. Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki (choć są miejsca, gdzie corocznie przyjmowani są praktykanci i jeżeli ktoś z Państwa chce, może skorzystać z tych rekomendacji). Wyboru należy dokonać samodzielnie, przy czym należy zwrócić uwagę czy w jednostce przyjmującej na praktyki istnieje możliwość realizacji efektów uczenia się, które są opisane w dokumencie \"Cele i ramowy program praktyk studenckich na kierunku Zarządzanie\" oraz w skierowaniu na praktyki zawodowe (Zał. 1 - Skierowanie). Jeżeli student posiada wątpliwości co do wybranej przez siebie jednostki, w której zamierza odbyć praktykę, powinien skontaktować się osobiście lub na czacie Ms Teams z Kierownikiem Praktyk Studenckich.\nKROK 3\nStudent wypełnia i przesyła na MS Teams - czat (UWAGA! Na początku wiadomości obowiązkowa jest treść: PRAKTYKI_STAC_NAZWISKO I IMIĘ _Nr indeksu (dla studiów stacjonarnych), PRAKTYKI_NIESTAC_NAZWISKO I IMIĘ _Nr indeksu (dla studiów niestacjonarnych)\nKierownikowi Praktyk Studenckich następujące dokumenty:\nwypełniony druk skierowania (do pobrania: Zał 1 - Skierowanie, sposób wypełnienia Zał 1);",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "wypełniony druk oświadczenia (do pobrania: Zał 2 - Oświadczenie);\nwypełniony druk umowy (do pobrania: Zał 3 - Umowa; sposób wypełnienia Instrukcja wypełnienia umowy)\ninformację o praktykancie do tabeli zbiorczej (do pobrania: WZ_Informacja o praktykancie; sposób wypełnienia tabeli – wzór);\nwypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał 1a - Ocena);\nwypełniony formularz oceny praktykanta - proszę o uzupełnienie tylko swoich danych i zapoznanie się z tym, co będzie oceniane (do pobrania: Zał 2a - Ocena praktykanta).\nOstateczny termin dostarczenia wymienionych dokumentów to 5 dni roboczych przed planowanym terminem rozpoczęcia praktyki, nie później jednak niż 31 maja br.\nJeżeli praktyka będzie się odbywać w trakcie trwania semestru student powinien złożyć podanie do Prodziekana ds. Nauczania o wyrażenie zgody na wcześniejsze odbycie praktyki (do pobrania - wzór). W trakcie trwania semestru praktyka może się odbywać najwyżej 2 dni w tygodniu! Praktyka nie może kolidować z procesem dydaktycznym.\nKROK 4\nOpiekun sprawdza nadesłane dokumenty i w razie wątpliwości lub błędnego wypełnienia odsyła Studentowi.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Po otrzymaniu od Opiekuna wiadomość na MS Teams o akceptacji dokumentów, Student drukuje umowę w 3 egzemplarzach (najlepiej dwustronnie, jeden egzemplarz nie zszyty zszywaczem) 1 egzemplarz skierowania, 1 egzemplarz formularza ocena miejsca odbywania praktyk, 1 egzemplarz oświadczenia oraz dane o praktykancie.\nKażdy z 3 egzemplarzy umowy podpisuje Student i uprawniony przedstawiciel zakładu pracy.\nOświadczenie podpisuje przedstawiciel zakładu pracy.\nRównież pozostałe dokumenty powinny być podpisane i opieczętowane przez firmę w odpowiednich miejscach (jeżeli to dotyczy danego dokumentu).\nDokumenty proszę włożyć do koszulki.\nPo podpisaniu dokumentów Student dostarcza je do kierownika praktyk w ramach dyżuru dydaktycznego tj. 3 egzemplarze umowy, skierowanie, oświadczenie, formularz oceny miejsca praktyk oraz dane o praktykancie.\nW uzasadnionych przypadkach wyżej wymienione dokumenty można wysłać pocztą wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka) na adres:\ndr Agnieszka Zielińska, Wydział Zarządzania, Al. Powstańców Warszawy 10, bud. S, 35-029 Rzeszów z dopiskiem \"Praktyki Zarządzanie\".",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "W uzasadnionych przypadkach istnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.\nProszę je umieszczać w kopercie w formacie A4, którą należy opisać zgodnie ze wzorem:\nImię Nazwisko: (Jan Kowalski)\nKierunek studiów: (Zarządzanie)\nStopień studiów: (I stopień)\nRodzaj studiów: (stacjonarne/niestacjonarne)\nNastępnie proszę o informację na czacie MS Teams, że zostawili Państwo dokumenty w budynku S.\nPo podpisaniu dokumentów przez Kierownika Praktyk, Student odbiera osobiście lub otrzymuje pocztą 2 egzemplarze umowy oraz podpisane skierowanie (przypominamy o dołączenie przy składaniu dokumentów zaadresowanej koperty). Jeden egzemplarz umowy jest dla Studenta, a drugi dla Pracodawcy.\nStudent może rozpocząć praktykę dopiero po otrzymaniu przez Opiekuna skierowania i umowy podpisanej przez Studenta i Pracodawcę.\nPrzy ustalaniu początku odbywania praktyk proszę uwzględnić czas trwania opisanej procedury (około 10 dni roboczych).\nKROK 5",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Student odbywa praktykę. Kierownik praktyk studenckich może przeprowadzić kontrolę przebiegu praktyk (patrz i zapoznaj się z: Protokół hospitacji ). W przypadku nieuzasadnionej nieobecności studenta na praktykach może ona zostać niezaliczona!\nKROK 6\nPo zakończeniu praktyki programowej w celu jej zaliczenia student przedkłada Kierownikowi Praktyk Studenckich w godzinach jego dyżuru, do 25 października br wypełnione następujące dokumenty (oprawione w koszulkę):\nzaświadczenie o odbyciu praktyki wystawione przez podmiot, w którym odbywała się praktyka (do pobrania: WZ_zaswiadczenie o odbyciu praktyki),\nraport z przebiegu praktyki (sporządza student, raport powinien wskazywać w jakich jednostkach podmiotu odbywała się praktyka, jakie zadania były wykonywane w trakcie praktyki, obszerność raportu: 1-2 strona formatu A4) (do pobrania: wz_raport, instrukcja do wypełnienia raportu:instrukcja do raportu ).\nRaport z przebiegu praktyki musi być spójny z zaświadczeniem o odbyciu praktyki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (Załącznik nr 6 do pobrania: WZ_Ocena praktykanta.\nwypełniony formularz oceny praktykanta przez OPIEKUNA PRAKTYK z ramienia firmy (do pobrania: Zał. 3a - Ocena praktykanta);\nKROK 7\nNa podstawie przedłożonych dokumentów i rozmowy, współpracy ze studentem Kierownik Praktyk Studenckich dokonuje oceny, którą wprowadza do systemu USOS na koniec 5 semestru.\nStudent może uzupełnić dobrowolną ankietę oceny miejsca odbywania praktyk oraz dobrowolną anonimową ankietę odnośnie kierownika praktyk dla kierunku i opiekuna praktyk ze strony jednostki gospodarczej.\n1.2. Uznanie pracy zawodowej/stażu w poczet praktyki\nUbiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:\ndoświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;\ndoświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "O uznanie pracy zawodowej w poczet praktyki mogą ubiegać się studenci, którzy uzyskali umiejętności praktyczne w związku ze świadczeniem pracy pod warunkiem zgodności wykonywanej pracy z profilem kształcenia na kierunku Zarządzanie. W przypadku odmowy uznania pracy zawodowej w poczet praktyki student powinien odbyć praktykę na zasadach ogólnych. Zgodę na uznania pracy zawodowej w poczet praktyki wyraża Prodziekan ds. Kształcenia na wniosek studenta. Studenci, którzy odbywali praktykę w liceach i technikach nie mogą się starać o jej zaliczenie jako praktyki programowej.\nWniosek o uznanie pracy zawodowej w poczet praktyk wraz z oświadczeniem (o którym mowa poniżej) należy składać do dziekana za pośrednictwem kierownika praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić kierownikowi praktyk. Pismo należy przygotować do 31 maja br (termin ostateczny!).\nDokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki dostarczane do 31 maja:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "podanie do Prodziekan ds. Kształcenia o uznania pracy zawodowej w poczet praktyk (do pobrania – wzór). Pamiętaj o odręcznym podpisie.\noświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą (do pobrania - oświadczenie),\nwypełniony formularz oceny miejsca odbywania praktyk, który uzupełnia PRAKTYKANT i PRACODAWCA (do pobrania: Zał 1a - Ocena);\ninformację o praktykancie do tabeli zbiorczej (do pobrania: WZ_Informacja o praktykancie; sposób wypełnienia tabeli – wzór);\ndokument potwierdzający doświadczenie zawodowe (zaświadczenie o zatrudnieniu, zaświadczenie o odbyciu stażu lub inny dokument w oryginale lub potwierdzony za zgodność z oryginałem)\nOpiekun sprawdza nadesłane dokumenty (skierowanie, oświadczenie, informacje o praktykancie, podane do Pani Prodziekan) i w razie wątpliwości lub błędnego wypełnienia przesyła wiadomość Studentowi.\nPo otrzymaniu od Opiekuna wiadomość na MS Teams o akceptacji dokumentów, Student drukuje skierowanie, oświadczenie i podanie do Pani Prodziekan i przekazuje je kierownikowi praktyk..\nDokumenty proszę włożyć do koszulki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "Dokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki dostarczane do 25 października:\nzaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej, stażu (do pobrania – zaświadczenie nr 1\nocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: WZ_Ocena praktykanta).\nwypełniony formularz oceny praktykanta przez OPIEKUNA PRAKTYK z ramienia firmy (do pobrania: Zał. 3a - Ocena praktykanta);\nraport sporządzony przez studenta, wyjaśniający na czym polegała wykonywana praca (objętość raportu 1-2 strony A-4, pismem komputerowym):Raport zgodności czynności wykonywanych w ramach pracy zawodowej z ramowym programem praktyk studenckich (wzór raportu; instrukcja do wypełnienia raportu: instrukcja)\nPo podpisaniu Student dostarcza wszystkie dokumenty do Kierownika praktyk osobiście podczas dyżuru dydaktycznego (terminy konsultacji)\nDokumenty można przesłać pocztą wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka), pocztą na adres:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "dr Agnieszka Zielińska, Wydział Zarządzania, Al. Powstańców Warszawy 10, bud. S, 35-959 Rzeszów z dopiskiem \"Praktyki Zarządzanie\".\nIstnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.\nProszę je umieszczać w kopertach format A4,którrą należy opisać zgodnie ze wzorem:\nImię Nazwisko: (Jan Kowalski)\nKierunek studiów: (Zarządzanie)\nStopień studiów: (I stopień)\nRodzaj studiów: (stacjonarne/niestacjonarne)\nNastępnie proszę o informację na czacie MS Teams, że zostawili Państwo dokumenty w budynku S lub o ich wysyłce.\nTermin przesłania skierowania, oświadczenia i podania do Pani Prodziekan - nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić kierownikowi praktyk do 31 maja br.(termin ostateczny!).\nOstateczny termin dostarczenia kompletu pozostałych dokumentów umożliwiających uznanie pracy zawodowej w poczet praktyki to dzień 25 października br.\nDo uznania stażu zawodowego w poczet praktyki powyższe zasady stosuje się odpowiednio.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "Student może uzupełnić dobrowolną ankietę oceny miejsca odbywania praktyk oraz dobrowolną anonimową ankietę odnośnie kierownika praktyk dla kierunku i opiekuna praktyk ze strony jednostki gospodarczej.\nII. Praktyka nieobowiązkowa:\n2. Praktyka nieobowiązkowa:\nPraktykę mogą odbyć również studenci studiów drugiego stopnia, na wniosek studenta, po uzyskaniu zgody Prodziekana ds. Kształcenia.\nDo praktyki nieobowiązkowej stosuje się odpowiednio zasady określone w procedurze praktyki obowiązkowej, opisane w części I pkt 1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki.\nDodatkowe dokumenty do pobrania:\nZarządzenie w sprawie zasad organizacji i zaliczania praktyk dla studentów Politechniki Rzeszowskiej nr 39/2021 z dnia 7 kwietnia 2021r\nUchwała nr 52/2019 Senatu PRz z dnia 27 czerwca 2019r. w sprawie przyjęcia Regulaminu studiów wyższych w Politechnice Rzeszowskiej\nZarządzenie_Rektora_w_sprawie_praktyk_od_2024_r.pdf",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

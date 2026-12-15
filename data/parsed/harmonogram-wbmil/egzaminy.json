@@ -1,0 +1,384 @@
+{
+ "document": "harmonogram-wbmil/egzaminy",
+ "work": "harmonogram-wbmil",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy obejmuje:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "weryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu na zasadach określonych przez dziekana.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od roku akademickiego 2021/22 weryfikacja efektów uczenia się odbywa się w formie testu jednokrotnego wyboru (realizowany na komputerze). Zakres tematyczny pytań odpowiada zagadnieniom do weryfikacji uczenia się dostępnym pod adresem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obronę pracy dyplomowej o ile program studiów przewiduje obowiązek jej złożenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed egzaminem dyplomowym należy złożyć wniosek o wydanie dyplomu w wersji papierowej do właściwego dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o wydanie kompletu dyplomu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin weryfikujący efekty uczenia się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin weryfikujący efekty uczenia się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin - 20 czerwca 2026 r. (sobota)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niestacjonarne, I-go stopnia (inż.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "LP. | Kierunek / specjalność | Godzina | Sala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 | Kierunek / specjalność: Zarządzanie i inżynieria produkcji, I-go stopnia (inż), niestacjonarne: - Systemy zapewniania jakości produkcji, MP-ZI/G -Informatyka w zarządzaniu przedsiębiorstwem MP-ZI/F | Godzina: 08:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 | Kierunek / specjalność: Mechanika i budowa maszyn, I-go stopnia (inż), niestacjonarne: - programowanie i automatyzacja obróbki, MM-ZI/O - komputerowo wspomagane wytwarzanie, MM-ZI/K | Godzina: 09:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niestacjonarne, II-go stopnia (mgr)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "LP. | Kierunek / specjalność | Godzina | Sala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 | Kierunek / specjalność: Zarządzanie i inżynieria produkcji, II-go stopnia (mgr), niestacjonarne: - nowoczesne metody zarządzania produkcją, MP-ZU/I | Godzina: 10:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 | Kierunek / specjalność: Mechanika i budowa maszyn, II-go stopnia (mgr), niestacjonarne: - komputerowo wspomagane wytwarzanie, MM-ZU/K | Godzina: 11:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin - 23 czerwca 2026 r. (wtorek)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stacjonarne, I- go stopnia (inż.) i st. stacjonarne, II-go stopnia (mgr)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "LP. | Kierunek / specjalność | Godzina | Sala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 | Kierunek / specjalność: Zarządzanie i inżynieria produkcji, II-go stopnia (mgr): -nowoczesne metody zarządzania produkcją, MP-DU/I | Godzina: 08:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 | Kierunek / specjalność: Mechatronika, II-go stopnia (mgr): - komputerowo wspomagane projektowanie, ME-DU/P - informatyka i robotyka, ME-DU/R | Godzina: 09:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 | Kierunek / specjalność: Inżynieria środków transportu, II-go stopnia (mgr): - diagnostyka i rzeczoznawstwo samochodowe- MS-DU/R | Godzina: 10:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 | Kierunek / specjalność: Mechanika i budowa maszyn, II-go stopnia (mgr): - programowanie i automatyzacja obróbki, MM-DU/O - napędy mechaniczne, MM-DU/N | Godzina: 11:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 | Kierunek / specjalność: Lotnictwo i kosmonautyka, I-go stopnia (inż): - pilotaż, ML-DI/C - awionika , ML-DI/S | Godzina: 12:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6 | Kierunek / specjalność: Lotnictwo i kosmonautyka, I-go stopnia (inż): - samoloty, ML-DI/K - silniki lotnicze, ML-DI/B | Godzina: 13:00 | Sala: bud. L-28 sala 34",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin - 29 czerwca 2026 r. (poniedziałek) bud. L-28 sala 34, godz. 8.00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lotnictwo i kosmonautyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria środków transportu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechatronika",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Egzamin dyplomowy\nEgzamin dyplomowy obejmuje:\nweryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu na zasadach określonych przez dziekana.\nOd roku akademickiego 2021/22 weryfikacja efektów uczenia się odbywa się w formie testu jednokrotnego wyboru (realizowany na komputerze). Zakres tematyczny pytań odpowiada zagadnieniom do weryfikacji uczenia się dostępnym pod adresem.\nobronę pracy dyplomowej o ile program studiów przewiduje obowiązek jej złożenia.\nPrzed egzaminem dyplomowym należy złożyć wniosek o wydanie dyplomu w wersji papierowej do właściwego dziekanatu.\nWniosek o wydanie kompletu dyplomu\nEgzamin weryfikujący efekty uczenia się\nEgzamin weryfikujący efekty uczenia się\nTermin - 20 czerwca 2026 r. (sobota)\nniestacjonarne, I-go stopnia (inż.)\nLP. | Kierunek / specjalność | Godzina | Sala\n1 | Kierunek / specjalność: Zarządzanie i inżynieria produkcji, I-go stopnia (inż), niestacjonarne: - Systemy zapewniania jakości produkcji, MP-ZI/G -Informatyka w zarządzaniu przedsiębiorstwem MP-ZI/F | Godzina: 08:00 | Sala: bud. L-28 sala 34",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "2 | Kierunek / specjalność: Mechanika i budowa maszyn, I-go stopnia (inż), niestacjonarne: - programowanie i automatyzacja obróbki, MM-ZI/O - komputerowo wspomagane wytwarzanie, MM-ZI/K | Godzina: 09:00 | Sala: bud. L-28 sala 34\nniestacjonarne, II-go stopnia (mgr)\nLP. | Kierunek / specjalność | Godzina | Sala\n1 | Kierunek / specjalność: Zarządzanie i inżynieria produkcji, II-go stopnia (mgr), niestacjonarne: - nowoczesne metody zarządzania produkcją, MP-ZU/I | Godzina: 10:00 | Sala: bud. L-28 sala 34\n2 | Kierunek / specjalność: Mechanika i budowa maszyn, II-go stopnia (mgr), niestacjonarne: - komputerowo wspomagane wytwarzanie, MM-ZU/K | Godzina: 11:00 | Sala: bud. L-28 sala 34\nTermin - 23 czerwca 2026 r. (wtorek)\nstacjonarne, I- go stopnia (inż.) i st. stacjonarne, II-go stopnia (mgr)\nLP. | Kierunek / specjalność | Godzina | Sala\n1 | Kierunek / specjalność: Zarządzanie i inżynieria produkcji, II-go stopnia (mgr): -nowoczesne metody zarządzania produkcją, MP-DU/I | Godzina: 08:00 | Sala: bud. L-28 sala 34",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "2 | Kierunek / specjalność: Mechatronika, II-go stopnia (mgr): - komputerowo wspomagane projektowanie, ME-DU/P - informatyka i robotyka, ME-DU/R | Godzina: 09:00 | Sala: bud. L-28 sala 34\n3 | Kierunek / specjalność: Inżynieria środków transportu, II-go stopnia (mgr): - diagnostyka i rzeczoznawstwo samochodowe- MS-DU/R | Godzina: 10:00 | Sala: bud. L-28 sala 34\n4 | Kierunek / specjalność: Mechanika i budowa maszyn, II-go stopnia (mgr): - programowanie i automatyzacja obróbki, MM-DU/O - napędy mechaniczne, MM-DU/N | Godzina: 11:00 | Sala: bud. L-28 sala 34\n5 | Kierunek / specjalność: Lotnictwo i kosmonautyka, I-go stopnia (inż): - pilotaż, ML-DI/C - awionika , ML-DI/S | Godzina: 12:00 | Sala: bud. L-28 sala 34\n6 | Kierunek / specjalność: Lotnictwo i kosmonautyka, I-go stopnia (inż): - samoloty, ML-DI/K - silniki lotnicze, ML-DI/B | Godzina: 13:00 | Sala: bud. L-28 sala 34\nTermin - 29 czerwca 2026 r. (poniedziałek) bud. L-28 sala 34, godz. 8.00\nLotnictwo i kosmonautyka\nMechanika i budowa maszyn\nInżynieria środków transportu\nMechatronika\nZarządzanie i inżynieria produkcji",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

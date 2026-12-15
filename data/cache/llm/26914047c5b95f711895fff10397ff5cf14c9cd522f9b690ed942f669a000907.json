@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jaki jest program studiów i czego uczą na przedmiocie Pracownia problemowa 1?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"program\", \"kierunek\": \"inżynieria i analiza danych\"}, {\"co\": \"przedmiot\", \"przedmiot\": \"pracownię problemową 1\", \"aspekt\": \"tresci\"}]}", "prompt_tokens": 4805, "completion_tokens": 110, "finish_reason": "stop"}

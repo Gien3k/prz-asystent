@@ -1,0 +1,673 @@
+{
+ "document": "domy-studenckie/cennik_oplat_obowiazujacy_od_01022019",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DS-434-1-2019",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszów, 07.01.2019 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CENNIK OPŁAT ZA ZAMIESZKANIE W DOMACH STUDENCKICH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POLITECHNIKI RZESZOWSKIEJ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązujący studentów i doktorantów w roku akademickim od 01.02.2019 r. – do odwołania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Ustala się dla studentów i doktorantów studiów stacjonarnych i niestacjonarnych Politechniki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej następujące odpłatności za 1 miejsce w domu studenckim Uczelni:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS.: „Akapit”, „Nestor”, „Promień” i „Pingwin”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 3-osobowym – odpłatność wynosi 300 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 2 osób w pokoju 3-osobowym (w razie wolnych miejsc) –",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpłatność wynosi 350 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 3-osobowym (w razie wolnych miejsc) –",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpłatność wynosi 500 zł miesięcznie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS. „Ikar”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 3-osobowym – odpłatność wynosi 320 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 2 osób w pokoju 3-osobowym (w razie wolnych miejsc) –",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpłatność wynosi 370 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – odpłatność wynosi 340 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 410 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania w pokoju 3-osobowym małżeństwa z dzieckiem –",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpłatność wynosi 2 x 370 zł miesięcznie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania w pokoju 2-osobowym matki z dzieckiem lub ojca",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z dzieckiem – odpłatność wynosi 430 zł miesięcznie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- w DS. „Alchemik”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 3-osobowym – odpłatność wynosi 340 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – odpłatność wynosi 360 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 1-osobowym – odpłatność wynosi 390 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 400 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie od 1 osoby.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- DS. „Aviata”:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pokoju 2-osobowym – odpłatność wynosi 290 zł miesięcznie od 1 osoby,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 420 zł",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miesięcznie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. W przypadku wolnych miejsc, odpłatność dla studentów i doktorantów studiów stacjonarnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i niestacjonarnych innych Uczelni oraz absolwentów PRz oraz innych osób (w tym pracowników",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz) ustala się w wysokości jak wyżej podwyższonej o 30 zł + VAT od 1 osoby.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. W przypadku wolnych miejsc w trakcie roku akademickiego, ustala się odpłatność",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za zakwaterowanie doraźne dla studentów i doktorantów studiów stacjonarnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i niestacjonarnych PRz – 30,00 zł za dobę, dla studentów innych Uczelni oraz innych osób",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym pracowników PRz) – 35,00 zł za dobę + VAT.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Należną opłatę za miejsce w domu studenckim, studenci, doktoranci i inni mieszkańcy domów",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenckich PRz zobowiązani są regulować w terminie do 15-tego dnia każdego miesiąca.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. W przypadku zalegania z opłatą, studenci i doktoranci będą ponosić sankcje określone",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpowiednio w obowiązującym w PRz Regulaminie Domów Studenckich z 2008 r. (dotyczy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykwaterowania oraz ewentualnych dodatkowych obciążeń finansowych z tytułu odsetek).",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Studenci i doktoranci zalegający w opłatach za dom studencki w danym roku akademickim",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie mogą ubiegać się o rezerwację miejsca w DS. na kolejny rok akademicki.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Odpłatność za zakwaterowanie w domu studenckim studenta lub doktoranta jako osoby",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niepełnosprawnej określana jest wg oddzielnych zasad, na podstawie złożonego przez osobę",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niepełnosprawną indywidualnego wniosku i decyzji Prorektora ds. Kształcenia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. W okresie letniej poprawkowej sesji egzaminacyjnej obowiązują odrębne stawki określone",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w Zasadach odpłatności za doraźne zakwaterowanie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prorektor ds. Kształcenia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr hab. inż. Grzegorz Masłowski prof. PRz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kanclerz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Andrzej Sowa",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyrektor ds. Gospodarczych i Osiedla Studenckiego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Beata Staroń",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Osiedla Studenckiego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Kamila Biskup",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "DS-434-1-2019\nRzeszów, 07.01.2019 r.\nCENNIK OPŁAT ZA ZAMIESZKANIE W DOMACH STUDENCKICH\nPOLITECHNIKI RZESZOWSKIEJ\nobowiązujący studentów i doktorantów w roku akademickim od 01.02.2019 r. – do odwołania.\n1. Ustala się dla studentów i doktorantów studiów stacjonarnych i niestacjonarnych Politechniki\nRzeszowskiej następujące odpłatności za 1 miejsce w domu studenckim Uczelni:\n- w DS.: „Akapit”, „Nestor”, „Promień” i „Pingwin”:\nw pokoju 3-osobowym – odpłatność wynosi 300 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 2 osób w pokoju 3-osobowym (w razie wolnych miejsc) –\nodpłatność wynosi 350 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 3-osobowym (w razie wolnych miejsc) –\nodpłatność wynosi 500 zł miesięcznie.\n- w DS. „Ikar”:\nw pokoju 3-osobowym – odpłatność wynosi 320 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 2 osób w pokoju 3-osobowym (w razie wolnych miejsc) –\nodpłatność wynosi 370 zł miesięcznie od 1 osoby,\nw pokoju 2-osobowym – odpłatność wynosi 340 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 410 zł\nmiesięcznie,\nw przypadku kwaterowania w pokoju 3-osobowym małżeństwa z dzieckiem –",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "odpłatność wynosi 2 x 370 zł miesięcznie,\nw przypadku kwaterowania w pokoju 2-osobowym matki z dzieckiem lub ojca\nz dzieckiem – odpłatność wynosi 430 zł miesięcznie.\n- w DS. „Alchemik”:\nw pokoju 3-osobowym – odpłatność wynosi 340 zł miesięcznie od 1 osoby,\nw pokoju 2-osobowym – odpłatność wynosi 360 zł miesięcznie od 1 osoby,\nw pokoju 1-osobowym – odpłatność wynosi 390 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 2 osób w pokoju 3-osobowym – odpłatność wynosi 400 zł\nmiesięcznie od 1 osoby.\n- DS. „Aviata”:\nw pokoju 2-osobowym – odpłatność wynosi 290 zł miesięcznie od 1 osoby,\nw przypadku kwaterowania 1 osoby w pokoju 2-osobowym – odpłatność wynosi 420 zł\nmiesięcznie.\n2. W przypadku wolnych miejsc, odpłatność dla studentów i doktorantów studiów stacjonarnych\ni niestacjonarnych innych Uczelni oraz absolwentów PRz oraz innych osób (w tym pracowników\nPRz) ustala się w wysokości jak wyżej podwyższonej o 30 zł + VAT od 1 osoby.\n3. W przypadku wolnych miejsc w trakcie roku akademickiego, ustala się odpłatność\nza zakwaterowanie doraźne dla studentów i doktorantów studiów stacjonarnych\ni niestacjonarnych PRz – 30,00 zł za dobę, dla studentów innych Uczelni oraz innych osób",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "(w tym pracowników PRz) – 35,00 zł za dobę + VAT.\n4. Należną opłatę za miejsce w domu studenckim, studenci, doktoranci i inni mieszkańcy domów\nstudenckich PRz zobowiązani są regulować w terminie do 15-tego dnia każdego miesiąca.\n5. W przypadku zalegania z opłatą, studenci i doktoranci będą ponosić sankcje określone\nodpowiednio w obowiązującym w PRz Regulaminie Domów Studenckich z 2008 r. (dotyczy\nwykwaterowania oraz ewentualnych dodatkowych obciążeń finansowych z tytułu odsetek).\n6. Studenci i doktoranci zalegający w opłatach za dom studencki w danym roku akademickim\nnie mogą ubiegać się o rezerwację miejsca w DS. na kolejny rok akademicki.\n7. Odpłatność za zakwaterowanie w domu studenckim studenta lub doktoranta jako osoby\nniepełnosprawnej określana jest wg oddzielnych zasad, na podstawie złożonego przez osobę\nniepełnosprawną indywidualnego wniosku i decyzji Prorektora ds. Kształcenia.\n8. W okresie letniej poprawkowej sesji egzaminacyjnej obowiązują odrębne stawki określone\nw Zasadach odpłatności za doraźne zakwaterowanie.\nProrektor ds. Kształcenia\ndr hab. inż. Grzegorz Masłowski prof. PRz\nKanclerz\nmgr inż. Andrzej Sowa\nDyrektor ds. Gospodarczych i Osiedla Studenckiego",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "mgr inż. Beata Staroń\nKierownik Osiedla Studenckiego\nmgr Kamila Biskup",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1295 @@
+{
+ "document": "domy-studenckie/cennik_zakwaterowania_w_domach_studenckich_w_roku_akademickim_2026_2027",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 29/2026",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 7 maja 2026 r.",
+    "w sprawie opłat za korzystanie z zakwaterowania w domach studenckich",
+    "Politechniki Rzeszowskiej w roku akademickim 2026/2027.",
+    "Na podstawie art. 95 ust. 2 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz.U z 2024 r. poz. 1571 z późn. zm.), po zasięgnięciu opinii",
+    "Samorządu Studenckiego Politechniki Rzeszowskiej i Samorządu Doktorantów",
+    "Politechniki Rzeszowskiej, zarządzam, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Ustala się wysokość opłat za korzystanie z miejsca/pokoju/segmentu mieszkalnego, w tym za zamieszkanie w pokojach przystosowanych dla osób z niepełnosprawnościami, w segmentach mieszkalnych małżeńskich i dla matki lub ojca z dzieckiem, za zakwaterowanie doraźne w pokojach studenckich oraz noclegi w pokojach/segmentach gościnnych w domach studenckich Politechniki Rzeszowskiej w roku akademickim 2026/2027.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie stałe i noclegi dobowe w DS. AKAPIT i PINGWIN:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie stałe w studenckim pokoju 1-osobowym – 730,00 zł miesięcznie + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O, zużycia energii elektrycznej) od 1 osoby;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie stałe 2 osób w studenckim pokoju 2-osobowym – 630,00 zł miesięcznie + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O, zużycia energii elektrycznej) od 1 osoby;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zakwaterowanie stałe 2 osób posiadających orzeczenie o stopniu niepełnosprawności w 2-osobowym segmencie mieszkalnym przystosowanym dla osób z niepełnosprawnościami, kondygnacja: parter; budynek bez barier architektonicznych – 620,00 zł miesięcznie + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O., Zużycia energii elektrycznej) od 1 osoby;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zakwaterowanie matki (studentki/doktorantki Politechniki Rzeszowskiej) z dzieckiem lub ojca (studenta/doktoranta Politechniki Rzeszowskiej) z dzieckiem w 2-osobowym segmencie mieszkalnym (sypialnia dla 2-os., salon z aneksem kuchennym, łazienka z prysznicem i WC) – 1350,00 zł + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O., zużycia energii elektrycznej);",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "zakwaterowanie rodziców (studentów/doktorantów Politechniki Rzeszowskiej) z dzieckiem w 2-osobowym segmencie mieszkalnym (sypialnia dla 2 os., salon z aneksem kuchennym, łazienka z prysznicem i WC) – 1750,00 zł + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O., zużycia energii elektrycznej);",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "dobowe korzystanie z segmentu gościnnego przez 1 osobę – 200,00 zł za 1 dobę;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "dobowe korzystanie z segmentu gościnnego przez 2 osoby – 140,00 zł od 1 osoby za 1 dobę.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie stałe w DS. ALCHEMIK:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie stałe 3 osób w pokoju 3-osobowym – 620,00 zł miesięcznie od 1 osoby;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie stałe 2 osób w pokoju 2-osobowym – 700,00 zł miesięcznie od 1 osoby;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zakwaterowanie stałe w pokoju 1-osobowym – 750,00 zł miesięcznie od 1 osoby;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zakwaterowanie stałe osoby posiadającej orzeczenie o stopniu niepełnosprawności w pokoju 1-osobowym w 2-pokojowym segmencie mieszkalnym z aneksem kuchennym, łazienką i WC, przystosowanym dla osób z niepełnosprawnościami, kondygnacja: parter, budynek bez barier architektonicznych – 930,00 zł miesięcznie.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie stałe i noclegi dobowe w DS. IKAR:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie stałe 2 osób w pokoju 2-osobowym standard – 700,00 zł miesięcznie od 1 osoby;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie stałe 2 osób w pokoju 2-osobowym dużym – 800,00 zł miesięcznie od 1 osoby;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zakwaterowanie osoby posiadającej orzeczenie o stopniu niepełnosprawności w 1-osobowym pokoju z aneksem kuchennym oraz łazienką z prysznicem i WC dostępnymi z korytarza, przystosowanymi dla osób z niepełnosprawnościami, kondygnacja: parter, budynek bez barier architektonicznych – 900,00 zł miesięcznie;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "dobowe korzystanie z noclegu w 2-pokojowym segmencie gościnnym:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "w pokoju 1-osobowym – 180,00 zł za 1 dobę;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "w pokoju 2-osobowym – 140,00 zł za 1 dobę od 1 osoby;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "w pokoju 2-osobowym zajmowanym przez 1 osobę – 200,00 zł za 1 dobę.",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Opłaty za zakwaterowanie stałe w DS. PROMIEŃ:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakwaterowanie stałe 2 osób w pokoju 2-osobowym – 800,00 zł miesięcznie od 1 osoby;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zakwaterowanie stałe w pokoju 1-osobowym o podwyższonym standardzie, z kuchnią i łazienką dostępną z korytarza, przystosowanym dla osób ze szczególnymi potrzebami – 900 zł miesięcznie.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Opłatę za zakwaterowanie stałe w domach studenckich Politechniki Rzeszowskiej dla pozostałych osób, w tym dla uczestników kursu języka polskiego w Politechnice Rzeszowskiej, absolwentów Politechniki Rzeszowskiej, studentów/doktorantów innych Uczelni, ustala się w wysokości jak w ust. 1-4, podwyższonej o kwotę 200,00 zł + obowiązujący podatek VAT w wysokości 8%.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "W przypadku uiszczenia przez uczestnika kursu języka polskiego na Politechnice Rzeszowskiej opłaty za zakwaterowanie „z góry” za cały okres zamieszkania w domu studenckim, odpłatność za zakwaterowanie wynosi 1900,00 $ za okres od 01.10.2026 roku do 30.06.2027 roku. W przypadku zakwaterowania uczestnika kursu języka polskiego w Politechnice Rzeszowskiej w domu studenckim na jeden semestr tj. od 01.10.2026 do 15.02.2027 roku lub od 16.02.2027 do 30.06.2027 roku, opłata za zakwaterowanie uiszczana „z góry” wynosi 950,00 $. Uiszczenie opłaty za zakwaterowanie „z góry” nie zwalnia uczestnika kursu języka polskiego w Politechnice Rzeszowskiej od wniesienia kaucji, o której mowa w § 5 ust.1 pkt 3.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Opłaty wskazane w ust.1-5 powyżej nie dotyczą pracowników Politechniki Rzeszowskiej zamieszkujących w DS. ALCHEMIK, DS. AKAPIT i DS. PINGWIN na podstawie zawartych umów najmu pokoi/segmentów mieszkalnych/mieszkań, dla których obowiązują odrębne cenniki najmu pokoi/segmentów mieszkalnych/mieszkań.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Ustala się we wszystkich domach studenckich opłatę za zakwaterowanie doraźne w pokojach studenckich dla studentów studiów stacjonarnych i niestacjonarnych oraz doktorantów Politechniki Rzeszowskiej w wysokości 60,00 zł od 1 osoby za 1 dobę.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zakwaterowanie świadczone na rzecz studentów i doktorantów Politechniki Rzeszowskiej podlega zwolnieniu od podatku od towarów i usług.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Opłatę za zakwaterowanie doraźne w pokojach studenckich dla studentów studiów stacjonarnych i niestacjonarnych oraz doktorantów innych Uczelni, absolwentów Politechniki Rzeszowskiej oraz innych osób (w tym dla pracowników Politechniki Rzeszowskiej) ustala się w wysokości 80,00 zł netto od 1 osoby za 1 dobę + 8% VAT, tj. 84,60 zł brutto od 1 osoby za 1 dobę.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W przypadku wolnych pokoi w trakcie trwania roku akademickiego, zakwaterowanie doraźne w pokojach studenckich grup zorganizowanych (niezależnie od liczby osób w grupie) wynosi 120,00 zł netto od 1 osoby za 1 dobę + 8% VAT, tj. 129,60 zł brutto od 1 osoby za 1 dobę.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W roku akademickim 2026/2027 ustala się wysokość opłaty rezerwacyjnej:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "dla kandydatów przyjętych na pierwszy rok studiów stacjonarnych i niestacjonarnych I-go i II-go stopnia, którzy otrzymali miejsce/pokój w domu studenckim – 800 zł;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "dla studentów studiów stacjonarnych i niestacjonarnych I-go i II-go stopnia oraz doktorantów, w wysokości równej 1-miesięcznej opłacie za miejsce / pokój / segment mieszkalny w domu studenckim, w którym miejsce / pokój / segment mieszkalny zostały przyznane.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Terminy uiszczenia opłaty rezerwacyjnej:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "kandydaci przyjęci na pierwszy rok studiów I-go stopnia, którzy otrzymali miejsce / pokój w domu studenckim podczas rekrutacji podstawowej – do 28.08.2026 r.;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "kandydaci przyjęci na pierwszy rok studiów II-go stopnia, którzy otrzymali miejsce / pokój w domu studenckim – w terminie 3 dni od dnia otrzymania decyzji o przyznaniu miejsca / pokoju w domu studenckim;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "pozostali studenci studiów stacjonarnych I-go i II-go stopnia oraz doktoranci, którzy otrzymali miejsce / pokój w domu studenckim w rekrutacji podstawowej przydziału miejsc w domach studenckich – do 19.06.2026 r.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Brak uiszczenia opłaty rezerwacyjnej w terminach określonych w ust. 2 skutkuje utratą przyznanego miejsca w domu studenckim.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Uiszczona opłata rezerwacyjna:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "podlega zaliczeniu na poczet opłaty za zakwaterowanie w domu studenckim za miesiąc październik;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "podlega zwrotowi w terminie 14 dni od dnia złożenia rezygnacji z przyznanego miejsca / pokoju w domu studenckim. Rezygnację oraz wniosek o zwrot opłaty rezerwacyjnej należy złożyć w formie pisemnej lub elektronicznej na adres mailowy administracji domu studenckiego, w którym miejsce / pokój zostały przyznane. We wniosku o zwrot opłaty rezerwacyjnej należy podać nazwę banku i numeru konta, na który należy zwrócić opłatę rezerwacyjną. Zwrot opłaty rezerwacyjnej dla kandydatów przyjętych na pierwszy rok studiów, którzy otrzymali miejsce / pokój w domu studenckim jest możliwy jeśli rezygnacja z przyznanego miejsca / pokoju wraz z wnioskiem o jej zwrot nastąpi do dnia 31.08.2026 r. Zwrot opłaty rezerwacyjnej dla pozostałych studentów/doktorantów, którzy otrzymali miejsce / pokój w domu studenckim w rekrutacji podstawowej jest możliwy jeśli rezygnacja z przyznanego miejsca / pokoju wraz z wnioskiem o jej zwrot nastąpi do dnia 31.07.2026 r.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "brak zakwaterowania w domu studenckim do dnia 02.10.2026 r. równoznaczny jest z rezygnacją z przyznanego miejsca i brakiem możliwości zwrotu opłaty rezerwacyjnej;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "opłata rezerwacyjna nie podlega zwrotowi w przypadku rezygnacji z przyznanego miejsca w domu studenckim lub złożenia wniosku o jej zwrot z przekroczeniem terminów określonych w ust. 4 pkt 2;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W przypadku zwrotu opłaty rezerwacyjnej na rachunek bankowy prowadzony w banku za granicą lub w obcej walucie, koszty przewalutowania oraz opłat bankowych obciążają właściciela rachunku, na który dokonywany jest zwrot.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "W przypadku, w którym koszty zakwaterowania w domu studenckim ponosi jednostka organizacyjna Politechniki Rzeszowskiej, ust. 1–5 nie stosuje się.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W roku akademickim 2026/2027 ustala się kaucję zwrotną za korzystanie z miejsca/pokoju/segmentu mieszkalnego w domu studenckim:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "dla studentów/doktorantów Politechniki Rzeszowskiej – 1000,00 zł. W przypadku jednoosobowego zamieszkania w pokoju 2 lub 3 osobowym kaucja równa jest 1 miesięcznej wysokości opłaty za zakwaterowanie w zajmowanym pokoju.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "dla studentów programu ERASMUS – 400,00 € lub 400,00 $.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "dla pozostałych mieszkańców domów studenckich, w tym dla uczestników kursu języka polskiego w Politechnice Rzeszowskiej – 1500,00 zł lub 400 $.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Kaucja zwrotna winna być wniesiona najpóźniej w dniu zakwaterowania w domu studenckim. Okazanie potwierdzenia wpłaty kaucji zwrotnej jest podstawą do zawarcia umowy określającej warunki zakwaterowania w domu studenckim lub umowy najmu miejsca/pokoju/segmentu mieszkalnego w domu studenckim. W przypadku nie okazania dowodu wpłaty kaucji podczas zakwaterowania, kandydat przyjęty na pierwszy rok studiów/student/doktorant/najemca nie zostanie zakwaterowany.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Kaucja zwrotna przeznaczona jest na pokrycie ewentualnych strat spowodowanych zniszczeniem lub utratą mienia w domu studenckim albo na pokrycie zaległej należności za miejsce/pokój/segment mieszkalny w domu studenckim lub na pokrycie kosztów nieuzasadnionego wywołania alarmu p.poż. i przyjazdu zastępu/ów straży pożarnej.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W przypadku, gdy kaucja zwrotna nie wystarcza na pokrycie kosztów, o których mowa w ust. 3 lub innych wynikających z nieprzestrzegania Regulaminu domów studenckich, mieszkaniec domu studenckiego zobowiązany jest do niezwłocznego uiszczenia brakującej kwoty.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Mieszkaniec, który otrzymał przydział miejsca / pokoju / segmentu mieszkalnego na kolejny rok akademicki nie musi składać wniosku o zwrot kaucji. W takim przypadku zostanie ona zaliczona na poczet kaucji ustalonej na następny rok akademicki. W przypadku, gdy kaucja jest niższa np. w związku z wcześniejszymi potrąceniami lub gdy mieszkaniec zmienia miejsce / pokój /segment mieszkalny, kaucję należy uzupełnić o brakującą kwotę.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Opłaty pobierane za powstałe szkody, zniszczenia i braki w wyposażeniu pokoju/segmentu mieszkalnego oraz za korzystanie z pralni w domu studenckim:",
+        "page": 7,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "za nieuzasadnione wywołanie alarmu p.poż. – 200,00 zł za przyjazd 1 zastępu straży pożarnej;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "za zniszczenie, zbicie szybki w ROP – 100,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "za uszkodzenie czujki p.poż. lub głośnika systemu nagłaśniania DSO – 500,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "za zniszczenie, zbicie szyby ognioodpornej w drzwiach p.poż. – 500,00 zł za 1 m2 szyby;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "za zgubienie, zniszczenie i wykonanie nowego klucza do pokoju/segmentu mieszkalnego – 150,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie lub zagubienie karty wejściowej Mifare – 100,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "za zniszczenie, brak koca podczas wykwaterowania – 150,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "za zniszczenie, brak kołdry podczas wykwaterowania – 200,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "za zniszczenie, brak poduszki podczas wykwaterowania – 150,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "10",
+          "title": "",
+          "text": "za zniszczenie, brak poszwy, poszewki lub prześcieradła – 100,00 zł / 1 sztukę;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "11",
+          "title": "",
+          "text": "za zniszczenie, brak firanki – 200,00 zł / 1 sztukę;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "12",
+          "title": "",
+          "text": "za zniszczenie, brak zasłony – 200,00 zł / 1 sztukę;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "13",
+          "title": "",
+          "text": "za zniszczenie, brak rolety okiennej – 300,00 zł / 1 sztukę;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "14",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii umywalkowej – 200,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "15",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii zlewozmywakowej – 300,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "16",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii prysznicowej standardowej – 600,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "17",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie baterii prysznicowej z deszczownicą – 1000,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "18",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie samozamykacza drzwiowego z szyną ślizgową – 300,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "19",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie samozamykacza drzwiowego ramieniowego – 200,00 zł;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "20",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie skrzydła drzwiowego wejściowego, wkładki zamka do segmentu lub pokoju mieszkalnego - wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "21",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie płyty indukcyjnej – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "22",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie kuchenki mikrofalowej - wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "23",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie umywalki, zlewozmywaka – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "24",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie pochłaniacza/okapu kuchennego – wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "25",
+          "title": "",
+          "text": "za zniszczenie, uszkodzenie zlewozmywaka kuchennego – wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "26",
+          "title": "",
+          "text": "za konieczność wykonania gruntownego sprzątania w przypadku pozostawienia podczas wykwaterowania miejsca/pokoju/segmentu mieszkalnego w niezadowalającym stanie czystości, w wysokości:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "150 zł od 1 osoby/mieszkańca – za sprzątanie miejsca w pokoju wieloosobowym,",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "300 zł – za sprzątanie miejsca w pokoju jednoosobowym,",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "200 zł od 1 osoby/mieszkańca – za sprzątanie aneksu kuchennego/kuchni/ przedpokoju,",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "250 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową w segmencie mieszkalnym,",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "e",
+            "title": "",
+            "text": "350 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową i WC w segmencie mieszkalnym,",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "f",
+            "title": "",
+            "text": "200 zł od 1 osoby/mieszkańca – za sprzątanie pomieszczenia WC w segmencie mieszkalnym.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "27",
+          "title": "",
+          "text": "opłata za korzystanie z pralki automatycznej – 4,00 zł / 1 cykl prania trwający max. 70 minut;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "28",
+          "title": "",
+          "text": "opłata za korzystanie z suszarki automatycznej – 4,00 zł / 1 cykl suszenia trwający max. 70 minut.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "W sprawach nieuregulowanych niniejszym zarządzeniem mają zastosowanie przepisy Kodeksu cywilnego.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 9,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Ustala się wysokość opłat za korzystanie z miejsca/pokoju/segmentu mieszkalnego, w tym za zamieszkanie w pokojach przystosowanych dla osób z niepełnosprawnościami, w segmentach mieszkalnych małżeńskich i dla matki lub ojca z dzieckiem, za zakwaterowanie doraźne w pokojach studenckich oraz noclegi w pokojach/segmentach gościnnych w domach studenckich Politechniki Rzeszowskiej w roku akademickim 2026/2027.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Opłaty za zakwaterowanie stałe i noclegi dobowe w DS. AKAPIT i PINGWIN:\n1) zakwaterowanie stałe w studenckim pokoju 1-osobowym – 730,00 zł miesięcznie + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O, zużycia energii elektrycznej) od 1 osoby;\n2) zakwaterowanie stałe 2 osób w studenckim pokoju 2-osobowym – 630,00 zł miesięcznie + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O, zużycia energii elektrycznej) od 1 osoby;\n3) zakwaterowanie stałe 2 osób posiadających orzeczenie o stopniu niepełnosprawności w 2-osobowym segmencie mieszkalnym przystosowanym dla osób z niepełnosprawnościami, kondygnacja: parter; budynek bez barier architektonicznych – 620,00 zł miesięcznie + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O., Zużycia energii elektrycznej) od 1 osoby;\n4) zakwaterowanie matki (studentki/doktorantki Politechniki Rzeszowskiej) z dzieckiem lub ojca (studenta/doktoranta Politechniki Rzeszowskiej) z dzieckiem w 2-osobowym segmencie mieszkalnym (sypialnia dla 2-os., salon z aneksem kuchennym, łazienka z prysznicem i WC) – 1350,00 zł + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O., zużycia energii elektrycznej);\n5) zakwaterowanie rodziców (studentów/doktorantów Politechniki Rzeszowskiej) z dzieckiem w 2-osobowym segmencie mieszkalnym (sypialnia dla 2 os., salon z aneksem kuchennym, łazienka z prysznicem i WC) – 1750,00 zł + opłaty za zużycie mediów (koszty: zużycia wody i odprowadzania ścieków, podgrzania wody zimnej i zużycia C.O., zużycia energii elektrycznej);\n6) dobowe korzystanie z segmentu gościnnego przez 1 osobę – 200,00 zł za 1 dobę;\n7) dobowe korzystanie z segmentu gościnnego przez 2 osoby – 140,00 zł od 1 osoby za 1 dobę.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Opłaty za zakwaterowanie stałe w DS. ALCHEMIK:\n1) zakwaterowanie stałe 3 osób w pokoju 3-osobowym – 620,00 zł miesięcznie od 1 osoby;\n2) zakwaterowanie stałe 2 osób w pokoju 2-osobowym – 700,00 zł miesięcznie od 1 osoby;\n3) zakwaterowanie stałe w pokoju 1-osobowym – 750,00 zł miesięcznie od 1 osoby;\n4) zakwaterowanie stałe osoby posiadającej orzeczenie o stopniu niepełnosprawności w pokoju 1-osobowym w 2-pokojowym segmencie mieszkalnym z aneksem kuchennym, łazienką i WC, przystosowanym dla osób z niepełnosprawnościami, kondygnacja: parter, budynek bez barier architektonicznych – 930,00 zł miesięcznie.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Opłaty za zakwaterowanie stałe i noclegi dobowe w DS. IKAR:\n1) zakwaterowanie stałe 2 osób w pokoju 2-osobowym standard – 700,00 zł miesięcznie od 1 osoby;\n2) zakwaterowanie stałe 2 osób w pokoju 2-osobowym dużym – 800,00 zł miesięcznie od 1 osoby;\n3) zakwaterowanie osoby posiadającej orzeczenie o stopniu niepełnosprawności w 1-osobowym pokoju z aneksem kuchennym oraz łazienką z prysznicem i WC dostępnymi z korytarza, przystosowanymi dla osób z niepełnosprawnościami, kondygnacja: parter, budynek bez barier architektonicznych – 900,00 zł miesięcznie;\n4) dobowe korzystanie z noclegu w 2-pokojowym segmencie gościnnym:\na) w pokoju 1-osobowym – 180,00 zł za 1 dobę;\nb) w pokoju 2-osobowym – 140,00 zł za 1 dobę od 1 osoby;\nc) w pokoju 2-osobowym zajmowanym przez 1 osobę – 200,00 zł za 1 dobę.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Opłaty za zakwaterowanie stałe w DS. PROMIEŃ:\n1) zakwaterowanie stałe 2 osób w pokoju 2-osobowym – 800,00 zł miesięcznie od 1 osoby;\n2) zakwaterowanie stałe w pokoju 1-osobowym o podwyższonym standardzie, z kuchnią i łazienką dostępną z korytarza, przystosowanym dla osób ze szczególnymi potrzebami – 900 zł miesięcznie.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Opłatę za zakwaterowanie stałe w domach studenckich Politechniki Rzeszowskiej dla pozostałych osób, w tym dla uczestników kursu języka polskiego w Politechnice Rzeszowskiej, absolwentów Politechniki Rzeszowskiej, studentów/doktorantów innych Uczelni, ustala się w wysokości jak w ust. 1-4, podwyższonej o kwotę 200,00 zł + obowiązujący podatek VAT w wysokości 8%.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. W przypadku uiszczenia przez uczestnika kursu języka polskiego na Politechnice Rzeszowskiej opłaty za zakwaterowanie „z góry” za cały okres zamieszkania w domu studenckim, odpłatność za zakwaterowanie wynosi 1900,00 $ za okres od 01.10.2026 roku do 30.06.2027 roku. W przypadku zakwaterowania uczestnika kursu języka polskiego w Politechnice Rzeszowskiej w domu studenckim na jeden semestr tj. od 01.10.2026 do 15.02.2027 roku lub od 16.02.2027 do 30.06.2027 roku, opłata za zakwaterowanie uiszczana „z góry” wynosi 950,00 $. Uiszczenie opłaty za zakwaterowanie „z góry” nie zwalnia uczestnika kursu języka polskiego w Politechnice Rzeszowskiej od wniesienia kaucji, o której mowa w § 5 ust.1 pkt 3.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [],
+   "text": "7. Opłaty wskazane w ust.1-5 powyżej nie dotyczą pracowników Politechniki Rzeszowskiej zamieszkujących w DS. ALCHEMIK, DS. AKAPIT i DS. PINGWIN na podstawie zawartych umów najmu pokoi/segmentów mieszkalnych/mieszkań, dla których obowiązują odrębne cenniki najmu pokoi/segmentów mieszkalnych/mieszkań.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Ustala się we wszystkich domach studenckich opłatę za zakwaterowanie doraźne w pokojach studenckich dla studentów studiów stacjonarnych i niestacjonarnych oraz doktorantów Politechniki Rzeszowskiej w wysokości 60,00 zł od 1 osoby za 1 dobę.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Zakwaterowanie świadczone na rzecz studentów i doktorantów Politechniki Rzeszowskiej podlega zwolnieniu od podatku od towarów i usług.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Opłatę za zakwaterowanie doraźne w pokojach studenckich dla studentów studiów stacjonarnych i niestacjonarnych oraz doktorantów innych Uczelni, absolwentów Politechniki Rzeszowskiej oraz innych osób (w tym dla pracowników Politechniki Rzeszowskiej) ustala się w wysokości 80,00 zł netto od 1 osoby za 1 dobę + 8% VAT, tj. 84,60 zł brutto od 1 osoby za 1 dobę.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. W przypadku wolnych pokoi w trakcie trwania roku akademickiego, zakwaterowanie doraźne w pokojach studenckich grup zorganizowanych (niezależnie od liczby osób w grupie) wynosi 120,00 zł netto od 1 osoby za 1 dobę + 8% VAT, tj. 129,60 zł brutto od 1 osoby za 1 dobę.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. W roku akademickim 2026/2027 ustala się wysokość opłaty rezerwacyjnej:\n1) dla kandydatów przyjętych na pierwszy rok studiów stacjonarnych i niestacjonarnych I-go i II-go stopnia, którzy otrzymali miejsce/pokój w domu studenckim – 800 zł;\n2) dla studentów studiów stacjonarnych i niestacjonarnych I-go i II-go stopnia oraz doktorantów, w wysokości równej 1-miesięcznej opłacie za miejsce / pokój / segment mieszkalny w domu studenckim, w którym miejsce / pokój / segment mieszkalny zostały przyznane.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Terminy uiszczenia opłaty rezerwacyjnej:\n1) kandydaci przyjęci na pierwszy rok studiów I-go stopnia, którzy otrzymali miejsce / pokój w domu studenckim podczas rekrutacji podstawowej – do 28.08.2026 r.;\n2) kandydaci przyjęci na pierwszy rok studiów II-go stopnia, którzy otrzymali miejsce / pokój w domu studenckim – w terminie 3 dni od dnia otrzymania decyzji o przyznaniu miejsca / pokoju w domu studenckim;\n3) pozostali studenci studiów stacjonarnych I-go i II-go stopnia oraz doktoranci, którzy otrzymali miejsce / pokój w domu studenckim w rekrutacji podstawowej przydziału miejsc w domach studenckich – do 19.06.2026 r.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Brak uiszczenia opłaty rezerwacyjnej w terminach określonych w ust. 2 skutkuje utratą przyznanego miejsca w domu studenckim.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Uiszczona opłata rezerwacyjna:\n1) podlega zaliczeniu na poczet opłaty za zakwaterowanie w domu studenckim za miesiąc październik;\n2) podlega zwrotowi w terminie 14 dni od dnia złożenia rezygnacji z przyznanego miejsca / pokoju w domu studenckim. Rezygnację oraz wniosek o zwrot opłaty rezerwacyjnej należy złożyć w formie pisemnej lub elektronicznej na adres mailowy administracji domu studenckiego, w którym miejsce / pokój zostały przyznane. We wniosku o zwrot opłaty rezerwacyjnej należy podać nazwę banku i numeru konta, na który należy zwrócić opłatę rezerwacyjną. Zwrot opłaty rezerwacyjnej dla kandydatów przyjętych na pierwszy rok studiów, którzy otrzymali miejsce / pokój w domu studenckim jest możliwy jeśli rezygnacja z przyznanego miejsca / pokoju wraz z wnioskiem o jej zwrot nastąpi do dnia 31.08.2026 r. Zwrot opłaty rezerwacyjnej dla pozostałych studentów/doktorantów, którzy otrzymali miejsce / pokój w domu studenckim w rekrutacji podstawowej jest możliwy jeśli rezygnacja z przyznanego miejsca / pokoju wraz z wnioskiem o jej zwrot nastąpi do dnia 31.07.2026 r.\n3) brak zakwaterowania w domu studenckim do dnia 02.10.2026 r. równoznaczny jest z rezygnacją z przyznanego miejsca i brakiem możliwości zwrotu opłaty rezerwacyjnej;\n4) opłata rezerwacyjna nie podlega zwrotowi w przypadku rezygnacji z przyznanego miejsca w domu studenckim lub złożenia wniosku o jej zwrot z przekroczeniem terminów określonych w ust. 4 pkt 2;",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [],
+   "text": "5. W przypadku zwrotu opłaty rezerwacyjnej na rachunek bankowy prowadzony w banku za granicą lub w obcej walucie, koszty przewalutowania oraz opłat bankowych obciążają właściciela rachunku, na który dokonywany jest zwrot.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust6",
+   "segment": "",
+   "unit": "§ 4 ust. 6",
+   "path": [],
+   "text": "6. W przypadku, w którym koszty zakwaterowania w domu studenckim ponosi jednostka organizacyjna Politechniki Rzeszowskiej, ust. 1–5 nie stosuje się.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. W roku akademickim 2026/2027 ustala się kaucję zwrotną za korzystanie z miejsca/pokoju/segmentu mieszkalnego w domu studenckim:\n1) dla studentów/doktorantów Politechniki Rzeszowskiej – 1000,00 zł. W przypadku jednoosobowego zamieszkania w pokoju 2 lub 3 osobowym kaucja równa jest 1 miesięcznej wysokości opłaty za zakwaterowanie w zajmowanym pokoju.\n2) dla studentów programu ERASMUS – 400,00 € lub 400,00 $.\n3) dla pozostałych mieszkańców domów studenckich, w tym dla uczestników kursu języka polskiego w Politechnice Rzeszowskiej – 1500,00 zł lub 400 $.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Kaucja zwrotna winna być wniesiona najpóźniej w dniu zakwaterowania w domu studenckim. Okazanie potwierdzenia wpłaty kaucji zwrotnej jest podstawą do zawarcia umowy określającej warunki zakwaterowania w domu studenckim lub umowy najmu miejsca/pokoju/segmentu mieszkalnego w domu studenckim. W przypadku nie okazania dowodu wpłaty kaucji podczas zakwaterowania, kandydat przyjęty na pierwszy rok studiów/student/doktorant/najemca nie zostanie zakwaterowany.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [],
+   "text": "3. Kaucja zwrotna przeznaczona jest na pokrycie ewentualnych strat spowodowanych zniszczeniem lub utratą mienia w domu studenckim albo na pokrycie zaległej należności za miejsce/pokój/segment mieszkalny w domu studenckim lub na pokrycie kosztów nieuzasadnionego wywołania alarmu p.poż. i przyjazdu zastępu/ów straży pożarnej.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [],
+   "text": "4. W przypadku, gdy kaucja zwrotna nie wystarcza na pokrycie kosztów, o których mowa w ust. 3 lub innych wynikających z nieprzestrzegania Regulaminu domów studenckich, mieszkaniec domu studenckiego zobowiązany jest do niezwłocznego uiszczenia brakującej kwoty.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [],
+   "text": "5. Mieszkaniec, który otrzymał przydział miejsca / pokoju / segmentu mieszkalnego na kolejny rok akademicki nie musi składać wniosku o zwrot kaucji. W takim przypadku zostanie ona zaliczona na poczet kaucji ustalonej na następny rok akademicki. W przypadku, gdy kaucja jest niższa np. w związku z wcześniejszymi potrąceniami lub gdy mieszkaniec zmienia miejsce / pokój /segment mieszkalny, kaucję należy uzupełnić o brakującą kwotę.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Opłaty pobierane za powstałe szkody, zniszczenia i braki w wyposażeniu pokoju/segmentu mieszkalnego oraz za korzystanie z pralni w domu studenckim:\n1) za nieuzasadnione wywołanie alarmu p.poż. – 200,00 zł za przyjazd 1 zastępu straży pożarnej;\n2) za zniszczenie, zbicie szybki w ROP – 100,00 zł;\n3) za uszkodzenie czujki p.poż. lub głośnika systemu nagłaśniania DSO – 500,00 zł;\n4) za zniszczenie, zbicie szyby ognioodpornej w drzwiach p.poż. – 500,00 zł za 1 m2 szyby;\n5) za zgubienie, zniszczenie i wykonanie nowego klucza do pokoju/segmentu mieszkalnego – 150,00 zł;\n6) za zniszczenie, uszkodzenie lub zagubienie karty wejściowej Mifare – 100,00 zł;\n7) za zniszczenie, brak koca podczas wykwaterowania – 150,00 zł;\n8) za zniszczenie, brak kołdry podczas wykwaterowania – 200,00 zł;\n9) za zniszczenie, brak poduszki podczas wykwaterowania – 150,00 zł;\n10) za zniszczenie, brak poszwy, poszewki lub prześcieradła – 100,00 zł / 1 sztukę;\n11) za zniszczenie, brak firanki – 200,00 zł / 1 sztukę;\n12) za zniszczenie, brak zasłony – 200,00 zł / 1 sztukę;\n13) za zniszczenie, brak rolety okiennej – 300,00 zł / 1 sztukę;\n14) za zniszczenie, uszkodzenie baterii umywalkowej – 200,00 zł;\n15) za zniszczenie, uszkodzenie baterii zlewozmywakowej – 300,00 zł;\n16) za zniszczenie, uszkodzenie baterii prysznicowej standardowej – 600,00 zł;\n17) za zniszczenie, uszkodzenie baterii prysznicowej z deszczownicą – 1000,00 zł;\n18) za zniszczenie, uszkodzenie samozamykacza drzwiowego z szyną ślizgową – 300,00 zł;\n19) za zniszczenie, uszkodzenie samozamykacza drzwiowego ramieniowego – 200,00 zł;\n20) za zniszczenie, uszkodzenie skrzydła drzwiowego wejściowego, wkładki zamka do segmentu lub pokoju mieszkalnego - wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;\n21) za zniszczenie, uszkodzenie płyty indukcyjnej – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;\n22) za zniszczenie, uszkodzenie kuchenki mikrofalowej - wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;\n23) za zniszczenie, uszkodzenie umywalki, zlewozmywaka – wg wartości rzeczywistej w dniu jej zniszczenia lub uszkodzenia;\n24) za zniszczenie, uszkodzenie pochłaniacza/okapu kuchennego – wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;\n25) za zniszczenie, uszkodzenie zlewozmywaka kuchennego – wg wartości rzeczywistej w dniu jego zniszczenia lub uszkodzenia;\n26) za konieczność wykonania gruntownego sprzątania w przypadku pozostawienia podczas wykwaterowania miejsca/pokoju/segmentu mieszkalnego w niezadowalającym stanie czystości, w wysokości:\na) 150 zł od 1 osoby/mieszkańca – za sprzątanie miejsca w pokoju wieloosobowym,\nb) 300 zł – za sprzątanie miejsca w pokoju jednoosobowym,\nc) 200 zł od 1 osoby/mieszkańca – za sprzątanie aneksu kuchennego/kuchni/ przedpokoju,\nd) 250 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową w segmencie mieszkalnym,\ne) 350 zł od 1 osoby/mieszkańca – za sprzątanie łazienki z kabiną prysznicową i WC w segmencie mieszkalnym,\nf) 200 zł od 1 osoby/mieszkańca – za sprzątanie pomieszczenia WC w segmencie mieszkalnym.\n27) opłata za korzystanie z pralki automatycznej – 4,00 zł / 1 cykl prania trwający max. 70 minut;\n28) opłata za korzystanie z suszarki automatycznej – 4,00 zł / 1 cykl suszenia trwający max. 70 minut.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [],
+   "text": "W sprawach nieuregulowanych niniejszym zarządzeniem mają zastosowanie przepisy Kodeksu cywilnego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§8",
+   "segment": "",
+   "unit": "§ 8",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni",
+   "page": 9,
+   "note": ""
+  }
+ ]
+}

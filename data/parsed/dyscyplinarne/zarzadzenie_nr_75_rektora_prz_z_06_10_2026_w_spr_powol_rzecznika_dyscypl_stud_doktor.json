@@ -1,0 +1,131 @@
+{
+ "document": "dyscyplinarne/zarzadzenie_nr_75_rektora_prz_z_06_10_2026_w_spr_powol_rzecznika_dyscypl_stud_doktor",
+ "work": "dyscyplinarne",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Zarządzenie nr 75/2026",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 6 października 2026 r.",
+    "w sprawie powołania rzecznika dyscyplinarnego ds. studentów i doktorantów.",
+    "Na podstawie art. 309 i 322 ust. 1 ustawy z dnia 20 lipca 2018 r. Prawo o",
+    "szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571), oraz § 78 ust. 4 Statutu",
+    "Politechniki Rzeszowskiej z dnia 27 czerwca 2019 r. (t. j. z 20 marca 2025 r.),",
+    "zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Powołuję rzecznika dyscyplinarnego ds. studentów i doktorantów na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza Pana dr. Patryka Masłowskiego na okres od dnia 6 października 2026 r. do dnia 31 grudnia 2028 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zasady i tryb działania rzecznika dyscyplinarnego ds. studentów i doktorantów określają odpowiednie przepisy ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie wyższym (Dz.U. z 2024 r. poz. 1571) oraz Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 28 września 2018 r. w sprawie szczegółowego trybu postępowania wyjaśniającego i dyscyplinarnego w sprawach studentów, a także sposobu wykonywania kar dyscyplinarnych i ich zatarcia (Dz. U. z 2018 r. poz. 1882).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Powołuję rzecznika dyscyplinarnego ds. studentów i doktorantów na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza Pana dr. Patryka Masłowskiego na okres od dnia 6 października 2026 r. do dnia 31 grudnia 2028 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zasady i tryb działania rzecznika dyscyplinarnego ds. studentów i doktorantów określają odpowiednie przepisy ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie wyższym (Dz.U. z 2024 r. poz. 1571) oraz Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 28 września 2018 r. w sprawie szczegółowego trybu postępowania wyjaśniającego i dyscyplinarnego w sprawach studentów, a także sposobu wykonywania kar dyscyplinarnych i ich zatarcia (Dz. U. z 2018 r. poz. 1882).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

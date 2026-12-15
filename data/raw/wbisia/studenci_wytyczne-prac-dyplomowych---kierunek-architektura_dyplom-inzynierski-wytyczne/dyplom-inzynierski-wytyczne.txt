@@ -1,0 +1,40 @@
+Dyplom inżynierski – wytyczne
+2025-07-08
+Obowiązuje od obron w 2026 roku
+Założenia ogólne:
+Dyplom inżynierski składa się z trzech części pisemnej (opis), projektowej (plansze) i plakatu. Te trzy części muszą być zgodne i się wzajemnie uzupełniać się w zakresie prezentowanych rozwiązań projektowych.
+Dyplom inżynierski jest uszczegółowionym projektem koncepcyjnym, który obejmuje rozwinięte elementy techniczne oraz opis projektu, ale nie stanowi projektu technicznego ani architektoniczno-budowlanego.
+Zakres:
+Projekt powinien dotyczyć budynku o prostym lub średnim stopniu skomplikowania, z powierzchnią użytkową do 2000 m².
+Projekt powinien obejmować rozwiązania dotyczące funkcji, konstrukcji, technologii budowy oraz innych kluczowych zagadnień inżynierskich ze szczególnym uwzględnieniem bezpieczeństwa, komfortu użytkowania oraz dostępności dla osób niepełnosprawnych.
+Część pisemna:
+Część pisemna pracy dyplomowej jest opisem tła badawczego oraz rozwiązań projektowych prezentowanych na planszach i powinna zawierać opis do projektu zagospodarowania terenu oraz opis techniczny budynku. Zakres części pisemnej powinien obejmować co najmniej:
+Opis idei projektu, w tym sformułowanie wytycznych projektowych oraz omówienie podstawowych rozwiązań estetycznych, kompozycyjnych i funkcjonalnych,
+Analizę przykładów 2-3 obiektów o podobnej funkcji do projektowanego budynku, z uwzględnieniem rozwiązań na przykład funkcjonalnych, przestrzennych oraz konstrukcyjnych - do ustalenia z promotorem w zależności od tematu projektu.
+Opis do projektu zagospodarowania terenu z bilansami i zestawieniami powierzchni ze szczególnym uwzględnieniem rozwiązań projektowanych elementów zagospodarowania terenu. Bilans terenu powinien zawierać powierzchnię zabudowy, powierzchnie utwardzone i powierzchnię biologicznie czynną.
+Opis przyjętych rozwiązań materiałowych i technologicznych dotyczących poszczególnych elementów budynku, w tym rozwiązania konstrukcyjne, proekologiczne oraz zasady ochrony przeciwpożarowej i dostępności dla osób niepełnosprawnych.
+Bilanse i zestawienia powierzchni obejmujące część kubaturową: powierzchnia całkowita, użytkowa oraz zestawienia pomieszczeń.
+Bibliografia (publikacje i źródła internetowe), spis tabel i rysunków.
+Minimalna długość części pisemnej to 20 stron tekstu, z wyłączeniem ilustracji, diagramów oraz zestawień powierzchni.
+Część projektowa:
+Opracowanie rysunkowe musi być wykonane w sposób umożliwiający jednoznaczne odczytanie projektowanej koncepcji architektonicznej lub urbanistycznej, a ich format oraz treść ustalona z promotorem. Dokumentacja powinna być przedstawiona na planszach o formacie 50 x 70 cm (B2) w liczbie minimum 4 do maksymalnie 8 plansz, w zależności od stopnia skomplikowania projektu.
+Minimalny zakres szczegółowy:
+Projekt zagospodarowania terenu: czytelne przedstawienie projektowanego budynku (lub zespołu budynków), budynków istniejących, komunikacji, parkingów, zieleni, miejsc do gromadzenia odpadów, itp. a także połączeń z otoczeniem. Projekt zagospodarowania terenu musi zawierać czytelną legendę i bilanse powierzchni, w tym:
+powierzchnię działki/inwestycji [X m², 100%],
+powierzchnię zabudowy [X m², X%],
+powierzchnię biologicznie czynną [X m², X%],
+powierzchnię utwardzoną [X m², X%],
+intensywność zabudowy netto,
+powierzchnię całkowitą,
+powierzchnię użytkową,
+kubaturę, wysokość,
+liczbę miejsc parkingowych (na terenie i w garażu podziemnym).
+Skala opracowania PZT: 1:500 (lub 1:1000, 1:250 (jeśli jest to uzasadnione).
+Projekt budynku:
+Rzuty poszczególnych kondygnacji (nadziemnych i podziemnych), rzut dachu (jeśli jest to dach użytkowy) wraz z zestawieniami pomieszczeń i ich powierzchni, skala: 1:200 lub 1:250 (jeśli jest to uzasadnionej.
+Minimum dwa pionowe przekroje budynku: jeden przez główną klatkę schodową, drugi w innym charakterystycznym miejscu budynku (zaleca się też aby 2 przekrój był prowadzony również przez klatkę schodową) skala: 1:200.
+Elewacje, wraz z czytelnie przedstawionymi rozwiązaniami materiałowymi kolorystyką, skala: 1:200.
+Perspektywy/Wizualizacje/kolaże/zdjęcia z makiety, minimum dwie perspektywy przedstawiające projektowany budynek lub zespół budynków z horyzontem na poziomie wysokości oczu „typowego” człowieka.
+Detal architektoniczny: wykonany w formie pionowy przekrój zewnętrznej ściany budynku w charakterystycznym miejscu, skala: 1:20.
+Plakat:
+Graficznie atrakcyjna prezentacja projektu inżynierskiego na planszy o formacie 50x70 cm (B2) - szczegółowy zakres plakatu do uzgodnienia z promotorem.

@@ -1,0 +1,1 @@
+{"text": "{\"przepisy\": [], \"podstawa\": \"brak\", \"odpowiedz\": \"Przepisy z listy nie odpowiadają na pytanie o przedmioty w programie Szkoły Doktorskiej. Informacje o przedmiotach wynikają z danych programu studiów i karty przedmiotu, które nie są przepisami z listy.\"}", "prompt_tokens": 8744, "completion_tokens": 101, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma kolega na 1. semestrze kierunku Inżynieria w medycynie?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"kolega\", \"kierunek\": \"inżynierii w medycynie\", \"semestr\": 1}]}", "prompt_tokens": 7047, "completion_tokens": 105, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto jest koordynatorem przedmiotu Bazy danych na moich studiach?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"bazy danych\"}]}", "prompt_tokens": 6988, "completion_tokens": 72, "finish_reason": "stop"}

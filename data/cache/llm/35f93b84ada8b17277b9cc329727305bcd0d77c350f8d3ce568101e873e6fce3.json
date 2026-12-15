@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba podaje kontekst studiów: rok akademicki 2024/2025, kierunek Informatyka, I stopień.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"program\", \"kierunek\": \"informatyka\", \"stopien\": \"I\", \"rocznik\": \"2024/2025\"}]}", "prompt_tokens": 7048, "completion_tokens": 105, "finish_reason": "stop"}

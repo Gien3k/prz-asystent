@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzi prof. Rogalski w tym semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"prof. Rogalski\", \"okres\": \"teraz\"}]}", "prompt_tokens": 6969, "completion_tokens": 75, "finish_reason": "stop"}

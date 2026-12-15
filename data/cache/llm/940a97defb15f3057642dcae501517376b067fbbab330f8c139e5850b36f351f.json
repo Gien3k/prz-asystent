@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba zauważyła błąd w poprzedniej odpowiedzi dotyczącej przedmiotu.\", \"akt\": \"korekta\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"Pracownia problemowa II\"}]}", "prompt_tokens": 4904, "completion_tokens": 79, "finish_reason": "stop"}

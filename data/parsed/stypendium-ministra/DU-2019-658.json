@@ -1,0 +1,3184 @@
+{
+ "document": "stypendium-ministra/DU-2019-658",
+ "work": "stypendium-ministra",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "DZIENNIK USTAW",
+    "RZECZYPOSPOLITEJ POLSKIEJ",
+    "Warszawa, dnia 9 kwietnia 2019 r.",
+    "ROZPORZĄDZENIE",
+    "MINISTRA NAUKI i SZKOLNICTWA WYŻSZEGO1)",
+    "z dnia 1 kwietnia 2019 r.",
+    "w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów",
+    "i wybitnych młodych naukowców",
+    "Na podstawie art. 363 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1668,",
+    "z późn. zm.2)) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "rozdzial",
+      "number": "1",
+      "title": "Przepis ogólny",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "1",
+        "title": "",
+        "text": "Rozporządzenie określa:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "szczegółowe kryteria i tryb przyznawania oraz sposób wypłacania stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki, zwanego dalej „ministrem”:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "studentom wykazującym się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami sportowymi, zwanych dalej „stypendiami dla studentów”,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "dla wybitnych młodych naukowców wykazujących się znaczącymi osiągnięciami w działalności naukowej, zwanych dalej „stypendiami dla młodych naukowców”",
+            "page": 1,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "zwanych dalej łącznie „stypendiami”;",
+              "page": 1,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "rodzaje osiągnięć i sposób ich dokumentowania;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "maksymalne liczby stypendiów dla studentów i stypendiów dla młodych naukowców, w tym doktorantów;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "maksymalne wysokości stypendiów dla studentów i stypendiów dla młodych naukowców;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "wzory wniosków o przyznanie stypendium dla studenta i stypendium dla młodego naukowca.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "2",
+      "title": "Rodzaje osiągnięć i sposób ich dokumentowania",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "Za znaczące osiągnięcia naukowe studenta uważa się:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zwanej dalej „ustawą”;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "znaczący udział w projekcie badawczym o wysokim poziomie innowacyjności, realizowanym przez uczelnię, w której student odbywa lub odbywał kształcenie, w tym udział w projekcie badawczym finansowanym w ramach konkursu ogólnopolskiego lub międzynarodowego;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na ogólnopolskiej lub międzynarodowej konferencji naukowej o wysokim prestiżu zorganizowanej przez podmiot, o którym mowa w art. 7 ust. 1 ustawy, zagraniczną uczelnię lub zagraniczną instytucję naukową;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie o wysokim prestiżu i o zasięgu międzynarodowym, w którym uczestniczyli studenci uczelni co najmniej z pięciu państw, z wyłączeniem konkursów organizowanych w ramach międzynarodowych konferencji naukowych.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "Za znaczące osiągnięcia artystyczne studenta uważa się:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "autorstwo lub wykonanie utworu muzycznego lub innej formy muzycznej zaprezentowanych na przeglądzie, festiwalu lub koncercie o wysokim prestiżu i o co najmniej krajowym zasięgu;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "autorstwo lub znaczący wkład autorski utworów muzycznych nagranych na płycie wydanej przez firmę producencką o wysokim prestiżu;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "znaczący udział w powstaniu utworu audiowizualnego, w tym filmowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu kinowym lub telewizyjnym, w tym reżyseria, montaż, autorstwo scenografii lub zdjęć, odegranie pierwszo- lub drugoplanowej roli;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "znaczący udział w powstaniu spektaklu teatralnego, operowego, operetkowego, baletowego lub musicalowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym, w tym reżyseria, autorstwo scenografii, odegranie pierwszo- lub drugoplanowej roli;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "autorstwo formy choreograficznej zaprezentowanej na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "autorstwo dzieła plastycznego lub architektonicznego zaprezentowanego na wystawie lub w galerii o wysokim prestiżu albo w przestrzeni publicznej;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "indywidualna autorska wystawa plastyczna zorganizowana przez instytucję kultury o wysokim prestiżu;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "Za znaczące osiągnięcia sportowe studenta uważa się zajęcie w:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "sportach olimpijskich, paraolimpijskich lub objętych programem igrzysk głuchych, w rywalizacji indywidualnej albo drużynowej, w których działają polskie związki sportowe, o których mowa w ustawie z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2018 r. poz. 1263 i 1669), co najmniej:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "szesnastego miejsca w igrzyskach olimpijskich, igrzyskach paraolimpijskich lub igrzyskach głuchych,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "ósmego miejsca w mistrzostwach świata,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "szóstego miejsca w mistrzostwach Europy,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "trzeciego miejsca w młodzieżowych mistrzostwach świata lub Europy,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "e",
+            "title": "",
+            "text": "pierwszego miejsca w mistrzostwach Polski rozgrywanych w kategorii seniora,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "f",
+            "title": "",
+            "text": "miejsca, o którym mowa w lit. b–e, w zawodach organizowanych dla osób niepełnosprawnych;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "rywalizacji indywidualnej albo drużynowej w sportach, w których działają polskie związki sportowe, o których mowa w ustawie z dnia 25 czerwca 2010 r. o sporcie, co najmniej trzeciego miejsca w:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "uniwersjadzie,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "akademickich mistrzostwach świata,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "akademickich mistrzostwach Europy,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "Europejskich Igrzyskach Studentów.",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "Za znaczące osiągnięcia w działalności naukowej młodego naukowca uważa się:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "kierowanie projektem badawczym o wysokim poziomie innowacyjności finansowanym w ramach konkursu ogólnokrajowego albo międzynarodowego;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zastosowanie praktyczne wyników badań naukowych lub prac rozwojowych, w tym zagraniczne zgłoszenie patentowe, udzielony patent lub wdrożenie wyników działalności naukowej w innej formie;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na międzynarodowej konferencji naukowej o wysokim prestiżu;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "udział w międzynarodowym projekcie badawczym realizowanym z partnerem zagranicznym;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "odbycie zagranicznego stażu lub wizyty studyjnej, a w przypadku osób, które ukończyły studia doktoranckie za granicą",
+          "page": 3,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "odbycie stażu lub wizyty studyjnej w Polsce;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "otrzymane stypendium zagraniczne;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "działalność na rzecz upowszechniania wiedzy o dziedzictwie narodowym lub kulturowym w Polsce i za granicą – w przypadku dziedziny nauk humanistycznych, nauk teologicznych lub nauk społecznych;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "10",
+          "title": "",
+          "text": "stałą współpracę z prestiżową zagraniczną uczelnią lub zagraniczną instytucją naukową, w formie innej niż wymieniona w pkt 6–8;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "11",
+          "title": "",
+          "text": "działanie twórcze w sztuce, w wyniku którego powstało dzieło artystyczne materialne lub niematerialne, w tym jego artystyczne wykonanie, stanowiące wkład w rozwój kultury;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "12",
+          "title": "",
+          "text": "uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Osiągnięcia, o których mowa w § 2–4, są dokumentowane w postaci pisemnej, w formie:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku osiągnięć naukowych:",
+            "page": 3,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "stron monografii naukowej lub czasopisma naukowego, zawierających imiona i nazwisko autora albo imiona i nazwiska autorów, tytuł monografii naukowej lub artykułu naukowego, nazwę wydawnictwa, miejsce wydania, miesiąc i rok wydania, ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN – elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number) lub DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego),",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "oświadczeń współautorów monografii naukowej, rozdziału w monografii naukowej albo artykułu naukowego o procentowym wkładzie autorskim studenta w monografię naukową, rozdział w monografii naukowej albo artykuł naukowy – w przypadku współautorstwa,",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "oświadczenia kierownika projektu badawczego zawierającego informacje o numerze, źródle finansowania, okresie trwania i celu projektu, roli pełnionej przez studenta w projekcie i zakresie realizowanych przez niego zadań oraz o efektach projektu,",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "programu konferencji naukowej lub materiału pokonferencyjnego, zawierającego imiona i nazwiska prelegentów oraz nazwy reprezentowanych przez nich uczelni,",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "oświadczenia studenta o autorstwie i wygłoszeniu referatu naukowego,",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "dyplomu lub innego dokumentu potwierdzającego uzyskanie nagrody w konkursie,",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "g",
+              "title": "",
+              "text": "oświadczenia kierownika zespołu albo oświadczeń członków zespołu o procentowym udziale studenta w powstaniu osiągnięcia – w przypadku nagrody zespołowej;",
+              "page": 3,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku osiągnięć artystycznych:",
+            "page": 4,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "broszury festiwalowej, plakatu filmowego albo programu koncertu, wystawy lub spektaklu,",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "oświadczenia organizatora prezentacji dzieła artystycznego,",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "dyplomu lub innego dokumentu potwierdzającego uzyskanie nagrody w konkursie,",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "oświadczenia kierownika zespołu albo oświadczeń członków zespołu o procentowym udziale studenta w powstaniu osiągnięcia – w przypadku nagrody zespołowej;",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "w przypadku osiągnięć sportowych – oświadczenia właściwego polskiego związku sportowego albo Akademickiego Związku Sportowego o uzyskanym przez studenta wyniku sportowym.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Osiągnięcia, o których mowa w § 5, są dokumentowane w postaci pisemnej, w formie:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "stron monografii naukowej lub czasopisma naukowego, zawierających imiona i nazwisko autora albo imiona i nazwiska autorów, tytuł monografii naukowej lub artykułu naukowego, nazwę wydawnictwa, miejsce wydania, miesiąc i rok wydania, ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN",
+            "page": 4,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number) lub DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego);",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "oświadczeń współautorów monografii naukowej, rozdziału w monografii naukowej lub artykułu naukowego o procentowym wkładzie autorskim młodego naukowca w monografię naukową, rozdział w monografii naukowej albo artykuł naukowy – w przypadku współautorstwa;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "potwierdzenia złożenia za granicą zgłoszenia patentowego, udzielenia patentu lub wdrożenia wyników działalności naukowej w innej formie;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "programu konferencji naukowej lub materiału pokonferencyjnego, zawierającego imiona i nazwiska prelegentów oraz nazwy reprezentowanych przez nich podmiotów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "oświadczenia kierownika międzynarodowego projektu badawczego zawierającego informacje o numerze, źródle finansowania, okresie trwania i celu projektu, roli pełnionej przez młodego naukowca w projekcie i zakresie realizowanych przez niego zadań oraz o efektach projektu;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "potwierdzenia:",
+            "page": 4,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "odbycia zagranicznego stażu lub wizyty studyjnej,",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "otrzymania stypendium zagranicznego,",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "stałej współpracy z prestiżową zagraniczną uczelnią lub zagraniczną instytucją naukową;",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "dyplomu lub innego dokumentu potwierdzającego uzyskanie nagrody w konkursie;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "oświadczenia kierownika zespołu albo oświadczeń członków zespołu o procentowym udziale młodego naukowca w powstaniu osiągnięcia – w przypadku nagrody zespołowej.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "3",
+      "title": "Przyznawanie stypendiów",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wniosek o przyznanie stypendium składa się do ministra – w przypadku stypendium dla:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "studenta – w terminie do dnia 25 października, według wzoru stanowiącego załącznik nr 1 do rozporządzenia;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "młodego naukowca – w terminie do dnia 31 grudnia, według wzoru stanowiącego załącznik nr 2 do rozporządzenia.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wniosek o przyznanie stypendium składa się w formie dokumentu elektronicznego opatrzonego podpisem zaufanym albo kwalifikowanym podpisem elektronicznym za pomocą systemu teleinformatycznego wskazanego przez ministra w Biuletynie Informacji Publicznej na stronie podmiotowej ministra.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wnioskodawca wraz z wnioskiem o przyznanie stypendium składa dokumenty, o których mowa w § 6 ust. 1 albo 2.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Stypendium dla studenta uczelni nadzorowanej przez ministra na dany rok akademicki może zostać przyznane studentowi, który:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w poprzednim roku akademickim zaliczył rok studiów oraz",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "uzyskał wpis na kolejny rok studiów w danym roku akademickim.",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wymogów, o których mowa w ust. 1, nie stosuje się do studenta, który w roku złożenia wniosku o przyznanie stypendium został przyjęty na studia drugiego stopnia.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Stypendium dla młodego naukowca nie może zostać przyznane młodemu naukowcowi, któremu w poprzednich latach przyznano stypendium dla młodych naukowców albo stypendium naukowe dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87).",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wnioski o przyznanie stypendiów podlegają ocenie formalnej i merytorycznej.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku stwierdzenia braków formalnych wniosku minister wyznacza wnioskodawcy termin, nie krótszy niż 14 dni, do jego uzupełnienia, pod rygorem pozostawienia wniosku bez rozpoznania.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przy ocenie wniosków o przyznanie stypendiów dla studentów bierze się pod uwagę znaczące osiągnięcia naukowe lub artystyczne związane ze studiami lub znaczące osiągnięcia sportowe, uzyskane w okresie studiów od dnia:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "rozpoczęcia studiów – w przypadku studenta studiów pierwszego stopnia albo jednolitych studiów magisterskich,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "rozpoczęcia studiów pierwszego stopnia poprzedzających studia drugiego stopnia – w przypadku studenta studiów drugiego stopnia,",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "1 października roku akademickiego, w którym studentowi przyznano ostatnie stypendium dla studentów albo stypendium ministra za wybitne osiągnięcia, na podstawie art. 181 ust. 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.3))",
+            "page": 5,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "do dnia 30 września roku, w którym złożono wniosek, z wyłączeniem okresów urlopów od zajęć lub innych przerw udzielonych zgodnie z regulaminem studiów.",
+              "page": 5,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przy ocenie merytorycznej wniosków o przyznanie stypendiów dla studentów uwzględnia się następujące kryteria:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku osiągnięć naukowych dotyczących:",
+            "page": 5,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "monografii naukowej albo artykułu naukowego:",
+              "page": 5,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "rodzaj i formę,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "procentowy wkład autorski,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "status i prestiż wydawcy,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę punktów w wykazie wydawnictw lub w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych, sporządzonych zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "innowacyjność tematyki badań naukowych, których dotyczy monografia naukowa albo artykuł naukowy,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "projektu badawczego:",
+              "page": 5,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "pełnioną rolę,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "okres uczestnictwa,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę referatów naukowych, monografii naukowych, rozdziałów w monografii naukowej lub artykułów naukowych, zastosowań praktycznych wyników badań naukowych lub prac rozwojowych lub wdrożeń wyników działalności naukowej, będących wynikiem udziału w projekcie,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "prestiż konkursu, w ramach którego jest finansowany projekt,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "innowacyjność i znaczenie projektu dla rozwoju danej dziedziny nauki,",
+                "page": 5,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "konferencji naukowej:",
+              "page": 6,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "prestiż i zasięg,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę reprezentowanych uczelni,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę prelegentów posiadających co najmniej stopień doktora,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "innowacyjność badań naukowych będących tematyką referatu naukowego,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "status organizatora,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "konkursu:",
+              "page": 6,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "prestiż,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "uzyskane miejsce,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "procentowy udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę uczestników, w tym liczbę zespołów,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę reprezentowanych uczelni i państw,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "status organizatora;",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku osiągnięć artystycznych dotyczących:",
+            "page": 6,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "dzieła artystycznego:",
+              "page": 6,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "rodzaj i formę,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "procentowy wkład w jego wykonanie lub autorstwo,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "status i prestiż wydawcy lub organizatora prezentacji,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "nowatorstwo,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "pełnioną rolę w wykonaniu lub prezentacji,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "okres trwania prezentacji,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "konkursu:",
+              "page": 6,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "prestiż,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "uzyskane miejsce,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "procentowy udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę uczestników, w tym liczbę zespołów,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczbę reprezentowanych państw,",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "status organizatora;",
+                "page": 6,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "w przypadku osiągnięć sportowych:",
+            "page": 6,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "miejsce uzyskane w zawodach,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "rangę zawodów,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "rodzaj rywalizacji,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "kategorię wiekową,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "udział w powstaniu osiągnięcia, za które uzyskano nagrodę drużynową,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "obecność dyscypliny sportowej na najbliższych igrzyskach olimpijskich.",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przy ocenie wniosków o przyznanie stypendiów dla młodych naukowców bierze się pod uwagę osiągnięcia uzyskane w okresie czterech lat poprzedzających rok złożenia wniosku.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku przerwy w działalności naukowej z przyczyn wymienionych w art. 360 ust. 5 ustawy, okres, o którym mowa w ust. 1, wydłuża się o czas jej trwania, łącznie nie dłużej niż o dwa lata.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Przy ocenie merytorycznej wniosków o przyznanie stypendiów dla młodych naukowców uwzględnia się następujące kryteria:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku osiągnięć w działalności naukowej obejmującej badania naukowe i prace rozwojowe:",
+            "page": 7,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "znaczenie osiągnięć naukowych dla rozwoju dyscyplin naukowych związanych z prowadzoną działalnością naukową, oceniane na podstawie liczby:",
+              "page": 7,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "monografii naukowych lub artykułów naukowych, o których mowa w § 5 pkt 1 i 2, autorstwa młodego naukowca, lub których współautorem co najmniej w 25% jest młody naukowiec, z uwzględnieniem ich rodzaju i formy, procentowego wkładu autorskiego, statusu i prestiżu wydawcy, liczby punktów w wykazie wydawnictw lub w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych, sporządzonych zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy, Indeksu Hirscha i liczby cytowań według bazy Web of Science, z wyłączeniem autocytowań,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "projektów badawczych o wysokim poziomie innowacyjności kierowanych przez młodego naukowca, z uwzględnieniem okresu ich realizacji i prestiżu konkursu, w ramach którego jest finansowany projekt,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "zastosowań praktycznych wyników badań naukowych lub prac rozwojowych, w tym zagranicznych zgłoszeń patentowych, udzielonych patentów lub wdrożenia wyników działalności naukowej w innej formie,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "międzynarodowych konferencji naukowych, na których młody naukowiec wygłosił referaty naukowe własnego autorstwa i ich prestiżu,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "znaczenie prowadzonych badań naukowych lub prac rozwojowych dla realizacji celów polityki naukowej państwa oraz dla rozwoju społeczno-gospodarczego regionu lub kraju,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "stopień zaangażowania w zakresie współpracy międzynarodowej, oceniany na podstawie:",
+              "page": 7,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczby i prestiżu międzynarodowych projektów badawczych realizowanych z partnerami zagranicznymi, w których młody naukowiec brał udział, z uwzględnieniem pełnionej przez niego roli,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczby i czasu trwania zagranicznych staży lub wizyt studyjnych oraz prestiżu zagranicznych uczelni lub zagranicznych instytucji naukowych, w których odbywał te staże lub wizyty,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczby i czasu trwania staży lub wizyt studyjnych oraz prestiżu uczelni lub instytucji naukowych, w których odbywał staże lub wizyty studyjne w Polsce – w przypadku ukończenia studiów doktoranckich za granicą,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "liczby i prestiżu otrzymanych stypendiów zagranicznych,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               },
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "prestiżu zagranicznej uczelni lub zagranicznej instytucji naukowej, z którą młody naukowiec współpracuje lub współpracował, oraz czasu trwania tej współpracy,",
+                "page": 7,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "stopień zaangażowania w zakresie upowszechniania wiedzy o dziedzictwie narodowym lub kulturowym w Polsce i za granicą – w przypadku dziedziny nauk humanistycznych, nauk teologicznych lub nauk społecznych,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "prestiż uzyskanych nagród i wyróżnień krajowych lub zagranicznych;",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku osiągnięć w działalności naukowej obejmującej twórczość artystyczną:",
+            "page": 7,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "poziom artystyczny prowadzonej działalności twórczej,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "znaczenie dorobku artystycznego i jego wpływ na rozwój kultury i sztuki,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "prestiż uzyskanych nagród i wyróżnień krajowych lub zagranicznych.",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "Wnioski o przyznanie stypendiów są rozpatrywane – w przypadku stypendium dla:",
+        "page": 7,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "studenta – w terminie do dnia 31 marca,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "młodego naukowca – w terminie do dnia 30 czerwca",
+          "page": 7,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "roku następującego po roku, w którym zostały złożone.",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wnioski o przyznanie stypendiów spełniające wymagania formalne podlegają ocenie merytorycznej, za pomocą metody punktowej.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Na podstawie wyników oceny, o której mowa w ust. 1, sporządza się listy rankingowe wniosków o przyznanie stypendiów według liczby przyznanych punktów.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "Minister przyznaje nie więcej niż:",
+        "page": 8,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "840 stypendiów dla studentów;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "270 stypendiów dla młodych naukowców, z tego co najmniej 27 dla młodych naukowców będących doktorantami.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "Maksymalna wysokość stypendiów nie może przekroczyć:",
+        "page": 8,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "17 000 zł – w przypadku stypendium dla studenta;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "5390 zł miesięcznie – w przypadku stypendium dla młodego naukowca.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Stypendium wypłaca podmiot, którego wnioskodawca jest kierownikiem, ze środków finansowych przekazanych na ten cel przez ministra.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Stypendium wypłaca się:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "studentowi – jednorazowo, w terminie 14 dni od dnia zaksięgowania środków na rachunku bankowym podmiotu, o którym mowa w ust. 1,",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "młodemu naukowcowi – w terminie do 10 dnia miesiąca",
+            "page": 8,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "na wskazany przez niego rachunek bankowy albo rachunek w spółdzielczej kasie oszczędnościowo-kredytowej albo w gotówce.",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku zmiany przez młodego naukowca, któremu przyznano stypendium dla młodych naukowców, miejsca zatrudnienia albo szkoły doktorskiej w okresie pobierania tego stypendium, młody naukowiec niezwłocznie informuje ministra o podmiocie, w którym podjął odpowiednio zatrudnienie albo kształcenie w szkole doktorskiej, oraz o dacie tej zmiany.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "4",
+      "title": "Przepisy epizodyczne i przepis końcowy",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "17",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W roku 2019 wnioski o przyznanie stypendiów, o których mowa w § 1 pkt 1 lit. b, składa się w terminach:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "od dnia 2 maja 2019 r. do dnia 31 maja 2019 r.;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "od dnia 1 grudnia 2019 r. do dnia 31 grudnia 2019 r.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W roku 2019 wnioski o przyznanie stypendiów, o których mowa w § 1 pkt 1, składa się w formie dokumentu elektronicznego opatrzonego podpisem zaufanym albo kwalifikowanym podpisem elektronicznym za pomocą elektronicznej skrzynki podawczej ministra właściwego do spraw szkolnictwa wyższego i nauki.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W roku 2019 we wnioskach o przyznanie stypendiów, o których mowa w § 1 pkt 1, jako znaczące osiągnięcie odpowiednio naukowe studenta albo znaczące osiągnięcie w działalności naukowej młodego naukowca może zostać przedstawione autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym ujętym w wykazie czasopism naukowych ogłoszonym przez ministra właściwego do spraw nauki zgodnie z przepisami wydanymi na podstawie art. 44 ust. 2 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wnioski, o których mowa w ust. 1 pkt 1, są rozpatrywane w terminie do dnia 30 listopada 2019 r.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "18",
+        "title": "",
+        "text": "Do dnia 31 grudnia 2020 r. przy ocenie wniosków o przyznanie stypendiów, o których mowa w § 1 pkt 1 lit. b, uwzględnia się znaczenie prowadzonych badań naukowych lub prac rozwojowych dla realizacji celów Krajowego Programu Badań, o którym mowa w art. 4 ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "19",
+        "title": "",
+        "text": "W latach 2019–2027 osoby, które rozpoczęły studia doktoranckie przed rokiem akademickim 2019/2020 i którym przyznano stypendium, o którym mowa w § 1 pkt 1 lit. b, albo stypendium naukowe dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki, w przypadku zmiany w okresie pobierania tego stypendium miejsca odbywania studiów doktoranckich lub miejsca zatrudnienia, niezwłocznie informują ministra właściwego do spraw szkolnictwa wyższego i nauki o podmiocie, w którym odpowiednio kontynuują studia doktoranckie lub podjęły zatrudnienie, oraz o dacie tej zmiany.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "20",
+        "title": "",
+        "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.4) Minister Nauki i Szkolnictwa Wyższego: wz. P. Müller 4) Niniejsze rozporządzenie było poprzedzone w zakresie:",
+        "page": 9,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "stypendiów dla studentów – rozporządzeniem Ministra Nauki i Szkolnictwa Wyższego z dnia 17 lipca 2015 r. w sprawie stypendiów ministra za wybitne osiągnięcia przyznawanych studentom (Dz. U. poz. 1050),",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "stypendiów dla młodych naukowców – rozporządzeniem Ministra Nauki i Szkolnictwa Wyższego z dnia 17 lipca 2015 r. w sprawie stypendiów ministra za wybitne osiągnięcia przyznawanych doktorantom (Dz. U. poz. 1051) oraz rozporządzeniem Ministra Nauki i Szkolnictwa Wyższego z dnia 26 października 2016 r. w sprawie szczegółowych kryteriów i trybu przyznawania stypendiów naukowych dla wybitnych młodych naukowców (Dz. U. poz. 1801)",
+          "page": 9,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "które utraciły moc z dniem 1 października 2018 r. na podstawie art. 169 pkt 3 i 4 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669 oraz z 2019 r. poz. 39 i 534). Załączniki do rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. (poz. 658)",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1",
+   "page": 10,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WZÓR\nZałączniki do rozporządzenia Ministra Nauki\ni Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r.\n(poz. ...)\nWZÓR\nWniosek o przyznanie stypendium dla studenta\nza znaczące osiągnięcia naukowe/artystyczne/sportowe*\nna rok akademicki …\nCZĘŚĆ A – DANE WNIOSKODAWCY\nNazwa podmiotu\nAdres\nAdres elektronicznej skrzynki podawczej (ePUAP)\nNumer telefonu\nAdres strony internetowej\nNumer identyfikacji podatkowej (NIP)\nNumer identyfikacyjny REGON\nKierownik podmiotu (imię i nazwisko, stanowisko, adres\ne-mail)\nNumer identyfikacyjny wniosku w systemie\nteleinformatycznym, o którym mowa w § 7 ust. 2\nrozporządzenia Ministra Nauki i Szkolnictwa Wyższego\nz dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra\nwłaściwego do spraw szkolnictwa wyższego i nauki dla\nstudentów i wybitnych młodych naukowców (Dz. U.\npoz. 658)\nCZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE STUDENTA\nImiona i nazwisko\nAdres do korespondencji\nData rozpoczęcia studiów (miesiąc, rok)**\nInformacje o zaliczonym roku studiów w poprzednim roku akademickim:",
+      "page": 10,
+      "children": [
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "rok studiów",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "poziom studiów Załączniki do rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. (poz. ...) WZÓR Wniosek o przyznanie stypendium dla studenta za znaczące osiągnięcia naukowe/artystyczne/sportowe* na rok akademicki … CZĘŚĆ A – DANE WNIOSKODAWCY Nazwa podmiotu Adres Adres elektronicznej skrzynki podawczej (ePUAP) Numer telefonu Adres strony internetowej Numer identyfikacji podatkowej (NIP) Numer identyfikacyjny REGON Kierownik podmiotu (imię i nazwisko, stanowisko, adres e-mail) Numer identyfikacyjny wniosku w systemie teleinformatycznym, o którym mowa w § 7 ust. 2 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców (Dz. U. poz. 658) CZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE STUDENTA Imiona i nazwisko Adres do korespondencji Data rozpoczęcia studiów (miesiąc, rok)** Informacje o zaliczonym roku studiów w poprzednim roku akademickim:",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "rok studiów",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "poziom studiów",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "kierunek studiów",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów Informacje o uzyskanym wpisie na rok akademicki, na który jest składany wniosek:",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "rok studiów",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "poziom studiów",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "kierunek studiów***",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów**** Planowany termin ukończenia studiów Okres urlopu od zajęć lub innej przerwy udzielonych zgodnie z regulaminem studiów Rok akademicki, na który studentowi przyznano wcześniej stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów wykazujących się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami sportowymi albo stypendium ministra za wybitne osiągnięcia, na podstawie art. 181 ust. 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.1)) Oświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku. Objaśnienia: * Niepotrzebne skreślić. ** W przypadku studenta studiów drugiego stopnia należy wpisać datę rozpoczęcia studiów pierwszego stopnia. *** Wypełnić, jeżeli jest inny niż kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. **** Wypełnić, jeżeli jest inna niż dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. Załączniki:",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "oświadczenia studenta:",
+        "page": 11,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "potwierdzające, że informacje zawarte w części C.1, C.2 lub C.3 wniosku są zgodne ze stanem faktycznym oraz są związane z odbywanymi studiami, z wyłączeniem osiągnięć sportowych,",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "o wyrażeniu zgody na przetwarzanie jego danych osobowych;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "dokumenty, o których mowa w § 6 ust. 1 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. 1) Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2201 oraz z 2018 r. poz. 138, 398, 650, 730, 912, 1000, 1115 i 1693.",
+        "page": 11,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "kierunek studiów",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów Informacje o uzyskanym wpisie na rok akademicki, na który jest składany wniosek:",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "rok studiów",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "poziom studiów",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "kierunek studiów***",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów**** Planowany termin ukończenia studiów Okres urlopu od zajęć lub innej przerwy udzielonych zgodnie z regulaminem studiów Rok akademicki, na który studentowi przyznano wcześniej stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów wykazujących się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami sportowymi albo stypendium ministra za wybitne osiągnięcia, na podstawie art. 181 ust. 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.1)) Oświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku. Objaśnienia: * Niepotrzebne skreślić. ** W przypadku studenta studiów drugiego stopnia należy wpisać datę rozpoczęcia studiów pierwszego stopnia. *** Wypełnić, jeżeli jest inny niż kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. **** Wypełnić, jeżeli jest inna niż dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. Załączniki: 1) oświadczenia studenta:",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "potwierdzające, że informacje zawarte w części C.1, C.2 lub C.3 wniosku są zgodne ze stanem faktycznym oraz są związane z odbywanymi studiami, z wyłączeniem osiągnięć sportowych,",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "o wyrażeniu zgody na przetwarzanie jego danych osobowych; 2) dokumenty, o których mowa w § 6 ust. 1 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. CZĘŚĆ C. 1 – WYKAZ OSIĄGNIĘĆ NAUKOWYCH STUDENTA*",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1668, z późn. zm.2)): ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł monografii naukowej, tytuł rozdziału w monografii naukowej, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się monografii naukowej (miesiąc, rok), ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN – elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number), DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie wydawnictw.",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł czasopisma naukowego, tytuł artykułu naukowego, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się artykułu naukowego (miesiąc, rok), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), DOI (Digital Object Identifier",
+        "page": 12,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Znaczący udział w projekcie badawczym o wysokim poziomie innowacyjności, realizowanym przez uczelnię, w której student odbywa lub odbywał kształcenie, w tym udział w projekcie badawczym finansowanym w ramach konkursu ogólnopolskiego lub międzynarodowego: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa projektu, okres trwania projektu, imiona i nazwisko kierownika projektu, numer projektu, źródło finansowania projektu, nazwa konkursu, w ramach którego jest finansowany projekt, okres uczestnictwa w projekcie, pełniona rola (kierownik projektu/główny wykonawca/wykonawca), opis wykonywanych zadań, cel i efekty projektu (liczba referatów, publikacji, zastosowań praktycznych badań naukowych lub prac rozwojowych lub wdrożeń wyników działalności naukowej, będących wynikiem udziału w projekcie).",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na ogólnopolskiej lub międzynarodowej konferencji naukowej o wysokim prestiżu zorganizowanej przez podmiot, o którym mowa w art. 7 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zagraniczną uczelnię lub zagraniczną instytucję naukową: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce konferencji, nazwa konferencji, zasięg konferencji (ogólnopolska/międzynarodowa), tytuł referatu, liczba prelegentów ogółem, w tym posiadających co najmniej stopień doktora, liczba reprezentowanych uczelni, nazwa organizatora konferencji.",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie o wysokim prestiżu i o zasięgu międzynarodowym, w którym uczestniczyli studenci uczelni co najmniej z pięciu państw, z wyłączeniem konkursów organizowanych w ramach międzynarodowych konferencji naukowych: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce uzyskania nagrody, nazwa konkursu, uzyskane miejsce, liczba uczestników, w tym liczba zespołów, forma uzyskanej nagrody, rodzaj nagrody (indywidualna/zespołowa), udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową (w procentach), imiona i nazwiska członków zespołu (wraz z wkładem procentowym), liczba reprezentowanych państw, nazwy reprezentowanych uczelni, nazwa organizatora konkursu. * W przypadku braku osiągnięć naukowych części C.1 nie wypełnia się. CZĘŚĆ C. 2 – WYKAZ OSIĄGNIĘĆ ARTYSTYCZNYCH STUDENTA* 1. Autorstwo lub wykonanie utworu muzycznego lub innej formy muzycznej zaprezentowanych na przeglądzie, festiwalu lub koncercie o wysokim prestiżu i o co najmniej krajowym zasięgu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji, rodzaj i tytuł utworu muzycznego lub innej formy muzycznej, nazwa przeglądu, festiwalu, koncertu, nazwa organizatora prezentacji, szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 2. Autorstwo lub znaczący wkład autorski utworów muzycznych nagranych na płycie wydanej przez firmę producencką o wysokim prestiżu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce wydania płyty, imiona i nazwisko lub nazwa wykonawcy, tytuł płyty, liczba utworów, nakład, nazwa firmy producenckiej, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 3. Znaczący udział w powstaniu utworu audiowizualnego, w tym filmowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu kinowym lub telewizyjnym, w tym reżyseria, montaż, autorstwo scenografii lub zdjęć, odegranie pierwszo- lub drugoplanowej roli: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji utworu, rodzaj i tytuł utworu, miejsce prezentacji (kino, telewizja, przegląd, festiwal), szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 4. Znaczący udział w powstaniu spektaklu teatralnego, operowego, operetkowego, baletowego lub musicalowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym, w tym reżyseria, autorstwo scenografii, odegranie pierwszo- lub drugoplanowej roli: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji spektaklu, rodzaj i tytuł spektaklu, miejsce prezentacji (teatr, opera, telewizja, przegląd, festiwal), szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 5. Autorstwo formy choreograficznej zaprezentowanej na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji formy choreograficznej, rodzaj formy choreograficznej, szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim).",
+        "page": 13,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Autorstwo dzieła plastycznego lub architektonicznego zaprezentowanego na wystawie lub w galerii o wysokim prestiżu albo w przestrzeni publicznej: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji dzieła, rodzaj i tytuł dzieła, nazwa wystawy, galerii lub miejsca w przestrzeni publicznej, nazwa organizatora prezentacji, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim).",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Indywidualna autorska wystawa plastyczna zorganizowana przez instytucję kultury o wysokim prestiżu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce wystawy, tytuł dzieła, nazwa organizatora wystawy.",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce uzyskania nagrody, nazwa konkursu, przeglądu lub festiwalu, uzyskane miejsce, liczba uczestników, nazwa nagrody, rodzaj nagrody (indywidualna/zespołowa), udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową (w procentach), imiona i nazwiska członków zespołu (wraz z wkładem procentowym), liczba reprezentowanych państw, nazwa organizatora. * W przypadku braku osiągnięć artystycznych części C.2 nie wypełnia się. CZĘŚĆ C. 3 – WYKAZ OSIĄGNIĘĆ SPORTOWYCH STUDENTA* Uzyskane miejsce Nazwa zawodów Dyscyplina sportowa Rodzaj rywalizacji (indywidualna/ drużynowa) Kategoria wiekowa Skład drużyny (w przypadku nagrody drużynowej) Data i miejsce zawodów (miesiąc/rok) * W przypadku braku osiągnięć sportowych części C.3 nie wypełnia się.",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2",
+   "page": 17,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WZÓR\nWniosek o przyznanie stypendium\ndla wybitnego młodego naukowca za znaczące osiągnięcia w działalności naukowej\nCZĘŚĆ A – DANE WNIOSKODAWCY\nNazwa podmiotu\nAdres\nAdres elektronicznej skrzynki podawczej (ePUAP)\nNumer telefonu\nAdres strony internetowej\nNumer identyfikacji podatkowej (NIP)\nNumer identyfikacyjny REGON\nKierownik podmiotu (imię i nazwisko, stanowisko, adres\ne-mail)\nNumer identyfikacyjny wniosku w systemie\nteleinformatycznym, o którym mowa w § 7 ust. 2\nrozporządzenia Ministra Nauki i Szkolnictwa Wyższego\nz dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra\nwłaściwego do spraw szkolnictwa wyższego i nauki dla\nstudentów i wybitnych młodych naukowców (Dz. U.\npoz. 658)\nCZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE MŁODEGO NAUKOWCA\nImiona i nazwisko\nAdres do korespondencji\nTytuł zawodowy/stopień naukowy doktora/stopień\ndoktora w zakresie sztuki*\nNumer elektronicznego identyfikatora naukowca\nORCID (Open Researcher and Contributor ID)**\nDziedzina nauki i dyscypliny naukowe albo dziedzina\nsztuki i dyscypliny artystyczne, w których młody\nnaukowiec prowadzi działalność naukową\nTematyka badań naukowych/prac\nrozwojowych/twórczości artystycznej*\nMiejsce zatrudnienia i zajmowane stanowisko/nazwa\npodmiotu prowadzącego szkołę doktorską, w której\nkształci się młody naukowiec, w dniu składania\nwniosku\nWZÓR\nWniosek o przyznanie stypendium\ndla wybitnego młodego naukowca za znaczące osiągnięcia w działalności naukowej\nCZĘŚĆ A – DANE WNIOSKODAWCY\nNazwa podmiotu\nAdres\nAdres elektronicznej skrzynki podawczej (ePUAP)\nNumer telefonu\nAdres strony internetowej\nNumer identyfikacji podatkowej (NIP)\nNumer identyfikacyjny REGON\nKierownik podmiotu (imię i nazwisko, stanowisko, adres\ne-mail)\nNumer identyfikacyjny wniosku w systemie\nteleinformatycznym, o którym mowa w § 7 ust. 2\nrozporządzenia Ministra Nauki i Szkolnictwa Wyższego\nz dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra\nwłaściwego do spraw szkolnictwa wyższego i nauki dla\nstudentów i wybitnych młodych naukowców (Dz. U.\npoz. 658)\nCZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE MŁODEGO NAUKOWCA\nImiona i nazwisko\nAdres do korespondencji\nTytuł zawodowy/stopień naukowy doktora/stopień\ndoktora w zakresie sztuki*\nNumer elektronicznego identyfikatora naukowca\nORCID (Open Researcher and Contributor ID)**\nDziedzina nauki i dyscypliny naukowe albo dziedzina\nsztuki i dyscypliny artystyczne, w których młody\nnaukowiec prowadzi działalność naukową\nTematyka badań naukowych/prac\nrozwojowych/twórczości artystycznej*\nMiejsce zatrudnienia i zajmowane stanowisko/nazwa\npodmiotu prowadzącego szkołę doktorską, w której\nkształci się młody naukowiec, w dniu składania\nwniosku\nWZÓR\nOkres przebywania na urlopie macierzyńskim, urlopie\nna warunkach urlopu macierzyńskiego, urlopie\nojcowskim, urlopie rodzicielskim lub urlopie\nwychowawczym, udzielonych na zasadach określonych\nw ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy\n(Dz. U. z 2018 r. poz. 917, z późn. zm.1)), lub okres\npobierania zasiłku macierzyńskiego lub świadczenia\nrodzicielskiego, albo okres pobierania zasiłku\nchorobowego lub świadczenia rehabilitacyjnego\nw związku z niezdolnością do pracy, w tym spowodowaną\nchorobą wymagającą rehabilitacji leczniczej\nInformacje o uzyskanym przez młodego naukowca\ntytule zawodowym (data uzyskania i nazwa uczelni),\nstopniu naukowym doktora lub stopniu doktora\nw zakresie sztuki (data nadania i nazwa podmiotu, który\nprzeprowadził postępowanie w sprawie nadania stopnia\ndoktora)\nOkres, na który wnioskuje się o przyznanie stypendium\nOświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji\nelektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą\nelektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku.\nObjaśnienia:\n* Niepotrzebne skreślić.\n** Wpisać, jeżeli posiada.\nZałączniki:",
+      "page": 17,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "oświadczenia młodego naukowca:",
+        "page": 18,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "potwierdzające, że informacje zawarte w części C wniosku są zgodne ze stanem faktycznym,",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "o nieprzyznaniu mu w poprzednich latach stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla wybitnych młodych naukowców wykazujących się znaczącymi osiągnięciami w działalności naukowej albo stypendium naukowego dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87),",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "c",
+          "title": "",
+          "text": "o wyrażeniu zgody na przetwarzanie jego danych osobowych;",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "dokumenty, o których mowa w § 6 ust. 2 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. 1) Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 1000, 1076, 1608, 1629, 2215, 2244, 2245, 2377 i 2432. Okres przebywania na urlopie macierzyńskim, urlopie na warunkach urlopu macierzyńskiego, urlopie ojcowskim, urlopie rodzicielskim lub urlopie wychowawczym, udzielonych na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2018 r. poz. 917, z późn. zm.1)), lub okres pobierania zasiłku macierzyńskiego lub świadczenia rodzicielskiego, albo okres pobierania zasiłku chorobowego lub świadczenia rehabilitacyjnego w związku z niezdolnością do pracy, w tym spowodowaną chorobą wymagającą rehabilitacji leczniczej Informacje o uzyskanym przez młodego naukowca tytule zawodowym (data uzyskania i nazwa uczelni), stopniu naukowym doktora lub stopniu doktora w zakresie sztuki (data nadania i nazwa podmiotu, który przeprowadził postępowanie w sprawie nadania stopnia doktora) Okres, na który wnioskuje się o przyznanie stypendium Oświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku. Objaśnienia: * Niepotrzebne skreślić. ** Wpisać, jeżeli posiada. Załączniki: 1) oświadczenia młodego naukowca:",
+        "page": 18,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "potwierdzające, że informacje zawarte w części C wniosku są zgodne ze stanem faktycznym,",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "o nieprzyznaniu mu w poprzednich latach stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla wybitnych młodych naukowców wykazujących się znaczącymi osiągnięciami w działalności naukowej albo stypendium naukowego dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87),",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "c",
+          "title": "",
+          "text": "o wyrażeniu zgody na przetwarzanie jego danych osobowych; 2) dokumenty, o których mowa w § 6 ust. 2 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. CZĘŚĆ C – WYKAZ OSIĄGNIĘĆ W DZIAŁALNOŚCI NAUKOWEJ MŁODEGO NAUKOWCA",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1668, z późn. zm.2)): ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł monografii naukowej, tytuł rozdziału w monografii naukowej, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się monografii naukowej (miesiąc, rok), ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN – elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number), DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie wydawnictw, Indeks Hirscha, liczba cytowań według bazy Web of Science, z wyłączeniem autocytowań.",
+        "page": 19,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł czasopisma naukowego, tytuł artykułu naukowego, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się artykułu naukowego (miesiąc, rok), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), DOI (Digital Object Identifier",
+        "page": 19,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych, Indeks Hirscha, liczba cytowań według bazy Web of Science, z wyłączeniem autocytowań.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Kierowanie projektem badawczym o wysokim poziomie innowacyjności finansowanym w ramach konkursu ogólnokrajowego lub międzynarodowego: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa projektu, numer projektu, nazwa konkursu, źródło finansowania projektu, okres trwania projektu, okres kierowania projektem, opis wykonywanych zadań, cel i efekty projektu.",
+        "page": 19,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zastosowanie praktyczne wyników badań naukowych lub prac rozwojowych, w tym zagraniczne zgłoszenie patentowe, udzielony patent lub wdrożenie wyników działalności naukowej w innej formie: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa wynalazku, numer i data zgłoszenia patentowego złożonego za granicą oraz miejsce jego złożenia, data i miejsce udzielenia patentu, numer patentu, nazwa podmiotu udzielającego patentu, nazwa państwa, na terytorium którego uzyskano ochronę, imiona i nazwiska współtwórców wynalazku (wraz z procentowym udziałem), informacje o wdrożeniu wyników działalności naukowej w innej formie.",
+        "page": 19,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na międzynarodowej konferencji naukowej o wysokim prestiżu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce konferencji, nazwa konferencji, zasięg konferencji (ogólnopolska/międzynarodowa), tytuł referatu, nazwa organizatora konferencji.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Udział w międzynarodowym projekcie badawczym realizowanym z partnerem zagranicznym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa projektu, numer projektu, źródło finansowania projektu, imiona i nazwisko kierownika projektu, okres trwania projektu, okres uczestnictwa w projekcie, pełniona rola (kierownik projektu/główny wykonawca/wykonawca), opis wykonywanych zadań, cel i efekty projektu.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Odbycie zagranicznego stażu lub wizyty studyjnej, a w przypadku osób, które ukończyły studia doktoranckie za granicą – odbycie stażu lub wizyty studyjnej w Polsce: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa państwa, nazwa uczelni albo instytucji naukowej, w której odbył się staż lub wizyta studyjna, rodzaj pobytu, okres pobytu, nazwa podmiotu kierującego, opis realizowanych zadań.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Otrzymane stypendium zagraniczne: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa podmiotu, który przyznał stypendium, okres, na jaki przyznano stypendium, data przyznania.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Działalność na rzecz upowszechniania wiedzy o dziedzictwie narodowym lub kulturowym w Polsce i za granicą – w przypadku dziedziny nauk humanistycznych, nauk teologicznych lub nauk społecznych: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Informacje o działaniach upowszechniających wiedzę o dziedzictwie narodowym lub kulturowym.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Stała współpraca z prestiżową zagraniczną uczelnią lub zagraniczną instytucją naukową, w formie innej niż wymieniona w § 5 pkt 6–8 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data nawiązania współpracy, okres i forma współpracy, nazwa uczelni lub instytucji, opis realizowanych zadań, cel współpracy.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Działanie twórcze w sztuce, w wyniku którego powstało dzieło artystyczne materialne lub niematerialne, w tym jego artystyczne wykonanie, stanowiące wkład w rozwój kultury: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Forma twórczości artystycznej, rodzaj i tytuł dzieła, okres, cel i efekty działań, pełniona rola w wykonaniu lub prezentacji dzieła, nazwa przeglądu, festiwalu, koncertu, nazwa organizatora prezentacji dzieła, nazwa wystawy, galerii lub miejsca w przestrzeni publicznej, imiona i nazwiska współtwórców (wraz z procentowym wkładem), miejsce i okres prezentacji dzieła, opis wykonywanych działań.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "12",
+        "title": "",
+        "text": "Uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce uzyskania nagrody, nazwa konkursu, przeglądu lub festiwalu, uzyskane miejsce, forma uzyskanej nagrody, rodzaj nagrody (indywidualna/zespołowa), udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową (w procentach), imiona i nazwiska członków zespołu (wraz z wkładem procentowym), nazwa organizatora.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [
+    "Rozdział 1 Przepis ogólny"
+   ],
+   "text": "Rozporządzenie określa:\n1) szczegółowe kryteria i tryb przyznawania oraz sposób wypłacania stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki, zwanego dalej „ministrem”:\na) studentom wykazującym się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami sportowymi, zwanych dalej „stypendiami dla studentów”,\nb) dla wybitnych młodych naukowców wykazujących się znaczącymi osiągnięciami w działalności naukowej, zwanych dalej „stypendiami dla młodych naukowców”\n– zwanych dalej łącznie „stypendiami”;\n2) rodzaje osiągnięć i sposób ich dokumentowania;\n3) maksymalne liczby stypendiów dla studentów i stypendiów dla młodych naukowców, w tym doktorantów;\n4) maksymalne wysokości stypendiów dla studentów i stypendiów dla młodych naukowców;\n5) wzory wniosków o przyznanie stypendium dla studenta i stypendium dla młodego naukowca.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [
+    "Rozdział 2 Rodzaje osiągnięć i sposób ich dokumentowania"
+   ],
+   "text": "Za znaczące osiągnięcia naukowe studenta uważa się:\n1) autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zwanej dalej „ustawą”;\n2) autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy;\n3) znaczący udział w projekcie badawczym o wysokim poziomie innowacyjności, realizowanym przez uczelnię, w której student odbywa lub odbywał kształcenie, w tym udział w projekcie badawczym finansowanym w ramach konkursu ogólnopolskiego lub międzynarodowego;\n4) autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na ogólnopolskiej lub międzynarodowej konferencji naukowej o wysokim prestiżu zorganizowanej przez podmiot, o którym mowa w art. 7 ust. 1 ustawy, zagraniczną uczelnię lub zagraniczną instytucję naukową;\n5) uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie o wysokim prestiżu i o zasięgu międzynarodowym, w którym uczestniczyli studenci uczelni co najmniej z pięciu państw, z wyłączeniem konkursów organizowanych w ramach międzynarodowych konferencji naukowych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [
+    "Rozdział 2 Rodzaje osiągnięć i sposób ich dokumentowania"
+   ],
+   "text": "Za znaczące osiągnięcia artystyczne studenta uważa się:\n1) autorstwo lub wykonanie utworu muzycznego lub innej formy muzycznej zaprezentowanych na przeglądzie, festiwalu lub koncercie o wysokim prestiżu i o co najmniej krajowym zasięgu;\n2) autorstwo lub znaczący wkład autorski utworów muzycznych nagranych na płycie wydanej przez firmę producencką o wysokim prestiżu;\n3) znaczący udział w powstaniu utworu audiowizualnego, w tym filmowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu kinowym lub telewizyjnym, w tym reżyseria, montaż, autorstwo scenografii lub zdjęć, odegranie pierwszo- lub drugoplanowej roli;\n4) znaczący udział w powstaniu spektaklu teatralnego, operowego, operetkowego, baletowego lub musicalowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym, w tym reżyseria, autorstwo scenografii, odegranie pierwszo- lub drugoplanowej roli;\n5) autorstwo formy choreograficznej zaprezentowanej na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym;\n6) autorstwo dzieła plastycznego lub architektonicznego zaprezentowanego na wystawie lub w galerii o wysokim prestiżu albo w przestrzeni publicznej;\n7) indywidualna autorska wystawa plastyczna zorganizowana przez instytucję kultury o wysokim prestiżu;\n8) uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [
+    "Rozdział 2 Rodzaje osiągnięć i sposób ich dokumentowania"
+   ],
+   "text": "Za znaczące osiągnięcia sportowe studenta uważa się zajęcie w:\n1) sportach olimpijskich, paraolimpijskich lub objętych programem igrzysk głuchych, w rywalizacji indywidualnej albo drużynowej, w których działają polskie związki sportowe, o których mowa w ustawie z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2018 r. poz. 1263 i 1669), co najmniej:\na) szesnastego miejsca w igrzyskach olimpijskich, igrzyskach paraolimpijskich lub igrzyskach głuchych,\nb) ósmego miejsca w mistrzostwach świata,\nc) szóstego miejsca w mistrzostwach Europy,\nd) trzeciego miejsca w młodzieżowych mistrzostwach świata lub Europy,\ne) pierwszego miejsca w mistrzostwach Polski rozgrywanych w kategorii seniora,\nf) miejsca, o którym mowa w lit. b–e, w zawodach organizowanych dla osób niepełnosprawnych;\n2) rywalizacji indywidualnej albo drużynowej w sportach, w których działają polskie związki sportowe, o których mowa w ustawie z dnia 25 czerwca 2010 r. o sporcie, co najmniej trzeciego miejsca w:\na) uniwersjadzie,\nb) akademickich mistrzostwach świata,\nc) akademickich mistrzostwach Europy,\nd) Europejskich Igrzyskach Studentów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [
+    "Rozdział 2 Rodzaje osiągnięć i sposób ich dokumentowania"
+   ],
+   "text": "Za znaczące osiągnięcia w działalności naukowej młodego naukowca uważa się:\n1) autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy;\n2) autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy;\n3) kierowanie projektem badawczym o wysokim poziomie innowacyjności finansowanym w ramach konkursu ogólnokrajowego albo międzynarodowego;\n4) zastosowanie praktyczne wyników badań naukowych lub prac rozwojowych, w tym zagraniczne zgłoszenie patentowe, udzielony patent lub wdrożenie wyników działalności naukowej w innej formie;\n5) autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na międzynarodowej konferencji naukowej o wysokim prestiżu;\n6) udział w międzynarodowym projekcie badawczym realizowanym z partnerem zagranicznym;\n7) odbycie zagranicznego stażu lub wizyty studyjnej, a w przypadku osób, które ukończyły studia doktoranckie za granicą\n– odbycie stażu lub wizyty studyjnej w Polsce;\n8) otrzymane stypendium zagraniczne;\n9) działalność na rzecz upowszechniania wiedzy o dziedzictwie narodowym lub kulturowym w Polsce i za granicą – w przypadku dziedziny nauk humanistycznych, nauk teologicznych lub nauk społecznych;\n10) stałą współpracę z prestiżową zagraniczną uczelnią lub zagraniczną instytucją naukową, w formie innej niż wymieniona w pkt 6–8;\n11) działanie twórcze w sztuce, w wyniku którego powstało dzieło artystyczne materialne lub niematerialne, w tym jego artystyczne wykonanie, stanowiące wkład w rozwój kultury;\n12) uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Rozdział 2 Rodzaje osiągnięć i sposób ich dokumentowania"
+   ],
+   "text": "1. Osiągnięcia, o których mowa w § 2–4, są dokumentowane w postaci pisemnej, w formie:\n1) w przypadku osiągnięć naukowych:\na) stron monografii naukowej lub czasopisma naukowego, zawierających imiona i nazwisko autora albo imiona i nazwiska autorów, tytuł monografii naukowej lub artykułu naukowego, nazwę wydawnictwa, miejsce wydania, miesiąc i rok wydania, ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN – elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number) lub DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego),\nb) oświadczeń współautorów monografii naukowej, rozdziału w monografii naukowej albo artykułu naukowego o procentowym wkładzie autorskim studenta w monografię naukową, rozdział w monografii naukowej albo artykuł naukowy – w przypadku współautorstwa,\nc) oświadczenia kierownika projektu badawczego zawierającego informacje o numerze, źródle finansowania, okresie trwania i celu projektu, roli pełnionej przez studenta w projekcie i zakresie realizowanych przez niego zadań oraz o efektach projektu,\nd) programu konferencji naukowej lub materiału pokonferencyjnego, zawierającego imiona i nazwiska prelegentów oraz nazwy reprezentowanych przez nich uczelni,\ne) oświadczenia studenta o autorstwie i wygłoszeniu referatu naukowego,\nf) dyplomu lub innego dokumentu potwierdzającego uzyskanie nagrody w konkursie,\ng) oświadczenia kierownika zespołu albo oświadczeń członków zespołu o procentowym udziale studenta w powstaniu osiągnięcia – w przypadku nagrody zespołowej;\n2) w przypadku osiągnięć artystycznych:\na) broszury festiwalowej, plakatu filmowego albo programu koncertu, wystawy lub spektaklu,\nb) oświadczenia organizatora prezentacji dzieła artystycznego,\nc) dyplomu lub innego dokumentu potwierdzającego uzyskanie nagrody w konkursie,\nd) oświadczenia kierownika zespołu albo oświadczeń członków zespołu o procentowym udziale studenta w powstaniu osiągnięcia – w przypadku nagrody zespołowej;\n3) w przypadku osiągnięć sportowych – oświadczenia właściwego polskiego związku sportowego albo Akademickiego Związku Sportowego o uzyskanym przez studenta wyniku sportowym.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Rozdział 2 Rodzaje osiągnięć i sposób ich dokumentowania"
+   ],
+   "text": "2. Osiągnięcia, o których mowa w § 5, są dokumentowane w postaci pisemnej, w formie:\n1) stron monografii naukowej lub czasopisma naukowego, zawierających imiona i nazwisko autora albo imiona i nazwiska autorów, tytuł monografii naukowej lub artykułu naukowego, nazwę wydawnictwa, miejsce wydania, miesiąc i rok wydania, ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN\n– elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number) lub DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego);\n2) oświadczeń współautorów monografii naukowej, rozdziału w monografii naukowej lub artykułu naukowego o procentowym wkładzie autorskim młodego naukowca w monografię naukową, rozdział w monografii naukowej albo artykuł naukowy – w przypadku współautorstwa;\n3) potwierdzenia złożenia za granicą zgłoszenia patentowego, udzielenia patentu lub wdrożenia wyników działalności naukowej w innej formie;\n4) programu konferencji naukowej lub materiału pokonferencyjnego, zawierającego imiona i nazwiska prelegentów oraz nazwy reprezentowanych przez nich podmiotów;\n5) oświadczenia kierownika międzynarodowego projektu badawczego zawierającego informacje o numerze, źródle finansowania, okresie trwania i celu projektu, roli pełnionej przez młodego naukowca w projekcie i zakresie realizowanych przez niego zadań oraz o efektach projektu;\n6) potwierdzenia:\na) odbycia zagranicznego stażu lub wizyty studyjnej,\nb) otrzymania stypendium zagranicznego,\nc) stałej współpracy z prestiżową zagraniczną uczelnią lub zagraniczną instytucją naukową;\n7) dyplomu lub innego dokumentu potwierdzającego uzyskanie nagrody w konkursie;\n8) oświadczenia kierownika zespołu albo oświadczeń członków zespołu o procentowym udziale młodego naukowca w powstaniu osiągnięcia – w przypadku nagrody zespołowej.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Wniosek o przyznanie stypendium składa się do ministra – w przypadku stypendium dla:\n1) studenta – w terminie do dnia 25 października, według wzoru stanowiącego załącznik nr 1 do rozporządzenia;\n2) młodego naukowca – w terminie do dnia 31 grudnia, według wzoru stanowiącego załącznik nr 2 do rozporządzenia.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. Wniosek o przyznanie stypendium składa się w formie dokumentu elektronicznego opatrzonego podpisem zaufanym albo kwalifikowanym podpisem elektronicznym za pomocą systemu teleinformatycznego wskazanego przez ministra w Biuletynie Informacji Publicznej na stronie podmiotowej ministra.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "3. Wnioskodawca wraz z wnioskiem o przyznanie stypendium składa dokumenty, o których mowa w § 6 ust. 1 albo 2.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Stypendium dla studenta uczelni nadzorowanej przez ministra na dany rok akademicki może zostać przyznane studentowi, który:\n1) w poprzednim roku akademickim zaliczył rok studiów oraz\n2) uzyskał wpis na kolejny rok studiów w danym roku akademickim.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. Wymogów, o których mowa w ust. 1, nie stosuje się do studenta, który w roku złożenia wniosku o przyznanie stypendium został przyjęty na studia drugiego stopnia.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "3. Stypendium dla młodego naukowca nie może zostać przyznane młodemu naukowcowi, któremu w poprzednich latach przyznano stypendium dla młodych naukowców albo stypendium naukowe dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87).",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Wnioski o przyznanie stypendiów podlegają ocenie formalnej i merytorycznej.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. W przypadku stwierdzenia braków formalnych wniosku minister wyznacza wnioskodawcy termin, nie krótszy niż 14 dni, do jego uzupełnienia, pod rygorem pozostawienia wniosku bez rozpoznania.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Przy ocenie wniosków o przyznanie stypendiów dla studentów bierze się pod uwagę znaczące osiągnięcia naukowe lub artystyczne związane ze studiami lub znaczące osiągnięcia sportowe, uzyskane w okresie studiów od dnia:\n1) rozpoczęcia studiów – w przypadku studenta studiów pierwszego stopnia albo jednolitych studiów magisterskich,\n2) rozpoczęcia studiów pierwszego stopnia poprzedzających studia drugiego stopnia – w przypadku studenta studiów drugiego stopnia,\n3) 1 października roku akademickiego, w którym studentowi przyznano ostatnie stypendium dla studentów albo stypendium ministra za wybitne osiągnięcia, na podstawie art. 181 ust. 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.3))\n– do dnia 30 września roku, w którym złożono wniosek, z wyłączeniem okresów urlopów od zajęć lub innych przerw udzielonych zgodnie z regulaminem studiów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. Przy ocenie merytorycznej wniosków o przyznanie stypendiów dla studentów uwzględnia się następujące kryteria:\n1) w przypadku osiągnięć naukowych dotyczących:\na) monografii naukowej albo artykułu naukowego:\n– rodzaj i formę,\n– procentowy wkład autorski,\n– status i prestiż wydawcy,\n– liczbę punktów w wykazie wydawnictw lub w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych, sporządzonych zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy,\n– innowacyjność tematyki badań naukowych, których dotyczy monografia naukowa albo artykuł naukowy,\nb) projektu badawczego:\n– pełnioną rolę,\n– okres uczestnictwa,\n– liczbę referatów naukowych, monografii naukowych, rozdziałów w monografii naukowej lub artykułów naukowych, zastosowań praktycznych wyników badań naukowych lub prac rozwojowych lub wdrożeń wyników działalności naukowej, będących wynikiem udziału w projekcie,\n– prestiż konkursu, w ramach którego jest finansowany projekt,\n– innowacyjność i znaczenie projektu dla rozwoju danej dziedziny nauki,\nc) konferencji naukowej:\n– prestiż i zasięg,\n– liczbę reprezentowanych uczelni,\n– liczbę prelegentów posiadających co najmniej stopień doktora,\n– innowacyjność badań naukowych będących tematyką referatu naukowego,\n– status organizatora,\nd) konkursu:\n– prestiż,\n– uzyskane miejsce,\n– procentowy udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową,\n– liczbę uczestników, w tym liczbę zespołów,\n– liczbę reprezentowanych uczelni i państw,\n– status organizatora;\n2) w przypadku osiągnięć artystycznych dotyczących:\na) dzieła artystycznego:\n– rodzaj i formę,\n– procentowy wkład w jego wykonanie lub autorstwo,\n– status i prestiż wydawcy lub organizatora prezentacji,\n– nowatorstwo,\n– pełnioną rolę w wykonaniu lub prezentacji,\n– okres trwania prezentacji,\nb) konkursu:\n– prestiż,\n– uzyskane miejsce,\n– procentowy udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową,\n– liczbę uczestników, w tym liczbę zespołów,\n– liczbę reprezentowanych państw,\n– status organizatora;\n3) w przypadku osiągnięć sportowych:\na) miejsce uzyskane w zawodach,\nb) rangę zawodów,\nc) rodzaj rywalizacji,\nd) kategorię wiekową,\ne) udział w powstaniu osiągnięcia, za które uzyskano nagrodę drużynową,\nf) obecność dyscypliny sportowej na najbliższych igrzyskach olimpijskich.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Przy ocenie wniosków o przyznanie stypendiów dla młodych naukowców bierze się pod uwagę osiągnięcia uzyskane w okresie czterech lat poprzedzających rok złożenia wniosku.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. W przypadku przerwy w działalności naukowej z przyczyn wymienionych w art. 360 ust. 5 ustawy, okres, o którym mowa w ust. 1, wydłuża się o czas jej trwania, łącznie nie dłużej niż o dwa lata.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "3. Przy ocenie merytorycznej wniosków o przyznanie stypendiów dla młodych naukowców uwzględnia się następujące kryteria:\n1) w przypadku osiągnięć w działalności naukowej obejmującej badania naukowe i prace rozwojowe:\na) znaczenie osiągnięć naukowych dla rozwoju dyscyplin naukowych związanych z prowadzoną działalnością naukową, oceniane na podstawie liczby:\n– monografii naukowych lub artykułów naukowych, o których mowa w § 5 pkt 1 i 2, autorstwa młodego naukowca, lub których współautorem co najmniej w 25% jest młody naukowiec, z uwzględnieniem ich rodzaju i formy, procentowego wkładu autorskiego, statusu i prestiżu wydawcy, liczby punktów w wykazie wydawnictw lub w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych, sporządzonych zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy, Indeksu Hirscha i liczby cytowań według bazy Web of Science, z wyłączeniem autocytowań,\n– projektów badawczych o wysokim poziomie innowacyjności kierowanych przez młodego naukowca, z uwzględnieniem okresu ich realizacji i prestiżu konkursu, w ramach którego jest finansowany projekt,\n– zastosowań praktycznych wyników badań naukowych lub prac rozwojowych, w tym zagranicznych zgłoszeń patentowych, udzielonych patentów lub wdrożenia wyników działalności naukowej w innej formie,\n– międzynarodowych konferencji naukowych, na których młody naukowiec wygłosił referaty naukowe własnego autorstwa i ich prestiżu,\nb) znaczenie prowadzonych badań naukowych lub prac rozwojowych dla realizacji celów polityki naukowej państwa oraz dla rozwoju społeczno-gospodarczego regionu lub kraju,\nc) stopień zaangażowania w zakresie współpracy międzynarodowej, oceniany na podstawie:\n– liczby i prestiżu międzynarodowych projektów badawczych realizowanych z partnerami zagranicznymi, w których młody naukowiec brał udział, z uwzględnieniem pełnionej przez niego roli,\n– liczby i czasu trwania zagranicznych staży lub wizyt studyjnych oraz prestiżu zagranicznych uczelni lub zagranicznych instytucji naukowych, w których odbywał te staże lub wizyty,\n– liczby i czasu trwania staży lub wizyt studyjnych oraz prestiżu uczelni lub instytucji naukowych, w których odbywał staże lub wizyty studyjne w Polsce – w przypadku ukończenia studiów doktoranckich za granicą,\n– liczby i prestiżu otrzymanych stypendiów zagranicznych,\n– prestiżu zagranicznej uczelni lub zagranicznej instytucji naukowej, z którą młody naukowiec współpracuje lub współpracował, oraz czasu trwania tej współpracy,\nd) stopień zaangażowania w zakresie upowszechniania wiedzy o dziedzictwie narodowym lub kulturowym w Polsce i za granicą – w przypadku dziedziny nauk humanistycznych, nauk teologicznych lub nauk społecznych,\ne) prestiż uzyskanych nagród i wyróżnień krajowych lub zagranicznych;\n2) w przypadku osiągnięć w działalności naukowej obejmującej twórczość artystyczną:\na) poziom artystyczny prowadzonej działalności twórczej,\nb) znaczenie dorobku artystycznego i jego wpływ na rozwój kultury i sztuki,\nc) prestiż uzyskanych nagród i wyróżnień krajowych lub zagranicznych.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§12",
+   "segment": "",
+   "unit": "§ 12",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "Wnioski o przyznanie stypendiów są rozpatrywane – w przypadku stypendium dla:\n1) studenta – w terminie do dnia 31 marca,\n2) młodego naukowca – w terminie do dnia 30 czerwca\n– roku następującego po roku, w którym zostały złożone.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Wnioski o przyznanie stypendiów spełniające wymagania formalne podlegają ocenie merytorycznej, za pomocą metody punktowej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. Na podstawie wyników oceny, o której mowa w ust. 1, sporządza się listy rankingowe wniosków o przyznanie stypendiów według liczby przyznanych punktów.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14",
+   "segment": "",
+   "unit": "§ 14",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "Minister przyznaje nie więcej niż:\n1) 840 stypendiów dla studentów;\n2) 270 stypendiów dla młodych naukowców, z tego co najmniej 27 dla młodych naukowców będących doktorantami.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§15",
+   "segment": "",
+   "unit": "§ 15",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "Maksymalna wysokość stypendiów nie może przekroczyć:\n1) 17 000 zł – w przypadku stypendium dla studenta;\n2) 5390 zł miesięcznie – w przypadku stypendium dla młodego naukowca.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§16/ust1",
+   "segment": "",
+   "unit": "§ 16 ust. 1",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "1. Stypendium wypłaca podmiot, którego wnioskodawca jest kierownikiem, ze środków finansowych przekazanych na ten cel przez ministra.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§16/ust2",
+   "segment": "",
+   "unit": "§ 16 ust. 2",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "2. Stypendium wypłaca się:\n1) studentowi – jednorazowo, w terminie 14 dni od dnia zaksięgowania środków na rachunku bankowym podmiotu, o którym mowa w ust. 1,\n2) młodemu naukowcowi – w terminie do 10 dnia miesiąca\n– na wskazany przez niego rachunek bankowy albo rachunek w spółdzielczej kasie oszczędnościowo-kredytowej albo w gotówce.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§16/ust3",
+   "segment": "",
+   "unit": "§ 16 ust. 3",
+   "path": [
+    "Rozdział 3 Przyznawanie stypendiów"
+   ],
+   "text": "3. W przypadku zmiany przez młodego naukowca, któremu przyznano stypendium dla młodych naukowców, miejsca zatrudnienia albo szkoły doktorskiej w okresie pobierania tego stypendium, młody naukowiec niezwłocznie informuje ministra o podmiocie, w którym podjął odpowiednio zatrudnienie albo kształcenie w szkole doktorskiej, oraz o dacie tej zmiany.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust1",
+   "segment": "",
+   "unit": "§ 17 ust. 1",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "1. W roku 2019 wnioski o przyznanie stypendiów, o których mowa w § 1 pkt 1 lit. b, składa się w terminach:\n1) od dnia 2 maja 2019 r. do dnia 31 maja 2019 r.;\n2) od dnia 1 grudnia 2019 r. do dnia 31 grudnia 2019 r.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust2",
+   "segment": "",
+   "unit": "§ 17 ust. 2",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "2. W roku 2019 wnioski o przyznanie stypendiów, o których mowa w § 1 pkt 1, składa się w formie dokumentu elektronicznego opatrzonego podpisem zaufanym albo kwalifikowanym podpisem elektronicznym za pomocą elektronicznej skrzynki podawczej ministra właściwego do spraw szkolnictwa wyższego i nauki.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust3",
+   "segment": "",
+   "unit": "§ 17 ust. 3",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "3. W roku 2019 we wnioskach o przyznanie stypendiów, o których mowa w § 1 pkt 1, jako znaczące osiągnięcie odpowiednio naukowe studenta albo znaczące osiągnięcie w działalności naukowej młodego naukowca może zostać przedstawione autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym ujętym w wykazie czasopism naukowych ogłoszonym przez ministra właściwego do spraw nauki zgodnie z przepisami wydanymi na podstawie art. 44 ust. 2 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust4",
+   "segment": "",
+   "unit": "§ 17 ust. 4",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "4. Wnioski, o których mowa w ust. 1 pkt 1, są rozpatrywane w terminie do dnia 30 listopada 2019 r.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§18",
+   "segment": "",
+   "unit": "§ 18",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "Do dnia 31 grudnia 2020 r. przy ocenie wniosków o przyznanie stypendiów, o których mowa w § 1 pkt 1 lit. b, uwzględnia się znaczenie prowadzonych badań naukowych lub prac rozwojowych dla realizacji celów Krajowego Programu Badań, o którym mowa w art. 4 ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§19",
+   "segment": "",
+   "unit": "§ 19",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "W latach 2019–2027 osoby, które rozpoczęły studia doktoranckie przed rokiem akademickim 2019/2020 i którym przyznano stypendium, o którym mowa w § 1 pkt 1 lit. b, albo stypendium naukowe dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki, w przypadku zmiany w okresie pobierania tego stypendium miejsca odbywania studiów doktoranckich lub miejsca zatrudnienia, niezwłocznie informują ministra właściwego do spraw szkolnictwa wyższego i nauki o podmiocie, w którym odpowiednio kontynuują studia doktoranckie lub podjęły zatrudnienie, oraz o dacie tej zmiany.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§20",
+   "segment": "",
+   "unit": "§ 20",
+   "path": [
+    "Rozdział 4 Przepisy epizodyczne i przepis końcowy"
+   ],
+   "text": "Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.4) Minister Nauki i Szkolnictwa Wyższego: wz. P. Müller 4) Niniejsze rozporządzenie było poprzedzone w zakresie:\n1) stypendiów dla studentów – rozporządzeniem Ministra Nauki i Szkolnictwa Wyższego z dnia 17 lipca 2015 r. w sprawie stypendiów ministra za wybitne osiągnięcia przyznawanych studentom (Dz. U. poz. 1050),\n2) stypendiów dla młodych naukowców – rozporządzeniem Ministra Nauki i Szkolnictwa Wyższego z dnia 17 lipca 2015 r. w sprawie stypendiów ministra za wybitne osiągnięcia przyznawanych doktorantom (Dz. U. poz. 1051) oraz rozporządzeniem Ministra Nauki i Szkolnictwa Wyższego z dnia 26 października 2016 r. w sprawie szczegółowych kryteriów i trybu przyznawania stypendiów naukowych dla wybitnych młodych naukowców (Dz. U. poz. 1801)\n– które utraciły moc z dniem 1 października 2018 r. na podstawie art. 169 pkt 3 i 4 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669 oraz z 2019 r. poz. 39 i 534). Załączniki do rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. (poz. 658)",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1"
+   ],
+   "text": "WZÓR\nZałączniki do rozporządzenia Ministra Nauki\ni Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r.\n(poz. ...)\nWZÓR\nWniosek o przyznanie stypendium dla studenta\nza znaczące osiągnięcia naukowe/artystyczne/sportowe*\nna rok akademicki …\nCZĘŚĆ A – DANE WNIOSKODAWCY\nNazwa podmiotu\nAdres\nAdres elektronicznej skrzynki podawczej (ePUAP)\nNumer telefonu\nAdres strony internetowej\nNumer identyfikacji podatkowej (NIP)\nNumer identyfikacyjny REGON\nKierownik podmiotu (imię i nazwisko, stanowisko, adres\ne-mail)\nNumer identyfikacyjny wniosku w systemie\nteleinformatycznym, o którym mowa w § 7 ust. 2\nrozporządzenia Ministra Nauki i Szkolnictwa Wyższego\nz dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra\nwłaściwego do spraw szkolnictwa wyższego i nauki dla\nstudentów i wybitnych młodych naukowców (Dz. U.\npoz. 658)\nCZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE STUDENTA\nImiona i nazwisko\nAdres do korespondencji\nData rozpoczęcia studiów (miesiąc, rok)**\nInformacje o zaliczonym roku studiów w poprzednim roku akademickim:\n– rok studiów\n– poziom studiów Załączniki do rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. (poz. ...) WZÓR Wniosek o przyznanie stypendium dla studenta za znaczące osiągnięcia naukowe/artystyczne/sportowe* na rok akademicki … CZĘŚĆ A – DANE WNIOSKODAWCY Nazwa podmiotu Adres Adres elektronicznej skrzynki podawczej (ePUAP) Numer telefonu Adres strony internetowej Numer identyfikacji podatkowej (NIP) Numer identyfikacyjny REGON Kierownik podmiotu (imię i nazwisko, stanowisko, adres e-mail) Numer identyfikacyjny wniosku w systemie teleinformatycznym, o którym mowa w § 7 ust. 2 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców (Dz. U. poz. 658) CZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE STUDENTA Imiona i nazwisko Adres do korespondencji Data rozpoczęcia studiów (miesiąc, rok)** Informacje o zaliczonym roku studiów w poprzednim roku akademickim:\n– rok studiów\n– poziom studiów\n– kierunek studiów\n– dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów Informacje o uzyskanym wpisie na rok akademicki, na który jest składany wniosek:\n– rok studiów\n– poziom studiów\n– kierunek studiów***\n– dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów**** Planowany termin ukończenia studiów Okres urlopu od zajęć lub innej przerwy udzielonych zgodnie z regulaminem studiów Rok akademicki, na który studentowi przyznano wcześniej stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów wykazujących się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami sportowymi albo stypendium ministra za wybitne osiągnięcia, na podstawie art. 181 ust. 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.1)) Oświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku. Objaśnienia: * Niepotrzebne skreślić. ** W przypadku studenta studiów drugiego stopnia należy wpisać datę rozpoczęcia studiów pierwszego stopnia. *** Wypełnić, jeżeli jest inny niż kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. **** Wypełnić, jeżeli jest inna niż dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. Załączniki:\n1) oświadczenia studenta:\na) potwierdzające, że informacje zawarte w części C.1, C.2 lub C.3 wniosku są zgodne ze stanem faktycznym oraz są związane z odbywanymi studiami, z wyłączeniem osiągnięć sportowych,\nb) o wyrażeniu zgody na przetwarzanie jego danych osobowych;\n2) dokumenty, o których mowa w § 6 ust. 1 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. 1) Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2017 r. poz. 2201 oraz z 2018 r. poz. 138, 398, 650, 730, 912, 1000, 1115 i 1693.\n– kierunek studiów\n– dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów Informacje o uzyskanym wpisie na rok akademicki, na który jest składany wniosek:\n– rok studiów\n– poziom studiów\n– kierunek studiów***\n– dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów**** Planowany termin ukończenia studiów Okres urlopu od zajęć lub innej przerwy udzielonych zgodnie z regulaminem studiów Rok akademicki, na który studentowi przyznano wcześniej stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów wykazujących się znaczącymi osiągnięciami naukowymi lub artystycznymi związanymi ze studiami, lub znaczącymi osiągnięciami sportowymi albo stypendium ministra za wybitne osiągnięcia, na podstawie art. 181 ust. 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. z 2017 r. poz. 2183, z późn. zm.1)) Oświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku. Objaśnienia: * Niepotrzebne skreślić. ** W przypadku studenta studiów drugiego stopnia należy wpisać datę rozpoczęcia studiów pierwszego stopnia. *** Wypełnić, jeżeli jest inny niż kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. **** Wypełnić, jeżeli jest inna niż dyscyplina naukowa lub artystyczna, do której jest przyporządkowany kierunek studiów, na którym studentowi został zaliczony rok studiów w poprzednim roku akademickim. Załączniki: 1) oświadczenia studenta:\na) potwierdzające, że informacje zawarte w części C.1, C.2 lub C.3 wniosku są zgodne ze stanem faktycznym oraz są związane z odbywanymi studiami, z wyłączeniem osiągnięć sportowych,\nb) o wyrażeniu zgody na przetwarzanie jego danych osobowych; 2) dokumenty, o których mowa w § 6 ust. 1 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. CZĘŚĆ C. 1 – WYKAZ OSIĄGNIĘĆ NAUKOWYCH STUDENTA*\n1. Autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1668, z późn. zm.2)): ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł monografii naukowej, tytuł rozdziału w monografii naukowej, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się monografii naukowej (miesiąc, rok), ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN – elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number), DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie wydawnictw.\n2. Autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł czasopisma naukowego, tytuł artykułu naukowego, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się artykułu naukowego (miesiąc, rok), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), DOI (Digital Object Identifier\n– cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych.\n3. Znaczący udział w projekcie badawczym o wysokim poziomie innowacyjności, realizowanym przez uczelnię, w której student odbywa lub odbywał kształcenie, w tym udział w projekcie badawczym finansowanym w ramach konkursu ogólnopolskiego lub międzynarodowego: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa projektu, okres trwania projektu, imiona i nazwisko kierownika projektu, numer projektu, źródło finansowania projektu, nazwa konkursu, w ramach którego jest finansowany projekt, okres uczestnictwa w projekcie, pełniona rola (kierownik projektu/główny wykonawca/wykonawca), opis wykonywanych zadań, cel i efekty projektu (liczba referatów, publikacji, zastosowań praktycznych badań naukowych lub prac rozwojowych lub wdrożeń wyników działalności naukowej, będących wynikiem udziału w projekcie).\n4. Autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na ogólnopolskiej lub międzynarodowej konferencji naukowej o wysokim prestiżu zorganizowanej przez podmiot, o którym mowa w art. 7 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zagraniczną uczelnię lub zagraniczną instytucję naukową: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce konferencji, nazwa konferencji, zasięg konferencji (ogólnopolska/międzynarodowa), tytuł referatu, liczba prelegentów ogółem, w tym posiadających co najmniej stopień doktora, liczba reprezentowanych uczelni, nazwa organizatora konferencji.\n5. Uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie o wysokim prestiżu i o zasięgu międzynarodowym, w którym uczestniczyli studenci uczelni co najmniej z pięciu państw, z wyłączeniem konkursów organizowanych w ramach międzynarodowych konferencji naukowych: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce uzyskania nagrody, nazwa konkursu, uzyskane miejsce, liczba uczestników, w tym liczba zespołów, forma uzyskanej nagrody, rodzaj nagrody (indywidualna/zespołowa), udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową (w procentach), imiona i nazwiska członków zespołu (wraz z wkładem procentowym), liczba reprezentowanych państw, nazwy reprezentowanych uczelni, nazwa organizatora konkursu. * W przypadku braku osiągnięć naukowych części C.1 nie wypełnia się. CZĘŚĆ C. 2 – WYKAZ OSIĄGNIĘĆ ARTYSTYCZNYCH STUDENTA* 1. Autorstwo lub wykonanie utworu muzycznego lub innej formy muzycznej zaprezentowanych na przeglądzie, festiwalu lub koncercie o wysokim prestiżu i o co najmniej krajowym zasięgu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji, rodzaj i tytuł utworu muzycznego lub innej formy muzycznej, nazwa przeglądu, festiwalu, koncertu, nazwa organizatora prezentacji, szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 2. Autorstwo lub znaczący wkład autorski utworów muzycznych nagranych na płycie wydanej przez firmę producencką o wysokim prestiżu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce wydania płyty, imiona i nazwisko lub nazwa wykonawcy, tytuł płyty, liczba utworów, nakład, nazwa firmy producenckiej, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 3. Znaczący udział w powstaniu utworu audiowizualnego, w tym filmowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu kinowym lub telewizyjnym, w tym reżyseria, montaż, autorstwo scenografii lub zdjęć, odegranie pierwszo- lub drugoplanowej roli: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji utworu, rodzaj i tytuł utworu, miejsce prezentacji (kino, telewizja, przegląd, festiwal), szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 4. Znaczący udział w powstaniu spektaklu teatralnego, operowego, operetkowego, baletowego lub musicalowego, zaprezentowanego na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym, w tym reżyseria, autorstwo scenografii, odegranie pierwszo- lub drugoplanowej roli: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji spektaklu, rodzaj i tytuł spektaklu, miejsce prezentacji (teatr, opera, telewizja, przegląd, festiwal), szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim). 5. Autorstwo formy choreograficznej zaprezentowanej na przeglądzie lub festiwalu o wysokim prestiżu i o co najmniej krajowym zasięgu lub w obiegu telewizyjnym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji formy choreograficznej, rodzaj formy choreograficznej, szacunkowa liczba widzów, pełniona rola (autor/wykonawca), wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim).\n6. Autorstwo dzieła plastycznego lub architektonicznego zaprezentowanego na wystawie lub w galerii o wysokim prestiżu albo w przestrzeni publicznej: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce prezentacji dzieła, rodzaj i tytuł dzieła, nazwa wystawy, galerii lub miejsca w przestrzeni publicznej, nazwa organizatora prezentacji, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z wkładem autorskim).\n7. Indywidualna autorska wystawa plastyczna zorganizowana przez instytucję kultury o wysokim prestiżu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce wystawy, tytuł dzieła, nazwa organizatora wystawy.\n8. Uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce uzyskania nagrody, nazwa konkursu, przeglądu lub festiwalu, uzyskane miejsce, liczba uczestników, nazwa nagrody, rodzaj nagrody (indywidualna/zespołowa), udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową (w procentach), imiona i nazwiska członków zespołu (wraz z wkładem procentowym), liczba reprezentowanych państw, nazwa organizatora. * W przypadku braku osiągnięć artystycznych części C.2 nie wypełnia się. CZĘŚĆ C. 3 – WYKAZ OSIĄGNIĘĆ SPORTOWYCH STUDENTA* Uzyskane miejsce Nazwa zawodów Dyscyplina sportowa Rodzaj rywalizacji (indywidualna/ drużynowa) Kategoria wiekowa Skład drużyny (w przypadku nagrody drużynowej) Data i miejsce zawodów (miesiąc/rok) * W przypadku braku osiągnięć sportowych części C.3 nie wypełnia się.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2"
+   ],
+   "text": "WZÓR\nWniosek o przyznanie stypendium\ndla wybitnego młodego naukowca za znaczące osiągnięcia w działalności naukowej\nCZĘŚĆ A – DANE WNIOSKODAWCY\nNazwa podmiotu\nAdres\nAdres elektronicznej skrzynki podawczej (ePUAP)\nNumer telefonu\nAdres strony internetowej\nNumer identyfikacji podatkowej (NIP)\nNumer identyfikacyjny REGON\nKierownik podmiotu (imię i nazwisko, stanowisko, adres\ne-mail)\nNumer identyfikacyjny wniosku w systemie\nteleinformatycznym, o którym mowa w § 7 ust. 2\nrozporządzenia Ministra Nauki i Szkolnictwa Wyższego\nz dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra\nwłaściwego do spraw szkolnictwa wyższego i nauki dla\nstudentów i wybitnych młodych naukowców (Dz. U.\npoz. 658)\nCZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE MŁODEGO NAUKOWCA\nImiona i nazwisko\nAdres do korespondencji\nTytuł zawodowy/stopień naukowy doktora/stopień\ndoktora w zakresie sztuki*\nNumer elektronicznego identyfikatora naukowca\nORCID (Open Researcher and Contributor ID)**\nDziedzina nauki i dyscypliny naukowe albo dziedzina\nsztuki i dyscypliny artystyczne, w których młody\nnaukowiec prowadzi działalność naukową\nTematyka badań naukowych/prac\nrozwojowych/twórczości artystycznej*\nMiejsce zatrudnienia i zajmowane stanowisko/nazwa\npodmiotu prowadzącego szkołę doktorską, w której\nkształci się młody naukowiec, w dniu składania\nwniosku\nWZÓR\nWniosek o przyznanie stypendium\ndla wybitnego młodego naukowca za znaczące osiągnięcia w działalności naukowej\nCZĘŚĆ A – DANE WNIOSKODAWCY\nNazwa podmiotu\nAdres\nAdres elektronicznej skrzynki podawczej (ePUAP)\nNumer telefonu\nAdres strony internetowej\nNumer identyfikacji podatkowej (NIP)\nNumer identyfikacyjny REGON\nKierownik podmiotu (imię i nazwisko, stanowisko, adres\ne-mail)\nNumer identyfikacyjny wniosku w systemie\nteleinformatycznym, o którym mowa w § 7 ust. 2\nrozporządzenia Ministra Nauki i Szkolnictwa Wyższego\nz dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra\nwłaściwego do spraw szkolnictwa wyższego i nauki dla\nstudentów i wybitnych młodych naukowców (Dz. U.\npoz. 658)\nCZĘŚĆ B – DANE I INFORMACJE DOTYCZĄCE MŁODEGO NAUKOWCA\nImiona i nazwisko\nAdres do korespondencji\nTytuł zawodowy/stopień naukowy doktora/stopień\ndoktora w zakresie sztuki*\nNumer elektronicznego identyfikatora naukowca\nORCID (Open Researcher and Contributor ID)**\nDziedzina nauki i dyscypliny naukowe albo dziedzina\nsztuki i dyscypliny artystyczne, w których młody\nnaukowiec prowadzi działalność naukową\nTematyka badań naukowych/prac\nrozwojowych/twórczości artystycznej*\nMiejsce zatrudnienia i zajmowane stanowisko/nazwa\npodmiotu prowadzącego szkołę doktorską, w której\nkształci się młody naukowiec, w dniu składania\nwniosku\nWZÓR\nOkres przebywania na urlopie macierzyńskim, urlopie\nna warunkach urlopu macierzyńskiego, urlopie\nojcowskim, urlopie rodzicielskim lub urlopie\nwychowawczym, udzielonych na zasadach określonych\nw ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy\n(Dz. U. z 2018 r. poz. 917, z późn. zm.1)), lub okres\npobierania zasiłku macierzyńskiego lub świadczenia\nrodzicielskiego, albo okres pobierania zasiłku\nchorobowego lub świadczenia rehabilitacyjnego\nw związku z niezdolnością do pracy, w tym spowodowaną\nchorobą wymagającą rehabilitacji leczniczej\nInformacje o uzyskanym przez młodego naukowca\ntytule zawodowym (data uzyskania i nazwa uczelni),\nstopniu naukowym doktora lub stopniu doktora\nw zakresie sztuki (data nadania i nazwa podmiotu, który\nprzeprowadził postępowanie w sprawie nadania stopnia\ndoktora)\nOkres, na który wnioskuje się o przyznanie stypendium\nOświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji\nelektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą\nelektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku.\nObjaśnienia:\n* Niepotrzebne skreślić.\n** Wpisać, jeżeli posiada.\nZałączniki:\n1) oświadczenia młodego naukowca:\na) potwierdzające, że informacje zawarte w części C wniosku są zgodne ze stanem faktycznym,\nb) o nieprzyznaniu mu w poprzednich latach stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla wybitnych młodych naukowców wykazujących się znaczącymi osiągnięciami w działalności naukowej albo stypendium naukowego dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87),\nc) o wyrażeniu zgody na przetwarzanie jego danych osobowych;\n2) dokumenty, o których mowa w § 6 ust. 2 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. 1) Zmiany tekstu jednolitego wymienionej ustawy zostały ogłoszone w Dz. U. z 2018 r. poz. 1000, 1076, 1608, 1629, 2215, 2244, 2245, 2377 i 2432. Okres przebywania na urlopie macierzyńskim, urlopie na warunkach urlopu macierzyńskiego, urlopie ojcowskim, urlopie rodzicielskim lub urlopie wychowawczym, udzielonych na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2018 r. poz. 917, z późn. zm.1)), lub okres pobierania zasiłku macierzyńskiego lub świadczenia rodzicielskiego, albo okres pobierania zasiłku chorobowego lub świadczenia rehabilitacyjnego w związku z niezdolnością do pracy, w tym spowodowaną chorobą wymagającą rehabilitacji leczniczej Informacje o uzyskanym przez młodego naukowca tytule zawodowym (data uzyskania i nazwa uczelni), stopniu naukowym doktora lub stopniu doktora w zakresie sztuki (data nadania i nazwa podmiotu, który przeprowadził postępowanie w sprawie nadania stopnia doktora) Okres, na który wnioskuje się o przyznanie stypendium Oświadczam, że wyrażam zgodę na przesyłanie korespondencji za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2019 r. poz. 123), w związku ze złożeniem wniosku. Objaśnienia: * Niepotrzebne skreślić. ** Wpisać, jeżeli posiada. Załączniki: 1) oświadczenia młodego naukowca:\na) potwierdzające, że informacje zawarte w części C wniosku są zgodne ze stanem faktycznym,\nb) o nieprzyznaniu mu w poprzednich latach stypendium ministra właściwego do spraw szkolnictwa wyższego i nauki dla wybitnych młodych naukowców wykazujących się znaczącymi osiągnięciami w działalności naukowej albo stypendium naukowego dla wybitnych młodych naukowców, na podstawie art. 28a ust. 1 ustawy z dnia 30 kwietnia 2010 r. o zasadach finansowania nauki (Dz. U. z 2018 r. poz. 87),\nc) o wyrażeniu zgody na przetwarzanie jego danych osobowych; 2) dokumenty, o których mowa w § 6 ust. 2 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców. CZĘŚĆ C – WYKAZ OSIĄGNIĘĆ W DZIAŁALNOŚCI NAUKOWEJ MŁODEGO NAUKOWCA\n1. Autorstwo lub współautorstwo monografii naukowej lub rozdziału w monografii naukowej wydanej przez wydawnictwo ujęte w wykazie wydawnictw sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1668, z późn. zm.2)): ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł monografii naukowej, tytuł rozdziału w monografii naukowej, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się monografii naukowej (miesiąc, rok), ISBN – Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), eISBN – elektroniczny Międzynarodowy Znormalizowany Numer Książki (International Standard Book Number), ISMN – Międzynarodowy Znormalizowany Numer Druku Muzycznego (International Standard Music Number), DOI (Digital Object Identifier – cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie wydawnictw, Indeks Hirscha, liczba cytowań według bazy Web of Science, z wyłączeniem autocytowań.\n2. Autorstwo lub współautorstwo artykułu naukowego opublikowanego w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowych, ujętych w wykazie tych czasopism i materiałów sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Tytuł czasopisma naukowego, tytuł artykułu naukowego, wkład autorski (w procentach), imiona i nazwiska współautorów (wraz z procentowym wkładem autorskim), nazwa wydawnictwa, miejsce wydania, miesiąc i rok wydania, data druku lub ukazania się artykułu naukowego (miesiąc, rok), ISSN – Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), eISSN – elektroniczny Międzynarodowy Znormalizowany Numer Wydawnictw Ciągłych (International Standard Serial Number), DOI (Digital Object Identifier\n– cyfrowy identyfikator dokumentu elektronicznego), liczba punktów w wykazie czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych, Indeks Hirscha, liczba cytowań według bazy Web of Science, z wyłączeniem autocytowań.\n3. Kierowanie projektem badawczym o wysokim poziomie innowacyjności finansowanym w ramach konkursu ogólnokrajowego lub międzynarodowego: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa projektu, numer projektu, nazwa konkursu, źródło finansowania projektu, okres trwania projektu, okres kierowania projektem, opis wykonywanych zadań, cel i efekty projektu.\n4. Zastosowanie praktyczne wyników badań naukowych lub prac rozwojowych, w tym zagraniczne zgłoszenie patentowe, udzielony patent lub wdrożenie wyników działalności naukowej w innej formie: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa wynalazku, numer i data zgłoszenia patentowego złożonego za granicą oraz miejsce jego złożenia, data i miejsce udzielenia patentu, numer patentu, nazwa podmiotu udzielającego patentu, nazwa państwa, na terytorium którego uzyskano ochronę, imiona i nazwiska współtwórców wynalazku (wraz z procentowym udziałem), informacje o wdrożeniu wyników działalności naukowej w innej formie.\n5. Autorstwo i wygłoszenie referatu naukowego dotyczącego badań naukowych o wysokim poziomie innowacyjności na międzynarodowej konferencji naukowej o wysokim prestiżu: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce konferencji, nazwa konferencji, zasięg konferencji (ogólnopolska/międzynarodowa), tytuł referatu, nazwa organizatora konferencji.\n6. Udział w międzynarodowym projekcie badawczym realizowanym z partnerem zagranicznym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa projektu, numer projektu, źródło finansowania projektu, imiona i nazwisko kierownika projektu, okres trwania projektu, okres uczestnictwa w projekcie, pełniona rola (kierownik projektu/główny wykonawca/wykonawca), opis wykonywanych zadań, cel i efekty projektu.\n7. Odbycie zagranicznego stażu lub wizyty studyjnej, a w przypadku osób, które ukończyły studia doktoranckie za granicą – odbycie stażu lub wizyty studyjnej w Polsce: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa państwa, nazwa uczelni albo instytucji naukowej, w której odbył się staż lub wizyta studyjna, rodzaj pobytu, okres pobytu, nazwa podmiotu kierującego, opis realizowanych zadań.\n8. Otrzymane stypendium zagraniczne: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Nazwa podmiotu, który przyznał stypendium, okres, na jaki przyznano stypendium, data przyznania.\n9. Działalność na rzecz upowszechniania wiedzy o dziedzictwie narodowym lub kulturowym w Polsce i za granicą – w przypadku dziedziny nauk humanistycznych, nauk teologicznych lub nauk społecznych: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Informacje o działaniach upowszechniających wiedzę o dziedzictwie narodowym lub kulturowym.\n10. Stała współpraca z prestiżową zagraniczną uczelnią lub zagraniczną instytucją naukową, w formie innej niż wymieniona w § 5 pkt 6–8 rozporządzenia Ministra Nauki i Szkolnictwa Wyższego z dnia 1 kwietnia 2019 r. w sprawie stypendiów ministra właściwego do spraw szkolnictwa wyższego i nauki dla studentów i wybitnych młodych naukowców: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data nawiązania współpracy, okres i forma współpracy, nazwa uczelni lub instytucji, opis realizowanych zadań, cel współpracy.\n11. Działanie twórcze w sztuce, w wyniku którego powstało dzieło artystyczne materialne lub niematerialne, w tym jego artystyczne wykonanie, stanowiące wkład w rozwój kultury: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Forma twórczości artystycznej, rodzaj i tytuł dzieła, okres, cel i efekty działań, pełniona rola w wykonaniu lub prezentacji dzieła, nazwa przeglądu, festiwalu, koncertu, nazwa organizatora prezentacji dzieła, nazwa wystawy, galerii lub miejsca w przestrzeni publicznej, imiona i nazwiska współtwórców (wraz z procentowym wkładem), miejsce i okres prezentacji dzieła, opis wykonywanych działań.\n12. Uzyskanie nagrody indywidualnej lub znaczący udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową w konkursie, na przeglądzie lub festiwalu muzycznym, teatralnym, filmowym, plastycznym lub architektonicznym o wysokim prestiżu i o zasięgu międzynarodowym: ………………………………………………………………………………………………………… ………………………………………………………………………………………………………… Data i miejsce uzyskania nagrody, nazwa konkursu, przeglądu lub festiwalu, uzyskane miejsce, forma uzyskanej nagrody, rodzaj nagrody (indywidualna/zespołowa), udział w powstaniu osiągnięcia, za które uzyskano nagrodę zespołową (w procentach), imiona i nazwiska członków zespołu (wraz z wkładem procentowym), nazwa organizatora.",
+   "page": 17,
+   "note": ""
+  }
+ ]
+}

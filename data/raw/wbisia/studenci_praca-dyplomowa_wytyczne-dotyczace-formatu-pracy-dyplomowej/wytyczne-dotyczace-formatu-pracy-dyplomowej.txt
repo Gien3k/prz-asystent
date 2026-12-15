@@ -1,0 +1,13 @@
+Wytyczne dotyczące formatu pracy dyplomowej
+2026-09-24
+Wytyczne dotyczące formatu pracy są podane w poniższych plikach:
+opis szablonu
+szablon w formacie Microsoft Office Word
+szablon w formacie LibreOffice Wri
+Obowiązkowym elementem pracy dyplomowej na każdym kierunku i stopniu studiów są:
+oświadczenie zawierające wykaz obszarów i narzędzi GenAI wykorzystanych w pracy, wg wzorca dostępnego w załączniku (plik DOCX)
+Oświadczenie zawarte w tekście pracy dyplomowej jako ostatnia strona pracy.
+identyczny plakat w dwóch formatach:
+w formacie A2 (wersja elektroniczna, PDF jako załącznik do pracy w APD) na nośniku załączanym do drukowanej wersji pracy.
+w formacie A4 (w tekście pracy dyplomowej jako ostatnia strona pracy)
+Plakat powinien być wizytówką pracy dyplomowej, zawierać krótki wstęp, zarys metody, wyniki (projekt, analiza), podsumowanie (wzbogacone rysunkami, tabelami, wykresami) - czyli rozszerzone graficzne streszczenie pracy. Nie powinno to być jedynie streszczenie, w formie jakiej jest zamieszczane na końcu pracy.

@@ -1,0 +1,2745 @@
+{
+ "document": "zasady-programow/uchwala_nr_29_2025",
+ "work": "zasady-programow",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "UCHWAŁA Nr 29/2025",
+    "SENATU POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 24 kwietnia 2025 r.",
+    "w sprawie zasad ustalania programu studiów oraz tworzenia i znoszenia",
+    "studiów na określonym kierunku, poziomie i profilu na Politechnice",
+    "Rzeszowskiej im. Ignacego Łukasiewicza.",
+    "Na podstawie art. 28 ust. 1 pkt 11 ustawy z dnia 20 lipca 2018 r. Prawo o",
+    "szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571 z późn. zm.), Senat",
+    "Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala, co następuje:",
+    "Postanowienia ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Politechnika Rzeszowska im. Ignacego Łukasiewicza zwana dalej „Uczelnią” prowadzi kształcenie na studiach na określonym kierunku, poziomie i profilu oraz formie studiów zgodnie z programem studiów ustalonym przez Senat.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Program studiów na określonym kierunku, poziomie i profilu jest ustalany po zasięgnięciu opinii:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wydziałowych komisji, które w zakresie działania mają zadania dotyczące opiniowania programów studiów;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "Rady Wydziału;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "Senackiej Komisji ds. kształcenia;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "Samorządu Studenckiego.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Ustalając program studiów na określonym kierunku, poziomie i profilu oraz formie studiów, należy uwzględnić w szczególności:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wytyczne określone w niniejszej uchwale;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "wnioski z analizy zgodności zakładanych efektów uczenia się z potrzebami rynku pracy oraz wnioski z analizy wyników monitoringu karier zawodowych absolwentów;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zalecenia Polskiej Komisji Akredytacyjnej;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "opinie interesariuszy zewnętrznych przedstawiane w szczególności na posiedzeniach ciał doradczych działających na wydziałach złożonych z przedstawicieli pracodawców.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Warunkiem ukończenia studiów na określonym kierunku, poziomie i profilu oraz formie studiów jest:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "uzyskanie wszystkich efektów uczenia się określonych w programie studiów;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "uzyskanie określonej w programie studiów dla danego kierunku poziomu i profilu liczby punktów ECTS (European Credit Transfer System) nie mniejszej niż:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "180 punktów ECTS w przypadku studiów pierwszego stopnia – licencjackich,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "210 punktów ECTS w przypadku studiów pierwszego stopnia – inżynierskich,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "90 punktów ECTS w przypadku studiów drugiego stopnia;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "złożenie egzaminu dyplomowego z wynikiem pozytywnym.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Studia stacjonarne pierwszego stopnia kończące się uzyskaniem tytułu licencjata trwają co najmniej sześć semestrów, inżyniera trwają co najmniej siedem semestrów.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Studia stacjonarne drugiego stopnia kończące się uzyskaniem tytułu magistra lub równoważnego trwają od trzech do pięciu semestrów.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Łączna liczba semestrów na studiach pierwszego i drugiego stopnia nie może być mniejsza niż 10.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Studia niestacjonarne pierwszego i drugiego stopnia na danym kierunku studiów mogą trwać dłużej niż odpowiednie kierunki studiów stacjonarnych.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Program studiów",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Program studiów dla określonego kierunku studiów, poziomu i profilu określa kierunkowe efekty uczenia się oraz opis procesu prowadzącego do uzyskania kierunkowych efektów uczenia się.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Określone dla danego kierunku, poziomu i profilu kierunkowe efekty uczenia się obejmują efekty uczenia się z kategorii wiedzy, umiejętności i kompetencji społecznych niezbędne do uzyskania kwalifikacji odpowiadających poziomowi 6 albo 7 Polskiej Ramy Kwalifikacji. Kierunkowe efekty uczenia się uwzględniają uniwersalne charakterystyki pierwszego stopnia określonych w ustawie o Zintegrowanym Systemie Kwalifikacji oraz charakterystyki drugiego stopnia określone w przepisach wydanych na podstawie art. 7 ust. 3 tej ustawy.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku kierunków studiów kończących się uzyskaniem tytułu zawodowego inżyniera lub magistra inżyniera kierunkowe efekty uczenia się zawierają również pełny zakres efektów uczenia się umożliwiający uzyskanie kompetencji inżynierskich.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Kierunkowe efekty uczenia się uwzględniają również efekty uczenia się w zakresie znajomości języka obcego: w przypadku studiów pierwszego stopnia na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego, w przypadku studiów drugiego stopnia na poziomie B2+ Europejskiego Systemu Opisu Kształcenia Językowego.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Program studiów może przewidywać zróżnicowanie organizacji kształcenia w ramach bloków tematycznych.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Program studiów o profilu praktycznym przewiduje realizację praktyk zawodowych. Minimalny wymiar praktyk zawodowych na profilu praktycznym określa ustawa Prawo o szkolnictwie wyższym i nauce.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Program studiów o profilu ogólnoakademickim może przewidywać realizację praktyk zawodowych.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Program studiów może określać zajęcia, w których udział i zaliczenie jest uwarunkowane wcześniejszym zaliczeniem odpowiednich zajęć.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "W ramach programu studiów dopuszcza się możliwość prowadzenia wybranych zajęć w języku obcym.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Program studiów:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "umożliwia studentowi wybór zajęć, którym przypisano punkty ECTS w wymiarze nie mniejszym niż 30% liczby punktów ECTS koniecznej do ukończenia studiów na danym poziomie;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "dla kierunku przyporządkowanego do więcej niż jednej dyscypliny określa dla każdej z tych dyscyplin procentowy udział liczby punktów ECTS w łącznej liczbie punktów ECTS koniecznej do ukończenia studiów na danym poziomie ze wskazaniem dyscypliny wiodącej;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "o profilu praktycznym obejmuje zajęcia kształtujące umiejętności praktyczne, którym przypisano punkty ECTS w wymiarze większym niż 50% liczby punktów ECTS koniecznej do ukończenia studiów na danym poziomie;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "o profilu ogólnoakademickim obejmuje zajęcia związane z prowadzoną w Uczelni działalnością naukową w dyscyplinie lub dyscyplinach, do których przyporządkowany jest kierunek studiów, którym przypisano punkty ECTS w wymiarze większym niż 50% liczby punktów ECTS koniecznej do ukończenia studiów na danym poziomie i uwzględnia udział studentów w zajęciach przygotowujących do prowadzenia działalności naukowej lub udział w tej działalności;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "przygotowujący do wykonywania zawodu architekt uwzględnia standardy kształcenia.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dokumentacja programu studiów",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Program studiów dla określonego kierunku studiów, poziomu i profilu jest sporządzany w wersji papierowej i elektronicznej z wykorzystaniem systemu KRK lub innego oprogramowania wskazanego przez rektora.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dokument pn. „Program studiów” zawiera w szczególności:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "podstawowe informacje o kierunku;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "opis kierunkowych efektów uczenia się;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "plan studiów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "parametry programu studiów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "opis metod weryfikacji kierunkowych efektów uczenia się;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "treści kształcenia;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "opis praktyk zawodowych, o ile program studiów uwzględnia realizację praktyk zawodowych.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W części programu studiów zawierającej podstawowe informacje o kierunku wskazuje się: nazwę kierunku, poziom i profil studiów, nazwę dyscypliny wiodącej i nazwy pozostałych dyscyplin, liczbę semestrów i liczbę punktów ECTS konieczną do ukończenia studiów na danym poziomie, łączną liczbę godzin zajęć, formę lub formy studiów, wymagania wstępne, tytuł zawodowy nadawany absolwentom oraz sporządza się opis sylwetki absolwenta.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W części programu studiów zawierającej opis kierunkowych efektów uczenia się uwzględnia się zasady określone w § 2 ust. 2 - 4 przy czym zaleca się, aby liczba efektów kierunkowych nie była większa niż: 15 – w zakresie wiedzy, 15 – w zakresie umiejętności, 5 – w zakresie kompetencji społecznych.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W części programu studiów zawierającej plan studiów uwzględnia się tabelaryczne zestawienie wszystkich zajęć z przypisaną do tych zajęć formą i liczbą godzin. Szczegółowy opis elementów planu studiów określa § 5.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W części programu studiów zawierającej opis parametrów programu studiów wskazuje się: łączną liczbę punktów ECTS, którą student musi uzyskać w ramach zajęć prowadzonych z bezpośrednim udziałem nauczycieli akademickich lub innych osób prowadzących zajęcia, łączną liczbę punktów ECTS jaką student musi uzyskać w ramach zajęć z dziedziny nauk humanistycznych lub nauk społecznych w przypadku kierunków studiów przyporządkowanych do dyscyplin w ramach dziedzin innych niż odpowiednio nauki humanistyczne lub nauki społeczne, łączną liczbę punktów ECTS przyporządkowaną zajęciom kształtującym umiejętności praktyczne, łączną liczbę punktów ECTS przyporządkowaną przedmiotom do wyboru, łączną liczbę punktów ECTS przyporządkowaną praktykom zawodowym lub stażom (jeżeli program studiów przewiduje praktyki lub staże), wymiar praktyk zawodowych lub staży (jeżeli program studiów przewiduje praktyki lub staże), łączną liczbę punktów ECTS którą student musi uzyskać w ramach zajęć z języka obcego, liczbę godzin zajęć z wychowania fizycznego.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W części programu studiów zawierającej opis metod weryfikacji kierunkowych efektów uczenia się wskazywane są podstawowe metody weryfikacji i oceny efektów uczenia się. Szczegółowe zasady oraz metody weryfikacji i oceny efektów uczenia się pozwalające na sprawdzenie i ocenę wszystkich efektów uczenia się opisane są w kartach zajęć opublikowanych na stronie internetowej danego wydziału.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "W części programu studiów zawierającej opis treści kształcenia uwzględnia się treści dla wszystkich zajęć wykazanych w planie studiów niezależnie od formy ich prowadzenia wraz z przypisaniem do nich kierunkowych efektów uczenia się.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Punkty ECTS",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "Ustalając program studiów należy uwzględnić następujące zasady w zakresie przypisywania punktów ECTS:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "przypisana do zajęć liczba punktów ECTS stanowi miarę średniego nakładu pracy studenta niezbędnego do uzyskania efektów uczenia się;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "jeden punkt ECTS odpowiada 25 - 30 godzinom pracy studenta obejmującym zajęcia zorganizowane przez Uczelnię oraz jego indywidualną pracę związaną z tymi zajęciami;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "punkty ECTS należy przypisać wszystkim zajęciom występującym w programie studiów, z zastrzeżeniem pkt 4;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "punktów ECTS nie przypisuje się zajęciom z wychowania fizycznego;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "w przypadku ustalania programu studiów dla studiów stacjonarnych i niestacjonarnych łączna liczba punktów ECTS konieczna do ukończenia studiów na określonym poziomie musi być taka sama na studiach stacjonarnych i niestacjonarnych;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "w przypadku studiów stacjonarnych co najmniej połowa punktów ECTS musi być uzyskana w ramach zajęć z bezpośrednim udziałem nauczycieli akademickich lub innych osób prowadzących zajęcia i studentów;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "w przypadku studiów niestacjonarnych mniej niż połowa punktów ECTS może być uzyskana z bezpośrednim udziałem nauczycieli akademickich lub innych osób prowadzących zajęcia i studentów.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Plan studiów",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Elementem programu studiów jest plan studiów.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Plan studiów sporządzany jest odrębnie dla studiów stacjonarnych i niestacjonarnych.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Plan studiów określa:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "czas trwania studiów (liczbę semestrów i lat studiów);",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "przyporządkowanie zajęć do poszczególnych semestrów wraz z odpowiadającą im liczbą punktów ECTS;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "formę zaliczenia poszczególnych zajęć (zaliczenie, egzamin);",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "podstawowe formy prowadzonych zajęć wraz z ich wymiarem godzinowym;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "liczbę punktów ECTS wymaganą do zaliczenia semestru;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "wymiar praktyk zawodowych w zakresie punktów ECTS, jeżeli program studiów przewiduje praktyki.",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Tworząc plan studiów należy uwzględnić następujące zasady:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku studiów stacjonarnych liczba punktów ECTS przypisana do zajęć w danym semestrze wynosi od 27 do 33 punktów ECTS, przy czym łączna liczba punktów dla roku studiów trwającego dwa semestry nie może być mniejsza niż 60;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku studiów niestacjonarnych liczba punktów ECTS przewidziana planem studiów dla danego semestru ulega zmniejszeniu, jeżeli czas trwania studiów ulega wydłużeniu;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "na studiach stacjonarnych każdy semestr studiów obejmuje 15 tygodni zajęć dydaktycznych;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "liczba godzin zajęć w tygodniu na studiach stacjonarnych nie powinna przekraczać 30, zaś liczba zjazdów w semestrze na studiach niestacjonarnych powinna być tak określona, aby liczba godzin zajęć dydaktycznych przypadająca na jeden dzień zjazdu nie przekraczała 10;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "z uwagi na specyfikę zajęć dydaktycznych prowadzonych na poszczególnych kierunkach i związaną z tym koniecznością skumulowania zajęć w wielogodzinne bloki, dopuszcza się chwilowe przekroczenie maksymalnej liczby godzin w tygodniu o 6 godzin;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "zajęcia na studiach niestacjonarnych mogą być prowadzone w systemie zjazdów trwających od piątkowego popołudnia do niedzieli włącznie;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "szczegółowe zasady organizacji studiów, w tym organizację roku akademickiego oraz zasady skracania semestru studiów określa zarządzenie rektora.",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zajęcia",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dla zajęć określonych w planie studiów sporządza się kartę zajęć.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Karta zajęć jest sporządzana elektronicznie z wykorzystaniem oprogramowania, o którym mowa w § 3 ust. 1.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Karta zajęć określa, w szczególności:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "elementy wchodzące w skład programu studiów:",
+            "page": 7,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "nazwę zajęć,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "liczbę punktów ECTS ze wskazaniem sposobu jej wyznaczenia,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "efekty uczenia się,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "treści programowe zapewniające uzyskanie efektów uczenia się,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "formy zajęć,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "liczbę godzin zajęć w ramach poszczególnych form zajęć,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "g",
+              "title": "",
+              "text": "sposób oraz formę weryfikacji i oceny efektów uczenia się,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "elementy dodatkowe:",
+            "page": 7,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "imię i nazwisko koordynatora zajęć,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "metody i techniki kształcenia,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "warunki i sposób zaliczenia poszczególnych form zajęć,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "sposób ustalenia oceny końcowej,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "wymagania wstępne,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "zalecaną literaturę,",
+              "page": 7,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "g",
+              "title": "",
+              "text": "publikacje naukowe nauczycieli akademickich lub innych osób prowadzących zajęcia w przypadku zajęć związanych z prowadzoną działalnością naukową.",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Karty zajęć są sporządzane w języku polskim. W przypadku zajęć prowadzonych w języku angielskim karty zajęć należy również sporządzić w języku angielskim.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zasady nadzoru nad zmianami w kartach zajęć w tym w szczególności procedury zatwierdzania oraz okresowych przeglądów kart zajęć określają odrębne przepisy.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zajęcia z języka obcego i wychowania fizycznego. Praca dyplomowa",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Minimalna liczba godzin zajęć oraz punktów ECTS dla następujących grup przedmiotów powinna wynosić odpowiednio:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "języki obce:",
+            "page": 8,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "na studiach stacjonarnych pierwszego stopnia łączna liczba godzin zajęć z języka obcego kończąca się egzaminem na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego wynosi nie mniej niż 120 godzin, którym należy przypisać nie mniej niż 9 punktów ECTS,",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "na studiach stacjonarnych drugiego stopnia łączna liczba godzin zajęć z języka obcego w zakresie studiowanej dyscypliny kończąca się zaliczeniem wynosi nie mniej niż 30 godzin, którym należy przypisać nie mniej niż 2 punkty ECTS;",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wychowanie fizyczne:",
+            "page": 8,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "na studiach stacjonarnych pierwszego stopnia łączna liczba godzin zajęć z wychowania fizycznego wynosi 60 godzin;",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "zajęcia z dziedziny nauk humanistycznych lub nauk społecznych:",
+            "page": 8,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "w przypadku kierunków studiów przyporządkowanych do dyscyplin w ramach dziedzin innych niż odpowiednio nauki humanistyczne lub nauki społeczne co najmniej 5 punktów ECTS na każdym poziomie studiów.",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zaleca się, aby maksymalna liczba punktów ECTS przypisana pracy dyplomowej wynosiła odpowiednio:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "15 punktów ECTS w przypadku studiów pierwszego stopnia;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "20 punktów ECTS w przypadku studiów drugiego stopnia.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zajęcia zdalne",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Zajęcia dydaktyczne na Uczelni mogą być prowadzone z wykorzystaniem metod i technik kształcenia na odległość, jeżeli spełniono łącznie wymagania określone w rozporządzeniu ministra właściwego do spraw szkolnictwa wyższego w sprawie studiów.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku zajęć kształtujących umiejętności praktyczne metody i techniki kształcenia na odległość mogą być wykorzystywane pomocniczo.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Liczba punktów ECTS, jaka może być uzyskana w ramach kształcenia z wykorzystaniem metod i technik kształcenia na odległość, nie może być większa niż:",
+          "page": 9,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "50% liczby punktów ECTS koniecznej do ukończenia studiów w przypadku studiów o profilu praktycznym;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "70% liczby punktów ECTS koniecznej do ukończenia studiów w przypadku studiów o profilu ogólnoakademickim.",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Szczegółowe zasady oraz formy zajęć prowadzone z wykorzystaniem metod i technik kształcenia na odległość określa rektor w drodze zarządzenia.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Prowadzenie zajęć",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Zajęcia na Uczelni są prowadzone przez nauczycieli akademickich zatrudnionych w Uczelni posiadających kompetencje i doświadczenie pozwalające na prawidłową realizację zajęć oraz przez inne osoby, które posiadają takie kompetencje i doświadczenie.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W ramach programu studiów o profilu:",
+          "page": 9,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "praktycznym – co najmniej 50% godzin zajęć prowadzonych jest przez nauczycieli akademickich zatrudnionych w Uczelni jako podstawowym miejscu pracy;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "ogólnoakademickim – co najmniej 75% godzin zajęć prowadzonych jest przez nauczycieli akademickich zatrudnionych w Uczelni jako podstawowym miejscu pracy.",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zajęcia kształtujące umiejętności praktyczne przewidziane w programie studiów o profilu praktycznym, są prowadzone:",
+          "page": 9,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w warunkach właściwych dla danego zakresu działalności zawodowej;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w sposób umożliwiający wykonywanie czynności praktycznych przez studentów.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Ustalanie i zmiana programu studiów",
+      "text": "",
+      "page": 10,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Program studiów na określonym kierunku, poziomie i profilu studiów ustala Senat na wniosek dziekana składany do prorektora ds. kształcenia.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dziekan składa wniosek w sprawie ustalenia programu studiów zawierający w szczególności dokument pn. „Program studiów” spełniający wymagania określone niniejszą uchwałą do prorektora ds. kształcenia, nie później niż na miesiąc przed planowanym terminem posiedzenia Senackiej Komisji ds. kształcenia.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Program studiów wraz z uchwałą Senatu w sprawie ustalenia programu studiów na określonym kierunku poziomie i profilu Uczelnia udostępnia w Biuletynie Informacji Publicznej nie później niż w terminie 14 dni od dnia jego przyjęcia i nie później niż na 3 miesiące przed rozpoczęciem danego cyklu kształcenia.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Po ustaleniu programu studiów przez Senat z zachowaniem terminów określonych w ust. 3 na stronie internetowej wydziału jest udostępniany plan studiów wraz z kartami zajęć.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Program studiów podlega systematycznej ocenie i doskonaleniu. W celu doskonalenia programu studiów można dokonywać w nim zmian z zastrzeżeniem przepisów ust. 2.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Każda zmiana programu studiów wymaga uchwały Senatu. Przy ustalaniu zmian w programie studiów przepisy niniejszej uchwały stosuje się odpowiednio, przy czym uchwała Senatu w sprawie ustalenia programu studiów na określonym kierunku, poziomie i profilu jest udostępniana w Biuletynie Informacji Publicznej na miesiąc przed rozpoczęciem semestru, którego dotyczą zmiany.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W programie studiów można wprowadzać zmiany w szczególności:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w doborze treści kształcenia przekazywanych studentom w ramach zajęć, uwzględniających najnowsze osiągnięcia naukowe, artystyczne, lub związane z działalnością zawodową;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "koniecznych do:",
+            "page": 10,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "usunięcia nieprawidłowości stwierdzonych przez Polską Komisję Akredytacyjną,",
+              "page": 10,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "dostosowania programu studiów do zmian w przepisach powszechnie obowiązujących.",
+              "page": 11,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku studiów utworzonych na podstawie pozwolenia ministra właściwego do spraw szkolnictwa wyższego można dokonywać zmian łącznie do 30% ogólnej liczby efektów uczenia się aktualnych na dzień wydania tego pozwolenia.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zmiany w programie studiów, o których mowa w:",
+          "page": 11,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "ust. 3 pkt 1 i ust. 4 – są wprowadzane z początkiem nowego cyklu kształcenia;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "ust. 3 pkt 2 – mogą być wprowadzane w trakcie cyklu kształcenia.",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu",
+      "text": "",
+      "page": 11,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Utworzenie nowego kierunku studiów na określonym poziomie i profilu wymaga zgody rektora uzyskanej zgodnie z postanowieniami poniższych ustępów.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Z wnioskiem do rektora o wyrażenie wstępnej zgody na utworzenie nowego kierunku studiów na określonym poziomie i profilu występuje dziekan wydziału, do którego będzie przyporządkowany nowotworzony kierunek studiów.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wniosek, o którym mowa w ust. 2 zawiera krótki opis nowego kierunku studiów wraz ze wskazaniem dyscyplin naukowych, do których ten kierunek zostanie przypisany. Do wniosku należy dołączyć:",
+          "page": 11,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "opinię dotyczącą utworzenia nowego kierunku studiów wydaną przez dziekanów tych wydziałów, które będą uczestniczyły w tworzeniu nowego kierunku studiów, w przypadku, gdy inicjatorem utworzenia nowego kierunku studiów jest więcej niż jeden wydział;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "opinię dotyczącą utworzenia nowego kierunku studiów wydaną przez dziekanów tych wydziałów, na których na Uczelni są już prowadzone kierunki studiów lub bloki tematyczne (specjalności) o zbliżonej nazwie lub efektach uczenia się albo oświadczenie dziekana wnioskującego, że podobny kierunek nie jest na Uczelni prowadzony;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "opinię prorektora ds. kształcenia;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wniosek, o którym mowa w ust. 2 składa się nie później niż do dnia:",
+          "page": 11,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "30 stycznia w przypadku studiów rozpoczynających się od semestru zimowego;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "30 maja w przypadku studiów rozpoczynających się od semestru letniego.",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wnioski o wyrażenie zgody na utworzenie nowego kierunku studiów złożone po terminach określonych w ust. 4 pozostawia się bez rozpatrzenia, chyba że wystąpi potrzeba utworzenia studiów z inicjatywy podmiotów zewnętrznych i będzie możliwe spełnienie pozostałych wymagań wskazanych w niniejszej uchwale.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Rektor po zapoznaniu się z wnioskiem, o którym mowa w ust. 2 odmawia udzielenia zgody albo wyraża wstępną zgodę na utworzenie nowego kierunku studiów na określonym poziomie i profilu. Wstępna zgoda rektora może mieć również charakter warunkowy.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Po uzyskaniu wstępnej zgody rektora na utworzenie nowego kierunku studiów na określonym poziomie i profilu dziekan składa do Działu Kształcenia dokument pn. „Program studiów”, dołączając uzyskaną zgodę, celem przeprowadzenia weryfikacji formalnej proponowanego programu studiów.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "W przypadku, gdy w trakcie prowadzonej weryfikacji, o której mowa w ust. 7 zostaną stwierdzone braki lub nieprawidłowości w dokumencie pn. „Program studiów”, dziekan zostanie wezwany do uzupełnienia stwierdzonych braków lub usunięcia nieprawidłowości. Dziekan jest zobowiązany do uzupełnienia braków lub usunięcia nieprawidłowości pod rygorem nieskierowania dokumentu pn. „Programu studiów” do dalszych prac.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "W przypadku gdy weryfikacja, o której mowa w ust. 7 zakończy się wynikiem pozytywnym i dokument pn. „Program studiów” będzie spełniał wymogi formalne, rektor mając na uwadze całokształt okoliczności podejmuje ostateczną decyzję w sprawie utworzenia nowego kierunku studiów i skierowania dokumentu pn. „Program studiów” do procedowania przez właściwą Radę Wydziału.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Po zaopiniowaniu dokumentu pn. „Program studiów” przez właściwą Radę Wydziału, Senacką Komisję ds. kształcenia oraz Samorząd Studentów rektor może utworzyć studia na określonym kierunku, poziomie i profilu z zastrzeżeniem ust. 11.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "W przypadku tworzenia studiów wymagających uzyskania pozwolenia właściwego ministra z wnioskiem o pozwolenie na utworzenie studiów na określonym kierunku, poziomie i profilu występuje rektor.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Decyzję w sprawie zniesienia studiów na określonym kierunku, poziomie i profilu podejmuje rektor na wniosek dziekana.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dziekan występuje z wnioskiem w sprawie zniesienia studiów, zawierającym:",
+          "page": 12,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "planowaną datę zniesienia studiów (rok akademicki),",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "zasady postępowania w stosunku do studentów odbywających zajęcia w ramach znoszonych studiów.",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Dziekan występuje z wnioskiem w sprawie zniesienia studiów nie później niż do dnia 30 kwietnia roku poprzedzającego rok akademicki, od którego nie jest planowane prowadzenie rekrutacji na określonym kierunku, poziomie i profilu.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "Traci moc:",
+        "page": 13,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "uchwała nr 34/2017 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 marca 2017 r. w sprawie wytycznych dla rad wydziałów dotyczących opracowania programów kształcenia studiów wyższych;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "uchwała nr 44/2019 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 6 czerwca 2019 r. w sprawie zasad ustalania programu studiów wyższych z późn. zm.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Postanowienia końcowe",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W sprawach nieuregulowanych w niniejszej uchwale dotyczących zasad ustalania programu studiów rozstrzyga prorektor ds. kształcenia.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Uchwała wchodzi w życie z dniem podjęcia i ma zastosowanie do programów studiów ustalanych dla cykli kształcenia rozpoczynających się od roku akademickiego 2025/2026.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Programy studiów ustalone zgodnie z uchwałą, o której mowa w ust. 1, zachowują moc, z tym że wszelkie zmiany w tych programach są wprowadzane na zasadach określonych w niniejszej uchwale.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Politechnika Rzeszowska im. Ignacego Łukasiewicza zwana dalej „Uczelnią” prowadzi kształcenie na studiach na określonym kierunku, poziomie i profilu oraz formie studiów zgodnie z programem studiów ustalonym przez Senat.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Program studiów na określonym kierunku, poziomie i profilu jest ustalany po zasięgnięciu opinii:\n1) wydziałowych komisji, które w zakresie działania mają zadania dotyczące opiniowania programów studiów;\n2) Rady Wydziału;\n3) Senackiej Komisji ds. kształcenia;\n4) Samorządu Studenckiego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Ustalając program studiów na określonym kierunku, poziomie i profilu oraz formie studiów, należy uwzględnić w szczególności:\n1) wytyczne określone w niniejszej uchwale;\n2) wnioski z analizy zgodności zakładanych efektów uczenia się z potrzebami rynku pracy oraz wnioski z analizy wyników monitoringu karier zawodowych absolwentów;\n3) zalecenia Polskiej Komisji Akredytacyjnej;\n4) opinie interesariuszy zewnętrznych przedstawiane w szczególności na posiedzeniach ciał doradczych działających na wydziałach złożonych z przedstawicieli pracodawców.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Warunkiem ukończenia studiów na określonym kierunku, poziomie i profilu oraz formie studiów jest:\n1) uzyskanie wszystkich efektów uczenia się określonych w programie studiów;\n2) uzyskanie określonej w programie studiów dla danego kierunku poziomu i profilu liczby punktów ECTS (European Credit Transfer System) nie mniejszej niż:\na) 180 punktów ECTS w przypadku studiów pierwszego stopnia – licencjackich,\nb) 210 punktów ECTS w przypadku studiów pierwszego stopnia – inżynierskich,\nc) 90 punktów ECTS w przypadku studiów drugiego stopnia;\n3) złożenie egzaminu dyplomowego z wynikiem pozytywnym.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. Studia stacjonarne pierwszego stopnia kończące się uzyskaniem tytułu licencjata trwają co najmniej sześć semestrów, inżyniera trwają co najmniej siedem semestrów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust6",
+   "segment": "",
+   "unit": "§ 1 ust. 6",
+   "path": [],
+   "text": "6. Studia stacjonarne drugiego stopnia kończące się uzyskaniem tytułu magistra lub równoważnego trwają od trzech do pięciu semestrów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust7",
+   "segment": "",
+   "unit": "§ 1 ust. 7",
+   "path": [],
+   "text": "7. Łączna liczba semestrów na studiach pierwszego i drugiego stopnia nie może być mniejsza niż 10.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust8",
+   "segment": "",
+   "unit": "§ 1 ust. 8",
+   "path": [],
+   "text": "8. Studia niestacjonarne pierwszego i drugiego stopnia na danym kierunku studiów mogą trwać dłużej niż odpowiednie kierunki studiów stacjonarnych.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "1. Program studiów dla określonego kierunku studiów, poziomu i profilu określa kierunkowe efekty uczenia się oraz opis procesu prowadzącego do uzyskania kierunkowych efektów uczenia się.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "2. Określone dla danego kierunku, poziomu i profilu kierunkowe efekty uczenia się obejmują efekty uczenia się z kategorii wiedzy, umiejętności i kompetencji społecznych niezbędne do uzyskania kwalifikacji odpowiadających poziomowi 6 albo 7 Polskiej Ramy Kwalifikacji. Kierunkowe efekty uczenia się uwzględniają uniwersalne charakterystyki pierwszego stopnia określonych w ustawie o Zintegrowanym Systemie Kwalifikacji oraz charakterystyki drugiego stopnia określone w przepisach wydanych na podstawie art. 7 ust. 3 tej ustawy.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "3. W przypadku kierunków studiów kończących się uzyskaniem tytułu zawodowego inżyniera lub magistra inżyniera kierunkowe efekty uczenia się zawierają również pełny zakres efektów uczenia się umożliwiający uzyskanie kompetencji inżynierskich.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "4. Kierunkowe efekty uczenia się uwzględniają również efekty uczenia się w zakresie znajomości języka obcego: w przypadku studiów pierwszego stopnia na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego, w przypadku studiów drugiego stopnia na poziomie B2+ Europejskiego Systemu Opisu Kształcenia Językowego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "5. Program studiów może przewidywać zróżnicowanie organizacji kształcenia w ramach bloków tematycznych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "6. Program studiów o profilu praktycznym przewiduje realizację praktyk zawodowych. Minimalny wymiar praktyk zawodowych na profilu praktycznym określa ustawa Prawo o szkolnictwie wyższym i nauce.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "7. Program studiów o profilu ogólnoakademickim może przewidywać realizację praktyk zawodowych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust8",
+   "segment": "",
+   "unit": "§ 2 ust. 8",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "8. Program studiów może określać zajęcia, w których udział i zaliczenie jest uwarunkowane wcześniejszym zaliczeniem odpowiednich zajęć.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust9",
+   "segment": "",
+   "unit": "§ 2 ust. 9",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "9. W ramach programu studiów dopuszcza się możliwość prowadzenia wybranych zajęć w języku obcym.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust10",
+   "segment": "",
+   "unit": "§ 2 ust. 10",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "10. Program studiów:\n1) umożliwia studentowi wybór zajęć, którym przypisano punkty ECTS w wymiarze nie mniejszym niż 30% liczby punktów ECTS koniecznej do ukończenia studiów na danym poziomie;\n2) dla kierunku przyporządkowanego do więcej niż jednej dyscypliny określa dla każdej z tych dyscyplin procentowy udział liczby punktów ECTS w łącznej liczbie punktów ECTS koniecznej do ukończenia studiów na danym poziomie ze wskazaniem dyscypliny wiodącej;\n3) o profilu praktycznym obejmuje zajęcia kształtujące umiejętności praktyczne, którym przypisano punkty ECTS w wymiarze większym niż 50% liczby punktów ECTS koniecznej do ukończenia studiów na danym poziomie;\n4) o profilu ogólnoakademickim obejmuje zajęcia związane z prowadzoną w Uczelni działalnością naukową w dyscyplinie lub dyscyplinach, do których przyporządkowany jest kierunek studiów, którym przypisano punkty ECTS w wymiarze większym niż 50% liczby punktów ECTS koniecznej do ukończenia studiów na danym poziomie i uwzględnia udział studentów w zajęciach przygotowujących do prowadzenia działalności naukowej lub udział w tej działalności;\n5) przygotowujący do wykonywania zawodu architekt uwzględnia standardy kształcenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "1. Program studiów dla określonego kierunku studiów, poziomu i profilu jest sporządzany w wersji papierowej i elektronicznej z wykorzystaniem systemu KRK lub innego oprogramowania wskazanego przez rektora.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "2. Dokument pn. „Program studiów” zawiera w szczególności:\n1) podstawowe informacje o kierunku;\n2) opis kierunkowych efektów uczenia się;\n3) plan studiów;\n4) parametry programu studiów;\n5) opis metod weryfikacji kierunkowych efektów uczenia się;\n6) treści kształcenia;\n7) opis praktyk zawodowych, o ile program studiów uwzględnia realizację praktyk zawodowych.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "3. W części programu studiów zawierającej podstawowe informacje o kierunku wskazuje się: nazwę kierunku, poziom i profil studiów, nazwę dyscypliny wiodącej i nazwy pozostałych dyscyplin, liczbę semestrów i liczbę punktów ECTS konieczną do ukończenia studiów na danym poziomie, łączną liczbę godzin zajęć, formę lub formy studiów, wymagania wstępne, tytuł zawodowy nadawany absolwentom oraz sporządza się opis sylwetki absolwenta.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "4. W części programu studiów zawierającej opis kierunkowych efektów uczenia się uwzględnia się zasady określone w § 2 ust. 2 - 4 przy czym zaleca się, aby liczba efektów kierunkowych nie była większa niż: 15 – w zakresie wiedzy, 15 – w zakresie umiejętności, 5 – w zakresie kompetencji społecznych.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "5. W części programu studiów zawierającej plan studiów uwzględnia się tabelaryczne zestawienie wszystkich zajęć z przypisaną do tych zajęć formą i liczbą godzin. Szczegółowy opis elementów planu studiów określa § 5.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "6. W części programu studiów zawierającej opis parametrów programu studiów wskazuje się: łączną liczbę punktów ECTS, którą student musi uzyskać w ramach zajęć prowadzonych z bezpośrednim udziałem nauczycieli akademickich lub innych osób prowadzących zajęcia, łączną liczbę punktów ECTS jaką student musi uzyskać w ramach zajęć z dziedziny nauk humanistycznych lub nauk społecznych w przypadku kierunków studiów przyporządkowanych do dyscyplin w ramach dziedzin innych niż odpowiednio nauki humanistyczne lub nauki społeczne, łączną liczbę punktów ECTS przyporządkowaną zajęciom kształtującym umiejętności praktyczne, łączną liczbę punktów ECTS przyporządkowaną przedmiotom do wyboru, łączną liczbę punktów ECTS przyporządkowaną praktykom zawodowym lub stażom (jeżeli program studiów przewiduje praktyki lub staże), wymiar praktyk zawodowych lub staży (jeżeli program studiów przewiduje praktyki lub staże), łączną liczbę punktów ECTS którą student musi uzyskać w ramach zajęć z języka obcego, liczbę godzin zajęć z wychowania fizycznego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "7. W części programu studiów zawierającej opis metod weryfikacji kierunkowych efektów uczenia się wskazywane są podstawowe metody weryfikacji i oceny efektów uczenia się. Szczegółowe zasady oraz metody weryfikacji i oceny efektów uczenia się pozwalające na sprawdzenie i ocenę wszystkich efektów uczenia się opisane są w kartach zajęć opublikowanych na stronie internetowej danego wydziału.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3/ust8",
+   "segment": "",
+   "unit": "§ 3 ust. 8",
+   "path": [
+    "Dokumentacja programu studiów"
+   ],
+   "text": "8. W części programu studiów zawierającej opis treści kształcenia uwzględnia się treści dla wszystkich zajęć wykazanych w planie studiów niezależnie od formy ich prowadzenia wraz z przypisaniem do nich kierunkowych efektów uczenia się.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [
+    "Punkty ECTS"
+   ],
+   "text": "Ustalając program studiów należy uwzględnić następujące zasady w zakresie przypisywania punktów ECTS:\n1) przypisana do zajęć liczba punktów ECTS stanowi miarę średniego nakładu pracy studenta niezbędnego do uzyskania efektów uczenia się;\n2) jeden punkt ECTS odpowiada 25 - 30 godzinom pracy studenta obejmującym zajęcia zorganizowane przez Uczelnię oraz jego indywidualną pracę związaną z tymi zajęciami;\n3) punkty ECTS należy przypisać wszystkim zajęciom występującym w programie studiów, z zastrzeżeniem pkt 4;\n4) punktów ECTS nie przypisuje się zajęciom z wychowania fizycznego;\n5) w przypadku ustalania programu studiów dla studiów stacjonarnych i niestacjonarnych łączna liczba punktów ECTS konieczna do ukończenia studiów na określonym poziomie musi być taka sama na studiach stacjonarnych i niestacjonarnych;\n6) w przypadku studiów stacjonarnych co najmniej połowa punktów ECTS musi być uzyskana w ramach zajęć z bezpośrednim udziałem nauczycieli akademickich lub innych osób prowadzących zajęcia i studentów;\n7) w przypadku studiów niestacjonarnych mniej niż połowa punktów ECTS może być uzyskana z bezpośrednim udziałem nauczycieli akademickich lub innych osób prowadzących zajęcia i studentów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Plan studiów"
+   ],
+   "text": "1. Elementem programu studiów jest plan studiów.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Plan studiów"
+   ],
+   "text": "2. Plan studiów sporządzany jest odrębnie dla studiów stacjonarnych i niestacjonarnych.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Plan studiów"
+   ],
+   "text": "3. Plan studiów określa:\n1) czas trwania studiów (liczbę semestrów i lat studiów);\n2) przyporządkowanie zajęć do poszczególnych semestrów wraz z odpowiadającą im liczbą punktów ECTS;\n3) formę zaliczenia poszczególnych zajęć (zaliczenie, egzamin);\n4) podstawowe formy prowadzonych zajęć wraz z ich wymiarem godzinowym;\n5) liczbę punktów ECTS wymaganą do zaliczenia semestru;\n6) wymiar praktyk zawodowych w zakresie punktów ECTS, jeżeli program studiów przewiduje praktyki.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [
+    "Plan studiów"
+   ],
+   "text": "4. Tworząc plan studiów należy uwzględnić następujące zasady:\n1) w przypadku studiów stacjonarnych liczba punktów ECTS przypisana do zajęć w danym semestrze wynosi od 27 do 33 punktów ECTS, przy czym łączna liczba punktów dla roku studiów trwającego dwa semestry nie może być mniejsza niż 60;\n2) w przypadku studiów niestacjonarnych liczba punktów ECTS przewidziana planem studiów dla danego semestru ulega zmniejszeniu, jeżeli czas trwania studiów ulega wydłużeniu;\n3) na studiach stacjonarnych każdy semestr studiów obejmuje 15 tygodni zajęć dydaktycznych;\n4) liczba godzin zajęć w tygodniu na studiach stacjonarnych nie powinna przekraczać 30, zaś liczba zjazdów w semestrze na studiach niestacjonarnych powinna być tak określona, aby liczba godzin zajęć dydaktycznych przypadająca na jeden dzień zjazdu nie przekraczała 10;\n5) z uwagi na specyfikę zajęć dydaktycznych prowadzonych na poszczególnych kierunkach i związaną z tym koniecznością skumulowania zajęć w wielogodzinne bloki, dopuszcza się chwilowe przekroczenie maksymalnej liczby godzin w tygodniu o 6 godzin;\n6) zajęcia na studiach niestacjonarnych mogą być prowadzone w systemie zjazdów trwających od piątkowego popołudnia do niedzieli włącznie;\n7) szczegółowe zasady organizacji studiów, w tym organizację roku akademickiego oraz zasady skracania semestru studiów określa zarządzenie rektora.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Zajęcia"
+   ],
+   "text": "1. Dla zajęć określonych w planie studiów sporządza się kartę zajęć.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Zajęcia"
+   ],
+   "text": "2. Karta zajęć jest sporządzana elektronicznie z wykorzystaniem oprogramowania, o którym mowa w § 3 ust. 1.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [
+    "Zajęcia"
+   ],
+   "text": "3. Karta zajęć określa, w szczególności:\n1) elementy wchodzące w skład programu studiów:\na) nazwę zajęć,\nb) liczbę punktów ECTS ze wskazaniem sposobu jej wyznaczenia,\nc) efekty uczenia się,\nd) treści programowe zapewniające uzyskanie efektów uczenia się,\ne) formy zajęć,\nf) liczbę godzin zajęć w ramach poszczególnych form zajęć,\ng) sposób oraz formę weryfikacji i oceny efektów uczenia się,\n2) elementy dodatkowe:\na) imię i nazwisko koordynatora zajęć,\nb) metody i techniki kształcenia,\nc) warunki i sposób zaliczenia poszczególnych form zajęć,\nd) sposób ustalenia oceny końcowej,\ne) wymagania wstępne,\nf) zalecaną literaturę,\ng) publikacje naukowe nauczycieli akademickich lub innych osób prowadzących zajęcia w przypadku zajęć związanych z prowadzoną działalnością naukową.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [
+    "Zajęcia"
+   ],
+   "text": "4. Karty zajęć są sporządzane w języku polskim. W przypadku zajęć prowadzonych w języku angielskim karty zajęć należy również sporządzić w języku angielskim.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [
+    "Zajęcia"
+   ],
+   "text": "5. Zasady nadzoru nad zmianami w kartach zajęć w tym w szczególności procedury zatwierdzania oraz okresowych przeglądów kart zajęć określają odrębne przepisy.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Zajęcia z języka obcego i wychowania fizycznego. Praca dyplomowa"
+   ],
+   "text": "1. Minimalna liczba godzin zajęć oraz punktów ECTS dla następujących grup przedmiotów powinna wynosić odpowiednio:\n1) języki obce:\na) na studiach stacjonarnych pierwszego stopnia łączna liczba godzin zajęć z języka obcego kończąca się egzaminem na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego wynosi nie mniej niż 120 godzin, którym należy przypisać nie mniej niż 9 punktów ECTS,\nb) na studiach stacjonarnych drugiego stopnia łączna liczba godzin zajęć z języka obcego w zakresie studiowanej dyscypliny kończąca się zaliczeniem wynosi nie mniej niż 30 godzin, którym należy przypisać nie mniej niż 2 punkty ECTS;\n2) wychowanie fizyczne:\na) na studiach stacjonarnych pierwszego stopnia łączna liczba godzin zajęć z wychowania fizycznego wynosi 60 godzin;\n3) zajęcia z dziedziny nauk humanistycznych lub nauk społecznych:\na) w przypadku kierunków studiów przyporządkowanych do dyscyplin w ramach dziedzin innych niż odpowiednio nauki humanistyczne lub nauki społeczne co najmniej 5 punktów ECTS na każdym poziomie studiów.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Zajęcia z języka obcego i wychowania fizycznego. Praca dyplomowa"
+   ],
+   "text": "2. Zaleca się, aby maksymalna liczba punktów ECTS przypisana pracy dyplomowej wynosiła odpowiednio:\n1) 15 punktów ECTS w przypadku studiów pierwszego stopnia;\n2) 20 punktów ECTS w przypadku studiów drugiego stopnia.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Zajęcia zdalne"
+   ],
+   "text": "1. Zajęcia dydaktyczne na Uczelni mogą być prowadzone z wykorzystaniem metod i technik kształcenia na odległość, jeżeli spełniono łącznie wymagania określone w rozporządzeniu ministra właściwego do spraw szkolnictwa wyższego w sprawie studiów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Zajęcia zdalne"
+   ],
+   "text": "2. W przypadku zajęć kształtujących umiejętności praktyczne metody i techniki kształcenia na odległość mogą być wykorzystywane pomocniczo.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Zajęcia zdalne"
+   ],
+   "text": "3. Liczba punktów ECTS, jaka może być uzyskana w ramach kształcenia z wykorzystaniem metod i technik kształcenia na odległość, nie może być większa niż:\n1) 50% liczby punktów ECTS koniecznej do ukończenia studiów w przypadku studiów o profilu praktycznym;\n2) 70% liczby punktów ECTS koniecznej do ukończenia studiów w przypadku studiów o profilu ogólnoakademickim.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Zajęcia zdalne"
+   ],
+   "text": "4. Szczegółowe zasady oraz formy zajęć prowadzone z wykorzystaniem metod i technik kształcenia na odległość określa rektor w drodze zarządzenia.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Prowadzenie zajęć"
+   ],
+   "text": "1. Zajęcia na Uczelni są prowadzone przez nauczycieli akademickich zatrudnionych w Uczelni posiadających kompetencje i doświadczenie pozwalające na prawidłową realizację zajęć oraz przez inne osoby, które posiadają takie kompetencje i doświadczenie.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Prowadzenie zajęć"
+   ],
+   "text": "2. W ramach programu studiów o profilu:\n1) praktycznym – co najmniej 50% godzin zajęć prowadzonych jest przez nauczycieli akademickich zatrudnionych w Uczelni jako podstawowym miejscu pracy;\n2) ogólnoakademickim – co najmniej 75% godzin zajęć prowadzonych jest przez nauczycieli akademickich zatrudnionych w Uczelni jako podstawowym miejscu pracy.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Prowadzenie zajęć"
+   ],
+   "text": "3. Zajęcia kształtujące umiejętności praktyczne przewidziane w programie studiów o profilu praktycznym, są prowadzone:\n1) w warunkach właściwych dla danego zakresu działalności zawodowej;\n2) w sposób umożliwiający wykonywanie czynności praktycznych przez studentów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "1. Program studiów na określonym kierunku, poziomie i profilu studiów ustala Senat na wniosek dziekana składany do prorektora ds. kształcenia.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "2. Dziekan składa wniosek w sprawie ustalenia programu studiów zawierający w szczególności dokument pn. „Program studiów” spełniający wymagania określone niniejszą uchwałą do prorektora ds. kształcenia, nie później niż na miesiąc przed planowanym terminem posiedzenia Senackiej Komisji ds. kształcenia.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "3. Program studiów wraz z uchwałą Senatu w sprawie ustalenia programu studiów na określonym kierunku poziomie i profilu Uczelnia udostępnia w Biuletynie Informacji Publicznej nie później niż w terminie 14 dni od dnia jego przyjęcia i nie później niż na 3 miesiące przed rozpoczęciem danego cyklu kształcenia.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§10/ust4",
+   "segment": "",
+   "unit": "§ 10 ust. 4",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "4. Po ustaleniu programu studiów przez Senat z zachowaniem terminów określonych w ust. 3 na stronie internetowej wydziału jest udostępniany plan studiów wraz z kartami zajęć.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "1. Program studiów podlega systematycznej ocenie i doskonaleniu. W celu doskonalenia programu studiów można dokonywać w nim zmian z zastrzeżeniem przepisów ust. 2.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "2. Każda zmiana programu studiów wymaga uchwały Senatu. Przy ustalaniu zmian w programie studiów przepisy niniejszej uchwały stosuje się odpowiednio, przy czym uchwała Senatu w sprawie ustalenia programu studiów na określonym kierunku, poziomie i profilu jest udostępniana w Biuletynie Informacji Publicznej na miesiąc przed rozpoczęciem semestru, którego dotyczą zmiany.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "3. W programie studiów można wprowadzać zmiany w szczególności:\n1) w doborze treści kształcenia przekazywanych studentom w ramach zajęć, uwzględniających najnowsze osiągnięcia naukowe, artystyczne, lub związane z działalnością zawodową;\n2) koniecznych do:\na) usunięcia nieprawidłowości stwierdzonych przez Polską Komisję Akredytacyjną,\nb) dostosowania programu studiów do zmian w przepisach powszechnie obowiązujących.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "4. W przypadku studiów utworzonych na podstawie pozwolenia ministra właściwego do spraw szkolnictwa wyższego można dokonywać zmian łącznie do 30% ogólnej liczby efektów uczenia się aktualnych na dzień wydania tego pozwolenia.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§11/ust5",
+   "segment": "",
+   "unit": "§ 11 ust. 5",
+   "path": [
+    "Ustalanie i zmiana programu studiów"
+   ],
+   "text": "5. Zmiany w programie studiów, o których mowa w:\n1) ust. 3 pkt 1 i ust. 4 – są wprowadzane z początkiem nowego cyklu kształcenia;\n2) ust. 3 pkt 2 – mogą być wprowadzane w trakcie cyklu kształcenia.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "1. Utworzenie nowego kierunku studiów na określonym poziomie i profilu wymaga zgody rektora uzyskanej zgodnie z postanowieniami poniższych ustępów.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "2. Z wnioskiem do rektora o wyrażenie wstępnej zgody na utworzenie nowego kierunku studiów na określonym poziomie i profilu występuje dziekan wydziału, do którego będzie przyporządkowany nowotworzony kierunek studiów.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "3. Wniosek, o którym mowa w ust. 2 zawiera krótki opis nowego kierunku studiów wraz ze wskazaniem dyscyplin naukowych, do których ten kierunek zostanie przypisany. Do wniosku należy dołączyć:\n1) opinię dotyczącą utworzenia nowego kierunku studiów wydaną przez dziekanów tych wydziałów, które będą uczestniczyły w tworzeniu nowego kierunku studiów, w przypadku, gdy inicjatorem utworzenia nowego kierunku studiów jest więcej niż jeden wydział;\n2) opinię dotyczącą utworzenia nowego kierunku studiów wydaną przez dziekanów tych wydziałów, na których na Uczelni są już prowadzone kierunki studiów lub bloki tematyczne (specjalności) o zbliżonej nazwie lub efektach uczenia się albo oświadczenie dziekana wnioskującego, że podobny kierunek nie jest na Uczelni prowadzony;\n3) opinię prorektora ds. kształcenia;",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "4. Wniosek, o którym mowa w ust. 2 składa się nie później niż do dnia:\n1) 30 stycznia w przypadku studiów rozpoczynających się od semestru zimowego;\n2) 30 maja w przypadku studiów rozpoczynających się od semestru letniego.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "5. Wnioski o wyrażenie zgody na utworzenie nowego kierunku studiów złożone po terminach określonych w ust. 4 pozostawia się bez rozpatrzenia, chyba że wystąpi potrzeba utworzenia studiów z inicjatywy podmiotów zewnętrznych i będzie możliwe spełnienie pozostałych wymagań wskazanych w niniejszej uchwale.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§12/ust6",
+   "segment": "",
+   "unit": "§ 12 ust. 6",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "6. Rektor po zapoznaniu się z wnioskiem, o którym mowa w ust. 2 odmawia udzielenia zgody albo wyraża wstępną zgodę na utworzenie nowego kierunku studiów na określonym poziomie i profilu. Wstępna zgoda rektora może mieć również charakter warunkowy.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§12/ust7",
+   "segment": "",
+   "unit": "§ 12 ust. 7",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "7. Po uzyskaniu wstępnej zgody rektora na utworzenie nowego kierunku studiów na określonym poziomie i profilu dziekan składa do Działu Kształcenia dokument pn. „Program studiów”, dołączając uzyskaną zgodę, celem przeprowadzenia weryfikacji formalnej proponowanego programu studiów.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§12/ust8",
+   "segment": "",
+   "unit": "§ 12 ust. 8",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "8. W przypadku, gdy w trakcie prowadzonej weryfikacji, o której mowa w ust. 7 zostaną stwierdzone braki lub nieprawidłowości w dokumencie pn. „Program studiów”, dziekan zostanie wezwany do uzupełnienia stwierdzonych braków lub usunięcia nieprawidłowości. Dziekan jest zobowiązany do uzupełnienia braków lub usunięcia nieprawidłowości pod rygorem nieskierowania dokumentu pn. „Programu studiów” do dalszych prac.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§12/ust9",
+   "segment": "",
+   "unit": "§ 12 ust. 9",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "9. W przypadku gdy weryfikacja, o której mowa w ust. 7 zakończy się wynikiem pozytywnym i dokument pn. „Program studiów” będzie spełniał wymogi formalne, rektor mając na uwadze całokształt okoliczności podejmuje ostateczną decyzję w sprawie utworzenia nowego kierunku studiów i skierowania dokumentu pn. „Program studiów” do procedowania przez właściwą Radę Wydziału.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§12/ust10",
+   "segment": "",
+   "unit": "§ 12 ust. 10",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "10. Po zaopiniowaniu dokumentu pn. „Program studiów” przez właściwą Radę Wydziału, Senacką Komisję ds. kształcenia oraz Samorząd Studentów rektor może utworzyć studia na określonym kierunku, poziomie i profilu z zastrzeżeniem ust. 11.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§12/ust11",
+   "segment": "",
+   "unit": "§ 12 ust. 11",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "11. W przypadku tworzenia studiów wymagających uzyskania pozwolenia właściwego ministra z wnioskiem o pozwolenie na utworzenie studiów na określonym kierunku, poziomie i profilu występuje rektor.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "1. Decyzję w sprawie zniesienia studiów na określonym kierunku, poziomie i profilu podejmuje rektor na wniosek dziekana.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "2. Dziekan występuje z wnioskiem w sprawie zniesienia studiów, zawierającym:\n1) planowaną datę zniesienia studiów (rok akademicki),\n2) zasady postępowania w stosunku do studentów odbywających zajęcia w ramach znoszonych studiów.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§13/ust3",
+   "segment": "",
+   "unit": "§ 13 ust. 3",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "3. Dziekan występuje z wnioskiem w sprawie zniesienia studiów nie później niż do dnia 30 kwietnia roku poprzedzającego rok akademicki, od którego nie jest planowane prowadzenie rekrutacji na określonym kierunku, poziomie i profilu.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§14",
+   "segment": "",
+   "unit": "§ 14",
+   "path": [
+    "Tworzenie i znoszenie studiów na określonym kierunku, poziomie i profilu"
+   ],
+   "text": "Traci moc:\n1) uchwała nr 34/2017 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 marca 2017 r. w sprawie wytycznych dla rad wydziałów dotyczących opracowania programów kształcenia studiów wyższych;\n2) uchwała nr 44/2019 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 6 czerwca 2019 r. w sprawie zasad ustalania programu studiów wyższych z późn. zm.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§15/ust1",
+   "segment": "",
+   "unit": "§ 15 ust. 1",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "1. W sprawach nieuregulowanych w niniejszej uchwale dotyczących zasad ustalania programu studiów rozstrzyga prorektor ds. kształcenia.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§15/ust2",
+   "segment": "",
+   "unit": "§ 15 ust. 2",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "2. Uchwała wchodzi w życie z dniem podjęcia i ma zastosowanie do programów studiów ustalanych dla cykli kształcenia rozpoczynających się od roku akademickiego 2025/2026.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§15/ust3",
+   "segment": "",
+   "unit": "§ 15 ust. 3",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "3. Programy studiów ustalone zgodnie z uchwałą, o której mowa w ust. 1, zachowują moc, z tym że wszelkie zmiany w tych programach są wprowadzane na zasadach określonych w niniejszej uchwale.",
+   "page": 13,
+   "note": ""
+  }
+ ]
+}

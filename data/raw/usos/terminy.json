@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "1992/93-Z",
+  "name": {
+   "pl": "Semestr zimowy 1992/93",
+   "en": "Winter semestr 1992/93"
+  },
+  "start_date": "1992-10-01",
+  "end_date": "1993-02-01",
+  "order_key": 0.0,
+  "finish_date": "1993-02-17",
+  "is_active": false
+ },
+ {
+  "id": "1992/93-L",
+  "name": {
+   "pl": "Semestr letni 1992/93",
+   "en": "Summer semestr 1992/93"
+  },
+  "start_date": "1993-02-18",
+  "end_date": "1993-06-30",
+  "order_key": 10.0,
+  "finish_date": "1993-09-28",
+  "is_active": false
+ },
+ {
+  "id": "1993/94-Z",
+  "name": {
+   "pl": "Semestr zimowy 1993/94",
+   "en": "Winter semestr 1993/94"
+  },
+  "start_date": "1993-10-01",
+  "end_date": "1994-02-01",
+  "order_key": 20.0,
+  "finish_date": "1994-02-20",
+  "is_active": false
+ },
+ {
+  "id": "1993/94-L",
+  "name": {
+   "pl": "Semestr letni 1993/94",
+   "en": "Summer semestr 1993/94"
+  },
+  "start_date": "1994-02-21",
+  "end_date": "1994-06-30",
+  "order_key": 30.0,
+  "finish_date": "1994-09-24",
+  "is_active": false
+ },
+ {
+  "id": "1994/95-Z",
+  "name": {
+   "pl": "Semestr zimowy 1994/95",
+   "en": "Winter semestr 1994/95"
+  },
+  "start_date": "1994-10-03",
+  "end_date": "1995-02-01",
+  "order_key": 40.0,
+  "finish_date": "1995-02-15",
+  "is_active": false
+ },
+ {
+  "id": "1994/95-L",
+  "name": {
+   "pl": "Semestr letni 1994/95",
+   "en": "Summer semestr 1994/95"
+  },
+  "start_date": "1995-02-20",
+  "end_date": "1995-06-30",
+  "order_key": 50.0,
+  "finish_date": "1995-09-23",
+  "is_active": false
+ },
+ {
+  "id": "1995/96-Z",
+  "name": {
+   "pl": "Semestr zimowy 1995/96",
+   "en": "Winter semester 1995/96"
+  },
+  "start_date": "1995-10-02",
+  "end_date": "1996-01-27",
+  "order_key": 60.0,
+  "finish_date": "1996-02-17",
+  "is_active": false
+ },
+ {
+  "id": "1995/96-L",
+  "name": {
+   "pl": "Semestr letni 1995/96",
+   "en": "Summer semester 1995/96"
+  },
+  "start_date": "1996-02-19",
+  "end_date": "1996-06-15",
+  "order_key": 70.0,
+  "finish_date": "1996-09-21",
+  "is_active": false
+ },
+ {
+  "id": "1996/97-Z",
+  "name": {
+   "pl": "Semestr zimowy 1996/97",
+   "en": "Winter semester 1996/97"
+  },
+  "start_date": "1996-10-01",
+  "end_date": "1997-01-30",
+  "order_key": 80.0,
+  "finish_date": "1997-02-16",
+  "is_active": false
+ },
+ {
+  "id": "1996/97-L",
+  "name": {
+   "pl": "Semestr letni 1996/97",
+   "en": "Summer semester 1996/97"
+  },
+  "start_date": "1997-02-20",
+  "end_date": "1997-06-11",
+  "order_key": 90.0,
+  "finish_date": "1997-09-21",
+  "is_active": false
+ },
+ {
+  "id": "1997/98-Z",
+  "name": {
+   "pl": "Semestr zimowy 1997/98",
+   "en": "Winter semester 1997/98"
+  },
+  "start_date": "1997-10-01",
+  "end_date": "1998-01-27",
+  "order_key": 100.0,
+  "finish_date": "1998-02-15",
+  "is_active": false
+ },
+ {
+  "id": "1997/98-L",
+  "name": {
+   "pl": "Semestr letni 1997/98",
+   "en": "Summer semester 1997/98"
+  },
+  "start_date": "1998-02-16",
+  "end_date": "1998-06-07",
+  "order_key": 110.0,
+  "finish_date": "1998-09-30",
+  "is_active": false
+ },
+ {
+  "id": "1998/99-Z",
+  "name": {
+   "pl": "Semestr zimowy 1998/99",
+   "en": "Winter semester 1998/99"
+  },
+  "start_date": "1998-10-01",
+  "end_date": "1999-01-26",
+  "order_key": 120.0,
+  "finish_date": "1999-02-21",
+  "is_active": false
+ },
+ {
+  "id": "1998/99-L",
+  "name": {
+   "pl": "Semestr letni 1998/99",
+   "en": "Summer semester 1998/99"
+  },
+  "start_date": "1999-02-22",
+  "end_date": "1999-06-13",
+  "order_key": 130.0,
+  "finish_date": "1999-09-30",
+  "is_active": false
+ },
+ {
+  "id": "1999/00-Z",
+  "name": {
+   "pl": "Semestr zimowy 1999/00",
+   "en": "Winter semester 1999/00"
+  },
+  "start_date": "1999-10-01",
+  "end_date": "2000-01-25",
+  "order_key": 140.0,
+  "finish_date": "2000-02-20",
+  "is_active": false
+ },
+ {
+  "id": "1999/00-L",
+  "name": {
+   "pl": "Semestr letni 1999/00",
+   "en": "Summer semester 1999/00"
+  },
+  "start_date": "2000-02-21",
+  "end_date": "2000-06-12",
+  "order_key": 150.0,
+  "finish_date": "2000-09-17",
+  "is_active": false
+ },
+ {
+  "id": "2000/01-Z",
+  "name": {
+   "pl": "Semestr zimowy 2000/01",
+   "en": "Winter semester 2000/01"
+  },
+  "start_date": "2000-10-01",
+  "end_date": "2001-01-24",
+  "order_key": 160.0,
+  "finish_date": "2001-02-18",
+  "is_active": false
+ },
+ {
+  "id": "2000/01-L",
+  "name": {
+   "pl": "Semestr letni 2000/01",
+   "en": "Summer semester 2000/01"
+  },
+  "start_date": "2001-02-19",
+  "end_date": "2001-06-14",
+  "order_key": 170.0,
+  "finish_date": "2001-09-16",
+  "is_active": false
+ },
+ {
+  "id": "2001/02-Z",
+  "name": {
+   "pl": "Semestr zimowy 2001/02",
+   "en": "Winter semester 2001/02"
+  },
+  "start_date": "2001-10-01",
+  "end_date": "2002-01-20",
+  "order_key": 180.0,
+  "finish_date": "2002-02-17",
+  "is_active": false
+ },
+ {
+  "id": "2001/02-L",
+  "name": {
+   "pl": "Semestr letni 2001/02",
+   "en": "Summer semester 2001/02"
+  },
+  "start_date": "2002-02-11",
+  "end_date": "2002-06-09",
+  "order_key": 190.0,
+  "finish_date": "2002-09-20",
+  "is_active": false
+ },
+ {
+  "id": "2002/03-Z",
+  "name": {
+   "pl": "Semestr zimowy 2002/03",
+   "en": "Winter semester 2002/03"
+  },
+  "start_date": "2002-10-01",
+  "end_date": "2003-01-27",
+  "order_key": 200.0,
+  "finish_date": "2003-02-16",
+  "is_active": false
+ },
+ {
+  "id": "2002/03-L",
+  "name": {
+   "pl": "Semestr letni 2002/03",
+   "en": "Summer semester 2002/03"
+  },
+  "start_date": "2003-02-17",
+  "end_date": "2003-06-09",
+  "order_key": 210.0,
+  "finish_date": "2003-09-21",
+  "is_active": false
+ },
+ {
+  "id": "2003/04-Z",
+  "name": {
+   "pl": "Semestr zimowy 2003/04",
+   "en": "Winter semester 2003/04"
+  },
+  "start_date": "2003-10-01",
+  "end_date": "2004-01-30",
+  "order_key": 220.0,
+  "finish_date": "2004-02-22",
+  "is_active": false
+ },
+ {
+  "id": "2003/04-L",
+  "name": {
+   "pl": "Semestr letni 2003/04",
+   "en": "Summer semester 2003/04"
+  },
+  "start_date": "2004-02-23",
+  "end_date": "2004-06-15",
+  "order_key": 230.0,
+  "finish_date": "2004-09-21",
+  "is_active": false
+ },
+ {
+  "id": "2004/05-Z",
+  "name": {
+   "pl": "Semestr zimowy 2004/05",
+   "en": "Winter semester 2004/05"
+  },
+  "start_date": "2004-10-01",
+  "end_date": "2005-01-30",
+  "order_key": 240.0,
+  "finish_date": "2005-02-20",
+  "is_active": false
+ },
+ {
+  "id": "2004/05-L",
+  "name": {
+   "pl": "Semestr letni 2004/05",
+   "en": "Summer semester 2004/05"
+  },
+  "start_date": "2005-02-21",
+  "end_date": "2005-06-16",
+  "order_key": 250.0,
+  "finish_date": "2005-09-21",
+  "is_active": false
+ },
+ {
+  "id": "2005/06-Z",
+  "name": {
+   "pl": "Semestr zimowy 2005/06",
+   "en": "Winter semester 2005/06"
+  },
+  "start_date": "2005-10-01",
+  "end_date": "2006-01-31",
+  "order_key": 260.0,
+  "finish_date": "2006-02-19",
+  "is_active": false
+ },
+ {
+  "id": "2005/06-L",
+  "name": {
+   "pl": "Semestr letni 2005/06",
+   "en": "Summer semester 2005/06"
+  },
+  "start_date": "2006-02-20",
+  "end_date": "2006-06-15",
+  "order_key": 270.0,
+  "finish_date": "2006-09-17",
+  "is_active": false
+ },
+ {
+  "id": "2006/07-Z",
+  "name": {
+   "pl": "Semestr zimowy 2006/07",
+   "en": "Winter semester 2006/07"
+  },
+  "start_date": "2006-10-01",
+  "end_date": "2007-01-29",
+  "order_key": 280.0,
+  "finish_date": "2007-02-18",
+  "is_active": false
+ },
+ {
+  "id": "2006/07-L",
+  "name": {
+   "pl": "Semestr letni 2006/07",
+   "en": "Summer semester 2006/07"
+  },
+  "start_date": "2007-02-19",
+  "end_date": "2007-06-18",
+  "order_key": 290.0,
+  "finish_date": "2007-09-16",
+  "is_active": false
+ },
+ {
+  "id": "2007/08-Z",
+  "name": {
+   "pl": "Semestr zimowy 2007/08",
+   "en": "Winter semester 2007/08"
+  },
+  "start_date": "2007-10-01",
+  "end_date": "2008-01-28",
+  "order_key": 300.0,
+  "finish_date": "2008-02-17",
+  "is_active": false
+ },
+ {
+  "id": "2007/08-L",
+  "name": {
+   "pl": "Semestr letni 2007/08",
+   "en": "Summer semester 2007/08"
+  },
+  "start_date": "2008-02-18",
+  "end_date": "2008-06-15",
+  "order_key": 310.0,
+  "finish_date": "2008-09-21",
+  "is_active": false
+ },
+ {
+  "id": "2008/09-Z",
+  "name": {
+   "pl": "Semestr zimowy 2008/09",
+   "en": "Winter semester 2008/09"
+  },
+  "start_date": "2008-10-01",
+  "end_date": "2009-02-01",
+  "order_key": 320.0,
+  "finish_date": "2009-02-22",
+  "is_active": false
+ },
+ {
+  "id": "2008/09-L",
+  "name": {
+   "pl": "Semestr letni 2008/09",
+   "en": "Summer semester 2008/09"
+  },
+  "start_date": "2009-02-23",
+  "end_date": "2009-06-16",
+  "order_key": 330.0,
+  "finish_date": "2009-09-20",
+  "is_active": false
+ },
+ {
+  "id": "2009/10-Z",
+  "name": {
+   "pl": "Semestr zimowy 2009/10",
+   "en": "Winter semester 2009/10"
+  },
+  "start_date": "2009-10-01",
+  "end_date": "2010-01-31",
+  "order_key": 340.0,
+  "finish_date": "2010-02-21",
+  "is_active": false
+ },
+ {
+  "id": "2009/10-L",
+  "name": {
+   "pl": "Semestr letni 2009/10",
+   "en": "Summer semester 2009/10"
+  },
+  "start_date": "2010-02-22",
+  "end_date": "2010-06-15",
+  "order_key": 350.0,
+  "finish_date": "2010-09-19",
+  "is_active": false
+ },
+ {
+  "id": "2010/11-Z",
+  "name": {
+   "pl": "Semestr zimowy 2010/11",
+   "en": "Winter semester 2010/11"
+  },
+  "start_date": "2010-10-01",
+  "end_date": "2011-01-28",
+  "order_key": 360.0,
+  "finish_date": "2011-02-20",
+  "is_active": false
+ },
+ {
+  "id": "2010/11-L",
+  "name": {
+   "pl": "Semestr letni 2010/11",
+   "en": "Summer semester 2010/11"
+  },
+  "start_date": "2011-02-21",
+  "end_date": "2011-06-14",
+  "order_key": 370.0,
+  "finish_date": "2011-09-18",
+  "is_active": false
+ },
+ {
+  "id": "2011/12-Z",
+  "name": {
+   "pl": "Semestr zimowy 2011/12",
+   "en": "Winter semester 2011/12"
+  },
+  "start_date": "2011-10-01",
+  "end_date": "2012-02-01",
+  "order_key": 380.0,
+  "finish_date": "2012-02-19",
+  "is_active": false
+ },
+ {
+  "id": "2011/12-L",
+  "name": {
+   "pl": "Semestr letni 2011/12",
+   "en": "Summer semester 2011/12"
+  },
+  "start_date": "2012-02-20",
+  "end_date": "2012-06-13",
+  "order_key": 390.0,
+  "finish_date": "2012-09-16",
+  "is_active": false
+ },
+ {
+  "id": "2011/12",
+  "name": {
+   "pl": "Rok akademicki 2011/12",
+   "en": "Academic year 2011/12"
+  },
+  "start_date": "2011-10-01",
+  "end_date": "2012-09-30",
+  "order_key": 400.0,
+  "finish_date": "2012-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2012/13-Z",
+  "name": {
+   "pl": "Semestr zimowy 2012/13",
+   "en": "Winter semester 2012/13"
+  },
+  "start_date": "2012-10-01",
+  "end_date": "2013-01-27",
+  "order_key": 410.0,
+  "finish_date": "2013-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2012/13-L",
+  "name": {
+   "pl": "Semestr letni 2012/13",
+   "en": "Summer semester 2012/13"
+  },
+  "start_date": "2013-02-25",
+  "end_date": "2013-06-30",
+  "order_key": 420.0,
+  "finish_date": "2013-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2012/13",
+  "name": {
+   "pl": "Rok akademicki 2012/13",
+   "en": "Academic year 2012/13"
+  },
+  "start_date": "2012-10-01",
+  "end_date": "2013-09-30",
+  "order_key": 430.0,
+  "finish_date": "2013-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2013/14-Z",
+  "name": {
+   "pl": "Semestr zimowy 2013/14",
+   "en": "Winter semester 2013/14"
+  },
+  "start_date": "2013-10-01",
+  "end_date": "2014-01-30",
+  "order_key": 440.0,
+  "finish_date": "2014-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2013/14-L",
+  "name": {
+   "pl": "Semestr letni 2013/14",
+   "en": "Summer semester 2013/14"
+  },
+  "start_date": "2014-02-27",
+  "end_date": "2014-06-18",
+  "order_key": 450.0,
+  "finish_date": "2014-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2013/14",
+  "name": {
+   "pl": "Rok akademicki 2013/14",
+   "en": "Academic year 2013/14"
+  },
+  "start_date": "2013-10-01",
+  "end_date": "2014-09-30",
+  "order_key": 470.0,
+  "finish_date": "2014-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2014/15-Z",
+  "name": {
+   "pl": "Semestr zimowy 2014/15",
+   "en": "Winter semester 2014/15"
+  },
+  "start_date": "2014-10-01",
+  "end_date": "2015-01-29",
+  "order_key": 480.0,
+  "finish_date": "2015-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2014/15-L",
+  "name": {
+   "pl": "Semestr letni 2014/15",
+   "en": "Summer semester 2014/15"
+  },
+  "start_date": "2015-02-28",
+  "end_date": "2015-06-22",
+  "order_key": 490.0,
+  "finish_date": "2015-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2014/15",
+  "name": {
+   "pl": "Rok akademicki 2014/15",
+   "en": "Academic year 2014/15"
+  },
+  "start_date": "2014-10-01",
+  "end_date": "2015-09-30",
+  "order_key": 500.0,
+  "finish_date": "2015-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2015/16-Z",
+  "name": {
+   "pl": "Semestr zimowy 2015/16",
+   "en": "Winter semester 2015/16"
+  },
+  "start_date": "2015-09-26",
+  "end_date": "2016-01-25",
+  "order_key": 510.0,
+  "finish_date": "2016-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2015/16-L",
+  "name": {
+   "pl": "Semestr letni 2015/16",
+   "en": "Summer semester 2015/16"
+  },
+  "start_date": "2016-02-22",
+  "end_date": "2016-06-19",
+  "order_key": 520.0,
+  "finish_date": "2016-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2015/16",
+  "name": {
+   "pl": "Rok akademicki 2015/16",
+   "en": "Academic year 2015/16"
+  },
+  "start_date": "2015-09-26",
+  "end_date": "2016-09-30",
+  "order_key": 530.0,
+  "finish_date": "2016-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2016/17-Z",
+  "name": {
+   "pl": "Semestr zimowy 2016/17",
+   "en": "Winter semester 2016/17"
+  },
+  "start_date": "2016-10-01",
+  "end_date": "2017-01-30",
+  "order_key": 540.0,
+  "finish_date": "2017-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2016/17-L",
+  "name": {
+   "pl": "Semestr letni 2016/17",
+   "en": "Summer semester 2016/17"
+  },
+  "start_date": "2017-02-27",
+  "end_date": "2017-06-25",
+  "order_key": 550.0,
+  "finish_date": "2017-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2016/17",
+  "name": {
+   "pl": "Rok akademicki 2016/17",
+   "en": "Academic year 2016/17"
+  },
+  "start_date": "2016-10-01",
+  "end_date": "2017-09-30",
+  "order_key": 560.0,
+  "finish_date": "2017-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2017/18-Z",
+  "name": {
+   "pl": "Semestr zimowy 2017/18",
+   "en": "Winter semester 2017/18"
+  },
+  "start_date": "2017-10-01",
+  "end_date": "2018-01-31",
+  "order_key": 570.0,
+  "finish_date": "2018-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2017/18-L",
+  "name": {
+   "pl": "Semestr letni 2017/18",
+   "en": "Summer semester 2017/18"
+  },
+  "start_date": "2018-02-26",
+  "end_date": "2018-06-26",
+  "order_key": 580.0,
+  "finish_date": "2018-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2017/18",
+  "name": {
+   "pl": "Rok akademicki 2017/18",
+   "en": "Academic year 2017/18"
+  },
+  "start_date": "2017-10-01",
+  "end_date": "2018-09-30",
+  "order_key": 590.0,
+  "finish_date": "2018-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2018/19-Z",
+  "name": {
+   "pl": "Semestr zimowy 2018/19",
+   "en": "Winter semester 2018/19"
+  },
+  "start_date": "2018-10-01",
+  "end_date": "2019-01-29",
+  "order_key": 600.0,
+  "finish_date": "2019-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2018/19-L",
+  "name": {
+   "pl": "Semestr letni 2018/19",
+   "en": "Summer semester 2018/19"
+  },
+  "start_date": "2019-02-25",
+  "end_date": "2019-06-24",
+  "order_key": 610.0,
+  "finish_date": "2019-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2018/19",
+  "name": {
+   "pl": "Rok akademicki 2018/19",
+   "en": "Academic year 2018/19"
+  },
+  "start_date": "2018-10-01",
+  "end_date": "2019-09-30",
+  "order_key": 620.0,
+  "finish_date": "2019-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2019/20-Z",
+  "name": {
+   "pl": "Semestr zimowy 2019/20",
+   "en": "Winter semester 2019/20"
+  },
+  "start_date": "2019-10-01",
+  "end_date": "2020-01-31",
+  "order_key": 630.0,
+  "finish_date": "2020-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2019/20-L",
+  "name": {
+   "pl": "Semestr letni 2019/20",
+   "en": "Summer semester 2019/20"
+  },
+  "start_date": "2020-02-29",
+  "end_date": "2020-06-24",
+  "order_key": 640.0,
+  "finish_date": "2020-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2019/20",
+  "name": {
+   "pl": "Rok akademicki 2019/20",
+   "en": "Academic year 2019/20"
+  },
+  "start_date": "2019-10-01",
+  "end_date": "2020-09-30",
+  "order_key": 650.0,
+  "finish_date": "2020-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2020/21-Z",
+  "name": {
+   "pl": "Semestr zimowy 2020/21",
+   "en": "Winter semester 2020/21"
+  },
+  "start_date": "2020-10-01",
+  "end_date": "2021-02-01",
+  "order_key": 660.0,
+  "finish_date": "2021-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2020/21-L",
+  "name": {
+   "pl": "Semestr letni 2020/21",
+   "en": "Summer semester 2020/21"
+  },
+  "start_date": "2021-02-27",
+  "end_date": "2021-06-23",
+  "order_key": 670.0,
+  "finish_date": "2021-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2020/21",
+  "name": {
+   "pl": "Rok akademicki 2020/21",
+   "en": "Academic year 2020/21"
+  },
+  "start_date": "2020-10-01",
+  "end_date": "2021-09-30",
+  "order_key": 680.0,
+  "finish_date": "2021-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2021/22-Z",
+  "name": {
+   "pl": "Semestr zimowy 2021/22",
+   "en": "Winter semester 2021/22"
+  },
+  "start_date": "2021-10-01",
+  "end_date": "2022-01-31",
+  "order_key": 690.0,
+  "finish_date": "2022-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2021/22-L",
+  "name": {
+   "pl": "Semestr letni 2021/22",
+   "en": "Summer semester 2021/22"
+  },
+  "start_date": "2022-02-26",
+  "end_date": "2022-06-21",
+  "order_key": 700.0,
+  "finish_date": "2022-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2021/22",
+  "name": {
+   "pl": "Rok akademicki 2021/22",
+   "en": "Academic year 2021/22"
+  },
+  "start_date": "2021-10-01",
+  "end_date": "2022-09-30",
+  "order_key": 710.0,
+  "finish_date": "2022-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2022/23-Z",
+  "name": {
+   "pl": "Semestr zimowy 2022/23",
+   "en": "Winter semester 2022/23"
+  },
+  "start_date": "2022-10-01",
+  "end_date": "2023-01-30",
+  "order_key": 720.0,
+  "finish_date": "2023-03-31",
+  "is_active": false
+ },
+ {
+  "id": "2022/23-L",
+  "name": {
+   "pl": "Semestr letni 2022/23",
+   "en": "Summer semester 2022/23"
+  },
+  "start_date": "2023-02-25",
+  "end_date": "2023-06-21",
+  "order_key": 730.0,
+  "finish_date": "2023-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2022/23",
+  "name": {
+   "pl": "Rok akademicki 2022/23",
+   "en": "Academic year 2022/23"
+  },
+  "start_date": "2022-10-01",
+  "end_date": "2023-09-30",
+  "order_key": 740.0,
+  "finish_date": "2023-09-30",
+  "is_active": false
+ },
+ {
+  "id": "2023/24-Z",
+  "name": {
+   "pl": "Semestr zimowy 2023/24",
+   "en": "Winter semester 2023/24"
+  },
+  "start_date": "2023-10-01",
+  "end_date": "2024-01-28",
+  "order_key": 750.0,
+  "finish_date": "2024-03-31",
+  "is_active": true
+ },
+ {
+  "id": "2023/24-L",
+  "name": {
+   "pl": "Semestr letni 2023/24",
+   "en": "Summer semester 2023/24"
+  },
+  "start_date": "2024-02-24",
+  "end_date": "2024-06-21",
+  "order_key": 760.0,
+  "finish_date": "2024-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2023/24",
+  "name": {
+   "pl": "Rok akademicki 2023/24",
+   "en": "Academic year 2023/24"
+  },
+  "start_date": "2023-10-01",
+  "end_date": "2024-09-30",
+  "order_key": 770.0,
+  "finish_date": "2024-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2024/25-Z",
+  "name": {
+   "pl": "Semestr zimowy 2024/25",
+   "en": "Winter semester 2024/25"
+  },
+  "start_date": "2024-10-01",
+  "end_date": "2025-02-02",
+  "order_key": 780.0,
+  "finish_date": "2025-03-31",
+  "is_active": true
+ },
+ {
+  "id": "2024/25-L",
+  "name": {
+   "pl": "Semestr letni 2024/25",
+   "en": "Summer semester 2024/25"
+  },
+  "start_date": "2025-02-27",
+  "end_date": "2025-06-22",
+  "order_key": 790.0,
+  "finish_date": "2025-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2024/25",
+  "name": {
+   "pl": "Rok akademicki 2024/25",
+   "en": "Academic year 2024/25"
+  },
+  "start_date": "2024-10-01",
+  "end_date": "2025-09-30",
+  "order_key": 800.0,
+  "finish_date": "2025-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2025/26-Z",
+  "name": {
+   "pl": "Semestr zimowy 2025/26",
+   "en": "Winter semester 2025/26"
+  },
+  "start_date": "2025-10-01",
+  "end_date": "2026-02-02",
+  "order_key": 810.0,
+  "finish_date": "2026-03-31",
+  "is_active": true
+ },
+ {
+  "id": "2025/26-L",
+  "name": {
+   "pl": "Semestr letni 2025/26",
+   "en": "Summer semester 2025/26"
+  },
+  "start_date": "2026-02-28",
+  "end_date": "2026-06-22",
+  "order_key": 820.0,
+  "finish_date": "2026-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2025/26",
+  "name": {
+   "pl": "Rok akademicki 2025/26",
+   "en": "Academic year 2025/26"
+  },
+  "start_date": "2025-10-01",
+  "end_date": "2026-09-30",
+  "order_key": 830.0,
+  "finish_date": "2026-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2026/27-Z",
+  "name": {
+   "pl": "Semestr zimowy 2026/27",
+   "en": "Winter semester 2026/27"
+  },
+  "start_date": "2026-10-01",
+  "end_date": "2027-02-01",
+  "order_key": 840.0,
+  "finish_date": "2027-03-31",
+  "is_active": true
+ },
+ {
+  "id": "2026/27-L",
+  "name": {
+   "pl": "Semestr letni 2026/27",
+   "en": "Summer semester 2026/27"
+  },
+  "start_date": "2027-02-27",
+  "end_date": "2027-06-22",
+  "order_key": 850.0,
+  "finish_date": "2027-09-30",
+  "is_active": true
+ },
+ {
+  "id": "2026/27",
+  "name": {
+   "pl": "Rok akademicki 2026/27",
+   "en": "Academic year 2026/27"
+  },
+  "start_date": "2026-10-01",
+  "end_date": "2027-09-30",
+  "order_key": 860.0,
+  "finish_date": "2027-09-30",
+  "is_active": true
+ }
+]

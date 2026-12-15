@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma chłopak na kierunku Technologia chemiczna w tym semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"chłopak\", \"kierunek\": \"technologię chemiczną\"}]}", "prompt_tokens": 7094, "completion_tokens": 92, "finish_reason": "stop"}

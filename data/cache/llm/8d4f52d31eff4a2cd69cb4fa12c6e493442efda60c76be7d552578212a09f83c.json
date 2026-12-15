@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy na moich studiach informatycznych na Wydziale Elektrotechniki i Informatyki uczą języka Rust?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"Rust\"}]}", "prompt_tokens": 6032, "completion_tokens": 78, "finish_reason": "stop"}

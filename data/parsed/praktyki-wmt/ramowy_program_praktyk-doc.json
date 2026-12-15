@@ -1,0 +1,215 @@
+{
+ "document": "praktyki-wmt/ramowy_program_praktyk-doc",
+ "work": "praktyki-wmt",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM PRAKTYK",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYDZIAŁU MECHANICZNO-TECHNOLOGICZNEGO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w STALOWEJ WOLI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. CEL PRAKTYK",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki programowe mają na celu poznanie specyfiki pracy na różnych stanowiskach, w różnych branżach merytorycznie związanych z kierunkiem studiów, wykształcenie umiejętności praktycznego zastosowania wiedzy teoretycznej zdobytej na studiach (integracja wiedzy teoretycznej z praktyką), poznanie praktycznych zagadnień związanych z pracą na stanowiskach zgodnych z wybraną specjalnością, poznanie własnych możliwości na rynku pracy oraz nawiązanie kontaktów zawodowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. PROGRAM PRAKTYK",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakres tematyczny praktyki programowej dla studentów Wydziału Mechaniczno-Technologicznego powinien obejmować następujące zagadnienia:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Instruktaż z przepisów bhp i ppoż. obowiązujących na terenie przedsiębiorstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Struktura produkcyjna, organizacyjna i informacyjna przedsiębiorstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Procesy i urządzenia technologiczne w procesie produkcyjnym lub organizacja świadczenia usług.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Systemy nadzoru procesów technologicznych lub wykonywanych usług.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Systemy zarządzania i kontroli jakości.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Systemy transportu i logistyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Technologie informatyczne w przedsiębiorstwie (w tym systemy CAx).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Dokumentacja techniczna i obieg dokumentów w przedsiębiorstwie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Powyższy ramowy program praktyk może podlegać zmianom w zależności od specyfiki firmy przyjmującej studentów na praktyki, w zakresie zgodnym z danym kierunkiem kształcenia i specjalnością. Szczegółowy program praktyk może zostać ustalony w porozumieniu z zakładem pracy i opiekunem praktyk, którym jest wydziałowy kierownik praktyk studenckich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "RAMOWY PROGRAM PRAKTYK\ndla studentów\nWYDZIAŁU MECHANICZNO-TECHNOLOGICZNEGO\nw STALOWEJ WOLI\n1. CEL PRAKTYK\nPraktyki programowe mają na celu poznanie specyfiki pracy na różnych stanowiskach, w różnych branżach merytorycznie związanych z kierunkiem studiów, wykształcenie umiejętności praktycznego zastosowania wiedzy teoretycznej zdobytej na studiach (integracja wiedzy teoretycznej z praktyką), poznanie praktycznych zagadnień związanych z pracą na stanowiskach zgodnych z wybraną specjalnością, poznanie własnych możliwości na rynku pracy oraz nawiązanie kontaktów zawodowych.\n2. PROGRAM PRAKTYK\nZakres tematyczny praktyki programowej dla studentów Wydziału Mechaniczno-Technologicznego powinien obejmować następujące zagadnienia:\n1. Instruktaż z przepisów bhp i ppoż. obowiązujących na terenie przedsiębiorstwa.\n2. Struktura produkcyjna, organizacyjna i informacyjna przedsiębiorstwa.\n3. Procesy i urządzenia technologiczne w procesie produkcyjnym lub organizacja świadczenia usług.\n4. Systemy nadzoru procesów technologicznych lub wykonywanych usług.\n5. Systemy zarządzania i kontroli jakości.\n6. Systemy transportu i logistyki.\n7. Technologie informatyczne w przedsiębiorstwie (w tym systemy CAx).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "8. Dokumentacja techniczna i obieg dokumentów w przedsiębiorstwie.\nPowyższy ramowy program praktyk może podlegać zmianom w zależności od specyfiki firmy przyjmującej studentów na praktyki, w zakresie zgodnym z danym kierunkiem kształcenia i specjalnością. Szczegółowy program praktyk może zostać ustalony w porozumieniu z zakładem pracy i opiekunem praktyk, którym jest wydziałowy kierownik praktyk studenckich.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

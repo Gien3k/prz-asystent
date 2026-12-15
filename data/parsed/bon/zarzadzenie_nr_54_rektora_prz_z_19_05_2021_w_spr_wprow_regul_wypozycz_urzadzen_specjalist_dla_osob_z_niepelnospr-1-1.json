@@ -1,0 +1,152 @@
+{
+ "document": "bon/zarzadzenie_nr_54_rektora_prz_z_19_05_2021_w_spr_wprow_regul_wypozycz_urzadzen_specjalist_dla_osob_z_niepelnospr-1-1",
+ "work": "bon",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 54/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 19 maja 2021 r.",
+    "w sprawie wprowadzenia Regulaminu wypożyczalni urządzeń specjalistycznych dla osób",
+    "z niepełnosprawnościami prowadzonej przez Biuro ds. osób z niepełnosprawnościami na",
+    "Politechnice Rzeszowskiej im. Ignacego Łukasiewicza",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2021 r. poz. 478 z późn. zm.), zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadza się Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami prowadzonej przez Biuro ds. osób z niepełnosprawnościami na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, zwany dalej „Regulaminem”, stanowiący załącznik do niniejszego zarządzenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Nadzór nad prawidłową realizacją Regulaminu powierzam odpowiednio:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "Dyrektorowi ds. osobowych i socjalnych",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "Pełnomocnikowi Rektora ds. Osób z Niepełnosprawnościami.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Wprowadza się Regulamin wypożyczalni urządzeń specjalistycznych dla osób z niepełnosprawnościami prowadzonej przez Biuro ds. osób z niepełnosprawnościami na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, zwany dalej „Regulaminem”, stanowiący załącznik do niniejszego zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Nadzór nad prawidłową realizacją Regulaminu powierzam odpowiednio:\n1) Dyrektorowi ds. osobowych i socjalnych\n2) Pełnomocnikowi Rektora ds. Osób z Niepełnosprawnościami.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "Wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

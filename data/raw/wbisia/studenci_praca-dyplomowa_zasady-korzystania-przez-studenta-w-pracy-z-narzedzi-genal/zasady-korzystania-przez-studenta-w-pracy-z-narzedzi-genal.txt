@@ -1,0 +1,5 @@
+Zasady korzystania przez studenta w pracy z narzędzi GenAl
+Praca dyplomowa musi być wynikiem samodzielnej pracy studenta, a treści generowane przez AI nie mogą zastępować wkładu merytorycznego studenta, a jedynie go wspomagać.
+Promotor ocenia czy student właściwie wykorzystał narzędzia GenAI i czy nie zastąpiły one jego własnego wkładu intelektualnego.
+Student ponosi pełną odpowiedzialność za poprawność, rzetelność oraz oryginalność treści zawartych w pracy, niezależnie od zastosowania narzędzi GenAI.
+Student ma obowiązek wskazać w pracy, czy i w jakim zakresie korzystał z narzędzi GenAI. Wzór oświadczenia zawierającego wykaz obszarów i narzędzi GenAI wykorzystanych w pracy znajduje się w załączniku (plik DOCX).

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Potrzebuję wniosku o zwrot opłaty i informacji o opłacie za legitymację.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"formularz\", \"temat\": \"zwrot opłaty\"}, {\"co\": \"przepisy\", \"pytanie\": \"Ile wynosi opłata za legitymację?\"}]}", "prompt_tokens": 6068, "completion_tokens": 100, "finish_reason": "stop"}

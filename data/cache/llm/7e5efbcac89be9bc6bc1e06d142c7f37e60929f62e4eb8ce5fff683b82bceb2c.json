@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmiot Drzewa decyzyjne? Daj mi też wniosek o urlop zdrowotny.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"drzewa decyzyjne\"}, {\"co\": \"formularz\", \"temat\": \"urlop zdrowotny\"}]}", "prompt_tokens": 7256, "completion_tokens": 106, "finish_reason": "stop"}

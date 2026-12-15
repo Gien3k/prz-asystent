@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile egzaminów mam w tym semestrze i z jakich przedmiotów?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\", \"okres\": \"teraz\"}, {\"co\": \"przedmiot\", \"aspekt\": \"zaliczenie\", \"okres\": \"teraz\"}]}", "prompt_tokens": 6041, "completion_tokens": 90, "finish_reason": "stop"}

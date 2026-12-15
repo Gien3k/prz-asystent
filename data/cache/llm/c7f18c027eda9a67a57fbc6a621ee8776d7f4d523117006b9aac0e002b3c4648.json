@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedostatni przedmiot z listy pokazanych przedmiotów?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"to_samo\": true, \"semestr\": 2, \"semestr_zmiana\": 0, \"okres\": \"zimowy\", \"pytanie\": \"kto prowadzi przedostatni?\"}]}", "prompt_tokens": 4994, "completion_tokens": 110, "finish_reason": "stop"}

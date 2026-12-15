@@ -1,0 +1,5351 @@
+{
+ "document": "samorzad-studencki/Ordynacja-wyborcza-Samorzadu-Studenckiego-Politechniki-Rzeszowskiej-im.-Ignacego-LukasiewiczaL",
+ "work": "samorzad-studencki",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZAŁĄCZNIK DO REGULAMINU SAMORZĄDU STUDENCKIEGO",
+    "POLITECHNIKI RZESZOWSKIEJ",
+    "IM. IGNACEGO ŁUKASIEWICZA",
+    "ORDYNACJA WYBORCZA",
+    "SAMORZĄDU STUDENCKIEGO",
+    "POLITECHNIKI RZESZOWSKIEJ",
+    "IM. IGNACEGO ŁUKASIEWICZA"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "rozdzial",
+      "number": "I",
+      "title": "Przepisy ogólne",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "1",
+        "title": "",
+        "text": "",
+        "page": 1,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Ordynacja określa tryb przeprowadzania wyborów do organów SSPRz.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Użyte w Ordynacji Wyborczej określenia oznaczają:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "okręg wyborczy – każdy wydział PRz,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "kalendarz wyborczy – uchwała Komisji Wyborczej określająca dni, w których upływają terminy wykonania czynności wyborczych przewidzianych w Ordynacji Wyborczej,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "utrudnianie przeprowadzenia wyborów – świadome i celowe przeszkadzanie w pracach Komisji Wyborczej w sposób uniemożliwiający jej sprawne działanie oraz ingerencja w czynności podejmowane przez głosujących w procesie oddawania głosu.",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "",
+        "page": 1,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wybory są powszechne, równe, bezpośrednie i przeprowadzane w głosowaniu tajnym.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wybory przeprowadza Komisja Wyborcza.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisja Wyborcza może zarządzić, że wybory zostaną przeprowadzone z wykorzystaniem modułu wyborczego w systemie USOSweb.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W celu przeprowadzenia czynności wyborczych Komisja Wyborcza może ustanowić pełnomocników w drodze uchwały.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "II",
+      "title": "Komisja Wyborcza",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W skład Komisji Wyborczej wchodzą odpowiednio po jednym przedstawicielu z każdego wydziału powołanym przez Przewodniczącego Samorządu Studenckiego, a wskazanym przez Parlament. Wskazani muszą wyrazić zgodę na członkostwo w Komisji Wyborczej.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wskazanie składu następuje od 1 października do 31 października.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Kadencja Komisji Wyborczej trwa do wydelegowania jej pełnego nowego składu.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Do kompetencji Komisji Wyborczej, w zależności od systemu głosowania, należy w szczególności:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "podanie do wiadomości publicznej terminu i zasad wyborów co najmniej na stronie internetowej Samorządu Studenckiego,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "przygotowanie list studentów uprawnionych do głosowania,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "opracowanie wzorów i przygotowanie kart do głosowania,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "oznaczenie kart do głosowania pieczęcią Komisji Wyborczej,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "zabezpieczenie urn wyborczych.",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "czuwanie nad elektronicznym systemem wyborczym",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracami Komisji Wyborczej kieruje Przewodniczący Komisji Wyborczej.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Członkowie Komisji Wyborczej na pierwszym posiedzeniu wybierają spośród siebie Przewodniczącego oraz Wiceprzewodniczącego w głosowaniu tajnym bezwzględną większością głosów w obecności co najmniej połowy składu Komisji.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Przewodniczący Komisji Wyborczej zwołuje i prowadzi posiedzenia Komisji Wyborczej.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku braku obecności Przewodniczącego Komisji Wyborczej jego obowiązki przejmuje Wiceprzewodniczący.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Dopuszcza się prowadzenie posiedzeń Komisji Wyborczej i podejmowanie uchwał za pomocą środków komunikacji elektronicznej, zapewniających w szczególności:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami,",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wielostronną komunikację w czasie rzeczywistym w ramach której uczestnicy posiedzeń mogą wypowiadać się w jego toku",
+            "page": 2,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "z zachowaniem niezbędnych zasad bezpieczeństwa,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Przewodniczący reprezentuje Komisję Wyborczą wobec innych organów Samorządu oraz wobec organów Uczelni.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Kadencja Przewodniczącego Komisji Wyborczej trwa do wyboru nowego Przewodniczącego Komisji Wyborczej,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "II",
+      "title": "Wybory do Parlamentu",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Na każdy okręg wyborczy przypadają obligatoryjnie co najmniej trzy mandaty niezależnie od liczby studentów.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Każdy kolejny mandat przysługuje za każdy rozpoczęty 1000 studentów Wydziału.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisja Wyborcza ustala liczbę mandatów w okręgach wyborczych w drodze uchwały, po otrzymaniu informacji o aktualnej liczbie studentów na dzień podjęcia uchwały.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Czynne prawo wyborcze przysługuje wszystkim studentom Wydziału.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Każdy student Uczelni dysponuje liczbą głosów odpowiadającą liczbie wydziałów, na których studiuje.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Studentowi, który studiuje na więcej niż jednym kierunku studiów na danym wydziale, przysługuje tylko jeden głos na tym wydziale.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Bierne prawo wyborcze przysługuje wszystkim studentom Wydziału posiadającym czynne prawo wyborcze, chyba, iż Regulamin stanowi inaczej.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Studentom, którzy studiują na kilku wydziałach, bierne prawo wyborcze przysługuje tylko w jednym wybranym przez nich okręgu wyborczym.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Termin wyborów zarządza Przewodniczący Komisji Wyborczej w porozumieniu z Przewodniczącym Samorządu Studenckiego. Termin wyborów musi zostać określony w sposób umożliwiający wybranie organów kolejnej kadencji Samorządu zgodnie z regulaminem Samorządu Studenckiego.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wybory wyznacza się na dzień przypadający nie później niż na 21 dni przed końcem roku kalendarzowego.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W zarządzeniu, o którym mowa w ust. 1, Przewodniczący Komisji Wyborczej określa terminy wykonania poszczególnych czynności wyborczych wymienionych w kalendarzu wyborczym oraz wskazuje miejsce do głosowania w poszczególnych okręgach wyborczych wraz z godzinami głosowania, a także informuje o sposobie głosowania.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Kalendarz wyborczy powinien w szczególności zawierać:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "termin końcowy zgłaszania kandydatów,",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "termin końcowy sporządzenia przez Komisję Wyborczą wykazu wszystkich kandydatów i podania go do publicznej wiadomości,",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "termin wyborów.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zarządzenie dotyczące wyborów i kalendarz wyborczy podlegają niezwłocznemu ogłoszeniu co najmniej na stronie internetowej Samorządu Studenckiego.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Osoby, którym przysługuje czynne prawo wyborcze, wpisuje się do spisu wyborców.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Spisy wyborców sporządza Komisja Wyborcza, na podstawie danych przekazanych przez odpowiednie jednostki organizacyjne Uczelni, odrębnie dla każdego okręgu wyborczego, najpóźniej na 3 dni przed wyborami.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Osoba, która posiada czynne prawo wyborcze, a nie została uwzględniona w spisie wyborców, jest dopisywana do spisu wyborców przez jednego z członków Komisji Wyborczej, jeżeli udokumentuje swoje uprawnienie.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Udokumentowanie może nastąpić poprzez okazanie zaświadczenia o posiadanym statusie studenta z odpowiedniej jednostki organizacyjnej Uczelni.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku głosowania za pomocą elektronicznych kart, spis osób uprawnionych do głosowania ustala się na dzień głosowania, na podstawie list studentów w systemie USOSweb.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Komisja Wyborcza ustala jedno lub więcej miejsc do głosowania, mając na uwadze rozmieszczenie budynków dydaktycznych danego wydziału.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisja Wyborcza podaje do publicznej wiadomości, co najmniej na stronie internetowej Samorządu Studenckiego, informacje o miejscach do głosowania w poszczególnych okręgach wyborczych nie później niż na 5 dni przed dniem wyborów.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Nie można zmienić lokalizacji miejsc do głosowania ustalonych zgodnie z ust. 1 i 2, chyba że zajdą szczególnie uzasadnione okoliczności, a zmiana lokalizacji nastąpi najpóźniej na 3 dni przed terminem wyborów. Informację o zmianie miejsca głosowania podaje się niezwłocznie do publicznej wiadomości co najmniej na stronie internetowej Samorządu Studenckiego.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Postanowienia ust. 1-3 nie mają zastosowania, gdy głosowanie odbywa się za pomocą modułu wyborczego w systemie USOSweb.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kandydat do Parlamentu zgłasza swoją kandydaturę poprzez wrzucenie do urny wyborczej poprawnie wypełnionej karty zgłoszeniowej.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisja Wyborcza podaje do publicznej wiadomości, co najmniej na stronie internetowej Samorządu Studenckiego, informacje o lokalizacji urny wyborczej.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zgłoszenia kandydatów następują w formie pisemnej na podstawie wzoru ustalonego przez Komisję Wyborczą.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Dopuszcza się zgłoszenie kandydatury poprzez tradycyjną korespondencję pocztową, na adres podany w zarządzeniu o wyborach. Za termin zgłoszenia kandydatury uznaje się datę określoną na stemplu pocztowym.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku otrzymania korespondencyjnego zgłoszenia kandydatury po terminie ogłoszenia kandydatur, Komisja Wyborcza odrzuca zgłoszenie.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Zgłoszenia kandydatur wycofanych przez kandydatów lub odrzuconych przez Komisję Wyborczą zostają trwale usunięte po uprawomocnieniu się wyników wyborów.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "Zgłoszenie kandydata powinno zawierać:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "imię i nazwisko kandydata,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "kierunek studiów, rok oraz numer albumu kandydata,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "dane kontaktowe kandydata (adres e-mail w domenie stud.prz.edu.pl, numer telefonu),",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "oświadczenie o wybranym okręgu wyborczym, w przypadku osób studiujących na więcej niż jednym wydziale,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "podpis kandydata.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Każdy kandydat może zgłosić jednego męża zaufania.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Mąż zaufania jest studentem Uczelni.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Funkcji mężów zaufania nie mogą pełnić osoby kandydujące w wyborach oraz członkowie Komisji Wyborczej.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Mężów zaufania zgłasza się na piśmie do Komisji Wyborczej najpóźniej w dzień poprzedzający dzień głosowania.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Mężowie zaufania mają prawo w sposób nieutrudniający być obecni w dniu głosowania podczas wykonywania wszystkich czynności wyborczych, w szczególności podczas procedury liczenia głosów, o ile wybory są przeprowadzane na papierowych kartach do głosowania.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Mężom zaufania przysługuje prawo wniesienia do protokołu uwag, z wymienieniem konkretnych zastrzeżeń.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "Komisja Wyborcza sporządza wykaz wszystkich kandydatów oraz podaje go do publicznej wiadomości w terminie określonym w kalendarzu wyborczym, nie wcześniej niż 3 dni robocze po terminie zgłaszania kandydatur. Przepis stosuje się w celu zapewnienia czasu napływu zgłoszeń korespondencyjnych. Zgłoszenia, które wpłynęły po ogłoszeniu listy kandydatów przez Komisję Wyborczą, zostają odrzucone.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "Jeżeli liczba kandydatów do Parlamentu jest mniejsza bądź równa liczbie mandatów w danym okręgu wyborczym, zostają oni uznani za wybranych.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "17",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kampania wyborcza rozpoczyna się z dniem zarządzenia wyborów przez Przewodniczącego Komisji Wyborczej i trwa do dnia poprzedzającego dzień wyborów.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W okresie kampanii wyborczej można prowadzić agitację wyborczą w zwyczajowo przyjętych formach.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Osoby rozpowszechniające materiały wyborcze są zobowiązane do usunięcia tych materiałów niezwłocznie po zakończeniu kampanii wyborczej, jednak nie później niż w siódmym dniu po wyborach.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "18",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W dniach głosowania obowiązuje cisza wyborcza.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zabronione są wszelkie formy agitacji wyborczej, w szczególności w miejscu głosowania oraz w bezpośrednim sąsiedztwie miejsca głosowania.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Złamanie ciszy wyborczejstanowi podstawę do wniesienia protestu wyborczego do Komisji Rewizyjnej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "19",
+        "title": "",
+        "text": "Członkowie Komisji Wyborczej nie mogą prowadzić agitacji na rzecz kandydatów w czasie kampanii wyborczej oraz w dniach głosowania.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "20",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Głosowanie odbywa się w ciągu jednego dnia w miejscach podanych do publicznej wiadomości przez Komisję Wyborczą.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Głosowanie odbywa się bez przerwy, przez co najmniej 4 godziny, w czasie równym dla wszystkich okręgów.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "21",
+        "title": "",
+        "text": "Głosowanie odbywa się przy pomocy papierowych kart do głosowania lub za pomocą elektronicznych kart do głosowania w systemie USOSweb, których wzór określa uchwała Komisji Wyborczej.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "22",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Papierowa karta do głosowania jest opatrzoną pieczęcią Komisji Wyborczej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisja Wyborcza umieszcza kandydatów na karcie do głosowania w kolejności alfabetycznej według nazwiska.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "23",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przed przystąpieniem do głosowania wyborca jest zobowiązany do okazania Komisji Wyborczej ważnej legitymacji studenckiej.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku braku ważnej legitymacji studenckiej wyborca może okazać inny dokument ze zdjęciem umożliwiający stwierdzenie jego tożsamości wraz z zaświadczeniem o posiadanym statusie studenta wystawionym przez odpowiednią jednostkę administracyjną Uczelni.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "24",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wyborca oddaje głos na określonych kandydatów, stawiając znak „X” w kratce z lewej strony obok nazwisk najwyżej tylu kandydatów, ilu członków jest wybieranych w danym okręgu wyborczym.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wyborca może oddać głos na mniejszą liczbę kandydatów, aniżeli wynosi liczba członków wybieranych w danym okręgu wyborczym.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisja Wyborcza ustala, na podstawie spisu wyborców, liczbę osób uprawnionych do głosowania w danym okręgu wyborczym oraz liczbę osób, którym wydano karty do głosowania.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Przewodniczący Komisji Wyborczej w obecności członków Komisji Wyborczej otwiera urnę, po czym przystępuje się do liczenia znajdujących się w niej głosów.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Postanowienia § 22, 23 i 24 ust. 1-4 mają zastosowanie, gdy głosowanie odbywa się w wersji papierowej.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W sytuacji głosowania za pomocą elektronicznych kart wzór karty określa uchwała Komisji Wyborczej.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "25",
+        "title": "",
+        "text": "Jeżeli na karcie do głosowania nie postawiono znaku „X” obok nazwiska żadnego z kandydatów lub postawiono znak „X” obok nazwisk większej liczby kandydatów, niż wynosi liczba wybieranych członków danym okręgu wyborczym, to taki głos uznaje się za nieważny.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "26",
+        "title": "",
+        "text": "Niezwłocznie, jednak nie później niż następnego dnia po zakończeniu głosowania, Komisja Wyborcza ustala wyniki głosowania.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "27",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Karta do głosowania jest nieważna, jeżeli:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "została uszkodzona w sposób uniemożliwiający jej odczytanie,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "nie można jednoznacznie stwierdzić, kto został zaznaczony,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "nie jest zgodna z właściwym wzorem karty do głosowania,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "nie jest opatrzona pieczęcią Komisji Wyborczej.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Kart do głosowania przedartych całkowicie na dwie lub więcej części nie bierze się pod uwagę.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadkach spornych decyzję podejmuje Przewodniczący Komisji Wyborczej.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Postanowienia ust. 1-3 nie mają zastosowania, gdy głosowanie odbywa się za pomocą kart elektronicznych.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "28",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Komisja Wyborcza sporządza w jednym egzemplarzu protokół wyborczy.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W protokole wyborczym podaje się liczbę:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "osób uprawnionych do głosowania w danym okręgu wyborczym,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "osób, którym wydano karty do głosowania,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "kart wyjętych z urny,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "głosów nieważnych,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "głosów ważnych,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "głosów ważnych oddanych na poszczególnych kandydatów,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "niewykorzystanych kart do głosowania.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Gdy głosowanie odbywa się za pomocą elektronicznych kart do głosowania, w protokole zamiast pkt 2 ,3 i 7 podaje się liczbę:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "liczbę osób biorących udział w głosowaniu,",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "liczbę oddanych głosów",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W protokole podaje się ponadto czas rozpoczęcia i zakończenia głosowania oraz omawia zarządzenia i inne decyzje podjęte przez Komisję Wyborczą, jak również inne istotne okoliczności związane z przebiegiem głosowania.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Protokół podpisuje przewodniczący Komisji Wyborczej. Protokół opatruje się pieczęcią Komisji Wyborczej.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Mężom zaufania przysługuje prawo wniesienia do protokołu uwag, z wymienieniem konkretnych zarzutów. Prawo wniesienia uwag do protokołu przysługuje także członkom Komisji Wyborczej z zastrzeżeniem, że nie zwalnia ich to z obowiązku podpisania protokołu.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Odpisy protokołu wyborczego przekazuje się elektronicznie lub pisemnie:",
+          "page": 11,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "do dokumentacji Samorządu,",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "Prorektorowi ds. kształcenia,",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "do wiadomości studentów Uczelni.",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Komisja Wyborcza na prośbę kandydata przekazuje mu kopię protokołu w formie elektronicznej.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Za wybranych na członków Parlamentu w danym okręgu wyborczym uważa się tych kandydatów, którzy otrzymali kolejno najwięcej oddanych głosów ważnych w stosunku do liczby mandatów do obsadzenia w danym okręgu wyborczym.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Jeżeli dwóch lub więcej kandydatów otrzymało równą liczbę głosów uprawniającą do uzyskania mandatu i kandydatów tych jest więcej niż mandatów do uzyskania, o pierwszeństwie rozstrzyga dodatkowe głosowanie przeprowadzone pomiędzy tymi kandydatami.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "Głosowanie, którego przedmiotem jest ust. 9 zarządza Przewodniczący Komisji Wyborczej w ciągu trzech dni od dnia ogłoszenia wyników wyborów i przedstawia drogą zarządzenia zasady przeprowadzenia tych wyborów.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "29",
+        "title": "",
+        "text": "Komisja Wyborcza ogłasza wyniki wyborów niezwłocznie, jednak nie później niż następnego dnia po ich ustaleniu, poprzez umieszczenie protokołu wyborczego co najmniej na stronie internetowej Samorządu Studenckiego. Do protokołu załącza się informacje o trybie i terminie wnoszenia protestów wyborczych.",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "30",
+        "title": "",
+        "text": "Wyniki wyborów stają się prawomocne po dwóch dniach od ich ogłoszenia, o ile nie zostanie złożony w tym czasie protest wyborczy.",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "31",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przeciwko ważności wyborów lub ważności wyborów w danym okręgu wyborczym może być wniesiony protest z powodu:",
+          "page": 12,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "naruszenia przepisów Ordynacji Wyborczej dotyczących przebiegu głosowania, ustalenia wyników głosowania lub wyników wyborów,",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "naruszenia uchwał Komisji Wyborczej,",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "dopuszczenia się fałszerstw wyborczych,",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "złamania ciszy wyborczej.",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Protest może wnieść każdy student Uczelni.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Protest wnosi się na piśmie do Komisji Rewizyjnej w terminie dwóch dni roboczych od dnia ogłoszenia wyników wyborów przez Komisję Wyborczą.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Protest może być złożony osobiście lub elektronicznie na adres mailowy wskazany w protokole Komisji Wyborczej.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wnoszący protest powinien sformułować w nim zarzuty oraz przedstawić lub wskazać dowody, na których opiera swoje zarzuty.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "32",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Komisja Rewizyjna rozpatruje protest w składzie co najmniej trzyosobowym w terminie dwóch dni od jego wniesienia i po zapoznaniu się z całością dokumentacji dotyczącej przebiegu wyborów wydaje, w formie postanowienia, opinię w sprawie protestu.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Opinia, o której mowa w ust. 1, powinna zawierać ustalenia co do zasadności zarzutów protestu, a w razie potwierdzenia zasadności zarzutów – ocenę, czy naruszenie miało wpływ na wynik wyborów.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Uczestnikami posiedzenia jest Przewodniczący Komisji Wyborczej lub w jego zastępstwie delegowany przez niego inny członek Komisji Wyborczej.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W posiedzeniu może uczestniczyć wnoszący protest.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Komisja Rewizyjna jest zobowiązana dołożyć starań, aby umożliwić wzięcie w nim udziału osobie wymienionej w ust. 4.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "33",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Komisja Rewizyjna pozostawia bez rozpoznania protest wniesiony przez osobę do tego nieuprawnioną.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Niedopuszczalne jest przywrócenie terminu do wniesienia protestu.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisja Rewizyjna, na podstawie sprawozdania z wyborów przedstawionego przez Przewodniczącego Komisji Wyborczej oraz opinii wydanych w wyniku rozpoznania protestów, rozstrzyga o ważności wyborów w całości lub o ważności wyborów w danym okręgu wyborczym.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku uznania protestów wyborczych za bezzasadne, Komisja Rewizyjna stwierdza ważność wyborów w całości lub ważność wyborów w danym okręgu wyborczym w drodze uchwały, podjętej bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Komisji Rewizyjnej.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku stwierdzenia zasadności zarzutów zawartych w proteście oraz uprawdopodobnienia, że miały one istotny wpływ na wynik wyborów, Komisja Rewizyjna stwierdza nieważność wyborów w całości lub nieważność wyborów w danym okręgu wyborczym w drodze uchwały, podjętej bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Komisji Rewizyjnej.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Komisja Rewizyjna, podejmując uchwałę o nieważności wyborów w całości lub nieważności wyborów w danym okręgu wyborczym, postanawia o przeprowadzeniu wyborów ponownych lub o podjęciu niektórych czynności wyborczych, wskazując czynność, od której należy ponowić postępowanie wyborcze.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Uchwałę Komisji Rewizyjnej przedstawia się niezwłocznie Prorektorowi ds. kształcenia, Przewodniczącemu Komisji Wyborczej i Przewodniczącemu Samorządu Studenckiego oraz podaje się do publicznej wiadomości.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "34",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W przypadku wygaśnięcia lub nieobsadzenia mandatu członka Parlamentu Komisja Wyborcza może ogłosić wybory uzupełniające.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisja Wyborcza przeprowadza wybory uzupełniające w tym okręgu wyborczym, w którym powstał wakat.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Mandat członka Parlamentu wybranego w wyborach uzupełniających trwa do końca kadencji Parlamentu.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Głosowanie odbywa się przez jeden dzień, w czasie nie krótszym niż 4 godziny.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Odpowiednio stosuje się pozostałe przepisy Ordynacji Wyborczej, ograniczając zasięg głosowania do danego okręgu wyborczego.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "III",
+      "title": "Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+      "text": "",
+      "page": 14,
+      "children": [
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Zasady ogólne",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "35",
+          "title": "",
+          "text": "",
+          "page": 14,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Wybory członków poszczególnych organów oraz członków organów SSPRz innych, niż Parlament, odbywają się w myśl przepisów niniejszego rozdziału.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Wybory Przeprowadza Komisja Wyborcza.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Komisja Wyborcza określa drogą uchwały kalendarz wyborczy, zasady zgłaszania kandydatów oraz miejsca do głosowania.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "36",
+          "title": "",
+          "text": "",
+          "page": 14,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Głosowanie odbywające się przy pomocy papierowych kart do głosowania, których wzór określa uchwała Komisji Wyborczej, przeprowadza się z zachowaniem poniższych zasad:",
+            "page": 14,
+            "children": [
+             {
+              "kind": "punkt",
+              "number": "1",
+              "title": "",
+              "text": "W wyborach powszechnych po lewej stronie obok nazwiska kandydata umieszcza się kratkę służącą do oddania głosu.",
+              "page": 14,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "2",
+              "title": "",
+              "text": "W wyborach, których wybór dokonywany jest bezwzględną większością głosów, po prawejstronie obok nazwisk kandydatów umieszcza się kratki oznaczone jako „ZA”, „PRZECIW” oraz „WSTRZYMUJĘ SIĘ”.",
+              "page": 14,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Karta do głosowania jest opatrzoną pieczęcią Komisji Wyborczej.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Komisja Wyborcza umieszcza kandydatów na karcie do głosowania w kolejności alfabetycznej.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Wyborca oddaje głos stawiając w odpowiedniej kratce znak „X”.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "5",
+            "title": "",
+            "text": "Głosowanie odbywające się przy pomocy elektronicznych kart do głosowania w systemie USOSweb, przeprowadza się z zachowaniem poniższych zasad:",
+            "page": 14,
+            "children": [
+             {
+              "kind": "punkt",
+              "number": "1",
+              "title": "",
+              "text": "w wyborach, których wybór dokonywany jest bezwzględną większością głosów, obok nazwisk kandydatów umieszcza się opcje „ZA”, „PRZECIW” oraz „WSTRZYMUJĘ SIĘ”,",
+              "page": 14,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "2",
+              "title": "",
+              "text": "w pozostałych wyborach, obok nazwisk kandydatów umieszcza się wyłącznie opcję „ZA”.",
+              "page": 14,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "37",
+          "title": "",
+          "text": "",
+          "page": 14,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Przewodniczący Komisji Wyborczej, w celu ustalenia wyników wyborów, w obecności członków Komisji Wyborczej otwiera urnę, po czym przystępuje się do liczenia znajdujących się w niej głosów.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Karta do głosowania jest nieważna, jeżeli:",
+            "page": 15,
+            "children": [
+             {
+              "kind": "punkt",
+              "number": "1",
+              "title": "",
+              "text": "została uszkodzona w sposób uniemożliwiający jej odczytanie,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "2",
+              "title": "",
+              "text": "nie można jednoznacznie stwierdzić, która z kratek została zaznaczona,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "3",
+              "title": "",
+              "text": "nie jest zgodna z właściwym wzorem karty do głosowania,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "4",
+              "title": "",
+              "text": "nie jest opatrzona pieczęcią Komisji Wyborczej,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "5",
+              "title": "",
+              "text": "przy nazwisku danego kandydata oznaczono więcej niż jedną kratkę.",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "W przypadkach spornych dotyczących ważności karty do głosowania, decyzję podejmuje Przewodniczący Komisji Wyborczej.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Postanowienia ust. 1-3 nie mają zastosowania, gdy głosowanie odbywa się przy pomocy elektronicznych kart do głosowania.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "38",
+          "title": "",
+          "text": "",
+          "page": 15,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Komisja Wyborcza sporządza w jednym egzemplarzu protokół z głosowania.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "W protokole wyborczym podaje się liczbę:",
+            "page": 15,
+            "children": [
+             {
+              "kind": "punkt",
+              "number": "1",
+              "title": "",
+              "text": "osób uprawnionych do głosowania,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "2",
+              "title": "",
+              "text": "osób, którym wydano karty do głosowania,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "3",
+              "title": "",
+              "text": "kart wyjętych z urny,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "4",
+              "title": "",
+              "text": "głosów nieważnych,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "5",
+              "title": "",
+              "text": "głosów ważnych,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "6",
+              "title": "",
+              "text": "głosów ważnych oddanych na poszczególnych kandydatów,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "7",
+              "title": "",
+              "text": "niewykorzystanych kart do głosowania.",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Gdy głosowanie odbywa się za pomocą elektronicznych kart do głosowania, w protokole zamiast pkt 2, 3 i 7 podaje się liczbę:",
+            "page": 15,
+            "children": [
+             {
+              "kind": "punkt",
+              "number": "1",
+              "title": "",
+              "text": "liczbę osób biorących udział w głosowaniu,",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "2",
+              "title": "",
+              "text": "liczbę oddanych głosów",
+              "page": 15,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Protokół podpisuje przewodniczący Komisji Wyborczej. Protokół opatruje się pieczęcią Komisji Wyborczej.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "5",
+            "title": "",
+            "text": "W protokole podaje się ponadto czas rozpoczęcia i zakończenia głosowania oraz omawia zarządzenia i inne decyzje podjęte przez Komisję Wyborczą, jak również inne istotne okoliczności związane z przebiegiem głosowania.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "6",
+            "title": "",
+            "text": "Do protokołu załącza się informacje o trybie i terminie wnoszenia protestów wyborczych.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "39",
+          "title": "",
+          "text": "Komisja Wyborcza niezwłocznie ogłasza wyniki wyborów.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "40",
+          "title": "",
+          "text": "Przepisy dotyczące rozpatrywania protestów wyborczych i stwierdzania ważności wyborów do Parlamentu stosuje się odpowiednio w wyborach ujętych w niniejszym rozdziale.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "41",
+          "title": "",
+          "text": "Członek organu, organ lub osoba pełniąca inną funkcję może zostać odwołana przez członków organu wybierającego większością 2/3 głosów w obecności co najmniej połowy regulaminowej liczby członków organu wybierającego w głosowaniu tajnym.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "42",
+          "title": "",
+          "text": "",
+          "page": 16,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "W przypadku niewyłonienia organu jednoosobowego kolejnej kadencji, bądź w przypadku powstania wakatu w trakcie kadencji przeprowadza się wybory uzupełniające .",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "W przypadku niewyłonienia przynajmniej połowy regulaminowego składu organów kolegialnych kolejnej kadencji, bądź w przypadku, gdy w takcie kadencji liczba członków spadnie poniżej połowy regulaminowego składu przeprowadza się ponownie wybory uzupełniające.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Komisja Wyborcza przeprowadza wybory uzupełniające w ramach mandatu, dla którego powstał wakat.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Mandat uzupełniony w wyborach uzupełniających trwa do końca danej kadencji.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Posiedzenie wyborcze Parlamentu",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "43",
+          "title": "",
+          "text": "",
+          "page": 16,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Posiedzenie nowo wybranego Parlamentu, zwane posiedzeniem wyborczym, zwołuje urzędujący Przewodniczący Komisji Wyborczej niezwłocznie po stwierdzeniu ważności wyborów do Parlamentu.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Komisja Wyborcza informuje członków Parlamentu o posiedzeniu wyborczym Parlamentu za pomocą wiadomości przesyłanych pocztą elektroniczną.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Powiadomienie musi zawierać informacje o terminie posiedzenia wyborczego Parlamentu wraz z podaniem godziny i miejsca, a także określać planowany porządek obrad posiedzenia wyborczego.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Dopuszcza się prowadzenie posiedzenia Parlamentu i podejmowanie uchwał za pomocą środków komunikacji elektronicznej, zapewniających w szczególności",
+            "page": 16,
+            "children": [
+             {
+              "kind": "punkt",
+              "number": "1",
+              "title": "",
+              "text": "transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami,",
+              "page": 16,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "punkt",
+              "number": "2",
+              "title": "",
+              "text": "wielostronną komunikację w czasie rzeczywistym w ramach której uczestnicy posiedzeń mogą wypowiadać się w jego toku",
+              "page": 16,
+              "children": [
+               {
+                "kind": "tiret",
+                "number": "",
+                "title": "",
+                "text": "z zachowaniem niezbędnych zasad bezpieczeństwa.",
+                "page": 16,
+                "children": [],
+                "status": "",
+                "note": ""
+               }
+              ],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "44",
+          "title": "",
+          "text": "",
+          "page": 17,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Na posiedzeniu wyborczym członkowie Parlamentu składają ślubowanie.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Po złożeniu ślubowania przez członków Parlamentu następuje procedura wyboru Przewodniczącego.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "45",
+          "title": "",
+          "text": "",
+          "page": 17,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Komisja Wyborcza po wyborze Przewodniczącego przekazuje mu prowadzenie obrad.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Przewodniczący obejmuje przewodnictwo obrad.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "46",
+          "title": "",
+          "text": "",
+          "page": 17,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Przewodniczący niezwłocznie po swoim wyborze zarządza i przeprowadza oddzielnie proces opiniowania Wiceprzewodniczącego oraz członków Prezydium.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Kandydatów może zgłosić każdy członek Parlamentu.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Parlament opiniuje kandydatów bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory Przewodniczącego SSPRz",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "47",
+          "title": "",
+          "text": "",
+          "page": 17,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Przewodniczący wybierany jest spośród członków Parlamentu bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Czynne i bierne prawo wyborcze posiada każdy członek Parlamentu.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Zgłoszenia kandydata może dokonać każdy członek Parlamentu.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Jeżeli zgłoszono więcej niż jednego kandydata, a w pierwszym głosowaniu żaden z kandydatów nie uzyskał bezwzględnej większości głosów, przed kolejnymi turami głosowania usuwa się z listy kandydatów nazwisko tego kandydata, który w poprzedniej turze uzyskał najmniejszą liczbę głosów „ZA”. Jeżeli tę samą najmniejszą liczbę głosów uzyskało dwóch lub więcej kandydatów, przed kolejną turą głosowania usuwa się nazwiska tych kandydatów.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "5",
+            "title": "",
+            "text": "Jeżeli w wyniku zastosowania procedury określonej w ust. 1 i 3 nie dojdzie do dokonania wyboru, wybór Przewodniczącego przeprowadza się ponownie.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory Komisji Rewizyjnej",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "48",
+          "title": "",
+          "text": "",
+          "page": 18,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Komisja Rewizyjna składa się z 5 członków wybieranych przez Parlament spośród studentów Uczelni bezwzględną większością głosów w obecności co najmniej połowy regulaminowej liczby członków Parlamentu w głosowaniu tajnym.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Kandydata na członka Komisji Rewizyjnej może zgłosić każdy student.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Członkowie Komisji Rewizyjnej wybierają spośród siebie przewodniczącego bezwzględną większością głosów w głosowaniu tajnym.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Kadencja Komisji Rewizyjnej jest równoległa z kadencją Parlamentu.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory przedstawicieli studentów w Senacie",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "49",
+          "title": "",
+          "text": "",
+          "page": 18,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Przewodniczący Komisji Wyborczej zawiadamia Przewodniczącego Uczelnianej Komisji Wyborczej o terminie wyborów przedstawicieli studentów w Senacie co najmniej trzy dni przed ich przeprowadzeniem.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Wybory przedstawicieli studentów w Senacie dokonuje Parlament spośród członków Parlamentu bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu w głosowaniu tajnym.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Wybory przedstawicieli studentów w Senacie przeprowadzane są na czas trwania kadencji Parlamentu.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Kandydata na przedstawiciela studentów w Senacie może zgłosić każdy student Uczelni.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "5",
+            "title": "",
+            "text": "Za wybranych uważa się tych kandydatów, którzy uzyskali kolejno największą liczbę głosów, uzyskując zarazem bezwzględną większość głosów, w liczbie określonej w Statucie. Jeżeli nie wszystkie mandaty zostały obsadzone z powodu nieuzyskania bezwzględnej większości głosów, przeprowadza się na tym samym posiedzeniu Parlamentu głosowanie ponowne dotyczące nieobsadzonych mandatów.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "6",
+            "title": "",
+            "text": "Jeżeli dwóch lub więcej kandydatów uzyskało tę samą liczbę głosów, a nie ma do obsadzenia tylu mandatów, na tym samym posiedzeniu Parlamentu przeprowadza się kolejne głosowanie, w którym biorą udział jedynie kandydaci, którzy uzyskali równą liczbę głosów.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory przedstawicieli studentów w Kolegium Elektorów",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "50",
+          "title": "",
+          "text": "",
+          "page": 18,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Przewodniczący Komisji Wyborczej zawiadamia Przewodniczącego Uczelnianej Komisji Wyborczej o terminie wyborów przedstawicieli studentów w Kolegium Elektorów co najmniej trzy dni przed ich przeprowadzeniem.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Wybory przedstawicieli studentów w Kolegium Elektorów dokonuje Parlament spośród członków Parlamentu bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu w głosowaniu tajnym.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Wybory przedstawicieli studentów w Kolegium Elektorów przeprowadzane są na czas trwania kadencji Parlamentu.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "Za wybranych uważa się tych kandydatów, którzy uzyskali kolejno największą liczbę głosów, uzyskując zarazem bezwzględną większość głosów, w liczbie określonej w Statucie. Jeżeli nie wszystkie mandaty zostały obsadzone z powodu nieuzyskania bezwzględnej większości głosów, przeprowadza się na tym samym posiedzeniu Parlamentu głosowanie ponowne dotyczące nieobsadzonych mandatów.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "5",
+            "title": "",
+            "text": "Kandydata na przedstawiciela studentów w Kolegium Elektorów może zgłosić każdy student Uczelni.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "6",
+            "title": "",
+            "text": "Jeżeli dwóch lub więcej kandydatów uzyskało tę samą liczbę głosów, a nie ma do obsadzenia tylu mandatów, na tym samym posiedzeniu Parlamentu przeprowadza się kolejne głosowanie, w którym biorą udział jedynie kandydaci, którzy uzyskali równą liczbę głosów.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory Przewodniczącego WSS",
+        "text": "",
+        "page": 19,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "51",
+          "title": "",
+          "text": "",
+          "page": 19,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Przewodniczący WSS jest wybierany przez studentów Wydziału w wyborach powszechnych, bezpośrednich, równych i tajnych.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Czynne i bierne prawo wyborcze posiada każdy student Wydziału, chyba że Regulamin stanowi inaczej.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Za wybranego uznaje się kandydata, który uzyskał największą liczbę głosów.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "W przypadku, jeśli dwóch kandydatów uzyskało tę samą, największą liczbę głosów, przeprowadza się dodatkowe głosowanie rozstrzygające.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory Starosty",
+        "text": "",
+        "page": 19,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "52",
+          "title": "",
+          "text": "",
+          "page": 19,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Starosta jest wybierany przez studentów danego roku w wyborach powszechnych, bezpośrednich oraz równych.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Czynne i bierne prawo wyborcze posiada każdy student danego roku.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Za wybranego uznaje się kandydata, który uzyskał największą liczbę głosów. Z chwilą wyboru, Starosta staje się członkiem WRS.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "4",
+            "title": "",
+            "text": "W przypadku, jeśli dwóch kandydatów uzyskało tę samą, największą liczbę głosów, przeprowadza się dodatkowe głosowanie rozstrzygające.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "5",
+            "title": "",
+            "text": "Komisja Wyborcza może upoważnić Zarząd WSS do przeprowadzenia wyborów Starosty Wybory Koordynatora Juwenaliów",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "paragraf",
+          "number": "53",
+          "title": "",
+          "text": "",
+          "page": 21,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "Parlament wybiera spośród studentów Uczelni Koordynatora Juwenaliów bezwzględną większością głosów w obecności co najmniej połowy regulaminowej liczby członków Parlamentu w głosowaniu tajnym.",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "Kandydata na Koordynatora Juwenaliów może zgłosić każdy członek Parlamentu.",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "3",
+            "title": "",
+            "text": "Koordynator Juwenaliów wybierany jest najpóźniej do 15 października roku poprzedzającego rok, w którym odbędą się Juwenalia.",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "oddzial",
+        "number": "",
+        "title": "Wybory Uzupełniające",
+        "text": "",
+        "page": 21,
+        "children": [
+         {
+          "kind": "paragraf",
+          "number": "54",
+          "title": "",
+          "text": "",
+          "page": 21,
+          "children": [
+           {
+            "kind": "ustep",
+            "number": "1",
+            "title": "",
+            "text": "W przypadku przeprowadzenia wyborów uzupełniających do organów SSPRz Komisja Wyborcza ogłasza wybory zgodnie z zapisami dla poszczególnych organów na najbliższym możliwym posiedzeniu zgodnie z zapisami w Ordynacji.",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "ustep",
+            "number": "2",
+            "title": "",
+            "text": "W przypadku przeprowadzenia wyborów uzupełniających do organów Uczelni Komisja Wyborcza ogłasza wybory zgodnie z zapisami dla poszczególnych organów na najbliższym możliwym posiedzeniu zgodnie z zapisami w Ordynacji.",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "IV",
+      "title": "Przepisy przejściowe i końcowe",
+      "text": "",
+      "page": 21,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "55",
+        "title": "",
+        "text": "W przypadku wątpliwości dotyczących przepisów Ordynacji Wyborczej, wiążącej wykładni jej postanowień dokonuje Komisja Rewizyjna.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "56",
+        "title": "",
+        "text": "Niniejsza Ordynacja Wyborcza może zostać zmieniona uchwałą Parlamentu podjętą większością 2/3 głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "57",
+        "title": "",
+        "text": "",
+        "page": 21,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wybory organów oraz członków poszczególnych organów zarządza Przewodniczący Komisji Wyborczej po zatwierdzeniu Regulaminu przez Rektora.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zarządzanie wyborów do Parlamentu odbywają się na zasadach określonych w § 9.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [
+    "Rozdział I Przepisy ogólne"
+   ],
+   "text": "1. Ordynacja określa tryb przeprowadzania wyborów do organów SSPRz.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [
+    "Rozdział I Przepisy ogólne"
+   ],
+   "text": "2. Użyte w Ordynacji Wyborczej określenia oznaczają:\n1) okręg wyborczy – każdy wydział PRz,\n2) kalendarz wyborczy – uchwała Komisji Wyborczej określająca dni, w których upływają terminy wykonania czynności wyborczych przewidzianych w Ordynacji Wyborczej,\n3) utrudnianie przeprowadzenia wyborów – świadome i celowe przeszkadzanie w pracach Komisji Wyborczej w sposób uniemożliwiający jej sprawne działanie oraz ingerencja w czynności podejmowane przez głosujących w procesie oddawania głosu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [
+    "Rozdział I Przepisy ogólne"
+   ],
+   "text": "1. Wybory są powszechne, równe, bezpośrednie i przeprowadzane w głosowaniu tajnym.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [
+    "Rozdział I Przepisy ogólne"
+   ],
+   "text": "2. Wybory przeprowadza Komisja Wyborcza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [
+    "Rozdział I Przepisy ogólne"
+   ],
+   "text": "3. Komisja Wyborcza może zarządzić, że wybory zostaną przeprowadzone z wykorzystaniem modułu wyborczego w systemie USOSweb.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [
+    "Rozdział I Przepisy ogólne"
+   ],
+   "text": "4. W celu przeprowadzenia czynności wyborczych Komisja Wyborcza może ustanowić pełnomocników w drodze uchwały.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "1. W skład Komisji Wyborczej wchodzą odpowiednio po jednym przedstawicielu z każdego wydziału powołanym przez Przewodniczącego Samorządu Studenckiego, a wskazanym przez Parlament. Wskazani muszą wyrazić zgodę na członkostwo w Komisji Wyborczej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "2. Wskazanie składu następuje od 1 października do 31 października.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "3. Kadencja Komisji Wyborczej trwa do wydelegowania jej pełnego nowego składu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "1. Do kompetencji Komisji Wyborczej, w zależności od systemu głosowania, należy w szczególności:\n1) podanie do wiadomości publicznej terminu i zasad wyborów co najmniej na stronie internetowej Samorządu Studenckiego,\n2) przygotowanie list studentów uprawnionych do głosowania,\n3) opracowanie wzorów i przygotowanie kart do głosowania,\n4) oznaczenie kart do głosowania pieczęcią Komisji Wyborczej,\n5) zabezpieczenie urn wyborczych.\n6) czuwanie nad elektronicznym systemem wyborczym",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "1. Pracami Komisji Wyborczej kieruje Przewodniczący Komisji Wyborczej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "2. Członkowie Komisji Wyborczej na pierwszym posiedzeniu wybierają spośród siebie Przewodniczącego oraz Wiceprzewodniczącego w głosowaniu tajnym bezwzględną większością głosów w obecności co najmniej połowy składu Komisji.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "3. Przewodniczący Komisji Wyborczej zwołuje i prowadzi posiedzenia Komisji Wyborczej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "4. W przypadku braku obecności Przewodniczącego Komisji Wyborczej jego obowiązki przejmuje Wiceprzewodniczący.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "5. Dopuszcza się prowadzenie posiedzeń Komisji Wyborczej i podejmowanie uchwał za pomocą środków komunikacji elektronicznej, zapewniających w szczególności:\n1) transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami,\n2) wielostronną komunikację w czasie rzeczywistym w ramach której uczestnicy posiedzeń mogą wypowiadać się w jego toku\n– z zachowaniem niezbędnych zasad bezpieczeństwa,",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust6",
+   "segment": "",
+   "unit": "§ 5 ust. 6",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "6. Przewodniczący reprezentuje Komisję Wyborczą wobec innych organów Samorządu oraz wobec organów Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust7",
+   "segment": "",
+   "unit": "§ 5 ust. 7",
+   "path": [
+    "Rozdział II Komisja Wyborcza"
+   ],
+   "text": "7. Kadencja Przewodniczącego Komisji Wyborczej trwa do wyboru nowego Przewodniczącego Komisji Wyborczej,",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Na każdy okręg wyborczy przypadają obligatoryjnie co najmniej trzy mandaty niezależnie od liczby studentów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Każdy kolejny mandat przysługuje za każdy rozpoczęty 1000 studentów Wydziału.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Komisja Wyborcza ustala liczbę mandatów w okręgach wyborczych w drodze uchwały, po otrzymaniu informacji o aktualnej liczbie studentów na dzień podjęcia uchwały.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Czynne prawo wyborcze przysługuje wszystkim studentom Wydziału.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Każdy student Uczelni dysponuje liczbą głosów odpowiadającą liczbie wydziałów, na których studiuje.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Studentowi, który studiuje na więcej niż jednym kierunku studiów na danym wydziale, przysługuje tylko jeden głos na tym wydziale.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Bierne prawo wyborcze przysługuje wszystkim studentom Wydziału posiadającym czynne prawo wyborcze, chyba, iż Regulamin stanowi inaczej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Studentom, którzy studiują na kilku wydziałach, bierne prawo wyborcze przysługuje tylko w jednym wybranym przez nich okręgu wyborczym.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Termin wyborów zarządza Przewodniczący Komisji Wyborczej w porozumieniu z Przewodniczącym Samorządu Studenckiego. Termin wyborów musi zostać określony w sposób umożliwiający wybranie organów kolejnej kadencji Samorządu zgodnie z regulaminem Samorządu Studenckiego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Wybory wyznacza się na dzień przypadający nie później niż na 21 dni przed końcem roku kalendarzowego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. W zarządzeniu, o którym mowa w ust. 1, Przewodniczący Komisji Wyborczej określa terminy wykonania poszczególnych czynności wyborczych wymienionych w kalendarzu wyborczym oraz wskazuje miejsce do głosowania w poszczególnych okręgach wyborczych wraz z godzinami głosowania, a także informuje o sposobie głosowania.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§9/ust4",
+   "segment": "",
+   "unit": "§ 9 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Kalendarz wyborczy powinien w szczególności zawierać:\n1) termin końcowy zgłaszania kandydatów,\n2) termin końcowy sporządzenia przez Komisję Wyborczą wykazu wszystkich kandydatów i podania go do publicznej wiadomości,\n3) termin wyborów.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§9/ust5",
+   "segment": "",
+   "unit": "§ 9 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Zarządzenie dotyczące wyborów i kalendarz wyborczy podlegają niezwłocznemu ogłoszeniu co najmniej na stronie internetowej Samorządu Studenckiego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Osoby, którym przysługuje czynne prawo wyborcze, wpisuje się do spisu wyborców.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Spisy wyborców sporządza Komisja Wyborcza, na podstawie danych przekazanych przez odpowiednie jednostki organizacyjne Uczelni, odrębnie dla każdego okręgu wyborczego, najpóźniej na 3 dni przed wyborami.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Osoba, która posiada czynne prawo wyborcze, a nie została uwzględniona w spisie wyborców, jest dopisywana do spisu wyborców przez jednego z członków Komisji Wyborczej, jeżeli udokumentuje swoje uprawnienie.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§10/ust4",
+   "segment": "",
+   "unit": "§ 10 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Udokumentowanie może nastąpić poprzez okazanie zaświadczenia o posiadanym statusie studenta z odpowiedniej jednostki organizacyjnej Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§10/ust5",
+   "segment": "",
+   "unit": "§ 10 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. W przypadku głosowania za pomocą elektronicznych kart, spis osób uprawnionych do głosowania ustala się na dzień głosowania, na podstawie list studentów w systemie USOSweb.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Komisja Wyborcza ustala jedno lub więcej miejsc do głosowania, mając na uwadze rozmieszczenie budynków dydaktycznych danego wydziału.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Komisja Wyborcza podaje do publicznej wiadomości, co najmniej na stronie internetowej Samorządu Studenckiego, informacje o miejscach do głosowania w poszczególnych okręgach wyborczych nie później niż na 5 dni przed dniem wyborów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Nie można zmienić lokalizacji miejsc do głosowania ustalonych zgodnie z ust. 1 i 2, chyba że zajdą szczególnie uzasadnione okoliczności, a zmiana lokalizacji nastąpi najpóźniej na 3 dni przed terminem wyborów. Informację o zmianie miejsca głosowania podaje się niezwłocznie do publicznej wiadomości co najmniej na stronie internetowej Samorządu Studenckiego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Postanowienia ust. 1-3 nie mają zastosowania, gdy głosowanie odbywa się za pomocą modułu wyborczego w systemie USOSweb.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Kandydat do Parlamentu zgłasza swoją kandydaturę poprzez wrzucenie do urny wyborczej poprawnie wypełnionej karty zgłoszeniowej.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Komisja Wyborcza podaje do publicznej wiadomości, co najmniej na stronie internetowej Samorządu Studenckiego, informacje o lokalizacji urny wyborczej.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Zgłoszenia kandydatów następują w formie pisemnej na podstawie wzoru ustalonego przez Komisję Wyborczą.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Dopuszcza się zgłoszenie kandydatury poprzez tradycyjną korespondencję pocztową, na adres podany w zarządzeniu o wyborach. Za termin zgłoszenia kandydatury uznaje się datę określoną na stemplu pocztowym.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. W przypadku otrzymania korespondencyjnego zgłoszenia kandydatury po terminie ogłoszenia kandydatur, Komisja Wyborcza odrzuca zgłoszenie.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust6",
+   "segment": "",
+   "unit": "§ 12 ust. 6",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "6. Zgłoszenia kandydatur wycofanych przez kandydatów lub odrzuconych przez Komisję Wyborczą zostają trwale usunięte po uprawomocnieniu się wyników wyborów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§13",
+   "segment": "",
+   "unit": "§ 13",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Zgłoszenie kandydata powinno zawierać:\n1) imię i nazwisko kandydata,\n2) kierunek studiów, rok oraz numer albumu kandydata,\n3) dane kontaktowe kandydata (adres e-mail w domenie stud.prz.edu.pl, numer telefonu),\n4) oświadczenie o wybranym okręgu wyborczym, w przypadku osób studiujących na więcej niż jednym wydziale,\n5) podpis kandydata.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§14/ust1",
+   "segment": "",
+   "unit": "§ 14 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Każdy kandydat może zgłosić jednego męża zaufania.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust2",
+   "segment": "",
+   "unit": "§ 14 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Mąż zaufania jest studentem Uczelni.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust3",
+   "segment": "",
+   "unit": "§ 14 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Funkcji mężów zaufania nie mogą pełnić osoby kandydujące w wyborach oraz członkowie Komisji Wyborczej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust4",
+   "segment": "",
+   "unit": "§ 14 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Mężów zaufania zgłasza się na piśmie do Komisji Wyborczej najpóźniej w dzień poprzedzający dzień głosowania.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust5",
+   "segment": "",
+   "unit": "§ 14 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Mężowie zaufania mają prawo w sposób nieutrudniający być obecni w dniu głosowania podczas wykonywania wszystkich czynności wyborczych, w szczególności podczas procedury liczenia głosów, o ile wybory są przeprowadzane na papierowych kartach do głosowania.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust6",
+   "segment": "",
+   "unit": "§ 14 ust. 6",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "6. Mężom zaufania przysługuje prawo wniesienia do protokołu uwag, z wymienieniem konkretnych zastrzeżeń.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§15",
+   "segment": "",
+   "unit": "§ 15",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Komisja Wyborcza sporządza wykaz wszystkich kandydatów oraz podaje go do publicznej wiadomości w terminie określonym w kalendarzu wyborczym, nie wcześniej niż 3 dni robocze po terminie zgłaszania kandydatur. Przepis stosuje się w celu zapewnienia czasu napływu zgłoszeń korespondencyjnych. Zgłoszenia, które wpłynęły po ogłoszeniu listy kandydatów przez Komisję Wyborczą, zostają odrzucone.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§16",
+   "segment": "",
+   "unit": "§ 16",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Jeżeli liczba kandydatów do Parlamentu jest mniejsza bądź równa liczbie mandatów w danym okręgu wyborczym, zostają oni uznani za wybranych.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§17/ust1",
+   "segment": "",
+   "unit": "§ 17 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Kampania wyborcza rozpoczyna się z dniem zarządzenia wyborów przez Przewodniczącego Komisji Wyborczej i trwa do dnia poprzedzającego dzień wyborów.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§17/ust2",
+   "segment": "",
+   "unit": "§ 17 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. W okresie kampanii wyborczej można prowadzić agitację wyborczą w zwyczajowo przyjętych formach.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§17/ust3",
+   "segment": "",
+   "unit": "§ 17 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Osoby rozpowszechniające materiały wyborcze są zobowiązane do usunięcia tych materiałów niezwłocznie po zakończeniu kampanii wyborczej, jednak nie później niż w siódmym dniu po wyborach.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§18/ust1",
+   "segment": "",
+   "unit": "§ 18 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. W dniach głosowania obowiązuje cisza wyborcza.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§18/ust2",
+   "segment": "",
+   "unit": "§ 18 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Zabronione są wszelkie formy agitacji wyborczej, w szczególności w miejscu głosowania oraz w bezpośrednim sąsiedztwie miejsca głosowania.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§18/ust3",
+   "segment": "",
+   "unit": "§ 18 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Złamanie ciszy wyborczejstanowi podstawę do wniesienia protestu wyborczego do Komisji Rewizyjnej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§19",
+   "segment": "",
+   "unit": "§ 19",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Członkowie Komisji Wyborczej nie mogą prowadzić agitacji na rzecz kandydatów w czasie kampanii wyborczej oraz w dniach głosowania.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§20/ust1",
+   "segment": "",
+   "unit": "§ 20 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Głosowanie odbywa się w ciągu jednego dnia w miejscach podanych do publicznej wiadomości przez Komisję Wyborczą.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§20/ust2",
+   "segment": "",
+   "unit": "§ 20 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Głosowanie odbywa się bez przerwy, przez co najmniej 4 godziny, w czasie równym dla wszystkich okręgów.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§21",
+   "segment": "",
+   "unit": "§ 21",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Głosowanie odbywa się przy pomocy papierowych kart do głosowania lub za pomocą elektronicznych kart do głosowania w systemie USOSweb, których wzór określa uchwała Komisji Wyborczej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§22/ust1",
+   "segment": "",
+   "unit": "§ 22 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Papierowa karta do głosowania jest opatrzoną pieczęcią Komisji Wyborczej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§22/ust2",
+   "segment": "",
+   "unit": "§ 22 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Komisja Wyborcza umieszcza kandydatów na karcie do głosowania w kolejności alfabetycznej według nazwiska.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§23/ust1",
+   "segment": "",
+   "unit": "§ 23 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Przed przystąpieniem do głosowania wyborca jest zobowiązany do okazania Komisji Wyborczej ważnej legitymacji studenckiej.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§23/ust2",
+   "segment": "",
+   "unit": "§ 23 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. W przypadku braku ważnej legitymacji studenckiej wyborca może okazać inny dokument ze zdjęciem umożliwiający stwierdzenie jego tożsamości wraz z zaświadczeniem o posiadanym statusie studenta wystawionym przez odpowiednią jednostkę administracyjną Uczelni.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§24/ust1",
+   "segment": "",
+   "unit": "§ 24 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Wyborca oddaje głos na określonych kandydatów, stawiając znak „X” w kratce z lewej strony obok nazwisk najwyżej tylu kandydatów, ilu członków jest wybieranych w danym okręgu wyborczym.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§24/ust2",
+   "segment": "",
+   "unit": "§ 24 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Wyborca może oddać głos na mniejszą liczbę kandydatów, aniżeli wynosi liczba członków wybieranych w danym okręgu wyborczym.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§24/ust3",
+   "segment": "",
+   "unit": "§ 24 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Komisja Wyborcza ustala, na podstawie spisu wyborców, liczbę osób uprawnionych do głosowania w danym okręgu wyborczym oraz liczbę osób, którym wydano karty do głosowania.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§24/ust4",
+   "segment": "",
+   "unit": "§ 24 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Przewodniczący Komisji Wyborczej w obecności członków Komisji Wyborczej otwiera urnę, po czym przystępuje się do liczenia znajdujących się w niej głosów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§24/ust5",
+   "segment": "",
+   "unit": "§ 24 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Postanowienia § 22, 23 i 24 ust. 1-4 mają zastosowanie, gdy głosowanie odbywa się w wersji papierowej.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§24/ust6",
+   "segment": "",
+   "unit": "§ 24 ust. 6",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "6. W sytuacji głosowania za pomocą elektronicznych kart wzór karty określa uchwała Komisji Wyborczej.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§25",
+   "segment": "",
+   "unit": "§ 25",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Jeżeli na karcie do głosowania nie postawiono znaku „X” obok nazwiska żadnego z kandydatów lub postawiono znak „X” obok nazwisk większej liczby kandydatów, niż wynosi liczba wybieranych członków danym okręgu wyborczym, to taki głos uznaje się za nieważny.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§26",
+   "segment": "",
+   "unit": "§ 26",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Niezwłocznie, jednak nie później niż następnego dnia po zakończeniu głosowania, Komisja Wyborcza ustala wyniki głosowania.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§27/ust1",
+   "segment": "",
+   "unit": "§ 27 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Karta do głosowania jest nieważna, jeżeli:\n1) została uszkodzona w sposób uniemożliwiający jej odczytanie,\n2) nie można jednoznacznie stwierdzić, kto został zaznaczony,\n3) nie jest zgodna z właściwym wzorem karty do głosowania,\n4) nie jest opatrzona pieczęcią Komisji Wyborczej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§27/ust2",
+   "segment": "",
+   "unit": "§ 27 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Kart do głosowania przedartych całkowicie na dwie lub więcej części nie bierze się pod uwagę.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§27/ust3",
+   "segment": "",
+   "unit": "§ 27 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. W przypadkach spornych decyzję podejmuje Przewodniczący Komisji Wyborczej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§27/ust4",
+   "segment": "",
+   "unit": "§ 27 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Postanowienia ust. 1-3 nie mają zastosowania, gdy głosowanie odbywa się za pomocą kart elektronicznych.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§28/ust1",
+   "segment": "",
+   "unit": "§ 28 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Komisja Wyborcza sporządza w jednym egzemplarzu protokół wyborczy.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§28/ust2",
+   "segment": "",
+   "unit": "§ 28 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. W protokole wyborczym podaje się liczbę:\n1) osób uprawnionych do głosowania w danym okręgu wyborczym,\n2) osób, którym wydano karty do głosowania,\n3) kart wyjętych z urny,\n4) głosów nieważnych,\n5) głosów ważnych,\n6) głosów ważnych oddanych na poszczególnych kandydatów,\n7) niewykorzystanych kart do głosowania.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§28/ust3",
+   "segment": "",
+   "unit": "§ 28 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Gdy głosowanie odbywa się za pomocą elektronicznych kart do głosowania, w protokole zamiast pkt 2 ,3 i 7 podaje się liczbę:\n1) liczbę osób biorących udział w głosowaniu,\n2) liczbę oddanych głosów",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§28/ust4",
+   "segment": "",
+   "unit": "§ 28 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. W protokole podaje się ponadto czas rozpoczęcia i zakończenia głosowania oraz omawia zarządzenia i inne decyzje podjęte przez Komisję Wyborczą, jak również inne istotne okoliczności związane z przebiegiem głosowania.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§28/ust5",
+   "segment": "",
+   "unit": "§ 28 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Protokół podpisuje przewodniczący Komisji Wyborczej. Protokół opatruje się pieczęcią Komisji Wyborczej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§28/ust6",
+   "segment": "",
+   "unit": "§ 28 ust. 6",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "6. Mężom zaufania przysługuje prawo wniesienia do protokołu uwag, z wymienieniem konkretnych zarzutów. Prawo wniesienia uwag do protokołu przysługuje także członkom Komisji Wyborczej z zastrzeżeniem, że nie zwalnia ich to z obowiązku podpisania protokołu.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§28/ust7",
+   "segment": "",
+   "unit": "§ 28 ust. 7",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "7. Odpisy protokołu wyborczego przekazuje się elektronicznie lub pisemnie:\n1) do dokumentacji Samorządu,\n2) Prorektorowi ds. kształcenia,\n3) do wiadomości studentów Uczelni.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§28/ust8",
+   "segment": "",
+   "unit": "§ 28 ust. 8",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "8. Komisja Wyborcza na prośbę kandydata przekazuje mu kopię protokołu w formie elektronicznej.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§28/ust9",
+   "segment": "",
+   "unit": "§ 28 ust. 9",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "9. Za wybranych na członków Parlamentu w danym okręgu wyborczym uważa się tych kandydatów, którzy otrzymali kolejno najwięcej oddanych głosów ważnych w stosunku do liczby mandatów do obsadzenia w danym okręgu wyborczym.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§28/ust10",
+   "segment": "",
+   "unit": "§ 28 ust. 10",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "10. Jeżeli dwóch lub więcej kandydatów otrzymało równą liczbę głosów uprawniającą do uzyskania mandatu i kandydatów tych jest więcej niż mandatów do uzyskania, o pierwszeństwie rozstrzyga dodatkowe głosowanie przeprowadzone pomiędzy tymi kandydatami.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§28/ust11",
+   "segment": "",
+   "unit": "§ 28 ust. 11",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "11. Głosowanie, którego przedmiotem jest ust. 9 zarządza Przewodniczący Komisji Wyborczej w ciągu trzech dni od dnia ogłoszenia wyników wyborów i przedstawia drogą zarządzenia zasady przeprowadzenia tych wyborów.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§29",
+   "segment": "",
+   "unit": "§ 29",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Komisja Wyborcza ogłasza wyniki wyborów niezwłocznie, jednak nie później niż następnego dnia po ich ustaleniu, poprzez umieszczenie protokołu wyborczego co najmniej na stronie internetowej Samorządu Studenckiego. Do protokołu załącza się informacje o trybie i terminie wnoszenia protestów wyborczych.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§30",
+   "segment": "",
+   "unit": "§ 30",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "Wyniki wyborów stają się prawomocne po dwóch dniach od ich ogłoszenia, o ile nie zostanie złożony w tym czasie protest wyborczy.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§31/ust1",
+   "segment": "",
+   "unit": "§ 31 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Przeciwko ważności wyborów lub ważności wyborów w danym okręgu wyborczym może być wniesiony protest z powodu:\n1) naruszenia przepisów Ordynacji Wyborczej dotyczących przebiegu głosowania, ustalenia wyników głosowania lub wyników wyborów,\n2) naruszenia uchwał Komisji Wyborczej,\n3) dopuszczenia się fałszerstw wyborczych,\n4) złamania ciszy wyborczej.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§31/ust2",
+   "segment": "",
+   "unit": "§ 31 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Protest może wnieść każdy student Uczelni.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§31/ust3",
+   "segment": "",
+   "unit": "§ 31 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Protest wnosi się na piśmie do Komisji Rewizyjnej w terminie dwóch dni roboczych od dnia ogłoszenia wyników wyborów przez Komisję Wyborczą.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§31/ust4",
+   "segment": "",
+   "unit": "§ 31 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Protest może być złożony osobiście lub elektronicznie na adres mailowy wskazany w protokole Komisji Wyborczej.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§31/ust5",
+   "segment": "",
+   "unit": "§ 31 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Wnoszący protest powinien sformułować w nim zarzuty oraz przedstawić lub wskazać dowody, na których opiera swoje zarzuty.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§32/ust1",
+   "segment": "",
+   "unit": "§ 32 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Komisja Rewizyjna rozpatruje protest w składzie co najmniej trzyosobowym w terminie dwóch dni od jego wniesienia i po zapoznaniu się z całością dokumentacji dotyczącej przebiegu wyborów wydaje, w formie postanowienia, opinię w sprawie protestu.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§32/ust2",
+   "segment": "",
+   "unit": "§ 32 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Opinia, o której mowa w ust. 1, powinna zawierać ustalenia co do zasadności zarzutów protestu, a w razie potwierdzenia zasadności zarzutów – ocenę, czy naruszenie miało wpływ na wynik wyborów.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§32/ust3",
+   "segment": "",
+   "unit": "§ 32 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Uczestnikami posiedzenia jest Przewodniczący Komisji Wyborczej lub w jego zastępstwie delegowany przez niego inny członek Komisji Wyborczej.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§32/ust4",
+   "segment": "",
+   "unit": "§ 32 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. W posiedzeniu może uczestniczyć wnoszący protest.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§32/ust5",
+   "segment": "",
+   "unit": "§ 32 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Komisja Rewizyjna jest zobowiązana dołożyć starań, aby umożliwić wzięcie w nim udziału osobie wymienionej w ust. 4.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§33/ust1",
+   "segment": "",
+   "unit": "§ 33 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. Komisja Rewizyjna pozostawia bez rozpoznania protest wniesiony przez osobę do tego nieuprawnioną.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§33/ust2",
+   "segment": "",
+   "unit": "§ 33 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Niedopuszczalne jest przywrócenie terminu do wniesienia protestu.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§33/ust3",
+   "segment": "",
+   "unit": "§ 33 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Komisja Rewizyjna, na podstawie sprawozdania z wyborów przedstawionego przez Przewodniczącego Komisji Wyborczej oraz opinii wydanych w wyniku rozpoznania protestów, rozstrzyga o ważności wyborów w całości lub o ważności wyborów w danym okręgu wyborczym.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§33/ust4",
+   "segment": "",
+   "unit": "§ 33 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. W przypadku uznania protestów wyborczych za bezzasadne, Komisja Rewizyjna stwierdza ważność wyborów w całości lub ważność wyborów w danym okręgu wyborczym w drodze uchwały, podjętej bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Komisji Rewizyjnej.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§33/ust5",
+   "segment": "",
+   "unit": "§ 33 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. W przypadku stwierdzenia zasadności zarzutów zawartych w proteście oraz uprawdopodobnienia, że miały one istotny wpływ na wynik wyborów, Komisja Rewizyjna stwierdza nieważność wyborów w całości lub nieważność wyborów w danym okręgu wyborczym w drodze uchwały, podjętej bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Komisji Rewizyjnej.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§33/ust6",
+   "segment": "",
+   "unit": "§ 33 ust. 6",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "6. Komisja Rewizyjna, podejmując uchwałę o nieważności wyborów w całości lub nieważności wyborów w danym okręgu wyborczym, postanawia o przeprowadzeniu wyborów ponownych lub o podjęciu niektórych czynności wyborczych, wskazując czynność, od której należy ponowić postępowanie wyborcze.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§33/ust7",
+   "segment": "",
+   "unit": "§ 33 ust. 7",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "7. Uchwałę Komisji Rewizyjnej przedstawia się niezwłocznie Prorektorowi ds. kształcenia, Przewodniczącemu Komisji Wyborczej i Przewodniczącemu Samorządu Studenckiego oraz podaje się do publicznej wiadomości.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§34/ust1",
+   "segment": "",
+   "unit": "§ 34 ust. 1",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "1. W przypadku wygaśnięcia lub nieobsadzenia mandatu członka Parlamentu Komisja Wyborcza może ogłosić wybory uzupełniające.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§34/ust2",
+   "segment": "",
+   "unit": "§ 34 ust. 2",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "2. Komisja Wyborcza przeprowadza wybory uzupełniające w tym okręgu wyborczym, w którym powstał wakat.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§34/ust3",
+   "segment": "",
+   "unit": "§ 34 ust. 3",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "3. Mandat członka Parlamentu wybranego w wyborach uzupełniających trwa do końca kadencji Parlamentu.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§34/ust4",
+   "segment": "",
+   "unit": "§ 34 ust. 4",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "4. Głosowanie odbywa się przez jeden dzień, w czasie nie krótszym niż 4 godziny.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§34/ust5",
+   "segment": "",
+   "unit": "§ 34 ust. 5",
+   "path": [
+    "Rozdział II Wybory do Parlamentu"
+   ],
+   "text": "5. Odpowiednio stosuje się pozostałe przepisy Ordynacji Wyborczej, ograniczając zasięg głosowania do danego okręgu wyborczego.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§35/ust1",
+   "segment": "",
+   "unit": "§ 35 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "1. Wybory członków poszczególnych organów oraz członków organów SSPRz innych, niż Parlament, odbywają się w myśl przepisów niniejszego rozdziału.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§35/ust2",
+   "segment": "",
+   "unit": "§ 35 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "2. Wybory Przeprowadza Komisja Wyborcza.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§35/ust3",
+   "segment": "",
+   "unit": "§ 35 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "3. Komisja Wyborcza określa drogą uchwały kalendarz wyborczy, zasady zgłaszania kandydatów oraz miejsca do głosowania.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§36/ust1",
+   "segment": "",
+   "unit": "§ 36 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "1. Głosowanie odbywające się przy pomocy papierowych kart do głosowania, których wzór określa uchwała Komisji Wyborczej, przeprowadza się z zachowaniem poniższych zasad:\n1) W wyborach powszechnych po lewej stronie obok nazwiska kandydata umieszcza się kratkę służącą do oddania głosu.\n2) W wyborach, których wybór dokonywany jest bezwzględną większością głosów, po prawejstronie obok nazwisk kandydatów umieszcza się kratki oznaczone jako „ZA”, „PRZECIW” oraz „WSTRZYMUJĘ SIĘ”.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§36/ust2",
+   "segment": "",
+   "unit": "§ 36 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "2. Karta do głosowania jest opatrzoną pieczęcią Komisji Wyborczej.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§36/ust3",
+   "segment": "",
+   "unit": "§ 36 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "3. Komisja Wyborcza umieszcza kandydatów na karcie do głosowania w kolejności alfabetycznej.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§36/ust4",
+   "segment": "",
+   "unit": "§ 36 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "4. Wyborca oddaje głos stawiając w odpowiedniej kratce znak „X”.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§36/ust5",
+   "segment": "",
+   "unit": "§ 36 ust. 5",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "5. Głosowanie odbywające się przy pomocy elektronicznych kart do głosowania w systemie USOSweb, przeprowadza się z zachowaniem poniższych zasad:\n1) w wyborach, których wybór dokonywany jest bezwzględną większością głosów, obok nazwisk kandydatów umieszcza się opcje „ZA”, „PRZECIW” oraz „WSTRZYMUJĘ SIĘ”,\n2) w pozostałych wyborach, obok nazwisk kandydatów umieszcza się wyłącznie opcję „ZA”.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§37/ust1",
+   "segment": "",
+   "unit": "§ 37 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "1. Przewodniczący Komisji Wyborczej, w celu ustalenia wyników wyborów, w obecności członków Komisji Wyborczej otwiera urnę, po czym przystępuje się do liczenia znajdujących się w niej głosów.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§37/ust2",
+   "segment": "",
+   "unit": "§ 37 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "2. Karta do głosowania jest nieważna, jeżeli:\n1) została uszkodzona w sposób uniemożliwiający jej odczytanie,\n2) nie można jednoznacznie stwierdzić, która z kratek została zaznaczona,\n3) nie jest zgodna z właściwym wzorem karty do głosowania,\n4) nie jest opatrzona pieczęcią Komisji Wyborczej,\n5) przy nazwisku danego kandydata oznaczono więcej niż jedną kratkę.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§37/ust3",
+   "segment": "",
+   "unit": "§ 37 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "3. W przypadkach spornych dotyczących ważności karty do głosowania, decyzję podejmuje Przewodniczący Komisji Wyborczej.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§37/ust4",
+   "segment": "",
+   "unit": "§ 37 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "4. Postanowienia ust. 1-3 nie mają zastosowania, gdy głosowanie odbywa się przy pomocy elektronicznych kart do głosowania.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§38/ust1",
+   "segment": "",
+   "unit": "§ 38 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "1. Komisja Wyborcza sporządza w jednym egzemplarzu protokół z głosowania.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§38/ust2",
+   "segment": "",
+   "unit": "§ 38 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "2. W protokole wyborczym podaje się liczbę:\n1) osób uprawnionych do głosowania,\n2) osób, którym wydano karty do głosowania,\n3) kart wyjętych z urny,\n4) głosów nieważnych,\n5) głosów ważnych,\n6) głosów ważnych oddanych na poszczególnych kandydatów,\n7) niewykorzystanych kart do głosowania.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§38/ust3",
+   "segment": "",
+   "unit": "§ 38 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "3. Gdy głosowanie odbywa się za pomocą elektronicznych kart do głosowania, w protokole zamiast pkt 2, 3 i 7 podaje się liczbę:\n1) liczbę osób biorących udział w głosowaniu,\n2) liczbę oddanych głosów",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§38/ust4",
+   "segment": "",
+   "unit": "§ 38 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "4. Protokół podpisuje przewodniczący Komisji Wyborczej. Protokół opatruje się pieczęcią Komisji Wyborczej.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§38/ust5",
+   "segment": "",
+   "unit": "§ 38 ust. 5",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "5. W protokole podaje się ponadto czas rozpoczęcia i zakończenia głosowania oraz omawia zarządzenia i inne decyzje podjęte przez Komisję Wyborczą, jak również inne istotne okoliczności związane z przebiegiem głosowania.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§38/ust6",
+   "segment": "",
+   "unit": "§ 38 ust. 6",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "6. Do protokołu załącza się informacje o trybie i terminie wnoszenia protestów wyborczych.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§39",
+   "segment": "",
+   "unit": "§ 39",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "Komisja Wyborcza niezwłocznie ogłasza wyniki wyborów.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§40",
+   "segment": "",
+   "unit": "§ 40",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "Przepisy dotyczące rozpatrywania protestów wyborczych i stwierdzania ważności wyborów do Parlamentu stosuje się odpowiednio w wyborach ujętych w niniejszym rozdziale.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§41",
+   "segment": "",
+   "unit": "§ 41",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "Członek organu, organ lub osoba pełniąca inną funkcję może zostać odwołana przez członków organu wybierającego większością 2/3 głosów w obecności co najmniej połowy regulaminowej liczby członków organu wybierającego w głosowaniu tajnym.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§42/ust1",
+   "segment": "",
+   "unit": "§ 42 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "1. W przypadku niewyłonienia organu jednoosobowego kolejnej kadencji, bądź w przypadku powstania wakatu w trakcie kadencji przeprowadza się wybory uzupełniające .",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§42/ust2",
+   "segment": "",
+   "unit": "§ 42 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "2. W przypadku niewyłonienia przynajmniej połowy regulaminowego składu organów kolegialnych kolejnej kadencji, bądź w przypadku, gdy w takcie kadencji liczba członków spadnie poniżej połowy regulaminowego składu przeprowadza się ponownie wybory uzupełniające.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§42/ust3",
+   "segment": "",
+   "unit": "§ 42 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "3. Komisja Wyborcza przeprowadza wybory uzupełniające w ramach mandatu, dla którego powstał wakat.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§42/ust4",
+   "segment": "",
+   "unit": "§ 42 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Zasady ogólne"
+   ],
+   "text": "4. Mandat uzupełniony w wyborach uzupełniających trwa do końca danej kadencji.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§43/ust1",
+   "segment": "",
+   "unit": "§ 43 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "1. Posiedzenie nowo wybranego Parlamentu, zwane posiedzeniem wyborczym, zwołuje urzędujący Przewodniczący Komisji Wyborczej niezwłocznie po stwierdzeniu ważności wyborów do Parlamentu.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§43/ust2",
+   "segment": "",
+   "unit": "§ 43 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "2. Komisja Wyborcza informuje członków Parlamentu o posiedzeniu wyborczym Parlamentu za pomocą wiadomości przesyłanych pocztą elektroniczną.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§43/ust3",
+   "segment": "",
+   "unit": "§ 43 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "3. Powiadomienie musi zawierać informacje o terminie posiedzenia wyborczego Parlamentu wraz z podaniem godziny i miejsca, a także określać planowany porządek obrad posiedzenia wyborczego.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§43/ust4",
+   "segment": "",
+   "unit": "§ 43 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "4. Dopuszcza się prowadzenie posiedzenia Parlamentu i podejmowanie uchwał za pomocą środków komunikacji elektronicznej, zapewniających w szczególności\n1) transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami,\n2) wielostronną komunikację w czasie rzeczywistym w ramach której uczestnicy posiedzeń mogą wypowiadać się w jego toku\n– z zachowaniem niezbędnych zasad bezpieczeństwa.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§44/ust1",
+   "segment": "",
+   "unit": "§ 44 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "1. Na posiedzeniu wyborczym członkowie Parlamentu składają ślubowanie.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§44/ust2",
+   "segment": "",
+   "unit": "§ 44 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "2. Po złożeniu ślubowania przez członków Parlamentu następuje procedura wyboru Przewodniczącego.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§45/ust1",
+   "segment": "",
+   "unit": "§ 45 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "1. Komisja Wyborcza po wyborze Przewodniczącego przekazuje mu prowadzenie obrad.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§45/ust2",
+   "segment": "",
+   "unit": "§ 45 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "2. Przewodniczący obejmuje przewodnictwo obrad.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§46/ust1",
+   "segment": "",
+   "unit": "§ 46 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "1. Przewodniczący niezwłocznie po swoim wyborze zarządza i przeprowadza oddzielnie proces opiniowania Wiceprzewodniczącego oraz członków Prezydium.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§46/ust2",
+   "segment": "",
+   "unit": "§ 46 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "2. Kandydatów może zgłosić każdy członek Parlamentu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§46/ust3",
+   "segment": "",
+   "unit": "§ 46 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Posiedzenie wyborcze Parlamentu"
+   ],
+   "text": "3. Parlament opiniuje kandydatów bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§47/ust1",
+   "segment": "",
+   "unit": "§ 47 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego SSPRz"
+   ],
+   "text": "1. Przewodniczący wybierany jest spośród członków Parlamentu bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§47/ust2",
+   "segment": "",
+   "unit": "§ 47 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego SSPRz"
+   ],
+   "text": "2. Czynne i bierne prawo wyborcze posiada każdy członek Parlamentu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§47/ust3",
+   "segment": "",
+   "unit": "§ 47 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego SSPRz"
+   ],
+   "text": "3. Zgłoszenia kandydata może dokonać każdy członek Parlamentu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§47/ust4",
+   "segment": "",
+   "unit": "§ 47 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego SSPRz"
+   ],
+   "text": "4. Jeżeli zgłoszono więcej niż jednego kandydata, a w pierwszym głosowaniu żaden z kandydatów nie uzyskał bezwzględnej większości głosów, przed kolejnymi turami głosowania usuwa się z listy kandydatów nazwisko tego kandydata, który w poprzedniej turze uzyskał najmniejszą liczbę głosów „ZA”. Jeżeli tę samą najmniejszą liczbę głosów uzyskało dwóch lub więcej kandydatów, przed kolejną turą głosowania usuwa się nazwiska tych kandydatów.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§47/ust5",
+   "segment": "",
+   "unit": "§ 47 ust. 5",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego SSPRz"
+   ],
+   "text": "5. Jeżeli w wyniku zastosowania procedury określonej w ust. 1 i 3 nie dojdzie do dokonania wyboru, wybór Przewodniczącego przeprowadza się ponownie.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§48/ust1",
+   "segment": "",
+   "unit": "§ 48 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Komisji Rewizyjnej"
+   ],
+   "text": "1. Komisja Rewizyjna składa się z 5 członków wybieranych przez Parlament spośród studentów Uczelni bezwzględną większością głosów w obecności co najmniej połowy regulaminowej liczby członków Parlamentu w głosowaniu tajnym.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§48/ust2",
+   "segment": "",
+   "unit": "§ 48 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Komisji Rewizyjnej"
+   ],
+   "text": "2. Kandydata na członka Komisji Rewizyjnej może zgłosić każdy student.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§48/ust3",
+   "segment": "",
+   "unit": "§ 48 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Komisji Rewizyjnej"
+   ],
+   "text": "3. Członkowie Komisji Rewizyjnej wybierają spośród siebie przewodniczącego bezwzględną większością głosów w głosowaniu tajnym.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§48/ust4",
+   "segment": "",
+   "unit": "§ 48 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Komisji Rewizyjnej"
+   ],
+   "text": "4. Kadencja Komisji Rewizyjnej jest równoległa z kadencją Parlamentu.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§49/ust1",
+   "segment": "",
+   "unit": "§ 49 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Senacie"
+   ],
+   "text": "1. Przewodniczący Komisji Wyborczej zawiadamia Przewodniczącego Uczelnianej Komisji Wyborczej o terminie wyborów przedstawicieli studentów w Senacie co najmniej trzy dni przed ich przeprowadzeniem.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§49/ust2",
+   "segment": "",
+   "unit": "§ 49 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Senacie"
+   ],
+   "text": "2. Wybory przedstawicieli studentów w Senacie dokonuje Parlament spośród członków Parlamentu bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu w głosowaniu tajnym.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§49/ust3",
+   "segment": "",
+   "unit": "§ 49 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Senacie"
+   ],
+   "text": "3. Wybory przedstawicieli studentów w Senacie przeprowadzane są na czas trwania kadencji Parlamentu.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§49/ust4",
+   "segment": "",
+   "unit": "§ 49 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Senacie"
+   ],
+   "text": "4. Kandydata na przedstawiciela studentów w Senacie może zgłosić każdy student Uczelni.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§49/ust5",
+   "segment": "",
+   "unit": "§ 49 ust. 5",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Senacie"
+   ],
+   "text": "5. Za wybranych uważa się tych kandydatów, którzy uzyskali kolejno największą liczbę głosów, uzyskując zarazem bezwzględną większość głosów, w liczbie określonej w Statucie. Jeżeli nie wszystkie mandaty zostały obsadzone z powodu nieuzyskania bezwzględnej większości głosów, przeprowadza się na tym samym posiedzeniu Parlamentu głosowanie ponowne dotyczące nieobsadzonych mandatów.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§49/ust6",
+   "segment": "",
+   "unit": "§ 49 ust. 6",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Senacie"
+   ],
+   "text": "6. Jeżeli dwóch lub więcej kandydatów uzyskało tę samą liczbę głosów, a nie ma do obsadzenia tylu mandatów, na tym samym posiedzeniu Parlamentu przeprowadza się kolejne głosowanie, w którym biorą udział jedynie kandydaci, którzy uzyskali równą liczbę głosów.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§50/ust1",
+   "segment": "",
+   "unit": "§ 50 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Kolegium Elektorów"
+   ],
+   "text": "1. Przewodniczący Komisji Wyborczej zawiadamia Przewodniczącego Uczelnianej Komisji Wyborczej o terminie wyborów przedstawicieli studentów w Kolegium Elektorów co najmniej trzy dni przed ich przeprowadzeniem.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§50/ust2",
+   "segment": "",
+   "unit": "§ 50 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Kolegium Elektorów"
+   ],
+   "text": "2. Wybory przedstawicieli studentów w Kolegium Elektorów dokonuje Parlament spośród członków Parlamentu bezwzględną większością głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu w głosowaniu tajnym.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§50/ust3",
+   "segment": "",
+   "unit": "§ 50 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Kolegium Elektorów"
+   ],
+   "text": "3. Wybory przedstawicieli studentów w Kolegium Elektorów przeprowadzane są na czas trwania kadencji Parlamentu.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§50/ust4",
+   "segment": "",
+   "unit": "§ 50 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Kolegium Elektorów"
+   ],
+   "text": "4. Za wybranych uważa się tych kandydatów, którzy uzyskali kolejno największą liczbę głosów, uzyskując zarazem bezwzględną większość głosów, w liczbie określonej w Statucie. Jeżeli nie wszystkie mandaty zostały obsadzone z powodu nieuzyskania bezwzględnej większości głosów, przeprowadza się na tym samym posiedzeniu Parlamentu głosowanie ponowne dotyczące nieobsadzonych mandatów.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§50/ust5",
+   "segment": "",
+   "unit": "§ 50 ust. 5",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Kolegium Elektorów"
+   ],
+   "text": "5. Kandydata na przedstawiciela studentów w Kolegium Elektorów może zgłosić każdy student Uczelni.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§50/ust6",
+   "segment": "",
+   "unit": "§ 50 ust. 6",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory przedstawicieli studentów w Kolegium Elektorów"
+   ],
+   "text": "6. Jeżeli dwóch lub więcej kandydatów uzyskało tę samą liczbę głosów, a nie ma do obsadzenia tylu mandatów, na tym samym posiedzeniu Parlamentu przeprowadza się kolejne głosowanie, w którym biorą udział jedynie kandydaci, którzy uzyskali równą liczbę głosów.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§51/ust1",
+   "segment": "",
+   "unit": "§ 51 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego WSS"
+   ],
+   "text": "1. Przewodniczący WSS jest wybierany przez studentów Wydziału w wyborach powszechnych, bezpośrednich, równych i tajnych.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§51/ust2",
+   "segment": "",
+   "unit": "§ 51 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego WSS"
+   ],
+   "text": "2. Czynne i bierne prawo wyborcze posiada każdy student Wydziału, chyba że Regulamin stanowi inaczej.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§51/ust3",
+   "segment": "",
+   "unit": "§ 51 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego WSS"
+   ],
+   "text": "3. Za wybranego uznaje się kandydata, który uzyskał największą liczbę głosów.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§51/ust4",
+   "segment": "",
+   "unit": "§ 51 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Przewodniczącego WSS"
+   ],
+   "text": "4. W przypadku, jeśli dwóch kandydatów uzyskało tę samą, największą liczbę głosów, przeprowadza się dodatkowe głosowanie rozstrzygające.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§52/ust1",
+   "segment": "",
+   "unit": "§ 52 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "1. Starosta jest wybierany przez studentów danego roku w wyborach powszechnych, bezpośrednich oraz równych.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§52/ust2",
+   "segment": "",
+   "unit": "§ 52 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "2. Czynne i bierne prawo wyborcze posiada każdy student danego roku.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§52/ust3",
+   "segment": "",
+   "unit": "§ 52 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "3. Za wybranego uznaje się kandydata, który uzyskał największą liczbę głosów. Z chwilą wyboru, Starosta staje się członkiem WRS.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§52/ust4",
+   "segment": "",
+   "unit": "§ 52 ust. 4",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "4. W przypadku, jeśli dwóch kandydatów uzyskało tę samą, największą liczbę głosów, przeprowadza się dodatkowe głosowanie rozstrzygające.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§52/ust5",
+   "segment": "",
+   "unit": "§ 52 ust. 5",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "5. Komisja Wyborcza może upoważnić Zarząd WSS do przeprowadzenia wyborów Starosty Wybory Koordynatora Juwenaliów",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§53/ust1",
+   "segment": "",
+   "unit": "§ 53 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "1. Parlament wybiera spośród studentów Uczelni Koordynatora Juwenaliów bezwzględną większością głosów w obecności co najmniej połowy regulaminowej liczby członków Parlamentu w głosowaniu tajnym.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§53/ust2",
+   "segment": "",
+   "unit": "§ 53 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "2. Kandydata na Koordynatora Juwenaliów może zgłosić każdy członek Parlamentu.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§53/ust3",
+   "segment": "",
+   "unit": "§ 53 ust. 3",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Starosty"
+   ],
+   "text": "3. Koordynator Juwenaliów wybierany jest najpóźniej do 15 października roku poprzedzającego rok, w którym odbędą się Juwenalia.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§54/ust1",
+   "segment": "",
+   "unit": "§ 54 ust. 1",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Uzupełniające"
+   ],
+   "text": "1. W przypadku przeprowadzenia wyborów uzupełniających do organów SSPRz Komisja Wyborcza ogłasza wybory zgodnie z zapisami dla poszczególnych organów na najbliższym możliwym posiedzeniu zgodnie z zapisami w Ordynacji.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§54/ust2",
+   "segment": "",
+   "unit": "§ 54 ust. 2",
+   "path": [
+    "Rozdział III Wybory pozostałych organów oraz członków organów Samorządu Studenckiego PRz",
+    "Wybory Uzupełniające"
+   ],
+   "text": "2. W przypadku przeprowadzenia wyborów uzupełniających do organów Uczelni Komisja Wyborcza ogłasza wybory zgodnie z zapisami dla poszczególnych organów na najbliższym możliwym posiedzeniu zgodnie z zapisami w Ordynacji.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§55",
+   "segment": "",
+   "unit": "§ 55",
+   "path": [
+    "Rozdział IV Przepisy przejściowe i końcowe"
+   ],
+   "text": "W przypadku wątpliwości dotyczących przepisów Ordynacji Wyborczej, wiążącej wykładni jej postanowień dokonuje Komisja Rewizyjna.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§56",
+   "segment": "",
+   "unit": "§ 56",
+   "path": [
+    "Rozdział IV Przepisy przejściowe i końcowe"
+   ],
+   "text": "Niniejsza Ordynacja Wyborcza może zostać zmieniona uchwałą Parlamentu podjętą większością 2/3 głosów w obecności co najmniej połowy ogólnej liczby członków Parlamentu.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§57/ust1",
+   "segment": "",
+   "unit": "§ 57 ust. 1",
+   "path": [
+    "Rozdział IV Przepisy przejściowe i końcowe"
+   ],
+   "text": "1. Wybory organów oraz członków poszczególnych organów zarządza Przewodniczący Komisji Wyborczej po zatwierdzeniu Regulaminu przez Rektora.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§57/ust2",
+   "segment": "",
+   "unit": "§ 57 ust. 2",
+   "path": [
+    "Rozdział IV Przepisy przejściowe i końcowe"
+   ],
+   "text": "2. Zarządzanie wyborów do Parlamentu odbywają się na zasadach określonych w § 9.",
+   "page": 21,
+   "note": ""
+  }
+ ]
+}

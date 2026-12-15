@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Z których przedmiotów są egzaminy na kierunku WMT w 2. semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\", \"kierunek\": \"WMT\", \"semestr\": 2}]}", "prompt_tokens": 6706, "completion_tokens": 76, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Nie zdałeś Fizyki i pytasz, ile zapłacisz za powtarzanie tego przedmiotu oraz jaki wniosek musisz złożyć.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"oplata\", \"przedmiot\": \"fizyki\"}, {\"co\": \"formularz\", \"temat\": \"wniosek o powtarzanie przedmiotu\"}]}", "prompt_tokens": 6528, "completion_tokens": 115, "finish_reason": "stop"}

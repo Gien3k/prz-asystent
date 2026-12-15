@@ -1,0 +1,29 @@
+Harmonogram obron
+Terminy obron wg podziału na katedry i zakłady:
+02.07.2026 (czwartek) - komisje z jednostek: EA
+03.07.2026 (piątek) - komisje z jednostek: ES
+04.07.2026 (sobota) - brak obron
+05.07.2026 (niedziela) - brak obron
+06.07.2026 (poniedziałek) - komisje z jednostek: EA
+07.07.2026 (wtorek) - komisje z jednostek: ET, EM
+08.07.2026 (środa) - komisje z jednostek: EA
+09.07.2026 (czwartek) - komisje z jednostek: EA, EM
+10.07.2026 (piątek) - komisje z jednostek: ES
+11.07.2026 (sobota) - brak obron
+12.07.2026 (niedziela) - brak obron
+13.07.2026 (poniedziałek) - komisje z jednostek: ED
+14.07.2026 (wtorek) - komisje z jednostek: EE, EP
+15.07.2026 (środa) - komisje z jednostek: ET
+16.07.2026 (czwartek) - komisje z jednostek: EU
+17.07.2026 (piątek) - komisje z jednostek: EA
+Symbole jednostek
+EA - Katedra Informatyki i Automatyki
+ED - Zakład Elektrodynamiki i Systemów Elektromaszynowych
+EE - Katedra Energoelektroniki i Elektroenergetyki
+EM - Katedra Metrologii i Systemów Diagnostycznych
+EP - Katedra Podstaw Elektroniki
+ES - Zakład Systemów Złożonych
+ET - Katedra Elektrotechniki i Podstaw Informatyki
+EU - Zakład Systemów Elektronicznych i Telekomunikacyjnych
+Szczegółowy harmonogram
+Szczegółowe harmonogramy obron prac dyplomowych na dany dzień będą rozsyłane członkom komisji i studentom pocztą elektroniczną co najmniej dwa dni przed jego terminem.

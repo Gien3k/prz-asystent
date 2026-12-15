@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma kolega na 1. semestrze studiów I stopnia na kierunku Matematyka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"kolega\", \"kierunek\": \"matematyki\", \"stopien\": \"I\", \"semestr\": 1}]}", "prompt_tokens": 7071, "completion_tokens": 107, "finish_reason": "stop"}

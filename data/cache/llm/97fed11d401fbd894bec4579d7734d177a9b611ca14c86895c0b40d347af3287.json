@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty są na 3. semestrze kierunku Informatyka na studiach pierwszego stopnia?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"kierunek\": \"informatyki\", \"stopien\": \"I\", \"semestr\": 3}]}", "prompt_tokens": 7388, "completion_tokens": 89, "finish_reason": "stop"}

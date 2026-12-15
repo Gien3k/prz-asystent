@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia są na 3. semestrze Informatyki na studiach pierwszego stopnia stacjonarnych?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"kierunek\": \"informatyki\", \"stopien\": \"I\", \"forma\": \"stacjonarne\", \"semestr\": 3}]}", "prompt_tokens": 7058, "completion_tokens": 100, "finish_reason": "stop"}

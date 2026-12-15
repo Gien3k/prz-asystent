@@ -1,0 +1,165 @@
+{
+ "document": "rekrutacja/uchwala_37_2026_zm_uch_63_2025_zasady_rekrutacji_2026_2027",
+ "work": "rekrutacja",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "UCHWAŁA Nr 37/2026",
+    "SENATU POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 28 maja 2026 r.",
+    "zmieniająca uchwałę nr 63/2025 Senatu Politechniki Rzeszowskiej im. Ignacego",
+    "Łukasiewicza z dnia 30 czerwca 2025 r. w sprawie warunków, trybu oraz terminu",
+    "rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów",
+    "pierwszego i drugiego stopnia w roku akademickim 2026/2027.",
+    "Na podstawie art. 70 ust. 1 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie wyższym i",
+    "nauce (Dz. U. z 2024 r. poz. 1571 z późn. zm.) Senat Politechniki Rzeszowskiej im.",
+    "Ignacego Łukasiewicza, uchwala co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "W załączniku do uchwały nr 63/2025 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 czerwca 2025 r. w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów pierwszego i drugiego stopnia w roku akademickim 2026/2027 zwanej dalej „uchwałą” wprowadza się następujące zmiany:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "z uwagi na zarządzenie nr 21/2026 Rektora Politechniki Rzeszowskiej z dnia 23 kwietnia 2026 r. w sprawie utworzenia studiów pierwszego stopnia o profilu ogólnoakademickim na kierunku nowoczesne materiały lotnicze, nr 22/2026 Rektora Politechniki Rzeszowskiej z dnia 23 kwietnia 2026 r. w sprawie utworzenia studiów drugiego stopnia o profilu ogólnoakademickim na kierunku nowoczesne materiały lotnicze oraz nr 23/2026 Rektora Politechniki Rzeszowskiej z dnia 23 kwietnia 2026 r. w sprawie utworzenia studiów drugiego stopnia o profilu ogólnoakademickim na kierunku inżynieria wzornictwa przemysłowego",
+        "page": 1,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "w § 9 ust. 4 załącznika do uchwały w tabeli po wierszu „Modern Management” dodaje się wiersz: „ nowoczesne materiały lotnicze studia pierwszego stopnia (inżynierskie) profil ogólnoakademicki studia stacjonarne „;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "w § 10 ust. 10 załącznika do uchwały w tabeli: Przedmioty i wagi po wierszu „Modern Management” dodaje się wiersz: „ nowoczesne materiały lotnicze",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "matematyka",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "fizyka i astronomia/fizyka lub chemia lub informatyka lub język obcy nowożytny x 1 x 1 x 2 x 2 „; c) w § 19 załącznika do uchwały w tabeli po wierszu „inżynieria w medycynie” dodaje się wiersz: „ inżynieria wzornictwa przemysłowego studia drugiego stopnia (magisterskie) profil ogólnoakademicki studia stacjonarne „; d) w § 19 załącznika do uchwały w tabeli po wierszu „Modern Management” dodaje się wiersz: „ nowoczesne materiały lotnicze studia drugiego stopnia (magisterskie) profil ogólnoakademicki studia stacjonarne „.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Pozostałe postanowienia uchwały pozostają bez zmian.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "W załączniku do uchwały nr 63/2025 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 30 czerwca 2025 r. w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów pierwszego i drugiego stopnia w roku akademickim 2026/2027 zwanej dalej „uchwałą” wprowadza się następujące zmiany:\n1) z uwagi na zarządzenie nr 21/2026 Rektora Politechniki Rzeszowskiej z dnia 23 kwietnia 2026 r. w sprawie utworzenia studiów pierwszego stopnia o profilu ogólnoakademickim na kierunku nowoczesne materiały lotnicze, nr 22/2026 Rektora Politechniki Rzeszowskiej z dnia 23 kwietnia 2026 r. w sprawie utworzenia studiów drugiego stopnia o profilu ogólnoakademickim na kierunku nowoczesne materiały lotnicze oraz nr 23/2026 Rektora Politechniki Rzeszowskiej z dnia 23 kwietnia 2026 r. w sprawie utworzenia studiów drugiego stopnia o profilu ogólnoakademickim na kierunku inżynieria wzornictwa przemysłowego\na) w § 9 ust. 4 załącznika do uchwały w tabeli po wierszu „Modern Management” dodaje się wiersz: „ nowoczesne materiały lotnicze studia pierwszego stopnia (inżynierskie) profil ogólnoakademicki studia stacjonarne „;\nb) w § 10 ust. 10 załącznika do uchwały w tabeli: Przedmioty i wagi po wierszu „Modern Management” dodaje się wiersz: „ nowoczesne materiały lotnicze",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. matematyka",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. fizyka i astronomia/fizyka lub chemia lub informatyka lub język obcy nowożytny x 1 x 1 x 2 x 2 „; c) w § 19 załącznika do uchwały w tabeli po wierszu „inżynieria w medycynie” dodaje się wiersz: „ inżynieria wzornictwa przemysłowego studia drugiego stopnia (magisterskie) profil ogólnoakademicki studia stacjonarne „; d) w § 19 załącznika do uchwały w tabeli po wierszu „Modern Management” dodaje się wiersz: „ nowoczesne materiały lotnicze studia drugiego stopnia (magisterskie) profil ogólnoakademicki studia stacjonarne „.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Pozostałe postanowienia uchwały pozostają bez zmian.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

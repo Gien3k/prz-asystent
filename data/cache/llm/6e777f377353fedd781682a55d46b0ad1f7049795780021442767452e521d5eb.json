@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy na moim kierunku Informatyka jest coś o Dockerze i jak porównać specjalności?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"Docker\"}, {\"co\": \"specjalnosci\"}]}", "prompt_tokens": 4799, "completion_tokens": 80, "finish_reason": "stop"}

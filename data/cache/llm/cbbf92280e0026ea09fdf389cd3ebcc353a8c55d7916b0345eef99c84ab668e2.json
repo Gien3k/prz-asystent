@@ -1,0 +1,1 @@
+{"text": "{\"data_stanu_prawnego\": null, \"rozpoczecie_studiow\": null, \"podpytania\": [\"Ile godzin zajęć jest przewidzianych na mój obecny semestr?\", \"Czy liczba godzin różni się w zależności od kierunku studiów?\", \"Gdzie mogę znaleźć szczegółowy plan zajęć dla mojego roku?\"]}", "prompt_tokens": 610, "completion_tokens": 110, "finish_reason": "stop"}

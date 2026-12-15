@@ -1,0 +1,136 @@
+{
+ "document": "dyscyplinarne/uchwala_nr_101_2025",
+ "work": "dyscyplinarne",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "UCHWAŁA NR 101/2025",
+    "SENATU POLITECHNIKI RZESZOWSKIEJ IM. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 30 stycznia 2025 r.",
+    "zmieniająca uchwałę nr 49/2024 Senatu Politechniki Rzeszowskiej im. Ignacego",
+    "Łukasiewicza z dnia 26 września 2024 r. w sprawie powołania Komisji",
+    "dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028 oraz",
+    "ustalenia zakresu jej działania.",
+    "Na podstawie § 78 ust. 6-9 Statutu Politechniki Rzeszowskiej im. Ignacego",
+    "Łukasiewicza z dnia 27 czerwca 2019 r. (t. j. z 27 kwietnia 2023 r.) Senat Politechniki",
+    "Rzeszowskiej uchwala, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "W uchwale nr 49/2024 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 26 września 2024 r. w sprawie powołania Komisji dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028 oraz ustalenia zakresu jej działania, w § 1 Senat wprowadza następujące zmiany:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "wprowadzenie do wyliczenia otrzymuje brzmienie: „Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza powołuje Komisję dyscyplinarną do spraw studentów i doktorantów na kadencję 2024- 2028 w składzie:”;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "pkt 10 otrzymuje brzmienie: „10) Magdalena Błażej,”;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "pkt 12 otrzymuje brzmienie: „12) Iga Bajda,”;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "pkt 14 i 15 otrzymują brzmienie: „14) Filip Bąk, 15) Daniel Ochyra,”.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Pozostałe postanowienia uchwały nr 49/2024 Senatu PRz z dnia 26 września 2025 r. pozostają bez zmian.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "W uchwale nr 49/2024 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 26 września 2024 r. w sprawie powołania Komisji dyscyplinarnej do spraw studentów i doktorantów na kadencję 2024-2028 oraz ustalenia zakresu jej działania, w § 1 Senat wprowadza następujące zmiany:\n1) wprowadzenie do wyliczenia otrzymuje brzmienie: „Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza powołuje Komisję dyscyplinarną do spraw studentów i doktorantów na kadencję 2024- 2028 w składzie:”;\n2) pkt 10 otrzymuje brzmienie: „10) Magdalena Błażej,”;\n3) pkt 12 otrzymuje brzmienie: „12) Iga Bajda,”;\n4) pkt 14 i 15 otrzymują brzmienie: „14) Filip Bąk, 15) Daniel Ochyra,”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Pozostałe postanowienia uchwały nr 49/2024 Senatu PRz z dnia 26 września 2025 r. pozostają bez zmian.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

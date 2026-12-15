@@ -1,0 +1,612 @@
+{
+ "document": "wysokosc-oplat/zarzadzenie_25_2019_z_31052019_w_sprawie_wysokosci_oplat_za_uslugi_edukacyjne_2019_20",
+ "work": "wysokosc-oplat",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZAR ZĄ D ZEN IE N r 25/ 201 9",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 31 maja 2019 r.",
+    "w sprawie wysokości opłat za usługi edukacyjne",
+    "Na podstawie art. 23 ust. 1 w związku z art. 79 ust. 1 i art. 80 ust. 2 ustawy z dnia 20 lipca",
+    "2018 r. Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2018 r. poz. 1668 z późn. zm.), art.",
+    "279 ust. 1 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo",
+    "o szkolnictwie wyższym i nauce (Dz. U. z 2018 r. poz. 1669), po zasięgnięciu opinii",
+    "Samorządu Studentów zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Ustala się następujące wysokości opłat za usługi edukacyjne związane z:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "powtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników w nauce, które określa załącznik nr 1;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "kształceniem na studiach niestacjonarnych, które określa załącznik nr 2;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, które określa załącznik nr 3;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "kształceniem na studiach w języku obcym, które określa załącznik nr 4;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "kształceniem uczestników stacjonarnych studiów doktoranckich (cudzoziemcy) oraz powtarzaniem określonych zajęć na stacjonarnych studiach doktoranckich z powodu niezadowalających wyników w nauce, które określa załącznik nr 5.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Z zastrzeżeniem postanowień ust. 2 poniżej, osoby przyjęte na pierwszy rok studiów, studenci kontynuujący w roku akademickim 2019/2020 studia niestacjonarne wnoszą opłatę w terminie do:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "31 października 2019 r. – za semestr zimowy,",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "31 marca 2020 r. – za semestr letni.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Cudzoziemcy wnoszą opłaty za odbywanie studiów nie później niż do dnia rozpoczęcia zajęć.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Od opłat wniesionych po upływie terminu pobiera się ustawowe odsetki.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Studenci oraz uczestnicy studiów doktoranckich wnoszą opłaty za usługi edukacyjne na indywidualne konto bankowe w terminach określonych w niniejszym zarządzeniu lub w terminach określonych przez dziekana.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wpłaty na konto Uczelni powinny jednoznacznie określać dane wpłacającego oraz tytuł opłaty.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Za skutki wynikłe z niedokładnego określenia tytułu opłaty i danych wpłacającego winę ponosi wpłacający.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W przypadku niewniesienia obowiązujących opłat w wysokości i w terminie określonym niniejszym zarządzeniem student lub uczestnik studiów doktoranckich może zostać skreślony z listy studentów lub uczestników studiów doktoranckich.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Za realizację postanowień niniejszego zarządzenia odpowiadają dziekani i kwestor Uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Nadzór nad wykonaniem niniejszego zarządzenia powierzam prorektorowi ds. kształcenia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do zarządzenia nr 25/2019",
+   "page": 3,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z powtarzaniem określonych zajęć\nna studiach stacjonarnych z powodu niezadowalających wyników w nauce (opłata za semestr w zł)\nkierunek studiów\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nStudenci kontynuujący kształcenie -\nprzyjęci na studia w roku akademickim\n2018/2019 i latach poprzednich\nstudia I stopnia studia II stopnia studia I stopnia studia II stopnia\nrok studiów\nII, III\nrok studiów\nIV\nrok studiów\nI,II\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3236 3236 2914 2775 2914\nBudownictwo 2870 3236 2564 2298 2914\nEnergetyka 2870 3236 - - -\nInżynieria środowiska 2870 3236 2564 2298 2914\nOchrona środowiska - - - 2298 -\nWydział Budowy Maszyn i Lotnictwa\nInżynieria\nmateriałowa 2808 2808 2564 2220 2564\nInżynieria\nmechaniczna dla\nprzemysłu lotniczego",
+      "page": 3,
+      "children": [
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "- - - 2564 Lotnictwo i kosmonautyka 2808 2808 2564 2220 2564 Mechanika i budowa maszyn 2808 2808 2564 2220 2564 Mechatronika 2808 2808 2564 2220 2564 Transport 2808 2808 2564 2220 2564 Zarządzanie i inżynieria produkcji 2808 2808 2564 2220 2564 Wydział Chemiczny Biogospodarka 3300 - - - - Biotechnologia 3663 4026 3381 2890 3728 Inżynieria chemiczna i procesowa 3608 - 3266 2770 - Technologia chemiczna 3608 3905 3266 2770 3612 Wydział Elektrotechniki i Informatyki Automatyka i robotyka 3190 3190 3045 2500 - Elektronika i telekomunikacja 3190 3190 3045 2500 3045 Elektrotechnika 3190 3190 3045 2500 3045 Energetyka - - 3045 2500 3045 Informatyka 3190 3190 3045 2500 3045 Wydział Matematyki i Fizyki Stosowanej Inżynieria i analiza danych 3355 - - - - Inżynieria medyczna 3355 - 3150 2700 - Matematyka 2860 3025 2625 - 2625 Wydział Mechaniczno-Technologiczny w Stalowej Woli Mechanika i budowa maszyn 2686 3175 2564 - - Zarządzanie i inżynieria produkcji 2686 - 2564 - - Wydział Zarządzania Bezpieczeństwo wewnętrzne 2442 2442 2098 - 2214 Finanse i rachunkowość 2442 - 2098 - - Logistyka 2442 2442 2098 1915 2214 Zarządzanie w sporcie 2442 - - - -",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do zarządzenia nr 25/2019",
+   "page": 5,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych\n(opłata za semestr w zł)\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nStudenci kontynuujący kształcenie -\nprzyjęci na studia w roku akademickim\n2018/2019 i latach poprzednich\nkierunek studiów\nstudia I stopnia studia II stopnia studia I stopnia studia II stopnia\nrok studiów\nII, III\nrok studiów\nIV\nrok studiów\nI,II\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nBudownictwo 2585 2915 2310 2070 2625\nInżynieria\nśrodowiska 2585 2915 2310 2070 2625\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa\nmaszyn\n2530 2530 2310 2000 2310\nMechatronika - - - 2000 -\nZarządzanie i\ninżynieria produkcji 2530 2530 2310 2000 2310\nWydział Elektrotechniki i Informatyki\nElektrotechnika 2860 2860 2730 2300 2730\nInformatyka 2860 2860 2730 2300 2730\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa\nmaszyn\n2420 2860 2310 - -\nZarządzanie i\ninżynieria produkcji 2420 - 2310 - -\nWydział Zarządzania\nBezpieczeństwo\nwewnętrzne 2200 2200 1890 - 1995\nFinanse i\nrachunkowość 2200 - 1890 - -\nLogistyka 2200 2200 1890 1725 1995",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do zarządzenia nr 25/2019",
+   "page": 6,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem cudzoziemców na studiach stacjonarnych\nw języku polskim (opłata za semestr w zł)\nTabela 1. Opłaty za usługi edukacyjne związane z kształceniem na studiach stacjonarnych oraz\npowtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników\nw nauce\nkierunek studiów\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nStudenci kontynuujący kształcenie -\nprzyjęci na studia w roku akademickim\n2018/2019 i latach poprzednich\nstudia I stopnia studia II stopnia studia I stopnia studia II stopnia\nrok studiów\nII, III\nrok studiów\nIV\nrok studiów\nI,II\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3236 3236 2914 2775 2914\nBudownictwo 2870 3236 2564 2298 2914\nEnergetyka 2870 3236 - - -\nInżynieria środowiska 2870 3236 2564 2298 2914\nOchrona środowiska - - - 2298 -\nWydział Budowy Maszyn i Lotnictwa\nInżynieria\nmateriałowa 2808 2808 2564 2220 2564\nInżynieria\nmechaniczna dla\nprzemysłu lotniczego",
+      "page": 6,
+      "children": [
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "- - - 2564 Lotnictwo i kosmonautyka 2808 2808 2564 2220 2564 Mechanika i budowa maszyn 2808 2808 2564 2220 2564 Mechatronika 2808 2808 2564 2220 2564 Transport 2808 2808 2564 2220 2564 Zarządzanie i inżynieria produkcji 2808 2808 2564 2220 2564 Wydział Chemiczny Biogospodarka 3300 - - - - Biotechnologia 3663 4026 3381 2890 3728 Inżynieria chemiczna i procesowa 3608 - 3266 2770 - Technologia chemiczna 3608 3905 3266 2770 3612 Wydział Elektrotechniki i Informatyki Automatyka i robotyka 3190 3190 3045 2500 - Elektronika i telekomunikacja 3190 3190 3045 2500 3045 Elektrotechnika 3190 3190 3045 2500 3045 Energetyka - - 3045 2500 3045 Informatyka 3190 3190 3045 2500 3045 Wydział Matematyki i Fizyki Stosowanej Inżynieria i analiza danych 3355 - - - - Inżynieria medyczna 3355 - 3150 2700 - Matematyka 2860 3025 2625 - 2625 Wydział Mechaniczno-Technologiczny w Stalowej Woli Mechanika i budowa maszyn 2686 3175 2564 - - Zarządzanie i inżynieria produkcji 2686 - 2564 - - Wydział Zarządzania Bezpieczeństwo wewnętrzne 2442 2442 2098 - 2214 Finanse i rachunkowość 2442 - 2098 - - Logistyka 2442 2442 2098 1915 2214 Zarządzanie w sporcie 2442 - - - -",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do zarządzenia nr 25/2019",
+   "page": 8,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach wyższych w języku\nangielskim (opłata za semestr w zł)\nkierunek studiów\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nbudownictwo 4900\nmechatronika 4900\nbiotechnologia 4900\ninżynieria chemiczna i procesowa 4900\nelektrotechnika 4900\nmatematyka 4900\nzarządzanie 4000",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal5",
+   "heading": "Załącznik nr 5 do zarządzenia nr 25/2019",
+   "page": 9,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem uczestników\nstacjonarnych studiów doktoranckich (cudzoziemcy) oraz powtarzaniem określonych zajęć na\nstacjonarnych studiach doktoranckich z powodu niezadowalających wyników w nauce\n(opłata za semestr w zł)\nWydział Budownictwa, Inżynierii Środowiska i Architektury\ndziedzina nauki techniczne w zakresie dyscyplin naukowych:\nBudownictwo 2664\nInżyniera środowiska 2664\nWydział Budowy Maszyn i Lotnictwa\ndziedzina nauki techniczne w zakresie dyscyplin naukowych:\nRok studiów II,III IV\nBudowa i eksploatacja maszyn 3330 2930\nMechanika 3330 2930\nInżynieria produkcji 3330 -\nInżynieria materiałowa 3330 -\nWydział Chemiczny\ndziedzina nauki techniczne w zakresie dyscypliny naukowej:\nInżynieria chemiczna 3880\nWydział Chemiczny\ndziedzina nauki chemiczne w zakresie dyscypliny naukowej:\nTechnologia chemiczna 3880\nWydział Elektrotechniki i Informatyki\ndziedzina nauki techniczne w zakresie dyscyplin naukowych:\nRok studiów II, III IV\nElektrotechnika 4000 3040\nInformatyka 4000 3040",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Ustala się następujące wysokości opłat za usługi edukacyjne związane z:\n1) powtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników w nauce, które określa załącznik nr 1;\n2) kształceniem na studiach niestacjonarnych, które określa załącznik nr 2;\n3) kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, które określa załącznik nr 3;\n4) kształceniem na studiach w języku obcym, które określa załącznik nr 4;\n5) kształceniem uczestników stacjonarnych studiów doktoranckich (cudzoziemcy) oraz powtarzaniem określonych zajęć na stacjonarnych studiach doktoranckich z powodu niezadowalających wyników w nauce, które określa załącznik nr 5.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Z zastrzeżeniem postanowień ust. 2 poniżej, osoby przyjęte na pierwszy rok studiów, studenci kontynuujący w roku akademickim 2019/2020 studia niestacjonarne wnoszą opłatę w terminie do:\n– 31 października 2019 r. – za semestr zimowy,\n– 31 marca 2020 r. – za semestr letni.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Cudzoziemcy wnoszą opłaty za odbywanie studiów nie później niż do dnia rozpoczęcia zajęć.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Od opłat wniesionych po upływie terminu pobiera się ustawowe odsetki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Studenci oraz uczestnicy studiów doktoranckich wnoszą opłaty za usługi edukacyjne na indywidualne konto bankowe w terminach określonych w niniejszym zarządzeniu lub w terminach określonych przez dziekana.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Wpłaty na konto Uczelni powinny jednoznacznie określać dane wpłacającego oraz tytuł opłaty.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Za skutki wynikłe z niedokładnego określenia tytułu opłaty i danych wpłacającego winę ponosi wpłacający.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. W przypadku niewniesienia obowiązujących opłat w wysokości i w terminie określonym niniejszym zarządzeniem student lub uczestnik studiów doktoranckich może zostać skreślony z listy studentów lub uczestników studiów doktoranckich.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Za realizację postanowień niniejszego zarządzenia odpowiadają dziekani i kwestor Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Nadzór nad wykonaniem niniejszego zarządzenia powierzam prorektorowi ds. kształcenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do zarządzenia nr 25/2019"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z powtarzaniem określonych zajęć\nna studiach stacjonarnych z powodu niezadowalających wyników w nauce (opłata za semestr w zł)\nkierunek studiów\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nStudenci kontynuujący kształcenie -\nprzyjęci na studia w roku akademickim\n2018/2019 i latach poprzednich\nstudia I stopnia studia II stopnia studia I stopnia studia II stopnia\nrok studiów\nII, III\nrok studiów\nIV\nrok studiów\nI,II\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3236 3236 2914 2775 2914\nBudownictwo 2870 3236 2564 2298 2914\nEnergetyka 2870 3236 - - -\nInżynieria środowiska 2870 3236 2564 2298 2914\nOchrona środowiska - - - 2298 -\nWydział Budowy Maszyn i Lotnictwa\nInżynieria\nmateriałowa 2808 2808 2564 2220 2564\nInżynieria\nmechaniczna dla\nprzemysłu lotniczego\n– - - - 2564 Lotnictwo i kosmonautyka 2808 2808 2564 2220 2564 Mechanika i budowa maszyn 2808 2808 2564 2220 2564 Mechatronika 2808 2808 2564 2220 2564 Transport 2808 2808 2564 2220 2564 Zarządzanie i inżynieria produkcji 2808 2808 2564 2220 2564 Wydział Chemiczny Biogospodarka 3300 - - - - Biotechnologia 3663 4026 3381 2890 3728 Inżynieria chemiczna i procesowa 3608 - 3266 2770 - Technologia chemiczna 3608 3905 3266 2770 3612 Wydział Elektrotechniki i Informatyki Automatyka i robotyka 3190 3190 3045 2500 - Elektronika i telekomunikacja 3190 3190 3045 2500 3045 Elektrotechnika 3190 3190 3045 2500 3045 Energetyka - - 3045 2500 3045 Informatyka 3190 3190 3045 2500 3045 Wydział Matematyki i Fizyki Stosowanej Inżynieria i analiza danych 3355 - - - - Inżynieria medyczna 3355 - 3150 2700 - Matematyka 2860 3025 2625 - 2625 Wydział Mechaniczno-Technologiczny w Stalowej Woli Mechanika i budowa maszyn 2686 3175 2564 - - Zarządzanie i inżynieria produkcji 2686 - 2564 - - Wydział Zarządzania Bezpieczeństwo wewnętrzne 2442 2442 2098 - 2214 Finanse i rachunkowość 2442 - 2098 - - Logistyka 2442 2442 2098 1915 2214 Zarządzanie w sporcie 2442 - - - -",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do zarządzenia nr 25/2019"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych\n(opłata za semestr w zł)\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nStudenci kontynuujący kształcenie -\nprzyjęci na studia w roku akademickim\n2018/2019 i latach poprzednich\nkierunek studiów\nstudia I stopnia studia II stopnia studia I stopnia studia II stopnia\nrok studiów\nII, III\nrok studiów\nIV\nrok studiów\nI,II\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nBudownictwo 2585 2915 2310 2070 2625\nInżynieria\nśrodowiska 2585 2915 2310 2070 2625\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa\nmaszyn\n2530 2530 2310 2000 2310\nMechatronika - - - 2000 -\nZarządzanie i\ninżynieria produkcji 2530 2530 2310 2000 2310\nWydział Elektrotechniki i Informatyki\nElektrotechnika 2860 2860 2730 2300 2730\nInformatyka 2860 2860 2730 2300 2730\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa\nmaszyn\n2420 2860 2310 - -\nZarządzanie i\ninżynieria produkcji 2420 - 2310 - -\nWydział Zarządzania\nBezpieczeństwo\nwewnętrzne 2200 2200 1890 - 1995\nFinanse i\nrachunkowość 2200 - 1890 - -\nLogistyka 2200 2200 1890 1725 1995",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "zal3/fragment1",
+   "segment": "zal3",
+   "unit": "zal3 fragment 1",
+   "path": [
+    "Załącznik nr 3 do zarządzenia nr 25/2019"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem cudzoziemców na studiach stacjonarnych\nw języku polskim (opłata za semestr w zł)\nTabela 1. Opłaty za usługi edukacyjne związane z kształceniem na studiach stacjonarnych oraz\npowtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników\nw nauce\nkierunek studiów\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nStudenci kontynuujący kształcenie -\nprzyjęci na studia w roku akademickim\n2018/2019 i latach poprzednich\nstudia I stopnia studia II stopnia studia I stopnia studia II stopnia\nrok studiów\nII, III\nrok studiów\nIV\nrok studiów\nI,II\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3236 3236 2914 2775 2914\nBudownictwo 2870 3236 2564 2298 2914\nEnergetyka 2870 3236 - - -\nInżynieria środowiska 2870 3236 2564 2298 2914\nOchrona środowiska - - - 2298 -\nWydział Budowy Maszyn i Lotnictwa\nInżynieria\nmateriałowa 2808 2808 2564 2220 2564\nInżynieria\nmechaniczna dla\nprzemysłu lotniczego\n– - - - 2564 Lotnictwo i kosmonautyka 2808 2808 2564 2220 2564 Mechanika i budowa maszyn 2808 2808 2564 2220 2564 Mechatronika 2808 2808 2564 2220 2564 Transport 2808 2808 2564 2220 2564 Zarządzanie i inżynieria produkcji 2808 2808 2564 2220 2564 Wydział Chemiczny Biogospodarka 3300 - - - - Biotechnologia 3663 4026 3381 2890 3728 Inżynieria chemiczna i procesowa 3608 - 3266 2770 - Technologia chemiczna 3608 3905 3266 2770 3612 Wydział Elektrotechniki i Informatyki Automatyka i robotyka 3190 3190 3045 2500 - Elektronika i telekomunikacja 3190 3190 3045 2500 3045 Elektrotechnika 3190 3190 3045 2500 3045 Energetyka - - 3045 2500 3045 Informatyka 3190 3190 3045 2500 3045 Wydział Matematyki i Fizyki Stosowanej Inżynieria i analiza danych 3355 - - - - Inżynieria medyczna 3355 - 3150 2700 - Matematyka 2860 3025 2625 - 2625 Wydział Mechaniczno-Technologiczny w Stalowej Woli Mechanika i budowa maszyn 2686 3175 2564 - - Zarządzanie i inżynieria produkcji 2686 - 2564 - - Wydział Zarządzania Bezpieczeństwo wewnętrzne 2442 2442 2098 - 2214 Finanse i rachunkowość 2442 - 2098 - - Logistyka 2442 2442 2098 1915 2214 Zarządzanie w sporcie 2442 - - - -",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do zarządzenia nr 25/2019"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach wyższych w języku\nangielskim (opłata za semestr w zł)\nkierunek studiów\nStudenci przyjęci na studia\nw roku akademickim 2019/2020\nbudownictwo 4900\nmechatronika 4900\nbiotechnologia 4900\ninżynieria chemiczna i procesowa 4900\nelektrotechnika 4900\nmatematyka 4900\nzarządzanie 4000",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "zal5/fragment1",
+   "segment": "zal5",
+   "unit": "zal5 fragment 1",
+   "path": [
+    "Załącznik nr 5 do zarządzenia nr 25/2019"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem uczestników\nstacjonarnych studiów doktoranckich (cudzoziemcy) oraz powtarzaniem określonych zajęć na\nstacjonarnych studiach doktoranckich z powodu niezadowalających wyników w nauce\n(opłata za semestr w zł)\nWydział Budownictwa, Inżynierii Środowiska i Architektury\ndziedzina nauki techniczne w zakresie dyscyplin naukowych:\nBudownictwo 2664\nInżyniera środowiska 2664\nWydział Budowy Maszyn i Lotnictwa\ndziedzina nauki techniczne w zakresie dyscyplin naukowych:\nRok studiów II,III IV\nBudowa i eksploatacja maszyn 3330 2930\nMechanika 3330 2930\nInżynieria produkcji 3330 -\nInżynieria materiałowa 3330 -\nWydział Chemiczny\ndziedzina nauki techniczne w zakresie dyscypliny naukowej:\nInżynieria chemiczna 3880\nWydział Chemiczny\ndziedzina nauki chemiczne w zakresie dyscypliny naukowej:\nTechnologia chemiczna 3880\nWydział Elektrotechniki i Informatyki\ndziedzina nauki techniczne w zakresie dyscyplin naukowych:\nRok studiów II, III IV\nElektrotechnika 4000 3040\nInformatyka 4000 3040",
+   "page": 9,
+   "note": ""
+  }
+ ]
+}

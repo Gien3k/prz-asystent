@@ -1,0 +1,149 @@
+{
+ "document": "regulamin-swiadczen/zarz_36_2019_z_17_07_2019_w_spr_wprow_na_prz_regul_swiadcz_dla_studen",
+ "work": "regulamin-swiadczen",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄD ZEN IE Nr 36/2019",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 17 lipca 2019 r.",
+    "w sprawie wprowadzenia na Politechnice Rzeszowskiej Regulaminu świadczeń dla",
+    "studentów Politechniki Rzeszowskiej",
+    "Na podstawie art. 95 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2018 r. poz.1668 z późn. zm.) zarządzam, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadzam Regulamin świadczeń dla studentów Politechniki Rzeszowskiej, który stanowi załącznik do niniejszego zarządzenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Traci moc Regulamin Przyznawania Świadczeń Pomocy Materialnej dla Studentów i Doktorantów Politechniki Rzeszowskiej z dnia 29 września 2017 r. z późniejszymi zmianami, wprowadzony zarządzeniem nr 56/2017 Rektora Politechniki Rzeszowskiej z dnia 29 września 2017 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Nadzór nad realizacją zarządzenia powierzam prorektorowi ds. kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem 1 października 2019 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Wprowadzam Regulamin świadczeń dla studentów Politechniki Rzeszowskiej, który stanowi załącznik do niniejszego zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Traci moc Regulamin Przyznawania Świadczeń Pomocy Materialnej dla Studentów i Doktorantów Politechniki Rzeszowskiej z dnia 29 września 2017 r. z późniejszymi zmianami, wprowadzony zarządzeniem nr 56/2017 Rektora Politechniki Rzeszowskiej z dnia 29 września 2017 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Nadzór nad realizacją zarządzenia powierzam prorektorowi ds. kształcenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem 1 października 2019 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "document": "dyplom-wbisia/procedura-sprawdzania-za-pomoca-programu-antyplagiatowego",
+ "work": "dyplom-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura sprawdzania za pomocą programu antyplagiatowego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obowiązkiem studenta jest umieszczenie swojej pracy dyplomowej w systemie APD po uzgodnieniu jej ostatecznej treści z promotorem, w jednym z formatów: .DOC, .DOCX, .ODT, .RTF lub .PDF (zalecanym formatem jest .PDF)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nazwa pliku zawierającego treść pracy dyplomowej musi zawierać: nazwisko i imię studenta, numer indeksu oraz typ pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(przykładowo: Jan Kowalski, 123456, praca inżynierska)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor sprawdza poprawność pracy niezwłocznie po otrzymaniu maila z systemu APD o umieszczeniu pracy przez studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sprawdzenie poprawności pracy obejmuje weryfikację kompletności i poprawności danych umieszczonych w systemie APD (informacje o pracy, tytuły plików, treść pracy).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku stwierdzenia braków lub błędów, promotor odsyła pracę studentowi do poprawy za pomocą systemu APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku stwierdzenia poprawności umieszczenia pracy w systemie APD, promotor przeprowadza sprawdzenie pracy w Jednolitym Systemie Antyplagiatowym (JSA).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku problemu ze sprawdzeniem pracy w systemie antyplagiatowym, Promotor zwraca się do Wydziałowego Pełnomocnika ds. antyplagiatu (Koordynator ds. USOS na WBIŚiA), który sprawdza pracę dyplomową w systemie antyplagiatowym i dodaje raport dla badanej pracy do systemu APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zakończeniu procedury sprawdzającej Promotor generuje raport z badania antyplagiatowego, ogólny, ustalający współczynniki podobieństwa dla badanej pracy z systemu APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli statystyki i wykres w raporcie ogólnym poddają w wątpliwość samodzielne wykonanie pracy przez dyplomanta, zalecane jest wygenerowanie raportu szczegółowego i weryfikacja, czy tekst pracy jest samodzielny oraz czy w tekście pracy nie wprowadzono manipulacji. Dziekan dopuszcza pracę do obrony na podstawie podpisanego przez Promotora i uzupełnionego o wnioski wydruku zatwierdzonego raportu ogólnego z badania antyplagiatowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku stwierdzenia znaczącego podobieństwa pracy bądź rażących manipulacji i w konsekwencji niedopuszczeniu pracy do obrony, student może zostać dopuszczony do egzaminu dyplomowego wyłącznie po przygotowaniu pracy na nowy temat. Nowy temat musi być całkowicie odmienny od poprzedniego, co oznacza konieczność rozwiązania innego problemu badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być w szczególności modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki badawczej pracy. Temat nowej pracy zatwierdza Dziekan (karta przydziału nowego tematu).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku, gdy zachodzi obawa przypisania sobie przez studenta autorstwa istotnego fragmentu lub innych elementów cudzego utworu (plagiat), Dziekan kieruje zawiadomienie do Rektora Uczelni w celu rozpatrzenia sprawy w trybie art. 287 ust. 2 oraz art. 312 ust. 3 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym (Dz.U. z 2018 r., poz. 1668 z późn. zm.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po otrzymaniu raportu i stwierdzeniu samodzielności wykonania pracy przez dyplomanta, Promotor akceptuje pracę w systemie APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student jest zobowiązany do złożenia pracy dyplomowej w systemie APD w terminie określonym w Regulaminie Studiów Wyższych na Politechnice Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dodatkowo, student może przekazać po jednym egzemplarzu pracy dyplomowej w formie drukowanej Promotorowi i Recenzentowi, w porozumieniu z nimi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Protokół kontroli samodzielności wykonania pracy (podpisany wydruk zatwierdzonego raportu ogólnego z badania antyplagiatowego, jest przechowywany w teczce akt osobowych studenta.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prace obronione zostają w dniu nadania numeru dyplomu obligatoryjnie automatycznie dodane do Ogólnopolskiego Repozytorium Pisemnych Prac Dyplomowych (ORPPD).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowy Pełnomocnik ds. antyplagiatu (na WBIŚiA jest to Koordynator ds. USOS) po zakończeniu roku akademickiego sporządza raport ze sprawdzania prac za pomocą jednolitego programu antyplagiatowego i w czasie do 1 miesiąca przesyła go do Wydziałowej Komisji ds. Zapewniania Jakości Kształcenia (WKZJK), natomiast WKZJK przesyła zbiorczy raport Wydziału do Uczelnianej Komisji ds. Zapewniania Jakości Kształcenia. Raport zawiera w szczególności informacje o:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liczbie sprawdzonych prac;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liczbie prac, w których stwierdzono znaczące podobieństwa pracy bądź rażące manipulacje;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podjętych działaniach wobec studentów.Instrukcje obsługi APD dla Promotorów i Recenzentów oraz studentów zamieszczone są na stronie internetowej WBIŚiA.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Instrukcje obsługi APD dla Promotorów i Recenzentów oraz studentów są zamieszczone w systemie APD po zalogowaniu się do niego pod linkiem: https://apd.prz.edu.pl/documents/page/instrukcja/ oraz na stronie internetowej WBIŚiA:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Instrukcja dla studenta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Instrukcja dla promotora i recenzenta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pomoc dotycząca interpretacji wyniku raportu podobieństwa Jednolitego Systemu Antyplagiatowego JSA, jest dostępna dla studentów i Promotorów na stronie internetowej systemu JSA, bez koniczności logowania się pod linkiem: https://jsa.opi.org.pl/centrum-pomocy/baza-wiedzy/analiza-raportu/",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Procedura sprawdzania za pomocą programu antyplagiatowego\nObowiązkiem studenta jest umieszczenie swojej pracy dyplomowej w systemie APD po uzgodnieniu jej ostatecznej treści z promotorem, w jednym z formatów: .DOC, .DOCX, .ODT, .RTF lub .PDF (zalecanym formatem jest .PDF)\nNazwa pliku zawierającego treść pracy dyplomowej musi zawierać: nazwisko i imię studenta, numer indeksu oraz typ pracy.\n(przykładowo: Jan Kowalski, 123456, praca inżynierska)\nPromotor sprawdza poprawność pracy niezwłocznie po otrzymaniu maila z systemu APD o umieszczeniu pracy przez studenta.\nSprawdzenie poprawności pracy obejmuje weryfikację kompletności i poprawności danych umieszczonych w systemie APD (informacje o pracy, tytuły plików, treść pracy).\nW przypadku stwierdzenia braków lub błędów, promotor odsyła pracę studentowi do poprawy za pomocą systemu APD.\nW przypadku stwierdzenia poprawności umieszczenia pracy w systemie APD, promotor przeprowadza sprawdzenie pracy w Jednolitym Systemie Antyplagiatowym (JSA).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "W przypadku problemu ze sprawdzeniem pracy w systemie antyplagiatowym, Promotor zwraca się do Wydziałowego Pełnomocnika ds. antyplagiatu (Koordynator ds. USOS na WBIŚiA), który sprawdza pracę dyplomową w systemie antyplagiatowym i dodaje raport dla badanej pracy do systemu APD.\nPo zakończeniu procedury sprawdzającej Promotor generuje raport z badania antyplagiatowego, ogólny, ustalający współczynniki podobieństwa dla badanej pracy z systemu APD.\nJeżeli statystyki i wykres w raporcie ogólnym poddają w wątpliwość samodzielne wykonanie pracy przez dyplomanta, zalecane jest wygenerowanie raportu szczegółowego i weryfikacja, czy tekst pracy jest samodzielny oraz czy w tekście pracy nie wprowadzono manipulacji. Dziekan dopuszcza pracę do obrony na podstawie podpisanego przez Promotora i uzupełnionego o wnioski wydruku zatwierdzonego raportu ogólnego z badania antyplagiatowego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "W przypadku stwierdzenia znaczącego podobieństwa pracy bądź rażących manipulacji i w konsekwencji niedopuszczeniu pracy do obrony, student może zostać dopuszczony do egzaminu dyplomowego wyłącznie po przygotowaniu pracy na nowy temat. Nowy temat musi być całkowicie odmienny od poprzedniego, co oznacza konieczność rozwiązania innego problemu badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być w szczególności modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki badawczej pracy. Temat nowej pracy zatwierdza Dziekan (karta przydziału nowego tematu).\nW przypadku, gdy zachodzi obawa przypisania sobie przez studenta autorstwa istotnego fragmentu lub innych elementów cudzego utworu (plagiat), Dziekan kieruje zawiadomienie do Rektora Uczelni w celu rozpatrzenia sprawy w trybie art. 287 ust. 2 oraz art. 312 ust. 3 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym (Dz.U. z 2018 r., poz. 1668 z późn. zm.).\nPo otrzymaniu raportu i stwierdzeniu samodzielności wykonania pracy przez dyplomanta, Promotor akceptuje pracę w systemie APD.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Student jest zobowiązany do złożenia pracy dyplomowej w systemie APD w terminie określonym w Regulaminie Studiów Wyższych na Politechnice Rzeszowskiej.\nDodatkowo, student może przekazać po jednym egzemplarzu pracy dyplomowej w formie drukowanej Promotorowi i Recenzentowi, w porozumieniu z nimi.\nProtokół kontroli samodzielności wykonania pracy (podpisany wydruk zatwierdzonego raportu ogólnego z badania antyplagiatowego, jest przechowywany w teczce akt osobowych studenta.)\nPrace obronione zostają w dniu nadania numeru dyplomu obligatoryjnie automatycznie dodane do Ogólnopolskiego Repozytorium Pisemnych Prac Dyplomowych (ORPPD).\nWydziałowy Pełnomocnik ds. antyplagiatu (na WBIŚiA jest to Koordynator ds. USOS) po zakończeniu roku akademickiego sporządza raport ze sprawdzania prac za pomocą jednolitego programu antyplagiatowego i w czasie do 1 miesiąca przesyła go do Wydziałowej Komisji ds. Zapewniania Jakości Kształcenia (WKZJK), natomiast WKZJK przesyła zbiorczy raport Wydziału do Uczelnianej Komisji ds. Zapewniania Jakości Kształcenia. Raport zawiera w szczególności informacje o:\nliczbie sprawdzonych prac;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "liczbie prac, w których stwierdzono znaczące podobieństwa pracy bądź rażące manipulacje;\npodjętych działaniach wobec studentów.Instrukcje obsługi APD dla Promotorów i Recenzentów oraz studentów zamieszczone są na stronie internetowej WBIŚiA.\nInstrukcje obsługi APD dla Promotorów i Recenzentów oraz studentów są zamieszczone w systemie APD po zalogowaniu się do niego pod linkiem: https://apd.prz.edu.pl/documents/page/instrukcja/ oraz na stronie internetowej WBIŚiA:\nInstrukcja dla studenta\nInstrukcja dla promotora i recenzenta\nPomoc dotycząca interpretacji wyniku raportu podobieństwa Jednolitego Systemu Antyplagiatowego JSA, jest dostępna dla studentów i Promotorów na stronie internetowej systemu JSA, bez koniczności logowania się pod linkiem: https://jsa.opi.org.pl/centrum-pomocy/baza-wiedzy/analiza-raportu/",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

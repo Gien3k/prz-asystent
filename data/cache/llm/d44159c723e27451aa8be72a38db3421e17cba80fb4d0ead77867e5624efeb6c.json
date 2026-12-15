@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi zajęcia z dr Kowalikiem, czyli jakie przedmioty on uczy?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr Kowalik\"}]}", "prompt_tokens": 4775, "completion_tokens": 75, "finish_reason": "stop"}

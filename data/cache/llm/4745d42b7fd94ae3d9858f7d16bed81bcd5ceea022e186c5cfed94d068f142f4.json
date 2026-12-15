@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma znajomy na 3. semestrze studiów inżynierskich na kierunku Logistyka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"znajomy\", \"kierunek\": \"logistyki\", \"stopien\": \"I\", \"semestr\": 3}]}", "prompt_tokens": 7339, "completion_tokens": 111, "finish_reason": "stop"}

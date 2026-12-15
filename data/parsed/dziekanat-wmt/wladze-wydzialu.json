@@ -1,0 +1,56 @@
+{
+ "document": "dziekanat-wmt/wladze-wydzialu",
+ "work": "dziekanat-wmt",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Władze Wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekan Wydziału dr hab. inż. Andrzej Trytek, prof. PRz e-mail: trytek@prz.edu.pl Prodziekan d/s rozwoju dr hab. inż. Mirosław Tupaj, prof. PRz e-mail: mirek@prz.edu.pl Prodziekan d/s kształcenia dr inż. Marcin Marciniak e-mail: m.marciniak@prz.edu.pl | Dziekan Wydziału dr hab. inż. Andrzej Trytek, prof. PRz e-mail: trytek@prz.edu.pl | Prodziekan d/s rozwoju dr hab. inż. Mirosław Tupaj, prof. PRz e-mail: mirek@prz.edu.pl | Prodziekan d/s kształcenia dr inż. Marcin Marciniak e-mail: m.marciniak@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Władze Wydziału\nDziekan Wydziału dr hab. inż. Andrzej Trytek, prof. PRz e-mail: trytek@prz.edu.pl Prodziekan d/s rozwoju dr hab. inż. Mirosław Tupaj, prof. PRz e-mail: mirek@prz.edu.pl Prodziekan d/s kształcenia dr inż. Marcin Marciniak e-mail: m.marciniak@prz.edu.pl | Dziekan Wydziału dr hab. inż. Andrzej Trytek, prof. PRz e-mail: trytek@prz.edu.pl | Prodziekan d/s rozwoju dr hab. inż. Mirosław Tupaj, prof. PRz e-mail: mirek@prz.edu.pl | Prodziekan d/s kształcenia dr inż. Marcin Marciniak e-mail: m.marciniak@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

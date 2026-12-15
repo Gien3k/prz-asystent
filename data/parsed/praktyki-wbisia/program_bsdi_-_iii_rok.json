@@ -1,0 +1,325 @@
+{
+ "document": "praktyki-wbisia/program_bsdi_-_iii_rok",
+ "work": "praktyki-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Poznańska 2, 35-084 Rzeszów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel.: +48 17 865 17 52",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rb@prz.edu.pl https://wbisia.prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "GPS: 50°1'9.83\"N, 21°58'55.02\"E",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PROGRAM PRAKTYK BUDOWLANYCH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA STUDENTÓW III r. (studia stacjonarne I-go stopnia) – Inżynieria Środowiska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Zapoznanie studenta z zakładowym regulaminem pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zapoznanie studenta ze strukturą organizacyjną przedsiębiorstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Zapoznanie studenta z przepisami o bezpieczeństwie i higienie pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Zapoznanie studenta z etapami realizacji inwestycji (koncepcja, projektowanie,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykonawstwo).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Zapoznanie studenta z dokumentacją techniczną służącą do realizacji określonych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inwestycji inżynierii komunalnej (w zależności od profilu działalności",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedsiębiorstwa).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Zapoznanie studenta z konkretnymi rozwiązaniami technicznymi (w zależności od",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "profilu działalności przedsiębiorstwa, związanymi z: oczyszczaniem wody i ścieków,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "gospodarką wodno-ściekową , sieciami komunalnymi, instalacjami budowlanymi,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "unieszkodliwianiem i gospodarowaniem odpadami, monitoringiem środowiska,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odnawialnymi źródłami energii, ochroną powietrza, pomiarami ilościowymi",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w inżynierii komunalnej).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Zapoznanie studenta z zasadami sporządzania ofert przetargowych i organizacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przetargów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Inne zagadnienia wynikające ze specyfiki przedsiębiorstwa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na terenie zakładu pracy student podlega przepisom i regulaminom obowiązującym",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zakładzie pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki mogą być odbyte w trakcie semestru letniego lub okresie wakacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w wymiarze 160 godzin - 20 dni roboczych).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI POWINNY SIĘ ZAKOŃCZYĆ NIE PÓŹNIEJ NIŻ 28-go SIERPNIA !!!!!!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "ul. Poznańska 2, 35-084 Rzeszów\ntel.: +48 17 865 17 52\nrb@prz.edu.pl https://wbisia.prz.edu.pl\nGPS: 50°1'9.83\"N, 21°58'55.02\"E\nPROGRAM PRAKTYK BUDOWLANYCH\nDLA STUDENTÓW III r. (studia stacjonarne I-go stopnia) – Inżynieria Środowiska\n1. Zapoznanie studenta z zakładowym regulaminem pracy.\n2. Zapoznanie studenta ze strukturą organizacyjną przedsiębiorstwa.\n3. Zapoznanie studenta z przepisami o bezpieczeństwie i higienie pracy.\n4. Zapoznanie studenta z etapami realizacji inwestycji (koncepcja, projektowanie,\nwykonawstwo).\n5. Zapoznanie studenta z dokumentacją techniczną służącą do realizacji określonych\ninwestycji inżynierii komunalnej (w zależności od profilu działalności\nprzedsiębiorstwa).\n6. Zapoznanie studenta z konkretnymi rozwiązaniami technicznymi (w zależności od\nprofilu działalności przedsiębiorstwa, związanymi z: oczyszczaniem wody i ścieków,\ngospodarką wodno-ściekową , sieciami komunalnymi, instalacjami budowlanymi,\nunieszkodliwianiem i gospodarowaniem odpadami, monitoringiem środowiska,\nodnawialnymi źródłami energii, ochroną powietrza, pomiarami ilościowymi\nw inżynierii komunalnej).\n7. Zapoznanie studenta z zasadami sporządzania ofert przetargowych i organizacji\nprzetargów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "8. Inne zagadnienia wynikające ze specyfiki przedsiębiorstwa\nNa terenie zakładu pracy student podlega przepisom i regulaminom obowiązującym\nw zakładzie pracy.\nPraktyki mogą być odbyte w trakcie semestru letniego lub okresie wakacji\n(w wymiarze 160 godzin - 20 dni roboczych).\nPRAKTYKI POWINNY SIĘ ZAKOŃCZYĆ NIE PÓŹNIEJ NIŻ 28-go SIERPNIA !!!!!!",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma znajomy na 1. semestrze w Szkole Doktorskiej?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"znajomy\", \"kierunek\": \"Szkoła Doktorska\", \"stopien\": \"II\"}] }", "prompt_tokens": 7036, "completion_tokens": 102, "finish_reason": "stop"}

@@ -1,0 +1,146 @@
+{
+ "document": "erasmus/postepowanie-po-powrocie-z-uczelni-partnerskiej",
+ "work": "erasmus",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Postępowanie po powrocie z uczelni partnerskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obowiązki studenta po powrocie z uczelni partnerskiej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uzupełnienie obowiązkowej ankiety uczestnika mobilności.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dostarczenie do Działu Współpracy Międzynarodowej następujących dokumentów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Potwierdzenie pobytu (Confirmation of stay),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Świadectwo potwierdzające zaliczenie okresu studiów (Transcript of Records).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dostarczenie do dziekanatu:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podania do prodziekana ds. kształcenia z prośbą o zaliczenie semestru,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Świadectwa potwierdzającego zaliczenie okresu studiów (Transcript of Records).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Daty z potwierdzenia pobytu muszą być zgodne z datami zawartymi w umowie ze studentem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Postępowanie po powrocie z uczelni partnerskiej\nObowiązki studenta po powrocie z uczelni partnerskiej:\nUzupełnienie obowiązkowej ankiety uczestnika mobilności.\nDostarczenie do Działu Współpracy Międzynarodowej następujących dokumentów:\nPotwierdzenie pobytu (Confirmation of stay),\nŚwiadectwo potwierdzające zaliczenie okresu studiów (Transcript of Records).\nDostarczenie do dziekanatu:\nPodania do prodziekana ds. kształcenia z prośbą o zaliczenie semestru,\nŚwiadectwa potwierdzającego zaliczenie okresu studiów (Transcript of Records).\nUwaga\nDaty z potwierdzenia pobytu muszą być zgodne z datami zawartymi w umowie ze studentem.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

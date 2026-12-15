@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile semestrów trwają studia na kierunku Logistyka, I stopień, stacjonarne, Wydział Zarządzania i jakie są dostępne specjalności?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"program\", \"kierunek\": \"logistyka\"}, {\"co\": \"specjalnosci\", \"kierunek\": \"logistyka\"}]}", "prompt_tokens": 6502, "completion_tokens": 113, "finish_reason": "stop"}

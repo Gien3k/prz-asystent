@@ -1,0 +1,353 @@
+{
+ "document": "egzamin-dyplomowy-wmifs/egzamin-dyplomowy-zdalny---procedura",
+ "work": "egzamin-dyplomowy-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy zdalny - procedura",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura zdalnego egzaminu dyplomowego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na Wydziale Matematyki i Fizyki Stosowanej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązująca od 18 lutego 2021 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zdalne egzaminy dyplomowe są realizowane za pośrednictwem MS Teams lub platformy obron zdalnych KRK.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zdalny egzamin dyplomowy przeprowadza się na uzasadniony wniosek studenta, chyba że Dziekan w porozumieniu z wydziałowym samorządem studenckim zdecyduje o zdalnej formie przeprowadzania egzaminu dyplomowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zdalne egzaminy dyplomowe są realizowane z uwzględnieniem przepisów i procedur obowiązujących na Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zdalny egzamin dyplomowy obejmuje:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "weryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu (zwaną krótko weryfikacją),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obronę pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O ile Dziekan nie zdecyduje inaczej, obie części zdalnego egzaminu dyplomowego przeprowadza się w formie ustnej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dopuszcza się możliwość przeprowadzenia jednej z części zdalnego egzaminu dyplomowego w siedzibie Uczelni, z uwzględnieniem obowiązujących przepisów dotyczących przeciwdziałaniu rozprzestrzeniania się wirusa SARS-CoV-2.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadkach uzyskania z weryfikacji efektów uczenia się lub obrony pracy dyplomowej oceny „niedostateczny” lub nieprzystąpienia do zdalnego egzaminu dyplomowego przy wyznaczaniu powtórnego terminu stosuje się przepisy §52 Regulaminu studiów wyższych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku opisanym w pkt. 4, powtórny egzamin odbywa się w trybie tradycyjnym (o ile jest taka możliwość) albo w trybie zdalnym (na wniosek studenta).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy z uczestników zdalnego egzaminu dyplomowego powinien być wyposażony w sprzęt umożliwiający płynną transmisję video.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zawiadomienia o zdalnym egzaminie dyplomowym są rozsyłane za pośrednictwem poczty elektronicznej co najmniej dwa dni przed jego terminem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Komisja przeprowadzająca zdalny egzamin dyplomowy zobowiązana jest do wcześniejszego przygotowania zestawów pytań, mających na celu weryfikację efektów uczenia się osiągniętych podczas studiów przez dyplomanta. Każdy zestaw zawiera trzy pytania, wybrane z listy zagadnień opublikowanej na stronie internetowej Wydziału Matematyki i Fizyki Stosowanej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed rozpoczęciem zdalnego egzaminu dyplomowego komisja potwierdza tożsamość dyplomanta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zdalny egzamin dyplomowy prowadzi przewodniczący komisji, który nadzoruje przebieg egzaminu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podczas pierwszej części zdalnego egzaminu dyplomowego dyplomant losuje zestaw pytań, z zestawu wybiera dwa pytania i udziela na nie odpowiedzi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Druga część zdalnego egzaminu dyplomowego obejmuje krótką (do 10 minut) prezentację pracy dyplomowej przez dyplomanta oraz odpowiedzi dyplomanta na dwa pytania z zakresu pracy zadane przez komisję. Na czas prezentacji pracy przewodniczący komisji przekazuje dyplomantowi prawo do kierowania prelekcją.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na czas ustalenia wyników egzaminu student opuszcza spotkanie. Po uzgodnieniu ocen przez komisję student zostaje poinformowany o wyniku egzaminu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Z przebiegu zdalnego egzaminu dyplomowego sporządzany jest protokół, zgodnie z instrukcją elektronicznego protokołu egzaminu dyplomowego umieszczonego w systemie APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkich uczestników zdalnego egzaminu dyplomowego obowiązuje strój wizytowy. Zdający w trakcie egzaminu powinien mieć skierowany wzrok bezpośrednio na kamerę, a w pomieszczeniu, w którym się znajduje, nie może przebywać żadna osoba postronna. Niedopuszczalne jest używanie tła programowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku pojawienia się podczas egzaminu ewentualnych problemów technicznych student jest zobowiązany poinformować o tym przewodniczącego komisji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W sprawach nieuregulowanych ww. zasadami decyzje podejmuje Dziekan.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Egzamin dyplomowy zdalny - procedura\nProcedura zdalnego egzaminu dyplomowego\nna Wydziale Matematyki i Fizyki Stosowanej\nobowiązująca od 18 lutego 2021 r.\n1\nZdalne egzaminy dyplomowe są realizowane za pośrednictwem MS Teams lub platformy obron zdalnych KRK.\nZdalny egzamin dyplomowy przeprowadza się na uzasadniony wniosek studenta, chyba że Dziekan w porozumieniu z wydziałowym samorządem studenckim zdecyduje o zdalnej formie przeprowadzania egzaminu dyplomowego.\nZdalne egzaminy dyplomowe są realizowane z uwzględnieniem przepisów i procedur obowiązujących na Uczelni.\n2\nZdalny egzamin dyplomowy obejmuje:\nweryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu (zwaną krótko weryfikacją),\nobronę pracy dyplomowej.\nO ile Dziekan nie zdecyduje inaczej, obie części zdalnego egzaminu dyplomowego przeprowadza się w formie ustnej.\nDopuszcza się możliwość przeprowadzenia jednej z części zdalnego egzaminu dyplomowego w siedzibie Uczelni, z uwzględnieniem obowiązujących przepisów dotyczących przeciwdziałaniu rozprzestrzeniania się wirusa SARS-CoV-2.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "W przypadkach uzyskania z weryfikacji efektów uczenia się lub obrony pracy dyplomowej oceny „niedostateczny” lub nieprzystąpienia do zdalnego egzaminu dyplomowego przy wyznaczaniu powtórnego terminu stosuje się przepisy §52 Regulaminu studiów wyższych.\nW przypadku opisanym w pkt. 4, powtórny egzamin odbywa się w trybie tradycyjnym (o ile jest taka możliwość) albo w trybie zdalnym (na wniosek studenta).\n3\nKażdy z uczestników zdalnego egzaminu dyplomowego powinien być wyposażony w sprzęt umożliwiający płynną transmisję video.\nZawiadomienia o zdalnym egzaminie dyplomowym są rozsyłane za pośrednictwem poczty elektronicznej co najmniej dwa dni przed jego terminem.\nKomisja przeprowadzająca zdalny egzamin dyplomowy zobowiązana jest do wcześniejszego przygotowania zestawów pytań, mających na celu weryfikację efektów uczenia się osiągniętych podczas studiów przez dyplomanta. Każdy zestaw zawiera trzy pytania, wybrane z listy zagadnień opublikowanej na stronie internetowej Wydziału Matematyki i Fizyki Stosowanej.\nPrzed rozpoczęciem zdalnego egzaminu dyplomowego komisja potwierdza tożsamość dyplomanta.\nZdalny egzamin dyplomowy prowadzi przewodniczący komisji, który nadzoruje przebieg egzaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Podczas pierwszej części zdalnego egzaminu dyplomowego dyplomant losuje zestaw pytań, z zestawu wybiera dwa pytania i udziela na nie odpowiedzi.\nDruga część zdalnego egzaminu dyplomowego obejmuje krótką (do 10 minut) prezentację pracy dyplomowej przez dyplomanta oraz odpowiedzi dyplomanta na dwa pytania z zakresu pracy zadane przez komisję. Na czas prezentacji pracy przewodniczący komisji przekazuje dyplomantowi prawo do kierowania prelekcją.\nNa czas ustalenia wyników egzaminu student opuszcza spotkanie. Po uzgodnieniu ocen przez komisję student zostaje poinformowany o wyniku egzaminu.\nZ przebiegu zdalnego egzaminu dyplomowego sporządzany jest protokół, zgodnie z instrukcją elektronicznego protokołu egzaminu dyplomowego umieszczonego w systemie APD.\nWszystkich uczestników zdalnego egzaminu dyplomowego obowiązuje strój wizytowy. Zdający w trakcie egzaminu powinien mieć skierowany wzrok bezpośrednio na kamerę, a w pomieszczeniu, w którym się znajduje, nie może przebywać żadna osoba postronna. Niedopuszczalne jest używanie tła programowego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "W przypadku pojawienia się podczas egzaminu ewentualnych problemów technicznych student jest zobowiązany poinformować o tym przewodniczącego komisji.\nW sprawach nieuregulowanych ww. zasadami decyzje podejmuje Dziekan.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

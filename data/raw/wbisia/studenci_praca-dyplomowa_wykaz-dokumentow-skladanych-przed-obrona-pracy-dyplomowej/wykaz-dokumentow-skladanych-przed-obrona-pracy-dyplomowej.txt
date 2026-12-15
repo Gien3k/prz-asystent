@@ -1,0 +1,17 @@
+Wykaz dokumentów składanych przed obroną pracy dyplomowej
+2026-09-24
+Student jest zobowiązany złożyć pracę dyplomową nie później niż do końca sesji poprawkowej.
+Student wypełnia w formie elektronicznej w systemie Archiwum Prac Dyplomowych (APD; apd.prz.edu.pl) oświadczenie o samodzielności wykonania pracy dyplomowej.
+Student składa pracę dyplomową tylko w formie elektronicznej w systemie APD.
+Student wprowadza elektroniczną wersję pracy (w formatach preferowany pdf lub doc lub docx lub odt lub rtf ) do Archiwum Prac Dyplomowych (APD) https://apd.prz.edu.pl/ wybierając w APD rodzaj pliku "Praca", oraz załączniki związanie z pracą (rysunki, koniecznie plakat jako załącznik PDF, modele obliczeniowe itp.) wybierając w APD rodzaj pliku "Inny" (o dopuszczalnych formatach pdf, zip, doc, docx, rtf, odt).
+Opiekun pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzenia za pomocą systemu antyplagiatowego.
+Opiekun pracy na podstawie raportu podobieństwa podejmuje decyzję o dopuszczeniu pracy do obrony. Opiekun drukuje raport ogólny z systemu antyplagiatowego i podpisuje go.
+Student składa następujące dokumenty w wersji papierowej w Dziekanacie:
+podpisany przez Promotora wydruk raportu ogólnego z systemu antyplagiatowego
+Wniosek o wydanie dyplomu
+jeżeli studia zostały rozpoczęte do cyklu 2018/19-L potwierdzenie wpłaty za dyplom: 60 zł (oryginał i dwa odpisy w języku polskim z suplementami) lub 60 zł + 40 zł (dwa osobne przelewy - jeden za oryginał i odpis w języku polskim i drugi za odpis w języku obcym z suplementami).
+Opłatę należy uiścić na indywidualny numer konta bankowego. Numer dostępny jest po zalogowaniu się w USOSWeb (zakładka: dla studentów/płatności).
+jeżeli studia zostały rozpoczęte/wznowione od cyklu 2019/20-Z lub wpłata za dyplom nie jest wymagana
+Nr kont do wpłat na systemie USOS.
+opcjonalnie Student przygotowuje Wykaz osiągnięć, które można podać celem ich umieszczenia w suplemencie ukończenia studiów
+należy zadbać o możliwość poprawnego uzupełnienia elektronicznej karty obiegowej (brak zaległości w bibliotece PRz). Na PRz obowiązuje elektroniczna karta obiegowa (zarządzenie Rektora nr 108/2021 z dnia 17 listopada 2021). Elektroniczną obiegówkę wystawia pracownik dziekanatu najwcześniej w dniu przesłania wszystkich wymaganych dokumentów. Stan obiegówki można sprawdzić na stronie USOSWeb po zalogowaniu się (Zakładki: "DLA WSZYSTKICH" -> "OBIEGÓWKI").

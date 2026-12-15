@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma moja dziewczyna na 4. semestrze Architektury na studiach stacjonarnych?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"moja dziewczyna\", \"kierunek\": \"architektury\", \"semestr\": 4}]}", "prompt_tokens": 7349, "completion_tokens": 105, "finish_reason": "stop"}

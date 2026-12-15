@@ -1,0 +1,574 @@
+{
+ "document": "dyplom-wmifs/procedura_dyplomowania_wmifs_iwm",
+ "work": "dyplom-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZASADY WYBORU TEMATÓW",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAC DYPLOMOWYCH (inżynierskich i magisterskich)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i PRZYDZIELANIA RECENZENTÓW",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria w medycynie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Tematy prac dyplomowych dla studentów kierunku inżynieria w medycynie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowane są przede wszystkim w jednostkach, których pracownicy prowadzą na",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tym kierunku zajęcia dydaktyczne. Za zgodą Dziekana Wydziału Matematyki i Fizyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stosowanej prace dyplomowe mogą być również realizowane poza wymienionymi",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyżej jednostkami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Datę udostępnienia studentom tematów prac dyplomowych i termin wyboru tematu,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z zachowaniem co najmniej tygodniowego odstępu pomiędzy tymi terminami, ustala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan odpowiedzialny za kierunek. Wybór tematów prac dyplomowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinien być dokonany nie później niż 9 miesięcy przed planowanym terminem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ukończenia studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Liczbę prac dyplomowych dla danego cyklu kształcenia realizowanych w",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "danej jednostce oraz termin zgłoszenia propozycji tematów prac dyplomowych ustala",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan odpowiedzialny za kierunek.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Pracownicy zgłaszają propozycje tematów prac dyplomowych w uzgodnieniu z",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownikiem swojej jednostki bezpośrednio do Prodziekana odpowiedzialnego za",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunek. Przy każdym temacie powinno być podane imię i nazwisko promotora oraz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "krótki opis pracy. Przykładowe tematy prac są publikowane na stronie Wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Matematyki i Fizyki Stosowanej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Za zgodność proponowanych tematów z wymaganiami stawianymi pracom",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowym odpowiada pracownik zgłaszający temat pracy, a za rozdzielenie liczby",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tematów pomiędzy pracowników jednostki odpowiada jej kierownik.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Ostateczną listę proponowanych tematów prac zatwierdza Prodziekan odpowiedzialny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za kierunek.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Lista zatwierdzonych tematów prac dyplomowych zostaje udostępniona studentom",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez Prodziekana odpowiedzialnego za kierunek. Wstępny wybór konkretnego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tematu odbywa się w ustalonym przez Prodziekana terminie poprzez wpis na",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udostępnionej liście tematów, która następnie jest przesyłana przez starostę do",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Pierwszeństwo wyboru tematu pracy dyplomowej określane jest na podstawie listy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rankingowej zależnej od średniej ocen z dotychczasowego przebiegu studiów (dla",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów I stopnia), wyniku rekrutacji (dla studiów II stopnia) i działalności w kole",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowym Politechniki Rzeszowskiej (+1pkt).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Dopuszcza się priorytetowe zgłoszenie tematu pracy dyplomowej z nazwiskiem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenta pod warunkiem wcześniejszej, udokumentowanej (konferencja lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacja) współpracy w zakresie wybranej tematyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Wybór tematu pracy dyplomowej przez studenta powinien być uzgodniony",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z przyszłym promotorem pracy dyplomowej. Student jest zobowiązany do złożenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pisemnej deklaracji przydziału pracy dyplomowej zgodnie z załączonym wzorem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "11. Po wyznaczonym przez prodziekana terminie Dziekanat sporządza dla każdej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki zbiorczą listę przydzielonych tematów prac wraz z nazwiskami studentów i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "promotorów w celu ostatecznego zatwierdzenia przez kierownika jednostki i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekana odpowiadającego za dany kierunek studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12. W trakcie realizacji pracy dyplomowych istnieje możliwość zmiany tematu pracy po",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzgodnieniu z promotorem i za zgodą Prodziekana odpowiedzialnego za kierunek.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "13. Listę recenzentów prac dyplomowych dla danego cyklu kształcenia ustala Prodziekan",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpowiedzialny za kierunek spośród wszystkich pracowników, którzy są specjalistami",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zakresie realizowanego tematu pracy.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "14. Sytuacje sporne rozstrzyga Dziekan WMiFS.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "ZASADY WYBORU TEMATÓW\nPRAC DYPLOMOWYCH (inżynierskich i magisterskich)\ni PRZYDZIELANIA RECENZENTÓW\nInżynieria w medycynie\n1. Tematy prac dyplomowych dla studentów kierunku inżynieria w medycynie\nrealizowane są przede wszystkim w jednostkach, których pracownicy prowadzą na\ntym kierunku zajęcia dydaktyczne. Za zgodą Dziekana Wydziału Matematyki i Fizyki\nStosowanej prace dyplomowe mogą być również realizowane poza wymienionymi\nwyżej jednostkami.\n2. Datę udostępnienia studentom tematów prac dyplomowych i termin wyboru tematu,\nz zachowaniem co najmniej tygodniowego odstępu pomiędzy tymi terminami, ustala\nProdziekan odpowiedzialny za kierunek. Wybór tematów prac dyplomowych\npowinien być dokonany nie później niż 9 miesięcy przed planowanym terminem\nukończenia studiów.\n3. Liczbę prac dyplomowych dla danego cyklu kształcenia realizowanych w\ndanej jednostce oraz termin zgłoszenia propozycji tematów prac dyplomowych ustala\nProdziekan odpowiedzialny za kierunek.\n4. Pracownicy zgłaszają propozycje tematów prac dyplomowych w uzgodnieniu z\nkierownikiem swojej jednostki bezpośrednio do Prodziekana odpowiedzialnego za\nkierunek. Przy każdym temacie powinno być podane imię i nazwisko promotora oraz",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "krótki opis pracy. Przykładowe tematy prac są publikowane na stronie Wydziału\nMatematyki i Fizyki Stosowanej.\n5. Za zgodność proponowanych tematów z wymaganiami stawianymi pracom\ndyplomowym odpowiada pracownik zgłaszający temat pracy, a za rozdzielenie liczby\ntematów pomiędzy pracowników jednostki odpowiada jej kierownik.\n6. Ostateczną listę proponowanych tematów prac zatwierdza Prodziekan odpowiedzialny\nza kierunek.\n7. Lista zatwierdzonych tematów prac dyplomowych zostaje udostępniona studentom\nprzez Prodziekana odpowiedzialnego za kierunek. Wstępny wybór konkretnego\ntematu odbywa się w ustalonym przez Prodziekana terminie poprzez wpis na\nudostępnionej liście tematów, która następnie jest przesyłana przez starostę do\nDziekanatu.\n8. Pierwszeństwo wyboru tematu pracy dyplomowej określane jest na podstawie listy\nrankingowej zależnej od średniej ocen z dotychczasowego przebiegu studiów (dla\nstudiów I stopnia), wyniku rekrutacji (dla studiów II stopnia) i działalności w kole\nnaukowym Politechniki Rzeszowskiej (+1pkt).\n9. Dopuszcza się priorytetowe zgłoszenie tematu pracy dyplomowej z nazwiskiem\nstudenta pod warunkiem wcześniejszej, udokumentowanej (konferencja lub",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "publikacja) współpracy w zakresie wybranej tematyki.\n10. Wybór tematu pracy dyplomowej przez studenta powinien być uzgodniony\nz przyszłym promotorem pracy dyplomowej. Student jest zobowiązany do złożenia\npisemnej deklaracji przydziału pracy dyplomowej zgodnie z załączonym wzorem.\n11. Po wyznaczonym przez prodziekana terminie Dziekanat sporządza dla każdej\njednostki zbiorczą listę przydzielonych tematów prac wraz z nazwiskami studentów i\npromotorów w celu ostatecznego zatwierdzenia przez kierownika jednostki i\nProdziekana odpowiadającego za dany kierunek studiów.\n12. W trakcie realizacji pracy dyplomowych istnieje możliwość zmiany tematu pracy po\nuzgodnieniu z promotorem i za zgodą Prodziekana odpowiedzialnego za kierunek.\n13. Listę recenzentów prac dyplomowych dla danego cyklu kształcenia ustala Prodziekan\nodpowiedzialny za kierunek spośród wszystkich pracowników, którzy są specjalistami\nw zakresie realizowanego tematu pracy.\n14. Sytuacje sporne rozstrzyga Dziekan WMiFS.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

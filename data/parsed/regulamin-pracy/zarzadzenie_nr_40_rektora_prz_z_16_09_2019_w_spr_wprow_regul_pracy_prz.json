@@ -1,0 +1,180 @@
+{
+ "document": "regulamin-pracy/zarzadzenie_nr_40_rektora_prz_z_16_09_2019_w_spr_wprow_regul_pracy_prz",
+ "work": "regulamin-pracy",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZA R ZĄ D ZE N I E N r 40 / 201 9",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 16 września 2019 r.",
+    "w sprawie Regulaminu pracy Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "Na podstawie art. 126 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz.U. z 2018 r., poz. 1668 z późn. zm.), w zw. z art. 249 ust. 1 ustawy z dnia 3 lipca",
+    "2018 r. Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz.U.",
+    "z 2018 r., poz. 1669 z późn. zm.), zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wprowadzam do stosowania Regulamin pracy Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do zarządzenia.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zobowiązuję wszystkich kierowników jednostek organizacyjnych Uczelni do zapoznania podległych pracowników z treścią Regulaminu.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Regulamin wchodzi w życie po upływie 2 tygodni od dnia podania go do wiadomości pracowników na stronie internetowej Uczelni.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Traci moc Regulamin pracy Politechniki Rzeszowskiej wprowadzony zarządzeniem nr 6/2010 Rektora PRz z dnia 1 marca 2010 r. z późn. zm.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Wprowadzam do stosowania Regulamin pracy Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Zobowiązuję wszystkich kierowników jednostek organizacyjnych Uczelni do zapoznania podległych pracowników z treścią Regulaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Regulamin wchodzi w życie po upływie 2 tygodni od dnia podania go do wiadomości pracowników na stronie internetowej Uczelni.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Traci moc Regulamin pracy Politechniki Rzeszowskiej wprowadzony zarządzeniem nr 6/2010 Rektora PRz z dnia 1 marca 2010 r. z późn. zm.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

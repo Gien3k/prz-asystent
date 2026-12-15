@@ -1,0 +1,136 @@
+{
+ "document": "egzamin-dyplomowy-wbisia/wytyczne-dotyczace-egzaminu-dyplomowego",
+ "work": "egzamin-dyplomowy-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wytyczne dotyczące egzaminu dyplomowego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy odbywa się przed Komisją Egzaminu Dyplomowego w składzie: przewodniczący, opiekun pracy, recenzent, sekretarz. W skład komisji egzaminacyjnej Dziekan może powołać dodatkowych członków komisji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy składa się z dwóch części:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "weryfikacji efektów kształcenia osiągniętych podczas studiów na danym kierunku, poziomie i profilu kształcenia na zasadach określonych przez radę wydziału;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obrony pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikacja efektów kształcenia dla studiów I stopnia odbywa się przed terminem egzaminu dyplomowego i ma charakter pisemny. Zasady pisemnej weryfikacji efektów kształcenia są podane w regulaminie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikacja efektów kształcenia dla studiów II stopnia ma charakter ustny i odbywa się podczas egzaminu dyplomowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lista pytań egzaminacyjnych jest ogłaszana z wyprzedzeniem na stronie Wydziału.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy dyplomowej polega na przedstawieniu przez dyplomanta autoreferatu pracy dyplomowej (do 10 minut), odczytaniu opinii sporządzonych przez promotora i recenzenta oraz krótkiej dyskusji nad pracą.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Planowane terminy egzaminów dyplomowych są publikowane na stronie internetowej Wydziału.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Wytyczne dotyczące egzaminu dyplomowego\nEgzamin dyplomowy odbywa się przed Komisją Egzaminu Dyplomowego w składzie: przewodniczący, opiekun pracy, recenzent, sekretarz. W skład komisji egzaminacyjnej Dziekan może powołać dodatkowych członków komisji.\nEgzamin dyplomowy składa się z dwóch części:\nweryfikacji efektów kształcenia osiągniętych podczas studiów na danym kierunku, poziomie i profilu kształcenia na zasadach określonych przez radę wydziału;\nobrony pracy dyplomowej.\nWeryfikacja efektów kształcenia dla studiów I stopnia odbywa się przed terminem egzaminu dyplomowego i ma charakter pisemny. Zasady pisemnej weryfikacji efektów kształcenia są podane w regulaminie.\nWeryfikacja efektów kształcenia dla studiów II stopnia ma charakter ustny i odbywa się podczas egzaminu dyplomowego.\nLista pytań egzaminacyjnych jest ogłaszana z wyprzedzeniem na stronie Wydziału.\nObrona pracy dyplomowej polega na przedstawieniu przez dyplomanta autoreferatu pracy dyplomowej (do 10 minut), odczytaniu opinii sporządzonych przez promotora i recenzenta oraz krótkiej dyskusji nad pracą.\nPlanowane terminy egzaminów dyplomowych są publikowane na stronie internetowej Wydziału.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

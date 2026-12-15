@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba informuje, że jest na drugim semestrze, co może oznaczać zmianę kontekstu rozmowy z 5. semestru na 2. semestr.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"semestr\": 2}]}", "prompt_tokens": 7456, "completion_tokens": 81, "finish_reason": "stop"}

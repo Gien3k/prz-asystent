@@ -1,0 +1,538 @@
+{
+ "document": "organizacja-roku/zarz_68_2026_z_17_09_2026_w_spr_organ_roku_akad_2026_2027_vii_semestr",
+ "work": "organizacja-roku",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 68/2026",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 17 września 2026 r.",
+    "w sprawie szczegółowej organizacji roku akademickiego 2026/2027 dla studentów",
+    "siódmego semestru studiów pierwszego stopnia.",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2024 r. poz. 1571 z późn. zm.), § 4 ust. 1 i 2 zarządzenia nr 32/2026",
+    "Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 14 maja 2026 r. w",
+    "sprawie szczegółowej organizacji roku akademickiego 2026/2027 dla studentów studiów",
+    "stacjonarnych i niestacjonarnych oraz doktorantów na Politechnice Rzeszowskiej zarządza",
+    "się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Ustala się następującą szczegółową organizację roku akademickiego 2026/2027 dla studentów siódmego semestru studiów pierwszego stopnia:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wydział Budownictwa, Inżynierii Środowiska i Architektury, studia stacjonarne pierwszego stopnia:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "kierunki: budownictwo, inżynieria środowiska, energetyka, transport semestr trwa od 1.10.2026 r. do 18.01.2027 r. i obejmuje:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "zajęcia dydaktyczne od 01.10.2026 do 11.12.2026,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "zimową sesję egzaminacyjną zasadniczą od 14.12.2026 do 22.12.2026,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "zimową sesję egzaminacyjną zasadniczą od 7.01.2027 do 11.01.2027,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "e",
+            "title": "",
+            "text": "zimową sesję egzaminacyjną poprawkową od 12.01.2027 do 18.01.2027;",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "kierunek geodezja i planowanie przestrzenne semestr trwa od 1.10.2026 r. do 1.02.2027 r. i obejmuje:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "zajęcia dydaktyczne od 07.01.2027 do 11.01.2027,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "zimową sesję egzaminacyjną zasadniczą od 12.01.2027 do 18.01.2027,",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "e",
+            "title": "",
+            "text": "zimową sesję egzaminacyjną poprawkową od 19.01.2027 do 01.02.2027.",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wydział Elektrotechniki i Informatyki, studia stacjonarne pierwszego stopnia semestr trwa od 1.10.2026 r. do 7.02.2027 r. i obejmuje:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 07.01.2027 do 17.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną zasadniczą od 18.01.2027 do 31.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną poprawkową od 01.02.2027 do 07.02.2027.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Wydział Chemiczny, studia stacjonarne pierwszego stopnia semestr trwa od 1.10.2026 r. do 18.01.2027 r. i obejmuje:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 01.10.2026 do 11.12.2026,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną zasadniczą od 14.12.2026 do 22.12.2026,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną zasadniczą od 7.01.2027 do 11.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną poprawkową od 12.01.2027 do 18.01.2027.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Wydział Matematyki i Fizyki Stosowanej, studia stacjonarne pierwszego stopnia semestr trwa od 1.10.2026 r. do 7.02.2027 r. i obejmuje:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 07.01.2027 do 17.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną zasadniczą od 18.01.2027 do 31.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną poprawkową od 01.02.2027 do 07.02.2027.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Wydział Zarządzania, studia stacjonarne pierwszego stopnia oraz studia niestacjonarne pierwszego stopnia kierunki: logistyka, inżynieria procesów biznesowych semestr trwa od 1.10.2026 r. do 7.02.2027 r. i obejmuje:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "zajęcia dydaktyczne od 07.01.2027 do 17.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną zasadniczą od 18.01.2027 do 31.01.2027,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "zimową sesję egzaminacyjną poprawkową od 01.02.2027 do 07.02.2027.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania. Z upoważnienia Rektora PRz:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Ustala się następującą szczegółową organizację roku akademickiego 2026/2027 dla studentów siódmego semestru studiów pierwszego stopnia:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Wydział Budownictwa, Inżynierii Środowiska i Architektury, studia stacjonarne pierwszego stopnia:\n1) kierunki: budownictwo, inżynieria środowiska, energetyka, transport semestr trwa od 1.10.2026 r. do 18.01.2027 r. i obejmuje:\na) zajęcia dydaktyczne od 01.10.2026 do 11.12.2026,\nb) zimową sesję egzaminacyjną zasadniczą od 14.12.2026 do 22.12.2026,\nc) zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,\nd) zimową sesję egzaminacyjną zasadniczą od 7.01.2027 do 11.01.2027,\ne) zimową sesję egzaminacyjną poprawkową od 12.01.2027 do 18.01.2027;\n2) kierunek geodezja i planowanie przestrzenne semestr trwa od 1.10.2026 r. do 1.02.2027 r. i obejmuje:\na) zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,\nb) zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,\nc) zajęcia dydaktyczne od 07.01.2027 do 11.01.2027,\nd) zimową sesję egzaminacyjną zasadniczą od 12.01.2027 do 18.01.2027,\ne) zimową sesję egzaminacyjną poprawkową od 19.01.2027 do 01.02.2027.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Wydział Elektrotechniki i Informatyki, studia stacjonarne pierwszego stopnia semestr trwa od 1.10.2026 r. do 7.02.2027 r. i obejmuje:\n1) zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,\n2) zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,\n3) zajęcia dydaktyczne od 07.01.2027 do 17.01.2027,\n4) zimową sesję egzaminacyjną zasadniczą od 18.01.2027 do 31.01.2027,\n5) zimową sesję egzaminacyjną poprawkową od 01.02.2027 do 07.02.2027.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Wydział Chemiczny, studia stacjonarne pierwszego stopnia semestr trwa od 1.10.2026 r. do 18.01.2027 r. i obejmuje:\n1) zajęcia dydaktyczne od 01.10.2026 do 11.12.2026,\n2) zimową sesję egzaminacyjną zasadniczą od 14.12.2026 do 22.12.2026,\n3) zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,\n4) zimową sesję egzaminacyjną zasadniczą od 7.01.2027 do 11.01.2027,\n5) zimową sesję egzaminacyjną poprawkową od 12.01.2027 do 18.01.2027.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Wydział Matematyki i Fizyki Stosowanej, studia stacjonarne pierwszego stopnia semestr trwa od 1.10.2026 r. do 7.02.2027 r. i obejmuje:\n1) zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,\n2) zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,\n3) zajęcia dydaktyczne od 07.01.2027 do 17.01.2027,\n4) zimową sesję egzaminacyjną zasadniczą od 18.01.2027 do 31.01.2027,\n5) zimową sesję egzaminacyjną poprawkową od 01.02.2027 do 07.02.2027.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. Wydział Zarządzania, studia stacjonarne pierwszego stopnia oraz studia niestacjonarne pierwszego stopnia kierunki: logistyka, inżynieria procesów biznesowych semestr trwa od 1.10.2026 r. do 7.02.2027 r. i obejmuje:\n1) zajęcia dydaktyczne od 01.10.2026 do 22.12.2026,\n2) zimową przerwę świąteczną od 23.12.2026 do 06.01.2027,\n3) zajęcia dydaktyczne od 07.01.2027 do 17.01.2027,\n4) zimową sesję egzaminacyjną zasadniczą od 18.01.2027 do 31.01.2027,\n5) zimową sesję egzaminacyjną poprawkową od 01.02.2027 do 07.02.2027.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania. Z upoważnienia Rektora PRz:",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

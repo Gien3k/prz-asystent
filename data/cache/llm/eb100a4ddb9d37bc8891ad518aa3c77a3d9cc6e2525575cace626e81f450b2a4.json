@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma znajomy na 1. semestrze studiów na kierunku Automatyka i robotyka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"znajomy\", \"kierunek\": \"automatyki i robotyki\", \"semestr\": 1}]}", "prompt_tokens": 7072, "completion_tokens": 104, "finish_reason": "stop"}

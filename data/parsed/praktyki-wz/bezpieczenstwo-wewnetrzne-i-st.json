@@ -1,0 +1,1107 @@
+{
+ "document": "praktyki-wz/bezpieczenstwo-wewnetrzne-i-st",
+ "work": "praktyki-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bezpieczeństwo wewnętrzne (I st.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szanowni Państwo,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od 17.04.2022 r. nie będzie przedłużona umowa na ubezpieczenie Państwa od NNW. Jeżeli zakład pracy, który przyjmuje Państwa na praktykę będzie wymagał ubezpieczenia NNW, proszę ubezpieczyć się we własnym zakresie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od tego momentu nie jest zatem wymagane wypełnianie i dołączanie do maila zał. nr 8 - Wniosek o ubezpieczenie (dot. KROKU 3) poniższej procedury.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(stan na dzień 29 marca 2022 r.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownicy Praktyk na kierunku \"Bezpieczeństwo wewnętrzne\", I stopień",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Marek Kiczek (cykl kształcenia 2023/24 oraz 2025/26)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: mkiczek@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy dyżurów znajdują się w linku poniżej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "terminy konsultacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr Beata Szetela (cykl kształcenia 2024/25)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: beata@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy dyżurów znajdują się w linku poniżej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "terminy konsultacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uprzejmie informuję, że w budynku S (przy portierni) znajduje się skrzynka, do której można wrzucać dokumenty dot. praktyk. Proszę je umieszczać w papierowych teczkach, które należy opisać zgodnie ze wzorem:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię Nazwisko: (Jan Kowalski)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek studiów: (Bezpieczeństwo wewnętrzne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stopień studiów: (I stopień)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rodzaj studiów: (stacjonarne/niestacjonarne)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cykl kształcenia: (należy podać rok rozpoczęcia studiów; Studenci obecnego roku I-go wpisują \"2025; Studenci roku II-go wpisują \"2024\"; Studenci obecnego roku III-go wpisują \"2023\").",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nazwisko właściwego Kierownika praktyk (Szetela lub Kiczek)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKA OBOWIĄZKOWA NA STUDIACH I-go STOPNIA (STACJONARNYCH I NIESTACJONARNYCH):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do odbycia praktyki studenckiej są zobowiązani wszyscy studenci studiów pierwszego stopnia (stacjonarnych i niestacjonarnych).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka trwa 6 miesięcy, tj.120 dni roboczych i jest rozliczana po III, V i VI semestrze studiów. Praktyka powinna być realizowana w trzech etapach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Etap I – nie mniej niż 20 dni roboczych (tj. co najmniej 120 godzin) w terminie od 1 lipca br. do 25 września br. (wakacje po II-im semestrze)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Etap II – 20 dni roboczych (tj. co najmniej 120 godzin) w terminie od 1 lipca roku następnego r. do 30 września następnego r. (łącznie po dwóch etapach nie mniej niż 40 dni)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Etap III – 80 dni roboczych (tj. co najmniej 480 godzin) w trakcie VI semestru studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zachęcamy do tego aby w dwóch pierwszych etapach praktyki zrealizować więcej niż wymagane minimum, po to by w ostatnim etapie nie było problemu ze zrealizowaniem wymaganych dni praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbycie praktyki w innych terminach wymaga zgody Dziekana Wydziału.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka może być realizowana w szczególności w następujących jednostkach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki policji;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki Państwowej Straży Pożarnej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki straży gminnej (miejskiej);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki straży granicznej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki obrony cywilnej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki wojskowe;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki zarządzania kryzysowego;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "służby ochrony osób i mienia;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inne podmioty realizujące zadania z zakresu ochrony bezpieczeństwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Praktyka obowiązkowa na studiach I-go stopnia (stacjonarnych i niestacjonarnych):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poniżej znajduje się szczegółowa instrukcja krok po kroku dla studentów mających odbyć praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zapoznaje się z dokumentem „Cele i ramowy program praktyk studenckich na kierunku Bezpieczeństwo wewnętrzne”. Proszę zwrócić uwagę na zakres, jaki ma obejmować praktyka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki. Wyboru należy dokonać samodzielnie, przy czym należy zwrócić uwagę czy w jednostce przyjmującej na praktyki istnieje możliwość realizacji efektów uczenia się, które są opisane w dokumencie \"Cele i ramowy program praktyk studenckich na kierunku Bezpieczeństwo wewnętrzne\". Jeżeli student posiada wątpliwości co do wybranej przez siebie jednostki, w której zamierza odbyć praktykę, powinien skontaktować się osobiście lub e-mailowo z Kierownikiem Praktyk Studenckich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 3",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student wypełnia i przesyła e-mailowo (UWAGA! Obowiązkowy tytuł e-maila: PRAK_BW_STAC/NIESTAC_OBOW/NIEOBOW_ROK_I/II/III_NAZWISKO I IMIĘ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA!!!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kategorycznie wymagane jest aby maile wysyłane były z kont uczelnianych *****@stud.prz.edu.pl. Maile z innych kont są traktowane jako spam i nie będą rozpatrywane",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "np. PRAK_BW_STAC_OBOW_ROK_I_JAN KOWALSKI) na adres: mkiczek@prz.edu.pl (dotyczy studentów którzy rozpoczęli studia w roku 2023 i 2025) lub beata@prz.edu.pl (dotyczy studentów którzy rozpoczęli studia w roku 2024) Kierownikowi Praktyk Studenckich następujące dokumenty:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony druk skierowania (do pobrania: Zał 1 - Skierowanie - nowe,);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony druk oświadczenia (do pobrania: Zał 2 - Oświadczenie - nowe);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wypełniony druk umowy (do pobrania: Zał 3 - Umowa - nowa);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację o praktykancie do tabeli zbiorczej (do pobrania: BW_Informacja o praktykancie; sposób wypełnienia tabeli – wzór);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczny termin nadsyłania wymienionych dokumentów to 5 dni roboczych przed planowanym terminem rozpoczęcia praktyki, nie później jednak niż 29 maja 2026 roku. (dot. etapów I i II realizowanych na wakacjach)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli praktyka będzie się odbywać w trakcie trwania semestru student powinien złożyć podanie do Prodziekana ds. Nauczania o wyrażenie zgody na wcześniejsze odbycie praktyki (do pobrania - wzór). W trakcie trwania semestru praktyka może się odbywać najwyżej 2 dni w tygodniu!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 4",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun sprawdza nadesłane dokumenty i w razie wątpliwości lub błędnego wypełnienia odsyła Studentowi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli dokumenty wypełnione są poprawnie Opiekun nadaje umowie numer i odsyła studentowi drogą mailową ostateczną wersję umowy, skierowania, oświadczenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po otrzymaniu od Opiekuna maila z dokumentami, Student drukuje umowę w 3 egzemplarzach (dwustronnie!!!) skierowanie (1 egzemplarz), oświadczenie (1 egzemplarz).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy z 3 egzemplarzy umowy podpisuje Student i uprawniony przedstawiciel zakładu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oświadczenie podpisuje przedstawiciel zakładu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu Student przesyła wszystkie 3 egzemplarze umowy, skierowanie i oświadczenie wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka), pocztą na adres:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Marek Kiczek (cykl kształcenia 2023/24 oraz 2025/26) lub dr Beata Szetela (cykl kształcenia 2024/25) , Wydział Zarządzania, Al. Powstańców Warszawy 10, bud. S, 35-959 Rzeszów z dopiskiem \"Praktyki\" oraz roku, kierunku i stopnia studiów (patrz => wzór na górze strony) .",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Istnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po podpisaniu dokumentów przez Kierownika Praktyk, Student otrzymuje pocztą 2 egzemplarze umowy oraz podpisane skierowanie (przypominamy o dołączenie przy składaniu dokumentów zaadresowanej koperty). Jeden egzemplarz umowy jest dla Studenta, a drugi dla Pracodawcy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student może rozpocząć praktykę dopiero po otrzymaniu przez Opiekuna oświadczenia i umowy podpisanej przez Studenta i Pracodawcę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przy ustalaniu początku odbywania praktyk proszę uwzględnić czas trwania opisanej procedury (około 10 dni).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 5",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student odbywa praktykę. Kierownik Praktyk Studenckich przeprowadzają kontrolę przebiegu praktyk. W przypadku nieuzasadnionej nieobecności studenta na praktykach może ona zostać niezaliczona!",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 6",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zakończeniu praktyki programowej w celu jej zaliczenia student przedkłada Kierownikowi Praktyk Studenckich w godzinach jego dyżuru, do 23 października 2026 roku wypełnione następujące dokumenty (oprawione w koszulkę):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie o odbyciu praktyki wystawione przez podmiot, w którym odbywała się praktyka (do pobrania: BW_zaswiadczenie o odbyciu praktyki (nowe)),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "raport z przebiegu praktyki (sporządza student, raport powinien wskazywać w jakich jednostkach podmiotu odbywała się praktyka, jakie zadania były wykonywane w trakcie praktyki, obszerność raportu: 1-2 strona formatu A4) (do pobrania: BW_raport),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: BW_Ocena praktykanta (nowa)).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KROK 7",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na podstawie przedłożonych dokumentów i rozmowy ze studentem Kierownik Praktyk Studenckich dokonuje oceny, którą wprowadza do systemu USOS na koniec 3 i 5 semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1.2. Uznanie pracy zawodowej/stażu w poczet praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ubiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O uznanie pracy zawodowej w poczet praktyki mogą ubiegać się studenci, którzy uzyskali umiejętności praktyczne w związku ze świadczeniem pracy pod warunkiem zgodności wykonywanej pracy z profilem kształcenia na kierunku Bezpieczeństwo wewnętrzne. W przypadku odmowy uznania pracy zawodowej w poczet praktyki student powinien odbyć praktykę na zasadach ogólnych. Zgodę na uznania pracy zawodowej w poczet praktyki wyraża Prodziekan ds. Kształcenia na wniosek studenta. Studenci, którzy odbywali praktykę w liceach i technikach nie mogą się starać o jej zaliczenie jako praktyki programowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o uznanie pracy zawodowej w poczet praktyk wraz z oświadczeniem (o którym mowa poniżej) należy składać do dziekana za pośrednictwem kierownika praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić kierownikowi praktyk do 31 maja (termin ostateczny!).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wniosek do Prodziekan ds. Kształcenia o uznania pracy zawodowej w poczet praktyk (do pobrania – wzór)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą (do pobrania - oświadczenie):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie o odbyciu praktyki w ramach wykonywanej pracy zawodowej (do pobrania – zaświadczenie),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawozdanie sporządzone przez studenta, wyjaśniające na czym polegała wykonywana praca, obszerność raportu: 1-2 strona formatu A4) (do pobrania: Raport)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: Ocena praktykanta).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczny termin dostarczenia kompletu dokumentów umożliwiających uznanie pracy zawodowej w poczet praktyki to dzień 23 października 2026 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do uznania stażu zawodowego w poczet praktyki powyższe zasady stosuje się odpowiednio.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Praktyka nieobowiązkowa:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Praktyka nieobowiązkowa:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykę mogą odbyć również studenci studiów jednolitych magisterskich oraz studenci studiów drugiego stopnia, na wniosek studenta, po uzyskaniu zgody Prodziekana ds. Kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do praktyki nieobowiązkowej stosuje się odpowiednio zasady określone w procedurze praktyki obowiązkowej, opisane w części I pkt 1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dodatkowe dokumenty do pobrania:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzenie w sprawie zasad organizacji i zaliczania praktyk dla studentów Politechniki Rzeszowskiej nr 39/2021 z dnia 7 kwietnia 2021r",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uchwała nr 52/2019 Senatu PRz z dnia 27 czerwca 2019r. w sprawie przyjęcia Regulaminu studiów wyższych w Politechnice Rzeszowskiej (paragraf 41)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Bezpieczeństwo wewnętrzne (I st.)\nSzanowni Państwo,\nOd 17.04.2022 r. nie będzie przedłużona umowa na ubezpieczenie Państwa od NNW. Jeżeli zakład pracy, który przyjmuje Państwa na praktykę będzie wymagał ubezpieczenia NNW, proszę ubezpieczyć się we własnym zakresie.\nOd tego momentu nie jest zatem wymagane wypełnianie i dołączanie do maila zał. nr 8 - Wniosek o ubezpieczenie (dot. KROKU 3) poniższej procedury.\n(stan na dzień 29 marca 2022 r.)\nKierownicy Praktyk na kierunku \"Bezpieczeństwo wewnętrzne\", I stopień\ndr inż. Marek Kiczek (cykl kształcenia 2023/24 oraz 2025/26)\ne-mail: mkiczek@prz.edu.pl\nTerminy dyżurów znajdują się w linku poniżej:\nterminy konsultacji\ndr Beata Szetela (cykl kształcenia 2024/25)\ne-mail: beata@prz.edu.pl\nTerminy dyżurów znajdują się w linku poniżej:\nterminy konsultacji\nUprzejmie informuję, że w budynku S (przy portierni) znajduje się skrzynka, do której można wrzucać dokumenty dot. praktyk. Proszę je umieszczać w papierowych teczkach, które należy opisać zgodnie ze wzorem:\nImię Nazwisko: (Jan Kowalski)\nKierunek studiów: (Bezpieczeństwo wewnętrzne)\nStopień studiów: (I stopień)\nRodzaj studiów: (stacjonarne/niestacjonarne)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Cykl kształcenia: (należy podać rok rozpoczęcia studiów; Studenci obecnego roku I-go wpisują \"2025; Studenci roku II-go wpisują \"2024\"; Studenci obecnego roku III-go wpisują \"2023\").\nNazwisko właściwego Kierownika praktyk (Szetela lub Kiczek)\nPRAKTYKA OBOWIĄZKOWA NA STUDIACH I-go STOPNIA (STACJONARNYCH I NIESTACJONARNYCH):\nDo odbycia praktyki studenckiej są zobowiązani wszyscy studenci studiów pierwszego stopnia (stacjonarnych i niestacjonarnych).\nPraktyka trwa 6 miesięcy, tj.120 dni roboczych i jest rozliczana po III, V i VI semestrze studiów. Praktyka powinna być realizowana w trzech etapach:\nEtap I – nie mniej niż 20 dni roboczych (tj. co najmniej 120 godzin) w terminie od 1 lipca br. do 25 września br. (wakacje po II-im semestrze)\nEtap II – 20 dni roboczych (tj. co najmniej 120 godzin) w terminie od 1 lipca roku następnego r. do 30 września następnego r. (łącznie po dwóch etapach nie mniej niż 40 dni)\nEtap III – 80 dni roboczych (tj. co najmniej 480 godzin) w trakcie VI semestru studiów.\nZachęcamy do tego aby w dwóch pierwszych etapach praktyki zrealizować więcej niż wymagane minimum, po to by w ostatnim etapie nie było problemu ze zrealizowaniem wymaganych dni praktyki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Odbycie praktyki w innych terminach wymaga zgody Dziekana Wydziału.\nPraktyka może być realizowana w szczególności w następujących jednostkach:\njednostki policji;\njednostki Państwowej Straży Pożarnej;\njednostki straży gminnej (miejskiej);\njednostki straży granicznej;\njednostki obrony cywilnej;\njednostki wojskowe;\njednostki zarządzania kryzysowego;\nsłużby ochrony osób i mienia;\ninne podmioty realizujące zadania z zakresu ochrony bezpieczeństwa.\nI. Praktyka obowiązkowa na studiach I-go stopnia (stacjonarnych i niestacjonarnych):\n1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki\nPoniżej znajduje się szczegółowa instrukcja krok po kroku dla studentów mających odbyć praktyki.\nKROK 1\nStudent zapoznaje się z dokumentem „Cele i ramowy program praktyk studenckich na kierunku Bezpieczeństwo wewnętrzne”. Proszę zwrócić uwagę na zakres, jaki ma obejmować praktyka.\nKROK 2",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Student dokonuje wyboru miejsca, w którym będzie odbywał praktyki. Wyboru należy dokonać samodzielnie, przy czym należy zwrócić uwagę czy w jednostce przyjmującej na praktyki istnieje możliwość realizacji efektów uczenia się, które są opisane w dokumencie \"Cele i ramowy program praktyk studenckich na kierunku Bezpieczeństwo wewnętrzne\". Jeżeli student posiada wątpliwości co do wybranej przez siebie jednostki, w której zamierza odbyć praktykę, powinien skontaktować się osobiście lub e-mailowo z Kierownikiem Praktyk Studenckich.\nKROK 3\nStudent wypełnia i przesyła e-mailowo (UWAGA! Obowiązkowy tytuł e-maila: PRAK_BW_STAC/NIESTAC_OBOW/NIEOBOW_ROK_I/II/III_NAZWISKO I IMIĘ\nUWAGA!!!\nKategorycznie wymagane jest aby maile wysyłane były z kont uczelnianych *****@stud.prz.edu.pl. Maile z innych kont są traktowane jako spam i nie będą rozpatrywane\nnp. PRAK_BW_STAC_OBOW_ROK_I_JAN KOWALSKI) na adres: mkiczek@prz.edu.pl (dotyczy studentów którzy rozpoczęli studia w roku 2023 i 2025) lub beata@prz.edu.pl (dotyczy studentów którzy rozpoczęli studia w roku 2024) Kierownikowi Praktyk Studenckich następujące dokumenty:\nwypełniony druk skierowania (do pobrania: Zał 1 - Skierowanie - nowe,);",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "wypełniony druk oświadczenia (do pobrania: Zał 2 - Oświadczenie - nowe);\nwypełniony druk umowy (do pobrania: Zał 3 - Umowa - nowa);\ninformację o praktykancie do tabeli zbiorczej (do pobrania: BW_Informacja o praktykancie; sposób wypełnienia tabeli – wzór);\nOstateczny termin nadsyłania wymienionych dokumentów to 5 dni roboczych przed planowanym terminem rozpoczęcia praktyki, nie później jednak niż 29 maja 2026 roku. (dot. etapów I i II realizowanych na wakacjach)\nJeżeli praktyka będzie się odbywać w trakcie trwania semestru student powinien złożyć podanie do Prodziekana ds. Nauczania o wyrażenie zgody na wcześniejsze odbycie praktyki (do pobrania - wzór). W trakcie trwania semestru praktyka może się odbywać najwyżej 2 dni w tygodniu!\nKROK 4\nOpiekun sprawdza nadesłane dokumenty i w razie wątpliwości lub błędnego wypełnienia odsyła Studentowi.\nJeżeli dokumenty wypełnione są poprawnie Opiekun nadaje umowie numer i odsyła studentowi drogą mailową ostateczną wersję umowy, skierowania, oświadczenia.\nPo otrzymaniu od Opiekuna maila z dokumentami, Student drukuje umowę w 3 egzemplarzach (dwustronnie!!!) skierowanie (1 egzemplarz), oświadczenie (1 egzemplarz).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Każdy z 3 egzemplarzy umowy podpisuje Student i uprawniony przedstawiciel zakładu pracy.\nOświadczenie podpisuje przedstawiciel zakładu pracy.\nPo podpisaniu Student przesyła wszystkie 3 egzemplarze umowy, skierowanie i oświadczenie wraz z zaadresowaną na swój adres korespondencyjny kopertą zwrotną (w formacie A4 bez znaczka), pocztą na adres:\ndr inż. Marek Kiczek (cykl kształcenia 2023/24 oraz 2025/26) lub dr Beata Szetela (cykl kształcenia 2024/25) , Wydział Zarządzania, Al. Powstańców Warszawy 10, bud. S, 35-959 Rzeszów z dopiskiem \"Praktyki\" oraz roku, kierunku i stopnia studiów (patrz => wzór na górze strony) .\nIstnieje także możliwość bezpośredniego dostarczenia wymaganych dokumentów do skrzynki przy portierni w budynku S.\nPo podpisaniu dokumentów przez Kierownika Praktyk, Student otrzymuje pocztą 2 egzemplarze umowy oraz podpisane skierowanie (przypominamy o dołączenie przy składaniu dokumentów zaadresowanej koperty). Jeden egzemplarz umowy jest dla Studenta, a drugi dla Pracodawcy.\nStudent może rozpocząć praktykę dopiero po otrzymaniu przez Opiekuna oświadczenia i umowy podpisanej przez Studenta i Pracodawcę.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Przy ustalaniu początku odbywania praktyk proszę uwzględnić czas trwania opisanej procedury (około 10 dni).\nKROK 5\nStudent odbywa praktykę. Kierownik Praktyk Studenckich przeprowadzają kontrolę przebiegu praktyk. W przypadku nieuzasadnionej nieobecności studenta na praktykach może ona zostać niezaliczona!\nKROK 6\nPo zakończeniu praktyki programowej w celu jej zaliczenia student przedkłada Kierownikowi Praktyk Studenckich w godzinach jego dyżuru, do 23 października 2026 roku wypełnione następujące dokumenty (oprawione w koszulkę):\nzaświadczenie o odbyciu praktyki wystawione przez podmiot, w którym odbywała się praktyka (do pobrania: BW_zaswiadczenie o odbyciu praktyki (nowe)),\nraport z przebiegu praktyki (sporządza student, raport powinien wskazywać w jakich jednostkach podmiotu odbywała się praktyka, jakie zadania były wykonywane w trakcie praktyki, obszerność raportu: 1-2 strona formatu A4) (do pobrania: BW_raport),\nocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: BW_Ocena praktykanta (nowa)).\nKROK 7",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "Na podstawie przedłożonych dokumentów i rozmowy ze studentem Kierownik Praktyk Studenckich dokonuje oceny, którą wprowadza do systemu USOS na koniec 3 i 5 semestru.\n1.2. Uznanie pracy zawodowej/stażu w poczet praktyki\nUbiegając się o uznanie pracy zawodowej w poczet praktyki student ma obowiązek udokumentować doświadczenie zawodowe, przy czym:\ndoświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki;\ndoświadczenie zawodowe powinno być zdobyte w trakcie trwania studiów na danym kierunku poziomie i profilu, licząc od dnia ich rozpoczęcia.\nO uznanie pracy zawodowej w poczet praktyki mogą ubiegać się studenci, którzy uzyskali umiejętności praktyczne w związku ze świadczeniem pracy pod warunkiem zgodności wykonywanej pracy z profilem kształcenia na kierunku Bezpieczeństwo wewnętrzne. W przypadku odmowy uznania pracy zawodowej w poczet praktyki student powinien odbyć praktykę na zasadach ogólnych. Zgodę na uznania pracy zawodowej w poczet praktyki wyraża Prodziekan ds. Kształcenia na wniosek studenta. Studenci, którzy odbywali praktykę w liceach i technikach nie mogą się starać o jej zaliczenie jako praktyki programowej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "Wniosek o uznanie pracy zawodowej w poczet praktyk wraz z oświadczeniem (o którym mowa poniżej) należy składać do dziekana za pośrednictwem kierownika praktyk dla kierunku nie później niż na dwa tygodnie przed planowanym terminem realizacji praktyki, zaś informację o takim sposobie realizacji praktyki należy mailowo przedstawić kierownikowi praktyk do 31 maja (termin ostateczny!).\nDokumenty, wymagane w związku z ubieganiem się o zaliczenie pracy zawodowej w poczet praktyki:\nwniosek do Prodziekan ds. Kształcenia o uznania pracy zawodowej w poczet praktyk (do pobrania – wzór)\noświadczenie w sprawie możliwości osiągnięcia efektów uczenia się w związku z wykonywaną pracą (do pobrania - oświadczenie):\nzaświadczenie o odbyciu praktyki w ramach wykonywanej pracy zawodowej (do pobrania – zaświadczenie),\nsprawozdanie sporządzone przez studenta, wyjaśniające na czym polegała wykonywana praca, obszerność raportu: 1-2 strona formatu A4) (do pobrania: Raport)\nocena praktykanta; oceny dokonuje opiekun studenta z jednostki, w której odbywa praktykę, co powinno zostać poświadczone podpisem i pieczęcią imienną lub jednostki (do pobrania: Ocena praktykanta).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "Ostateczny termin dostarczenia kompletu dokumentów umożliwiających uznanie pracy zawodowej w poczet praktyki to dzień 23 października 2026 r.\nDo uznania stażu zawodowego w poczet praktyki powyższe zasady stosuje się odpowiednio.\nII. Praktyka nieobowiązkowa:\n2. Praktyka nieobowiązkowa:\nPraktykę mogą odbyć również studenci studiów jednolitych magisterskich oraz studenci studiów drugiego stopnia, na wniosek studenta, po uzyskaniu zgody Prodziekana ds. Kształcenia.\nDo praktyki nieobowiązkowej stosuje się odpowiednio zasady określone w procedurze praktyki obowiązkowej, opisane w części I pkt 1.1. Instrukcja \"krok po kroku\" dla studentów odbywających praktyki.\nDodatkowe dokumenty do pobrania:\nZarządzenie w sprawie zasad organizacji i zaliczania praktyk dla studentów Politechniki Rzeszowskiej nr 39/2021 z dnia 7 kwietnia 2021r\nUchwała nr 52/2019 Senatu PRz z dnia 27 czerwca 2019r. w sprawie przyjęcia Regulaminu studiów wyższych w Politechnice Rzeszowskiej (paragraf 41)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

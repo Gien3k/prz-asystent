@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmiot Drzewa decyzyjne i kto prowadzi przedmiot Python?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"drzewa decyzyjne\"}, {\"co\": \"kto_prowadzi\", \"przedmiot\": \"pythona\"}]}", "prompt_tokens": 6057, "completion_tokens": 103, "finish_reason": "stop"}

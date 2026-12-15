@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzi dr Paskziewicz w tym semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr Paskziewicz\", \"okres\": \"teraz\"}]}", "prompt_tokens": 7003, "completion_tokens": 77, "finish_reason": "stop"}

@@ -1,0 +1,76 @@
+{
+ "document": "wynagrodzenie-profesora/DU-2018-1838",
+ "work": "wynagrodzenie-profesora",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "DZIENNIK USTAW",
+    "RZECZYPOSPOLITEJ POLSKIEJ",
+    "Warszawa, dnia 27 września 2018 r.",
+    "Poz. 1838",
+    "ROZPORZĄDZENIE",
+    "MINISTRA NAUKI I SZKOLNICTWA WYŻSZEGO1)",
+    "z dnia 25 września 2018 r.",
+    "w sprawie wysokości minimalnego miesięcznego wynagrodzenia zasadniczego dla profesora w uczelni publicznej",
+    "Na podstawie art. 137 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U.",
+    "poz. 1668) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wysokość minimalnego miesięcznego wynagrodzenia zasadniczego dla profesora w uczelni publicznej wynosi 6410,00 zł.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Rozporządzenie wchodzi w życie z dniem 1 października 2018 r.2) Minister Nauki i Szkolnictwa Wyższego: wz. P. Müller",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Wysokość minimalnego miesięcznego wynagrodzenia zasadniczego dla profesora w uczelni publicznej wynosi 6410,00 zł.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Rozporządzenie wchodzi w życie z dniem 1 października 2018 r.2) Minister Nauki i Szkolnictwa Wyższego: wz. P. Müller",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

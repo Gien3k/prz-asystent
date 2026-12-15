@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzą Paszkiewicz i Strzałka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"Paszkiewicz\"}, {\"co\": \"zajecia_osoby\", \"osoba\": \"Strzałka\"}]}", "prompt_tokens": 4805, "completion_tokens": 88, "finish_reason": "stop"}

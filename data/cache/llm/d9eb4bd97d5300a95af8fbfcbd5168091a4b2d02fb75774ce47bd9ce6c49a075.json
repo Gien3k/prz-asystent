@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmiot Bazy danych na kierunku Informatyka I stopnia?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"bazki\", \"kierunek\": \"informatyce\", \"stopien\": \"I\"}]}", "prompt_tokens": 7063, "completion_tokens": 91, "finish_reason": "stop"}

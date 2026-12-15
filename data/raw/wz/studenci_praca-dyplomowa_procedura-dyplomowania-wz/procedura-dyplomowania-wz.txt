@@ -1,0 +1,118 @@
+Procedura dyplomowania
+Procedura dyplomowania na Wydziale Zarządzania
+Procedura dyplomowania na Wydziale Zarządzania
+Podstawowe pojęcia
+§ 1
+APD – Archiwum Prac Dyplomowych (https://apd.prz.edu.pl).
+JSA – Jednolity System Antyplagiatowy.
+Koordynator systemu antyplagiatowego.
+Koordynator ds. weryfikacji raportów antyplagiatowych.
+Praca dyplomowa – praca magisterska, praca licencjacka lub praca inżynierska.
+Narzędzia GenAI – Narzędzia generatywnej sztucznej inteligencji, systemy oparte na modelach uczenia maszynowego, które mogą generować tekst, kod, obrazy i inne treści.
+Koordynator ds. systemu antyplagiatowego
+§ 2
+Na Wydziale Zarządzania powołuje się Koordynatora ds. systemu antyplagiatowego.
+Koordynatorem ds. systemu antyplagiatowego jest mgr inż. Witold Mazur, witekmaz@prz.edu.pl.
+Do zadań Koordynatora należy:
+kontrola poprawności umieszczenia pracy w systemie APD,
+formalna kontrola poprawności pracy,
+informowanie Dziekana i Koordynatora ds. weryfikacji raportów antyplagiatowych o przekroczeniu przez pracę dyplomową współczynników podobieństwa,
+sporządzanie raportu ze sprawdzania prac w systemie antyplagiatowym.
+Koordynator ds. weryfikacji raportów antypalgiatowych
+§ 3
+Na Wydziale Zarządzania powołuje się Koordynatora ds. weryfikacji raportów antyplagiatowych.
+Koordynatorem ds. weryfikacji raportów antyplagiatowych jest dr hab. Marta Pomykała prof. PRz.
+Do zadań Koordynatora należy:
+współpraca z Prodziekanem ds. Kształcenia w zakresie procedury antyplagiatowej,
+podejmowanie działań informacyjnych i szkoleniowych,
+weryfikacja raportów antyplagiatowych,
+kontrola ustawień JSA na Wydziale Zarządzania,
+opracowywanie zawiadomień do Rektora w sytuacji określonej w § 18.
+Wymagania dotyczące pracy
+§ 4
+Wymagania dotyczące w szczególności: formy, układu, treści oraz minimalnej liczby stron zostały określone w obowiązujących na Wydziale Zarządzania Wymogach dotyczących redakcji prac dyplomowych dostępnych na stronie Wydziału Zarządzania (https://wz.prz.edu.pl/studenci/praca-dyplomowa/wytyczne-pisania-prac-dyplomowych).
+Do obowiązków promotora w procesie dyplomowania należy:
+opieka merytoryczna nad pracą,
+sprawdzanie zgodności pracy z wymaganiami merytorycznymi i formalnymi określonymi przez uczelnię,
+weryfikacja samodzielności i oryginalności pracy,
+analiza raportu z JSA i podjęcie decyzji o dopuszczeniu pracy do dalszego procesu dyplomowania,
+zatwierdzenie pracy i wyrażenie zgody na umieszczenie pracy w APD,
+Przygotowanie recenzji oraz udział w obronie pracy dyplomowej.
+Przed umieszczeniem pracy dyplomowej w systemie APD Promotor może wielokrotnie poddać pracę weryfikacji antyplagiatowej za pomocą indywidualnego konta w JSA.
+Zasady korzystania przez studenta w pracy z narzędzi GenAl
+§ 5
+Praca dyplomowa musi być wynikiem samodzielnej pracy studenta, a treści generowane przez AI nie mogą zastępować wkładu merytorycznego studenta, a jedynie go wspomagać.
+Promotor ocenia czy student właściwie wykorzystał narzędzia GenAI i czy nie zastąpiły one jego własnego wkładu intelektualnego.
+Student ponosi pełną odpowiedzialność za poprawność, rzetelność oraz oryginalność treści zawartych w pracy, niezależnie od zastosowania narzędzi GenAI.
+Student ma obowiązek wskazać w pracy, czy i w jakim zakresie korzystał z narzędzi GenAI. Wzór oświadczenia zawierającego wykaz obszarów i narzędzi GenAI wykorzystanych w pracy znajduje się w załączniku nr 2.
+Umieszczenie pracy dyplomowej w systemie APD
+§ 6
+Student umieszcza swoją pracę dyplomową w systemie APD po uzgodnieniu jej ostatecznej treści z Promotorem, nie później niż 7 dni przed planowanym terminem obrony.
+Umieszczenie pracy w systemie APD oznacza uzupełnienie danych w postaci: tytuł pracy, streszczenie, słowa kluczowe w j. polskim i j. angielskim, treść pracy (załączenie pliku na stronie). Żadne z pól nie może zostać pominięte.
+Plik z pracą musi mieć jeden z formatów: .doc, .docx, .odt lub .rtf. Wielkość pliku nie może przekraczać 20 MB.
+Nazwa pliku z pracą musi zawierać: nazwisko i imię Studenta, numer indeksu oraz typ pracy. Nazwa pliku musi być zgodna z jednym ze wzorów:
+Kowalska_Joanna_nr indeksu_mgr
+Kowal_Tomasz_nr indeksu_lic
+Nowak_Mateusz_nr indeksu_inż.
+Sprawdzenie poprawności umieszczonej pracy
+§ 7
+Promotor sprawdza poprawność pracy niezwłocznie po otrzymaniu maila z systemu APD o umieszczeniu pracy przez Studenta.
+Sprawdzenie poprawności pracy obejmuje weryfikację kompletności i poprawności danych umieszczonych w systemie APD.
+W przypadku stwierdzenia braków lub błędów (np. zła nazwa pliku, brak wszystkich wymaganych danych – tj. tytuł pracy, streszczenie, słowa kluczowe w j. pol. i j. ang., treść pracy), Promotor odsyła pracę Studentowi do poprawy za pomocą systemu APD.
+§ 8
+W przypadku stwierdzenia poprawności pracy, Promotor przesyła Koordynatorowi ds. systemu antyplagiatowego e-mail z informacją, że wskazana praca jest gotowa do sprawdzenia w systemie antyplagiatowym.
+Temat e-maila powinien przybrać taką samą postać, jak nazwa pliku z pracą.
+§ 9
+Koordynator ds. systemu antyplagiatowego weryfikuje poprawność umieszczenia w systemie APD pracy, a w przypadku jakichkolwiek braków przesyła Promotorowi e-mail z informacją o konieczności ich uzupełnienia.
+Promotor zobowiązuje Studenta do wprowadzenia wymaganych poprawek i ponownego umieszczenia pracy dyplomowej w systemie APD (zgodnie z §6).
+Student przed zamieszczeniem poprawionego pliku, usuwa stary plik.
+§ 10
+W przypadku stwierdzenia poprawności umieszczenia pracy w systemie APD, Koordynator ds. systemu antyplagiatowego przesyła e-mailem informację o możliwości rozpoczęcia badania antyplagiatowego.
+Sprawdzenie pracy w systemie antyplagiatowym
+§ 11
+Badanie antyplagiatowe pracy w JSA za pomocą systemu APD jest badaniem ostatecznym i jest przeprowadzane tylko jeden raz.
+Po otrzymaniu e-maila z informacją o wygenerowaniu raportu, Promotor zapoznaje się z raportem ogólnym i generuje raport szczegółowy.
+Promotor analizuje współczynniki określone w sekcji Statystyka oraz Procentowy Rozmiar Podobieństwa (PRP), w celu ustalenia czy praca jest samodzielna (w szczególności: czy nie zawiera niedozwolonych modyfikacji w tekście oraz czy nie zawiera nadmiernej liczby zapożyczeń).
+PRP ustalony dla fraz o długości co najmniej 20 wyrazów, nie powinien przekraczać 20%.
+§ 12
+Uznając pracę za poprawną zgodnie z zasadami określonymi w § 11 ust. 3 i 4 Promotor kolejno: zatwierdza raport antyplagiatowy w APD, drukuje raport ogólny i wypełnia sekcję „Wnioski”.
+Podpisany przez Promotora raport ogólny należy dostarczyć do Dziekanatu przed obroną.
+Dopuszczenie pracy do obrony
+§ 13
+Dziekan dopuszcza pracę do obrony na wniosek Promotora.
+Przed dopuszczeniem pracy do obrony, Dziekan może żądać sporządzenia szczegółowego uzasadnienia wniosku przez Promotora.
+Dziekan może odmówić dopuszczenia pracy do obrony, jeżeli praca budzi uzasadnione wątpliwości co do jej samodzielności lub gdy przekroczono poziom PRP ustalony w § 11 ust. 4.
+Przygotowanie pracy do obrony
+§ 14
+Po zatwierdzeniu raportu, Promotor akceptuje pracę w systemie APD.
+§ 15
+Po akceptacji pracy przez Promotora, system APD wysyła do Promotora oraz Recenzenta e-mail z informacją o konieczności przygotowania recenzji pracy. Recenzje pracy należy sporządzić niezwłocznie.
+Przygotowanie recenzji odbywa się poprzez wypełnienie wszystkich pól formularza recenzji w systemie APD.
+§ 16
+Po otrzymaniu e-maila z systemu APD z informacją, że obie recenzje zostały wystawione, Promotor ostatecznie zatwierdza pracę w systemie APD.
+Niezatwierdzenie pracy przez Promotora w systemie APD uniemożliwia dopuszczenie tej pracy do obrony.
+Po ostatecznym zatwierdzeniu pracy w systemie APD, Dziekan wyznacza termin obrony,
+Konsekwencje przekroczenia współczynników podobieństwa
+§ 17
+W przypadku odmowy dopuszczenia pracy do obrony przez Dziekana zgodnie a § 13 ust. 3, Student może zostać dopuszczony do egzaminu dyplomowego wyłącznie po przygotowaniu pracy na nowy, zaakceptowany przez Promotora temat. Nowy temat musi być całkowicie odmienny od poprzedniego, co oznacza konieczność rozwiązania innego problemu badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki badawczej pracy. Temat nowej pracy zatwierdza Dziekan.
+Formularz zgłoszenia nowego tematu pracy określa załącznik nr 1.
+Nowa praca może być wysłana do systemu antyplagiatowego nie wcześniej niż po upływie 6 tygodni od daty otrzymania negatywnego raportu.
+W przypadku określonym w ust. 1 Promotor zatwierdza raport w APD, a do Dziekanatu przekazuje podpisany egzemplarz.
+§ 18
+W przypadku, gdy zachodzi obawa przypisania sobie przez Studenta autorstwa istotnego fragmentu lub innych elementów cudzego utworu (plagiat) Dziekan kieruje zawiadomienie do Rektora w celu rozpatrzenia sprawy w trybie art. 312 ust. 3 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie wyższym i nauce (Dz.U. z 2018 r. poz. 1668 ze zm.).
+Obowiązek sprawozdawczy
+§ 19
+Po zakończeniu roku akademickiego Koordynator ds. systemu antyplagiatowego sporządza raport ze sprawdzania prac za pomocą systemu antyplagiatowego.
+Raport powinien zawierać informacje o:
+liczbie sprawdzonych prac,
+liczbie prac, w których przekroczono dopuszczalne współczynniki podobieństwa,
+podjętych działaniach wobec Studentów.
+Do 30 października Koordynator ds. systemu antyplagiatowego przekazuje raport Dziekanowi oraz Wydziałowej Komisji ds. Zapewnienia Jakości Kształcenia.
+Wydziałowa Komisja ds. Zapewnienia Jakości Kształcenia przekazuje wyniki raportu Uczelnianej Komisji ds. Zapewnienia Jakości Kształcenia PRz.
+Postanowienia końcowe
+§ 20
+Szczegółowe informacje dotyczące JSA można uzyskać na stronie https://jsa.opi.org.pl.
+Pliki do pobrania
+Procedura dyplomowania (42.66 KB, docx)
+Załącznik nr 1 - Karta przydziału nowego tematu pracy (15.86 KB, docx)
+Załącznik nr 2 - Wykaz obszarów i narzędzi GenAI wykorzystanych przez autora (26.16 KB, docx)

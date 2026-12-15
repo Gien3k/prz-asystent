@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba pyta o coś, co nie zostało wcześniej pokazane lub omówione.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"to\"}]}", "prompt_tokens": 7028, "completion_tokens": 63, "finish_reason": "stop"}

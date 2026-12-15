@@ -1,0 +1,214 @@
+{
+ "document": "dyplom-wbisia/wykaz-dokumentow-skladanych-przed-obrona-pracy-dyplomowej",
+ "work": "dyplom-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykaz dokumentów składanych przed obroną pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student jest zobowiązany złożyć pracę dyplomową nie później niż do końca sesji poprawkowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student wypełnia w formie elektronicznej w systemie Archiwum Prac Dyplomowych (APD; apd.prz.edu.pl) oświadczenie o samodzielności wykonania pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student składa pracę dyplomową tylko w formie elektronicznej w systemie APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student wprowadza elektroniczną wersję pracy (w formatach preferowany pdf lub doc lub docx lub odt lub rtf ) do Archiwum Prac Dyplomowych (APD) https://apd.prz.edu.pl/ wybierając w APD rodzaj pliku \"Praca\", oraz załączniki związanie z pracą (rysunki, koniecznie plakat jako załącznik PDF, modele obliczeniowe itp.) wybierając w APD rodzaj pliku \"Inny\" (o dopuszczalnych formatach pdf, zip, doc, docx, rtf, odt).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzenia za pomocą systemu antyplagiatowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun pracy na podstawie raportu podobieństwa podejmuje decyzję o dopuszczeniu pracy do obrony. Opiekun drukuje raport ogólny z systemu antyplagiatowego i podpisuje go.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student składa następujące dokumenty w wersji papierowej w Dziekanacie:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podpisany przez Promotora wydruk raportu ogólnego z systemu antyplagiatowego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o wydanie dyplomu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jeżeli studia zostały rozpoczęte do cyklu 2018/19-L potwierdzenie wpłaty za dyplom: 60 zł (oryginał i dwa odpisy w języku polskim z suplementami) lub 60 zł + 40 zł (dwa osobne przelewy - jeden za oryginał i odpis w języku polskim i drugi za odpis w języku obcym z suplementami).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłatę należy uiścić na indywidualny numer konta bankowego. Numer dostępny jest po zalogowaniu się w USOSWeb (zakładka: dla studentów/płatności).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jeżeli studia zostały rozpoczęte/wznowione od cyklu 2019/20-Z lub wpłata za dyplom nie jest wymagana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nr kont do wpłat na systemie USOS.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opcjonalnie Student przygotowuje Wykaz osiągnięć, które można podać celem ich umieszczenia w suplemencie ukończenia studiów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "należy zadbać o możliwość poprawnego uzupełnienia elektronicznej karty obiegowej (brak zaległości w bibliotece PRz). Na PRz obowiązuje elektroniczna karta obiegowa (zarządzenie Rektora nr 108/2021 z dnia 17 listopada 2021). Elektroniczną obiegówkę wystawia pracownik dziekanatu najwcześniej w dniu przesłania wszystkich wymaganych dokumentów. Stan obiegówki można sprawdzić na stronie USOSWeb po zalogowaniu się (Zakładki: \"DLA WSZYSTKICH\" -> \"OBIEGÓWKI\").",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Wykaz dokumentów składanych przed obroną pracy dyplomowej\nStudent jest zobowiązany złożyć pracę dyplomową nie później niż do końca sesji poprawkowej.\nStudent wypełnia w formie elektronicznej w systemie Archiwum Prac Dyplomowych (APD; apd.prz.edu.pl) oświadczenie o samodzielności wykonania pracy dyplomowej.\nStudent składa pracę dyplomową tylko w formie elektronicznej w systemie APD.\nStudent wprowadza elektroniczną wersję pracy (w formatach preferowany pdf lub doc lub docx lub odt lub rtf ) do Archiwum Prac Dyplomowych (APD) https://apd.prz.edu.pl/ wybierając w APD rodzaj pliku \"Praca\", oraz załączniki związanie z pracą (rysunki, koniecznie plakat jako załącznik PDF, modele obliczeniowe itp.) wybierając w APD rodzaj pliku \"Inny\" (o dopuszczalnych formatach pdf, zip, doc, docx, rtf, odt).\nOpiekun pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzenia za pomocą systemu antyplagiatowego.\nOpiekun pracy na podstawie raportu podobieństwa podejmuje decyzję o dopuszczeniu pracy do obrony. Opiekun drukuje raport ogólny z systemu antyplagiatowego i podpisuje go.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Student składa następujące dokumenty w wersji papierowej w Dziekanacie:\npodpisany przez Promotora wydruk raportu ogólnego z systemu antyplagiatowego\nWniosek o wydanie dyplomu\njeżeli studia zostały rozpoczęte do cyklu 2018/19-L potwierdzenie wpłaty za dyplom: 60 zł (oryginał i dwa odpisy w języku polskim z suplementami) lub 60 zł + 40 zł (dwa osobne przelewy - jeden za oryginał i odpis w języku polskim i drugi za odpis w języku obcym z suplementami).\nOpłatę należy uiścić na indywidualny numer konta bankowego. Numer dostępny jest po zalogowaniu się w USOSWeb (zakładka: dla studentów/płatności).\njeżeli studia zostały rozpoczęte/wznowione od cyklu 2019/20-Z lub wpłata za dyplom nie jest wymagana\nNr kont do wpłat na systemie USOS.\nopcjonalnie Student przygotowuje Wykaz osiągnięć, które można podać celem ich umieszczenia w suplemencie ukończenia studiów",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "należy zadbać o możliwość poprawnego uzupełnienia elektronicznej karty obiegowej (brak zaległości w bibliotece PRz). Na PRz obowiązuje elektroniczna karta obiegowa (zarządzenie Rektora nr 108/2021 z dnia 17 listopada 2021). Elektroniczną obiegówkę wystawia pracownik dziekanatu najwcześniej w dniu przesłania wszystkich wymaganych dokumentów. Stan obiegówki można sprawdzić na stronie USOSWeb po zalogowaniu się (Zakładki: \"DLA WSZYSTKICH\" -> \"OBIEGÓWKI\").",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

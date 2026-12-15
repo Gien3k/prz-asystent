@@ -1,0 +1,5155 @@
+{
+ "document": "regulamin-szkoly-doktorskiej/uch_22_2022_regulamin_szkoly_doktorskiej_od_01_10_2022",
+ "work": "regulamin-szkoly-doktorskiej",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "akt",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Uchwała Nr 22/2022",
+    "Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "z dnia 28 kwietnia 2022 r.",
+    "w sprawie przyjęcia Regulaminu Szkoły Doktorskiej Nauk InżynieryjnoTechnicznych na Politechnice Rzeszowskiej.",
+    "Na podstawie art. 205 ust. 1 i 2 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2022 r. poz. 574 z późn. zm.) Senat Politechniki",
+    "Rzeszowskiej im. Ignacego Łukasiewicza, uchwala co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Uchwala się Regulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza stanowiący załącznik do niniejszej uchwały, określający szczegółowe zasady organizacji i działania Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej w tym tryb i organizację kształcenia w szkole doktorskiej oraz związane z tym prawa i obowiązki doktorantów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Do spraw wszczętych, a niezakończonych przed dniem wejścia w życie Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza uchwalonego niniejszą uchwałą, stosuje się przepisy dotychczasowe.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Kolegium Szkoły Doktorskiej, o którym mowa w § 4 Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza uchwalonego uchwałą nr 70/2019 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 27 września 2019 r. w sprawie przyjęcia Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej - funkcjonuje do dnia 30 września 2022 r.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Traci moc uchwała nr 70/2019 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 27 września 2019 r. w sprawie przyjęcia Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uchwała wchodzi w życie z dniem 1 października 2022 r. R E K T O R: prof. dr hab. inż. Piotr Koszelnik",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "czesc",
+   "heading": "Załącznik do uchwały nr 22/2022 Senatu",
+   "page": 3,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Rzeszowskiej z dnia 28 kwietnia 2022 r.\nRegulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na\nPolitechnice Rzeszowskiej",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "",
+   "heading": "",
+   "page": 4,
+   "preamble": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora",
+    "pomocniczego",
+    "12",
+    "Przepisy ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Niniejszy Regulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej określa szczegółowe zasady organizacji i działania szkoły doktorskiej, w tym tryb i organizację kształcenia w szkole doktorskiej oraz związane z tym prawa i obowiązki doktorantów.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Regulamin obowiązuje wszystkich doktorantów odbywających kształcenie w szkole doktorskiej, pracowników Uczelni, w tym w szczególności nauczycieli akademickich, oraz inne osoby prowadzące zajęcia dydaktyczne w szkole doktorskiej.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W sprawach dotyczących porządku i trybu odbywania kształcenia nieobjętych przepisami regulaminu decyzje podejmuje Rektor.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W indywidualnych sprawach doktorantów określonych w regulaminie wydawane są decyzje administracyjne oraz rozstrzygnięcia, które nie mają charakteru decyzji administracyjnych.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W przypadku decyzji administracyjnych, o których mowa w ust. 4:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "decyzje administracyjne wydaje Rektor; Rektor może upoważnić kierownika do wydawania decyzji administracyjnych należących do jego kompetencji;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "od decyzji administracyjnych wydanych przez Rektora przysługuje wniosek o ponowne rozpatrzenie sprawy;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "wniosek o ponowne rozpatrzenie sprawy wnosi się na piśmie w terminie 14 dni od dnia doręczenia decyzji administracyjnej;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "jeżeli decyzja administracyjna została wydana z upoważnienia Rektora wniosek o ponowne rozpatrzenie sprawy wnosi się za pośrednictwem kierownika;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "do decyzji administracyjnych i wniosków o ponowne rozpatrzenie sprawy, o których mowa w niniejszym ustępie, stosuje się przepisy kodeksu postępowania administracyjnego.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "W przypadku rozstrzygnięć, o których mowa w ust. 4 niestanowiących decyzji administracyjnych:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "rozstrzygnięcia wydaje kierownik, chyba że postanowienia regulaminu stanowią inaczej;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "od rozstrzygnięć przysługuje odwołanie do prorektora ds. kształcenia, chyba że postanowienia regulaminu stanowią inaczej;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "odwołanie wnosi się na piśmie w terminie 14 dni od dnia doręczenia lub ogłoszenia rozstrzygnięcia, za pośrednictwem kierownika, chyba że postanowienia regulaminu stanowią inaczej;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "od rozstrzygnięć prorektora ds. kształcenia nie przysługuje dalsze odwołanie;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "do rozstrzygnięć i odwołań, o których mowa w niniejszym ustępie, nie stosuje się przepisów kodeksu postępowania administracyjnego.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Użyte w Regulaminie określenia oznaczają:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz.U. z 2022 r., poz. 574 z późn. zm.);",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "Uczelnia – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "Rektor – Rektor Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "regulamin – Regulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "szkoła doktorska – Szkoła Doktorska Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "kierownik – kierownik Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "rada dyscypliny - organ właściwy w sprawach nadawania stopni naukowych w danej dyscyplinie;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "doktorant – osoba kształcąca się w szkole doktorskiej; 10)rada szkoły doktorskiej – ciało opiniodawczo-doradcze działające w szkole doktorskiej; 11)samorząd – Samorząd Doktorantów Politechniki Rzeszowskiej im. Ignacego Łukasiewicza; 12)USOS – Uniwersytecki System Obsługi Studiów – system informatyczny, za pomocą którego jest wspomagana obsługa przebiegu kształcenia; 13)legitymacja doktoranta – elektroniczna karta procesorowa stanowiąca dokument poświadczający status doktoranta.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Szkoła doktorska jest zorganizowaną formą kształcenia doktorantów prowadzącą kształcenie w dyscyplinach naukowych określonych w zarządzeniu Rektora o utworzeniu szkoły doktorskiej.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Szkołą doktorską kieruje kierownik szkoły doktorskiej.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Kierownika powołuje Rektor. Zasady powoływania kierownika szkoły doktorskiej określa Statut.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Powołanie kierownika szkoły doktorskiej wymaga uzgodnienia z samorządem doktorantów. Niezajęcie stanowiska przez samorząd doktorantów w terminie 7 dni od dnia przedłożenia informacji o kandydacie uważa się za wyrażenie zgody.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W sprawach dotyczących szkoły doktorskiej i doktorantów kierownik współpracuje z właściwą radą dyscyplin, kierownikami katedr i zakładów, w których doktoranci realizują badania naukowe oraz osobami sprawującymi opiekę naukową nad doktorantem.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Do obowiązków kierownika należy organizacja i nadzór nad całokształtem funkcjonowania szkoły doktorskiej, w tym nad przebiegiem kształcenia w szkole doktorskiej, w szczególności:",
+      "page": 7,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "organizacja rekrutacji do szkoły doktorskiej;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "nadzór nad realizacją programu kształcenia;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "przygotowanie wykazu kadry dydaktycznej proponowanej do realizacji poszczególnych przedmiotów;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "opracowanie szczegółowego harmonogramu zajęć uwzględniającego poszczególne okresy zaliczeniowe;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "5",
+        "title": "",
+        "text": "powołanie komisji ds. oceny śródokresowej;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "6",
+        "title": "",
+        "text": "przyznawanie stypendiów doktoranckich;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "7",
+        "title": "",
+        "text": "wyrażanie zgody na zmianę indywidualnego planu badawczego;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "8",
+        "title": "",
+        "text": "podejmowanie decyzji we wszystkich sprawach związanych z organizacją i działalnością szkoły doktorskiej będących w jego kompetencji;",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "9",
+        "title": "",
+        "text": "wydawanie decyzji administracyjnych w ramach udzielonego upoważnienia Rektora; 10)uznawanie na wniosek doktoranta uzyskanych osiągnięć w szczególności w trakcie staży, wyjazdów studyjnych i innych, w zakresie w jakim odpowiadają one efektom uczenia się wymaganym w programie kształcenia szkoły doktorskiej; 11)przedłużanie terminu na złożenie rozprawy doktorskiej; 12)wydawanie rozstrzygnięć o zawieszeniu kształcenia; 13)nadzór nad dokumentacją przebiegu kształcenia; 14) przygotowywanie szkoły doktorskiej do ewaluacji z uwzględnieniem kryteriów określonych w ustawie w tym opracowanie raportu samooceny (w języku polskim i języku angielskim) dla Komisji Ewaluacji Nauki; 15)udzielanie wsparcia niepełnosprawnym doktorantom; 16)przygotowywanie i przedkładanie Rektorowi rocznego sprawozdania, zawierającego w szczególności ocenę funkcjonowania szkoły doktorskiej, ewaluacji zajęć, ewaluacji postępów doktorantów i ewaluacji opieki promotorskiej.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Ciałem opiniodawczo-doradczym działającym w szkole doktorskiej jest rada szkoły doktorskiej.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W skład rady szkoły doktorskiej wchodzą:",
+        "page": 8,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "kierownik, jako przewodniczący, który kieruje jej pracami,",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "przewodniczący poszczególnych rad dyscyplin, w ramach których realizowany jest program kształcenia lub osoba wskazana przez przewodniczącego;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "dwóch przedstawicieli doktorantów delegowanych na okres i na zasadach określonych w regulaminie samorządu doktorantów.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Posiedzenia rady szkoły doktorskiej zwołuje jej przewodniczący z własnej inicjatywy lub na wniosek co najmniej dwóch członków złożony przewodniczącemu na piśmie.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Uchwały rady szkoły doktorskiej podejmowane są w głosowaniu jawnym zwykłą większością głosów w obecności co najmniej połowy składu rady.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Do zadań rady szkoły doktorskiej należy w szczególności:",
+        "page": 9,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wyrażanie opinii w sprawie zasad rekrutacji do szkoły doktorskiej lub propozycji zmian do zasad rekrutacji;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "wyrażanie opinii w sprawie programu kształcenia lub propozycji zmian do programu kształcenia;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "wyrażanie opinii w sprawie regulaminu lub zgłaszanie propozycji zmian do regulaminu;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "wyrażanie opinii w sprawie szczegółowych zasad oceny śródokresowej;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "współpraca z kierownikiem w zakresie określania zasad sprawowania opieki promotorskiej i jej ewaluacji;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "wsparcie merytoryczne kierownika w przygotowaniu corocznego sprawozdania dla Rektora, zawierającego w szczególności ocenę funkcjonowania szkoły doktorskiej, ewaluacji zajęć, ewaluacji postępów doktorantów i opieki promotorskiej;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "wykonywanie innych zadań wskazanych przez przewodniczącego rady.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rada szkoły doktorskiej może występować do kierownika z wnioskami dotyczącymi wszystkich spraw szkoły doktorskiej.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Rekrutacja",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rekrutacja do szkoły doktorskiej odbywa się w drodze konkursu na zasadach uchwalonych przez Senat i podanych do wiadomości nie później niż 5 miesięcy przed rozpoczęciem rekrutacji.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przyjęcie do szkoły doktorskiej odbywa się w drodze wpisu na listę doktorantów.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Odmowa przyjęcia do szkoły doktorskiej następuje w drodze decyzji administracyjnej. Od decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wyniki konkursu są jawne.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Jednocześnie można być doktorantem tylko w jednej szkole doktorskiej.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Prawa i obowiązki doktoranta",
+      "text": "",
+      "page": 10,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Osoba przyjęta do szkoły doktorskiej rozpoczyna kształcenie i nabywa prawa doktoranta z chwilą złożenia ślubowania. Treść ślubowania określa Statut.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku, gdy akt ślubowania jest sporządzany w postaci elektronicznej, podpis doktoranta może być zastąpiony potwierdzeniem złożenia ślubowania dokonanym po uwierzytelnieniu tego doktoranta w systemie USOS.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Ślubowanie składa się w terminie ogłoszonym przez kierownika, nie później niż w ciągu 30 dni od rozpoczęcia kształcenia.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Doktorant otrzymuje legitymację doktoranta, która jest dokumentem poświadczającym status doktoranta. Ważność legitymacji doktorant jest zobowiązany potwierdzić co semestr w biurze szkoły doktorskiej.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Legitymacja doktoranta zachowuje ważność do dnia:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "ukończenia kształcenia w szkole doktorskiej;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "zawieszenia w prawach doktoranta;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "skreślenia z listy doktorantów.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant ma prawo do:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "opieki naukowej ze strony promotora lub promotorów albo promotora i promotora pomocniczego;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "korzystania za zgodą kierownika jednostki w szczególności kierownika zakładu lub katedry z pomieszczeń dydaktycznych, urządzeń i innych zasobów Uczelni oraz pomocy ze strony nauczycieli akademickich i administracji Uczelni w zakresie niezbędnym do realizacji programu kształcenia, prowadzenia badań naukowych i przygotowania rozprawy doktorskiej;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "miejsca do pracy i korzystania z zaplecza socjalnego jednostki promotora;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "ubiegania się o uznanie zajęć zaliczonych w innych jednostkach w zakresie, w jakim odpowiadają one efektom uczenia się określonym w programie kształcenia szkoły doktorskiej;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "wliczenia do okresu kształcenia w szkole doktorskiej wyjazdów na staże i stypendia;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "uznania w dorobku naukowym uczestnictwa w krajowych i międzynarodowych seminariach, konferencjach i sympozjach naukowych z zakresu dyscypliny, w której się doktoryzuje i pokrewnych oraz publikowania wyników swojej pracy badawczej;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "ubiegania się o przedłużenie terminu złożenia rozprawy doktorskiej;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "ubiegania się o zawieszenie kształcenia w związku z udokumentowaną sytuacją losową, na zasadach określonych w regulaminie;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "przerw wypoczynkowych w wymiarze nieprzekraczającym 8 tygodni w roku, uzgadnianych z promotorem;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "zwolnienia z obowiązku prowadzenia zajęć dydaktycznych lub uczestniczenia w ich prowadzeniu w przypadku zatrudnienia doktoranta w charakterze nauczyciela akademickiego lub pracownika naukowego, w przypadkach określonych w art. 209 ust. 10 pkt 2 oraz 3 ustawy;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "11",
+            "title": "",
+            "text": "zrzeszania się w organizacjach doktorantów, w szczególności naukowych, artystycznych i sportowych;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "12",
+            "title": "",
+            "text": "działalności w samorządzie doktorantów;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "13",
+            "title": "",
+            "text": "uzyskiwania nagród i wyróżnień na zasadach określonych w odrębnych przepisach;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "14",
+            "title": "",
+            "text": "pobierania stypendium doktoranckiego;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "15",
+            "title": "",
+            "text": "ubezpieczenia społecznego i powszechnego ubezpieczenia zdrowotnego na zasadach określonych w odrębnych przepisach;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "16",
+            "title": "",
+            "text": "ubiegania się o odpłatne zakwaterowanie w domu asystenta lub domu studenckim (także z małżonkiem lub dziećmi) na zasadach określonych w odrębnych przepisach;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "17",
+            "title": "",
+            "text": "ubiegania się o kredyt studencki;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "18",
+            "title": "",
+            "text": "ubiegania się o umorzenie kredytu studenckiego;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "19",
+            "title": "",
+            "text": "otrzymania adresu mailowego.",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant jest zobowiązany w szczególności do:",
+          "page": 11,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "postępowania zgodnie z treścią ślubowania, niniejszym regulaminem oraz przepisami obowiązującymi na Uczelni;",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "realizacji programu kształcenia i indywidualnego planu badawczego;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "terminowego składania przewidzianych w programie kształcenia zaliczeń i egzaminów;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "odbywania przewidzianych w programie kształcenia praktyk zawodowych;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "składania sprawozdania z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej nie później niż do końca letniej sesji poprawkowej;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "prowadzenia działalności naukowej, w tym w szczególności prezentowania wyników aktywności naukowej w formie publikacji oraz wystąpień na konferencjach;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "godnego reprezentowania Uczelni na forum krajowym i międzynarodowym;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "powiadamiania kierownika o opublikowanych artykułach;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "pracy naukowej nad zagadnieniami określonymi w indywidualnym planie badawczym wskazanym przez promotora, jeżeli wymaga tego cel w wymiarze nieprzekraczającym 30 godzin tygodniowo;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "niezwłocznego powiadamiania Uczelni o wszelkich zmianach danych osobowych w tym adresu do korespondencji.",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant nieposiadający stopnia doktora otrzymuje stypendium doktoranckie.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Stypendium doktoranckiego nie otrzymuje doktorant pobierający wynagrodzenie w wysokości co najmniej 150% wysokości stypendium doktoranckiego przysługującego mu zgodnie z ust. 5 z tytułu zatrudnienia w związku z realizacją projektu badawczego, o którym mowa w art. 119 ust. 2 pkt 2 i 3 ustawy przez podmiot prowadzący szkołę doktorską, w której kształci się doktorant, w okresie tego zatrudnienia.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Łączny okres otrzymywania stypendium doktoranckiego w szkołach doktorskich nie może przekroczyć 4 lat.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Do okresu, o którym mowa w ust. 3, nie wlicza się okresu zawieszenia oraz okresu kształcenia w szkole doktorskiej w przypadku, o którym mowa w art. 206 ust. 2 ustawy.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wysokość miesięcznego stypendium doktoranckiego, wynosi co najmniej:",
+          "page": 12,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "37% wynagrodzenia profesora - do miesiąca, w którym została przeprowadzona ocena śródokresowa;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "57% wynagrodzenia profesora - po miesiącu, w którym została przeprowadzona ocena śródokresowa.",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Wysokość stypendium doktoranckiego może zostać zwiększona w zależności od osiągnięć doktoranta, o ile pozwala na to sytuacja finansowa Uczelni. Zwiększone stypendium doktoranckie jest wypłacane na zasadach ustalonych przez Rektora.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W okresie zawieszenia kształcenia do ustalenia wysokości stypendium doktoranckiego stosuje się odpowiednio przepisy dotyczące ustalania zasiłku macierzyńskiego, z tym że przez podstawę wymiaru zasiłku rozumie się wysokość miesięcznego stypendium doktoranckiego, o której mowa w ust. 5, przysługującego w dniu złożenia wniosku o zawieszenie.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Doktorant posiadający orzeczenie o niepełnosprawności, orzeczenie o stopniu niepełnosprawności albo orzeczenie, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, otrzymuje stypendium doktoranckie w wysokości zwiększonej o 30% kwoty wskazanej w ust. 5 pkt 1.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Doktorant, który złożył rozprawę doktorską w terminie wcześniejszym niż termin ukończenia kształcenia przewidziany w programie kształcenia, otrzymuje stypendium doktoranckie do dnia, w którym upływa termin ukończenia kształcenia, jednak nie dłużej niż przez 6 miesięcy. Przepis ust. 3 stosuje się.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant nie może być zatrudniony jako nauczyciel akademicki ani pracownik naukowy. Zakaz nie dotyczy zatrudnienia doktoranta:",
+          "page": 13,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w celu realizacji projektu badawczego, o którym mowa art. 119 ust. 2 pkt 2 i 3 ustawy;",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "po ocenie śródokresowej zakończonej wynikiem pozytywnym, z tym że w przypadku zatrudnienia w wymiarze przekraczającym połowę pełnego wymiaru czasu pracy, wysokość stypendium wynosi 40% wysokości miesięcznego stypendium, o której mowa w § 10 ust. 5 pkt 2;",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "któremu nie przysługuje stypendium doktoranckie.",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego",
+      "text": "",
+      "page": 14,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Opieka naukowa nad przygotowaniem rozprawy doktorskiej jest sprawowana przez promotora lub promotorów albo przez promotora i promotora pomocniczego.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Doktorant niezwłocznie po podjęciu kształcenia składa do rady dyscypliny wniosek o wyznaczenie promotora, wraz ze wskazaniem osoby proponowanej na promotora. Wniosek o wyznaczenie promotora składa się za pośrednictwem kierownika, który przekazuje go niezwłocznie do przewodniczącego właściwej rady dyscypliny.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Promotora lub promotorów wyznacza rada dyscypliny, po ocenie dotyczącej posiadania przez osobę proponowaną na promotora, znaczących osiągnięć w zakresie zagadnień naukowych, których dotyczy proponowana tematyka przyszłej rozprawy doktorskiej oraz innych wymogów wynikających z ustawy.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wniosek, o którym mowa w ust. 2 powinien zawierać:",
+          "page": 14,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "kwestionariusz osobowy kandydata do stopnia doktora wraz z wykazem osiągnięć naukowych, dydaktycznych oraz informacją na temat zatrudnienia;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "proponowaną tematykę pracy;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "deklaracje osoby proponowanej na promotora o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej wraz z oświadczeniem o spełnianiu warunków określonych w ustawie oraz warunku, o którym mowa w § 13 ust. 4;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "wykaz publikacji i prac badawczych proponowanego promotora lub promotorów z okresu ostatnich 5 lat powiązanych z dyscypliną, w której ma być prowadzone postępowanie.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Drugiego promotora można wyznaczyć w szczególności w przypadku:",
+          "page": 14,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "kształcenia w ramach współpracy z inną uczelnią (w tym zagraniczną) lub inną jednostką; drugi promotor wyznaczony zostaje w porozumieniu z właściwym podmiotem współpracującym z Uczelnią;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "interdyscyplinarnego charakteru rozprawy.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Na uzasadniony wniosek promotora rada dyscypliny może wyznaczyć promotora pomocniczego.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Promotora lub promotorów wyznacza się doktorantowi w terminie 3 miesięcy od dnia podjęcia przez niego kształcenia.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 15,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Promotorem może być osoba posiadająca stopień doktora habilitowanego lub tytuł profesora, a promotorem pomocniczym - osoba posiadająca stopień doktora.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Promotorem może być osoba niespełniająca warunków określonych w ust. 1, która jest pracownikiem zagranicznej uczelni lub instytucji naukowej, jeżeli rada dyscypliny uzna, że osoba ta posiada znaczące osiągnięcia w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Promotorem nie może zostać osoba, która w okresie ostatnich 5 lat:",
+          "page": 15,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "była promotorem 4 doktorantów, którzy zostali skreśleni z listy doktorantów z powodu negatywnego wyniku oceny śródokresowej, lub",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "sprawowała opiekę nad przygotowaniem rozprawy przez co najmniej 2 osoby ubiegające się o stopień doktora, które nie uzyskały pozytywnych recenzji, o których mowa w art. 191 ust. 1 ustawy.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Promotor nie może sprawować opieki naukowej nad więcej niż 4 doktorantami. W wyjątkowych przypadkach rada dyscypliny może wyrazić zgodę na większą liczbę doktorantów.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Do obowiązków promotora należy w szczególności:",
+          "page": 15,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "udzielanie doktorantowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej,",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "kontrola i ocena postępu realizacji prac doktoranta w oparciu o plan rozprawy doktorskiej lub indywidualny plan badawczy,",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "współpraca w systematycznym publikowaniu osiągnięć badawczych doktoranta w czasopismach naukowych lub w recenzowanych materiałach z konferencji międzynarodowych, które w roku opublikowania artykułów w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "pomoc doktorantowi w organizacji warsztatu badawczego.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Do obowiązków promotora pomocniczego należy w szczególności:",
+          "page": 15,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "udzielanie doktorantowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej,",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "pomoc doktorantowi w procesie planowania badań, ich realizacji i analizy wyników w czasie przygotowywania rozprawy doktorskiej.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant może złożyć wniosek o zmianę promotora wraz z uzasadnieniem. Wniosek o zmianę promotora musi spełniać wymogi określone w §12 ust 4.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Z ważnych powodów rada dyscypliny może odwołać dotychczasowego promotora oraz wyznaczyć na jego miejsce nowego promotora.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Po odwołaniu promotora przez radę dyscypliny wyznaczenie nowego promotora nastąpić powinno na wniosek doktoranta, najpóźniej na kolejnym posiedzeniu rady dyscypliny.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Przepisy ust. 2 stosuje się odpowiednio do promotora pomocniczego.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady odbywania kształcenia",
+      "text": "",
+      "page": 16,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kształcenie w szkole doktorskiej:",
+          "page": 16,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "przygotowuje do uzyskania stopnia doktora;",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "trwa 8 semestrów i kończy się złożeniem rozprawy doktorskiej;",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "jest prowadzone na podstawie programu kształcenia oraz indywidualnego planu badawczego.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Kształcenie w szkole doktorskiej odbywa się w języku polskim lub w języku angielskim.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Za kształcenie doktorantów w ramach programu przyjętego w szkole doktorskiej nie pobiera się opłat.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Rok akademicki w szkole doktorskiej trwa od dnia 1 października do dnia 30 września i dzieli się na dwa semestry.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Szczegółową organizację roku akademickiego ustala Rektor w drodze zarządzenia.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Program kształcenia w szkole doktorskiej ustala Senat.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Realizacja programu kształcenia w szkole doktorskiej prowadzi do osiągnięcia efektów uczenia się dla kwalifikacji na poziomie 8 Polskiej Ramy Kwalifikacji, określonych na podstawie ustawy z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji (Dz. U. z 2020 r. poz. 226) oraz przepisów wydanych na podstawie art. 7 ust. 3 tej ustawy.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Program kształcenia określa harmonogram realizacji poszczególnych zajęć/przedmiotów w poszczególnych semestrach i latach cyklu kształcenia.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Realizacja programu kształcenia prowadzona jest w grupach interdyscyplinarnych.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Przedmiot Seminarium doktoranckie prowadzony jest indywidulanie przez promotora, promotora pomocniczego lub inne osoby wskazane przez kierownika.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Program kształcenia może przewidywać odbywanie praktyk zawodowych w formie prowadzenia zajęć lub uczestniczenia w ich prowadzeniu, w wymiarze nieprzekraczającym 60 godzin dydaktycznych rocznie.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Indywidualny plan badawczy",
+      "text": "",
+      "page": 17,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "17",
+        "title": "",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant, w uzgodnieniu z promotorem lub promotorami, opracowuje indywidualny plan badawczy.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Doktorant składa indywidualny plan badawczy do kierownika najpóźniej w terminie 12 miesięcy od dnia rozpoczęcia kształcenia.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku wyznaczenia promotora pomocniczego plan jest przedstawiany po zaopiniowaniu przez tego promotora.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Jeden raz w drugim i jeden raz w kolejnym roku kształcenia doktorant może dokonać zmian w indywidualnym planie badawczym. Do zmiany indywidualnego planu badawczego ust. 1 i 3 stosuje się odpowiednio.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zmodyfikowany indywidualny plan badawczy doktorant składa najpóźniej do dnia 30 września roku kształcenia, o którym mowa w ust. 4.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Niezależnie od postanowień ust. 4, w uzasadnionych przypadkach powstałych z przyczyn niezależnych od doktoranta dopuszcza się możliwość dokonania zmian w indywidualnym planie badawczym za zgodą kierownika oraz promotora.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Zmodyfikowany indywidualny plan badawczy doktorant składa każdorazowo po zakończeniu okresu zawieszenia kształcenia w szkole doktorskiej.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "18",
+        "title": "",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Indywidualny plan badawczy zawiera w szczególności:",
+          "page": 18,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "tematykę oraz zakres prowadzonych prac badawczych;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "harmonogram prac planowanych do realizacji w poszczególnych semestrach;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "harmonogram przygotowania rozprawy doktorskiej, tj. harmonogram podejmowania konkretnych działań badawczych (przykładowo: wyjazdów naukowych, udziału w konferencjach i publikacji) związanych z przygotowaniem rozprawy doktorskiej;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "termin złożenia rozprawy doktorskiej.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "19",
+        "title": "",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kierownik na wniosek doktoranta przedłuża termin złożenia rozprawy doktorskiej w przypadku:",
+          "page": 18,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "czasowej niezdolności do odbywania kształcenia spowodowanej chorobą;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "konieczności sprawowania osobistej opieki nad chorym członkiem rodziny;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "konieczności sprawowania osobistej opieki nad dzieckiem do czwartego roku życia lub dzieckiem posiadającym orzeczenie o niepełnosprawności;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "udziału w grancie związanym z realizacją rozprawy doktorskiej;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "zmiany indywidualnego planu badawczego;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "zmiany harmonogramu przygotowania rozprawy doktorskiej, na zasadach określonych w regulaminie.",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Kierownik na wniosek doktoranta może przedłużyć termin złożenia rozprawy doktorskiej w przypadku wystąpienia okoliczności losowych innych niż wskazane w ust. 1.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Termin złożenia rozprawy doktorskiej może być przedłużony, łącznie nie dłużej niż o 2 lata.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wniosek o przedłużenie terminu złożenia rozprawy doktorskiej doktorant składa do kierownika, nie wcześniej niż po pozytywnej ocenie śródokresowej z zastrzeżeniem ust. 5",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Doktorant może złożyć wniosek o przedłużenie terminu złożenia rozprawy doktorskiej na podstawie ust. 1 pkt 5 w trakcie całego cyklu kształcenia.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Przedłużenie terminu złożenia rozprawy doktorskiej za zgodą kierownika może skutkować przesunięciem terminów uzyskania zaliczeń poszczególnych zajęć określonych w programie kształcenia.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Do wniosku o przedłużenie terminu złożenia rozprawy doktorskiej doktorant dołącza dokument uzasadniający przedłużenie oraz opinię promotora lub promotorów.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "W przypadku przedłużenia terminu złożenia rozprawy doktorskiej kierownik w porozumieniu z doktorantem i promotorem lub promotorami określa termin wypełnienia przez doktoranta obowiązków wynikających z programu kształcenia i indywidualnego planu badawczego.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Na wniosek doktoranta, kierownik zawiesza jego kształcenie na okres odpowiadający czasowi trwania urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, urlopu ojcowskiego oraz urlopu rodzicielskiego, określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy. Decyzja o zawieszeniu kształcenia może skutkować modyfikacją indywidualnego planu badawczego, także w zakresie terminu złożenia rozprawy doktorskiej.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Na wniosek doktoranta, w przypadku wystąpienia innych niż wskazane w ust. 9 okoliczności losowych kierownik może zawiesić jego kształcenie. Kierownik podejmuje decyzję o okresie zawieszenia oraz o terminie wypełnienia przez doktoranta obowiązków wynikających z realizacji programu kształcenia. Decyzja o zawieszeniu kształcenia może skutkować modyfikacją indywidualnego planu badawczego, także w zakresie terminu złożenia rozprawy doktorskiej.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "Okresu zawieszenia nie wlicza się do czasu trwania kształcenia doktoranta.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "20",
+        "title": "",
+        "text": "",
+        "page": 19,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant ma obowiązek zaliczenia wszystkich zajęć, w tym praktyk zawodowych określonych w programie kształcenia.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Okresem rozliczeniowym w szkole doktorskiej jest semestr.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zaliczeniu podlegają odpowiednio kolejne semestry i lata zgodnie z programem kształcenia.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Warunkiem zaliczenia semestru jest zaliczenie zajęć wynikających z programu kształcenia oraz spełnienie innych wymagań określonych dla danego semestru w programie kształcenia i indywidualnym planie badawczym.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zaliczenie przedmiotu doktorant może uzyskać w terminie podstawowym lub poprawkowym wyznaczonym w czasie sesji poprawkowej.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Zaliczenie zajęć „język obcy” jest potwierdzone certyfikatem poświadczającym znajomość tego języka na poziomie biegłości językowej co najmniej B2.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Rozliczenie doktoranta odbywa się na podstawie:",
+          "page": 20,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "danych wprowadzonych do USOS;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "sprawozdania z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej.",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Sprawozdanie z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej zawiera w szczególności informacje na temat:",
+          "page": 20,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "postępów w realizacji indywidualnego planu badawczego;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "przebiegu praktyk zawodowych;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "postępów w pracy nad rozprawą doktorską oraz o ile występują: 1) publikacji naukowych; 2) udziału w konferencjach naukowych; 3) udziału w projektach badawczych;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "złożonych wniosków grantowych;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "wyjazdów lub staży badawczych;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "działalności organizacyjnej na rzecz Uczelni.",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Sprawozdanie, o którym mowa w ust. 7 pkt 2 podlega zatwierdzeniu przez promotora.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Zaliczenie roku oraz potwierdzenie rejestracji na kolejny rok jest dokonywane w:",
+          "page": 20,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "USOS;",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "kartach okresowych osiągnięć doktoranta.",
+            "page": 20,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "21",
+        "title": "",
+        "text": "",
+        "page": 20,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W szkole doktorskiej stosowana jest następująca skala ocen: bardzo dobry bdb 5,0 plus dobry +db 4,5 dobry db 4,0 plus dostateczny +dst 3,5 dostateczny dst 3,0 niedostateczny ndst 2,0",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dla każdych zajęć jest wystawiana jedna ocena końcowa z zastosowaniem skali ocen, o której mowa w ust. 1.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Oceną końcową z zajęć jest ocena wystawiona w terminie podstawowym lub poprawkowym.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Kryteria zaliczenia poszczególnych zajęć ustala koordynator zajęć i podaje do wiadomości doktorantów w karcie zajęć w terminie 14 dni od rozpoczęcia zajęć.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku, gdy program kształcenia nie wymaga wystawienia oceny przy zaliczeniu danej formy zajęć, prowadzący oceniając doktoranta wpisuje:",
+          "page": 21,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "zal – w przypadku zaliczenia zajęć;",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "nzal – w przypadku niezaliczenia zajęć.",
+            "page": 21,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Realizację praktyk zawodowych potwierdza promotor.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "22",
+        "title": "",
+        "text": "",
+        "page": 21,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant może złożyć wniosek o indywidualną organizację kształcenia.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zaopiniowany przez promotora lub promotorów wniosek jest składany do kierownika nie później niż 30 dni od rozpoczęcia danego roku akademickiego.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W uzasadnionych przypadkach dopuszcza się możliwość złożenia wniosku o indywidualną organizację kształcenia po terminie wskazanym w ust. 2, bezpośrednio po wystąpieniu okoliczności uzasadniających ten wniosek.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Ocena śródokresowa",
+      "text": "",
+      "page": 21,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "23",
+        "title": "",
+        "text": "",
+        "page": 21,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Realizacja indywidualnego planu badawczego podlega ocenie śródokresowej.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Ocena śródokresowa jest przeprowadzana w połowie okresu kształcenia określonego w programie kształcenia, a w przypadku kształcenia trwającego 6 semestrów – w trakcie czwartego semestru.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Ocena śródokresowa jest dokonywana na podstawie stanu realizacji indywidualnego planu badawczego przedstawionego i udokumentowanego przez doktoranta.",
+          "page": 21,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku wątpliwości komisji, co do stanu realizacji indywidualnego planu badawczego komisja ds. oceny śródokresowej może przeprowadzić z doktorantem dyskusję, w trakcie której zadawane będą mu pytania w zakresie postępu prac w realizacji indywidualnego planu badawczego.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Rektor może określić szczegółowe zasady przeprowadzenia oceny śródokresowej, nie później niż do dnia 30 czerwca roku akademickiego poprzedzającego rok akademicki, w którym ma się odbyć ocena śródokresowa.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W terminie ustalonym przez kierownika lub Rektora, doktorant przedstawia dokumentację obrazującą stan postępu prac w realizacji indywidualnego planu badawczego.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W przypadku wystąpienia zmian w zakresie postępu prac w realizacji indywidualnego planu badawczego, zaistniałych po terminie, o którym mowa w ust. 6, a przed terminem oceny śródokresowej, doktorant ma prawo uzupełnić złożoną dokumentację obrazującą stan postępu prac w realizacji indywidualnego planu badawczego. Uzupełnioną dokumentację można złożyć nie później niż 7 dni przed zaplanowanym terminem posiedzenia komisji, na którym ma się odbyć ocena śródokresowa.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Termin przeprowadzenia oceny śródokresowej ustala kierownik i podaje do wiadomości doktorantów nie później niż na sześć miesięcy przed terminem oceny.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Warunkiem przystąpienia do oceny śródokresowej jest uzyskanie zaliczenia wszystkich zajęć wynikających z programu kształcenia.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Ocena śródokresowa kończy się wynikiem pozytywnym albo negatywnym. Wynik oceny wraz z uzasadnieniem jest jawny.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "Od negatywnego wyniku oceny śródokresowej doktorantowi przysługuje wniosek o ponowne rozpatrzenie sprawy skierowany do komisji ds. oceny śródokresowej w terminie 14 dni od zapoznania się przez niego z wynikiem oceny.",
+          "page": 22,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "24",
+        "title": "",
+        "text": "",
+        "page": 23,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Oceny śródokresowej doktoranta dokonuje komisja ds. oceny śródokresowej w pełnym składzie zwykłą większością głosów.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisję ds. oceny śródokresowej powołuje kierownik indywidualnie dla każdego doktoranta spośród osób wskazanych przez właściwą radę dyscypliny.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Powołanie komisji ds. oceny śródokresowej następuje najpóźniej na 30 dni przed terminem złożenia przez doktoranta dokumentacji do oceny śródokresowej.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W skład komisji ds. oceny śródokresowej wchodzą 3 osoby, w tym co najmniej 1 osoba posiadająca stopień doktora habilitowanego lub tytuł profesora w dyscyplinie, w której przygotowywana jest rozprawa doktorska, zatrudniona poza Uczelnią.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W posiedzeniach komisji mogą uczestniczyć w charakterze obserwatorów promotor oraz przedstawiciel samorządu wskazany przez przewodniczącego samorządu, za wyjątkiem części obejmującej naradę oraz głosowanie nad wynikiem oceny śródokresowej.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Osoby, które pełniły lub pełnią funkcję promotora lub promotora pomocniczego doktoranta nie mogą być członkami komisji ds. oceny śródokresowej.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Skład osobowy komisji ds. oceny śródokresowej jest jawny.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Pierwsze posiedzenie komisji ds. oceny śródokresowej, na którym następuje wybór przewodniczącego i sekretarza zwołuje kierownik.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Posiedzenia komisji ds. oceny śródokresowej mogą odbywać się przy wykorzystaniu urządzeń technicznych umożliwiających komunikację na odległość z jednoczesnym przekazem obrazu i dźwięku.",
+          "page": 23,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Skreślenie z listy doktorantów",
+      "text": "",
+      "page": 23,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "25",
+        "title": "",
+        "text": "",
+        "page": 23,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktoranta skreśla się z listy doktorantów w przypadku:",
+          "page": 23,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "negatywnego wyniku oceny śródokresowej;",
+            "page": 23,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "niezłożenia rozprawy doktorskiej w terminie określonym w indywidualnym planie badawczym;",
+            "page": 23,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "rezygnacji z kształcenia.",
+            "page": 23,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Doktorant może być skreślony z listy doktorantów w przypadku:",
+          "page": 24,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "niezadowalającego postępu w przygotowaniu rozprawy doktorskiej;",
+            "page": 24,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "niewywiązywania się z obowiązków, o których mowa w § 9.",
+            "page": 24,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Skreślenie z listy doktorantów następuje w drodze decyzji administracyjnej.",
+          "page": 24,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku, o którym mowa w ust. 2 Rektor podejmuje decyzję po uzyskaniu opinii promotora lub promotorów.",
+          "page": 24,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Tryb złożenia rozprawy doktorskiej",
+      "text": "",
+      "page": 24,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "26",
+        "title": "",
+        "text": "Doktorant przedkłada ukończoną rozprawę doktorską radzie dyscyplin na zasadach określonych w odrębnych przepisach obowiązujących na Uczelni.",
+        "page": 24,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dokumentacja przebiegu kształcenia",
+      "text": "",
+      "page": 24,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "27",
+        "title": "",
+        "text": "",
+        "page": 24,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dokumentacja przebiegu kształcenia prowadzona jest w formie papierowej i elektronicznej odpowiednio w:",
+          "page": 24,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "teczkach akt osobowych doktoranta;",
+            "page": 24,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "USOS.",
+            "page": 24,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W teczce akt osobowych doktoranta przechowuje się:",
+          "page": 24,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "dokumenty wymagane od kandydata do szkoły doktorskiej, określone w zasadach rekrutacji w szczególności:",
+            "page": 24,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "kwestionariusz osobowy,",
+              "page": 24,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "kopię dyplomu ukończenia jednolitych studiów magisterskich albo studiów I i II stopnia,",
+              "page": 24,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "kopię suplementu do dyplomu jednolitych studiów magisterskich albo studiów I i II stopnia lub indeksu w przypadku nieposiadania suplementu,",
+              "page": 24,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "oświadczenie o wcześniejszym kształceniu w szkole doktorskiej lub na studiach doktoranckich,",
+              "page": 24,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "opis dotychczasowej działalności naukowej wraz z dokumentami potwierdzającymi (w tym kopie artykułów naukowych),",
+              "page": 24,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "deklarację osoby posiadającej tytuł naukowy profesora lub stopień naukowy doktora habilitowanego o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "g",
+              "title": "",
+              "text": "deklaracja kierownika jednostki organizacyjnej, w której będzie realizowana rozprawa doktorska w sprawie przyjęcia doktoranta;",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "dokumenty stanowiące podstawę przyjęcia do szkoły doktorskiej:",
+            "page": 25,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "podpisany przez doktoranta akt ślubowania,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "potwierdzenie odbioru legitymacji doktoranta, a także jej duplikatu,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "w przypadku cudzoziemców - decyzja o przyjęciu do szkoły doktorskiej;",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "dokumenty związane z przebiegiem kształcenia:",
+            "page": 25,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "wniosek o wyznaczenie promotora lub promotorów,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "indywidualny plan badawczy wraz ze zmianami,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "sprawozdanie z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "uzasadnienie oceny śródokresowej sporządzone przez komisję ds. oceny śródokresowej,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "decyzje dotyczące przebiegu kształcenia,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "karty okresowych osiągnięć sporządzanych w postaci wydruków danych elektronicznych z USOS,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "g",
+              "title": "",
+              "text": "certyfikat lub dyplom potwierdzający znajomość języka obcego na poziomie biegłości językowej co najmniej B2,",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "h",
+              "title": "",
+              "text": "inne dokumenty poświadczające osiągnięcia wskazane w arkuszu oceny doktoranta.",
+              "page": 25,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Szkoła doktorska prowadzi album doktorantów w formie elektronicznej.",
+          "page": 25,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Do albumu doktorantów wpisuje się:",
+          "page": 25,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "numer albumu",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "datę rozpoczęcia kształcenia,",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "imiona i nazwisko,",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "datę i miejsce urodzenia,",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "numer PESEL a w przypadku jego braku – nazwę i numer dokumentu potwierdzającego tożsamość oraz nazwę państwa, które go wydało,",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "informację o dokumencie stanowiącym podstawę do ubiegania się o przyjęcie do szkoły doktorskiej,",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "datę rozpoczęcia kształcenia w szkole doktorskiej,",
+            "page": 25,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "datę ukończenia kształcenia w szkole doktorskiej albo datę skreślenia z listy doktorantów.",
+            "page": 26,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Odpowiedzialność dyscyplinarna doktorantów",
+      "text": "",
+      "page": 26,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "28",
+        "title": "",
+        "text": "",
+        "page": 26,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Doktorant podlega odpowiedzialności dyscyplinarnej za naruszenie przepisów obowiązujących w Uczelni oraz za czyn uchybiający godności doktoranta.",
+          "page": 26,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Za ten sam czyn doktorant nie może być ukarany jednocześnie przez Rektora i komisję dyscyplinarną.",
+          "page": 26,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Karami dyscyplinarnymi są:",
+          "page": 26,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "upomnienie;",
+            "page": 26,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "nagana;",
+            "page": 26,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "nagana z ostrzeżeniem;",
+            "page": 26,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "zawieszenie w określonych prawach doktoranta na okres do 1 roku;",
+            "page": 26,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "wydalenie z Uczelni.",
+            "page": 26,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W sprawach dyscyplinarnych doktorantów orzekają komisja dyscyplinarna oraz odwoławcza komisja dyscyplinarna, powołana na zasadach określonych w Statucie.",
+          "page": 26,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Komisja dyscyplinarna orzeka w składzie złożonym z przewodniczącego składu orzekającego, którym jest nauczyciel akademicki, oraz w równej liczbie nauczycieli akademickich i doktorantów.",
+          "page": 26,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Za przewinienie mniejszej wagi Rektor może wymierzyć doktorantowi karę upomnienia, po uprzednim wysłuchaniu doktoranta lub jego obrońcy.",
+          "page": 26,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Doktorant ukarany przez Rektora karą upomnienia, może wnieść odwołanie do komisji dyscyplinarnej. Odwołanie wnosi się w terminie 14 dni od dnia doręczenia zawiadomienia o ukaraniu. Komisja dyscyplinarna może w tym przypadku wymierzyć tylko karę upomnienia.",
+          "page": 26,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "akt/§1",
+   "segment": "akt",
+   "unit": "akt § 1",
+   "path": [],
+   "text": "Uchwala się Regulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza stanowiący załącznik do niniejszej uchwały, określający szczegółowe zasady organizacji i działania Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej w tym tryb i organizację kształcenia w szkole doktorskiej oraz związane z tym prawa i obowiązki doktorantów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§2/ust1",
+   "segment": "akt",
+   "unit": "akt § 2 ust. 1",
+   "path": [],
+   "text": "1. Do spraw wszczętych, a niezakończonych przed dniem wejścia w życie Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza uchwalonego niniejszą uchwałą, stosuje się przepisy dotychczasowe.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§2/ust2",
+   "segment": "akt",
+   "unit": "akt § 2 ust. 2",
+   "path": [],
+   "text": "2. Kolegium Szkoły Doktorskiej, o którym mowa w § 4 Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza uchwalonego uchwałą nr 70/2019 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 27 września 2019 r. w sprawie przyjęcia Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej - funkcjonuje do dnia 30 września 2022 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§3/ust1",
+   "segment": "akt",
+   "unit": "akt § 3 ust. 1",
+   "path": [],
+   "text": "1. Traci moc uchwała nr 70/2019 Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 27 września 2019 r. w sprawie przyjęcia Regulaminu Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "akt/§3/ust2",
+   "segment": "akt",
+   "unit": "akt § 3 ust. 2",
+   "path": [],
+   "text": "2. Uchwała wchodzi w życie z dniem 1 października 2022 r. R E K T O R: prof. dr hab. inż. Piotr Koszelnik",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "czesc/fragment1",
+   "segment": "czesc",
+   "unit": "czesc fragment 1",
+   "path": [
+    "Załącznik do uchwały nr 22/2022 Senatu"
+   ],
+   "text": "Politechniki Rzeszowskiej z dnia 28 kwietnia 2022 r.\nRegulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na\nPolitechnice Rzeszowskiej",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Niniejszy Regulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej określa szczegółowe zasady organizacji i działania szkoły doktorskiej, w tym tryb i organizację kształcenia w szkole doktorskiej oraz związane z tym prawa i obowiązki doktorantów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Regulamin obowiązuje wszystkich doktorantów odbywających kształcenie w szkole doktorskiej, pracowników Uczelni, w tym w szczególności nauczycieli akademickich, oraz inne osoby prowadzące zajęcia dydaktyczne w szkole doktorskiej.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. W sprawach dotyczących porządku i trybu odbywania kształcenia nieobjętych przepisami regulaminu decyzje podejmuje Rektor.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. W indywidualnych sprawach doktorantów określonych w regulaminie wydawane są decyzje administracyjne oraz rozstrzygnięcia, które nie mają charakteru decyzji administracyjnych.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. W przypadku decyzji administracyjnych, o których mowa w ust. 4:\n1) decyzje administracyjne wydaje Rektor; Rektor może upoważnić kierownika do wydawania decyzji administracyjnych należących do jego kompetencji;\n2) od decyzji administracyjnych wydanych przez Rektora przysługuje wniosek o ponowne rozpatrzenie sprawy;\n3) wniosek o ponowne rozpatrzenie sprawy wnosi się na piśmie w terminie 14 dni od dnia doręczenia decyzji administracyjnej;\n4) jeżeli decyzja administracyjna została wydana z upoważnienia Rektora wniosek o ponowne rozpatrzenie sprawy wnosi się za pośrednictwem kierownika;\n5) do decyzji administracyjnych i wniosków o ponowne rozpatrzenie sprawy, o których mowa w niniejszym ustępie, stosuje się przepisy kodeksu postępowania administracyjnego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§1/ust6",
+   "segment": "",
+   "unit": "§ 1 ust. 6",
+   "path": [],
+   "text": "6. W przypadku rozstrzygnięć, o których mowa w ust. 4 niestanowiących decyzji administracyjnych:\n1) rozstrzygnięcia wydaje kierownik, chyba że postanowienia regulaminu stanowią inaczej;\n2) od rozstrzygnięć przysługuje odwołanie do prorektora ds. kształcenia, chyba że postanowienia regulaminu stanowią inaczej;\n3) odwołanie wnosi się na piśmie w terminie 14 dni od dnia doręczenia lub ogłoszenia rozstrzygnięcia, za pośrednictwem kierownika, chyba że postanowienia regulaminu stanowią inaczej;\n4) od rozstrzygnięć prorektora ds. kształcenia nie przysługuje dalsze odwołanie;\n5) do rozstrzygnięć i odwołań, o których mowa w niniejszym ustępie, nie stosuje się przepisów kodeksu postępowania administracyjnego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§1/ust7",
+   "segment": "",
+   "unit": "§ 1 ust. 7",
+   "path": [],
+   "text": "7. Użyte w Regulaminie określenia oznaczają:\n1) ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz.U. z 2022 r., poz. 574 z późn. zm.);\n2) Uczelnia – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;\n3) Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n4) Rektor – Rektor Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n5) regulamin – Regulamin Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza;\n6) szkoła doktorska – Szkoła Doktorska Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza;\n7) kierownik – kierownik Szkoły Doktorskiej Nauk Inżynieryjno-Technicznych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza;\n8) rada dyscypliny - organ właściwy w sprawach nadawania stopni naukowych w danej dyscyplinie;\n9) doktorant – osoba kształcąca się w szkole doktorskiej; 10)rada szkoły doktorskiej – ciało opiniodawczo-doradcze działające w szkole doktorskiej; 11)samorząd – Samorząd Doktorantów Politechniki Rzeszowskiej im. Ignacego Łukasiewicza; 12)USOS – Uniwersytecki System Obsługi Studiów – system informatyczny, za pomocą którego jest wspomagana obsługa przebiegu kształcenia; 13)legitymacja doktoranta – elektroniczna karta procesorowa stanowiąca dokument poświadczający status doktoranta.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Szkoła doktorska jest zorganizowaną formą kształcenia doktorantów prowadzącą kształcenie w dyscyplinach naukowych określonych w zarządzeniu Rektora o utworzeniu szkoły doktorskiej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Szkołą doktorską kieruje kierownik szkoły doktorskiej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Kierownika powołuje Rektor. Zasady powoływania kierownika szkoły doktorskiej określa Statut.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Powołanie kierownika szkoły doktorskiej wymaga uzgodnienia z samorządem doktorantów. Niezajęcie stanowiska przez samorząd doktorantów w terminie 7 dni od dnia przedłożenia informacji o kandydacie uważa się za wyrażenie zgody.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. W sprawach dotyczących szkoły doktorskiej i doktorantów kierownik współpracuje z właściwą radą dyscyplin, kierownikami katedr i zakładów, w których doktoranci realizują badania naukowe oraz osobami sprawującymi opiekę naukową nad doktorantem.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Do obowiązków kierownika należy organizacja i nadzór nad całokształtem funkcjonowania szkoły doktorskiej, w tym nad przebiegiem kształcenia w szkole doktorskiej, w szczególności:\n1) organizacja rekrutacji do szkoły doktorskiej;\n2) nadzór nad realizacją programu kształcenia;\n3) przygotowanie wykazu kadry dydaktycznej proponowanej do realizacji poszczególnych przedmiotów;\n4) opracowanie szczegółowego harmonogramu zajęć uwzględniającego poszczególne okresy zaliczeniowe;\n5) powołanie komisji ds. oceny śródokresowej;\n6) przyznawanie stypendiów doktoranckich;\n7) wyrażanie zgody na zmianę indywidualnego planu badawczego;\n8) podejmowanie decyzji we wszystkich sprawach związanych z organizacją i działalnością szkoły doktorskiej będących w jego kompetencji;\n9) wydawanie decyzji administracyjnych w ramach udzielonego upoważnienia Rektora; 10)uznawanie na wniosek doktoranta uzyskanych osiągnięć w szczególności w trakcie staży, wyjazdów studyjnych i innych, w zakresie w jakim odpowiadają one efektom uczenia się wymaganym w programie kształcenia szkoły doktorskiej; 11)przedłużanie terminu na złożenie rozprawy doktorskiej; 12)wydawanie rozstrzygnięć o zawieszeniu kształcenia; 13)nadzór nad dokumentacją przebiegu kształcenia; 14) przygotowywanie szkoły doktorskiej do ewaluacji z uwzględnieniem kryteriów określonych w ustawie w tym opracowanie raportu samooceny (w języku polskim i języku angielskim) dla Komisji Ewaluacji Nauki; 15)udzielanie wsparcia niepełnosprawnym doktorantom; 16)przygotowywanie i przedkładanie Rektorowi rocznego sprawozdania, zawierającego w szczególności ocenę funkcjonowania szkoły doktorskiej, ewaluacji zajęć, ewaluacji postępów doktorantów i ewaluacji opieki promotorskiej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Ciałem opiniodawczo-doradczym działającym w szkole doktorskiej jest rada szkoły doktorskiej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. W skład rady szkoły doktorskiej wchodzą:\n1) kierownik, jako przewodniczący, który kieruje jej pracami,\n2) przewodniczący poszczególnych rad dyscyplin, w ramach których realizowany jest program kształcenia lub osoba wskazana przez przewodniczącego;\n3) dwóch przedstawicieli doktorantów delegowanych na okres i na zasadach określonych w regulaminie samorządu doktorantów.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Posiedzenia rady szkoły doktorskiej zwołuje jej przewodniczący z własnej inicjatywy lub na wniosek co najmniej dwóch członków złożony przewodniczącemu na piśmie.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Uchwały rady szkoły doktorskiej podejmowane są w głosowaniu jawnym zwykłą większością głosów w obecności co najmniej połowy składu rady.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Do zadań rady szkoły doktorskiej należy w szczególności:\n1) wyrażanie opinii w sprawie zasad rekrutacji do szkoły doktorskiej lub propozycji zmian do zasad rekrutacji;\n2) wyrażanie opinii w sprawie programu kształcenia lub propozycji zmian do programu kształcenia;\n3) wyrażanie opinii w sprawie regulaminu lub zgłaszanie propozycji zmian do regulaminu;\n4) wyrażanie opinii w sprawie szczegółowych zasad oceny śródokresowej;\n5) współpraca z kierownikiem w zakresie określania zasad sprawowania opieki promotorskiej i jej ewaluacji;\n6) wsparcie merytoryczne kierownika w przygotowaniu corocznego sprawozdania dla Rektora, zawierającego w szczególności ocenę funkcjonowania szkoły doktorskiej, ewaluacji zajęć, ewaluacji postępów doktorantów i opieki promotorskiej;\n7) wykonywanie innych zadań wskazanych przez przewodniczącego rady.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Rada szkoły doktorskiej może występować do kierownika z wnioskami dotyczącymi wszystkich spraw szkoły doktorskiej.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Rekrutacja"
+   ],
+   "text": "1. Rekrutacja do szkoły doktorskiej odbywa się w drodze konkursu na zasadach uchwalonych przez Senat i podanych do wiadomości nie później niż 5 miesięcy przed rozpoczęciem rekrutacji.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Rekrutacja"
+   ],
+   "text": "2. Przyjęcie do szkoły doktorskiej odbywa się w drodze wpisu na listę doktorantów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [
+    "Rekrutacja"
+   ],
+   "text": "3. Odmowa przyjęcia do szkoły doktorskiej następuje w drodze decyzji administracyjnej. Od decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [
+    "Rekrutacja"
+   ],
+   "text": "4. Wyniki konkursu są jawne.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [
+    "Rekrutacja"
+   ],
+   "text": "5. Jednocześnie można być doktorantem tylko w jednej szkole doktorskiej.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "1. Osoba przyjęta do szkoły doktorskiej rozpoczyna kształcenie i nabywa prawa doktoranta z chwilą złożenia ślubowania. Treść ślubowania określa Statut.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "2. W przypadku, gdy akt ślubowania jest sporządzany w postaci elektronicznej, podpis doktoranta może być zastąpiony potwierdzeniem złożenia ślubowania dokonanym po uwierzytelnieniu tego doktoranta w systemie USOS.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "3. Ślubowanie składa się w terminie ogłoszonym przez kierownika, nie później niż w ciągu 30 dni od rozpoczęcia kształcenia.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "4. Doktorant otrzymuje legitymację doktoranta, która jest dokumentem poświadczającym status doktoranta. Ważność legitymacji doktorant jest zobowiązany potwierdzić co semestr w biurze szkoły doktorskiej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§7/ust5",
+   "segment": "",
+   "unit": "§ 7 ust. 5",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "5. Legitymacja doktoranta zachowuje ważność do dnia:\n1) ukończenia kształcenia w szkole doktorskiej;\n2) zawieszenia w prawach doktoranta;\n3) skreślenia z listy doktorantów.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "1. Doktorant ma prawo do:\n1) opieki naukowej ze strony promotora lub promotorów albo promotora i promotora pomocniczego;\n2) korzystania za zgodą kierownika jednostki w szczególności kierownika zakładu lub katedry z pomieszczeń dydaktycznych, urządzeń i innych zasobów Uczelni oraz pomocy ze strony nauczycieli akademickich i administracji Uczelni w zakresie niezbędnym do realizacji programu kształcenia, prowadzenia badań naukowych i przygotowania rozprawy doktorskiej;\n3) miejsca do pracy i korzystania z zaplecza socjalnego jednostki promotora;\n4) ubiegania się o uznanie zajęć zaliczonych w innych jednostkach w zakresie, w jakim odpowiadają one efektom uczenia się określonym w programie kształcenia szkoły doktorskiej;\n5) wliczenia do okresu kształcenia w szkole doktorskiej wyjazdów na staże i stypendia;\n6) uznania w dorobku naukowym uczestnictwa w krajowych i międzynarodowych seminariach, konferencjach i sympozjach naukowych z zakresu dyscypliny, w której się doktoryzuje i pokrewnych oraz publikowania wyników swojej pracy badawczej;\n7) ubiegania się o przedłużenie terminu złożenia rozprawy doktorskiej;\n8) ubiegania się o zawieszenie kształcenia w związku z udokumentowaną sytuacją losową, na zasadach określonych w regulaminie;\n9) przerw wypoczynkowych w wymiarze nieprzekraczającym 8 tygodni w roku, uzgadnianych z promotorem;\n10) zwolnienia z obowiązku prowadzenia zajęć dydaktycznych lub uczestniczenia w ich prowadzeniu w przypadku zatrudnienia doktoranta w charakterze nauczyciela akademickiego lub pracownika naukowego, w przypadkach określonych w art. 209 ust. 10 pkt 2 oraz 3 ustawy;\n11) zrzeszania się w organizacjach doktorantów, w szczególności naukowych, artystycznych i sportowych;\n12) działalności w samorządzie doktorantów;\n13) uzyskiwania nagród i wyróżnień na zasadach określonych w odrębnych przepisach;\n14) pobierania stypendium doktoranckiego;\n15) ubezpieczenia społecznego i powszechnego ubezpieczenia zdrowotnego na zasadach określonych w odrębnych przepisach;\n16) ubiegania się o odpłatne zakwaterowanie w domu asystenta lub domu studenckim (także z małżonkiem lub dziećmi) na zasadach określonych w odrębnych przepisach;\n17) ubiegania się o kredyt studencki;\n18) ubiegania się o umorzenie kredytu studenckiego;\n19) otrzymania adresu mailowego.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "1. Doktorant jest zobowiązany w szczególności do:\n1) postępowania zgodnie z treścią ślubowania, niniejszym regulaminem oraz przepisami obowiązującymi na Uczelni;\n2) realizacji programu kształcenia i indywidualnego planu badawczego;\n3) terminowego składania przewidzianych w programie kształcenia zaliczeń i egzaminów;\n4) odbywania przewidzianych w programie kształcenia praktyk zawodowych;\n5) składania sprawozdania z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej nie później niż do końca letniej sesji poprawkowej;\n6) prowadzenia działalności naukowej, w tym w szczególności prezentowania wyników aktywności naukowej w formie publikacji oraz wystąpień na konferencjach;\n7) godnego reprezentowania Uczelni na forum krajowym i międzynarodowym;\n8) powiadamiania kierownika o opublikowanych artykułach;\n9) pracy naukowej nad zagadnieniami określonymi w indywidualnym planie badawczym wskazanym przez promotora, jeżeli wymaga tego cel w wymiarze nieprzekraczającym 30 godzin tygodniowo;\n10) niezwłocznego powiadamiania Uczelni o wszelkich zmianach danych osobowych w tym adresu do korespondencji.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "1. Doktorant nieposiadający stopnia doktora otrzymuje stypendium doktoranckie.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "2. Stypendium doktoranckiego nie otrzymuje doktorant pobierający wynagrodzenie w wysokości co najmniej 150% wysokości stypendium doktoranckiego przysługującego mu zgodnie z ust. 5 z tytułu zatrudnienia w związku z realizacją projektu badawczego, o którym mowa w art. 119 ust. 2 pkt 2 i 3 ustawy przez podmiot prowadzący szkołę doktorską, w której kształci się doktorant, w okresie tego zatrudnienia.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "3. Łączny okres otrzymywania stypendium doktoranckiego w szkołach doktorskich nie może przekroczyć 4 lat.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§10/ust4",
+   "segment": "",
+   "unit": "§ 10 ust. 4",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "4. Do okresu, o którym mowa w ust. 3, nie wlicza się okresu zawieszenia oraz okresu kształcenia w szkole doktorskiej w przypadku, o którym mowa w art. 206 ust. 2 ustawy.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§10/ust5",
+   "segment": "",
+   "unit": "§ 10 ust. 5",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "5. Wysokość miesięcznego stypendium doktoranckiego, wynosi co najmniej:\n1) 37% wynagrodzenia profesora - do miesiąca, w którym została przeprowadzona ocena śródokresowa;\n2) 57% wynagrodzenia profesora - po miesiącu, w którym została przeprowadzona ocena śródokresowa.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§10/ust6",
+   "segment": "",
+   "unit": "§ 10 ust. 6",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "6. Wysokość stypendium doktoranckiego może zostać zwiększona w zależności od osiągnięć doktoranta, o ile pozwala na to sytuacja finansowa Uczelni. Zwiększone stypendium doktoranckie jest wypłacane na zasadach ustalonych przez Rektora.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§10/ust7",
+   "segment": "",
+   "unit": "§ 10 ust. 7",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "7. W okresie zawieszenia kształcenia do ustalenia wysokości stypendium doktoranckiego stosuje się odpowiednio przepisy dotyczące ustalania zasiłku macierzyńskiego, z tym że przez podstawę wymiaru zasiłku rozumie się wysokość miesięcznego stypendium doktoranckiego, o której mowa w ust. 5, przysługującego w dniu złożenia wniosku o zawieszenie.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§10/ust8",
+   "segment": "",
+   "unit": "§ 10 ust. 8",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "8. Doktorant posiadający orzeczenie o niepełnosprawności, orzeczenie o stopniu niepełnosprawności albo orzeczenie, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, otrzymuje stypendium doktoranckie w wysokości zwiększonej o 30% kwoty wskazanej w ust. 5 pkt 1.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§10/ust9",
+   "segment": "",
+   "unit": "§ 10 ust. 9",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "9. Doktorant, który złożył rozprawę doktorską w terminie wcześniejszym niż termin ukończenia kształcenia przewidziany w programie kształcenia, otrzymuje stypendium doktoranckie do dnia, w którym upływa termin ukończenia kształcenia, jednak nie dłużej niż przez 6 miesięcy. Przepis ust. 3 stosuje się.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Prawa i obowiązki doktoranta"
+   ],
+   "text": "1. Doktorant nie może być zatrudniony jako nauczyciel akademicki ani pracownik naukowy. Zakaz nie dotyczy zatrudnienia doktoranta:\n1) w celu realizacji projektu badawczego, o którym mowa art. 119 ust. 2 pkt 2 i 3 ustawy;\n2) po ocenie śródokresowej zakończonej wynikiem pozytywnym, z tym że w przypadku zatrudnienia w wymiarze przekraczającym połowę pełnego wymiaru czasu pracy, wysokość stypendium wynosi 40% wysokości miesięcznego stypendium, o której mowa w § 10 ust. 5 pkt 2;\n3) któremu nie przysługuje stypendium doktoranckie.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "1. Opieka naukowa nad przygotowaniem rozprawy doktorskiej jest sprawowana przez promotora lub promotorów albo przez promotora i promotora pomocniczego.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "2. Doktorant niezwłocznie po podjęciu kształcenia składa do rady dyscypliny wniosek o wyznaczenie promotora, wraz ze wskazaniem osoby proponowanej na promotora. Wniosek o wyznaczenie promotora składa się za pośrednictwem kierownika, który przekazuje go niezwłocznie do przewodniczącego właściwej rady dyscypliny.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "3. Promotora lub promotorów wyznacza rada dyscypliny, po ocenie dotyczącej posiadania przez osobę proponowaną na promotora, znaczących osiągnięć w zakresie zagadnień naukowych, których dotyczy proponowana tematyka przyszłej rozprawy doktorskiej oraz innych wymogów wynikających z ustawy.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "4. Wniosek, o którym mowa w ust. 2 powinien zawierać:\n1) kwestionariusz osobowy kandydata do stopnia doktora wraz z wykazem osiągnięć naukowych, dydaktycznych oraz informacją na temat zatrudnienia;\n2) proponowaną tematykę pracy;\n3) deklaracje osoby proponowanej na promotora o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej wraz z oświadczeniem o spełnianiu warunków określonych w ustawie oraz warunku, o którym mowa w § 13 ust. 4;\n4) wykaz publikacji i prac badawczych proponowanego promotora lub promotorów z okresu ostatnich 5 lat powiązanych z dyscypliną, w której ma być prowadzone postępowanie.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "5. Drugiego promotora można wyznaczyć w szczególności w przypadku:\n1) kształcenia w ramach współpracy z inną uczelnią (w tym zagraniczną) lub inną jednostką; drugi promotor wyznaczony zostaje w porozumieniu z właściwym podmiotem współpracującym z Uczelnią;\n2) interdyscyplinarnego charakteru rozprawy.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§12/ust6",
+   "segment": "",
+   "unit": "§ 12 ust. 6",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "6. Na uzasadniony wniosek promotora rada dyscypliny może wyznaczyć promotora pomocniczego.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§12/ust7",
+   "segment": "",
+   "unit": "§ 12 ust. 7",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "7. Promotora lub promotorów wyznacza się doktorantowi w terminie 3 miesięcy od dnia podjęcia przez niego kształcenia.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "1. Promotorem może być osoba posiadająca stopień doktora habilitowanego lub tytuł profesora, a promotorem pomocniczym - osoba posiadająca stopień doktora.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "2. Promotorem może być osoba niespełniająca warunków określonych w ust. 1, która jest pracownikiem zagranicznej uczelni lub instytucji naukowej, jeżeli rada dyscypliny uzna, że osoba ta posiada znaczące osiągnięcia w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§13/ust3",
+   "segment": "",
+   "unit": "§ 13 ust. 3",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "3. Promotorem nie może zostać osoba, która w okresie ostatnich 5 lat:\n1) była promotorem 4 doktorantów, którzy zostali skreśleni z listy doktorantów z powodu negatywnego wyniku oceny śródokresowej, lub\n2) sprawowała opiekę nad przygotowaniem rozprawy przez co najmniej 2 osoby ubiegające się o stopień doktora, które nie uzyskały pozytywnych recenzji, o których mowa w art. 191 ust. 1 ustawy.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§13/ust4",
+   "segment": "",
+   "unit": "§ 13 ust. 4",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "4. Promotor nie może sprawować opieki naukowej nad więcej niż 4 doktorantami. W wyjątkowych przypadkach rada dyscypliny może wyrazić zgodę na większą liczbę doktorantów.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§13/ust5",
+   "segment": "",
+   "unit": "§ 13 ust. 5",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "5. Do obowiązków promotora należy w szczególności:\n1) udzielanie doktorantowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej,\n2) kontrola i ocena postępu realizacji prac doktoranta w oparciu o plan rozprawy doktorskiej lub indywidualny plan badawczy,\n3) współpraca w systematycznym publikowaniu osiągnięć badawczych doktoranta w czasopismach naukowych lub w recenzowanych materiałach z konferencji międzynarodowych, które w roku opublikowania artykułów w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy;\n4) pomoc doktorantowi w organizacji warsztatu badawczego.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§13/ust6",
+   "segment": "",
+   "unit": "§ 13 ust. 6",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "6. Do obowiązków promotora pomocniczego należy w szczególności:\n1) udzielanie doktorantowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej,\n2) pomoc doktorantowi w procesie planowania badań, ich realizacji i analizy wyników w czasie przygotowywania rozprawy doktorskiej.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§14/ust1",
+   "segment": "",
+   "unit": "§ 14 ust. 1",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "1. Doktorant może złożyć wniosek o zmianę promotora wraz z uzasadnieniem. Wniosek o zmianę promotora musi spełniać wymogi określone w §12 ust 4.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§14/ust2",
+   "segment": "",
+   "unit": "§ 14 ust. 2",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "2. Z ważnych powodów rada dyscypliny może odwołać dotychczasowego promotora oraz wyznaczyć na jego miejsce nowego promotora.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§14/ust3",
+   "segment": "",
+   "unit": "§ 14 ust. 3",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "3. Po odwołaniu promotora przez radę dyscypliny wyznaczenie nowego promotora nastąpić powinno na wniosek doktoranta, najpóźniej na kolejnym posiedzeniu rady dyscypliny.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§14/ust4",
+   "segment": "",
+   "unit": "§ 14 ust. 4",
+   "path": [
+    "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego"
+   ],
+   "text": "4. Przepisy ust. 2 stosuje się odpowiednio do promotora pomocniczego.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§15/ust1",
+   "segment": "",
+   "unit": "§ 15 ust. 1",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "1. Kształcenie w szkole doktorskiej:\n1) przygotowuje do uzyskania stopnia doktora;\n2) trwa 8 semestrów i kończy się złożeniem rozprawy doktorskiej;\n3) jest prowadzone na podstawie programu kształcenia oraz indywidualnego planu badawczego.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§15/ust2",
+   "segment": "",
+   "unit": "§ 15 ust. 2",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "2. Kształcenie w szkole doktorskiej odbywa się w języku polskim lub w języku angielskim.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§15/ust3",
+   "segment": "",
+   "unit": "§ 15 ust. 3",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "3. Za kształcenie doktorantów w ramach programu przyjętego w szkole doktorskiej nie pobiera się opłat.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§15/ust4",
+   "segment": "",
+   "unit": "§ 15 ust. 4",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "4. Rok akademicki w szkole doktorskiej trwa od dnia 1 października do dnia 30 września i dzieli się na dwa semestry.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§15/ust5",
+   "segment": "",
+   "unit": "§ 15 ust. 5",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "5. Szczegółową organizację roku akademickiego ustala Rektor w drodze zarządzenia.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§16/ust1",
+   "segment": "",
+   "unit": "§ 16 ust. 1",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "1. Program kształcenia w szkole doktorskiej ustala Senat.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§16/ust2",
+   "segment": "",
+   "unit": "§ 16 ust. 2",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "2. Realizacja programu kształcenia w szkole doktorskiej prowadzi do osiągnięcia efektów uczenia się dla kwalifikacji na poziomie 8 Polskiej Ramy Kwalifikacji, określonych na podstawie ustawy z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji (Dz. U. z 2020 r. poz. 226) oraz przepisów wydanych na podstawie art. 7 ust. 3 tej ustawy.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§16/ust3",
+   "segment": "",
+   "unit": "§ 16 ust. 3",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "3. Program kształcenia określa harmonogram realizacji poszczególnych zajęć/przedmiotów w poszczególnych semestrach i latach cyklu kształcenia.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§16/ust4",
+   "segment": "",
+   "unit": "§ 16 ust. 4",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "4. Realizacja programu kształcenia prowadzona jest w grupach interdyscyplinarnych.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§16/ust5",
+   "segment": "",
+   "unit": "§ 16 ust. 5",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "5. Przedmiot Seminarium doktoranckie prowadzony jest indywidulanie przez promotora, promotora pomocniczego lub inne osoby wskazane przez kierownika.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§16/ust6",
+   "segment": "",
+   "unit": "§ 16 ust. 6",
+   "path": [
+    "Zasady odbywania kształcenia"
+   ],
+   "text": "6. Program kształcenia może przewidywać odbywanie praktyk zawodowych w formie prowadzenia zajęć lub uczestniczenia w ich prowadzeniu, w wymiarze nieprzekraczającym 60 godzin dydaktycznych rocznie.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust1",
+   "segment": "",
+   "unit": "§ 17 ust. 1",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "1. Doktorant, w uzgodnieniu z promotorem lub promotorami, opracowuje indywidualny plan badawczy.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust2",
+   "segment": "",
+   "unit": "§ 17 ust. 2",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "2. Doktorant składa indywidualny plan badawczy do kierownika najpóźniej w terminie 12 miesięcy od dnia rozpoczęcia kształcenia.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust3",
+   "segment": "",
+   "unit": "§ 17 ust. 3",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "3. W przypadku wyznaczenia promotora pomocniczego plan jest przedstawiany po zaopiniowaniu przez tego promotora.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust4",
+   "segment": "",
+   "unit": "§ 17 ust. 4",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "4. Jeden raz w drugim i jeden raz w kolejnym roku kształcenia doktorant może dokonać zmian w indywidualnym planie badawczym. Do zmiany indywidualnego planu badawczego ust. 1 i 3 stosuje się odpowiednio.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust5",
+   "segment": "",
+   "unit": "§ 17 ust. 5",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "5. Zmodyfikowany indywidualny plan badawczy doktorant składa najpóźniej do dnia 30 września roku kształcenia, o którym mowa w ust. 4.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust6",
+   "segment": "",
+   "unit": "§ 17 ust. 6",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "6. Niezależnie od postanowień ust. 4, w uzasadnionych przypadkach powstałych z przyczyn niezależnych od doktoranta dopuszcza się możliwość dokonania zmian w indywidualnym planie badawczym za zgodą kierownika oraz promotora.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§17/ust7",
+   "segment": "",
+   "unit": "§ 17 ust. 7",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "7. Zmodyfikowany indywidualny plan badawczy doktorant składa każdorazowo po zakończeniu okresu zawieszenia kształcenia w szkole doktorskiej.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§18/ust1",
+   "segment": "",
+   "unit": "§ 18 ust. 1",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "1. Indywidualny plan badawczy zawiera w szczególności:\n1) tematykę oraz zakres prowadzonych prac badawczych;\n2) harmonogram prac planowanych do realizacji w poszczególnych semestrach;\n3) harmonogram przygotowania rozprawy doktorskiej, tj. harmonogram podejmowania konkretnych działań badawczych (przykładowo: wyjazdów naukowych, udziału w konferencjach i publikacji) związanych z przygotowaniem rozprawy doktorskiej;\n4) termin złożenia rozprawy doktorskiej.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§19/ust1",
+   "segment": "",
+   "unit": "§ 19 ust. 1",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "1. Kierownik na wniosek doktoranta przedłuża termin złożenia rozprawy doktorskiej w przypadku:\n1) czasowej niezdolności do odbywania kształcenia spowodowanej chorobą;\n2) konieczności sprawowania osobistej opieki nad chorym członkiem rodziny;\n3) konieczności sprawowania osobistej opieki nad dzieckiem do czwartego roku życia lub dzieckiem posiadającym orzeczenie o niepełnosprawności;\n4) udziału w grancie związanym z realizacją rozprawy doktorskiej;\n5) zmiany indywidualnego planu badawczego;\n6) zmiany harmonogramu przygotowania rozprawy doktorskiej, na zasadach określonych w regulaminie.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§19/ust2",
+   "segment": "",
+   "unit": "§ 19 ust. 2",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "2. Kierownik na wniosek doktoranta może przedłużyć termin złożenia rozprawy doktorskiej w przypadku wystąpienia okoliczności losowych innych niż wskazane w ust. 1.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§19/ust3",
+   "segment": "",
+   "unit": "§ 19 ust. 3",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "3. Termin złożenia rozprawy doktorskiej może być przedłużony, łącznie nie dłużej niż o 2 lata.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§19/ust4",
+   "segment": "",
+   "unit": "§ 19 ust. 4",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "4. Wniosek o przedłużenie terminu złożenia rozprawy doktorskiej doktorant składa do kierownika, nie wcześniej niż po pozytywnej ocenie śródokresowej z zastrzeżeniem ust. 5",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§19/ust5",
+   "segment": "",
+   "unit": "§ 19 ust. 5",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "5. Doktorant może złożyć wniosek o przedłużenie terminu złożenia rozprawy doktorskiej na podstawie ust. 1 pkt 5 w trakcie całego cyklu kształcenia.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§19/ust6",
+   "segment": "",
+   "unit": "§ 19 ust. 6",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "6. Przedłużenie terminu złożenia rozprawy doktorskiej za zgodą kierownika może skutkować przesunięciem terminów uzyskania zaliczeń poszczególnych zajęć określonych w programie kształcenia.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§19/ust7",
+   "segment": "",
+   "unit": "§ 19 ust. 7",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "7. Do wniosku o przedłużenie terminu złożenia rozprawy doktorskiej doktorant dołącza dokument uzasadniający przedłużenie oraz opinię promotora lub promotorów.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§19/ust8",
+   "segment": "",
+   "unit": "§ 19 ust. 8",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "8. W przypadku przedłużenia terminu złożenia rozprawy doktorskiej kierownik w porozumieniu z doktorantem i promotorem lub promotorami określa termin wypełnienia przez doktoranta obowiązków wynikających z programu kształcenia i indywidualnego planu badawczego.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§19/ust9",
+   "segment": "",
+   "unit": "§ 19 ust. 9",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "9. Na wniosek doktoranta, kierownik zawiesza jego kształcenie na okres odpowiadający czasowi trwania urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, urlopu ojcowskiego oraz urlopu rodzicielskiego, określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy. Decyzja o zawieszeniu kształcenia może skutkować modyfikacją indywidualnego planu badawczego, także w zakresie terminu złożenia rozprawy doktorskiej.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§19/ust10",
+   "segment": "",
+   "unit": "§ 19 ust. 10",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "10. Na wniosek doktoranta, w przypadku wystąpienia innych niż wskazane w ust. 9 okoliczności losowych kierownik może zawiesić jego kształcenie. Kierownik podejmuje decyzję o okresie zawieszenia oraz o terminie wypełnienia przez doktoranta obowiązków wynikających z realizacji programu kształcenia. Decyzja o zawieszeniu kształcenia może skutkować modyfikacją indywidualnego planu badawczego, także w zakresie terminu złożenia rozprawy doktorskiej.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§19/ust11",
+   "segment": "",
+   "unit": "§ 19 ust. 11",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "11. Okresu zawieszenia nie wlicza się do czasu trwania kształcenia doktoranta.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§20/ust1",
+   "segment": "",
+   "unit": "§ 20 ust. 1",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "1. Doktorant ma obowiązek zaliczenia wszystkich zajęć, w tym praktyk zawodowych określonych w programie kształcenia.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§20/ust2",
+   "segment": "",
+   "unit": "§ 20 ust. 2",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "2. Okresem rozliczeniowym w szkole doktorskiej jest semestr.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§20/ust3",
+   "segment": "",
+   "unit": "§ 20 ust. 3",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "3. Zaliczeniu podlegają odpowiednio kolejne semestry i lata zgodnie z programem kształcenia.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§20/ust4",
+   "segment": "",
+   "unit": "§ 20 ust. 4",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "4. Warunkiem zaliczenia semestru jest zaliczenie zajęć wynikających z programu kształcenia oraz spełnienie innych wymagań określonych dla danego semestru w programie kształcenia i indywidualnym planie badawczym.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§20/ust5",
+   "segment": "",
+   "unit": "§ 20 ust. 5",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "5. Zaliczenie przedmiotu doktorant może uzyskać w terminie podstawowym lub poprawkowym wyznaczonym w czasie sesji poprawkowej.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§20/ust6",
+   "segment": "",
+   "unit": "§ 20 ust. 6",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "6. Zaliczenie zajęć „język obcy” jest potwierdzone certyfikatem poświadczającym znajomość tego języka na poziomie biegłości językowej co najmniej B2.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§20/ust7",
+   "segment": "",
+   "unit": "§ 20 ust. 7",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "7. Rozliczenie doktoranta odbywa się na podstawie:\n1) danych wprowadzonych do USOS;\n2) sprawozdania z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§20/ust8",
+   "segment": "",
+   "unit": "§ 20 ust. 8",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "8. Sprawozdanie z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej zawiera w szczególności informacje na temat:\n1) postępów w realizacji indywidualnego planu badawczego;\n2) przebiegu praktyk zawodowych;\n3) postępów w pracy nad rozprawą doktorską oraz o ile występują: 1) publikacji naukowych; 2) udziału w konferencjach naukowych; 3) udziału w projektach badawczych;\n4) złożonych wniosków grantowych;\n5) wyjazdów lub staży badawczych;\n6) działalności organizacyjnej na rzecz Uczelni.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§20/ust9",
+   "segment": "",
+   "unit": "§ 20 ust. 9",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "9. Sprawozdanie, o którym mowa w ust. 7 pkt 2 podlega zatwierdzeniu przez promotora.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§20/ust10",
+   "segment": "",
+   "unit": "§ 20 ust. 10",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "10. Zaliczenie roku oraz potwierdzenie rejestracji na kolejny rok jest dokonywane w:\n1) USOS;\n2) kartach okresowych osiągnięć doktoranta.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§21/ust1",
+   "segment": "",
+   "unit": "§ 21 ust. 1",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "1. W szkole doktorskiej stosowana jest następująca skala ocen: bardzo dobry bdb 5,0 plus dobry +db 4,5 dobry db 4,0 plus dostateczny +dst 3,5 dostateczny dst 3,0 niedostateczny ndst 2,0",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§21/ust2",
+   "segment": "",
+   "unit": "§ 21 ust. 2",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "2. Dla każdych zajęć jest wystawiana jedna ocena końcowa z zastosowaniem skali ocen, o której mowa w ust. 1.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§21/ust3",
+   "segment": "",
+   "unit": "§ 21 ust. 3",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "3. Oceną końcową z zajęć jest ocena wystawiona w terminie podstawowym lub poprawkowym.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§21/ust4",
+   "segment": "",
+   "unit": "§ 21 ust. 4",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "4. Kryteria zaliczenia poszczególnych zajęć ustala koordynator zajęć i podaje do wiadomości doktorantów w karcie zajęć w terminie 14 dni od rozpoczęcia zajęć.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§21/ust5",
+   "segment": "",
+   "unit": "§ 21 ust. 5",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "5. W przypadku, gdy program kształcenia nie wymaga wystawienia oceny przy zaliczeniu danej formy zajęć, prowadzący oceniając doktoranta wpisuje:\n1) zal – w przypadku zaliczenia zajęć;\n2) nzal – w przypadku niezaliczenia zajęć.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§21/ust6",
+   "segment": "",
+   "unit": "§ 21 ust. 6",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "6. Realizację praktyk zawodowych potwierdza promotor.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§22/ust1",
+   "segment": "",
+   "unit": "§ 22 ust. 1",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "1. Doktorant może złożyć wniosek o indywidualną organizację kształcenia.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§22/ust2",
+   "segment": "",
+   "unit": "§ 22 ust. 2",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "2. Zaopiniowany przez promotora lub promotorów wniosek jest składany do kierownika nie później niż 30 dni od rozpoczęcia danego roku akademickiego.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§22/ust3",
+   "segment": "",
+   "unit": "§ 22 ust. 3",
+   "path": [
+    "Indywidualny plan badawczy"
+   ],
+   "text": "3. W uzasadnionych przypadkach dopuszcza się możliwość złożenia wniosku o indywidualną organizację kształcenia po terminie wskazanym w ust. 2, bezpośrednio po wystąpieniu okoliczności uzasadniających ten wniosek.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§23/ust1",
+   "segment": "",
+   "unit": "§ 23 ust. 1",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "1. Realizacja indywidualnego planu badawczego podlega ocenie śródokresowej.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§23/ust2",
+   "segment": "",
+   "unit": "§ 23 ust. 2",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "2. Ocena śródokresowa jest przeprowadzana w połowie okresu kształcenia określonego w programie kształcenia, a w przypadku kształcenia trwającego 6 semestrów – w trakcie czwartego semestru.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§23/ust3",
+   "segment": "",
+   "unit": "§ 23 ust. 3",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "3. Ocena śródokresowa jest dokonywana na podstawie stanu realizacji indywidualnego planu badawczego przedstawionego i udokumentowanego przez doktoranta.",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "§23/ust4",
+   "segment": "",
+   "unit": "§ 23 ust. 4",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "4. W przypadku wątpliwości komisji, co do stanu realizacji indywidualnego planu badawczego komisja ds. oceny śródokresowej może przeprowadzić z doktorantem dyskusję, w trakcie której zadawane będą mu pytania w zakresie postępu prac w realizacji indywidualnego planu badawczego.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust5",
+   "segment": "",
+   "unit": "§ 23 ust. 5",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "5. Rektor może określić szczegółowe zasady przeprowadzenia oceny śródokresowej, nie później niż do dnia 30 czerwca roku akademickiego poprzedzającego rok akademicki, w którym ma się odbyć ocena śródokresowa.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust6",
+   "segment": "",
+   "unit": "§ 23 ust. 6",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "6. W terminie ustalonym przez kierownika lub Rektora, doktorant przedstawia dokumentację obrazującą stan postępu prac w realizacji indywidualnego planu badawczego.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust7",
+   "segment": "",
+   "unit": "§ 23 ust. 7",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "7. W przypadku wystąpienia zmian w zakresie postępu prac w realizacji indywidualnego planu badawczego, zaistniałych po terminie, o którym mowa w ust. 6, a przed terminem oceny śródokresowej, doktorant ma prawo uzupełnić złożoną dokumentację obrazującą stan postępu prac w realizacji indywidualnego planu badawczego. Uzupełnioną dokumentację można złożyć nie później niż 7 dni przed zaplanowanym terminem posiedzenia komisji, na którym ma się odbyć ocena śródokresowa.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust8",
+   "segment": "",
+   "unit": "§ 23 ust. 8",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "8. Termin przeprowadzenia oceny śródokresowej ustala kierownik i podaje do wiadomości doktorantów nie później niż na sześć miesięcy przed terminem oceny.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust9",
+   "segment": "",
+   "unit": "§ 23 ust. 9",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "9. Warunkiem przystąpienia do oceny śródokresowej jest uzyskanie zaliczenia wszystkich zajęć wynikających z programu kształcenia.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust10",
+   "segment": "",
+   "unit": "§ 23 ust. 10",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "10. Ocena śródokresowa kończy się wynikiem pozytywnym albo negatywnym. Wynik oceny wraz z uzasadnieniem jest jawny.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§23/ust11",
+   "segment": "",
+   "unit": "§ 23 ust. 11",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "11. Od negatywnego wyniku oceny śródokresowej doktorantowi przysługuje wniosek o ponowne rozpatrzenie sprawy skierowany do komisji ds. oceny śródokresowej w terminie 14 dni od zapoznania się przez niego z wynikiem oceny.",
+   "page": 22,
+   "note": ""
+  },
+  {
+   "id": "§24/ust1",
+   "segment": "",
+   "unit": "§ 24 ust. 1",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "1. Oceny śródokresowej doktoranta dokonuje komisja ds. oceny śródokresowej w pełnym składzie zwykłą większością głosów.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust2",
+   "segment": "",
+   "unit": "§ 24 ust. 2",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "2. Komisję ds. oceny śródokresowej powołuje kierownik indywidualnie dla każdego doktoranta spośród osób wskazanych przez właściwą radę dyscypliny.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust3",
+   "segment": "",
+   "unit": "§ 24 ust. 3",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "3. Powołanie komisji ds. oceny śródokresowej następuje najpóźniej na 30 dni przed terminem złożenia przez doktoranta dokumentacji do oceny śródokresowej.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust4",
+   "segment": "",
+   "unit": "§ 24 ust. 4",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "4. W skład komisji ds. oceny śródokresowej wchodzą 3 osoby, w tym co najmniej 1 osoba posiadająca stopień doktora habilitowanego lub tytuł profesora w dyscyplinie, w której przygotowywana jest rozprawa doktorska, zatrudniona poza Uczelnią.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust5",
+   "segment": "",
+   "unit": "§ 24 ust. 5",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "5. W posiedzeniach komisji mogą uczestniczyć w charakterze obserwatorów promotor oraz przedstawiciel samorządu wskazany przez przewodniczącego samorządu, za wyjątkiem części obejmującej naradę oraz głosowanie nad wynikiem oceny śródokresowej.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust6",
+   "segment": "",
+   "unit": "§ 24 ust. 6",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "6. Osoby, które pełniły lub pełnią funkcję promotora lub promotora pomocniczego doktoranta nie mogą być członkami komisji ds. oceny śródokresowej.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust7",
+   "segment": "",
+   "unit": "§ 24 ust. 7",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "7. Skład osobowy komisji ds. oceny śródokresowej jest jawny.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust8",
+   "segment": "",
+   "unit": "§ 24 ust. 8",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "8. Pierwsze posiedzenie komisji ds. oceny śródokresowej, na którym następuje wybór przewodniczącego i sekretarza zwołuje kierownik.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§24/ust9",
+   "segment": "",
+   "unit": "§ 24 ust. 9",
+   "path": [
+    "Ocena śródokresowa"
+   ],
+   "text": "9. Posiedzenia komisji ds. oceny śródokresowej mogą odbywać się przy wykorzystaniu urządzeń technicznych umożliwiających komunikację na odległość z jednoczesnym przekazem obrazu i dźwięku.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§25/ust1",
+   "segment": "",
+   "unit": "§ 25 ust. 1",
+   "path": [
+    "Skreślenie z listy doktorantów"
+   ],
+   "text": "1. Doktoranta skreśla się z listy doktorantów w przypadku:\n1) negatywnego wyniku oceny śródokresowej;\n2) niezłożenia rozprawy doktorskiej w terminie określonym w indywidualnym planie badawczym;\n3) rezygnacji z kształcenia.",
+   "page": 23,
+   "note": ""
+  },
+  {
+   "id": "§25/ust2",
+   "segment": "",
+   "unit": "§ 25 ust. 2",
+   "path": [
+    "Skreślenie z listy doktorantów"
+   ],
+   "text": "2. Doktorant może być skreślony z listy doktorantów w przypadku:\n1) niezadowalającego postępu w przygotowaniu rozprawy doktorskiej;\n2) niewywiązywania się z obowiązków, o których mowa w § 9.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "§25/ust3",
+   "segment": "",
+   "unit": "§ 25 ust. 3",
+   "path": [
+    "Skreślenie z listy doktorantów"
+   ],
+   "text": "3. Skreślenie z listy doktorantów następuje w drodze decyzji administracyjnej.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "§25/ust4",
+   "segment": "",
+   "unit": "§ 25 ust. 4",
+   "path": [
+    "Skreślenie z listy doktorantów"
+   ],
+   "text": "4. W przypadku, o którym mowa w ust. 2 Rektor podejmuje decyzję po uzyskaniu opinii promotora lub promotorów.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "§26",
+   "segment": "",
+   "unit": "§ 26",
+   "path": [
+    "Tryb złożenia rozprawy doktorskiej"
+   ],
+   "text": "Doktorant przedkłada ukończoną rozprawę doktorską radzie dyscyplin na zasadach określonych w odrębnych przepisach obowiązujących na Uczelni.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "§27/ust1",
+   "segment": "",
+   "unit": "§ 27 ust. 1",
+   "path": [
+    "Dokumentacja przebiegu kształcenia"
+   ],
+   "text": "1. Dokumentacja przebiegu kształcenia prowadzona jest w formie papierowej i elektronicznej odpowiednio w:\n1) teczkach akt osobowych doktoranta;\n2) USOS.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "§27/ust2",
+   "segment": "",
+   "unit": "§ 27 ust. 2",
+   "path": [
+    "Dokumentacja przebiegu kształcenia"
+   ],
+   "text": "2. W teczce akt osobowych doktoranta przechowuje się:\n1) dokumenty wymagane od kandydata do szkoły doktorskiej, określone w zasadach rekrutacji w szczególności:\na) kwestionariusz osobowy,\nb) kopię dyplomu ukończenia jednolitych studiów magisterskich albo studiów I i II stopnia,\nc) kopię suplementu do dyplomu jednolitych studiów magisterskich albo studiów I i II stopnia lub indeksu w przypadku nieposiadania suplementu,\nd) oświadczenie o wcześniejszym kształceniu w szkole doktorskiej lub na studiach doktoranckich,\ne) opis dotychczasowej działalności naukowej wraz z dokumentami potwierdzającymi (w tym kopie artykułów naukowych),\nf) deklarację osoby posiadającej tytuł naukowy profesora lub stopień naukowy doktora habilitowanego o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej,\ng) deklaracja kierownika jednostki organizacyjnej, w której będzie realizowana rozprawa doktorska w sprawie przyjęcia doktoranta;\n2) dokumenty stanowiące podstawę przyjęcia do szkoły doktorskiej:\na) podpisany przez doktoranta akt ślubowania,\nb) potwierdzenie odbioru legitymacji doktoranta, a także jej duplikatu,\nc) w przypadku cudzoziemców - decyzja o przyjęciu do szkoły doktorskiej;\n3) dokumenty związane z przebiegiem kształcenia:\na) wniosek o wyznaczenie promotora lub promotorów,\nb) indywidualny plan badawczy wraz ze zmianami,\nc) sprawozdanie z pracy naukowej i postępów w przygotowaniu rozprawy doktorskiej,\nd) uzasadnienie oceny śródokresowej sporządzone przez komisję ds. oceny śródokresowej,\ne) decyzje dotyczące przebiegu kształcenia,\nf) karty okresowych osiągnięć sporządzanych w postaci wydruków danych elektronicznych z USOS,\ng) certyfikat lub dyplom potwierdzający znajomość języka obcego na poziomie biegłości językowej co najmniej B2,\nh) inne dokumenty poświadczające osiągnięcia wskazane w arkuszu oceny doktoranta.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "§27/ust3",
+   "segment": "",
+   "unit": "§ 27 ust. 3",
+   "path": [
+    "Dokumentacja przebiegu kształcenia"
+   ],
+   "text": "3. Szkoła doktorska prowadzi album doktorantów w formie elektronicznej.",
+   "page": 25,
+   "note": ""
+  },
+  {
+   "id": "§27/ust4",
+   "segment": "",
+   "unit": "§ 27 ust. 4",
+   "path": [
+    "Dokumentacja przebiegu kształcenia"
+   ],
+   "text": "4. Do albumu doktorantów wpisuje się:\n1) numer albumu\n2) datę rozpoczęcia kształcenia,\n3) imiona i nazwisko,\n4) datę i miejsce urodzenia,\n5) numer PESEL a w przypadku jego braku – nazwę i numer dokumentu potwierdzającego tożsamość oraz nazwę państwa, które go wydało,\n6) informację o dokumencie stanowiącym podstawę do ubiegania się o przyjęcie do szkoły doktorskiej,\n7) datę rozpoczęcia kształcenia w szkole doktorskiej,\n8) datę ukończenia kształcenia w szkole doktorskiej albo datę skreślenia z listy doktorantów.",
+   "page": 25,
+   "note": ""
+  },
+  {
+   "id": "§28/ust1",
+   "segment": "",
+   "unit": "§ 28 ust. 1",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "1. Doktorant podlega odpowiedzialności dyscyplinarnej za naruszenie przepisów obowiązujących w Uczelni oraz za czyn uchybiający godności doktoranta.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "§28/ust2",
+   "segment": "",
+   "unit": "§ 28 ust. 2",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "2. Za ten sam czyn doktorant nie może być ukarany jednocześnie przez Rektora i komisję dyscyplinarną.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "§28/ust3",
+   "segment": "",
+   "unit": "§ 28 ust. 3",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "3. Karami dyscyplinarnymi są:\n1) upomnienie;\n2) nagana;\n3) nagana z ostrzeżeniem;\n4) zawieszenie w określonych prawach doktoranta na okres do 1 roku;\n5) wydalenie z Uczelni.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "§28/ust4",
+   "segment": "",
+   "unit": "§ 28 ust. 4",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "4. W sprawach dyscyplinarnych doktorantów orzekają komisja dyscyplinarna oraz odwoławcza komisja dyscyplinarna, powołana na zasadach określonych w Statucie.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "§28/ust5",
+   "segment": "",
+   "unit": "§ 28 ust. 5",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "5. Komisja dyscyplinarna orzeka w składzie złożonym z przewodniczącego składu orzekającego, którym jest nauczyciel akademicki, oraz w równej liczbie nauczycieli akademickich i doktorantów.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "§28/ust6",
+   "segment": "",
+   "unit": "§ 28 ust. 6",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "6. Za przewinienie mniejszej wagi Rektor może wymierzyć doktorantowi karę upomnienia, po uprzednim wysłuchaniu doktoranta lub jego obrońcy.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "§28/ust7",
+   "segment": "",
+   "unit": "§ 28 ust. 7",
+   "path": [
+    "Odpowiedzialność dyscyplinarna doktorantów"
+   ],
+   "text": "7. Doktorant ukarany przez Rektora karą upomnienia, może wnieść odwołanie do komisji dyscyplinarnej. Odwołanie wnosi się w terminie 14 dni od dnia doręczenia zawiadomienia o ukaraniu. Komisja dyscyplinarna może w tym przypadku wymierzyć tylko karę upomnienia.",
+   "page": 26,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto to jest dr Wojcicki i jakie przedmioty prowadzi?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"osoba\": \"dr Wojcicki\"}, {\"co\": \"zajecia_osoby\", \"osoba\": \"dr Wojcicki\"}]}", "prompt_tokens": 4855, "completion_tokens": 92, "finish_reason": "stop"}

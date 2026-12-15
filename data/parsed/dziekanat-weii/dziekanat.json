@@ -1,0 +1,414 @@
+{
+ "document": "dziekanat-weii/dziekanat",
+ "work": "dziekanat-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanat",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "GODZINY PRZYJĘĆ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci studiów stacjonarnych (dziennych)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studentów studiów stacjonarnych zapraszamy codziennie od poniedziałku do piątku w godz. od 8:00 do 14:00.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci studiów niestacjonarnych (zaocznych)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informujemy, że w semestrze zimowym 2026/2027 Dziekanat WEiI będzie czynny w godz. od 8:00 do 12:00 w soboty zjazdowe w następujących terminach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "październik: 10, 24",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "listopad: 7, 21",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "grudzień: ---",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "styczeń: ---",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "luty: ---",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pozostałe soboty Dziekanat będzie nieczynny.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zapraszamy również codziennie od poniedziałku do piątku w godz. od 8:00 do 14:00.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poza godzinami przyjęć",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informujemy, że poza godzinami przyjęć Dziekanatu (w godzinach otwarcia budynku A) wnioski/pisma studenckie można składać do skrzynki podawczej, która umiejscowiona jest na korytarzu (na ścianie) obok pomieszczeń dziekanatu Wydziału. Zachęcamy także do załatwiania spraw poprzez kontakt mailowy z pracownikami Dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tok studiów stacjonarnych i niestacjonarnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "AUTOMATYKA I ROBOTYKA - studia stacjonarne pierwszego stopnia (EA-DI) i studia stacjonarne drugiego stopnia (EA-DU): pokój A.107, tel. 17 743 2429, mgolab@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ELEKTROMOBILNOŚĆ - studia stacjonarne pierwszego stopnia (EM-DI): pokój A.107, tel. 17 865 1232, bs@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ELEKTRONIKA I TELEKOMUNIKACJA - studia stacjonarne pierwszego stopnia (ET-DI) i studia stacjonarne drugiego stopnia (ET/E-DU): pokój A.107, tel. 17 865 1232, bs@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ELEKTROTECHNIKA - studia stacjonarne pierwszego stopnia (EE-DI) i studia niestacjonarne pierwszego stopnia (EE-ZI): pokój A.106, 17 865 1998, pondel@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ELEKTROTECHNIKA - studia stacjonarne drugiego stopnia (EE-DU) i studia niestacjonarne drugiego stopnia (EE-ZU/08, EE-ZU/25): pokój A.107, tel. 17 865 1765, derkat@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "INFORMATYKA - studia stacjonarne pierwszego stopnia (EF-DI): pokój A.105, tel. 17 743 2430, dorkuz@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "INFORMATYKA - studia niestacjonarne pierwszego stopnia (EF-ZI) i studia niestacjonarne drugiego stopnia (EF-ZU): pokój A.107, tel. 17 743 2429, mgolab@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "INFORMATYKA - studia stacjonarne drugiego stopnia (EF-DU): pokój A.107, tel. 17 865 1765, derkat@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ODBIÓR DYPLOMÓW",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbiór dyplomów odbywa się w p.109, a absolwenci proszeni są o wcześniejszy kontakt z osobą odpowiedzialną – mgr inż. Beatą Szczęsną w p.107.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KIEROWNIK ADMINISTRACYJNY WYDZIAŁU",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pokój A.104, tel. 17 865 1289, dwe@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRACOWNICY DZIEKANATU WYDZIAŁU ELEKTROTECHNIKI I INFORMATYKI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(szczegółowe dane kontaktowe dostępne po kliknięciu w link z imieniem i nazwiskiem pracownika)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Renata Fularska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Katarzyna Deręgowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Dorota Kuźniar",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Magdalena Mach",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Waldemar Pondel",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Beata Szczęsna",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dziekanat\nGODZINY PRZYJĘĆ\nStudenci studiów stacjonarnych (dziennych)\nStudentów studiów stacjonarnych zapraszamy codziennie od poniedziałku do piątku w godz. od 8:00 do 14:00.\nStudenci studiów niestacjonarnych (zaocznych)\nInformujemy, że w semestrze zimowym 2026/2027 Dziekanat WEiI będzie czynny w godz. od 8:00 do 12:00 w soboty zjazdowe w następujących terminach:\npaździernik: 10, 24\nlistopad: 7, 21\ngrudzień: ---\nstyczeń: ---\nluty: ---\nW pozostałe soboty Dziekanat będzie nieczynny.\nZapraszamy również codziennie od poniedziałku do piątku w godz. od 8:00 do 14:00.\nPoza godzinami przyjęć\nInformujemy, że poza godzinami przyjęć Dziekanatu (w godzinach otwarcia budynku A) wnioski/pisma studenckie można składać do skrzynki podawczej, która umiejscowiona jest na korytarzu (na ścianie) obok pomieszczeń dziekanatu Wydziału. Zachęcamy także do załatwiania spraw poprzez kontakt mailowy z pracownikami Dziekanatu.\nTok studiów stacjonarnych i niestacjonarnych\nAUTOMATYKA I ROBOTYKA - studia stacjonarne pierwszego stopnia (EA-DI) i studia stacjonarne drugiego stopnia (EA-DU): pokój A.107, tel. 17 743 2429, mgolab@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "ELEKTROMOBILNOŚĆ - studia stacjonarne pierwszego stopnia (EM-DI): pokój A.107, tel. 17 865 1232, bs@prz.edu.pl\nELEKTRONIKA I TELEKOMUNIKACJA - studia stacjonarne pierwszego stopnia (ET-DI) i studia stacjonarne drugiego stopnia (ET/E-DU): pokój A.107, tel. 17 865 1232, bs@prz.edu.pl\nELEKTROTECHNIKA - studia stacjonarne pierwszego stopnia (EE-DI) i studia niestacjonarne pierwszego stopnia (EE-ZI): pokój A.106, 17 865 1998, pondel@prz.edu.pl\nELEKTROTECHNIKA - studia stacjonarne drugiego stopnia (EE-DU) i studia niestacjonarne drugiego stopnia (EE-ZU/08, EE-ZU/25): pokój A.107, tel. 17 865 1765, derkat@prz.edu.pl\nINFORMATYKA - studia stacjonarne pierwszego stopnia (EF-DI): pokój A.105, tel. 17 743 2430, dorkuz@prz.edu.pl\nINFORMATYKA - studia niestacjonarne pierwszego stopnia (EF-ZI) i studia niestacjonarne drugiego stopnia (EF-ZU): pokój A.107, tel. 17 743 2429, mgolab@prz.edu.pl\nINFORMATYKA - studia stacjonarne drugiego stopnia (EF-DU): pokój A.107, tel. 17 865 1765, derkat@prz.edu.pl\nODBIÓR DYPLOMÓW\nOdbiór dyplomów odbywa się w p.109, a absolwenci proszeni są o wcześniejszy kontakt z osobą odpowiedzialną – mgr inż. Beatą Szczęsną w p.107.\nKIEROWNIK ADMINISTRACYJNY WYDZIAŁU",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "pokój A.104, tel. 17 865 1289, dwe@prz.edu.pl\nPRACOWNICY DZIEKANATU WYDZIAŁU ELEKTROTECHNIKI I INFORMATYKI\n(szczegółowe dane kontaktowe dostępne po kliknięciu w link z imieniem i nazwiskiem pracownika)\nmgr inż. Renata Fularska\nmgr Katarzyna Deręgowska\nmgr inż. Dorota Kuźniar\nmgr inż. Magdalena Mach\nmgr inż. Waldemar Pondel\nmgr inż. Beata Szczęsna",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

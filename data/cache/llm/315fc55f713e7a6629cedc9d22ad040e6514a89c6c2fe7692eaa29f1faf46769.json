@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy na moich studiach informatycznych I stopnia na Wydziale Elektrotechniki i Informatyki uczą języka COBOL?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"COBOL\"}]}", "prompt_tokens": 7003, "completion_tokens": 83, "finish_reason": "stop"}

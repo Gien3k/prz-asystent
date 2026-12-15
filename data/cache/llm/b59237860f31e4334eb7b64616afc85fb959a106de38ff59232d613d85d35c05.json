@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto będzie prowadził Pracownię problemową II w przyszłym roku akademickim?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"to_samo\": true, \"semestr_zmiana\": 1}]}", "prompt_tokens": 4896, "completion_tokens": 81, "finish_reason": "stop"}

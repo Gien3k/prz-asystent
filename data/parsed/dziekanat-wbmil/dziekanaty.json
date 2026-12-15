@@ -1,0 +1,654 @@
+{
+ "document": "dziekanat-wbmil/dziekanaty",
+ "work": "dziekanat-wbmil",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanaty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik Administracyjny Wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inż. Ewelina Świtalska-Kufel",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 126",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 865 1755",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: rm@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lotnictwo i kosmonautyka studia stacjonarne I - go i II - go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Krzysztof Żmuda",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 121",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 865 1510",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: kzmuda@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć: poniedziałek - czwartek 1000–1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. Kształcenia dr inż. Tomasz Lis",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji studia stacjonarne I - go i II - go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Joanna Krypel",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 125a",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 865 1820",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: jkum@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć: poniedziałek - czwartek 1000–1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechatronika studia stacjonarne I-go i II-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria wzornictwa przemysłowego I-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Ewa Kawalec",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 120",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 865 1205",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: ekawalec@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć: poniedziałek - czwartek 1000–1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechatronika studia stacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia dr hab. inż. Paweł Rzucidło, prof. Uczelni",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria wzornictwa przemysłowego I-go stopnia - Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn studia stacjonarne I-go i II-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria mechaniczna studia stacjonarne I-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Małgorzata Misiak",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 127",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 865 1920",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: mmisiak@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć: poniedziałek - czwartek 1000–1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Prodziekan ds. Kształcenia dr inż. Tomasz Lis",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria materiałowa studia stacjonarne I-go i II-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowoczesne materiały lotnicze stacjonarne I-go i II-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn studia niestacjonarne I - go i II - go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stacjonarne I-go i II-go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Angelika Gorczyca",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 119",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 865 1441",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: agorczyca@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć: poniedziałek - czwartek 1000–1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Soboty w dniach zjazdu: 800–1200",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn studia niestacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria materiałowa studia stacjonarne I-go i II-go stopnia - Prodziekan ds. Kształcenia dr inż. Tomasz Lis",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowoczesne materiały lotnicze studia stacjonarne I-go i II-go stopnia - Prodziekan ds. Kształcenia dr inż. Tomasz Lis",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria środków transportu studia stacjonarne I - go i II - go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji studia niestacjonarne I - go i II - go stopnia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr inż. Zuzanna Ziemianin",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. L-28, pok. 119",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel: 17 743 2442",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: zziemianin@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć: poniedziałek-czwartek 1000–1300",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Soboty w dniach zjazdu: 800–1200",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inżynieria środków transportu studia stacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia dr hab. inż. Paweł Rzucidło, prof. uczelni",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji studia niestacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dziekanaty\nKierownik Administracyjny Wydziału\ninż. Ewelina Świtalska-Kufel\nbud. L-28, pok. 126\ntel: 17 865 1755\ne-mail: rm@prz.edu.pl\nLotnictwo i kosmonautyka studia stacjonarne I - go i II - go stopnia\nmgr Krzysztof Żmuda\nbud. L-28, pok. 121\ntel: 17 865 1510\ne-mail: kzmuda@prz.edu.pl\nGodziny przyjęć: poniedziałek - czwartek 1000–1300\nProdziekan ds. Kształcenia dr inż. Tomasz Lis\nZarządzanie i inżynieria produkcji studia stacjonarne I - go i II - go stopnia\nmgr Joanna Krypel\nbud. L-28, pok. 125a\ntel: 17 865 1820\ne-mail: jkum@prz.edu.pl\nGodziny przyjęć: poniedziałek - czwartek 1000–1300\nProdziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana\nMechatronika studia stacjonarne I-go i II-go stopnia\nInżynieria wzornictwa przemysłowego I-go stopnia\nmgr Ewa Kawalec\nbud. L-28, pok. 120\ntel: 17 865 1205\ne-mail: ekawalec@prz.edu.pl\nGodziny przyjęć: poniedziałek - czwartek 1000–1300\nMechatronika studia stacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia dr hab. inż. Paweł Rzucidło, prof. Uczelni\nInżynieria wzornictwa przemysłowego I-go stopnia - Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana\nMechanika i budowa maszyn studia stacjonarne I-go i II-go stopnia",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Inżynieria mechaniczna studia stacjonarne I-go stopnia\nmgr Małgorzata Misiak\nbud. L-28, pok. 127\ntel: 17 865 1920\ne-mail: mmisiak@prz.edu.pl\nGodziny przyjęć: poniedziałek - czwartek 1000–1300\nProdziekan ds. Kształcenia dr inż. Tomasz Lis\nInżynieria materiałowa studia stacjonarne I-go i II-go stopnia\nNowoczesne materiały lotnicze stacjonarne I-go i II-go stopnia\nMechanika i budowa maszyn studia niestacjonarne I - go i II - go stopnia\nstacjonarne I-go i II-go stopnia\nmgr inż. Angelika Gorczyca\nbud. L-28, pok. 119\ntel: 17 865 1441\ne-mail: agorczyca@prz.edu.pl\nGodziny przyjęć: poniedziałek - czwartek 1000–1300\nSoboty w dniach zjazdu: 800–1200\nMechanika i budowa maszyn studia niestacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana\nInżynieria materiałowa studia stacjonarne I-go i II-go stopnia - Prodziekan ds. Kształcenia dr inż. Tomasz Lis\nNowoczesne materiały lotnicze studia stacjonarne I-go i II-go stopnia - Prodziekan ds. Kształcenia dr inż. Tomasz Lis\nInżynieria środków transportu studia stacjonarne I - go i II - go stopnia\nZarządzanie i inżynieria produkcji studia niestacjonarne I - go i II - go stopnia\nmgr inż. Zuzanna Ziemianin",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "bud. L-28, pok. 119\ntel: 17 743 2442\ne-mail: zziemianin@prz.edu.pl\nGodziny przyjęć: poniedziałek-czwartek 1000–1300\nSoboty w dniach zjazdu: 800–1200\nInżynieria środków transportu studia stacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia dr hab. inż. Paweł Rzucidło, prof. uczelni\nZarządzanie i inżynieria produkcji studia niestacjonarne I - go i II - go stopnia - Prodziekan ds. Kształcenia prof. dr hab. inż. Andrzej Pacana",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

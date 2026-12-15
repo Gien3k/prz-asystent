@@ -1,0 +1,510 @@
+{
+ "document": "egzamin-dyplomowy-wch/2023_03_15_weryfikacja_efektow",
+ "work": "egzamin-dyplomowy-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Regulamin egzaminów kompetencyjnych",
+    "obowiązujący na Wydziale Chemicznym Politechniki Rzeszowskiej",
+    "z dnia 15 marca 2023 r."
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Ilekroć w Regulaminie jest mowa o:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "egzaminie weryfikującym efekty uczenia się - oznacza to egzamin dla studentów ostatniego semestru studiów I lub II stopnia, będący elementem egzaminu dyplomowego;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "egzaminie wstępnym – oznacza to egzamin dla kandydatów na studia II stopnia, sprawdzający posiadane przez kandydata kompetencje wymagane do podjęcia studiów drugiego stopnia na danym kierunku;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "Uchwale – oznacza to Uchwałę Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów pierwszego i drugiego stopnia obowiązującą w bieżącym roku akademickim;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "Komisji – oznacza to komisję egzaminacyjną, której skład określa dziekan;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "5",
+        "title": "",
+        "text": "zdającym – oznacza studenta ostatniego semestru studiów I lub II stopnia lub kandydata na studia II stopnia.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Egzamin weryfikujący efekty uczenia się oraz egzamin wstępny są egzaminami pisemnymi, które zawierają 30 pytań i są testem jednokrotnego wyboru. Test jest oceniany w skali 0 do 30 pkt., a przy ustalaniu wyniku egzaminu stosuje się następującą skalę:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "litera",
+        "number": "a",
+        "title": "",
+        "text": "liczba uzyskanych punktów 15 – 17 odpowiada ocenie dst (3,0);",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "b",
+        "title": "",
+        "text": "liczba uzyskanych punktów 18 – 20 odpowiada ocenie +dst (3,5);",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "c",
+        "title": "",
+        "text": "liczba uzyskanych punktów 21 – 23 odpowiada ocenie db (4,0);",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "d",
+        "title": "",
+        "text": "liczba uzyskanych punktów 24 – 26 odpowiada ocenie +db (4,5);",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "litera",
+        "number": "e",
+        "title": "",
+        "text": "liczba uzyskanych punktów 27 – 30 odpowiada ocenie bdb (5,0).",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Czas trwania egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego wynosi 30 minut.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Szczegółowy zakres zagadnień dotyczący egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego podawany jest do wiadomości zdających najpóźniej do 31 października roku akademickiego, w którym egzamin jest realizowany (dotyczy studentów studiów I stopnia i kandydatów ubiegających się o przyjęcia na studia II stopnia) i do 31 marca roku akademickiego, w którym egzamin jest realizowany (dotyczy studentów studiów II stopnia).",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Terminy przeprowadzenia egzaminów ustala dziekan i podaje do wiadomości zdających na stronie internetowej Wydziału, na co najmniej jeden miesiąc przed ustalonym terminem egzaminu. Zdający są zobowiązani przystąpić do egzaminu w terminach ustalonych przez dziekana.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Każdy zdający ma prawo do dwóch terminów egzaminu (egzamin podstawowy i egzamin poprawkowy), przeprowadzonych w zaplanowanych terminach.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Ocenę ostateczną z egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego stanowi:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "ocena uzyskana z testu, zgodnie z §2,",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "w przypadku poprawy oceny pozytywnej ocena z egzaminu poprawkowego.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadku uzyskania z egzaminu weryfikującego efekty uczenia się lub egzaminu wstępnego oceny „niedostateczny” (ndst; 2,0) w terminach podstawowym i poprawkowym albo nieusprawiedliwionego nieprzystąpienia do egzaminu w ustalonych terminach, dziekan może podjąć decyzję o przeprowadzeniu weryfikacji osiągnięcia efektów uczenia się w dodatkowym terminie, którego termin traktuje się jako ostateczny.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "Zdający egzamin weryfikujący efekty uczenia się lub egzamin sprawdzający zgłasza się na egzamin z dokumentem tożsamości.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Dziekan powołuje Komisję do przeprowadzenia egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Komisja wybiera pytania egzaminacyjne z puli pytań przygotowanych przez specjalistów, z zakresu zagadnień podanych do publicznej wiadomości.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Liczba pytań z poszczególnych przedmiotów obejmujących zagadnienia do egzaminu weryfikującego efekty uczenia się na studiach I stopnia i egzaminu wstępnego jest określona w załączniku nr 1 do niniejszego Regulaminu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Liczba pytań z poszczególnych przedmiotów obejmujących zagadnienia do egzaminu weryfikującego efekty uczenia się na studiach II stopnia jest określona w załączniku nr 2 do niniejszego Regulaminu.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Komisja sporządza i podpisuje protokół z egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Wyniki egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego ogłaszane są do 7 (siedmiu) dni po terminie egzaminu.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "9",
+      "title": "",
+      "text": "Za ocenę z egzaminu wstępnego może zostać uznana ocena z egzaminu weryfikującego efekty uczenia się osiągnięte podczas studiów pierwszego stopnia, uzyskana przez studenta będącego jednocześnie kandydatem na studia II stopnia, o ile kandydat ubiega się o przyjęcie na studia drugiego stopnia na tym samym kierunku oraz złoży zaświadczenie, o którym mowa w Uchwale.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "10",
+      "title": "",
+      "text": "Regulamin wchodzi w życie z dniem podpisania. Prof. dr hab. inż. Dorota Antos Dziekan Wydziału Chemicznego",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Ilekroć w Regulaminie jest mowa o:\n1) egzaminie weryfikującym efekty uczenia się - oznacza to egzamin dla studentów ostatniego semestru studiów I lub II stopnia, będący elementem egzaminu dyplomowego;\n2) egzaminie wstępnym – oznacza to egzamin dla kandydatów na studia II stopnia, sprawdzający posiadane przez kandydata kompetencje wymagane do podjęcia studiów drugiego stopnia na danym kierunku;\n3) Uchwale – oznacza to Uchwałę Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów pierwszego i drugiego stopnia obowiązującą w bieżącym roku akademickim;\n4) Komisji – oznacza to komisję egzaminacyjną, której skład określa dziekan;\n5) zdającym – oznacza studenta ostatniego semestru studiów I lub II stopnia lub kandydata na studia II stopnia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Egzamin weryfikujący efekty uczenia się oraz egzamin wstępny są egzaminami pisemnymi, które zawierają 30 pytań i są testem jednokrotnego wyboru. Test jest oceniany w skali 0 do 30 pkt., a przy ustalaniu wyniku egzaminu stosuje się następującą skalę:\na) liczba uzyskanych punktów 15 – 17 odpowiada ocenie dst (3,0);\nb) liczba uzyskanych punktów 18 – 20 odpowiada ocenie +dst (3,5);\nc) liczba uzyskanych punktów 21 – 23 odpowiada ocenie db (4,0);\nd) liczba uzyskanych punktów 24 – 26 odpowiada ocenie +db (4,5);\ne) liczba uzyskanych punktów 27 – 30 odpowiada ocenie bdb (5,0).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Czas trwania egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego wynosi 30 minut.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Szczegółowy zakres zagadnień dotyczący egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego podawany jest do wiadomości zdających najpóźniej do 31 października roku akademickiego, w którym egzamin jest realizowany (dotyczy studentów studiów I stopnia i kandydatów ubiegających się o przyjęcia na studia II stopnia) i do 31 marca roku akademickiego, w którym egzamin jest realizowany (dotyczy studentów studiów II stopnia).",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Terminy przeprowadzenia egzaminów ustala dziekan i podaje do wiadomości zdających na stronie internetowej Wydziału, na co najmniej jeden miesiąc przed ustalonym terminem egzaminu. Zdający są zobowiązani przystąpić do egzaminu w terminach ustalonych przez dziekana.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Każdy zdający ma prawo do dwóch terminów egzaminu (egzamin podstawowy i egzamin poprawkowy), przeprowadzonych w zaplanowanych terminach.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Ocenę ostateczną z egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego stanowi:\na) ocena uzyskana z testu, zgodnie z §2,\nb) w przypadku poprawy oceny pozytywnej ocena z egzaminu poprawkowego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. W przypadku uzyskania z egzaminu weryfikującego efekty uczenia się lub egzaminu wstępnego oceny „niedostateczny” (ndst; 2,0) w terminach podstawowym i poprawkowym albo nieusprawiedliwionego nieprzystąpienia do egzaminu w ustalonych terminach, dziekan może podjąć decyzję o przeprowadzeniu weryfikacji osiągnięcia efektów uczenia się w dodatkowym terminie, którego termin traktuje się jako ostateczny.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [],
+   "text": "Zdający egzamin weryfikujący efekty uczenia się lub egzamin sprawdzający zgłasza się na egzamin z dokumentem tożsamości.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [],
+   "text": "1. Dziekan powołuje Komisję do przeprowadzenia egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [],
+   "text": "2. Komisja wybiera pytania egzaminacyjne z puli pytań przygotowanych przez specjalistów, z zakresu zagadnień podanych do publicznej wiadomości.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [],
+   "text": "3. Liczba pytań z poszczególnych przedmiotów obejmujących zagadnienia do egzaminu weryfikującego efekty uczenia się na studiach I stopnia i egzaminu wstępnego jest określona w załączniku nr 1 do niniejszego Regulaminu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [],
+   "text": "4. Liczba pytań z poszczególnych przedmiotów obejmujących zagadnienia do egzaminu weryfikującego efekty uczenia się na studiach II stopnia jest określona w załączniku nr 2 do niniejszego Regulaminu.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [],
+   "text": "5. Komisja sporządza i podpisuje protokół z egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust6",
+   "segment": "",
+   "unit": "§ 8 ust. 6",
+   "path": [],
+   "text": "6. Wyniki egzaminu weryfikującego efekty uczenia się oraz egzaminu wstępnego ogłaszane są do 7 (siedmiu) dni po terminie egzaminu.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [],
+   "text": "Za ocenę z egzaminu wstępnego może zostać uznana ocena z egzaminu weryfikującego efekty uczenia się osiągnięte podczas studiów pierwszego stopnia, uzyskana przez studenta będącego jednocześnie kandydatem na studia II stopnia, o ile kandydat ubiega się o przyjęcie na studia drugiego stopnia na tym samym kierunku oraz złoży zaświadczenie, o którym mowa w Uchwale.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10",
+   "segment": "",
+   "unit": "§ 10",
+   "path": [],
+   "text": "Regulamin wchodzi w życie z dniem podpisania. Prof. dr hab. inż. Dorota Antos Dziekan Wydziału Chemicznego",
+   "page": 3,
+   "note": ""
+  }
+ ]
+}

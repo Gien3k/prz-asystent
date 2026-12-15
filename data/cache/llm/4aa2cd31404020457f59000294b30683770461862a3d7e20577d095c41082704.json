@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmioty Analiza danych przemysłowych i Analizy statystyczne?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"Analiza danych przemysłowych\"}, {\"co\": \"kto_prowadzi\", \"przedmiot\": \"Analizy statystyczne\"}]}", "prompt_tokens": 4996, "completion_tokens": 108, "finish_reason": "stop"}

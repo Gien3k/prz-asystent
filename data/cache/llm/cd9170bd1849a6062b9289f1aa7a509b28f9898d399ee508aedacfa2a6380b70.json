@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmiot GK na kierunku Informatyka I stopnia dla rocznika 2024/2025?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"GK\", \"kierunek\": \"informatyce\", \"stopien\": \"I\", \"rocznik\": \"2024/2025\"}]}", "prompt_tokens": 7061, "completion_tokens": 117, "finish_reason": "stop"}

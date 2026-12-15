@@ -1,0 +1,106 @@
+{
+ "document": "dyplom-weii/przygotowanie-i-odbior-dyplomu",
+ "work": "dyplom-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przygotowanie i odbiór dyplomu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplom i suplement",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplomy i suplementy przygotowywane są w terminie 30 dni od daty egzaminu dyplomowego i należy odebrać je osobiście. Wydanie dyplomu osobie trzeciej jest możliwe wyłącznie po dostarczeniu przez nią upoważnienia notarialnego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbiór dyplomów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbiór dyplomów odbywa się w p. A-109, a absolwenci proszeni są o wcześniejszy kontakt z osobą odpowiedzialną – mgr inż. Beatą Szczęsną w p. A-107.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zaświadczenie o ukończeniu studiów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli potrzebujesz zaświadczenia, że jesteś absolwentem dostarcz do dziekanatu wniosek o wydanie zaświadczenia o ukończeniu studiów. Zaświadczenie odbierzesz osobiście lub otrzymasz listem na adres podany we wniosku.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Przygotowanie i odbiór dyplomu\nDyplom i suplement\nDyplomy i suplementy przygotowywane są w terminie 30 dni od daty egzaminu dyplomowego i należy odebrać je osobiście. Wydanie dyplomu osobie trzeciej jest możliwe wyłącznie po dostarczeniu przez nią upoważnienia notarialnego.\nOdbiór dyplomów\nOdbiór dyplomów odbywa się w p. A-109, a absolwenci proszeni są o wcześniejszy kontakt z osobą odpowiedzialną – mgr inż. Beatą Szczęsną w p. A-107.\nZaświadczenie o ukończeniu studiów\nJeżeli potrzebujesz zaświadczenia, że jesteś absolwentem dostarcz do dziekanatu wniosek o wydanie zaświadczenia o ukończeniu studiów. Zaświadczenie odbierzesz osobiście lub otrzymasz listem na adres podany we wniosku.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

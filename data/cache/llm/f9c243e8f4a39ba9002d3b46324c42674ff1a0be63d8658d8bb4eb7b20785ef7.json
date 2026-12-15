@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Potrzebuję formularza o indywidualną organizację studiów (IOS) oraz informacji o warunkach stypendium rektora.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"formularz\", \"temat\": \"IOS\"}, {\"co\": \"przepisy\", \"pytanie\": \"Jakie są warunki stypendium rektora?\"}]}", "prompt_tokens": 6064, "completion_tokens": 109, "finish_reason": "stop"}

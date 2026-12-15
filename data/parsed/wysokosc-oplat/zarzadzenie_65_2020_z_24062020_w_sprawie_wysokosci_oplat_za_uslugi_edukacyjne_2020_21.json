@@ -1,0 +1,529 @@
+{
+ "document": "wysokosc-oplat/zarzadzenie_65_2020_z_24062020_w_sprawie_wysokosci_oplat_za_uslugi_edukacyjne_2020_21",
+ "work": "wysokosc-oplat",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 65/2020",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 24 czerwca 2020 r.",
+    "w sprawie wysokości opłat za usługi edukacyjne dla cyklu kształcenia 2020/2021",
+    "Na podstawie art. 23 ust. 1 w związku z art. 79 ust. 1 i art. 80 ust. 2 ustawy z dnia 20 lipca",
+    "2018 r. − Prawo o szkolnictwie wyższym i nauce (t.j. Dz. U. z 2020 r., poz. 85 z późn. zm.),",
+    "po zasięgnięciu opinii Samorządu Studentów, zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Ustala się następujące wysokości opłat za usługi edukacyjne związane z:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "powtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników w nauce, które określa załącznik nr 1;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "kształceniem na studiach niestacjonarnych, które określa załącznik nr 2;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, które określa załącznik nr 3;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "kształceniem na studiach w języku obcym, które określa załącznik nr 4.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Z zastrzeżeniem postanowień ust. 2 poniżej, ustala się następujące terminy wnoszenia opłat za kształcenie na studiach niestacjonarnych w roku akademickim 2020/2021:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "31 października 2020 r. – za semestr zimowy;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "31 marca 2021 r. – za semestr letni.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Cudzoziemcy wnoszą opłaty za odbywanie studiów nie później niż do dnia rozpoczęcia zajęć.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Od opłat wniesionych po upływie terminu pobiera się ustawowe odsetki.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Studenci wnoszą opłaty za usługi edukacyjne na indywidualne konto bankowe w terminach określonych w niniejszym zarządzeniu lub w terminach określonych przez dziekana.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wpłaty na konto Uczelni powinny jednoznacznie określać dane wpłacającego oraz tytuł opłaty.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Za skutki wynikłe z niedokładnego określenia tytułu opłaty i danych wpłacającego winę ponosi wpłacający.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W przypadku niewniesienia obowiązujących opłat w wysokości i w terminie określonym niniejszym zarządzeniem student może zostać skreślony z listy studentów.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Za realizację postanowień niniejszego zarządzenia odpowiadają dziekani i kwestor Uczelni.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Nadzór nad wykonaniem niniejszego zarządzenia powierzam prorektorowi ds. kształcenia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do zarządzenia nr 65/2020",
+   "page": 3,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z powtarzaniem określonych zajęć\nna studiach stacjonarnych z powodu niezadowalających wyników w nauce (opłata za semestr w zł)\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3818 3818\nBudownictwo 3818 3818\nEnergetyka 3818 3818\nInżynieria środowiska 3818 3818\nGeodezja i planowanie przestrzenne 3818 3818\nTransport 3818 -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 3307 3307\nZarządzanie i inżynieria produkcji 3307 3307\nInżynieria materiałowa 3307 3307\nLotnictwo i kosmonautyka 3307 3307\nMechatronika 3307 3307\nInżynieria środków transportu 3307 3307\nWydział Chemiczny\nBiotechnologia 4939 5383\nInżynieria chemiczna i procesowa 4639 -\nInżynieria farmaceutyczna 3951 -\nTechnologia chemiczna 5017 5994\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 3318 3318\nElektronika i telekomunikacja 3318 3318\nElektrotechnika 3318 3318\nInformatyka 3318 3318\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 3929 -\nInżynieria medyczna 3929 -\nMatematyka 2886 2886\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 2686 3174\nZarządzanie i inżynieria produkcji 2686 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2719 2719\nFinanse i rachunkowość 2719 2719\nZarządzanie w sporcie 2786 -",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do zarządzenia nr 65/2020",
+   "page": 5,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych\n(opłata za semestr w zł)\nKierunek Poziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nBudownictwo 3440 3440\nGeodezja i planowanie przestrzenne 3440 3440\nInżynieria środowiska 3440 3440\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 2980 2980\nZarządzanie i inżynieria produkcji 2980 2980\nWydział Chemiczny\nBiotechnologia 4450 -\nTechnologia chemiczna 4520 5400\nWydział Elektrotechniki i Informatyki\nElektrotechnika 2990 2990\nInformatyka 2990 2990\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 2420 2860\nZarządzanie i inżynieria produkcji 2420 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2450 2450\nFinanse i rachunkowość 2450 2450",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do zarządzenia nr 65/2020",
+   "page": 6,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem cudzoziemców na studiach stacjonarnych\nw języku polskim (opłata za semestr w zł)\nTabela 1. Opłaty za usługi edukacyjne związane z kształceniem na studiach stacjonarnych oraz\npowtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników\nw nauce\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3818 3818\nBudownictwo 3818 3818\nEnergetyka 3818 3818\nInżynieria środowiska 3818 3818\nGeodezja i planowanie przestrzenne 3818 3818\nTransport 3818 -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 3307 3307\nZarządzanie i inżynieria produkcji 3307 3307\nInżynieria materiałowa 3307 3307\nLotnictwo i kosmonautyka 3307 3307\nMechatronika 3307 3307\nInżynieria środków transportu 3307 3307\nWydział Chemiczny\nBiotechnologia 4939 5383\nInżynieria chemiczna i procesowa 4639 -\nInżynieria farmaceutyczna 3951 -\nTechnologia chemiczna 5017 5994\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 3318 3318\nElektronika i telekomunikacja 3318 3318\nElektrotechnika 3318 3318\nInformatyka 3318 3318\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 3929 -\nInżynieria medyczna 3929 -\nMatematyka 2886 2886\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 2686 3174\nZarządzanie i inżynieria produkcji 2686 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2719 2719\nFinanse i rachunkowość 2719 2719\nZarządzanie w sporcie 2786 -",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do zarządzenia nr 65/2020",
+   "page": 8,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach w języku angielskim\nkierunek studiów opłata za semestr w zł\nbudownictwo 4900\nmechatronika 4900\nbiotechnologia 4900\ninżynieria chemiczna i procesowa 4900\nelektrotechnika 4900\nmatematyka 4900\nzarządzanie 4000",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Ustala się następujące wysokości opłat za usługi edukacyjne związane z:\n1) powtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników w nauce, które określa załącznik nr 1;\n2) kształceniem na studiach niestacjonarnych, które określa załącznik nr 2;\n3) kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, które określa załącznik nr 3;\n4) kształceniem na studiach w języku obcym, które określa załącznik nr 4.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Z zastrzeżeniem postanowień ust. 2 poniżej, ustala się następujące terminy wnoszenia opłat za kształcenie na studiach niestacjonarnych w roku akademickim 2020/2021:\n1) 31 października 2020 r. – za semestr zimowy;\n2) 31 marca 2021 r. – za semestr letni.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Cudzoziemcy wnoszą opłaty za odbywanie studiów nie później niż do dnia rozpoczęcia zajęć.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Od opłat wniesionych po upływie terminu pobiera się ustawowe odsetki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Studenci wnoszą opłaty za usługi edukacyjne na indywidualne konto bankowe w terminach określonych w niniejszym zarządzeniu lub w terminach określonych przez dziekana.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Wpłaty na konto Uczelni powinny jednoznacznie określać dane wpłacającego oraz tytuł opłaty.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Za skutki wynikłe z niedokładnego określenia tytułu opłaty i danych wpłacającego winę ponosi wpłacający.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. W przypadku niewniesienia obowiązujących opłat w wysokości i w terminie określonym niniejszym zarządzeniem student może zostać skreślony z listy studentów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Za realizację postanowień niniejszego zarządzenia odpowiadają dziekani i kwestor Uczelni.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Nadzór nad wykonaniem niniejszego zarządzenia powierzam prorektorowi ds. kształcenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do zarządzenia nr 65/2020"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z powtarzaniem określonych zajęć\nna studiach stacjonarnych z powodu niezadowalających wyników w nauce (opłata za semestr w zł)\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3818 3818\nBudownictwo 3818 3818\nEnergetyka 3818 3818\nInżynieria środowiska 3818 3818\nGeodezja i planowanie przestrzenne 3818 3818\nTransport 3818 -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 3307 3307\nZarządzanie i inżynieria produkcji 3307 3307\nInżynieria materiałowa 3307 3307\nLotnictwo i kosmonautyka 3307 3307\nMechatronika 3307 3307\nInżynieria środków transportu 3307 3307\nWydział Chemiczny\nBiotechnologia 4939 5383\nInżynieria chemiczna i procesowa 4639 -\nInżynieria farmaceutyczna 3951 -\nTechnologia chemiczna 5017 5994\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 3318 3318\nElektronika i telekomunikacja 3318 3318\nElektrotechnika 3318 3318\nInformatyka 3318 3318\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 3929 -\nInżynieria medyczna 3929 -\nMatematyka 2886 2886\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 2686 3174\nZarządzanie i inżynieria produkcji 2686 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2719 2719\nFinanse i rachunkowość 2719 2719\nZarządzanie w sporcie 2786 -",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do zarządzenia nr 65/2020"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych\n(opłata za semestr w zł)\nKierunek Poziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nBudownictwo 3440 3440\nGeodezja i planowanie przestrzenne 3440 3440\nInżynieria środowiska 3440 3440\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 2980 2980\nZarządzanie i inżynieria produkcji 2980 2980\nWydział Chemiczny\nBiotechnologia 4450 -\nTechnologia chemiczna 4520 5400\nWydział Elektrotechniki i Informatyki\nElektrotechnika 2990 2990\nInformatyka 2990 2990\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 2420 2860\nZarządzanie i inżynieria produkcji 2420 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2450 2450\nFinanse i rachunkowość 2450 2450",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "zal3/fragment1",
+   "segment": "zal3",
+   "unit": "zal3 fragment 1",
+   "path": [
+    "Załącznik nr 3 do zarządzenia nr 65/2020"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem cudzoziemców na studiach stacjonarnych\nw języku polskim (opłata za semestr w zł)\nTabela 1. Opłaty za usługi edukacyjne związane z kształceniem na studiach stacjonarnych oraz\npowtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników\nw nauce\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 3818 3818\nBudownictwo 3818 3818\nEnergetyka 3818 3818\nInżynieria środowiska 3818 3818\nGeodezja i planowanie przestrzenne 3818 3818\nTransport 3818 -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 3307 3307\nZarządzanie i inżynieria produkcji 3307 3307\nInżynieria materiałowa 3307 3307\nLotnictwo i kosmonautyka 3307 3307\nMechatronika 3307 3307\nInżynieria środków transportu 3307 3307\nWydział Chemiczny\nBiotechnologia 4939 5383\nInżynieria chemiczna i procesowa 4639 -\nInżynieria farmaceutyczna 3951 -\nTechnologia chemiczna 5017 5994\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 3318 3318\nElektronika i telekomunikacja 3318 3318\nElektrotechnika 3318 3318\nInformatyka 3318 3318\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 3929 -\nInżynieria medyczna 3929 -\nMatematyka 2886 2886\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 2686 3174\nZarządzanie i inżynieria produkcji 2686 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2719 2719\nFinanse i rachunkowość 2719 2719\nZarządzanie w sporcie 2786 -",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do zarządzenia nr 65/2020"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach w języku angielskim\nkierunek studiów opłata za semestr w zł\nbudownictwo 4900\nmechatronika 4900\nbiotechnologia 4900\ninżynieria chemiczna i procesowa 4900\nelektrotechnika 4900\nmatematyka 4900\nzarządzanie 4000",
+   "page": 8,
+   "note": ""
+  }
+ ]
+}

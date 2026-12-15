@@ -1,0 +1,96 @@
+{
+ "document": "dyplom-wch/wybor-tematow-prac-dyplomowych",
+ "work": "dyplom-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wybór tematów prac dyplomowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady wyboru tematów prac dyplomowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wybór tematu pracy dyplomowej dokonywany jest zgodnie z Zarządzeniem Nr 4 Dziekana Wydziału Chemicznego PRz z dnia 24 kwietnia 2020 r. w sprawie zasad wyboru tematów prac dyplomowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tematy prac dyplomowych zgłaszane są przez uprawnionych pracowników Wydziału oraz współpracujące instytucje i zakłady przemysłowe.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Temat pracy dyplomowej jest ustalony nie później niż 9 miesięcy przed planowanym terminem ukończenia studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pracę dyplomową student wykonuje pod kierunkiem uprawnionego do tego nauczyciela akademickiego, spełniającego kryteria określone w Regulaminie studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Wybór tematów prac dyplomowych\nZasady wyboru tematów prac dyplomowych\nWybór tematu pracy dyplomowej dokonywany jest zgodnie z Zarządzeniem Nr 4 Dziekana Wydziału Chemicznego PRz z dnia 24 kwietnia 2020 r. w sprawie zasad wyboru tematów prac dyplomowych.\nTematy prac dyplomowych zgłaszane są przez uprawnionych pracowników Wydziału oraz współpracujące instytucje i zakłady przemysłowe.\nTemat pracy dyplomowej jest ustalony nie później niż 9 miesięcy przed planowanym terminem ukończenia studiów.\nPracę dyplomową student wykonuje pod kierunkiem uprawnionego do tego nauczyciela akademickiego, spełniającego kryteria określone w Regulaminie studiów.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

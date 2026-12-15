@@ -1,0 +1,75 @@
+{
+ "document": "rekrutacja/uchwala_nr_51_2026",
+ "work": "rekrutacja",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "UCHWAŁA Nr 51/2026",
+    "SENATU POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 30 czerwca 2026 r.",
+    "w sprawie warunków, trybu oraz terminu rozpoczęcia i zakończenia rekrutacji",
+    "dla poszczególnych kierunków studiów pierwszego i drugiego stopnia w roku",
+    "akademickim 2027/2028.",
+    "Na podstawie art. 70 ust. 1 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2024 r. poz. 1571 z późn. zm.) Senat Politechniki",
+    "Rzeszowskiej im. Ignacego Łukasiewicza, uchwala co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza ustala warunki, tryb oraz termin rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów pierwszego i drugiego stopnia w roku akademickim 2027/2028 stanowiące załącznik do niniejszej uchwały.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza ustala warunki, tryb oraz termin rozpoczęcia i zakończenia rekrutacji dla poszczególnych kierunków studiów pierwszego i drugiego stopnia w roku akademickim 2027/2028 stanowiące załącznik do niniejszej uchwały.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

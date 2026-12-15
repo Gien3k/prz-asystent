@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma współlokator na 1. semestrze studiów inżynierskich na kierunku Budownictwo?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"współlokator\", \"kierunek\": \"budownictwa\", \"stopien\": \"I\", \"semestr\": 1}]}", "prompt_tokens": 7073, "completion_tokens": 116, "finish_reason": "stop"}

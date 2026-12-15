@@ -1,0 +1,1670 @@
+{
+ "document": "rekrutacja-szkola-doktorska/zal_do_uch_3_2026_zasady_rekrutacji_do_szkoly_doktorskiej_rok_akad_2026_27",
+ "work": "rekrutacja-szkola-doktorska",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik do Uchwały nr 3/2026 Senatu Politechniki Rzeszowskiej",
+    "im. Ignacego Łukasiewicza z dnia 29 stycznia 2026 r.",
+    "ZASADY REKRUTACJI DO SZKOŁY",
+    "DOKTORSKIEJ POLITECHNIKI",
+    "RZESZOWSKIEJ im. IGNACEGO",
+    "ŁUKASIEWICZA W ROKU",
+    "AKADEMICKIM",
+    "2026/2027",
+    "Zasady ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Uchwała określa warunki i tryb rekrutacji do Szkoły Doktorskiej Politechniki Rzeszowskiej im. Ignacego Łukasiewicza zwanej dalej „Szkołą doktorską” prowadzonej na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, zwanej dalej „Politechniką Rzeszowską” lub „Uczelnią”.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Politechnika Rzeszowska prowadzi rekrutację kandydatów do Szkoły doktorskiej.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Rekrutacja do Szkoły doktorskiej odbywa się w drodze konkursu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Konkurs przeprowadza rektor. Postępowanie konkursowe obejmuje powołanie przez rektora komisji konkursowej spośród nauczycieli akademickich reprezentujących poszczególne dyscypliny naukowe, w których prowadzona jest Szkoła doktorska.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Przyjęcie do Szkoły doktorskiej następuje w drodze wpisu na listę doktorantów.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Odmowa przyjęcia do Szkoły doktorskiej następuje w drodze decyzji administracyjnej. Od decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Tryb powołania komisji konkursowej oraz zakres jej obowiązków i zadań związanych z rekrutacją do Szkoły doktorskiej określa rektor.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Wyniki konkursu są jawne.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Przyjęcie do Szkoły doktorskiej odbywa się w ramach określonej przez rektora dla poszczególnych dyscyplin naukowych liczby miejsc.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Liczby miejsc, o których mowa w ust. 1, ustalane są oddzielnie w każdej dyscyplinie dla kształcenia finansowanego z subwencji i pozostałych źródeł.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Finansowanie ze źródeł innych niż subwencja musi gwarantować kandydatowi otrzymanie stypendium doktoranckiego w wysokości, co najmniej takiej jak określono w art. 209 ust. 4 ustawy Prawo o szkolnictwie wyższym i nauce, przez okres co najmniej 3 lat.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Rektor określi liczbę miejsc, o której mowa w ust. 1 w terminie do końca czerwca 2026 r.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Rektor ustala minimalną liczbę punktów uprawniającą do przyjęcia do Szkoły doktorskiej w danej dyscyplinie naukowej w ramach liczby miejsc, o której mowa w ust. 1 i 2 oraz biorąc pod uwagę możliwości realizacji rozprawy doktorskiej w wybranej przez kandydata dyscyplinie naukowej z uwzględnieniem źródła finansowania.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "O wpisie na listę doktorantów decyduje rektor na podstawie sumy punktów uzyskanych przez poszczególnych kandydatów, ustalonej na zasadach określonych w § 9.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Rektor ogłasza listy osób przyjętych do Szkoły doktorskiej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Jeżeli liczba kandydatów przyjętych do Szkoły doktorskiej w terminie określonym w § 3 będzie mniejsza od łącznej liczby miejsc określonej przez rektora, rektor może podjąć decyzję o przeprowadzeniu rekrutacji uzupełniającej, wyznaczając termin jej przeprowadzenia. Rekrutacja uzupełniająca jest prowadzona na warunkach i w trybie określonym w niniejszej uchwale.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Szczegółowy harmonogram postępowania rekrutacyjnego, zwany dalej „harmonogramem rekrutacji”, w tym termin przeprowadzenia rozmów kwalifikacyjnych dla poszczególnych dyscyplin naukowych rektor określi w terminie do końca czerwca 2026 r.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uczelnia na wniosek kandydata będącego osobą niepełnosprawną, może uwzględnić szczególne potrzeby kandydata i dostosować organizację egzaminu sprawdzającego lub rozmowy kwalifikacyjnej do jego potrzeb, w przypadku, gdy szczegółowe zasady rekrutacji przewidują przeprowadzenie egzaminu sprawdzającego lub rozmowy kwalifikacyjnej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Kształcenie w szkole doktorskiej jest nieodpłatne.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Uczelnia prowadzi rekrutację kandydatów do Szkoły doktorskiej w Systemie Internetowej Rekrutacji, zwanym dalej „SIR” dostępnym na portalu internetowym Politechniki Rzeszowskiej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rejestracja internetowa jest dostępna całą dobę w okresie rekrutacji, wynikającym z harmonogramu rekrutacji, w trybie umożliwiającym rejestrację i modyfikację dokonanych przez kandydata wpisów. Poza tym okresem rejestracja internetowa działa w trybie informacyjnym (tylko do odczytu).",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Rejestracja kandydata w SIR jest warunkiem przystąpienia do postępowania rekrutacyjnego.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W celu rejestracji w SIR kandydat:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zakłada osobiste konto rejestracyjne (identyfikatorem konta jest numer wygenerowany przez system SIR);",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "wypełnia i zatwierdza ankietę osobową (formularz PODANIA SIR).",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Rejestrację internetową uznaje się za dokonaną prawidłowo w przypadku, gdy zostaną wprowadzone przez kandydata wszystkie niezbędne i prawdziwe dane.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Kandydat jest zobowiązany do zachowania w tajemnicy hasła dostępu do osobistego konta rejestracji. Uczelnia nie odpowiada za skutki udostępnienia tego hasła osobom trzecim, w szczególności za zmiany zapisów autoryzowane tym hasłem.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Uczelnia nie ponosi odpowiedzialności za brak możliwości rejestracji lub dokonania zmian spowodowany awariami sieci niezależnymi od Uczelni lub okresowym przeciążeniem serwerów Uczelni.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Osobiste konto rejestracyjne kandydata służy do:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wpisania i potwierdzenia przez kandydata danych osobowych;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "wyboru oraz ewentualnych zmian dyscypliny naukowej;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "przekazywania przez komisję informacji dotyczących kolejnych etapów postępowania rekrutacyjnego.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Uczelnia nie ponosi odpowiedzialności za skutki niezapoznania się kandydata z wiadomościami umieszczonymi na jego osobistym koncie rejestracyjnym.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "W systemie SIR jest prowadzona archiwizacja zmian dokonywanych na osobistym koncie rejestracyjnym kandydata wraz z rejestracją daty kolejnej zmiany.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "O przyjęcie do Szkoły doktorskiej może się ubiegać osoba, która:",
+      "page": 4,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "posiada tytuł zawodowy magistra, magistra inżyniera albo równorzędny lub spełnia warunki, o których mowa w art. 186 ust. 2 ustawy Prawo o szkolnictwie wyższym i nauce;",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "złożyła wniosek o przyjęcie do Szkoły doktorskiej oraz wszystkie niezbędne dokumenty.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kandydat ubiegający się o przyjęcie do Szkoły doktorskiej jest zobowiązany w terminie określonym w harmonogramie rekrutacji złożyć w Biurze Szkoły doktorskiej następujące dokumenty:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "ankietę osobową obejmującą również oświadczenie o poprawności wprowadzonych danych, oświadczenie o wcześniejszym kształceniu w szkole doktorskiej (formularz PODANIA SIR zawiera w szczególności: imiona i nazwisko, datę i miejsce urodzenia, numer PESEL, a w przypadku jego braku",
+          "page": 5,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "nazwę i numer dokumentu potwierdzającego tożsamość oraz nazwę państwa, które go wydało, płeć, adres zamieszkania oraz adres do korespondencji, numer telefonu kontaktowego, adres poczty elektronicznej, obywatelstwo, a w przypadku cudzoziemców również nazwę państwa urodzenia i informacje o posiadaniu Karty Polaka, a także powyższe oświadczenia) - wydrukowaną z SIR i podpisaną przez kandydata;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "kopię dyplomu ukończenia jednolitych studiów magisterskich albo studiów I i II stopnia – oryginał dyplomu należy przedstawić do wglądu w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "kopię suplementu do dyplomu jednolitych studiów magisterskich albo studiów I i II stopnia lub indeks w przypadku nieposiadania suplementu - oryginał suplementu do dyplomu lub indeksu należy przedstawić do wglądu w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "absolwenci szkół wyższych za granicą składają kopię dyplomu ukończenia studiów wyższych uzyskanego za granicą, a w przypadku dyplomu, który zgodnie z obowiązującymi przepisami prawnymi podlega uznaniu w trybie nostryfikacji również zaświadczenie wydane przez jednostkę dokonującą nostryfikacji dyplomu potwierdzające równoważność dyplomu uzyskanego za granicą z dyplomem ukończenia studiów wyższych w kraju;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "opis dotychczasowej działalności naukowej wraz z dokumentami potwierdzającymi (w tym kopie artykułów naukowych);",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "deklarację osoby posiadającej tytuł naukowy profesora lub stopień naukowy doktora habilitowanego o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej stanowiącą załącznik nr 1 do niniejszych zasad;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "deklarację kierownika zakładu lub katedry, w której będzie realizowana rozprawa doktorska i zajęcia dydaktyczne stanowiącą załącznik nr 2 do niniejszych zasad;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "potwierdzenie wniesienia opłaty rekrutacyjnej,",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "potwierdzenie finansowania ze źródeł innych niż subwencja, które obejmuje zapewnienie kandydatowi finansowania stypendium doktoranckiego w wysokości, co najmniej takiej jak określono w art. 209 ust. 4 ustawy prawo o szkolnictwie wyższym i nauce, przez okres co najmniej 3 lat (dotyczy kandydatów ubiegających się o przyjęcie w ramach liczby miejsc ustalonej dla źródeł finansowania innych niż subwencja).",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Obowiązek złożenia dokumentów, o których mowa w ust. 1 pkt 2 i 3 nie dotyczy kandydata, o którym mowa w art. 186 ust. 2 ustawy Prawo o szkolnictwie wyższym i nauce.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W uzasadnionych przypadkach komisja konkursowa może odstąpić od wymogu złożenia przez kandydata deklaracji, o której mowa w ust. 1 pkt 6.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Kandydaci zakwalifikowani do przyjęcia do Szkoły doktorskiej na kształcenie prowadzone w języku angielskim mają obowiązek złożyć deklarację, potwierdzającą możliwość udziału w zajęciach prowadzonych w języku angielskim oraz dokument potwierdzający znajomość języka angielskiego na poziomie co najmniej B2.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Kandydat - cudzoziemiec ma obowiązek dostarczyć:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "dokumenty potwierdzające znajomość języka, w którym będzie prowadzone kształcenie;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zaświadczenie lekarskie o braku przeciwwskazań do podjęcia kształcenia;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "dokumenty potwierdzające prawo do ubezpieczenia zdrowotnego na terytorium Rzeczypospolitej Polskiej.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Kandydat – absolwent uczelni innej niż Politechnika Rzeszowska lub kandydat nieposiadający suplementu do dyplomu jest zobowiązany przedłożyć dodatkowo zaświadczenie z ukończonej szkoły wyższej o uzyskanej średniej arytmetycznej ocen ze studiów I i II stopnia dla każdego ze stopni oddzielnie lub jednolitych studiów magisterskich.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Niezłożenie wymaganych dokumentów, o których mowa w ust. 1 pkt 1 - 8 oraz ust. 4 – 6 w terminie określonym w harmonogramie rekrutacji skutkuje niedopuszczeniem kandydata do postępowania rekrutacyjnego.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rekrutacja do Szkoły doktorskiej wiąże się z wniesieniem jednorazowej opłaty rekrutacyjnej w wysokości 100 zł.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadku, gdy kandydat bierze udział w więcej niż jednym postępowaniu rekrutacyjnym opłatę rekrutacyjną wnosi za udział w każdym z nich.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zasady i terminy wnoszenia opłaty rekrutacyjnej zostaną określone przez rektora w terminie do końca czerwca 2026 r.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Wniesiona opłata nie podlega zwrotowi po terminie określonym w harmonogramie rekrutacji.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Kandydat, który nie uiści opłaty rekrutacyjnej nie zostanie dopuszczony do postępowania rekrutacyjnego.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Szczegółowe zasady rekrutacji",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Postępowanie rekrutacyjne w sprawie przyjęcia do Szkoły doktorskiej może odbywać się ze wskazaniem jednej dyscypliny naukowej spośród dyscyplin naukowych wymienionych poniżej:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "architektura i urbanistyka;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "automatyka, elektronika, elektrotechnika i technologie kosmiczne;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "ekonomia i finanse;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "informatyka techniczna i telekomunikacja;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "inżynieria chemiczna;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "inżynieria lądowa, geodezja i transport;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "inżynieria materiałowa;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "inżynieria mechaniczna;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "inżynieria środowiska, górnictwo i energetyka; 10)matematyka; 11)nauki fizyczne; 12)nauki o bezpieczeństwie; 13)nauki o zarządzaniu i jakości.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "O przyjęciu do Szkoły doktorskiej decyduje miejsce na liście rankingowej, o którym decyduje liczba punktów uzyskana w konkursowym postępowaniu kwalifikacyjnym, przy czym lista ta obejmowała będzie osobno kandydatów dla kształcenia finansowanego z subwencji i pozostałych źródeł.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Na ogólną liczbę punktów składa się suma punktów przyznanych za:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "ocenę na dyplomie ukończenia jednolitych studiów magisterskich albo studiów pierwszego i drugiego stopnia;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "ocenę predyspozycji oraz innych osiągnięć kandydata;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "obligatoryjną rozmowę kwalifikacyjną,",
+            "page": 8,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "zgodnie z kryteriami określonymi w ust. 5.",
+              "page": 8,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Nieusprawiedliwiona nieobecność na rozmowie kwalifikacyjnej jest podstawą do odmowy przyjęcia do Szkoły doktorskiej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Ustala się następujące kryteria punktowania oceny osiągnięć kandydata do Szkoły doktorskiej oraz oceny predyspozycji do pracy naukowej w trakcie rozmowy kwalifikacyjnej:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "ocena końcowa na dyplomie - liczba punktów równa ocenie końcowej na dyplomie ukończenia jednolitych studiów magisterskich z wagą 3 lub sumie ocen końcowych na dyplomie ukończenia studiów I stopnia (z wagą – 1,5) oraz studiów II stopnia (z wagą – 1,5), maksymalnie 15 punktów;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "za dyplom ukończenia studiów I lub II stopnia z wyróżnieniem 1 pkt za każdy, za dyplom z wyróżnieniem ze studiów jednolitych magisterskich 2 pkt, maksymalnie 2 punkty;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "autorstwo/współautorstwo publikacji – 0,1 × liczba punktów według ostatniego obowiązującego na dzień rozmowy kwalifikacyjnej wykazu sporządzonego zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2. pkt 2. ustawy Prawo o szkolnictwie wyższym i nauce lub przepisami je zastępującymi, przyznawana za każdy artykuł ustalona proporcjonalnie do liczby autorów; maksymalnie 5 punktów;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "potwierdzony czynny udział w naukowej konferencji krajowej: wygłoszenie przez kandydata/kandydatkę referatu 0,5 pkt/1 konf., prezentacja przez kandydata/kandydatkę posteru – 0,3 pkt/1 konf., maksymalnie 1 punkt;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "potwierdzony czynny udział w naukowej konferencji międzynarodowej (prezentacja w języku obcym): wygłoszenie przez kandydata/kandydatkę referatu 1 pkt/1 konf., prezentacja przez kandydata/kandydatkę posteru – 0,6 pkt /1 konf., maksymalnie 2 punkty;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "potwierdzone umową cywilnoprawną albo umową o pracę (w tym aneksem) uczestnictwo o charakterze naukowym w pracach badawczych lub rozwojowych w ramach projektu – 1 pkt/1 uczestnictwo w projekcie; maksymalnie 2 punkty;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "studia za granicą (minimum 1 semestr) – 1 pkt;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "staże zagraniczne o charakterze naukowym (minimum dwutygodniowe) – 0,5 pkt/1 staż, maksymalnie 1 punkt;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "autorstwo/współautorstwo patentu - 1 pkt za patent, proporcjonalnie do liczby autorów, maksymalnie 2 punkty; 10)zakwalifikowanie kandydata do programu: „Doktorat wdrożeniowy” - 6 pkt; 11)zakwalifikowanie kandydata do udziału w grancie realizowanym na Uczelni innym niż wskazany w pkt 10, zapewniającym kandydatowi otrzymanie stypendium doktoranckiego w wysokości co najmniej takiej jak określono w art. 209 ust. 4 ustawy Prawo o szkolnictwie wyższym i nauce, przez okres co najmniej 3 lat - 6 pkt; 12)ocena predyspozycji, wynikająca z rozmowy kwalifikacyjnej – max. 5 pkt.",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Ocena na dyplomie jest przeliczana na punkty przez odpowiednią wagę, ustaloną stosownie do skali ocen obowiązującej w ukończonej przez kandydata szkole wyższej, według poniższego zestawienia:",
+          "page": 9,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "gdy najwyższą oceną w skali ocen jest ocena 5 – waga 1,0;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "gdy najwyższą oceną w skali ocen jest ocena 5,5 – waga ;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "gdy najwyższą oceną w skali ocen jest ocena 6 – waga .",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Kryteria punktowania określone w ust. 1 pkt 10-11 dotyczą wyłącznie kandydatów ubiegających się o przyjęcie w ramach liczby miejsc ustalonej dla źródeł finansowania innych niż subwencja.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "Kandydaci do Szkoły doktorskiej nieposiadający tytułu magistra, magistra inżyniera albo równorzędnego, ubiegający się o przyjęcie do Szkoły doktorskiej w myśl art. 186 ust. 2 ustawy Prawo o szkolnictwie wyższym i nauce, mogą przystąpić do rekrutacji pod warunkiem uzyskania pozytywnej opinii Rady Szkoły doktorskiej wskazującej na posiadanie najwyższej jakości osiągnięć naukowych.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "Osoba przyjęta do Szkoły doktorskiej na Politechnice Rzeszowskiej nabywa prawa doktoranta z chwilą złożenia ślubowania, którego treść określa Statut Uczelni.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do zasad rekrutacji do Szkoły doktorskiej",
+   "page": 11,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Deklaracja osoby posiadającej tytuł naukowy profesora lub stopień naukowy\ndoktora habilitowanego o podjęciu się opieki naukowej w zakresie określonej\ndyscypliny naukowej\nImię i nazwisko:\n…………………………………………………...………………………….…\nTytuł/stopień naukowy:\n…………………………………………………...………………………….…\nDeklaruję się podjęcia opieki naukowej w zakresie dyscypliny naukowej:\n…………………………………………………………………………………\nPani/Pana …………………………………………….…… kandydata do Szkoły\ndoktorskiej Politechniki Rzeszowskiej im. Ignacego Łuksiewicza w roku akademickim\n2026/2027.\n……………………………….… …………………………………\nmiejscowość, data czytelny podpis",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do zasad rekrutacji do Szkoły doktorskiej",
+   "page": 12,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Deklaracja kierownika katedry lub zakładu\n………………………………………\npieczęć katedry/zakładu\nW przypadku przyjęcia do Szkoły Doktorskiej Politechniki Rzeszowskiej im.\nIgnacego Łukasiewicza w roku akademickim 2026/2027\nPani/Pana………………………………………………..… deklaruję:",
+      "page": 12,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "umożliwienie realizacji badań naukowych związanych z przygotowaniem rozprawy doktorskiej w zakresie, jaki umożliwia infrastruktura badawcza Katedry/Zakładu;",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "możliwość przydzielenia do prowadzenia zajęć dydaktycznych zgodnie z realizowanym programem kształcenia i obowiązującymi w tym zakresie regulacjami wewnętrznymi. W czasie prowadzenia zajęć dydaktycznych lub badań naukowych mogą wystąpić czynniki szkodliwe, uciążliwe lub niebezpieczne dla zdrowia takie jak (w przypadku ich braku należy wpisać: nie występują): ……………………………………………………………………………………………… ……………………………………………………………………………………………… ……………………………………………………………………………………………… …………………………… …………………………………………….……………… miejscowość, data pieczęć i czytelny podpis kierownika katedry/zakładu",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Uchwała określa warunki i tryb rekrutacji do Szkoły Doktorskiej Politechniki Rzeszowskiej im. Ignacego Łukasiewicza zwanej dalej „Szkołą doktorską” prowadzonej na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, zwanej dalej „Politechniką Rzeszowską” lub „Uczelnią”.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Politechnika Rzeszowska prowadzi rekrutację kandydatów do Szkoły doktorskiej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Rekrutacja do Szkoły doktorskiej odbywa się w drodze konkursu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Konkurs przeprowadza rektor. Postępowanie konkursowe obejmuje powołanie przez rektora komisji konkursowej spośród nauczycieli akademickich reprezentujących poszczególne dyscypliny naukowe, w których prowadzona jest Szkoła doktorska.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. Przyjęcie do Szkoły doktorskiej następuje w drodze wpisu na listę doktorantów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust6",
+   "segment": "",
+   "unit": "§ 1 ust. 6",
+   "path": [],
+   "text": "6. Odmowa przyjęcia do Szkoły doktorskiej następuje w drodze decyzji administracyjnej. Od decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust7",
+   "segment": "",
+   "unit": "§ 1 ust. 7",
+   "path": [],
+   "text": "7. Tryb powołania komisji konkursowej oraz zakres jej obowiązków i zadań związanych z rekrutacją do Szkoły doktorskiej określa rektor.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust8",
+   "segment": "",
+   "unit": "§ 1 ust. 8",
+   "path": [],
+   "text": "8. Wyniki konkursu są jawne.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Przyjęcie do Szkoły doktorskiej odbywa się w ramach określonej przez rektora dla poszczególnych dyscyplin naukowych liczby miejsc.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Liczby miejsc, o których mowa w ust. 1, ustalane są oddzielnie w każdej dyscyplinie dla kształcenia finansowanego z subwencji i pozostałych źródeł.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Finansowanie ze źródeł innych niż subwencja musi gwarantować kandydatowi otrzymanie stypendium doktoranckiego w wysokości, co najmniej takiej jak określono w art. 209 ust. 4 ustawy Prawo o szkolnictwie wyższym i nauce, przez okres co najmniej 3 lat.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Rektor określi liczbę miejsc, o której mowa w ust. 1 w terminie do końca czerwca 2026 r.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Rektor ustala minimalną liczbę punktów uprawniającą do przyjęcia do Szkoły doktorskiej w danej dyscyplinie naukowej w ramach liczby miejsc, o której mowa w ust. 1 i 2 oraz biorąc pod uwagę możliwości realizacji rozprawy doktorskiej w wybranej przez kandydata dyscyplinie naukowej z uwzględnieniem źródła finansowania.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. O wpisie na listę doktorantów decyduje rektor na podstawie sumy punktów uzyskanych przez poszczególnych kandydatów, ustalonej na zasadach określonych w § 9.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [],
+   "text": "7. Rektor ogłasza listy osób przyjętych do Szkoły doktorskiej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust8",
+   "segment": "",
+   "unit": "§ 2 ust. 8",
+   "path": [],
+   "text": "8. Jeżeli liczba kandydatów przyjętych do Szkoły doktorskiej w terminie określonym w § 3 będzie mniejsza od łącznej liczby miejsc określonej przez rektora, rektor może podjąć decyzję o przeprowadzeniu rekrutacji uzupełniającej, wyznaczając termin jej przeprowadzenia. Rekrutacja uzupełniająca jest prowadzona na warunkach i w trybie określonym w niniejszej uchwale.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Szczegółowy harmonogram postępowania rekrutacyjnego, zwany dalej „harmonogramem rekrutacji”, w tym termin przeprowadzenia rozmów kwalifikacyjnych dla poszczególnych dyscyplin naukowych rektor określi w terminie do końca czerwca 2026 r.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Uczelnia na wniosek kandydata będącego osobą niepełnosprawną, może uwzględnić szczególne potrzeby kandydata i dostosować organizację egzaminu sprawdzającego lub rozmowy kwalifikacyjnej do jego potrzeb, w przypadku, gdy szczegółowe zasady rekrutacji przewidują przeprowadzenie egzaminu sprawdzającego lub rozmowy kwalifikacyjnej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Kształcenie w szkole doktorskiej jest nieodpłatne.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Uczelnia prowadzi rekrutację kandydatów do Szkoły doktorskiej w Systemie Internetowej Rekrutacji, zwanym dalej „SIR” dostępnym na portalu internetowym Politechniki Rzeszowskiej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Rejestracja internetowa jest dostępna całą dobę w okresie rekrutacji, wynikającym z harmonogramu rekrutacji, w trybie umożliwiającym rejestrację i modyfikację dokonanych przez kandydata wpisów. Poza tym okresem rejestracja internetowa działa w trybie informacyjnym (tylko do odczytu).",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [],
+   "text": "3. Rejestracja kandydata w SIR jest warunkiem przystąpienia do postępowania rekrutacyjnego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [],
+   "text": "4. W celu rejestracji w SIR kandydat:\n1) zakłada osobiste konto rejestracyjne (identyfikatorem konta jest numer wygenerowany przez system SIR);\n2) wypełnia i zatwierdza ankietę osobową (formularz PODANIA SIR).",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [],
+   "text": "5. Rejestrację internetową uznaje się za dokonaną prawidłowo w przypadku, gdy zostaną wprowadzone przez kandydata wszystkie niezbędne i prawdziwe dane.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust6",
+   "segment": "",
+   "unit": "§ 5 ust. 6",
+   "path": [],
+   "text": "6. Kandydat jest zobowiązany do zachowania w tajemnicy hasła dostępu do osobistego konta rejestracji. Uczelnia nie odpowiada za skutki udostępnienia tego hasła osobom trzecim, w szczególności za zmiany zapisów autoryzowane tym hasłem.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust7",
+   "segment": "",
+   "unit": "§ 5 ust. 7",
+   "path": [],
+   "text": "7. Uczelnia nie ponosi odpowiedzialności za brak możliwości rejestracji lub dokonania zmian spowodowany awariami sieci niezależnymi od Uczelni lub okresowym przeciążeniem serwerów Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust8",
+   "segment": "",
+   "unit": "§ 5 ust. 8",
+   "path": [],
+   "text": "8. Osobiste konto rejestracyjne kandydata służy do:\n1) wpisania i potwierdzenia przez kandydata danych osobowych;\n2) wyboru oraz ewentualnych zmian dyscypliny naukowej;\n3) przekazywania przez komisję informacji dotyczących kolejnych etapów postępowania rekrutacyjnego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust9",
+   "segment": "",
+   "unit": "§ 5 ust. 9",
+   "path": [],
+   "text": "9. Uczelnia nie ponosi odpowiedzialności za skutki niezapoznania się kandydata z wiadomościami umieszczonymi na jego osobistym koncie rejestracyjnym.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust10",
+   "segment": "",
+   "unit": "§ 5 ust. 10",
+   "path": [],
+   "text": "10. W systemie SIR jest prowadzona archiwizacja zmian dokonywanych na osobistym koncie rejestracyjnym kandydata wraz z rejestracją daty kolejnej zmiany.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "O przyjęcie do Szkoły doktorskiej może się ubiegać osoba, która:\n1) posiada tytuł zawodowy magistra, magistra inżyniera albo równorzędny lub spełnia warunki, o których mowa w art. 186 ust. 2 ustawy Prawo o szkolnictwie wyższym i nauce;\n2) złożyła wniosek o przyjęcie do Szkoły doktorskiej oraz wszystkie niezbędne dokumenty.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. Kandydat ubiegający się o przyjęcie do Szkoły doktorskiej jest zobowiązany w terminie określonym w harmonogramie rekrutacji złożyć w Biurze Szkoły doktorskiej następujące dokumenty:\n1) ankietę osobową obejmującą również oświadczenie o poprawności wprowadzonych danych, oświadczenie o wcześniejszym kształceniu w szkole doktorskiej (formularz PODANIA SIR zawiera w szczególności: imiona i nazwisko, datę i miejsce urodzenia, numer PESEL, a w przypadku jego braku\n– nazwę i numer dokumentu potwierdzającego tożsamość oraz nazwę państwa, które go wydało, płeć, adres zamieszkania oraz adres do korespondencji, numer telefonu kontaktowego, adres poczty elektronicznej, obywatelstwo, a w przypadku cudzoziemców również nazwę państwa urodzenia i informacje o posiadaniu Karty Polaka, a także powyższe oświadczenia) - wydrukowaną z SIR i podpisaną przez kandydata;\n2) kopię dyplomu ukończenia jednolitych studiów magisterskich albo studiów I i II stopnia – oryginał dyplomu należy przedstawić do wglądu w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem;\n3) kopię suplementu do dyplomu jednolitych studiów magisterskich albo studiów I i II stopnia lub indeks w przypadku nieposiadania suplementu - oryginał suplementu do dyplomu lub indeksu należy przedstawić do wglądu w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem;\n4) absolwenci szkół wyższych za granicą składają kopię dyplomu ukończenia studiów wyższych uzyskanego za granicą, a w przypadku dyplomu, który zgodnie z obowiązującymi przepisami prawnymi podlega uznaniu w trybie nostryfikacji również zaświadczenie wydane przez jednostkę dokonującą nostryfikacji dyplomu potwierdzające równoważność dyplomu uzyskanego za granicą z dyplomem ukończenia studiów wyższych w kraju;\n5) opis dotychczasowej działalności naukowej wraz z dokumentami potwierdzającymi (w tym kopie artykułów naukowych);\n6) deklarację osoby posiadającej tytuł naukowy profesora lub stopień naukowy doktora habilitowanego o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej stanowiącą załącznik nr 1 do niniejszych zasad;\n7) deklarację kierownika zakładu lub katedry, w której będzie realizowana rozprawa doktorska i zajęcia dydaktyczne stanowiącą załącznik nr 2 do niniejszych zasad;\n8) potwierdzenie wniesienia opłaty rekrutacyjnej,\n9) potwierdzenie finansowania ze źródeł innych niż subwencja, które obejmuje zapewnienie kandydatowi finansowania stypendium doktoranckiego w wysokości, co najmniej takiej jak określono w art. 209 ust. 4 ustawy prawo o szkolnictwie wyższym i nauce, przez okres co najmniej 3 lat (dotyczy kandydatów ubiegających się o przyjęcie w ramach liczby miejsc ustalonej dla źródeł finansowania innych niż subwencja).",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. Obowiązek złożenia dokumentów, o których mowa w ust. 1 pkt 2 i 3 nie dotyczy kandydata, o którym mowa w art. 186 ust. 2 ustawy Prawo o szkolnictwie wyższym i nauce.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [],
+   "text": "3. W uzasadnionych przypadkach komisja konkursowa może odstąpić od wymogu złożenia przez kandydata deklaracji, o której mowa w ust. 1 pkt 6.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [],
+   "text": "4. Kandydaci zakwalifikowani do przyjęcia do Szkoły doktorskiej na kształcenie prowadzone w języku angielskim mają obowiązek złożyć deklarację, potwierdzającą możliwość udziału w zajęciach prowadzonych w języku angielskim oraz dokument potwierdzający znajomość języka angielskiego na poziomie co najmniej B2.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust5",
+   "segment": "",
+   "unit": "§ 7 ust. 5",
+   "path": [],
+   "text": "5. Kandydat - cudzoziemiec ma obowiązek dostarczyć:\n1) dokumenty potwierdzające znajomość języka, w którym będzie prowadzone kształcenie;\n2) zaświadczenie lekarskie o braku przeciwwskazań do podjęcia kształcenia;\n3) dokumenty potwierdzające prawo do ubezpieczenia zdrowotnego na terytorium Rzeczypospolitej Polskiej.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust6",
+   "segment": "",
+   "unit": "§ 7 ust. 6",
+   "path": [],
+   "text": "6. Kandydat – absolwent uczelni innej niż Politechnika Rzeszowska lub kandydat nieposiadający suplementu do dyplomu jest zobowiązany przedłożyć dodatkowo zaświadczenie z ukończonej szkoły wyższej o uzyskanej średniej arytmetycznej ocen ze studiów I i II stopnia dla każdego ze stopni oddzielnie lub jednolitych studiów magisterskich.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§7/ust7",
+   "segment": "",
+   "unit": "§ 7 ust. 7",
+   "path": [],
+   "text": "7. Niezłożenie wymaganych dokumentów, o których mowa w ust. 1 pkt 1 - 8 oraz ust. 4 – 6 w terminie określonym w harmonogramie rekrutacji skutkuje niedopuszczeniem kandydata do postępowania rekrutacyjnego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [],
+   "text": "1. Rekrutacja do Szkoły doktorskiej wiąże się z wniesieniem jednorazowej opłaty rekrutacyjnej w wysokości 100 zł.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [],
+   "text": "2. W przypadku, gdy kandydat bierze udział w więcej niż jednym postępowaniu rekrutacyjnym opłatę rekrutacyjną wnosi za udział w każdym z nich.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [],
+   "text": "3. Zasady i terminy wnoszenia opłaty rekrutacyjnej zostaną określone przez rektora w terminie do końca czerwca 2026 r.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [],
+   "text": "4. Wniesiona opłata nie podlega zwrotowi po terminie określonym w harmonogramie rekrutacji.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [],
+   "text": "5. Kandydat, który nie uiści opłaty rekrutacyjnej nie zostanie dopuszczony do postępowania rekrutacyjnego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "1. Postępowanie rekrutacyjne w sprawie przyjęcia do Szkoły doktorskiej może odbywać się ze wskazaniem jednej dyscypliny naukowej spośród dyscyplin naukowych wymienionych poniżej:\n1) architektura i urbanistyka;\n2) automatyka, elektronika, elektrotechnika i technologie kosmiczne;\n3) ekonomia i finanse;\n4) informatyka techniczna i telekomunikacja;\n5) inżynieria chemiczna;\n6) inżynieria lądowa, geodezja i transport;\n7) inżynieria materiałowa;\n8) inżynieria mechaniczna;\n9) inżynieria środowiska, górnictwo i energetyka; 10)matematyka; 11)nauki fizyczne; 12)nauki o bezpieczeństwie; 13)nauki o zarządzaniu i jakości.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "2. O przyjęciu do Szkoły doktorskiej decyduje miejsce na liście rankingowej, o którym decyduje liczba punktów uzyskana w konkursowym postępowaniu kwalifikacyjnym, przy czym lista ta obejmowała będzie osobno kandydatów dla kształcenia finansowanego z subwencji i pozostałych źródeł.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "3. Na ogólną liczbę punktów składa się suma punktów przyznanych za:\n1) ocenę na dyplomie ukończenia jednolitych studiów magisterskich albo studiów pierwszego i drugiego stopnia;\n2) ocenę predyspozycji oraz innych osiągnięć kandydata;\n3) obligatoryjną rozmowę kwalifikacyjną,\n– zgodnie z kryteriami określonymi w ust. 5.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust4",
+   "segment": "",
+   "unit": "§ 9 ust. 4",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "4. Nieusprawiedliwiona nieobecność na rozmowie kwalifikacyjnej jest podstawą do odmowy przyjęcia do Szkoły doktorskiej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust5",
+   "segment": "",
+   "unit": "§ 9 ust. 5",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "5. Ustala się następujące kryteria punktowania oceny osiągnięć kandydata do Szkoły doktorskiej oraz oceny predyspozycji do pracy naukowej w trakcie rozmowy kwalifikacyjnej:\n1) ocena końcowa na dyplomie - liczba punktów równa ocenie końcowej na dyplomie ukończenia jednolitych studiów magisterskich z wagą 3 lub sumie ocen końcowych na dyplomie ukończenia studiów I stopnia (z wagą – 1,5) oraz studiów II stopnia (z wagą – 1,5), maksymalnie 15 punktów;\n2) za dyplom ukończenia studiów I lub II stopnia z wyróżnieniem 1 pkt za każdy, za dyplom z wyróżnieniem ze studiów jednolitych magisterskich 2 pkt, maksymalnie 2 punkty;\n3) autorstwo/współautorstwo publikacji – 0,1 × liczba punktów według ostatniego obowiązującego na dzień rozmowy kwalifikacyjnej wykazu sporządzonego zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2. pkt 2. ustawy Prawo o szkolnictwie wyższym i nauce lub przepisami je zastępującymi, przyznawana za każdy artykuł ustalona proporcjonalnie do liczby autorów; maksymalnie 5 punktów;\n4) potwierdzony czynny udział w naukowej konferencji krajowej: wygłoszenie przez kandydata/kandydatkę referatu 0,5 pkt/1 konf., prezentacja przez kandydata/kandydatkę posteru – 0,3 pkt/1 konf., maksymalnie 1 punkt;\n5) potwierdzony czynny udział w naukowej konferencji międzynarodowej (prezentacja w języku obcym): wygłoszenie przez kandydata/kandydatkę referatu 1 pkt/1 konf., prezentacja przez kandydata/kandydatkę posteru – 0,6 pkt /1 konf., maksymalnie 2 punkty;\n6) potwierdzone umową cywilnoprawną albo umową o pracę (w tym aneksem) uczestnictwo o charakterze naukowym w pracach badawczych lub rozwojowych w ramach projektu – 1 pkt/1 uczestnictwo w projekcie; maksymalnie 2 punkty;\n7) studia za granicą (minimum 1 semestr) – 1 pkt;\n8) staże zagraniczne o charakterze naukowym (minimum dwutygodniowe) – 0,5 pkt/1 staż, maksymalnie 1 punkt;\n9) autorstwo/współautorstwo patentu - 1 pkt za patent, proporcjonalnie do liczby autorów, maksymalnie 2 punkty; 10)zakwalifikowanie kandydata do programu: „Doktorat wdrożeniowy” - 6 pkt; 11)zakwalifikowanie kandydata do udziału w grancie realizowanym na Uczelni innym niż wskazany w pkt 10, zapewniającym kandydatowi otrzymanie stypendium doktoranckiego w wysokości co najmniej takiej jak określono w art. 209 ust. 4 ustawy Prawo o szkolnictwie wyższym i nauce, przez okres co najmniej 3 lat - 6 pkt; 12)ocena predyspozycji, wynikająca z rozmowy kwalifikacyjnej – max. 5 pkt.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust6",
+   "segment": "",
+   "unit": "§ 9 ust. 6",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "6. Ocena na dyplomie jest przeliczana na punkty przez odpowiednią wagę, ustaloną stosownie do skali ocen obowiązującej w ukończonej przez kandydata szkole wyższej, według poniższego zestawienia:\n1) gdy najwyższą oceną w skali ocen jest ocena 5 – waga 1,0;\n2) gdy najwyższą oceną w skali ocen jest ocena 5,5 – waga ;\n3) gdy najwyższą oceną w skali ocen jest ocena 6 – waga .",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§9/ust7",
+   "segment": "",
+   "unit": "§ 9 ust. 7",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "7. Kryteria punktowania określone w ust. 1 pkt 10-11 dotyczą wyłącznie kandydatów ubiegających się o przyjęcie w ramach liczby miejsc ustalonej dla źródeł finansowania innych niż subwencja.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10",
+   "segment": "",
+   "unit": "§ 10",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "Kandydaci do Szkoły doktorskiej nieposiadający tytułu magistra, magistra inżyniera albo równorzędnego, ubiegający się o przyjęcie do Szkoły doktorskiej w myśl art. 186 ust. 2 ustawy Prawo o szkolnictwie wyższym i nauce, mogą przystąpić do rekrutacji pod warunkiem uzyskania pozytywnej opinii Rady Szkoły doktorskiej wskazującej na posiadanie najwyższej jakości osiągnięć naukowych.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11",
+   "segment": "",
+   "unit": "§ 11",
+   "path": [
+    "Szczegółowe zasady rekrutacji"
+   ],
+   "text": "Osoba przyjęta do Szkoły doktorskiej na Politechnice Rzeszowskiej nabywa prawa doktoranta z chwilą złożenia ślubowania, którego treść określa Statut Uczelni.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do zasad rekrutacji do Szkoły doktorskiej"
+   ],
+   "text": "Deklaracja osoby posiadającej tytuł naukowy profesora lub stopień naukowy\ndoktora habilitowanego o podjęciu się opieki naukowej w zakresie określonej\ndyscypliny naukowej\nImię i nazwisko:\n…………………………………………………...………………………….…\nTytuł/stopień naukowy:\n…………………………………………………...………………………….…\nDeklaruję się podjęcia opieki naukowej w zakresie dyscypliny naukowej:\n…………………………………………………………………………………\nPani/Pana …………………………………………….…… kandydata do Szkoły\ndoktorskiej Politechniki Rzeszowskiej im. Ignacego Łuksiewicza w roku akademickim\n2026/2027.\n……………………………….… …………………………………\nmiejscowość, data czytelny podpis",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do zasad rekrutacji do Szkoły doktorskiej"
+   ],
+   "text": "Deklaracja kierownika katedry lub zakładu\n………………………………………\npieczęć katedry/zakładu\nW przypadku przyjęcia do Szkoły Doktorskiej Politechniki Rzeszowskiej im.\nIgnacego Łukasiewicza w roku akademickim 2026/2027\nPani/Pana………………………………………………..… deklaruję:\n1) umożliwienie realizacji badań naukowych związanych z przygotowaniem rozprawy doktorskiej w zakresie, jaki umożliwia infrastruktura badawcza Katedry/Zakładu;\n2) możliwość przydzielenia do prowadzenia zajęć dydaktycznych zgodnie z realizowanym programem kształcenia i obowiązującymi w tym zakresie regulacjami wewnętrznymi. W czasie prowadzenia zajęć dydaktycznych lub badań naukowych mogą wystąpić czynniki szkodliwe, uciążliwe lub niebezpieczne dla zdrowia takie jak (w przypadku ich braku należy wpisać: nie występują): ……………………………………………………………………………………………… ……………………………………………………………………………………………… ……………………………………………………………………………………………… …………………………… …………………………………………….……………… miejscowość, data pieczęć i czytelny podpis kierownika katedry/zakładu",
+   "page": 12,
+   "note": ""
+  }
+ ]
+}

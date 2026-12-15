@@ -1,0 +1,26 @@
+Praca dyplomowa (wymagania, zalecenia, szablony)
+Praca dyplomowa jest samodzielnym opracowaniem zagadnienia naukowego lub praktycznego albo dokonaniem technicznym, prezentującym ogólną wiedzę i umiejętności studenta związane ze studiami na danym kierunku, poziomie i profilu oraz umiejętności samodzielnego analizowania i wnioskowania.
+Standardy merytoryczne prac dyplomowych
+Przed przystąpieniem do pisania pracy dyplomowej zapoznaj się ze standardami merytorycznymi prac dyplomowych na Wydziale Elektrotechniki i Informatyki (treść poniżej).
+Praca dyplomowa inżynierska
+Cel pracy: zrealizowanie i udokumentowanie działań o charakterze projektowym.
+Charakter pracy: ma cechy projektu inżynierskiego.
+Zakres pracy: wykonanie zadania konstrukcyjnego, projektowego, informatycznego lub pomiarowego.
+Głębia opisu: opis wykorzystanych metod, technik i narzędzi prowadzących do realizacji celu pracy oraz
+przedstawienie osiągniętych rezultatów.
+Wykorzystanie źródeł: odtwórcze wykorzystanie źródeł literaturowych.
+Dobór źródeł: literatura dotycząca wiedzy dziedzinowej – kilkanaście pozycji z uwzględnieniem książek,
+podręczników i czasopism o charakterze popularno-naukowym oraz kart katalogowych i dokumentacji techniczno-ruchowej.
+Praca dyplomowa magisterska
+Cel pracy: przeprowadzenie i udokumentowanie działań o charakterze badawczym.
+Charakter pracy: ma znamiona pracy naukowej.
+Zakres pracy: rozwiązanie zadania badawczego, problemowego lub poznawczego.
+Głębia opisu: opis problemu badawczego, sposobu jego rozwiązania oraz metody weryfikacji poprawności
+sposobu rozwiązania.
+Wykorzystanie źródeł: krytyczna analiza źródeł literaturowych.
+Dobór źródeł: specjalistyczna literatura dotycząca wiedzy dziedzinowej – kilkanaście pozycji (w tym pozycje
+obcojęzyczne) z przewagą książek, podręczników i czasopism o charakterze naukowym.
+Szablony i zalecenia redakcyjne
+Wykorzystaj szablony i zalecenia redakcyjne prac dyplomowych:
+Przygotowuję pracę w Wordzie
+Przygotowuję pracę w Latexu

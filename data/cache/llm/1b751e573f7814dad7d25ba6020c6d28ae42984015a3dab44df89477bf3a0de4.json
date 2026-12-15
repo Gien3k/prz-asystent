@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie stypendia są dostępne dla studentów i jaki jest mój plan zajęć na ten semestr?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przepisy\", \"pytanie\": \"Jakie stypendia są dostępne dla studentów?\"}, {\"co\": \"plan\", \"okres\": \"teraz\"}]}", "prompt_tokens": 6517, "completion_tokens": 99, "finish_reason": "stop"}

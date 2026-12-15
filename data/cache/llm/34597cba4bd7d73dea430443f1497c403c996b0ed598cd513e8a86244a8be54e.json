@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma współlokator na drugim semestrze kierunku Mechanika i budowa maszyn?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"współlokator\", \"kierunek\": \"mechaniki i budowy maszyn\", \"semestr\": 2}]}", "prompt_tokens": 6573, "completion_tokens": 107, "finish_reason": "stop"}

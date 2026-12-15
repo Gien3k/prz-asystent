@@ -1,0 +1,74 @@
+{
+ "document": "rekrutacja-szkola-doktorska/uch_97_2025_w_spr_zasad_rekrutacji_do_szkoly_doktorskiej_rok_akad_2025_26",
+ "work": "rekrutacja-szkola-doktorska",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "UCHWAŁA Nr 97/2025",
+    "SENATU POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 30 stycznia 2025 r.",
+    "w sprawie zasad rekrutacji do Szkoły Doktorskiej Politechniki Rzeszowskiej im.",
+    "Ignacego Łukasiewicza w roku akademickim 2025/2026.",
+    "Na podstawie art. 200 ust. 2 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2024 r. poz. 1571 z późn. zm.), Senat Politechniki",
+    "Rzeszowskiej im. Ignacego Łukasiewicza, uchwala co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala zasady rekrutacji do Szkoły Doktorskiej Politechniki Rzeszowskiej im. Ignacego Łukasiewicza w roku akademickim 2025/2026 stanowiące załącznik do niniejszej uchwały.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Senat Politechniki Rzeszowskiej im. Ignacego Łukasiewicza uchwala zasady rekrutacji do Szkoły Doktorskiej Politechniki Rzeszowskiej im. Ignacego Łukasiewicza w roku akademickim 2025/2026 stanowiące załącznik do niniejszej uchwały.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Uchwała wchodzi w życie z dniem podjęcia.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

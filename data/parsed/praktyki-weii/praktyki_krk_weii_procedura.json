@@ -1,0 +1,5489 @@
+{
+ "document": "praktyki-weii/praktyki_krk_weii_procedura",
+ "work": "praktyki-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Organizacja, przebieg i zaliczanie praktyk zawodowych odbywają się na podstawie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zarządzenia nr 39/2021 ze zmianami wprowadzonymi zarządzeniem nr 2/2024.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady organizacji praktyk:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki zawodowe muszą być merytorycznie związane z kierunkiem studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obowiązkową praktykę zawodową studenci odbywają na pierwszym stopniu studiów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stacjonarnych i niestacjonarnych w wymiarze 160 godzin (minimum 4 tygodnie). Praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odbywają się w miesiącach wakacyjnych. Realizacja praktyki w trakcie trwania roku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akademickiego jest możliwa za zgodą dziekana, o ile ich organizacja nie zakłóci realizacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęć (nie dotyczy studentów studiów niestacjonarnych). Student musi mieć możliwość",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskania efektów uczenia się określonych w programie studiów dla przedmiotu praktyka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W uzasadnionych przypadkach w poczet praktyki może zostać uznana praca zawodowa lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "staż zawodowy odbywany w trakcie studiów w kraju lub za granicą, o ile wykonywana praca",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowa lub staż zawodowy są związane ze studiowanym kierunkiem i gwarantują",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskanie efektów uczenia się określonych w programie studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przebieg praktyk powinien obejmować wykonanie przez studenta zadań",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wynikających z ramowego programu praktyk. Zakres tematyczny praktyki programowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla studentów Wydziału Elektrotechniki i Informatyki jest zamieszczony na stronie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydziałowej: https://weii.prz.edu.pl/studenci/praktyki-studenckie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w punkcie:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ramowy Program Praktyk i efekty uczenia się dla kierunku:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Automatyka i robotyka: RPP_automatyka_i_robotyka.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Elektronika i Telekomunikacja: RPP_elektronika_i_telekomunikacja.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Elektrotechnika: RPP_elektrotechnika.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Informatyka: RPP_informatyka.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• Elektromobilność: RPP_elektromobilność.pdf",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKA W FIRMIE",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ubezpieczenie NNW – jeżeli jest ono wymagane w firmie, student zobowiązany jest",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykupić ubezpieczenie od następstw nieszczęśliwych wypadków we własnym zakresie.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Badania lekarskie – student jest zobowiązany do przekazania kierownikowi praktyk",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacji (uzyskanych w firmie) o występujących w miejscu wykonywania praktyki",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czynnikach szkodliwych, uciążliwych i niebezpiecznych dla zdrowia. Skierowanie na badania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lekarskie podpisuje kierownik praktyk. Formularz skierowania do samodzielnego wypełnienia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "znajduje się w dalszej części niniejszej instrukcji. Student może wykonać badania lekarskie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bezpłatnie w wybranych ośrodkach medycyny pracy. Wykaz jednostek znajduje się na końcu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niniejszej instrukcji. Formularz oraz wykaz ośrodków medycyny pracy można również pobrać",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w oknie „Przydatne dokumenty”, które jest wyświetlane w prawym górnym rogu w panelu",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk w systemie KRK.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student nie zna firmy – jeżeli student nie wie, w jakiej firmie zostanie przyjęty na praktykę",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i jest dopiero na etapie jej poszukiwania, powinien postępować wg kolejności poniższych",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podpunktów, zaczynając od 1).",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zna firmę – jeżeli student wie, w jakiej firmie będzie odbywał praktykę, powinien",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przejść do systemu KRK– podpunkt 3), wpisać dane, o których jest mowa w podpunkcie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) i wydrukować dokumenty z systemu, wg instrukcji obsługi systemu KRK.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) Należy wydrukować załączniki nr 1 i 2:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik 1 – skierowanie na praktyki zawodowe należy wypełnić i złożyć",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownikowi praktyk do podpisania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka zawodowa",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uznanie pracy zawodowej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w poczet praktyki Praktyka w firmie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed praktyką",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Student nie zna firmy 2. Student zna firmę",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) Należy dostarczyć do firmy podpisane skierowanie (zał. 1). Przedstawiciel firmy po",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaakceptowaniu skierowania wypełnia załącznik nr 2 (oświadczenie w sprawie przyjęcia",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenta na praktyki zawodowe). Podczas spotkania student powinien ustalić okres",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizacji praktyki oraz uzyskać następujące informacje:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) pełną nazwę firmy, jaka forma prawna działalności gospodarczej oraz adres,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) kto jest reprezentantem firmy upoważnionym do podpisana umowy w sprawie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacji praktyki zawodowej (imię i nazwisko, stanowisko pracy),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c) kto będzie koordynatorem praktyki po stronie firmy (imię i nazwisko, e-mail, telefon),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "d) kto będzie opiekunem praktyki po stronie firmy (imię i nazwisko, e-mail, telefon).",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Funkcje osób, o których mowa w podpunktach b), c) i d) mogą być łączone zależnie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "od sytuacji w firmie oraz jej wielkości,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e) miejsce odbywania praktyki (nazwa jednostki, adres), jeżeli jest inne niż siedziba",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "firmy,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "f) jeżeli w firmie wymagane są badania lekarskie, należy dowiedzieć się, jakie występują",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czynniki szkodliwe, uciążliwe i niebezpieczne dla zdrowia. Z wypełnionym",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "skierowaniem student powinien zgłosić się do kierownika praktyk.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) Na podstawie uzyskanych w firmie informacji student rejestruje praktykę w systemie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KRK, wchodząc do niego przez stronę Wydziału Elektrotechniki i Informatyki w",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakładce STUDENCI > Praktyki studenckie (Rys. 1):",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 1. Praktyki studenckie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "INSTRUKCJA OBSŁUGI SYSTEMU KRK",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W części „Informatyczny System Obsługi Praktyk Studenckich” znajduje się link",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Wejście do systemu” (Rys. 2).",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Logowania należy dokonać za pomocą numeru indeksu i hasła do poczty PRz.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. W systemie proszę zaznaczyć ścieżkę realizacji praktyki: „Umowa trójstronna” i kliknąć",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„→wybierz” (Rys. 3). Wszystkie kroki należy wykonywać zgodnie z wyświetlanymi",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "instrukcjami.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 2. Wejście do systemu",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 3. Wybór ścieżki realizacji praktyki – praktyka w firmie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Otworzy się zakładka „Wybór firmy i określenie dat realizacji”. Na stronie znajduje się",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przycisk „Wybierz firmę”. Po jego kliknięciu otworzy się lista.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Należy odszukać wybraną firmę. Można wpisać jej nazwę lub NIP w polach",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyszukiwania (Rys. 4, oznaczenie 1). Wyboru dokonuje się przez kliknięcie nazwy.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli firmy nie ma w bazie, należy dodać ją za pomocą przycisku „+firmę”,",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "znajdującego się na dole okna po lewej stronie (Rys. 4, oznaczenie 2). W przypadku",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stwierdzenia nieprawidłowych danych firmy, informację proszę przekazać kierownikowi",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Po wyborze firmy nastąpi zamknięcie listy i powrót do poprzedniej zakładki. Niewłaściwą",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "decyzję można zmienić, klikając znak „X” przy nazwie firmy (Rys. 5, oznaczenie 1). Pod",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwą znajdują się informacje takie jak adres, NIP, REGON, KRS, forma prawna",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "działalności gospodarczej, strona internetowa. Firmy dodane przez studentów będą miały",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na początku status niezweryfikowany. Nie wpływa to na proces organizacji praktyki pod",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "warunkiem, że wprowadzone dane są prawidłowe. Weryfikacji firmy może dokonać tylko",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownik praktyk.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. W dolnej części okna (Rys. 5, oznaczenie 2) należy podać dane uzyskane w firmie na",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "etapie pierwszej wizyty (ze skierowaniem i oświadczeniem, załączniki 1 i 2):",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– reprezentant firmy upoważniony do podpisana umowy,",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– miejsce odbywania praktyki,",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– koordynator i opiekun praktyki,",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– ustalony termin realizacji praktyki.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 4. Lista firm",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka nie może być realizowana dłużej niż 8 godzin w ciągu dnia, w soboty, niedziele",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i dni ustawowo wolne od pracy (np. 15 sierpnia). Po wpisaniu wymaganych informacji",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i kliknięciu przycisku „Zapisz”, poniżej pojawi się przycisk „→Dalej”.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. W kolejnej zakładce „Wypełnianie programu praktyki” należy wydrukować umowę",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "trójstronną w 3 egzemplarzach, skierowanie na praktykę i oświadczenie firmy, (Rys.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6, oznaczenie 1). Dokumenty należy dostarczyć do kierownika praktyk w celu podpisania.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Za pomocą przycisku „←Cofnij” (Rys. 6, oznaczenie 2) można wrócić do poprzedniej",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakładki.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 5. Dane przedstawicieli firmy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 6. Umowa trójstronna",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Umowę podpisaną przez kierownika należy dostarczyć do firmy. W firmie student",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinien wstępnie ustalić harmonogram odbywania praktyki i wprowadzić go do",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "systemu uzupełniając listę zadań w tej samej zakładce „Wypełnianie programu",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki”. Należy przyjąć 4 zadania za minimum programu. Kolejne zadania dodaje się,",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "klikając na przycisk „+ dodaj zadanie” – Rys. 6, oznaczenie 3.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Zeskanowaną umowę w formacie PDF (podpisaną przez kierownika praktyk, studenta",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i przedstawiciela firmy) oraz zeskanowany załącznik nr 2 podpisany w firmie należy",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "umieścić w systemie, klikając „↓plik pdf” przy pozycji „Podpisana umowa”",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i „Podpisane oświadczenie firmy:” (Rys. 6, oznaczenie 4).",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Po uzupełnieniu wszystkich plików i programu praktyki, na dole strony należy kliknąć",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Zapisz program”. Jeżeli wszystko zostanie wykonane prawidłowo, poniżej pojawi się",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nowy przycisk „Przekaż do akceptacji”. Po jego kliknięciu zostanie otwarta zakładka",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Zatwierdzanie programu praktyki”. Student nie ma możliwości cofnięcia tego kroku",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z poziomu swojego panelu. Kierownik sprawdzi dokumenty (na podstawie wysłanych",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "skanów) i zaakceptuje praktykę bądź ją odrzuci, cofając krok studenta w celu poprawy.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli student będzie chciał wprowadzić zmiany we wcześniejszych krokach, musi",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "skontaktować się z kierownikiem.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Przed rozpoczęciem praktyki student musi zwrócić kierownikowi jeden oryginalny",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(podpisany przez wszystkie strony) egzemplarz umowy oraz podpisany oryginał",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "załącznika nr 2. Niedopuszczalne jest zwrócenie ww. dokumentów po zakończeniu",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki! Wówczas nie zostanie ona zaliczona! Na tym etapie student jest gotowy",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do realizacji praktyki zgodnie ze wstępnym harmonogramem.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin złożenia skierowania na praktykę u kierownika – 14.06.2024 r.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin złożenia podpisanej umowy trójstronnej – 12.07.2024 r.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka w firmie Pratt & Whitney",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci ubiegający się o przyjęcie na praktykę w firmie Pratt & Whitney Rzeszów",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "S.A. muszą posługiwać się formularzami dokumentów uzgodnionymi z tą firmą. Można je",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pobrać w oknie „Przydatne dokumenty”, które jest wyświetlane w prawym górnym rogu w",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "każdej zakładce. Należy pobrać pliki „Umowa o praktyki PRz - Pratt&Whitney”,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Skierowanie na badania lekarskie Pratt&Whitney” oraz „Oświadczenie o przyjęciu studenta",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pratt&Whitney”. (Rys. 7.). Pozostałe czynności związane z organizacją praktyki należy",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykonywać zgodnie z instrukcją obsługi systemu KRK. Zeskanowane dokumenty należy",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "umieścić w panelu praktyk, jak podano w punkcie 7. oraz na Rys. 6, oznaczenie 4. W firmie",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagane są badania lekarskie.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 7. Dokumenty Pratt & Whitney Rzeszów S.A.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W trakcie praktyki",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Gdy kierownik zaakceptuje praktykę, student zostanie przeniesiony do kolejnej",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakładki „Praktyka i tworzenie sprawozdania o odbyciu praktyki” – Rys. 8. Student jest",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zobowiązany do uzupełniania bieżących informacji w trakcie trwania praktyki, są to:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) charakterystyka firmy – Rys. 8, oznaczenie 1,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) realizowany harmonogram praktyk. Zadania należy modyfikować, zmieniając ich",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liczbę oraz treść, adekwatnie do stanu faktycznego – Rys. 8, oznaczenie 2,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c) raport z przebiegu praktyki. Treść raportu należy wpisać w polu „Ocena praktyki",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zakresie nabytej wiedzy, umiejętności i kompetencji” – Rys. 8, oznaczenie 3.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W części opisowej raportu student powinien:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przedstawić przebieg praktyki, organizację produkcji, zarządzanie przedsiębiorstwem,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– opisać stanowiska, placówki, wydziały, na których odbył praktykę,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– scharakteryzować linie produkcyjne, technologiczne, kontrolne, z którymi się",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zapoznał,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– udzielić informacji o wiedzy, umiejętnościach i kompetencjach uzyskanych w wyniku",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizacji praktyki. Należy się odnieść do efektów kształcenia zamieszczonych na",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczeniu o odbyciu praktyki, ale można dodać także inne, które nie zostały",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymienione,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– sporządzić podsumowanie, przedstawiając własne spostrzeżenia, wnioski oraz",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "propozycje zmian, które mogą usprawnić funkcjonowanie firmy np. w zakresie",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacji produkcji, procesu zarządzania, kontroli, logistyki, itp.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na dole strony student musi udzielić odpowiedzi w ankiecie podsumowującej. Po wykonaniu",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkich etapów należy kliknąć przycisk „Zapisz sprawozdanie”.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po praktyce – zasady zaliczania praktyki",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Warunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyznaczonych przez osobę odpowiedzialną w miejscu jej odbywania.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zakończeniu praktyki należy wydrukować formularze dostępne w zakładce",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Praktyka i tworzenie sprawozdania o odbyciu praktyki”:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) efekty uczenia się i ocena praktyki – Rys. 8, oznaczenie 4,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) zaświadczenie o odbyciu praktyki – Rys. 8, oznaczenie 4,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) sprawozdanie z praktyki – Rys. 8, oznaczenie 5.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sprawozdanie z praktyki powinno być podpisane przez studenta oraz opiekuna praktyki",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyznaczonego w firmie.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 8. Sprawozdanie z praktyki",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załączniki „Efekty uczenia się i ocena praktyki” oraz „Zaświadczenie o odbyciu",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki” musi podpisać dyrektor zakładu pracy lub osoba upoważniona, natomiast",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawozdanie podpisuje student i opiekun praktyki wyznaczony w firmie. Zeskanowane",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "formularze w formacie PDF należy umieścić w systemie w miejscu „Ocena efektów po",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podpisach” i „Zaświadczenie o odbyciu praktyki” (Rys. 8, oznaczenie 6). Jeżeli wszystko",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zostanie wykonane prawidłowo, na dole strony pojawi się nowy przycisk „Przekaż do",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akceptacji”. Po jego kliknięciu zostanie otwarta zakładka „Zatwierdzenie praktyki i",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena”.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zaliczenie praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla kierunku na podstawie złożonych dokumentów oraz indywidualnej rozmowy ze",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studentem. Ocena będzie widoczna w zakładce „Obsługa praktyki ukończona”. Do zaliczania",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej im. Ignacego",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Łukasiewicza stanowiący załącznik do uchwały nr 20/2023 Senatu Politechniki Rzeszowskiej",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z dnia 27 kwietnia 2023 r. oraz zarządzenie nr 39/2021 ze zmianami wprowadzonymi",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zarządzeniem nr 2/2024.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W celu zaliczenia praktyki należy złożyć kierownikowi praktyk",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyżej wymienione, wypełnione i podpisane oryginały",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokumentów.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin złożenia dokumentów – 18.10.2024 r.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obowiązujące dokumenty:",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zarządzeniu nr 2/2024.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Skierowanie na praktyki zawodowe – załącznik nr 1. Skierowanie jest wystawiane",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe – załącznik nr 2.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przedstawiciel firmy wypełniając oświadczenie, wyraża zgodę na odbycie przez studenta",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki, potwierdza możliwości osiągnięcia określonych w programie studiów efektów",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uczenia się oraz wyznacza opiekuna praktyk wewnątrz firmy.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Umowa trójstronna w sprawie organizacji praktyki zawodowej – załącznik nr 3.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Umowa jest zawierana przed rozpoczęciem praktyk pomiędzy Uczelnią, pracodawcą",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i studentem. Ze strony Uczelni umowa podpisywana jest przez wydziałowego kierownika",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk lub kierownika praktyk dla kierunku na podstawie pisemnego pełnomocnictwa",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udzielonego przez rektora.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Zaświadczenie o odbyciu praktyki zawodowej – załącznik nr 5. Przedstawiciel firmy",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadcza, że student odbył w wyznaczonym terminie praktykę zawodową oraz",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedstawia zagadnienia, z którymi został zapoznany. Student otrzymane zaświadczenie",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostarcza do wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Informacja o efektach uczenia się – załącznik nr 6. Przedstawiciel firmy potwierdza",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcie przez studenta efektów uczenia się w zakresie wiedzy, umiejętności",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i kompetencji społecznych określonych w programie studiów dla zajęć praktyka",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowa. Student podpisany załącznik dostarcza do wydziałowego kierownika praktyk",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub kierownika praktyk dla kierunku.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Raport końcowy – załącznik nr 9.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Raport sporządza student po zakończeniu praktyki. Raport powinien zostać podpisany",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez opiekuna praktyki w firmie. Akceptacji i oceny raportu dokonuje również wydziałowy",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownik praktyk lub kierownik praktyk dla kierunku.",
+      "page": 15,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UZNANIE PRACY ZAWODOWEJ W POCZET PRAKTYKI",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na podstawie Regulaminu studiów wyższych na Politechnice Rzeszowskiej",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "im. Ignacego Łukasiewicza stanowiącego załącznik do uchwały nr 20/2023 Senatu",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Rzeszowskiej z dnia 27 kwietnia 2023 r., w uzasadnionych przypadkach",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w poczet praktyki może zostać uznana praca zawodowa lub krajowy oraz zagraniczny staż",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowy, odbywane w okresie przypadającym na czas realizacji praktyki.",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykonywana praca lub staż muszą być związane ze studiowanym kierunkiem i gwarantować",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "możliwość uzyskania efektów uczenia się określonych w programie studiów dla zajęć",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyka.",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Doświadczenie zawodowe – student ubiegający się o uznanie pracy zawodowej",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w poczet praktyki ma obowiązek udokumentować doświadczenie zawodowe, przy czym:",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• doświadczenie zawodowe musi być zdobyte w kraju lub za granicą w trakcie trwania",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów na danym kierunku, poziomie i profilu,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wykonywana praca zawodowa lub staż muszą być związane ze studiowanym",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunkiem i gwarantować możliwość uzyskania efektów uczenia się określonych",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w programie studiów dla zajęć praktyka,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• praktyka odbywana w trakcie nauki w szkole średniej NIE może być podstawą",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do zaliczenia praktyki przewidzianej programem studiów,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• praktyka odbyta na studiach pierwszego stopnia NIE może być podstawą do zaliczenia",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki na studiach drugiego stopnia,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• uczestnictwo w kołach naukowych NIE może być podstawą do zaliczenia praktyki",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przewidzianej programem studiów.",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Decyzję w sprawie uznania pracy zawodowej w poczet praktyki podejmuje dziekan",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na podstawie złożonych przez studenta dokumentów:",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) informacji o osiągniętych efektach uczenia wraz z oceną końcową,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej,",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku uznania pracy zawodowej w poczet praktyki nie zawiera się umowy",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "trójstronnej (załącznik nr 3).",
+      "page": 16,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed praktyką",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ubezpieczenie NNW – jeżeli jest ono wymagane w firmie, student jest",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zobowiązany wykupić je we własnym zakresie.",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Etapy wypełniania dokumentów:",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed przystąpieniem do złożenia dokumentów w sprawie organizacji praktyki student",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powinien posiadać następujące informacje:",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) nazwa i adres firmy,",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) stanowisko pracy,",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c) okres, w którym wykazywane będzie doświadczenie zawodowe. Okres ten nie może",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "być krótszy niż wymagany czas trwania praktyki (160 godzin). Doświadczenie",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzone przez zaświadczenie o zatrudnieniu musi być zdobyte przed praktyką, ale",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w trakcie trwania studiów, jednak nie później niż 14 dni przed rozpoczęciem praktyki,",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "d) ustalony okres, w którym wykonywana będzie praca zawodowa w dotychczasowym",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miejscu pracy w poczet praktyki (nie mniejszy niż wymagany czas trwania praktyki –",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "160 godzin).",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student rejestruje praktykę w systemie KRK:",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "https://weii.prz.edu.pl/studenci/praktyki-studenckie",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W części „Informatyczny System Obsługi Praktyk Studenckich” znajduje się link",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„wejście do systemu” (Rys. 1 i Rys. 2, str. 3 i 4). Logowania należy dokonać za pomocą",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "numeru indeksu i hasła do poczty PRz.",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. W systemie proszę zaznaczyć ścieżkę realizacji praktyki: „Na podstawie pracy",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowej” i kliknąć „→wybierz” (Rys. 9).",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Otworzy się zakładka „Wgranie dokumentów – praca zawodowa – wniosek”. Należy",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podać informacje o firmie, zajmowanym stanowisku, okresie zatrudnienia i okresie",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowanej praktyki w ramach wykonywanej pracy. Następnie proszę kliknąć „Zapisz”",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(Rys. 10).",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie kroki należy wykonywać zgodnie z wyświetlanymi instrukcjami.",
+      "page": 17,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 9. Wybór ścieżki realizacji praktyki – praca",
+      "page": 18,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 10. Firma i okres odbywanej praktyki",
+      "page": 18,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Po kliknięciu przycisku „Zapisz”, w tej samej zakładce, poniżej pojawi się „Lista",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązków realizowanych w ramach pracy zawodowej” (Rys. 11, oznaczenie 1).",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Należy ją uzupełnić (minimum 3 zadania) i kliknąć „Zapisz zadania” (Rys. 11, oznaczenie",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2). Następnie należy wydrukować „Podanie do dziekana”, „Oświadczenie firmy” oraz",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Skierowanie na praktykę” (Rys. 11, oznaczenie 3). Kierownikowi praktyk należy złożyć",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podpisane podanie do dziekana oraz skierowanie na praktykę (do podpisu). Następnie",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podpisane skierowanie oraz oświadczenie należy dostarczyć do firmy.",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. W firmie „Oświadczenie firmy” musi zostać podpisane przez dyrektora lub osobę",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "upoważnioną. Podpisane oświadczenie należy zeskanować do pliku PDF i umieścić",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w systemie klikając „↓plik pdf” przy „Podpisane oświadczenie:” (Rys. 11, oznaczenie 4).",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poniżej, przy „Skan dokumentów potwierdzających umowę o pracę wraz z zakresem",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązków:” (Rys. 11, oznaczenie 5) należy umieścić skan zaświadczenia",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "od pracodawcy potwierdzającego miejsce i okres zatrudnienia studenta. Proszę nie",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "umieszczać tutaj skanów umowy czy świadectwa pracy.",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Po prawidłowym wypełnieniu wszystkich pól i umieszczeniu plików w systemie, na dole",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "strony pojawi się przycisk „Przekaż do akceptacji” (Rys. 11, oznaczenie 6). Po jego",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kliknięciu nastąpi przeniesienie do zakładki „Zatwierdzenie wniosku”. Kierownik",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawdzi dokumenty (na podstawie wysłanych skanów) i zaakceptuje praktykę bądź ją",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odrzuci, cofając krok studenta w celu poprawy.",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA! W momencie wprowadzania danych oraz dokumentów do systemu",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "planowane rozpoczęcie praktyki nie może nastąpić wcześniej niż za dwa tygodnie.",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Przed rozpoczęciem praktyki student musi dostarczyć kierownikowi podpisane oryginały",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokumentów:",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– podanie do dziekana o uznanie pracy zawodowej w poczet praktyki,",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– oświadczenie firmy w sprawie możliwości osiągnięcia efektów uczenia się w związku",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z wykonywaną pracą zawodową,",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zaświadczenie z firmy o zatrudnieniu,",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zaświadczenie z firmy o planowanym okresie odbywania praktyki w ramach",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykonywanej pracy.",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin złożenia dokumentów – r.",
+      "page": 19,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W trakcie praktyki",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Gdy kierownik zaakceptuje praktykę, student zostanie przeniesiony do kolejnej",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakładki „Praktyka i tworzenie sprawozdania o odbyciu praktyki” – Rys. 12. Student jest",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zobowiązany do uzupełniania bieżących informacji w trakcie trwania praktyki, są to:",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) charakterystyka firmy – Rys. 12, oznaczenie 1,",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) realizowany harmonogram praktyk. Zadania należy modyfikować, zmieniając ich",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liczbę oraz treść, adekwatnie do stanu faktycznego – Rys. 12, oznaczenie 2,",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c) raport z przebiegu praktyki. Treść raportu należy wpisać w polu „Ocena praktyki",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zakresie nabytej wiedzy, umiejętności i kompetencji” – Rys. 12,",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oznaczenie 3.",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 11. Praca zawodowa – opis i dokumenty",
+      "page": 20,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W części opisowej raportu student powinien:",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– przedstawić przebieg praktyki, organizację produkcji, zarządzanie przedsiębiorstwem,",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– opisać stanowiska, placówki, wydziały, na których odbył praktykę,",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– scharakteryzować linie produkcyjne, technologiczne, kontrolne, z którymi się",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zapoznał,",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– udzielić informacji o wiedzy, umiejętnościach i kompetencjach uzyskanych w wyniku",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizacji praktyki. Należy się odnieść do efektów kształcenia zamieszczonych na",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczeniu o odbyciu praktyki, ale można dodać także inne, które nie zostały",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymienione,",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– sporządzić podsumowanie, przedstawiając własne spostrzeżenia, wnioski oraz",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "propozycje zmian, które mogą usprawnić funkcjonowanie firmy np. w zakresie",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacji produkcji, procesu zarządzania, kontroli, logistyki, itp.",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na dole strony student musi udzielić odpowiedzi w ankiecie podsumowującej. Po wykonaniu",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkich etapów należy kliknąć przycisk „Zapisz sprawozdanie”.",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po praktyce – zasady zaliczania praktyk",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Warunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określonych w liście obowiązków.",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zakończeniu praktyki należy wydrukować formularze dostępne w zakładce",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Praktyka i tworzenie sprawozdania o odbyciu praktyki”:",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. efekty uczenia się i ocena praktyki – Rys. 12, oznaczenie 4,",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. zaświadczenie o odbyciu praktyki – Rys. 12, oznaczenie 4,",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. sprawozdanie z praktyki – Rys. 12, oznaczenie 5.",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sprawozdanie z praktyk powinno być podpisane przez studenta oraz bezpośredniego",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przełożonego w firmie.",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załączniki „Efekty uczenia się i ocena praktyki” oraz „zaświadczenie o odbyciu",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki” musi podpisać dyrektor zakładu pracy lub osoba upoważniona, natomiast",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawozdanie podpisuje student i bezpośredni przełożony w firmie. Zeskanowane formularze",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w formacie PDF należy umieścić w systemie odpowiednio w pozycjach „Ocena efektów",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "po podpisach” oraz „Zaświadczenie o odbyciu praktyki” (Rys. 12, oznaczenie 6). Jeżeli",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystko zostanie wykonane prawidłowo, poniżej pojawi się nowy przycisk „Przekaż do",
+      "page": 22,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akceptacji”. Po jego kliknięciu zostanie otwarta zakładka „Zatwierdzenie praktyki i",
+      "page": 22,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena”.",
+      "page": 22,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 12. Sprawozdanie z praktyki",
+      "page": 23,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zaliczenie praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla kierunku na podstawie złożonych dokumentów oraz indywidualnej rozmowy",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ze studentem. Ocena będzie widoczna w zakładce „Obsługa praktyki ukończona”.",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Do zaliczania praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "im. Ignacego Łukasiewicza stanowiący załącznik do uchwały nr 20/2023 Senatu Politechniki",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej z dnia 27 kwietnia 2023 r.",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W celu zaliczenia praktyki należy złożyć kierownikowi praktyk",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyżej wymienione, wypełnione i podpisane oryginały",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokumentów.",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin złożenia dokumentów – 16.10.2024 r.",
+      "page": 24,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POLITECHNIKA RZESZOWSKA Rzeszów, dnia __.__.2024 r.",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "im. Ignacego Łukasiewicza",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYDZIAŁ ELEKTROTECHNIKI I INFORMATYKI",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "al. Powstańców Warszawy 8, 35-959 Rzeszów",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "NIP: 8130266999, REGON: 000001749",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skierowanie na badanie lekarskie",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stosownie do przepisów rozporządzenia Ministra Zdrowia z dnia 26 sierpnia 2019 r.",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w sprawie badań lekarskich kandydatów do szkół ponadpodstawowych lub wyższych",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i na kwalifikacyjne kursy zawodowe, uczniów i słuchaczy tych szkół, studentów, słuchaczy",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kwalifikacyjnych kursów zawodowych oraz doktorantów (Dz. U. z 2019 r. poz. 1651),",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kieruję na badania lekarskie:",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………………………………………………………………………………...................................",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "imię i nazwisko",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "data urodzenia numer PESEL",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rodzaj, seria i nr dokumentu",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzającego tożsamość",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w przypadku braku nr PESEL)",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenta/kę* w trakcie: studiów w szkole wyższej",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tym miejscu proszę wpisać swój kierunek studiów. Proszę zmienić kolor",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czcionki na czarny",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunek kształcenia",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska im. Ignacego Łukasiewicza",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwa i adres placówki dydaktycznej",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "al. Powstańców Warszawy 12, 35-959 Rzeszów",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studencka praktyka zawodowa będzie realizowana w…………………………………………………………",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "…………………………………………………….………………………………………………..…………………………………………",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W trakcie odbywania studenckiej praktyki zawodowej przewidzianej programem studiów",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ww. będzie narażony/a na następujące czynniki szkodliwe, uciążliwe i niebezpieczne",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla zdrowia:",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "…………………………………………………………………………………………………………………………………..……………",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "…………………………………………………………………………………………………………………………..……………………",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………………………………………………………………………………………………………………..………",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………………………………………………………………………………………………………………………..",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………………………………………………………………………………………………………………………..",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………… ….………………………………………………",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Data wystawienia skierowania Pieczątka i podpis kierującego na badanie",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "* niewłaściwe skreślić",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Badania lekarskie studentów w Wojewódzkim Ośrodku Medycyny Pracy",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w Rzeszowie, ul. Hetmańska 120, 35-078 Rzeszów (pn.-pt. 7:00-10:00)",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA:",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy student, wybierając na badania placówkę Wojewódzkiego Ośrodka Medycyny Pracy",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w Rzeszowie, zobowiązany jest do wcześniejszej rezerwacji internetowej na stronie:",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "https://womp.erecepcja24.pl/",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W dniu rezerwacji student zgłasza się ze skierowaniem do pokoju",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nr 144 I piętro, w godz. 7-10.",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszelkie dodatkowe informacje znajdują się na głównej stronie",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wojewódzkiego Ośrodka Medycyny Pracy w zakładce BADANIA UCZNIÓW/",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STUDENTÓW:",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "https://womp.rzeszow.pl/badania-uczniow-studentow/",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PLACÓWKA NIE PROWADZI ZAPISÓW TELEFONICZNYCH !",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na stronie https://womp.erecepcja24.pl/ należy kliknąć przycisk „Nie masz jeszcze",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konta” i wypełnić wszystkie niezbędne pola zgodnie z poleceniami na ekranie. Podany w",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procesie rejestracji adres e-mail jest jednocześnie loginem. Po wpisaniu kodu",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "weryfikacyjnego w wiadomości e-mail zostanie wysłane hasło do systemu oraz potwierdzenie",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i przypomnienie terminu rezerwacji.",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po zalogowaniu, w polu „Umów wizytę” należy wybrać termin badania. Dostępne będą",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tylko wolne terminy. W wiadomości e-mail zostanie wysłane potwierdzenie rezerwacji.",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Istnieje możliwość zarezerwować tylko jednego terminu. Zmiana terminu będzie możliwa",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tylko po rezygnacji z wcześniejszego i wybraniu nowego.",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rezerwacja terminu oznacza dzień wykonania badania lekarskiego, nie oznacza jednak",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "godziny jego rozpoczęcia i zakończenia.",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proszę o uzupełnienie pola tekstowego następującymi informacjami: NAZWA",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UCZELNI, z której student otrzymał skierowanie na badanie, KIERUNEK",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KSZTAŁCENIA, NUMER TELEFONU KONTAKTOWEGO.",
+      "page": 26,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykaz podmiotów, które w 2022 r. będą wykonywać badania lekarskie kandydatów do szkół lub wyższych i na kwalifikacyjne kursy zawodowe, uczniów",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tych szkól, studentów, słuchaczy kwalifikacyjnych kursów zawodowych i uczestników studiów doktoranckich, którzy w trakcie praktycznej nauki zawodu",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub studiów są narażeni na działanie czynników szkodliwych, uciążliwych lub niebezpiecznych dla zdrowia.",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Powiat Nazwa jednostki",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Brzozowski -",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dębicki Zespół Opieki Zdrowotnej w Dębicy, ul. Krakowska 91, 39-200 Dębica",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn.-pt. 7:00-13:30)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jarosławski",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne Głogowscy s.c. 37-500 Jarosław, ul. Paderewskiego 4",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn.- pt. 8:00 – 16:00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne KORMED Sp. z o. o., Sp. K.,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. T. Kościuszki 141/7, 37-600 Lubaczów (pn.- czw.7:00 – 14:00 pt. 7:00-13.00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jasielski NZOZ KEMED Sp. z o.o, 38-200 Jasło, ul. Mickiewicza 108c (pn.-pt. 8:00-18:00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krośnieński i Krosno",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "MEDIKOR Sp. z o.o, 38-460 Jedlicze, ul. Rejtana 38 b (pn.-pt. 8:00-18:00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Specmed Sp. z o.o, 38-400 Krosno, ul. Paderewskiego 4 (pn.-pt. 7:00-14:35)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SP Centrum Usług Medycznych „Eskulap” Sp. z o. o.,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "38-400 Krosno, ul. Kletówka 52 (pn.-pt. 8:00-17:00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kolbuszowski Zespół Opieki Zdrowotnej w Kolbuszowej, 36-100 Kolbuszowa, ul. Grunwaldzka 4",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn.-wt. 13:30-14:30, śr. 9:00-10:00., pt. 13.30-14:30)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Leski -",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Leżajski Samodzielny Publiczny Zespół Opieki Zdrowotnej w Leżajsku,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Leśna 22, 37-300 Leżajsk ( pn. 14:00-16:00, czw. 08:00-11:30)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lubaczowski",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne KORMED Sp. z o. o., Sp. K.,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. T. Kościuszki 141/7, 37-600 Lubaczów (pn.- czw.7:00 – 14:00 pt. 7: 00-13.00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne Głogowscy s.c. 37-500Jarosław, ul. Paderewskiego 4",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn.- pt. 8:00 – 16:00)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Łańcucki",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne w Łańcucie Sp. z o.o., 37-100 Łańcut, ul. Paderewskiego 5",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(rejestracja: od pn do pt., 07:00-13:00,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lekarz: pn. 07:00-14.30",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wt. 15:30-20:00,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "śr. 07.00:14.30 i 15:00-18:00,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czw. 15:30-20:00,",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pt. 07:00-14.30",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Badania podstawowe w gabinecie poradni medycyny pracy:",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "od pn., do pt 7.00-9.00.",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mielecki",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Medycyna Pracy Aneta Szwakop Specjalistyczna Praktyka Lekarska",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Batorego 13 39-300 Mielec",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn. – pn . po wcześniejszej rejestracji)",
+      "page": 27,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Niżański Gabinet Chirurgiczny lek. Zbigniew Mączka,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "37-420 Rudnik n/Sanem, ul. Piłsudskiego 21 (pn. 17:00 – 20:00, śr. 17:00 – 20:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przemyski i Przemyśl Centrum Medyczne Jerzy Tomaka, 37-700 Przemyśl, ul. Jasińskiego 3",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn.-pt. 7:00-15:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przeworski",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne KORMED Sp. z o. o., Sp. K.,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. T. Kościuszki 141/7, 37-600 Lubaczów (pn.- czw.7:00 – 14:00 pt. 7:00-13.00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Centrum Medyczne Głogowscy s.c. 37-500Jarosław, ul. Paderewskiego 4",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn.- pt. 8:00 – 16:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ropczycko-Sędziszowski Zespół Opieki Zdrowotnej w Ropczycach,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "39-100 Ropczyce, ul. Ks. K. St. Wyszyńskiego 54 (pn.-pt. 9:00-13:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sanocki",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ośrodek Leczniczo Rehabilitacyjny i Medycyny Pracy NZOZ Nafta-Med. Sp. z o.o.,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "38-500 Sanok, ul. Daszyńskiego 20a (pn.-pt. 7:00-15:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Samodzielny Publiczny Zespół Opieki Zdrowotnej, 38-500 Sanok, ul. 800-lecia 26,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakład Medycyny Pracy ul. Lipińskiego 10 (pn.-śr. 8:00-13:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Stalowowolski",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Stalowej Woli,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "37-450 Stalowa Wola, ul. Kwiatkowskiego 2 (pn.- czw. 7:00-15:00,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pt. . 7:00-14:00 )",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Strzyżowski",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Grupowa Praktyka Lekarska Hanna Zabrzycka, Stanisław Znamirowski,",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "38-100 Strzyżów, ul. Parkowa 4",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn. 14:00-16:30, śr. 10:00 -13:00, czw. 13:00-14:30, pt. 8:00-10:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tarnobrzeski i Tarnobrzeg",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "NZOZ „Machów” Sp. z o.o.",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Strefowa 2, 39-400 Tarnobrzeg",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(pn- 8:00-14:00, śr, czw, pt: 8:00-14:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przychodnia Specjalistyczna w Tarnobrzegu",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Mickiewicza 34, 39-400 Tarnobrzeg",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(wt. 14:00-17:00, śr. 8:00 – 9:45, czw. 14:00-18:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowski i Rzeszów",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wojewódzki Ośrodek Medycyny Pracy w Rzeszowie",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ul. Hetmańska 120, 35-078 Rzeszów (pn.-pt. 7:00-10:00)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UWAGA:",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy uczeń/ student wybierając na badania placówkę Wojewódzkiego",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ośrodka Medycyny Pracy w Rzeszowie zobowiązany jest do wcześniejszej",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rezerwacji internetowej na stronie: https://womp.erecepcja24.pl/",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W dniu rezerwacji uczeń/ student zgłasza się ze skierowaniem",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do pokoju nr 144 I piętro, w godz. 7-10.",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszelkie dodatkowe informacje znajdują się na głównej stronie",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wojewódzkiego Ośrodka Medycyny Pracy w zakładce BADANIA",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "UCZNIÓW/ STUDENTÓW",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "https://womp.rzeszow.pl/badania-uczniow-studentow/",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PLACÓWKA NIE PROWADZI ZAPISÓW",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TELEFONICZNYCH !",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Praktyki\nOrganizacja, przebieg i zaliczanie praktyk zawodowych odbywają się na podstawie\nzarządzenia nr 39/2021 ze zmianami wprowadzonymi zarządzeniem nr 2/2024.\nZasady organizacji praktyk:\nPraktyki zawodowe muszą być merytorycznie związane z kierunkiem studiów.\nObowiązkową praktykę zawodową studenci odbywają na pierwszym stopniu studiów\nstacjonarnych i niestacjonarnych w wymiarze 160 godzin (minimum 4 tygodnie). Praktyki\nodbywają się w miesiącach wakacyjnych. Realizacja praktyki w trakcie trwania roku\nakademickiego jest możliwa za zgodą dziekana, o ile ich organizacja nie zakłóci realizacji\nzajęć (nie dotyczy studentów studiów niestacjonarnych). Student musi mieć możliwość\nuzyskania efektów uczenia się określonych w programie studiów dla przedmiotu praktyka.\nW uzasadnionych przypadkach w poczet praktyki może zostać uznana praca zawodowa lub\nstaż zawodowy odbywany w trakcie studiów w kraju lub za granicą, o ile wykonywana praca\nzawodowa lub staż zawodowy są związane ze studiowanym kierunkiem i gwarantują\nuzyskanie efektów uczenia się określonych w programie studiów.\nPrzebieg praktyk powinien obejmować wykonanie przez studenta zadań",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "wynikających z ramowego programu praktyk. Zakres tematyczny praktyki programowej\ndla studentów Wydziału Elektrotechniki i Informatyki jest zamieszczony na stronie\nwydziałowej: https://weii.prz.edu.pl/studenci/praktyki-studenckie\nw punkcie:\nRamowy Program Praktyk i efekty uczenia się dla kierunku:\n• Automatyka i robotyka: RPP_automatyka_i_robotyka.pdf\n• Elektronika i Telekomunikacja: RPP_elektronika_i_telekomunikacja.pdf\n• Elektrotechnika: RPP_elektrotechnika.pdf\n• Informatyka: RPP_informatyka.pdf\n• Elektromobilność: RPP_elektromobilność.pdf\nPRAKTYKA W FIRMIE\nUbezpieczenie NNW – jeżeli jest ono wymagane w firmie, student zobowiązany jest\nwykupić ubezpieczenie od następstw nieszczęśliwych wypadków we własnym zakresie.\nBadania lekarskie – student jest zobowiązany do przekazania kierownikowi praktyk\ninformacji (uzyskanych w firmie) o występujących w miejscu wykonywania praktyki\nczynnikach szkodliwych, uciążliwych i niebezpiecznych dla zdrowia. Skierowanie na badania\nlekarskie podpisuje kierownik praktyk. Formularz skierowania do samodzielnego wypełnienia\nznajduje się w dalszej części niniejszej instrukcji. Student może wykonać badania lekarskie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "bezpłatnie w wybranych ośrodkach medycyny pracy. Wykaz jednostek znajduje się na końcu\nniniejszej instrukcji. Formularz oraz wykaz ośrodków medycyny pracy można również pobrać\nw oknie „Przydatne dokumenty”, które jest wyświetlane w prawym górnym rogu w panelu\npraktyk w systemie KRK.\nStudent nie zna firmy – jeżeli student nie wie, w jakiej firmie zostanie przyjęty na praktykę\ni jest dopiero na etapie jej poszukiwania, powinien postępować wg kolejności poniższych\npodpunktów, zaczynając od 1).\nStudent zna firmę – jeżeli student wie, w jakiej firmie będzie odbywał praktykę, powinien\nprzejść do systemu KRK– podpunkt 3), wpisać dane, o których jest mowa w podpunkcie\n2) i wydrukować dokumenty z systemu, wg instrukcji obsługi systemu KRK.\n1) Należy wydrukować załączniki nr 1 i 2:\nZałącznik 1 – skierowanie na praktyki zawodowe należy wypełnić i złożyć\nkierownikowi praktyk do podpisania.\nPraktyka zawodowa\nUznanie pracy zawodowej\nw poczet praktyki Praktyka w firmie\nPrzed praktyką\n1. Student nie zna firmy 2. Student zna firmę\n2) Należy dostarczyć do firmy podpisane skierowanie (zał. 1). Przedstawiciel firmy po\nzaakceptowaniu skierowania wypełnia załącznik nr 2 (oświadczenie w sprawie przyjęcia",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "studenta na praktyki zawodowe). Podczas spotkania student powinien ustalić okres\nrealizacji praktyki oraz uzyskać następujące informacje:\na) pełną nazwę firmy, jaka forma prawna działalności gospodarczej oraz adres,\nb) kto jest reprezentantem firmy upoważnionym do podpisana umowy w sprawie\norganizacji praktyki zawodowej (imię i nazwisko, stanowisko pracy),\nc) kto będzie koordynatorem praktyki po stronie firmy (imię i nazwisko, e-mail, telefon),\nd) kto będzie opiekunem praktyki po stronie firmy (imię i nazwisko, e-mail, telefon).\nFunkcje osób, o których mowa w podpunktach b), c) i d) mogą być łączone zależnie\nod sytuacji w firmie oraz jej wielkości,\ne) miejsce odbywania praktyki (nazwa jednostki, adres), jeżeli jest inne niż siedziba\nfirmy,\nf) jeżeli w firmie wymagane są badania lekarskie, należy dowiedzieć się, jakie występują\nczynniki szkodliwe, uciążliwe i niebezpieczne dla zdrowia. Z wypełnionym\nskierowaniem student powinien zgłosić się do kierownika praktyk.\n3) Na podstawie uzyskanych w firmie informacji student rejestruje praktykę w systemie\nKRK, wchodząc do niego przez stronę Wydziału Elektrotechniki i Informatyki w\nzakładce STUDENCI > Praktyki studenckie (Rys. 1):",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "Rys. 1. Praktyki studenckie\nINSTRUKCJA OBSŁUGI SYSTEMU KRK\nW części „Informatyczny System Obsługi Praktyk Studenckich” znajduje się link\n„Wejście do systemu” (Rys. 2).\nLogowania należy dokonać za pomocą numeru indeksu i hasła do poczty PRz.\n1. W systemie proszę zaznaczyć ścieżkę realizacji praktyki: „Umowa trójstronna” i kliknąć\n„→wybierz” (Rys. 3). Wszystkie kroki należy wykonywać zgodnie z wyświetlanymi\ninstrukcjami.\nRys. 2. Wejście do systemu\nRys. 3. Wybór ścieżki realizacji praktyki – praktyka w firmie\n2. Otworzy się zakładka „Wybór firmy i określenie dat realizacji”. Na stronie znajduje się\nprzycisk „Wybierz firmę”. Po jego kliknięciu otworzy się lista.\nNależy odszukać wybraną firmę. Można wpisać jej nazwę lub NIP w polach\nwyszukiwania (Rys. 4, oznaczenie 1). Wyboru dokonuje się przez kliknięcie nazwy.\nJeżeli firmy nie ma w bazie, należy dodać ją za pomocą przycisku „+firmę”,\nznajdującego się na dole okna po lewej stronie (Rys. 4, oznaczenie 2). W przypadku\nstwierdzenia nieprawidłowych danych firmy, informację proszę przekazać kierownikowi\npraktyk.\n3. Po wyborze firmy nastąpi zamknięcie listy i powrót do poprzedniej zakładki. Niewłaściwą",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "decyzję można zmienić, klikając znak „X” przy nazwie firmy (Rys. 5, oznaczenie 1). Pod\nnazwą znajdują się informacje takie jak adres, NIP, REGON, KRS, forma prawna\ndziałalności gospodarczej, strona internetowa. Firmy dodane przez studentów będą miały\nna początku status niezweryfikowany. Nie wpływa to na proces organizacji praktyki pod\nwarunkiem, że wprowadzone dane są prawidłowe. Weryfikacji firmy może dokonać tylko\nkierownik praktyk.\n4. W dolnej części okna (Rys. 5, oznaczenie 2) należy podać dane uzyskane w firmie na\netapie pierwszej wizyty (ze skierowaniem i oświadczeniem, załączniki 1 i 2):\n– reprezentant firmy upoważniony do podpisana umowy,\n– miejsce odbywania praktyki,\n– koordynator i opiekun praktyki,\n– ustalony termin realizacji praktyki.\nRys. 4. Lista firm\nPraktyka nie może być realizowana dłużej niż 8 godzin w ciągu dnia, w soboty, niedziele\ni dni ustawowo wolne od pracy (np. 15 sierpnia). Po wpisaniu wymaganych informacji\ni kliknięciu przycisku „Zapisz”, poniżej pojawi się przycisk „→Dalej”.\n5. W kolejnej zakładce „Wypełnianie programu praktyki” należy wydrukować umowę\ntrójstronną w 3 egzemplarzach, skierowanie na praktykę i oświadczenie firmy, (Rys.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "6, oznaczenie 1). Dokumenty należy dostarczyć do kierownika praktyk w celu podpisania.\nZa pomocą przycisku „←Cofnij” (Rys. 6, oznaczenie 2) można wrócić do poprzedniej\nzakładki.\nRys. 5. Dane przedstawicieli firmy\nRys. 6. Umowa trójstronna\n6. Umowę podpisaną przez kierownika należy dostarczyć do firmy. W firmie student\npowinien wstępnie ustalić harmonogram odbywania praktyki i wprowadzić go do\nsystemu uzupełniając listę zadań w tej samej zakładce „Wypełnianie programu\npraktyki”. Należy przyjąć 4 zadania za minimum programu. Kolejne zadania dodaje się,\nklikając na przycisk „+ dodaj zadanie” – Rys. 6, oznaczenie 3.\n7. Zeskanowaną umowę w formacie PDF (podpisaną przez kierownika praktyk, studenta\ni przedstawiciela firmy) oraz zeskanowany załącznik nr 2 podpisany w firmie należy\numieścić w systemie, klikając „↓plik pdf” przy pozycji „Podpisana umowa”\ni „Podpisane oświadczenie firmy:” (Rys. 6, oznaczenie 4).\n8. Po uzupełnieniu wszystkich plików i programu praktyki, na dole strony należy kliknąć\n„Zapisz program”. Jeżeli wszystko zostanie wykonane prawidłowo, poniżej pojawi się\nnowy przycisk „Przekaż do akceptacji”. Po jego kliknięciu zostanie otwarta zakładka",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "„Zatwierdzanie programu praktyki”. Student nie ma możliwości cofnięcia tego kroku\nz poziomu swojego panelu. Kierownik sprawdzi dokumenty (na podstawie wysłanych\nskanów) i zaakceptuje praktykę bądź ją odrzuci, cofając krok studenta w celu poprawy.\nJeżeli student będzie chciał wprowadzić zmiany we wcześniejszych krokach, musi\nskontaktować się z kierownikiem.\n9. Przed rozpoczęciem praktyki student musi zwrócić kierownikowi jeden oryginalny\n(podpisany przez wszystkie strony) egzemplarz umowy oraz podpisany oryginał\nzałącznika nr 2. Niedopuszczalne jest zwrócenie ww. dokumentów po zakończeniu\npraktyki! Wówczas nie zostanie ona zaliczona! Na tym etapie student jest gotowy\ndo realizacji praktyki zgodnie ze wstępnym harmonogramem.\nTermin złożenia skierowania na praktykę u kierownika – 14.06.2024 r.\nTermin złożenia podpisanej umowy trójstronnej – 12.07.2024 r.\nPraktyka w firmie Pratt & Whitney\nStudenci ubiegający się o przyjęcie na praktykę w firmie Pratt & Whitney Rzeszów\nS.A. muszą posługiwać się formularzami dokumentów uzgodnionymi z tą firmą. Można je\npobrać w oknie „Przydatne dokumenty”, które jest wyświetlane w prawym górnym rogu w",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "każdej zakładce. Należy pobrać pliki „Umowa o praktyki PRz - Pratt&Whitney”,\n„Skierowanie na badania lekarskie Pratt&Whitney” oraz „Oświadczenie o przyjęciu studenta\nPratt&Whitney”. (Rys. 7.). Pozostałe czynności związane z organizacją praktyki należy\nwykonywać zgodnie z instrukcją obsługi systemu KRK. Zeskanowane dokumenty należy\numieścić w panelu praktyk, jak podano w punkcie 7. oraz na Rys. 6, oznaczenie 4. W firmie\nwymagane są badania lekarskie.\nRys. 7. Dokumenty Pratt & Whitney Rzeszów S.A.\nW trakcie praktyki\nGdy kierownik zaakceptuje praktykę, student zostanie przeniesiony do kolejnej\nzakładki „Praktyka i tworzenie sprawozdania o odbyciu praktyki” – Rys. 8. Student jest\nzobowiązany do uzupełniania bieżących informacji w trakcie trwania praktyki, są to:\na) charakterystyka firmy – Rys. 8, oznaczenie 1,\nb) realizowany harmonogram praktyk. Zadania należy modyfikować, zmieniając ich\nliczbę oraz treść, adekwatnie do stanu faktycznego – Rys. 8, oznaczenie 2,\nc) raport z przebiegu praktyki. Treść raportu należy wpisać w polu „Ocena praktyki\nw zakresie nabytej wiedzy, umiejętności i kompetencji” – Rys. 8, oznaczenie 3.\nW części opisowej raportu student powinien:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "– przedstawić przebieg praktyki, organizację produkcji, zarządzanie przedsiębiorstwem,\n– opisać stanowiska, placówki, wydziały, na których odbył praktykę,\n– scharakteryzować linie produkcyjne, technologiczne, kontrolne, z którymi się\nzapoznał,\n– udzielić informacji o wiedzy, umiejętnościach i kompetencjach uzyskanych w wyniku\nrealizacji praktyki. Należy się odnieść do efektów kształcenia zamieszczonych na\nzaświadczeniu o odbyciu praktyki, ale można dodać także inne, które nie zostały\nwymienione,\n– sporządzić podsumowanie, przedstawiając własne spostrzeżenia, wnioski oraz\npropozycje zmian, które mogą usprawnić funkcjonowanie firmy np. w zakresie\norganizacji produkcji, procesu zarządzania, kontroli, logistyki, itp.\nNa dole strony student musi udzielić odpowiedzi w ankiecie podsumowującej. Po wykonaniu\nwszystkich etapów należy kliknąć przycisk „Zapisz sprawozdanie”.\nPo praktyce – zasady zaliczania praktyki\nWarunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań\nwyznaczonych przez osobę odpowiedzialną w miejscu jej odbywania.\nPo zakończeniu praktyki należy wydrukować formularze dostępne w zakładce\n„Praktyka i tworzenie sprawozdania o odbyciu praktyki”:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "1) efekty uczenia się i ocena praktyki – Rys. 8, oznaczenie 4,\n2) zaświadczenie o odbyciu praktyki – Rys. 8, oznaczenie 4,\n3) sprawozdanie z praktyki – Rys. 8, oznaczenie 5.\nSprawozdanie z praktyki powinno być podpisane przez studenta oraz opiekuna praktyki\nwyznaczonego w firmie.\nRys. 8. Sprawozdanie z praktyki\nZałączniki „Efekty uczenia się i ocena praktyki” oraz „Zaświadczenie o odbyciu\npraktyki” musi podpisać dyrektor zakładu pracy lub osoba upoważniona, natomiast\nsprawozdanie podpisuje student i opiekun praktyki wyznaczony w firmie. Zeskanowane\nformularze w formacie PDF należy umieścić w systemie w miejscu „Ocena efektów po\npodpisach” i „Zaświadczenie o odbyciu praktyki” (Rys. 8, oznaczenie 6). Jeżeli wszystko\nzostanie wykonane prawidłowo, na dole strony pojawi się nowy przycisk „Przekaż do\nakceptacji”. Po jego kliknięciu zostanie otwarta zakładka „Zatwierdzenie praktyki i\nocena”.\nZaliczenie praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk\ndla kierunku na podstawie złożonych dokumentów oraz indywidualnej rozmowy ze\nstudentem. Ocena będzie widoczna w zakładce „Obsługa praktyki ukończona”. Do zaliczania",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej im. Ignacego\nŁukasiewicza stanowiący załącznik do uchwały nr 20/2023 Senatu Politechniki Rzeszowskiej\nz dnia 27 kwietnia 2023 r. oraz zarządzenie nr 39/2021 ze zmianami wprowadzonymi\nzarządzeniem nr 2/2024.\nW celu zaliczenia praktyki należy złożyć kierownikowi praktyk\nwyżej wymienione, wypełnione i podpisane oryginały\ndokumentów.\nTermin złożenia dokumentów – 18.10.2024 r.\nObowiązujące dokumenty:\nw zarządzeniu nr 2/2024.\n1. Skierowanie na praktyki zawodowe – załącznik nr 1. Skierowanie jest wystawiane\nprzez wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku.\n2. Oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe – załącznik nr 2.\nPrzedstawiciel firmy wypełniając oświadczenie, wyraża zgodę na odbycie przez studenta\npraktyki, potwierdza możliwości osiągnięcia określonych w programie studiów efektów\nuczenia się oraz wyznacza opiekuna praktyk wewnątrz firmy.\n3. Umowa trójstronna w sprawie organizacji praktyki zawodowej – załącznik nr 3.\nUmowa jest zawierana przed rozpoczęciem praktyk pomiędzy Uczelnią, pracodawcą",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment13",
+   "segment": "",
+   "unit": "fragment 13",
+   "path": [],
+   "text": "i studentem. Ze strony Uczelni umowa podpisywana jest przez wydziałowego kierownika\npraktyk lub kierownika praktyk dla kierunku na podstawie pisemnego pełnomocnictwa\nudzielonego przez rektora.\n4. Zaświadczenie o odbyciu praktyki zawodowej – załącznik nr 5. Przedstawiciel firmy\nzaświadcza, że student odbył w wyznaczonym terminie praktykę zawodową oraz\nprzedstawia zagadnienia, z którymi został zapoznany. Student otrzymane zaświadczenie\ndostarcza do wydziałowego kierownika praktyk lub kierownika praktyk dla kierunku.\n5. Informacja o efektach uczenia się – załącznik nr 6. Przedstawiciel firmy potwierdza\nosiągnięcie przez studenta efektów uczenia się w zakresie wiedzy, umiejętności\ni kompetencji społecznych określonych w programie studiów dla zajęć praktyka\nzawodowa. Student podpisany załącznik dostarcza do wydziałowego kierownika praktyk\nlub kierownika praktyk dla kierunku.\n6. Raport końcowy – załącznik nr 9.\nRaport sporządza student po zakończeniu praktyki. Raport powinien zostać podpisany\nprzez opiekuna praktyki w firmie. Akceptacji i oceny raportu dokonuje również wydziałowy\nkierownik praktyk lub kierownik praktyk dla kierunku.\nUZNANIE PRACY ZAWODOWEJ W POCZET PRAKTYKI",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment14",
+   "segment": "",
+   "unit": "fragment 14",
+   "path": [],
+   "text": "Na podstawie Regulaminu studiów wyższych na Politechnice Rzeszowskiej\nim. Ignacego Łukasiewicza stanowiącego załącznik do uchwały nr 20/2023 Senatu\nPolitechniki Rzeszowskiej z dnia 27 kwietnia 2023 r., w uzasadnionych przypadkach\nw poczet praktyki może zostać uznana praca zawodowa lub krajowy oraz zagraniczny staż\nzawodowy, odbywane w okresie przypadającym na czas realizacji praktyki.\nWykonywana praca lub staż muszą być związane ze studiowanym kierunkiem i gwarantować\nmożliwość uzyskania efektów uczenia się określonych w programie studiów dla zajęć\npraktyka.\nDoświadczenie zawodowe – student ubiegający się o uznanie pracy zawodowej\nw poczet praktyki ma obowiązek udokumentować doświadczenie zawodowe, przy czym:\n• doświadczenie zawodowe musi być zdobyte w kraju lub za granicą w trakcie trwania\nstudiów na danym kierunku, poziomie i profilu,\n• wykonywana praca zawodowa lub staż muszą być związane ze studiowanym\nkierunkiem i gwarantować możliwość uzyskania efektów uczenia się określonych\nw programie studiów dla zajęć praktyka,\n• doświadczenie zawodowe nie może być krótsze niż obowiązujący wymiar praktyki,\n• praktyka odbywana w trakcie nauki w szkole średniej NIE może być podstawą",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment15",
+   "segment": "",
+   "unit": "fragment 15",
+   "path": [],
+   "text": "do zaliczenia praktyki przewidzianej programem studiów,\n• praktyka odbyta na studiach pierwszego stopnia NIE może być podstawą do zaliczenia\npraktyki na studiach drugiego stopnia,\n• uczestnictwo w kołach naukowych NIE może być podstawą do zaliczenia praktyki\nprzewidzianej programem studiów.\nDecyzję w sprawie uznania pracy zawodowej w poczet praktyki podejmuje dziekan\nna podstawie złożonych przez studenta dokumentów:\na) informacji o osiągniętych efektach uczenia wraz z oceną końcową,\nb) zaświadczenia o odbyciu praktyki w ramach wykonywanej pracy zawodowej,\nW przypadku uznania pracy zawodowej w poczet praktyki nie zawiera się umowy\ntrójstronnej (załącznik nr 3).\nPrzed praktyką\nUbezpieczenie NNW – jeżeli jest ono wymagane w firmie, student jest\nzobowiązany wykupić je we własnym zakresie.\nEtapy wypełniania dokumentów:\nPrzed przystąpieniem do złożenia dokumentów w sprawie organizacji praktyki student\npowinien posiadać następujące informacje:\na) nazwa i adres firmy,\nb) stanowisko pracy,\nc) okres, w którym wykazywane będzie doświadczenie zawodowe. Okres ten nie może\nbyć krótszy niż wymagany czas trwania praktyki (160 godzin). Doświadczenie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment16",
+   "segment": "",
+   "unit": "fragment 16",
+   "path": [],
+   "text": "potwierdzone przez zaświadczenie o zatrudnieniu musi być zdobyte przed praktyką, ale\nw trakcie trwania studiów, jednak nie później niż 14 dni przed rozpoczęciem praktyki,\nd) ustalony okres, w którym wykonywana będzie praca zawodowa w dotychczasowym\nmiejscu pracy w poczet praktyki (nie mniejszy niż wymagany czas trwania praktyki –\n160 godzin).\nStudent rejestruje praktykę w systemie KRK:\nhttps://weii.prz.edu.pl/studenci/praktyki-studenckie\nW części „Informatyczny System Obsługi Praktyk Studenckich” znajduje się link\n„wejście do systemu” (Rys. 1 i Rys. 2, str. 3 i 4). Logowania należy dokonać za pomocą\nnumeru indeksu i hasła do poczty PRz.\n1. W systemie proszę zaznaczyć ścieżkę realizacji praktyki: „Na podstawie pracy\nzawodowej” i kliknąć „→wybierz” (Rys. 9).\n2. Otworzy się zakładka „Wgranie dokumentów – praca zawodowa – wniosek”. Należy\npodać informacje o firmie, zajmowanym stanowisku, okresie zatrudnienia i okresie\nrealizowanej praktyki w ramach wykonywanej pracy. Następnie proszę kliknąć „Zapisz”\n(Rys. 10).\nWszystkie kroki należy wykonywać zgodnie z wyświetlanymi instrukcjami.\nRys. 9. Wybór ścieżki realizacji praktyki – praca\nRys. 10. Firma i okres odbywanej praktyki",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment17",
+   "segment": "",
+   "unit": "fragment 17",
+   "path": [],
+   "text": "3. Po kliknięciu przycisku „Zapisz”, w tej samej zakładce, poniżej pojawi się „Lista\nobowiązków realizowanych w ramach pracy zawodowej” (Rys. 11, oznaczenie 1).\nNależy ją uzupełnić (minimum 3 zadania) i kliknąć „Zapisz zadania” (Rys. 11, oznaczenie\n2). Następnie należy wydrukować „Podanie do dziekana”, „Oświadczenie firmy” oraz\n„Skierowanie na praktykę” (Rys. 11, oznaczenie 3). Kierownikowi praktyk należy złożyć\npodpisane podanie do dziekana oraz skierowanie na praktykę (do podpisu). Następnie\npodpisane skierowanie oraz oświadczenie należy dostarczyć do firmy.\n4. W firmie „Oświadczenie firmy” musi zostać podpisane przez dyrektora lub osobę\nupoważnioną. Podpisane oświadczenie należy zeskanować do pliku PDF i umieścić\nw systemie klikając „↓plik pdf” przy „Podpisane oświadczenie:” (Rys. 11, oznaczenie 4).\nPoniżej, przy „Skan dokumentów potwierdzających umowę o pracę wraz z zakresem\nobowiązków:” (Rys. 11, oznaczenie 5) należy umieścić skan zaświadczenia\nod pracodawcy potwierdzającego miejsce i okres zatrudnienia studenta. Proszę nie\numieszczać tutaj skanów umowy czy świadectwa pracy.\n5. Po prawidłowym wypełnieniu wszystkich pól i umieszczeniu plików w systemie, na dole",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment18",
+   "segment": "",
+   "unit": "fragment 18",
+   "path": [],
+   "text": "strony pojawi się przycisk „Przekaż do akceptacji” (Rys. 11, oznaczenie 6). Po jego\nkliknięciu nastąpi przeniesienie do zakładki „Zatwierdzenie wniosku”. Kierownik\nsprawdzi dokumenty (na podstawie wysłanych skanów) i zaakceptuje praktykę bądź ją\nodrzuci, cofając krok studenta w celu poprawy.\nUWAGA! W momencie wprowadzania danych oraz dokumentów do systemu\nplanowane rozpoczęcie praktyki nie może nastąpić wcześniej niż za dwa tygodnie.\n6. Przed rozpoczęciem praktyki student musi dostarczyć kierownikowi podpisane oryginały\ndokumentów:\n– podanie do dziekana o uznanie pracy zawodowej w poczet praktyki,\n– oświadczenie firmy w sprawie możliwości osiągnięcia efektów uczenia się w związku\nz wykonywaną pracą zawodową,\n– zaświadczenie z firmy o zatrudnieniu,\n– zaświadczenie z firmy o planowanym okresie odbywania praktyki w ramach\nwykonywanej pracy.\nTermin złożenia dokumentów – r.\nW trakcie praktyki\nGdy kierownik zaakceptuje praktykę, student zostanie przeniesiony do kolejnej\nzakładki „Praktyka i tworzenie sprawozdania o odbyciu praktyki” – Rys. 12. Student jest\nzobowiązany do uzupełniania bieżących informacji w trakcie trwania praktyki, są to:\na) charakterystyka firmy – Rys. 12, oznaczenie 1,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment19",
+   "segment": "",
+   "unit": "fragment 19",
+   "path": [],
+   "text": "b) realizowany harmonogram praktyk. Zadania należy modyfikować, zmieniając ich\nliczbę oraz treść, adekwatnie do stanu faktycznego – Rys. 12, oznaczenie 2,\nc) raport z przebiegu praktyki. Treść raportu należy wpisać w polu „Ocena praktyki\nw zakresie nabytej wiedzy, umiejętności i kompetencji” – Rys. 12,\noznaczenie 3.\nRys. 11. Praca zawodowa – opis i dokumenty\nW części opisowej raportu student powinien:\n– przedstawić przebieg praktyki, organizację produkcji, zarządzanie przedsiębiorstwem,\n– opisać stanowiska, placówki, wydziały, na których odbył praktykę,\n– scharakteryzować linie produkcyjne, technologiczne, kontrolne, z którymi się\nzapoznał,\n– udzielić informacji o wiedzy, umiejętnościach i kompetencjach uzyskanych w wyniku\nrealizacji praktyki. Należy się odnieść do efektów kształcenia zamieszczonych na\nzaświadczeniu o odbyciu praktyki, ale można dodać także inne, które nie zostały\nwymienione,\n– sporządzić podsumowanie, przedstawiając własne spostrzeżenia, wnioski oraz\npropozycje zmian, które mogą usprawnić funkcjonowanie firmy np. w zakresie\norganizacji produkcji, procesu zarządzania, kontroli, logistyki, itp.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment20",
+   "segment": "",
+   "unit": "fragment 20",
+   "path": [],
+   "text": "Na dole strony student musi udzielić odpowiedzi w ankiecie podsumowującej. Po wykonaniu\nwszystkich etapów należy kliknąć przycisk „Zapisz sprawozdanie”.\nPo praktyce – zasady zaliczania praktyk\nWarunkiem zaliczenia praktyki jest zrealizowanie programu praktyki oraz zadań\nokreślonych w liście obowiązków.\nPo zakończeniu praktyki należy wydrukować formularze dostępne w zakładce\n„Praktyka i tworzenie sprawozdania o odbyciu praktyki”:\n1. efekty uczenia się i ocena praktyki – Rys. 12, oznaczenie 4,\n2. zaświadczenie o odbyciu praktyki – Rys. 12, oznaczenie 4,\n3. sprawozdanie z praktyki – Rys. 12, oznaczenie 5.\nSprawozdanie z praktyk powinno być podpisane przez studenta oraz bezpośredniego\nprzełożonego w firmie.\nZałączniki „Efekty uczenia się i ocena praktyki” oraz „zaświadczenie o odbyciu\npraktyki” musi podpisać dyrektor zakładu pracy lub osoba upoważniona, natomiast\nsprawozdanie podpisuje student i bezpośredni przełożony w firmie. Zeskanowane formularze\nw formacie PDF należy umieścić w systemie odpowiednio w pozycjach „Ocena efektów\npo podpisach” oraz „Zaświadczenie o odbyciu praktyki” (Rys. 12, oznaczenie 6). Jeżeli",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment21",
+   "segment": "",
+   "unit": "fragment 21",
+   "path": [],
+   "text": "wszystko zostanie wykonane prawidłowo, poniżej pojawi się nowy przycisk „Przekaż do\nakceptacji”. Po jego kliknięciu zostanie otwarta zakładka „Zatwierdzenie praktyki i\nocena”.\nRys. 12. Sprawozdanie z praktyki\nZaliczenie praktyki dokonuje wydziałowy kierownik praktyk lub kierownik praktyk\ndla kierunku na podstawie złożonych dokumentów oraz indywidualnej rozmowy\nze studentem. Ocena będzie widoczna w zakładce „Obsługa praktyki ukończona”.\nDo zaliczania praktyk stosuje się Regulamin studiów wyższych na Politechnice Rzeszowskiej\nim. Ignacego Łukasiewicza stanowiący załącznik do uchwały nr 20/2023 Senatu Politechniki\nRzeszowskiej z dnia 27 kwietnia 2023 r.\nW celu zaliczenia praktyki należy złożyć kierownikowi praktyk\nwyżej wymienione, wypełnione i podpisane oryginały\ndokumentów.\nTermin złożenia dokumentów – 16.10.2024 r.\nPOLITECHNIKA RZESZOWSKA Rzeszów, dnia __.__.2024 r.\nim. Ignacego Łukasiewicza\nWYDZIAŁ ELEKTROTECHNIKI I INFORMATYKI\nal. Powstańców Warszawy 8, 35-959 Rzeszów\nNIP: 8130266999, REGON: 000001749\nSkierowanie na badanie lekarskie\nStosownie do przepisów rozporządzenia Ministra Zdrowia z dnia 26 sierpnia 2019 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment22",
+   "segment": "",
+   "unit": "fragment 22",
+   "path": [],
+   "text": "w sprawie badań lekarskich kandydatów do szkół ponadpodstawowych lub wyższych\ni na kwalifikacyjne kursy zawodowe, uczniów i słuchaczy tych szkół, studentów, słuchaczy\nkwalifikacyjnych kursów zawodowych oraz doktorantów (Dz. U. z 2019 r. poz. 1651),\nkieruję na badania lekarskie:\n………………………………………………………………………………………………………...................................\nimię i nazwisko\ndata urodzenia numer PESEL\nrodzaj, seria i nr dokumentu\npotwierdzającego tożsamość\n(w przypadku braku nr PESEL)\nstudenta/kę* w trakcie: studiów w szkole wyższej\nW tym miejscu proszę wpisać swój kierunek studiów. Proszę zmienić kolor\nczcionki na czarny\nkierunek kształcenia\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nnazwa i adres placówki dydaktycznej\nal. Powstańców Warszawy 12, 35-959 Rzeszów\nStudencka praktyka zawodowa będzie realizowana w…………………………………………………………\n…………………………………………………….………………………………………………..…………………………………………\nW trakcie odbywania studenckiej praktyki zawodowej przewidzianej programem studiów\nww. będzie narażony/a na następujące czynniki szkodliwe, uciążliwe i niebezpieczne\ndla zdrowia:\n…………………………………………………………………………………………………………………………………..……………\n…………………………………………………………………………………………………………………………..……………………",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment23",
+   "segment": "",
+   "unit": "fragment 23",
+   "path": [],
+   "text": "………………………………………………………………………………………………………………………………………..………\n………………………………………………………………………………………………………………………………………………..\n………………………………………………………………………………………………………………………………………………..\n……………………………………………………… ….………………………………………………\nData wystawienia skierowania Pieczątka i podpis kierującego na badanie\n* niewłaściwe skreślić\nBadania lekarskie studentów w Wojewódzkim Ośrodku Medycyny Pracy\nw Rzeszowie, ul. Hetmańska 120, 35-078 Rzeszów (pn.-pt. 7:00-10:00)\nUWAGA:\nKażdy student, wybierając na badania placówkę Wojewódzkiego Ośrodka Medycyny Pracy\nw Rzeszowie, zobowiązany jest do wcześniejszej rezerwacji internetowej na stronie:\nhttps://womp.erecepcja24.pl/\nW dniu rezerwacji student zgłasza się ze skierowaniem do pokoju\nnr 144 I piętro, w godz. 7-10.\nWszelkie dodatkowe informacje znajdują się na głównej stronie\nWojewódzkiego Ośrodka Medycyny Pracy w zakładce BADANIA UCZNIÓW/\nSTUDENTÓW:\nhttps://womp.rzeszow.pl/badania-uczniow-studentow/\nPLACÓWKA NIE PROWADZI ZAPISÓW TELEFONICZNYCH !\nNa stronie https://womp.erecepcja24.pl/ należy kliknąć przycisk „Nie masz jeszcze\nkonta” i wypełnić wszystkie niezbędne pola zgodnie z poleceniami na ekranie. Podany w",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment24",
+   "segment": "",
+   "unit": "fragment 24",
+   "path": [],
+   "text": "procesie rejestracji adres e-mail jest jednocześnie loginem. Po wpisaniu kodu\nweryfikacyjnego w wiadomości e-mail zostanie wysłane hasło do systemu oraz potwierdzenie\ni przypomnienie terminu rezerwacji.\nPo zalogowaniu, w polu „Umów wizytę” należy wybrać termin badania. Dostępne będą\ntylko wolne terminy. W wiadomości e-mail zostanie wysłane potwierdzenie rezerwacji.\nIstnieje możliwość zarezerwować tylko jednego terminu. Zmiana terminu będzie możliwa\ntylko po rezygnacji z wcześniejszego i wybraniu nowego.\nRezerwacja terminu oznacza dzień wykonania badania lekarskiego, nie oznacza jednak\ngodziny jego rozpoczęcia i zakończenia.\nProszę o uzupełnienie pola tekstowego następującymi informacjami: NAZWA\nUCZELNI, z której student otrzymał skierowanie na badanie, KIERUNEK\nKSZTAŁCENIA, NUMER TELEFONU KONTAKTOWEGO.\nWykaz podmiotów, które w 2022 r. będą wykonywać badania lekarskie kandydatów do szkół lub wyższych i na kwalifikacyjne kursy zawodowe, uczniów\ntych szkól, studentów, słuchaczy kwalifikacyjnych kursów zawodowych i uczestników studiów doktoranckich, którzy w trakcie praktycznej nauki zawodu",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment25",
+   "segment": "",
+   "unit": "fragment 25",
+   "path": [],
+   "text": "lub studiów są narażeni na działanie czynników szkodliwych, uciążliwych lub niebezpiecznych dla zdrowia.\nPowiat Nazwa jednostki\nBrzozowski -\nDębicki Zespół Opieki Zdrowotnej w Dębicy, ul. Krakowska 91, 39-200 Dębica\n(pn.-pt. 7:00-13:30)\nJarosławski\nCentrum Medyczne Głogowscy s.c. 37-500 Jarosław, ul. Paderewskiego 4\n(pn.- pt. 8:00 – 16:00)\nCentrum Medyczne KORMED Sp. z o. o., Sp. K.,\nul. T. Kościuszki 141/7, 37-600 Lubaczów (pn.- czw.7:00 – 14:00 pt. 7:00-13.00)\nJasielski NZOZ KEMED Sp. z o.o, 38-200 Jasło, ul. Mickiewicza 108c (pn.-pt. 8:00-18:00)\nKrośnieński i Krosno\nMEDIKOR Sp. z o.o, 38-460 Jedlicze, ul. Rejtana 38 b (pn.-pt. 8:00-18:00)\nSpecmed Sp. z o.o, 38-400 Krosno, ul. Paderewskiego 4 (pn.-pt. 7:00-14:35)\nSP Centrum Usług Medycznych „Eskulap” Sp. z o. o.,\n38-400 Krosno, ul. Kletówka 52 (pn.-pt. 8:00-17:00)\nKolbuszowski Zespół Opieki Zdrowotnej w Kolbuszowej, 36-100 Kolbuszowa, ul. Grunwaldzka 4\n(pn.-wt. 13:30-14:30, śr. 9:00-10:00., pt. 13.30-14:30)\nLeski -\nLeżajski Samodzielny Publiczny Zespół Opieki Zdrowotnej w Leżajsku,\nul. Leśna 22, 37-300 Leżajsk ( pn. 14:00-16:00, czw. 08:00-11:30)\nLubaczowski\nCentrum Medyczne KORMED Sp. z o. o., Sp. K.,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment26",
+   "segment": "",
+   "unit": "fragment 26",
+   "path": [],
+   "text": "ul. T. Kościuszki 141/7, 37-600 Lubaczów (pn.- czw.7:00 – 14:00 pt. 7: 00-13.00)\nCentrum Medyczne Głogowscy s.c. 37-500Jarosław, ul. Paderewskiego 4\n(pn.- pt. 8:00 – 16:00)\nŁańcucki\nCentrum Medyczne w Łańcucie Sp. z o.o., 37-100 Łańcut, ul. Paderewskiego 5\n(rejestracja: od pn do pt., 07:00-13:00,\nlekarz: pn. 07:00-14.30\nwt. 15:30-20:00,\nśr. 07.00:14.30 i 15:00-18:00,\nczw. 15:30-20:00,\npt. 07:00-14.30\nBadania podstawowe w gabinecie poradni medycyny pracy:\nod pn., do pt 7.00-9.00.\nMielecki\nMedycyna Pracy Aneta Szwakop Specjalistyczna Praktyka Lekarska\nul. Batorego 13 39-300 Mielec\n(pn. – pn . po wcześniejszej rejestracji)\nNiżański Gabinet Chirurgiczny lek. Zbigniew Mączka,\n37-420 Rudnik n/Sanem, ul. Piłsudskiego 21 (pn. 17:00 – 20:00, śr. 17:00 – 20:00)\nPrzemyski i Przemyśl Centrum Medyczne Jerzy Tomaka, 37-700 Przemyśl, ul. Jasińskiego 3\n(pn.-pt. 7:00-15:00)\nPrzeworski\nCentrum Medyczne KORMED Sp. z o. o., Sp. K.,\nul. T. Kościuszki 141/7, 37-600 Lubaczów (pn.- czw.7:00 – 14:00 pt. 7:00-13.00)\nCentrum Medyczne Głogowscy s.c. 37-500Jarosław, ul. Paderewskiego 4\n(pn.- pt. 8:00 – 16:00)\nRopczycko-Sędziszowski Zespół Opieki Zdrowotnej w Ropczycach,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment27",
+   "segment": "",
+   "unit": "fragment 27",
+   "path": [],
+   "text": "39-100 Ropczyce, ul. Ks. K. St. Wyszyńskiego 54 (pn.-pt. 9:00-13:00)\nSanocki\nOśrodek Leczniczo Rehabilitacyjny i Medycyny Pracy NZOZ Nafta-Med. Sp. z o.o.,\n38-500 Sanok, ul. Daszyńskiego 20a (pn.-pt. 7:00-15:00)\nSamodzielny Publiczny Zespół Opieki Zdrowotnej, 38-500 Sanok, ul. 800-lecia 26,\nZakład Medycyny Pracy ul. Lipińskiego 10 (pn.-śr. 8:00-13:00)\nStalowowolski\nSamodzielny Publiczny Zakład Opieki Zdrowotnej w Stalowej Woli,\n37-450 Stalowa Wola, ul. Kwiatkowskiego 2 (pn.- czw. 7:00-15:00,\npt. . 7:00-14:00 )\nStrzyżowski\nGrupowa Praktyka Lekarska Hanna Zabrzycka, Stanisław Znamirowski,\n38-100 Strzyżów, ul. Parkowa 4\n(pn. 14:00-16:30, śr. 10:00 -13:00, czw. 13:00-14:30, pt. 8:00-10:00)\nTarnobrzeski i Tarnobrzeg\nNZOZ „Machów” Sp. z o.o.\nul. Strefowa 2, 39-400 Tarnobrzeg\n(pn- 8:00-14:00, śr, czw, pt: 8:00-14:00)\nPrzychodnia Specjalistyczna w Tarnobrzegu\nul. Mickiewicza 34, 39-400 Tarnobrzeg\n(wt. 14:00-17:00, śr. 8:00 – 9:45, czw. 14:00-18:00)\nRzeszowski i Rzeszów\nWojewódzki Ośrodek Medycyny Pracy w Rzeszowie\nul. Hetmańska 120, 35-078 Rzeszów (pn.-pt. 7:00-10:00)\nUWAGA:\nKażdy uczeń/ student wybierając na badania placówkę Wojewódzkiego",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment28",
+   "segment": "",
+   "unit": "fragment 28",
+   "path": [],
+   "text": "Ośrodka Medycyny Pracy w Rzeszowie zobowiązany jest do wcześniejszej\nrezerwacji internetowej na stronie: https://womp.erecepcja24.pl/\nW dniu rezerwacji uczeń/ student zgłasza się ze skierowaniem\ndo pokoju nr 144 I piętro, w godz. 7-10.\nWszelkie dodatkowe informacje znajdują się na głównej stronie\nWojewódzkiego Ośrodka Medycyny Pracy w zakładce BADANIA\nUCZNIÓW/ STUDENTÓW\nhttps://womp.rzeszow.pl/badania-uczniow-studentow/\nPLACÓWKA NIE PROWADZI ZAPISÓW\nTELEFONICZNYCH !",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

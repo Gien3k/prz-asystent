@@ -1,0 +1,1 @@
+{"text": "{\"przepisy\": [\n    {\n        \"nr\": 1,\n        \"cytat\": \"Minister przyznaje nie więcej niż: 1) 840 stypendiów dla studentów;\"\n    }\n],\n\"podstawa\": \"pelna\",\n\"odpowiedz\": \"Minister może przyznać maksymalnie 840 stypendiów dla studentów.\"\n}", "prompt_tokens": 10894, "completion_tokens": 106, "finish_reason": "stop"}

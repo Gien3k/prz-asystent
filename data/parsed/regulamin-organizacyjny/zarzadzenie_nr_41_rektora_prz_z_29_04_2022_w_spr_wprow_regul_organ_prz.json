@@ -1,0 +1,130 @@
+{
+ "document": "regulamin-organizacyjny/zarzadzenie_nr_41_rektora_prz_z_29_04_2022_w_spr_wprow_regul_organ_prz",
+ "work": "regulamin-organizacyjny",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Zarządzenie nr 41/2022",
+    "Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "z dnia 29 kwietnia 2022 r.",
+    "w sprawie wprowadzenia Regulaminu organizacyjnego Politechniki",
+    "Rzeszowskiej im. Ignacego Łukasiewicza.",
+    "Na podstawie art. 23 ust. 3 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2022 r. poz. 574 z późn. zm.) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadza się Regulamin organizacyjny Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do niniejszego zarządzenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Traci moc zarządzenie nr 40/2013 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 19 września 2013 r. w sprawie Regulaminu organizacyjnego Politechniki Rzeszowskiej im. Ignacego Łukasiewicza.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem 1 maja 2022 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Wprowadza się Regulamin organizacyjny Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do niniejszego zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Traci moc zarządzenie nr 40/2013 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 19 września 2013 r. w sprawie Regulaminu organizacyjnego Politechniki Rzeszowskiej im. Ignacego Łukasiewicza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem 1 maja 2022 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

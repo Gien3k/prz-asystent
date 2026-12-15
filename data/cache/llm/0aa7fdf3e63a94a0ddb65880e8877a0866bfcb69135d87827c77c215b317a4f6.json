@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzi dr Paszkiewicz i potrzebuję formularza do zmiany tematu pracy dyplomowej.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"Paszkiewicz\"}, {\"co\": \"formularz\", \"temat\": \"zmiana tematu pracy\"}]}", "prompt_tokens": 7014, "completion_tokens": 101, "finish_reason": "stop"}

@@ -1,0 +1,65 @@
+{
+ "document": "dziekanat-wmifs/wladze-wydzialu",
+ "work": "dziekanat-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Władze Wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DZIEKAN dr hab. Czesław Jasiukiewicz, prof. PRz pok. L-27.102, tel. 17 865 1830 kom. 510 722 492 e-mail: czjas@prz.edu.pl Prodziekan ds. rozwoju dr Sławomir Wolski, prof. PRz pok. L-27.111A , tel. 17 865 1988, kom. 510 794 416 e-mail: wolan@prz.edu.pl kierunek: inżynieria w medycynie Prodziekan ds. kształcenia dr Urszula Bednarz pok. L-27.106 , tel. 17 865 1659, kom. 510 794 709 e-mail: ubednarz@prz.edu.pl kierunek: inżynieria i analiza danych Prodziekan ds. kształcenia dr Małgorzata Wołowiec-Musiał pok. L-27.106 , tel. 17 865 1659 kom. 510 794 789 e-mail: wolowiec@prz.edu.pl kierunek: matematyka | DZIEKAN dr hab. Czesław Jasiukiewicz, prof. PRz pok. L-27.102, tel. 17 865 1830 kom. 510 722 492 e-mail: czjas@prz.edu.pl | Prodziekan ds. rozwoju dr Sławomir Wolski, prof. PRz pok. L-27.111A , tel. 17 865 1988, kom. 510 794 416 e-mail: wolan@prz.edu.pl kierunek: inżynieria w medycynie | Prodziekan ds. kształcenia dr Urszula Bednarz pok. L-27.106 , tel. 17 865 1659, kom. 510 794 709 e-mail: ubednarz@prz.edu.pl kierunek: inżynieria i analiza danych | Prodziekan ds. kształcenia dr Małgorzata Wołowiec-Musiał pok. L-27.106 , tel. 17 865 1659 kom. 510 794 789 e-mail: wolowiec@prz.edu.pl kierunek: matematyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Władze Wydziału",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "DZIEKAN dr hab. Czesław Jasiukiewicz, prof. PRz pok. L-27.102, tel. 17 865 1830 kom. 510 722 492 e-mail: czjas@prz.edu.pl Prodziekan ds. rozwoju dr Sławomir Wolski, prof. PRz pok. L-27.111A , tel. 17 865 1988, kom. 510 794 416 e-mail: wolan@prz.edu.pl kierunek: inżynieria w medycynie Prodziekan ds. kształcenia dr Urszula Bednarz pok. L-27.106 , tel. 17 865 1659, kom. 510 794 709 e-mail: ubednarz@prz.edu.pl kierunek: inżynieria i analiza danych Prodziekan ds. kształcenia dr Małgorzata Wołowiec-Musiał pok. L-27.106 , tel. 17 865 1659 kom. 510 794 789 e-mail: wolowiec@prz.edu.pl kierunek: matematyka | DZIEKAN dr hab. Czesław Jasiukiewicz, prof. PRz pok. L-27.102, tel. 17 865 1830 kom. 510 722 492 e-mail: czjas@prz.edu.pl | Prodziekan ds. rozwoju dr Sławomir Wolski, prof. PRz pok. L-27.111A , tel. 17 865 1988, kom. 510 794 416 e-mail: wolan@prz.edu.pl kierunek: inżynieria w medycynie | Prodziekan ds. kształcenia dr Urszula Bednarz pok. L-27.106 , tel. 17 865 1659, kom. 510 794 709 e-mail: ubednarz@prz.edu.pl kierunek: inżynieria i analiza danych | Prodziekan ds. kształcenia dr Małgorzata Wołowiec-Musiał pok. L-27.106 , tel. 17 865 1659 kom. 510 794 789 e-mail: wolowiec@prz.edu.pl kierunek: matematyka",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

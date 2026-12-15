@@ -1,0 +1,4118 @@
+{
+ "document": "regulamin-wynagradzania/zal_regulamin_wynagradzania_2022-1",
+ "work": "regulamin-wynagradzania",
+ "role": "tekst",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 12 do zarządzenia nr 105/2022",
+    "Rektora PRz z dnia 16 grudnia 2022 r.",
+    "REGULAMIN WYNAGRADZANIA",
+    "PRACOWNIKÓW POLITECHNIKI RZESZOWSKIEJ",
+    "im. IGNACEGO ŁUKASIEWICZA",
+    "(tekst jednolity)",
+    "Przepisy ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Regulamin wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza zwany dalej „Regulaminem”, ustala zasady wynagradzania za pracę oraz inne świadczenia związane z pracą i zasady ich przyznawania na Politechnice Rzeszowskiej, zwanej dalej „Uczelnią” lub „PRz”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "W sprawach nieuregulowanych niniejszym Regulaminem stosuje się przepisy prawa powszechnie obowiązującego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady wynagradzania",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "Ustala się:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "tabelę miesięcznych stawek wynagrodzenia zasadniczego i dodatków funkcyjnych pracowników administracji, obsługi, naukowo-technicznych i inżynieryjno-technicznych, stanowiącą załącznik nr 1 do Regulaminu;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "tabelę miesięcznych stawek wynagrodzenia zasadniczego pracowników bibliotecznych, stanowiącą załącznik nr 2 do Regulaminu;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "tabelę miesięcznych stawek wynagrodzenia zasadniczego i dodatków funkcyjnych pracowników działalności wydawniczej i poligraficznej, stanowiącą załącznik nr 3 do Regulaminu;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "tabelę miesięcznych stawek wynagrodzenia zasadniczego personelu lotniczego zatrudnionego w ośrodkach kształcenia lotniczego, stanowiącą załącznik nr 4 do Regulaminu;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "tabelę miesięcznych stawek wynagrodzenia zasadniczego nauczycieli akademickich, stanowiącą załącznik nr 5 do Regulaminu;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "tabelę miesięcznych stawek dodatku funkcyjnego dla nauczycieli akademickich pełniących funkcje kierownicze, stanowiącą załącznik nr 6 do Regulaminu.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Składniki wynagrodzenia",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Ustala się następujące składniki wynagrodzenia obowiązujące na Uczelni:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "stałe, które pracownik otrzymuje obligatoryjnie:",
+            "page": 2,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "wynagrodzenie zasadnicze,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "dodatek za staż pracy;",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "zmienne, które pracownik może otrzymać:",
+            "page": 2,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "dodatek funkcyjny,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "dodatek zadaniowy,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "wynagrodzenie za godziny ponadwymiarowe,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "wynagrodzenie za godziny nadliczbowe,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "e",
+              "title": "",
+              "text": "dodatek za pracę w warunkach szkodliwych dla zdrowia lub uciążliwych,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "f",
+              "title": "",
+              "text": "dodatek za pracę w porze nocnej,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "g",
+              "title": "",
+              "text": "dodatek za pracę w zmianowym systemie pracy,",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "h",
+              "title": "",
+              "text": "dodatek jednorazowy",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "i",
+              "title": "",
+              "text": "dodatek okresowy",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "j",
+              "title": "",
+              "text": "dodatek motywacyjny",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "k",
+              "title": "",
+              "text": "dodatek za sprawowanie funkcji społecznego inspektora pracy.",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "l",
+              "title": "",
+              "text": "(uchylony)",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracownikom przysługuje także wynagrodzenie urlopowe za okres przebywania na urlopie, jak również świadczenia przysługujące za czas usprawiedliwionej nieobecności w pracy, na zasadach i w wysokości określonej w obowiązujących przepisach prawa.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Świadczenia związane z pracą",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownikom Uczelni przysługują także:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "nagroda jubileuszowa;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "dodatkowe wynagrodzenie roczne;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "odprawa emerytalna lub rentowa;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "odprawa pieniężna z tytułu rozwiązania umowy o pracę z przyczyn niedotyczących pracownika;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "ekwiwalent za niewykorzystany urlop wypoczynkowy;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "ekwiwalent za pranie odzieży roboczej;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "ekwiwalent za używanie własnej odzieży i obuwia roboczego do celów służbowych;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "równoważnik pieniężny.",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracownikowi może zostać przyznana nagroda rektora.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku śmierci pracownika w czasie trwania stosunku pracy lub w czasie pobierania po jego rozwiązaniu zasiłku z tytułu niezdolności do pracy wskutek choroby, rodzinie przysługuje od Uczelni odprawa pośmiertna. Wysokość i zasady przyznawania odprawy pośmiertnej członkom rodziny zmarłego pracownika określają przepisy Kodeksu pracy.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Pracownikowi może przysługiwać wynagrodzenie z tytułu komercjalizacji wyników badań naukowych lub prac rozwojowych oraz know-how na zasadach określonych w uchwalanym przez Senat PRz regulaminie zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz zasad komercjalizacji.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Pracownikowi oraz innej osobie uprawnionej przysługują świadczenia z zakładowego funduszu świadczeń socjalnych, zgodnie z Regulaminem Zakładowego Funduszu Świadczeń Socjalnych PRz.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wysokość składników indywidualnego wynagrodzenia ustala się w ramach środków przewidzianych na wynagrodzenia osobowe w planie rzeczowofinansowym uzgadnianym z reprezentatywnymi związkami zawodowymi.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wykonywanie obowiązków nauczyciela akademickiego stanowi działalność twórczą o indywidualnym charakterze, a wynagrodzenie nauczyciela akademickiego stanowi honorarium związane z korzystaniem z praw autorskich lub rozporządzaniem tymi prawami.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Jeżeli obowiązki pracownika niebędącego nauczycielem akademickim, wynikające ze stosunku pracy, obejmują także działalność twórczą o indywidualnym charakterze, to wynagrodzenie pracownika dzieli się na część związaną z korzystaniem z praw autorskich lub rozporządzaniem tymi prawami (honorarium) oraz część związaną z wykonywaniem pozostałych obowiązków.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Sposób i zasady ustalania wynagrodzenia stanowiącego honorarium oraz składniki wynagrodzenia, które stanowią podstawę do uznania ich jako element wynagrodzenia za działalność twórczą o indywidualnym charakterze, określa",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Pracownik nie może zrzec się prawa do wynagrodzenia ani przenieść tego prawa na inną osobę.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Pracodawca, na żądanie pracownika, jest obowiązany udostępnić do wglądu dokumenty, na podstawie których zostało obliczone jego wynagrodzenie.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Pracodawca jest zobowiązany do ochrony poufności informacji dotyczących indywidualnych wynagrodzeń i innych świadczeń, z wyłączeniem wynagrodzeń rektora i kwestora.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Rektor ustala wysokość wynagrodzenia zasadniczego, dodatku funkcyjnego i innych składników wynagrodzenia pracownika. Rektor może upoważnić kanclerza do podejmowania decyzji w tych sprawach w odniesieniu do niektórych grup pracowniczych.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Wynagrodzenie przysługujące rektorowi ustala minister właściwy do spraw szkolnictwa wyższego na wniosek Rady Uczelni.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Wynagrodzenie zasadnicze, dodatek za staż pracy, dodatek funkcyjny i dodatek zadaniowy są wypłacane nauczycielowi akademickiemu z góry, a pozostałe składniki wynagrodzenia z dołu zgodnie z terminarzem wypłat Politechniki Rzeszowskiej określonym w Regulaminie pracy.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "Pracownikom niebędącym nauczycielami akademickimi wynagrodzenie wypłaca się z dołu za okres jednego miesiąca, w którym pracownik wykonywał pracę.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "12",
+          "title": "",
+          "text": "Wynagrodzenie wypłacane jest w następujących terminach:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w pierwszym dniu każdego miesiąca, a w przypadku gdy jest to dzień wolny od pracy – w pierwszym dniu roboczym miesiąca dla nauczycieli akademickich;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w 28. dniu każdego miesiąca, a w przypadku gdy jest to dzień wolny od pracy",
+            "page": 4,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "w poprzednim dniu roboczym - dla niebędących nauczycielami akademickimi. Zasiłki wypłacane są w terminach wypłaty wynagrodzeń.",
+              "page": 4,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "13",
+          "title": "",
+          "text": "Wypłata wynagrodzenia jest dokonywana na wskazany przez pracownika rachunek płatniczy, chyba że pracownik złożył w postaci papierowej lub elektronicznej wniosek o wypłatę wynagrodzenia do rąk własnych.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "14",
+          "title": "",
+          "text": "Wynagrodzenia wypłacane w formie gotówkowej pracownicy odbierają w kasach banku wskazanego przez pracodawcę po okazaniu dokumentu tożsamości. Pracownik nie ponosi z tego tytułu żadnych dodatkowych kosztów.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wynagrodzenie zasadnicze",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownikowi przysługuje wynagrodzenie zasadnicze określone w umowie o pracę lub akcie mianowania, ustalone z uwzględnieniem stawek zawartych w tabelach, o których mowa w § 3 pkt 1-6 Regulaminu. Wysokość wynagrodzenia odpowiada rodzajowi wykonywanej pracy oraz kwalifikacjom wymaganym przy jej wykonywaniu.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Stawkę godzinową wynagrodzenia zasadniczego oraz dodatków do wynagrodzenia określanych stawką miesięczną, wynikających z zajmowanego stanowiska, ustala się, dzieląc tę stawkę przez liczbę godzin pracy przypadających do przepracowania w danym miesiącu, a w przypadku nauczycieli akademickich - przez liczbę 156, biorąc pod uwagę wysokość wynagrodzenia i dodatków określonych stawką miesięczną.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Stawki wynagrodzenia zasadniczego, określone w załącznikach nr 1-5 do Regulaminu, przysługują za pełny wymiar czasu pracy. W przypadku zatrudnienia w niepełnym wymiarze czasu pracy wynagrodzenie zasadnicze pracownika oblicza się proporcjonalnie do wymiaru czasu pracy przewidzianego w umowie o pracę albo akcie mianowania.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wynagrodzenie zasadnicze pracownika niebędącego nauczycielem akademickim ulega podwyższeniu o 10% miesięcznej minimalnej stawki wynagrodzenia zasadniczego na dotychczas zajmowanym stanowisku z tytułu uzyskania stopnia naukowego doktora, jeżeli po uzyskaniu stopnia naukowego doktora zostaje nadal zatrudniony w tej samej grupie pracowniczej.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek za staż pracy",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownikowi przysługuje dodatek za staż pracy w wysokości 1% wynagrodzenia zasadniczego za każdy rok zatrudnienia. Dodatek jest wypłacany w okresach miesięcznych, poczynając od czwartego roku zatrudnienia, z tym że wysokość tego dodatku nie może przekroczyć 20% wynagrodzenia zasadniczego.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Jeżeli nabycie prawa do dodatku za staż pracy lub prawa do wyższej stawki tego dodatku nastąpiło:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "pierwszego dnia miesiąca − dodatek przysługuje za ten miesiąc;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w innym dniu niż pierwszy dzień miesiąca − dodatek przysługuje, począwszy od pierwszego dnia miesiąca następującego po miesiącu, w którym pracownik nabył to prawo.",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Przy ustalaniu okresów uprawniających do dodatku za staż pracy uwzględnia się:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "zakończone okresy zatrudnienia;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "inne okresy uwzględniane na podstawie przepisów odrębnych jako okresy, od których zależą uprawnienia pracownicze;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "okres asystenckich studiów przygotowawczych, odbytych na podstawie przepisów dotyczących zasad i warunków tworzenia w szkołach wyższych asystenckich studiów przygotowawczych;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "okresy pobytu za granicą wynikające ze skierowania udzielonego na podstawie przepisów o kierowaniu za granicę pracowników w celach naukowych, dydaktycznych i szkoleniowych.",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Przy ustalaniu okresów uprawniających do dodatku za staż pracy okresy, o których mowa w ust. 3 pkt 1, uwzględnia się na podstawie świadectwa pracy, a okresy, o których mowa w ust. 3 pkt 2-4 − na podstawie innego dokumentu potwierdzającego ich odbycie, z tym, że w przypadku pozostawania przez pracownika jednocześnie w więcej niż jednym stosunku pracy okresy, o których mowa w ust. 3, uwzględnia się po przedłożeniu przez pracownika oświadczenia o ich nieuwzględnieniu u innego pracodawcy.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Dodatek za staż pracy w okresie nieobecności spowodowanej chorobą jest pomniejszany proporcjonalnie do okresu tej nieobecności, w przypadku wliczenia dodatku stażowego do podstawy wymiaru wynagrodzenia za czas choroby lub zasiłku chorobowego.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W przypadku jednoczesnego pozostawania w więcej niż jednym stosunku pracy, okresy uprawniające do dodatku za staż pracy ustala się odrębnie dla każdego stosunku pracy.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Przy ustalaniu okresów uprawniających do dodatku za staż pracy nie uwzględnia się okresów zatrudnienia u innego pracodawcy, u którego pracownik jest lub był jednocześnie zatrudniony, oraz innych okresów, o których mowa w ust. 3 pkt 2-4, uwzględnionych u innego pracodawcy.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek funkcyjny",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dodatek funkcyjny przysługuje z tytułu kierowania zespołem, w skład którego wchodzi nie mniej niż 5 osób, w tym osoba kierująca. Wysokość dodatku funkcyjnego dla pracowników niebędących nauczycielami akademickimi nie może przekroczyć 3500 zł.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Inspektorowi nadzoru inwestorskiego przysługuje dodatek funkcyjny za czas wykonywania czynności w ramach nadzoru inwestorskiego.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Pracownikom zatrudnionym na stanowiskach robotniczych, którzy dodatkowo organizują pracę brygady składającej się co najmniej z 5 osób, łącznie z brygadzistą, i kierują pracą tej brygady przysługuje dodatek funkcyjny w wysokości nieprzekraczającej 15% wynagrodzenia zasadniczego.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Dodatek funkcyjny przysługuje od pierwszego dnia zatrudnienia bądź powierzenia funkcji na stanowiskach związanych z kierowaniem zespołem, o którym mowa w ust. 1, albo wykonywania czynności, o których mowa w ust. 2 i 3, do ostatniego dnia miesiąca, w którym nastąpiło zakończenie zatrudnienia lub wykonywania czynności.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Dodatek funkcyjny nie przysługuje nauczycielowi akademickiemu w okresie zawieszenia w pełnieniu obowiązków.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek zadaniowy",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "Z tytułu czasowego zwiększenia obowiązków służbowych lub czasowego powierzenia dodatkowych zadań albo ze względu na charakter pracy lub warunki jej wykonywania pracownikowi może zostać przyznany dodatek zadaniowy. Wysokość dodatku zadaniowego nie może przekroczyć 80% sumy wynagrodzenia zasadniczego i dodatku funkcyjnego pracownika.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "Dodatki funkcyjny i zadaniowy przysługują w czasie usprawiedliwionej nieobecności w pracy, nie dłużej jednak niż przez okres 3 miesięcy.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wynagrodzenie za pracę w godzinach ponadwymiarowych",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Za zajęcia dydaktyczne zrealizowane w ramach godzin ponadwymiarowych nauczyciel akademicki otrzymuje wynagrodzenie obliczone według stawek określonych w załączniku nr 11 do Regulaminu.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Za czynności dydaktyczne wymienione w § 24 ust. 3 Regulaminu pracy Politechniki Rzeszowskiej zrealizowane w ramach godzin ponadwymiarowych, obowiązują stawki jak na studiach stacjonarnych określone w załączniku nr 11 do Regulaminu.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wynagrodzenie za pracę w godzinach ponadwymiarowych przyznaje się po dokonaniu rozliczenia godzin zajęć dydaktycznych ustalonych zgodnie z planem i czynności dydaktycznych, raz w roku, w terminie 2 miesięcy od zakończenia roku akademickiego, o ile rektor nie zarządzi rozliczenia w krótszych okresach, z zastrzeżeniem postanowień ust. 4 poniżej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku zmiany stanowiska nauczyciela akademickiego w trakcie roku akademickiego, nauczyciel akademicki ma obowiązek rozliczenia godzin zajęć dydaktycznych ustalonych zgodnie z planem i czynności dydaktycznych na poprzednim stanowisku w terminie dwóch tygodni licząc od dnia zmiany stanowiska.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wynagrodzenie za pracę w godzinach ponadwymiarowych wypłacane jest raz w roku. Wynagrodzenie ustala się na podstawie stawek obowiązujących w okresie rozliczeniowym, o którym mowa w ust. 3 i 4 powyżej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Wynagrodzenie za pracę w godzinach ponadwymiarowych nie podlega zmianie w przypadku zmiany stawek określonych w ust. 1, wprowadzonej na Uczelni po dokonaniu przez nauczyciela akademickiego rozliczenia, o którym mowa w ust. 3 i 4 powyżej.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Za pracę w godzinach ponadwymiarowych na odpłatnych studiach podyplomowych, kursach i szkoleniach nauczyciel akademicki otrzymuje wynagrodzenie obliczone według stawek określonych w załączniku nr 12 do Regulaminu.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zasady obliczania godzin dydaktycznych obowiązujące przy ustalaniu wynagrodzenia za czynności dydaktyczne związane z realizacją procesu dydaktycznego na odpłatnych studiach podyplomowych, kursach i szkoleniach określa tabela stanowiąca załącznik nr 13 do Regulaminu.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wysokość wynagrodzenia za czynności dydaktyczne, o których mowa w ust. 2, ustala się na podstawie minimalnej stawki określonej dla danego stanowiska w załączniku nr 12 do Regulaminu.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Z tytułu sprawowania opieki nad praktykami uczestników studiów podyplomowych, kursu lub szkolenia ustala się wynagrodzenie kwotowe według kalkulacji kosztów kształcenia.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wynagrodzenie za pracę w godzinach ponadwymiarowych na studiach podyplomowych, kursach i szkoleniach przyznaje się po dokonaniu rozliczenia godzin zajęć dydaktycznych i czynności dydaktycznych na podstawie wniosku Kierownika studiów podyplomowych/kursu/szkolenia w terminach wypłat obowiązujących na Politechnice Rzeszowskiej.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek za pracę w godzinach nadliczbowych",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "Pracownikom niebędącym nauczycielami akademickimi za pracę w godzinach nadliczbowych – o ile nie otrzymali rekompensaty w postaci dni wolnych – oprócz wynagrodzenia przysługuje dodatek za pracę w godzinach nadliczbowych w wysokości określonej przepisami Kodeksu pracy.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek za pracę w porze nocnej",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "Pracownikowi wykonującemu pracę w porze nocnej przysługuje dodatek do wynagrodzenia za każdą godzinę pracy w porze nocnej określonej w regulaminie pracy PRz w wysokości 20% stawki godzinowej wynagrodzenia zasadniczego, jednak nie niższy niż 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę ustalonego na podstawie odrębnych przepisów.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek za pracę w systemie zmianowym",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "Pracownikowi zatrudnionemu w zmianowym systemie pracy za każdą godzinę pracy na drugiej zmianie określonej w Regulaminie pracy PRz przysługuje dodatek w wysokości 10% stawki godzinowej wynagrodzenia zasadniczego. Dodatek ten przysługuje również pracownikowi dla którego praca w systemie zmianowym wynika z harmonogramu. Dodatek ten nie przysługuje w przypadku wprowadzenia zmianowego systemu czasu pracy w związku z sytuacją epidemiczną lub stanem nadzwyczajnym wprowadzonymi decyzjami władz państwowych.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek jednorazowy",
+      "text": "",
+      "page": 10,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "17",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rektor przyznaje pracownikowi dodatek jednorazowy za:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "sprawowanie funkcji promotora, promotora pomocniczego i recenzenta w postępowaniu w sprawie nadania stopnia doktora, stopnia doktora habilitowanego lub tytułu profesora, doktora Honoris Causa oraz bycie członkiem komisji habilitacyjnej. Stawkę dodatku jednorazowego określają odpowiednio ustawa oraz odrębne przepisy. • stawka dodatku jednorazowego promotora wynosi 83%, minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, • promotora pomocniczego - 50% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej. Dodatek jednorazowy wypłaca się po zakończeniu postępowania w sprawie nadania stopnia doktora, w wyniku którego został on nadany. • stawka dodatku jednorazowego recenzenta wynosi w postępowaniu w sprawie nadania: -stopnia doktora - 27% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, -stopnia doktora habilitowanego - 33% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, -tytułu profesora - 40% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej. • stawka dodatku jednorazowego członka komisji habilitacyjnej wynosi 17% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, a w przypadku gdy pełni on funkcję jej przewodniczącego lub sekretarza - 33% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej. Dodatek jednorazowy wypłaca się po zakończeniu postępowania w sprawie nadania stopnia.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "kierowanie praktykami:",
+            "page": 11,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "na wydziale w danym roku akademickim,",
+              "page": 11,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "na kierunku w danym roku akademickim. • dodatek ten przyznaje rektor na wniosek dziekana, odpowiednio do liczby osób i pełnionej funkcji, zgodnie z tabelą stanowiącą załącznik nr 9 do Regulaminu. • w przypadku kierowania praktykami na wydziale i jednoczesnym kierowaniu praktykami na jednym kierunku dodatek ten przysługuje oddzielnie za kierowanie praktykami na wydziale i kierowanie praktykami na jednym kierunku. • w przypadku kierowania praktykami na wydziale i jednoczesnym kierowaniu praktykami na dwóch lub więcej kierunkach dodatek ten przysługuje oddzielnie za kierowanie praktykami na wydziale i kierowanie praktykami na jednym kierunku, na którym dodatek jest najwyższy. • w przypadku kierowania praktykami na więcej niż dwóch kierunkach dodatek przysługuje za kierowanie praktykami na dwóch kierunkach, na których dodatek jest najwyższy. • wypłata dodatku jednorazowego dokonywana jest raz w roku po zakończeniu roku akademickiego i złożeniu odpowiednio w dziekanacie wydziału i w Dziale Kształcenia kompletu wymaganych dokumentów.",
+              "page": 11,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "udział w pracach komisji rekrutacyjnej zwanej dalej „komisją” przysługuje dodatek jednorazowy, w wysokości uzależnionej od liczby kandydatów i funkcji pełnionej w komisji, nieprzekraczającej 50% stawki minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, określonego odrębnymi przepisami. • w przypadku, gdy komisja przeprowadza równocześnie rekrutację na studia stacjonarne i niestacjonarne, wysokość dodatku jednorazowego jest ustalana uwzględniając łączną liczbę kandydatów na studia stacjonarne i niestacjonarne. • w przypadku, gdy komisja przeprowadza rekrutację podstawową i rekrutację uzupełniającą, wysokość dodatku jednorazowego jest ustalana uwzględniając łączną liczbę kandydatów uczestniczących w obu rekrutacjach. • wysokość dodatku jednorazowego za udział w pracach komisji jest ustalana z uwzględnieniem liczby kandydatów i nakładu pracy lub zakresu powierzonych obowiązków, zgodnie z tabelą stanowiącą załącznik nr 10 do Regulaminu. • dodatek jednorazowy za udział w pracach komisji ustala przewodniczący komisji na podstawie protokołów z postępowania rekrutacyjnego na wszystkie kierunki studiów, na których prowadzona była rekrutacja na Uczelni i przedstawia rektorowi do akceptacji. • wypłata dodatku jednorazowego jest dokonywana po zakończeniu rekrutacji dla danego kierunku lub zakończeniu pracy komisji oraz złożeniu w wymaganej formie dokumentacji z przebiegu rekrutacji na studia na dany rok akademicki.",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "układanie planów zajęć na jednym kierunku studiów stacjonarnych lub niestacjonarnych w danym semestrze przysługuje pracownikowi każdorazowo kwota 300 zł wypłacana jeden raz na semestr.",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "za przeprowadzenie i ocenę prac egzaminu wstępnego z uzdolnień artystycznych na kierunek architektura. • dodatek ten jest ustalany odrębnie za każdy element egzaminu występujący na każdym etapie egzaminu wstępnego, w wysokości 0,3% stawki minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, określonego odrębnymi przepisami. • jeżeli egzamin wstępny, o którym mowa powyżej, ocenia więcej niż jeden egzaminator, wówczas należność przypadającą z tytułu iloczynu obejmującego liczbę kandydatów i stawkę za jednego kandydata dzieli się przez liczbę egzaminatorów. • wypłata dodatku jest dokonywana po zakończeniu rekrutacji lub zakończeniu pracy komisji oceniającej oraz złożeniu w wymaganej formie dokumentacji z przebiegu rekrutacji na studia na dany rok akademicki.",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "za ocenę prac zawartych w portfolio w ramach postępowania rekrutacyjnego na studia II stopnia na kierunek architektura. • dodatek ten wynosi nie więcej niż 10% stawki minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, określonego odrębnymi przepisami. • wypłata dodatku jest dokonywana po zakończeniu rekrutacji lub zakończeniu pracy komisji oceniającej oraz złożeniu w wymaganej formie dokumentacji z przebiegu rekrutacji na studia na dany rok akademicki.za ocenę prac zawartych w portfolio w ramach postępowania rekrutacyjnego na studia II stopnia na kierunek architektura.",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Rektor może przyznać pracownikowi dodatek jednorazowy w przypadku wykonywania przez pracownika obowiązków, wynikających z zawartych przez Uczelnię umów o realizację projektów finansowanych w całości lub części ze źródeł zewnętrznych w ramach środków danego projektu zgodnie z założeniami projektu. • dodatek jednorazowy przyznawany jest w postaci kwotowej. W zależności od charakteru, wymogów projektu może zostać określony jako iloczyn stawki godzinowej lub dziennej liczby przepracowanych na rzecz projektu godzin lub dni.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Dodatek jednorazowy wypłaca się jednorazowo po wykonaniu przez pracownika obowiązków pracowniczych.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Łączna kwota dodatków jednorazowych nie może przekroczyć 100 % wynagrodzenia zasadniczego pracownika w ciągu roku kalendarzowego.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wniosek o przyznanie pracownikowi dodatku jednorazowego może złożyć właściwy kierownik/dziekan/dyrektor/kwestor/kanclerz/prorektor.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek okresowy",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "18",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rektor może przyznać pracownikowi dodatek okresowy w przypadku wykonywania przez pracownika obowiązków, wynikających z zawartych przez Uczelnię umów o realizację projektów finansowanych w całości lub części ze źródeł zewnętrznych w ramach środków danego projektu zgodnie z założeniami projektu. Dodatek okresowy przyznawany jest w postaci kwotowej. W zależności od charakteru, wymogów projektu może zostać określony jako iloczyn stawki godzinowej lub dziennej liczby przepracowanych na rzecz projektu godzin lub dni.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dodatek okresowy powinien być przyznany przed przystąpieniem do wykonywania obowiązków.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Dodatek okresowy ulega pomniejszeniu za okres niezdolności do pracy pracownika z powodu choroby, a także innych okoliczności uzasadniających wypłatę wynagrodzenia chorobowego lub zasiłków z ubezpieczeń społecznych obliczanych w sposób właściwy dla zasiłku chorobowego i zgodnie z zasadami projektu.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Łączna kwota dodatków okresowych nie może przekroczyć 100 % wynagrodzenia zasadniczego pracownika w ciągu roku kalendarzowego",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Dodatek okresowy nie może być przyznany za zadania lub czynności za które pracownik otrzymuje inny składnik wynagrodzenia.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Wniosek o przyznanie pracownikowi dodatku okresowego może złożyć właściwy kierownik/dziekan/dyrektor/kwestor/kanclerz/prorektor.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek motywacyjny",
+      "text": "",
+      "page": 14,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "19",
+        "title": "",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W zależności od możliwości finansowych Uczelni pracownikowi będącemu nauczycielem akademickim może zostać przyznany dodatek motywacyjny.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Szczegółowe zasady i tryb przyznania dodatku motywacyjnego jak również sposób ustalania wysokości dodatku oraz termin ich wypłaty określa odrębny regulamin.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatek społecznego inspektora pracy",
+      "text": "",
+      "page": 14,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "20",
+        "title": "",
+        "text": "Społecznemu inspektorowi pracy może być przyznane miesięczne wynagrodzenie zryczałtowane z tytułu znacznego obciążenia zadaniami wynikającymi z pełnionej funkcji, w wysokości i na zasadach określonych w odrębnych przepisach.",
+        "page": 14,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "21",
+        "title": "",
+        "text": "(uchylony)",
+        "page": 14,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "22",
+        "title": "",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownikowi niebędącemu nauczycielem akademickim odchodzącemu na emeryturę albo rentę przyznaje się jednorazowo tzw. premię emerytalną albo rentową − za długoletnią, sumienną pracę na Uczelni.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracownikom o których mowa w ust. 1 odchodzącym na emeryturę albo rentę, przyznaje się jednorazową premię emerytalną − za długoletnią, sumienną pracę na Uczelni wynoszącą co najmniej:",
+          "page": 14,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku 30 lat pracy − 300% minimalnego wynagrodzenia;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku 20 lat pracy − 200% minimalnego wynagrodzenia;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "w przypadku 10 lat pracy − 100% minimalnego wynagrodzenia; − ustalanej na każdy rok na podstawie art. 2 ust. 5 ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (t.j. Dz. U. z 2020, poz. 2207 z późn. zm.), obowiązującej w dniu odejścia na emeryturę albo rentę.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Pracownik, który otrzymał premię emerytalną albo rentową nie może ponownie nabyć do niej prawa.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "23",
+        "title": "",
+        "text": "(uchylony) Nagroda jubileuszowa",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "24",
+        "title": "",
+        "text": "",
+        "page": 15,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownikowi przysługuje prawo do nagrody jubileuszowej z tytułu wieloletniej pracy w wysokości:",
+          "page": 15,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "75% wynagrodzenia miesięcznego − za 20 lat pracy;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "100% wynagrodzenia miesięcznego − za 25 lat pracy;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "150% wynagrodzenia miesięcznego − za 30 lat pracy;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "200% wynagrodzenia miesięcznego − za 35 lat pracy;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "300% wynagrodzenia miesięcznego − za 40 lat pracy;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "400% wynagrodzenia miesięcznego − za 45 lat pracy.",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Do okresu pracy uprawniającego pracownika do nagrody zalicza się wszystkie zakończone okresy zatrudnienia oraz inne okresy, jeżeli na podstawie odrębnych przepisów podlegają one zaliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Pracownik nabywa prawo do nagrody na Uczelni, w której jest zatrudniony w dniu upływu okresu uprawniającego go do nagrody.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Pracownikowi pozostającemu jednocześnie w więcej niż jednym stosunku pracy okresy uprawniające do nagrody ustala się odrębnie dla każdego stosunku pracy.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku rozwiązania stosunku pracy z powodu przejścia na emeryturę albo rentę z tytułu niezdolności do pracy, nagroda przysługuje, jeżeli do nabycia prawa do nagrody zgodnie z ust. 1 brakuje mniej niż 12 miesięcy.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Podstawę do obliczenia wysokości nagrody jubileuszowej stanowi wynagrodzenie przysługujące pracownikowi w dniu jej wypłaty, a jeżeli dla pracownika jest to korzystniejsze − wynagrodzenie przysługujące w dniu nabycia prawa do nagrody, przy czym uwzględnia się składniki wynagrodzenia i inne świadczenia ze stosunku pracy przyjmowane do obliczania ekwiwalentu pieniężnego za urlop wypoczynkowy.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Jeżeli pracownik nabył prawo do nagrody, będąc zatrudnionym w innym wymiarze czasu pracy niż w dniu jej wypłaty, podstawę do obliczenia wysokości nagrody stanowi wynagrodzenie przysługujące pracownikowi w dniu nabycia prawa do nagrody.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dodatkowe wynagrodzenie roczne",
+      "text": "",
+      "page": 16,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "25",
+        "title": "",
+        "text": "Pracownikowi przysługuje dodatkowe wynagrodzenie roczne na zasadach określonych w przepisach o dodatkowym wynagrodzeniu rocznym pracowników jednostek sfery budżetowej.",
+        "page": 16,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Odprawa emerytalna i rentowa",
+      "text": "",
+      "page": 16,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "26",
+        "title": "",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Nauczycielowi akademickiemu przechodzącemu na emeryturę albo rentę z tytułu niezdolności do pracy dla którego Uczelnia jest podstawowym miejscem pracy, przysługuje prawo do jednorazowej odprawy, w wysokości 300% wynagrodzenia zasadniczego otrzymanego za ostatni pełny miesiąc zatrudnienia.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przepis ust 1 stosuje się odpowiednio do pracownika niebędącego nauczycielem akademickim.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Pracownik Uczelni, który otrzymał odprawę, nie może ponownie nabyć do niej prawa.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wynagrodzenie za czas niezdolności do pracy wskutek choroby",
+      "text": "",
+      "page": 16,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "27",
+        "title": "",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Za czas niezdolności pracownika do pracy wskutek:",
+          "page": 16,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "choroby lub odosobnienia w związku z chorobą zakaźną – trwającej łącznie do 33 dni w ciągu roku kalendarzowego, a w przypadku pracownika, który ukończył 50. rok życia – trwającej łącznie do 14 dni w ciągu roku kalendarzowego – pracownik zachowuje prawo do 80% wynagrodzenia;",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wypadku w drodze do pracy lub z pracy albo choroby przypadającej w czasie ciąży – w okresie wskazanym w pkt 1 – pracownik zachowuje prawo do 100% wynagrodzenia;",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz poddania się zabiegowi pobrania komórek, tkanek i narządów – w okresie wskazanym w pkt 1 – pracownik zachowuje prawo do 100% wynagrodzenia.",
+            "page": 17,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wynagrodzenie, o którym mowa w ust. 1 oblicza się według zasad obowiązujących przy ustalaniu podstawy wymiaru zasiłku chorobowego i wypłaca za każdy dzień niezdolności do pracy, nie wyłączając dni wolnych od pracy.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wynagrodzenie nie przysługuje w przypadkach, w których pracownik nie ma prawa do zasiłku chorobowego i nie ulega obniżeniu w przypadku ograniczenia podstawy wymiaru zasiłku chorobowego.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Za czas niezdolności do pracy, o której mowa w ust. 1, trwającej łącznie dłużej niż 33 dni w ciągu roku kalendarzowego, a w przypadku pracownika, który ukończył 50. rok życia, trwającej łącznie dłużej niż 14 dni w ciągu roku kalendarzowego, pracownikowi przysługuje zasiłek chorobowy na zasadach określonych przepisami ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (t.j. Dz.U. z 2021 r. poz. 1133 z późn. zm.).",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Przepisy ust. 1 i 4 w części dotyczącej pracownika, który ukończył 50. rok życia, dotyczą niezdolności pracownika do pracy przypadającej po roku kalendarzowym, w którym pracownik ukończył 50. rok życia.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Równoważnik pieniężny",
+      "text": "",
+      "page": 17,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "28",
+        "title": "",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Członkowi personelu lotniczego i pokładowego zatrudnionemu na stanowisku: kierownika szkolenia lotniczego, starszego instruktora pilota, instruktora pilota, przysługuje równoważnik pieniężny w wysokości określonej przez Ministra Obrony Narodowej w przepisach dotyczących równoważnika pieniężnego w zamian za bezpłatne wyżywienie niewydane w naturze, przysługującego żołnierzom zawodowym i żołnierzom pełniącym służbę kandydacką.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Członkowi personelu lotniczego i pokładowego zatrudnionemu na stanowisku kierownika (dyrektora) albo zastępcy kierownika (dyrektora) ośrodka kształcenia lotniczego, wykonującemu loty w charakterze członka załogi lotniczej lub pokładowej, równoważnik pieniężny przysługuje w okresie posiadania ważnej licencji pilota zawodowego lub licencji wyższej kategorii.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Członkowi personelu lotniczego i pokładowego zatrudnionemu w niepełnym wymiarze czasu pracy równoważnik pieniężny przysługuje w wysokości proporcjonalnej do wymiaru czasu pracy.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Równoważnik pieniężny wypłaca się miesięcznie z dołu, w terminie wypłaty wynagrodzenia.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Za czas niewykonywania pracy z powodu choroby, urlopu, zawieszenia w lotach z przyczyn zdrowotnych na podstawie orzeczenia komisji lekarskiej centrum medycyny lotniczej lub lekarza orzecznika, a także w przypadku innej usprawiedliwionej nieobecności w pracy członkom personelu lotniczego i pokładowego, o których mowa w ust. 1 i 2, równoważnik pieniężny przysługuje nie dłużej niż przez okres 3 miesięcy.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Za czas niezdolności do pracy związanej z nieumyślnie spowodowanym wypadkiem przy pracy członkom personelu lotniczego i pokładowego, o których mowa w ust. 1 i 2, równoważnik pieniężny przysługuje nie dłużej niż przez okres 6 miesięcy.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W okresie niewykonywania lotów z przyczyn innych niż wymienione w ust. 5 i 6 równoważnik pieniężny nie przysługuje.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "29",
+        "title": "",
+        "text": "Pracownikowi posiadającemu licencję pilota samolotowego, pilota śmigłowcowego, pilota zawodowego I lub II klasy albo licencję mechanika pokładowego oraz członkowi personelu lotniczego przysługuje dodatkowe wynagrodzenie za każde 1000 godzin lotu w wysokości miesięcznego wynagrodzenia obliczonego jak wynagrodzenie za urlop wypoczynkowy.",
+        "page": 18,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Nagroda rektora",
+      "text": "",
+      "page": 18,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "30",
+        "title": "",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownicy Uczelni mogą otrzymywać nagrody rektora za osiągnięcia w pracy zawodowej.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Nagrody, o których mowa w ust. 1 przyznawane są corocznie. Wysokość nagród ustala rektor.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wysokość środków na nagrody dla pracowników niebędących nauczycielami akademickimi nalicza się w wysokości 1% planowanych przez Uczelnię rocznych środków na wynagrodzenia osobowe dla tej grupy pracowników.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wysokość środków na nagrody dla pracowników będących nauczycielami akademickimi nalicza się w wysokości 2% planowanych przez Uczelnię rocznych środków na wynagrodzenia osobowe dla nauczycieli akademickich;",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zasady podziału środków przeznaczonych na nagrody dla pracowników są ustalane z reprezentatywnymi związkami zawodowymi działającymi na Uczelni.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Z puli środków, o których mowa w ust. 3, rektor:",
+          "page": 19,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "90% rozdziela proporcjonalnie do planowanych rocznych wynagrodzeń osobowych poszczególnych jednostek organizacyjnych na wydziały, jednostki międzywydziałowe, ogólnouczelniane, pozawydziałowe, jednostki administracji centralnej i obsługi;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "10% pozostawia w rezerwie.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Nagroda rektora dla pracowników niebędących nauczycielami akademickimi może być przyznana za przejawianie inicjatywy w pracy, za podnoszenie efektywności i jakości pracy, za rzetelne, sumienne, terminowe wykonywanie powierzonych zadań wynikających z zakresu czynności oraz obowiązków pracowniczych określonych w Kodeksie pracy i Regulaminie pracy Politechniki Rzeszowskiej.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Nagrody, o których mowa w ust. 6 mogą być przyznane pracownikom którzy:",
+          "page": 19,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "posiadają nieprzerwany staż pracy na Uczelni w ramach stosunku pracy wynoszący, co najmniej 1 rok (według stanu na dzień 31 sierpnia);",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w okresie 12 miesięcy poprzedzających przyznanie nagrody nie byli karani karą regulaminową.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Nagrody dla pracowników niebędących nauczycielami akademickimi są wypłacane raz w roku do dnia 31 października każdego roku.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Nagroda rektora dla nauczycieli akademickich może być przyznana za znaczące osiągnięcia w działalności naukowej, dydaktycznej, wdrożeniowej, organizacyjnej lub za całokształt dorobku. Szczegółowe zasady i tryb przyznawania nagród, jak również sposób ustalania wysokości nagród oraz termin ich wypłaty określa odrębny regulamin.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "Wysokość nagród, o których mowa w ust. 1 nie ulega pomniejszeniu z tytułu pobierania wynagrodzenia za czas niezdolności do pracy albo zasiłku chorobowego.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "12",
+          "title": "",
+          "text": "Zasady podziału środków przeznaczonych na nagrody dla pracowników są ustalane z reprezentatywnymi związkami zawodowymi działającymi na Uczelni.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Podwyższenie wynagrodzenia",
+      "text": "",
+      "page": 20,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "31",
+        "title": "",
+        "text": "",
+        "page": 20,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Pracownikowi, który przepracował na Politechnice Rzeszowskiej co najmniej 20 lat i wystąpi do Rektora z wnioskiem o rozwiązanie stosunku pracy w związku z przejściem na emeryturę, wskazując termin jego rozwiązania, może zostać podwyższone wynagrodzenie zasadnicze.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Podwyższenie wynagrodzenia następuje przez podwyższenie stawki wynagrodzenia zasadniczego pracownika do 25 % minimalnego wynagrodzenia za pracę w przypadku pracowników niebędących nauczycielami akademickimi i do 35% minimalnego wynagrodzenia za pracę dla nauczycieli akademickich ustalanego na podstawie odrębnych przepisów, ale nie więcej niż do maksymalnej stawki wynagrodzenia zasadniczego na zajmowanym stanowisku, wskazanej w załącznikach nr 1-5 do Regulaminu.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Podwyższenie wynagrodzenia może przyznać rektor na wniosek pracownika, na okres nie dłuższy niż 24 miesiące od pierwszego dnia miesiąca następującego po miesiącu, w którym został złożony wniosek.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Pracownik, któremu przyznane zostało podwyższone wynagrodzenie, o którym mowa w ust.1, nie może ubiegać się o nie ponownie, oraz nie może się ubiegać o jego podwyższenie.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "32",
+        "title": "",
+        "text": "Zasady zatrudniania i wynagradzania osób wykonujących pracę w ramach projektów finansowanych ze źródeł innych niż dotacje podmiotowe, w szczególności w projektach finansowanych z funduszy strukturalnych programów Unii Europejskiej regulują przepisy obowiązujące w projektach.",
+        "page": 20,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do Regulaminu wynagradzania pracowników",
+   "page": 21,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TABELA PODSTAWOWYCH STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I\nSTAWEK WYNAGRODZENIA ZASADNICZEGO PRACOWNIKÓW ADMINISTRACJI,\nOBSŁUGI, INŻYNIERYJNO-TECHNICZNYCH I NAUKOWO-TECHNICZNYCH\nLp. Stanowisko\nWymagania kwalifikacyjne Kwota w złotych\nwykształcenie liczba lat pracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalnego\ndodatku\nfunkcyjnego\n1 Kanclerz wyższe\nmagisterskie\n8, w tym 4 na\nstanowisku\nkierowniczym\n7175 19373 1000\n2\nGłówny księgowy –\nkwestor\nwyższe\nmagisterskie\n8, w tym 4 na\nstanowisku\nkierowniczym lub\nsamodzielnym\n7175 19373 1000\n3 Zastępca kanclerza Wyższe\n6, w tym 3 na\nstanowisku\nkierowniczym lub\nsamodzielnym\n4811 12990 600\n4 Zastępca kwestora Wyższe\n6, w tym 2 na\nstanowisku\nkierowniczym lub\nsamodzielnym\n4811 12990 600\n5\nDyrektor administracyjny\npodstawowej jednostki\norganizacyjnej lub innej\nwyodrębnionej jednostki\norganizacyjnej\nWyższe 6 5089 13740 500\n6 Zastępca dyrektora Wyższe 5 4811 12990 300\n7\nKierownik\nadministracyjny\npodstawowej jednostki\norganizacyjnej lub innej\nwyodrębnionej jednostki\norganizacyjnej\nWyższe 4 4394 11864 300\nZastępca kierownika\nadministracyjnego\npodstawowej jednostki\norganizacyjnej lub innej\nwyodrębnionej jednostki\norganizacyjnej\nWyższe 3 3838 10363 200\n9 Radca prawny według odrębnych przepisów 3838 10363 -\n10 Audytor wewnętrzny według odrębnych przepisów 3838 10363 -\n11\nPełnomocnik do spraw\nochrony informacji\nniejawnych\nwedług odrębnych przepisów 3838 10363 -\n12 Główny specjalista Wyższe 3838 10363 150\n13\nGłówny specjalista do\nspraw bezpieczeństwa i\nhigieny pracy\nwedług odrębnych przepisów 3838 10363 -\n14\nStarszy specjalista ds.\nadministracyjnotechnicznych, ds.\ninżynieryjnotechnicznych, ds.\ntechnicznych, ds.\nadministracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki, ds. naukowotechnicznych,\nds. zamówień\npublicznych, ds.\nsystemów\naudiowizualnych,\nstarszy chemik, starszy\nelektrotechnik\nWyższe 5 3629 9798 150\n15\nStarszy specjalista ds.\nbezpieczeństwa i higieny\npracy\nwedług odrębnych przepisów 3560 9612 -\n16 Rzecznik patentowy według odrębnych przepisów 3490 9423 -\n17\nSpecjalista ds.\ninżynieryjnotechnicznych, ds.\ntechnicznych,\nds. jakości,\nds. administracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki,\nds. naukowotechnicznych, ds.\nzamówień publicznych,\nds. centrali i instalacji\ntelefonicznej, ds.\ninfrastruktury lotniskowej,\nWyższe 3\n3560 9612 100\nŚrednie 6\nspecjalista-;starszy\nmagazynier, administrator\nobiektu, zastępca\nadministratora obiektu,\nkonstruktor, samodzielny\nkonstruktor, mechatronik,\nprogramista, samodzielny\nchemik, samodzielny\nfizjoterapeuta\n18\nSpecjalista do spraw\nbezpieczeństwa i higieny\npracy\nwedług odrębnych przepisów 3490 9423 -\n19 Psycholog wyższe magisterskie 3838 10363 -\n20\nStarszy referent ds.\ninżynieryjnotechnicznych, ds.\nadministracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki, ds. naukowotechnicznych, ds.\nzamówień publicznych\nWyższe 2\n3560 9612 -\nŚrednie 4\n21\nReferent ds. inżynieryjnotechnicznych, ds.\nadministracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki, ds. naukowotechnicznych, ds.\nzamówień publicznych\nWyższe -\n3490 9423 -\nŚrednie 4\n22 Starszy inspektor nadzoru\ninwestorskiego według odrębnych przepisów 3838 10363 200\n23\nStarszy inspektor do\nspraw bezpieczeństwa i\nhigieny pracy\nwedług odrębnych przepisów 3838 10363 -\n24 Inspektor nadzoru\ninwestorskiego według odrębnych przepisów 3699 9987 100\n25\nInspektor do spraw\nbezpieczeństwa i higieny\npracy\nwedług odrębnych przepisów 3560 9612 -\n26 Inspektor ds. P.POŻ według odrębnych przepisów 3560 9612 -\n27 Inspektor ochrony danych według odrębnych przepisów 3560 9612 -\n28\nReferent techniczny,\nekonomiczny,\nadministracyjny,\nfinansowy, technik,\nmagazynier\nŚrednie -\n3490 9423 - zasadnicze\nzawodowe 2\n29 Inspektor ochrony mienia\nŚrednie -\n3490 9423 -\nPodstawowe 2\n30 Starszy mistrz zasadnicze\nzawodowe -\n3490 9423 100\n31 Mistrz zasadnicze\nzawodowe -\n3490 9423 -\n32\nPomoc techniczna,\nlaborant i inne stanowiska\nrównorzędne\nŚrednie - 3490 9423 -\n33 Pomoc administracyjna\nzasadnicze\nzawodowe -\n3490 9423 -\nPodstawowe 2\n34 Strażnik ochrony mienia zasadnicze\nzawodowe - 3490 9423 -\n35 Starszy portier Podstawowe 2 3490 9423\n36 Pracownik gospodarczy Podstawowe - 3490 9423 -\n37 Pomocniczy pracownik\nobsługi Podstawowe - 3490 9423 -\n43 Kierowca samochodu osobowego – według odrębnych\nprzepisów 3490 9423 -",
+      "page": 21,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do Regulaminu wynagradzania pracowników",
+   "page": 25,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TABELA STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I STAWEK\nWYNAGRODZENIA ZASADNICZEGO PRACOWNIKÓW BIBLIOTECZNYCH\nLp. Stanowisko Wymagania kwalifikacyjne Kwota w złotych\nwykształcenie liczba lat\npracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalneg\no dodatku\nfunkcyjnego\n1 Dyrektor\nbiblioteki\nwyższe\nmagisterskie\n6 5089 13740 400\n2 Zastępca\ndyrektora\nbiblioteki\nwyższe\nmagisterskie\n6 4811 12990 300\n3 Kierownik\ndziału (sekcji)\nw bibliotece\nwyższe\nmagisterskie\n3 4394 11864 200\n4 Kustosz\nbiblioteczny\nwyższe magisterskie w zakresie bibliotekoznawstwa i\ninformacji\nnaukowej\n10-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n3629 9798 -\nwyższe\nmagisterskie i\nstudia podyplomowe z\nzakresu bibliotekoznawstwa i\ninformacji\nnaukowej\n10-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\nwyższe\nmagisterskie\n20-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n5 Starszy\nbibliotekarz\nwyższe magisterskie w zakresie bibliotekoznawstwa i\ninformacji\nnaukowej\n6-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n3629 9798 -\nwyższe\nmagisterskie i\nstudia podyplomowe z\nzakresu bibliotekoznawstwa i\n6-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\ninformacji\nnaukowej\nwyższe\nmagisterskie\n15-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n6 Bibliotekarz wyższe 3-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n3560 9612 -\n7 Młodszy\nbibliotekarz\nwyższe - 3490 9423 -",
+      "page": 25,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do Regulaminu wynagradzania pracowników",
+   "page": 27,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TABELA STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I STAWEK\nWYNAGRODZENIA ZASADNICZEGO PRACOWNIKÓW DZIAŁALNOŚCI\nWYDAWNICZEJ I POLIGRAFICZNEJ\nLp Stanowisko\nWymagania kwalifikacyjne Kwota w złotych\nwykształcenie liczba lat\npracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalnego\ndodatku\nfunkcyjnego\n1 Kierownik (dyrektor)\nwydawnictwa lub zakładu\npoligrafii, redaktor naczelny\nwyższe\nmgr\n6-letni staż\npracy\nw redakcji\n4394 11864 300\n2 Zastępca kierownika\n(dyrektora) wydawnictwa\nlub zakładu poligrafii,\nzastępca redaktora\nnaczelnego, sekretarz\nwydawnictwa, kierownik\nredakcji\nwyższe\nmgr\n4-letni staż\npracy\nw redakcji\n3838 10363 200\n3 Szef drukarni\nWyższe\n6-letni staż\npracy\nw drukarni\n3838 10363 200\n4 Starszy redaktor wyższe mgr\n(filologia polska,\ndziennikarstwo)\n4-letni\nstaż pracy\nw redakcji\n3838 10363 -\n5 Redaktor wyższe mgr\n(filologia polska,\ndziennikarstwo)",
+      "page": 27,
+      "children": [
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "3560 9612 - 6 Starszy redaktor techniczny",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "programista Wyższe 4-letni staż pracy w redakcji 3560 9612 - 7 Redaktor techniczny",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "programista Średnie - 3560 9612 - 8 Grafik Średnie - 3490 9423 - 9 Informatyk, technolog wyższe (informatyka) - 3490 9423 - 10 Starszy specjalista ds. finansowo-księgowych wyższe (ekonomia, finanse) 3-letni staż pracy 3490 9423 11 Specjalista administracyjny Średnie - 3490 9423 12 Mechanik maszyn poligraficznych - 3490 9423 - 13 Introligator",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "3490 9423 - 14 Operator maszyn powielających, maszyn offsetowych",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "3490 9423 - 15 Pracownik pomocniczy",
+        "page": 28,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "3490 9423 -",
+        "page": 28,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do Regulaminu wynagradzania pracowników",
+   "page": 29,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TABELA STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I STAWEK\nWYNAGRODZENIA ZASADNICZEGO PERSONELU LOTNICZEGO\nZATRUDNIONEGO W OŚRODKU KSZTAŁCENIA LOTNICZEGO W JASIONCE\nLp. Stanowisko\nWymagania kwalifikacyjne Kwota w złotych\nwykształcenie\n(inne wymagania\nformalne)\nliczba lat pracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalnego\ndodatku\nfunkcyjnego\n1\nKierownik (dyrektor)\nOśrodka\nKształcenia\nLotniczego\nwyższe techniczne o\nspecjalności lotniczej,\nekonomiczne albo\nprawnicze\n8, w tym 4 na\nstanowisku\nkierowniczym\n5784 15617 500\n2\nZastępca\nkierownika\n(dyrektora) Ośrodka\nKształcenia\nLotniczego\nwyższe\nlicencja pilota\nzawodowego\n5 w lotnictwie, w\ntym 3 na\nstanowisku\nkierowniczym\n5089 13740 400\n3\nKierownik szkolenia\nlotniczego\nwyższe\nlicencja pilota\nzawodowego z\nuprawnieniami instruktora\nI klasy\n4 w lotnictwie, w\ntym 2 na\nstanowisku\nkierowniczym\nKierownik działu 5089 13740 400\ntechniki\nwyższe\nlicencja mechanika\nlotniczego\n4 w lotnictwie, w\ntym 2 na\nstanowisku\nkierowniczym\nKierownik działu\nobsługi\nWyższe\nlicencja mechanika\nlotniczego\n4 w lotnictwie, w\ntym 2 na\nstanowisku\nkierowniczym\n4\nStarszy instruktor\npilot\nwyższe\nlicencja pilota\nzawodowego z\nuprawnieniami instruktora\n3 w lotnictwie jako\ninstruktor 4394 11864 -\n5 Instruktor pilot\nśrednie lub wyższe\nlicencja pilota\nzawodowego z\nuprawnieniami instruktora",
+      "page": 29,
+      "children": [
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "3838 10363 - Kierownik sekcji technicznej średnie lub wyższe licencja mechanika lotniczego obsługi lub napraw 4 w lotnictwie, w tym 2 na stanowisku samodzielnym 3838 10363 200 7 Mechanik lotniczy obsługi technicznej średnie licencja mechanika lotniczego obsługi lub napraw 1 w lotnictwie 3560 9612 - 8 Mechanik praktykant zasadnicze zawodowe -",
+        "page": 29,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "tiret",
+        "number": "",
+        "title": "",
+        "text": "3490 9423 -",
+        "page": 30,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal5",
+   "heading": "Załącznik nr 5 do Regulaminu wynagradzania pracowników",
+   "page": 31,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TABELA STAWEK WYNAGRODZENIA ZASADNICZEGO NAUCZYCIELI\nAKADEMICKICH\nLp. Stanowisko\nWysokość minimalnego\nmiesięcznego\nwynagrodzenia\nzasadniczego wyrażona,\njako % minimalnego\nmiesięcznego\nwynagrodzenia\nzasadniczego dla\nprofesora w uczelni\npublicznej *\nWysokość\nmaksymalnego\nmiesięcznego\nwynagrodzenia\nzasadniczego *\n1 Profesor 102 %\nx 2,7\n2\nProfesor uczelni posiadający stopień\nnaukowy dr. hab. 86%\n3\nProfesor uczelni posiadający stopień\nnaukowy dr. 83 %\n4 Adiunkt 73 %\n5 Asystent 50 %\n6 Lektor 50 %\n*w zaokrągleniu do pełnych złotych w górę.",
+      "page": 31,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal6",
+   "heading": "Załącznik nr 6 do Regulaminu wynagradzania pracowników",
+   "page": 32,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TABELA STAWEK DODATKU FUNKCYJNEGO DLA NAUCZYCIELI\nAKADEMICKICH PEŁNIĄCYCH FUNKCJE KIEROWNICZE\nLp. Stanowisko/pełniona funkcja Stawka dodatku funkcyjnego\nw złotych\n1 Prorektor 4000 – 4294*\n2 Dziekan 3000 – 3800\n3 Prodziekan 2100–2800\n4 Kierownik katedry 500\nStan ksiąg\ninwentarzowyc\nh** > 3 mln zł\nStan\nzatrudnienia**\n15 osób i\nwięcej\n+ 200 +100\n5 Kierownik zakładu 400\nStan ksiąg\ninwentarzowyc\nh** > 3 mln zł\nStan\nzatrudnienia**\n15 osób i\nwięcej\n+ 200 +100\n6 Kierownik jednostki międzywydziałowej 200 – 400\n7 Dyrektor jednostki międzywydziałowej 400 – 600\n8 Kierownik szkoły doktorskiej 1000–1500\n9 Przewodniczący rady dyscypliny 500 – 3000\n*kwota 4294 zł stanowi 67% minimalnego miesięcznego wynagrodzenia zasadniczego\ndla profesora w uczelni publicznej obowiązującego w dniu uchwalania niniejszego\nregulaminu. W przypadku zmiany minimalnego miesięcznego wynagrodzenia\nzasadniczego dla profesora w uczelni publicznej kwota ta ulegnie zmianie i będzie\nstanowiła 67% obowiązującego minimalnego miesięcznego wynagrodzenia\nzasadniczego dla profesora w uczelni publicznej.\n**stan na dzień powołania do pełnienia funkcji.",
+      "page": 32,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal7",
+   "heading": "Załącznik nr 7 do Regulaminu wynagradzania pracowników",
+   "page": 33,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(uchylony)",
+      "page": 33,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal8",
+   "heading": "Załącznik nr 8 do Regulaminu wynagradzania pracowników",
+   "page": 34,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(uchylony)",
+      "page": 34,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal9",
+   "heading": "Załącznik nr 9 do Regulaminu wynagradzania pracowników",
+   "page": 35,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYSOKOŚĆ WYNAGRODZENIA ZA KIEROWANIE PRAKTYKAMI\nPełniona w komisji funkcja/liczba\nosób\nProcent stawki minimalnego\nmiesięcznego wynagrodzenia\nzasadniczego profesora\nw uczelni publicznej\nWydziałowy kierownik praktyk\ndo 250 osób do 25 %\nod 251 do 500 osób do 35 %\n501 osób i powyżej do 40 %\nKierownik praktyk dla kierunku\ndo 250 osób łącznie dla kierunków do 25 %, do 28% na kier.\npraktycznym\nod 251 do 500 osób do 35 %, do 38 % na kier.\npraktycznym\n501 osób i powyżej do 40 %, do 43 % na kier.\npraktycznym",
+      "page": 35,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal10",
+   "heading": "Załącznik nr 10 do Regulaminu wynagradzania pracowników",
+   "page": 36,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYSOKOŚĆ WYNAGRODZENIA ZA UDZIAŁ W PRACACH KOMISJI\nREKRUTACYJNEJ\nPełniona w komisji funkcja/liczba\nkandydatów\nProcent stawki minimalnego\nmiesięcznego wynagrodzenia\nzasadniczego profesora\nw uczelni publicznej\nPrzewodniczący\ndo 1500 kandydatów do 30 %\nod 1501 do 4000 kandydatów do 40 %\n4001 kandydatów i powyżej do 50 %\nSekretarz\ndo 1500 kandydatów do 30 %\nod 1501 do 4000 kandydatów do 40 %\n4001 kandydatów i powyżej do 50 %\nCzłonek\ndo 1500 kandydatów do 20 %\nod 1501 do 4000 kandydatów do 30 %\n4001 kandydatów i powyżej do 40 %",
+      "page": 36,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal11",
+   "heading": "Załącznik nr 11 do Regulaminu wynagradzania pracowników",
+   "page": 37,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STAWKI ZA ZAJĘCIA DYDAKTYCZNE ZREALIZOWANE W RAMACH\nGODZIN PONADWYMIAROWYCH\nStanowisko\nStawka\nza jedną godzinę obliczeniową odpowiadającą 45 minutom\nna studiach stacjonarnych na studiach niestacjonarnych\nProfesor 116,00 174,00\nProfesor\nuczelni 96,00 144,00\nAdiunkt 85,00 127,50\nAsystent,\nlektor 58,00 87,00",
+      "page": 37,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal12",
+   "heading": "Załącznik nr 12 do Regulaminu wynagradzania pracowników",
+   "page": 38,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STAWKI ZA PRACĘ W GODZINACH PONADWYMIAROWYCH NA\nODPŁATNYCH STUDIACH PODYPLOMOWYCH, KURSACH I SZKOLENIACH\nStanowisko\nStawka\nza jedną godzinę obliczeniową odpowiadającą 45\nminutom\nProfesor 116,00 – 390,00\nProfesor uczelni 96,00 – 330,00\nAdiunkt 85,00 – 280,00\nAsystent, lektor 58,00 – 190,00",
+      "page": 38,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal13",
+   "heading": "Załącznik nr 13 do Regulaminu wynagradzania pracowników",
+   "page": 39,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZASADY OBLICZANIA GODZIN DYDAKTYCZNYCH OBOWIĄZUJĄCE PRZY\nUSTALANIU WYNAGRODZENIA ZA CZYNNOŚCI DYDAKTYCZNE ZWIĄZANE\nZ REALIZACJĄ PROCESU DYDAKTYCZNEGO NA ODPŁATNYCH STUDIACH\nPODYPLOMOWYCH, KURSACH I SZKOLENIACH\nLp. Czynności związane z realizacją procesu\ndydaktycznego\nZasady obliczania godzin\ndydaktycznych\n1.\nOpieka nad wykonywaniem pracy końcowej\nprzez uczestnika studiów podyplomowych,\nkursu lub szkolenia\nmax 2 godz. za jednego\nuczestnika studiów\npodyplomowych\n2. Recenzowanie pracy końcowej uczestnika\nstudiów podyplomowych, kursu lub szkolenia\nmax 0,5 godz. za\njednego uczestnika\n3. Przeprowadzenie egzaminu końcowego na\nstudiach podyplomowych, kursie lub szkoleniu\nmax 1 godz. za sześciu\negzaminowanych\nuczestników\n4.\nPrzeprowadzenie przez Centrum Języków\nObcych egzaminu z języka obcego\nniewynikającego z programu studiów wyższych\ni studiów doktoranckich oraz programu\nkształcenia w Szkole Doktorskiej Nauk\nInżynieryjno-Technicznych\nzgodnie z decyzją\nDyrektora Centrum\nJęzyków Obcych",
+      "page": 39,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Regulamin wynagradzania pracowników Politechniki Rzeszowskiej im. Ignacego Łukasiewicza zwany dalej „Regulaminem”, ustala zasady wynagradzania za pracę oraz inne świadczenia związane z pracą i zasady ich przyznawania na Politechnice Rzeszowskiej, zwanej dalej „Uczelnią” lub „PRz”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "W sprawach nieuregulowanych niniejszym Regulaminem stosuje się przepisy prawa powszechnie obowiązującego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [
+    "Zasady wynagradzania"
+   ],
+   "text": "Ustala się:\n1) tabelę miesięcznych stawek wynagrodzenia zasadniczego i dodatków funkcyjnych pracowników administracji, obsługi, naukowo-technicznych i inżynieryjno-technicznych, stanowiącą załącznik nr 1 do Regulaminu;\n2) tabelę miesięcznych stawek wynagrodzenia zasadniczego pracowników bibliotecznych, stanowiącą załącznik nr 2 do Regulaminu;\n3) tabelę miesięcznych stawek wynagrodzenia zasadniczego i dodatków funkcyjnych pracowników działalności wydawniczej i poligraficznej, stanowiącą załącznik nr 3 do Regulaminu;\n4) tabelę miesięcznych stawek wynagrodzenia zasadniczego personelu lotniczego zatrudnionego w ośrodkach kształcenia lotniczego, stanowiącą załącznik nr 4 do Regulaminu;\n5) tabelę miesięcznych stawek wynagrodzenia zasadniczego nauczycieli akademickich, stanowiącą załącznik nr 5 do Regulaminu;\n6) tabelę miesięcznych stawek dodatku funkcyjnego dla nauczycieli akademickich pełniących funkcje kierownicze, stanowiącą załącznik nr 6 do Regulaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [
+    "Składniki wynagrodzenia"
+   ],
+   "text": "1. Ustala się następujące składniki wynagrodzenia obowiązujące na Uczelni:\n1) stałe, które pracownik otrzymuje obligatoryjnie:\na) wynagrodzenie zasadnicze,\nb) dodatek za staż pracy;\n2) zmienne, które pracownik może otrzymać:\na) dodatek funkcyjny,\nb) dodatek zadaniowy,\nc) wynagrodzenie za godziny ponadwymiarowe,\nd) wynagrodzenie za godziny nadliczbowe,\ne) dodatek za pracę w warunkach szkodliwych dla zdrowia lub uciążliwych,\nf) dodatek za pracę w porze nocnej,\ng) dodatek za pracę w zmianowym systemie pracy,\nh) dodatek jednorazowy\ni) dodatek okresowy\nj) dodatek motywacyjny\nk) dodatek za sprawowanie funkcji społecznego inspektora pracy.\nl) (uchylony)",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [
+    "Składniki wynagrodzenia"
+   ],
+   "text": "2. Pracownikom przysługuje także wynagrodzenie urlopowe za okres przebywania na urlopie, jak również świadczenia przysługujące za czas usprawiedliwionej nieobecności w pracy, na zasadach i w wysokości określonej w obowiązujących przepisach prawa.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "1. Pracownikom Uczelni przysługują także:\n1) nagroda jubileuszowa;\n2) dodatkowe wynagrodzenie roczne;\n3) odprawa emerytalna lub rentowa;\n4) odprawa pieniężna z tytułu rozwiązania umowy o pracę z przyczyn niedotyczących pracownika;\n5) ekwiwalent za niewykorzystany urlop wypoczynkowy;\n6) ekwiwalent za pranie odzieży roboczej;\n7) ekwiwalent za używanie własnej odzieży i obuwia roboczego do celów służbowych;\n8) równoważnik pieniężny.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "2. Pracownikowi może zostać przyznana nagroda rektora.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "3. W przypadku śmierci pracownika w czasie trwania stosunku pracy lub w czasie pobierania po jego rozwiązaniu zasiłku z tytułu niezdolności do pracy wskutek choroby, rodzinie przysługuje od Uczelni odprawa pośmiertna. Wysokość i zasady przyznawania odprawy pośmiertnej członkom rodziny zmarłego pracownika określają przepisy Kodeksu pracy.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "4. Pracownikowi może przysługiwać wynagrodzenie z tytułu komercjalizacji wyników badań naukowych lub prac rozwojowych oraz know-how na zasadach określonych w uchwalanym przez Senat PRz regulaminie zarządzania prawami autorskimi, prawami pokrewnymi i prawami własności przemysłowej oraz zasad komercjalizacji.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "5. Pracownikowi oraz innej osobie uprawnionej przysługują świadczenia z zakładowego funduszu świadczeń socjalnych, zgodnie z Regulaminem Zakładowego Funduszu Świadczeń Socjalnych PRz.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "1. Wysokość składników indywidualnego wynagrodzenia ustala się w ramach środków przewidzianych na wynagrodzenia osobowe w planie rzeczowofinansowym uzgadnianym z reprezentatywnymi związkami zawodowymi.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "2. Wykonywanie obowiązków nauczyciela akademickiego stanowi działalność twórczą o indywidualnym charakterze, a wynagrodzenie nauczyciela akademickiego stanowi honorarium związane z korzystaniem z praw autorskich lub rozporządzaniem tymi prawami.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "3. Jeżeli obowiązki pracownika niebędącego nauczycielem akademickim, wynikające ze stosunku pracy, obejmują także działalność twórczą o indywidualnym charakterze, to wynagrodzenie pracownika dzieli się na część związaną z korzystaniem z praw autorskich lub rozporządzaniem tymi prawami (honorarium) oraz część związaną z wykonywaniem pozostałych obowiązków.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "4. Sposób i zasady ustalania wynagrodzenia stanowiącego honorarium oraz składniki wynagrodzenia, które stanowią podstawę do uznania ich jako element wynagrodzenia za działalność twórczą o indywidualnym charakterze, określa",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "5. Pracownik nie może zrzec się prawa do wynagrodzenia ani przenieść tego prawa na inną osobę.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust6",
+   "segment": "",
+   "unit": "§ 6 ust. 6",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "6. Pracodawca, na żądanie pracownika, jest obowiązany udostępnić do wglądu dokumenty, na podstawie których zostało obliczone jego wynagrodzenie.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust7",
+   "segment": "",
+   "unit": "§ 6 ust. 7",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "7. Pracodawca jest zobowiązany do ochrony poufności informacji dotyczących indywidualnych wynagrodzeń i innych świadczeń, z wyłączeniem wynagrodzeń rektora i kwestora.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust8",
+   "segment": "",
+   "unit": "§ 6 ust. 8",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "8. Rektor ustala wysokość wynagrodzenia zasadniczego, dodatku funkcyjnego i innych składników wynagrodzenia pracownika. Rektor może upoważnić kanclerza do podejmowania decyzji w tych sprawach w odniesieniu do niektórych grup pracowniczych.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust9",
+   "segment": "",
+   "unit": "§ 6 ust. 9",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "9. Wynagrodzenie przysługujące rektorowi ustala minister właściwy do spraw szkolnictwa wyższego na wniosek Rady Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust10",
+   "segment": "",
+   "unit": "§ 6 ust. 10",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "10. Wynagrodzenie zasadnicze, dodatek za staż pracy, dodatek funkcyjny i dodatek zadaniowy są wypłacane nauczycielowi akademickiemu z góry, a pozostałe składniki wynagrodzenia z dołu zgodnie z terminarzem wypłat Politechniki Rzeszowskiej określonym w Regulaminie pracy.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust11",
+   "segment": "",
+   "unit": "§ 6 ust. 11",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "11. Pracownikom niebędącym nauczycielami akademickimi wynagrodzenie wypłaca się z dołu za okres jednego miesiąca, w którym pracownik wykonywał pracę.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust12",
+   "segment": "",
+   "unit": "§ 6 ust. 12",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "12. Wynagrodzenie wypłacane jest w następujących terminach:\n1) w pierwszym dniu każdego miesiąca, a w przypadku gdy jest to dzień wolny od pracy – w pierwszym dniu roboczym miesiąca dla nauczycieli akademickich;\n2) w 28. dniu każdego miesiąca, a w przypadku gdy jest to dzień wolny od pracy\n– w poprzednim dniu roboczym - dla niebędących nauczycielami akademickimi. Zasiłki wypłacane są w terminach wypłaty wynagrodzeń.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust13",
+   "segment": "",
+   "unit": "§ 6 ust. 13",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "13. Wypłata wynagrodzenia jest dokonywana na wskazany przez pracownika rachunek płatniczy, chyba że pracownik złożył w postaci papierowej lub elektronicznej wniosek o wypłatę wynagrodzenia do rąk własnych.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust14",
+   "segment": "",
+   "unit": "§ 6 ust. 14",
+   "path": [
+    "Świadczenia związane z pracą"
+   ],
+   "text": "14. Wynagrodzenia wypłacane w formie gotówkowej pracownicy odbierają w kasach banku wskazanego przez pracodawcę po okazaniu dokumentu tożsamości. Pracownik nie ponosi z tego tytułu żadnych dodatkowych kosztów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Wynagrodzenie zasadnicze"
+   ],
+   "text": "1. Pracownikowi przysługuje wynagrodzenie zasadnicze określone w umowie o pracę lub akcie mianowania, ustalone z uwzględnieniem stawek zawartych w tabelach, o których mowa w § 3 pkt 1-6 Regulaminu. Wysokość wynagrodzenia odpowiada rodzajowi wykonywanej pracy oraz kwalifikacjom wymaganym przy jej wykonywaniu.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Wynagrodzenie zasadnicze"
+   ],
+   "text": "2. Stawkę godzinową wynagrodzenia zasadniczego oraz dodatków do wynagrodzenia określanych stawką miesięczną, wynikających z zajmowanego stanowiska, ustala się, dzieląc tę stawkę przez liczbę godzin pracy przypadających do przepracowania w danym miesiącu, a w przypadku nauczycieli akademickich - przez liczbę 156, biorąc pod uwagę wysokość wynagrodzenia i dodatków określonych stawką miesięczną.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Wynagrodzenie zasadnicze"
+   ],
+   "text": "3. Stawki wynagrodzenia zasadniczego, określone w załącznikach nr 1-5 do Regulaminu, przysługują za pełny wymiar czasu pracy. W przypadku zatrudnienia w niepełnym wymiarze czasu pracy wynagrodzenie zasadnicze pracownika oblicza się proporcjonalnie do wymiaru czasu pracy przewidzianego w umowie o pracę albo akcie mianowania.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [
+    "Wynagrodzenie zasadnicze"
+   ],
+   "text": "4. Wynagrodzenie zasadnicze pracownika niebędącego nauczycielem akademickim ulega podwyższeniu o 10% miesięcznej minimalnej stawki wynagrodzenia zasadniczego na dotychczas zajmowanym stanowisku z tytułu uzyskania stopnia naukowego doktora, jeżeli po uzyskaniu stopnia naukowego doktora zostaje nadal zatrudniony w tej samej grupie pracowniczej.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "1. Pracownikowi przysługuje dodatek za staż pracy w wysokości 1% wynagrodzenia zasadniczego za każdy rok zatrudnienia. Dodatek jest wypłacany w okresach miesięcznych, poczynając od czwartego roku zatrudnienia, z tym że wysokość tego dodatku nie może przekroczyć 20% wynagrodzenia zasadniczego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "2. Jeżeli nabycie prawa do dodatku za staż pracy lub prawa do wyższej stawki tego dodatku nastąpiło:\n1) pierwszego dnia miesiąca − dodatek przysługuje za ten miesiąc;\n2) w innym dniu niż pierwszy dzień miesiąca − dodatek przysługuje, począwszy od pierwszego dnia miesiąca następującego po miesiącu, w którym pracownik nabył to prawo.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "3. Przy ustalaniu okresów uprawniających do dodatku za staż pracy uwzględnia się:\n1) zakończone okresy zatrudnienia;\n2) inne okresy uwzględniane na podstawie przepisów odrębnych jako okresy, od których zależą uprawnienia pracownicze;\n3) okres asystenckich studiów przygotowawczych, odbytych na podstawie przepisów dotyczących zasad i warunków tworzenia w szkołach wyższych asystenckich studiów przygotowawczych;\n4) okresy pobytu za granicą wynikające ze skierowania udzielonego na podstawie przepisów o kierowaniu za granicę pracowników w celach naukowych, dydaktycznych i szkoleniowych.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "4. Przy ustalaniu okresów uprawniających do dodatku za staż pracy okresy, o których mowa w ust. 3 pkt 1, uwzględnia się na podstawie świadectwa pracy, a okresy, o których mowa w ust. 3 pkt 2-4 − na podstawie innego dokumentu potwierdzającego ich odbycie, z tym, że w przypadku pozostawania przez pracownika jednocześnie w więcej niż jednym stosunku pracy okresy, o których mowa w ust. 3, uwzględnia się po przedłożeniu przez pracownika oświadczenia o ich nieuwzględnieniu u innego pracodawcy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "5. Dodatek za staż pracy w okresie nieobecności spowodowanej chorobą jest pomniejszany proporcjonalnie do okresu tej nieobecności, w przypadku wliczenia dodatku stażowego do podstawy wymiaru wynagrodzenia za czas choroby lub zasiłku chorobowego.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust6",
+   "segment": "",
+   "unit": "§ 8 ust. 6",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "6. W przypadku jednoczesnego pozostawania w więcej niż jednym stosunku pracy, okresy uprawniające do dodatku za staż pracy ustala się odrębnie dla każdego stosunku pracy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§8/ust7",
+   "segment": "",
+   "unit": "§ 8 ust. 7",
+   "path": [
+    "Dodatek za staż pracy"
+   ],
+   "text": "7. Przy ustalaniu okresów uprawniających do dodatku za staż pracy nie uwzględnia się okresów zatrudnienia u innego pracodawcy, u którego pracownik jest lub był jednocześnie zatrudniony, oraz innych okresów, o których mowa w ust. 3 pkt 2-4, uwzględnionych u innego pracodawcy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Dodatek funkcyjny"
+   ],
+   "text": "1. Dodatek funkcyjny przysługuje z tytułu kierowania zespołem, w skład którego wchodzi nie mniej niż 5 osób, w tym osoba kierująca. Wysokość dodatku funkcyjnego dla pracowników niebędących nauczycielami akademickimi nie może przekroczyć 3500 zł.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Dodatek funkcyjny"
+   ],
+   "text": "2. Inspektorowi nadzoru inwestorskiego przysługuje dodatek funkcyjny za czas wykonywania czynności w ramach nadzoru inwestorskiego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Dodatek funkcyjny"
+   ],
+   "text": "3. Pracownikom zatrudnionym na stanowiskach robotniczych, którzy dodatkowo organizują pracę brygady składającej się co najmniej z 5 osób, łącznie z brygadzistą, i kierują pracą tej brygady przysługuje dodatek funkcyjny w wysokości nieprzekraczającej 15% wynagrodzenia zasadniczego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9/ust4",
+   "segment": "",
+   "unit": "§ 9 ust. 4",
+   "path": [
+    "Dodatek funkcyjny"
+   ],
+   "text": "4. Dodatek funkcyjny przysługuje od pierwszego dnia zatrudnienia bądź powierzenia funkcji na stanowiskach związanych z kierowaniem zespołem, o którym mowa w ust. 1, albo wykonywania czynności, o których mowa w ust. 2 i 3, do ostatniego dnia miesiąca, w którym nastąpiło zakończenie zatrudnienia lub wykonywania czynności.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§9/ust5",
+   "segment": "",
+   "unit": "§ 9 ust. 5",
+   "path": [
+    "Dodatek funkcyjny"
+   ],
+   "text": "5. Dodatek funkcyjny nie przysługuje nauczycielowi akademickiemu w okresie zawieszenia w pełnieniu obowiązków.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§10",
+   "segment": "",
+   "unit": "§ 10",
+   "path": [
+    "Dodatek zadaniowy"
+   ],
+   "text": "Z tytułu czasowego zwiększenia obowiązków służbowych lub czasowego powierzenia dodatkowych zadań albo ze względu na charakter pracy lub warunki jej wykonywania pracownikowi może zostać przyznany dodatek zadaniowy. Wysokość dodatku zadaniowego nie może przekroczyć 80% sumy wynagrodzenia zasadniczego i dodatku funkcyjnego pracownika.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§11",
+   "segment": "",
+   "unit": "§ 11",
+   "path": [
+    "Dodatek zadaniowy"
+   ],
+   "text": "Dodatki funkcyjny i zadaniowy przysługują w czasie usprawiedliwionej nieobecności w pracy, nie dłużej jednak niż przez okres 3 miesięcy.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "1. Za zajęcia dydaktyczne zrealizowane w ramach godzin ponadwymiarowych nauczyciel akademicki otrzymuje wynagrodzenie obliczone według stawek określonych w załączniku nr 11 do Regulaminu.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "2. Za czynności dydaktyczne wymienione w § 24 ust. 3 Regulaminu pracy Politechniki Rzeszowskiej zrealizowane w ramach godzin ponadwymiarowych, obowiązują stawki jak na studiach stacjonarnych określone w załączniku nr 11 do Regulaminu.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "3. Wynagrodzenie za pracę w godzinach ponadwymiarowych przyznaje się po dokonaniu rozliczenia godzin zajęć dydaktycznych ustalonych zgodnie z planem i czynności dydaktycznych, raz w roku, w terminie 2 miesięcy od zakończenia roku akademickiego, o ile rektor nie zarządzi rozliczenia w krótszych okresach, z zastrzeżeniem postanowień ust. 4 poniżej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "4. W przypadku zmiany stanowiska nauczyciela akademickiego w trakcie roku akademickiego, nauczyciel akademicki ma obowiązek rozliczenia godzin zajęć dydaktycznych ustalonych zgodnie z planem i czynności dydaktycznych na poprzednim stanowisku w terminie dwóch tygodni licząc od dnia zmiany stanowiska.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "5. Wynagrodzenie za pracę w godzinach ponadwymiarowych wypłacane jest raz w roku. Wynagrodzenie ustala się na podstawie stawek obowiązujących w okresie rozliczeniowym, o którym mowa w ust. 3 i 4 powyżej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§12/ust6",
+   "segment": "",
+   "unit": "§ 12 ust. 6",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "6. Wynagrodzenie za pracę w godzinach ponadwymiarowych nie podlega zmianie w przypadku zmiany stawek określonych w ust. 1, wprowadzonej na Uczelni po dokonaniu przez nauczyciela akademickiego rozliczenia, o którym mowa w ust. 3 i 4 powyżej.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "1. Za pracę w godzinach ponadwymiarowych na odpłatnych studiach podyplomowych, kursach i szkoleniach nauczyciel akademicki otrzymuje wynagrodzenie obliczone według stawek określonych w załączniku nr 12 do Regulaminu.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "2. Zasady obliczania godzin dydaktycznych obowiązujące przy ustalaniu wynagrodzenia za czynności dydaktyczne związane z realizacją procesu dydaktycznego na odpłatnych studiach podyplomowych, kursach i szkoleniach określa tabela stanowiąca załącznik nr 13 do Regulaminu.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§13/ust3",
+   "segment": "",
+   "unit": "§ 13 ust. 3",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "3. Wysokość wynagrodzenia za czynności dydaktyczne, o których mowa w ust. 2, ustala się na podstawie minimalnej stawki określonej dla danego stanowiska w załączniku nr 12 do Regulaminu.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§13/ust4",
+   "segment": "",
+   "unit": "§ 13 ust. 4",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "4. Z tytułu sprawowania opieki nad praktykami uczestników studiów podyplomowych, kursu lub szkolenia ustala się wynagrodzenie kwotowe według kalkulacji kosztów kształcenia.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§13/ust5",
+   "segment": "",
+   "unit": "§ 13 ust. 5",
+   "path": [
+    "Wynagrodzenie za pracę w godzinach ponadwymiarowych"
+   ],
+   "text": "5. Wynagrodzenie za pracę w godzinach ponadwymiarowych na studiach podyplomowych, kursach i szkoleniach przyznaje się po dokonaniu rozliczenia godzin zajęć dydaktycznych i czynności dydaktycznych na podstawie wniosku Kierownika studiów podyplomowych/kursu/szkolenia w terminach wypłat obowiązujących na Politechnice Rzeszowskiej.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§14",
+   "segment": "",
+   "unit": "§ 14",
+   "path": [
+    "Dodatek za pracę w godzinach nadliczbowych"
+   ],
+   "text": "Pracownikom niebędącym nauczycielami akademickimi za pracę w godzinach nadliczbowych – o ile nie otrzymali rekompensaty w postaci dni wolnych – oprócz wynagrodzenia przysługuje dodatek za pracę w godzinach nadliczbowych w wysokości określonej przepisami Kodeksu pracy.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§15",
+   "segment": "",
+   "unit": "§ 15",
+   "path": [
+    "Dodatek za pracę w porze nocnej"
+   ],
+   "text": "Pracownikowi wykonującemu pracę w porze nocnej przysługuje dodatek do wynagrodzenia za każdą godzinę pracy w porze nocnej określonej w regulaminie pracy PRz w wysokości 20% stawki godzinowej wynagrodzenia zasadniczego, jednak nie niższy niż 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia za pracę ustalonego na podstawie odrębnych przepisów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§16",
+   "segment": "",
+   "unit": "§ 16",
+   "path": [
+    "Dodatek za pracę w systemie zmianowym"
+   ],
+   "text": "Pracownikowi zatrudnionemu w zmianowym systemie pracy za każdą godzinę pracy na drugiej zmianie określonej w Regulaminie pracy PRz przysługuje dodatek w wysokości 10% stawki godzinowej wynagrodzenia zasadniczego. Dodatek ten przysługuje również pracownikowi dla którego praca w systemie zmianowym wynika z harmonogramu. Dodatek ten nie przysługuje w przypadku wprowadzenia zmianowego systemu czasu pracy w związku z sytuacją epidemiczną lub stanem nadzwyczajnym wprowadzonymi decyzjami władz państwowych.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§17/ust1",
+   "segment": "",
+   "unit": "§ 17 ust. 1",
+   "path": [
+    "Dodatek jednorazowy"
+   ],
+   "text": "1. Rektor przyznaje pracownikowi dodatek jednorazowy za:\n1) sprawowanie funkcji promotora, promotora pomocniczego i recenzenta w postępowaniu w sprawie nadania stopnia doktora, stopnia doktora habilitowanego lub tytułu profesora, doktora Honoris Causa oraz bycie członkiem komisji habilitacyjnej. Stawkę dodatku jednorazowego określają odpowiednio ustawa oraz odrębne przepisy. • stawka dodatku jednorazowego promotora wynosi 83%, minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, • promotora pomocniczego - 50% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej. Dodatek jednorazowy wypłaca się po zakończeniu postępowania w sprawie nadania stopnia doktora, w wyniku którego został on nadany. • stawka dodatku jednorazowego recenzenta wynosi w postępowaniu w sprawie nadania: -stopnia doktora - 27% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, -stopnia doktora habilitowanego - 33% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, -tytułu profesora - 40% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej. • stawka dodatku jednorazowego członka komisji habilitacyjnej wynosi 17% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, a w przypadku gdy pełni on funkcję jej przewodniczącego lub sekretarza - 33% minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej. Dodatek jednorazowy wypłaca się po zakończeniu postępowania w sprawie nadania stopnia.\n2) kierowanie praktykami:\na) na wydziale w danym roku akademickim,\nb) na kierunku w danym roku akademickim. • dodatek ten przyznaje rektor na wniosek dziekana, odpowiednio do liczby osób i pełnionej funkcji, zgodnie z tabelą stanowiącą załącznik nr 9 do Regulaminu. • w przypadku kierowania praktykami na wydziale i jednoczesnym kierowaniu praktykami na jednym kierunku dodatek ten przysługuje oddzielnie za kierowanie praktykami na wydziale i kierowanie praktykami na jednym kierunku. • w przypadku kierowania praktykami na wydziale i jednoczesnym kierowaniu praktykami na dwóch lub więcej kierunkach dodatek ten przysługuje oddzielnie za kierowanie praktykami na wydziale i kierowanie praktykami na jednym kierunku, na którym dodatek jest najwyższy. • w przypadku kierowania praktykami na więcej niż dwóch kierunkach dodatek przysługuje za kierowanie praktykami na dwóch kierunkach, na których dodatek jest najwyższy. • wypłata dodatku jednorazowego dokonywana jest raz w roku po zakończeniu roku akademickiego i złożeniu odpowiednio w dziekanacie wydziału i w Dziale Kształcenia kompletu wymaganych dokumentów.\n3) udział w pracach komisji rekrutacyjnej zwanej dalej „komisją” przysługuje dodatek jednorazowy, w wysokości uzależnionej od liczby kandydatów i funkcji pełnionej w komisji, nieprzekraczającej 50% stawki minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, określonego odrębnymi przepisami. • w przypadku, gdy komisja przeprowadza równocześnie rekrutację na studia stacjonarne i niestacjonarne, wysokość dodatku jednorazowego jest ustalana uwzględniając łączną liczbę kandydatów na studia stacjonarne i niestacjonarne. • w przypadku, gdy komisja przeprowadza rekrutację podstawową i rekrutację uzupełniającą, wysokość dodatku jednorazowego jest ustalana uwzględniając łączną liczbę kandydatów uczestniczących w obu rekrutacjach. • wysokość dodatku jednorazowego za udział w pracach komisji jest ustalana z uwzględnieniem liczby kandydatów i nakładu pracy lub zakresu powierzonych obowiązków, zgodnie z tabelą stanowiącą załącznik nr 10 do Regulaminu. • dodatek jednorazowy za udział w pracach komisji ustala przewodniczący komisji na podstawie protokołów z postępowania rekrutacyjnego na wszystkie kierunki studiów, na których prowadzona była rekrutacja na Uczelni i przedstawia rektorowi do akceptacji. • wypłata dodatku jednorazowego jest dokonywana po zakończeniu rekrutacji dla danego kierunku lub zakończeniu pracy komisji oraz złożeniu w wymaganej formie dokumentacji z przebiegu rekrutacji na studia na dany rok akademicki.\n4) układanie planów zajęć na jednym kierunku studiów stacjonarnych lub niestacjonarnych w danym semestrze przysługuje pracownikowi każdorazowo kwota 300 zł wypłacana jeden raz na semestr.\n5) za przeprowadzenie i ocenę prac egzaminu wstępnego z uzdolnień artystycznych na kierunek architektura. • dodatek ten jest ustalany odrębnie za każdy element egzaminu występujący na każdym etapie egzaminu wstępnego, w wysokości 0,3% stawki minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, określonego odrębnymi przepisami. • jeżeli egzamin wstępny, o którym mowa powyżej, ocenia więcej niż jeden egzaminator, wówczas należność przypadającą z tytułu iloczynu obejmującego liczbę kandydatów i stawkę za jednego kandydata dzieli się przez liczbę egzaminatorów. • wypłata dodatku jest dokonywana po zakończeniu rekrutacji lub zakończeniu pracy komisji oceniającej oraz złożeniu w wymaganej formie dokumentacji z przebiegu rekrutacji na studia na dany rok akademicki.\n6) za ocenę prac zawartych w portfolio w ramach postępowania rekrutacyjnego na studia II stopnia na kierunek architektura. • dodatek ten wynosi nie więcej niż 10% stawki minimalnego miesięcznego wynagrodzenia zasadniczego profesora w uczelni publicznej, określonego odrębnymi przepisami. • wypłata dodatku jest dokonywana po zakończeniu rekrutacji lub zakończeniu pracy komisji oceniającej oraz złożeniu w wymaganej formie dokumentacji z przebiegu rekrutacji na studia na dany rok akademicki.za ocenę prac zawartych w portfolio w ramach postępowania rekrutacyjnego na studia II stopnia na kierunek architektura.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§17/ust2",
+   "segment": "",
+   "unit": "§ 17 ust. 2",
+   "path": [
+    "Dodatek jednorazowy"
+   ],
+   "text": "2. Rektor może przyznać pracownikowi dodatek jednorazowy w przypadku wykonywania przez pracownika obowiązków, wynikających z zawartych przez Uczelnię umów o realizację projektów finansowanych w całości lub części ze źródeł zewnętrznych w ramach środków danego projektu zgodnie z założeniami projektu. • dodatek jednorazowy przyznawany jest w postaci kwotowej. W zależności od charakteru, wymogów projektu może zostać określony jako iloczyn stawki godzinowej lub dziennej liczby przepracowanych na rzecz projektu godzin lub dni.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§17/ust3",
+   "segment": "",
+   "unit": "§ 17 ust. 3",
+   "path": [
+    "Dodatek jednorazowy"
+   ],
+   "text": "3. Dodatek jednorazowy wypłaca się jednorazowo po wykonaniu przez pracownika obowiązków pracowniczych.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§17/ust4",
+   "segment": "",
+   "unit": "§ 17 ust. 4",
+   "path": [
+    "Dodatek jednorazowy"
+   ],
+   "text": "4. Łączna kwota dodatków jednorazowych nie może przekroczyć 100 % wynagrodzenia zasadniczego pracownika w ciągu roku kalendarzowego.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§17/ust5",
+   "segment": "",
+   "unit": "§ 17 ust. 5",
+   "path": [
+    "Dodatek jednorazowy"
+   ],
+   "text": "5. Wniosek o przyznanie pracownikowi dodatku jednorazowego może złożyć właściwy kierownik/dziekan/dyrektor/kwestor/kanclerz/prorektor.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§18/ust1",
+   "segment": "",
+   "unit": "§ 18 ust. 1",
+   "path": [
+    "Dodatek okresowy"
+   ],
+   "text": "1. Rektor może przyznać pracownikowi dodatek okresowy w przypadku wykonywania przez pracownika obowiązków, wynikających z zawartych przez Uczelnię umów o realizację projektów finansowanych w całości lub części ze źródeł zewnętrznych w ramach środków danego projektu zgodnie z założeniami projektu. Dodatek okresowy przyznawany jest w postaci kwotowej. W zależności od charakteru, wymogów projektu może zostać określony jako iloczyn stawki godzinowej lub dziennej liczby przepracowanych na rzecz projektu godzin lub dni.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§18/ust2",
+   "segment": "",
+   "unit": "§ 18 ust. 2",
+   "path": [
+    "Dodatek okresowy"
+   ],
+   "text": "2. Dodatek okresowy powinien być przyznany przed przystąpieniem do wykonywania obowiązków.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§18/ust3",
+   "segment": "",
+   "unit": "§ 18 ust. 3",
+   "path": [
+    "Dodatek okresowy"
+   ],
+   "text": "3. Dodatek okresowy ulega pomniejszeniu za okres niezdolności do pracy pracownika z powodu choroby, a także innych okoliczności uzasadniających wypłatę wynagrodzenia chorobowego lub zasiłków z ubezpieczeń społecznych obliczanych w sposób właściwy dla zasiłku chorobowego i zgodnie z zasadami projektu.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§18/ust4",
+   "segment": "",
+   "unit": "§ 18 ust. 4",
+   "path": [
+    "Dodatek okresowy"
+   ],
+   "text": "4. Łączna kwota dodatków okresowych nie może przekroczyć 100 % wynagrodzenia zasadniczego pracownika w ciągu roku kalendarzowego",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§18/ust5",
+   "segment": "",
+   "unit": "§ 18 ust. 5",
+   "path": [
+    "Dodatek okresowy"
+   ],
+   "text": "5. Dodatek okresowy nie może być przyznany za zadania lub czynności za które pracownik otrzymuje inny składnik wynagrodzenia.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§18/ust6",
+   "segment": "",
+   "unit": "§ 18 ust. 6",
+   "path": [
+    "Dodatek okresowy"
+   ],
+   "text": "6. Wniosek o przyznanie pracownikowi dodatku okresowego może złożyć właściwy kierownik/dziekan/dyrektor/kwestor/kanclerz/prorektor.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§19/ust1",
+   "segment": "",
+   "unit": "§ 19 ust. 1",
+   "path": [
+    "Dodatek motywacyjny"
+   ],
+   "text": "1. W zależności od możliwości finansowych Uczelni pracownikowi będącemu nauczycielem akademickim może zostać przyznany dodatek motywacyjny.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§19/ust2",
+   "segment": "",
+   "unit": "§ 19 ust. 2",
+   "path": [
+    "Dodatek motywacyjny"
+   ],
+   "text": "2. Szczegółowe zasady i tryb przyznania dodatku motywacyjnego jak również sposób ustalania wysokości dodatku oraz termin ich wypłaty określa odrębny regulamin.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§20",
+   "segment": "",
+   "unit": "§ 20",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "Społecznemu inspektorowi pracy może być przyznane miesięczne wynagrodzenie zryczałtowane z tytułu znacznego obciążenia zadaniami wynikającymi z pełnionej funkcji, w wysokości i na zasadach określonych w odrębnych przepisach.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§21",
+   "segment": "",
+   "unit": "§ 21",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "(uchylony)",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§22/ust1",
+   "segment": "",
+   "unit": "§ 22 ust. 1",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "1. Pracownikowi niebędącemu nauczycielem akademickim odchodzącemu na emeryturę albo rentę przyznaje się jednorazowo tzw. premię emerytalną albo rentową − za długoletnią, sumienną pracę na Uczelni.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§22/ust2",
+   "segment": "",
+   "unit": "§ 22 ust. 2",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "2. Pracownikom o których mowa w ust. 1 odchodzącym na emeryturę albo rentę, przyznaje się jednorazową premię emerytalną − za długoletnią, sumienną pracę na Uczelni wynoszącą co najmniej:\n1) w przypadku 30 lat pracy − 300% minimalnego wynagrodzenia;\n2) w przypadku 20 lat pracy − 200% minimalnego wynagrodzenia;\n3) w przypadku 10 lat pracy − 100% minimalnego wynagrodzenia; − ustalanej na każdy rok na podstawie art. 2 ust. 5 ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (t.j. Dz. U. z 2020, poz. 2207 z późn. zm.), obowiązującej w dniu odejścia na emeryturę albo rentę.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§22/ust3",
+   "segment": "",
+   "unit": "§ 22 ust. 3",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "3. Pracownik, który otrzymał premię emerytalną albo rentową nie może ponownie nabyć do niej prawa.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§23",
+   "segment": "",
+   "unit": "§ 23",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "(uchylony) Nagroda jubileuszowa",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§24/ust1",
+   "segment": "",
+   "unit": "§ 24 ust. 1",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "1. Pracownikowi przysługuje prawo do nagrody jubileuszowej z tytułu wieloletniej pracy w wysokości:\n1) 75% wynagrodzenia miesięcznego − za 20 lat pracy;\n2) 100% wynagrodzenia miesięcznego − za 25 lat pracy;\n3) 150% wynagrodzenia miesięcznego − za 30 lat pracy;\n4) 200% wynagrodzenia miesięcznego − za 35 lat pracy;\n5) 300% wynagrodzenia miesięcznego − za 40 lat pracy;\n6) 400% wynagrodzenia miesięcznego − za 45 lat pracy.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§24/ust2",
+   "segment": "",
+   "unit": "§ 24 ust. 2",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "2. Do okresu pracy uprawniającego pracownika do nagrody zalicza się wszystkie zakończone okresy zatrudnienia oraz inne okresy, jeżeli na podstawie odrębnych przepisów podlegają one zaliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§24/ust3",
+   "segment": "",
+   "unit": "§ 24 ust. 3",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "3. Pracownik nabywa prawo do nagrody na Uczelni, w której jest zatrudniony w dniu upływu okresu uprawniającego go do nagrody.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§24/ust4",
+   "segment": "",
+   "unit": "§ 24 ust. 4",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "4. Pracownikowi pozostającemu jednocześnie w więcej niż jednym stosunku pracy okresy uprawniające do nagrody ustala się odrębnie dla każdego stosunku pracy.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§24/ust5",
+   "segment": "",
+   "unit": "§ 24 ust. 5",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "5. W przypadku rozwiązania stosunku pracy z powodu przejścia na emeryturę albo rentę z tytułu niezdolności do pracy, nagroda przysługuje, jeżeli do nabycia prawa do nagrody zgodnie z ust. 1 brakuje mniej niż 12 miesięcy.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§24/ust6",
+   "segment": "",
+   "unit": "§ 24 ust. 6",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "6. Podstawę do obliczenia wysokości nagrody jubileuszowej stanowi wynagrodzenie przysługujące pracownikowi w dniu jej wypłaty, a jeżeli dla pracownika jest to korzystniejsze − wynagrodzenie przysługujące w dniu nabycia prawa do nagrody, przy czym uwzględnia się składniki wynagrodzenia i inne świadczenia ze stosunku pracy przyjmowane do obliczania ekwiwalentu pieniężnego za urlop wypoczynkowy.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§24/ust7",
+   "segment": "",
+   "unit": "§ 24 ust. 7",
+   "path": [
+    "Dodatek społecznego inspektora pracy"
+   ],
+   "text": "7. Jeżeli pracownik nabył prawo do nagrody, będąc zatrudnionym w innym wymiarze czasu pracy niż w dniu jej wypłaty, podstawę do obliczenia wysokości nagrody stanowi wynagrodzenie przysługujące pracownikowi w dniu nabycia prawa do nagrody.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§25",
+   "segment": "",
+   "unit": "§ 25",
+   "path": [
+    "Dodatkowe wynagrodzenie roczne"
+   ],
+   "text": "Pracownikowi przysługuje dodatkowe wynagrodzenie roczne na zasadach określonych w przepisach o dodatkowym wynagrodzeniu rocznym pracowników jednostek sfery budżetowej.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§26/ust1",
+   "segment": "",
+   "unit": "§ 26 ust. 1",
+   "path": [
+    "Odprawa emerytalna i rentowa"
+   ],
+   "text": "1. Nauczycielowi akademickiemu przechodzącemu na emeryturę albo rentę z tytułu niezdolności do pracy dla którego Uczelnia jest podstawowym miejscem pracy, przysługuje prawo do jednorazowej odprawy, w wysokości 300% wynagrodzenia zasadniczego otrzymanego za ostatni pełny miesiąc zatrudnienia.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§26/ust2",
+   "segment": "",
+   "unit": "§ 26 ust. 2",
+   "path": [
+    "Odprawa emerytalna i rentowa"
+   ],
+   "text": "2. Przepis ust 1 stosuje się odpowiednio do pracownika niebędącego nauczycielem akademickim.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§26/ust3",
+   "segment": "",
+   "unit": "§ 26 ust. 3",
+   "path": [
+    "Odprawa emerytalna i rentowa"
+   ],
+   "text": "3. Pracownik Uczelni, który otrzymał odprawę, nie może ponownie nabyć do niej prawa.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§27/ust1",
+   "segment": "",
+   "unit": "§ 27 ust. 1",
+   "path": [
+    "Wynagrodzenie za czas niezdolności do pracy wskutek choroby"
+   ],
+   "text": "1. Za czas niezdolności pracownika do pracy wskutek:\n1) choroby lub odosobnienia w związku z chorobą zakaźną – trwającej łącznie do 33 dni w ciągu roku kalendarzowego, a w przypadku pracownika, który ukończył 50. rok życia – trwającej łącznie do 14 dni w ciągu roku kalendarzowego – pracownik zachowuje prawo do 80% wynagrodzenia;\n2) wypadku w drodze do pracy lub z pracy albo choroby przypadającej w czasie ciąży – w okresie wskazanym w pkt 1 – pracownik zachowuje prawo do 100% wynagrodzenia;\n3) poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz poddania się zabiegowi pobrania komórek, tkanek i narządów – w okresie wskazanym w pkt 1 – pracownik zachowuje prawo do 100% wynagrodzenia.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§27/ust2",
+   "segment": "",
+   "unit": "§ 27 ust. 2",
+   "path": [
+    "Wynagrodzenie za czas niezdolności do pracy wskutek choroby"
+   ],
+   "text": "2. Wynagrodzenie, o którym mowa w ust. 1 oblicza się według zasad obowiązujących przy ustalaniu podstawy wymiaru zasiłku chorobowego i wypłaca za każdy dzień niezdolności do pracy, nie wyłączając dni wolnych od pracy.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§27/ust3",
+   "segment": "",
+   "unit": "§ 27 ust. 3",
+   "path": [
+    "Wynagrodzenie za czas niezdolności do pracy wskutek choroby"
+   ],
+   "text": "3. Wynagrodzenie nie przysługuje w przypadkach, w których pracownik nie ma prawa do zasiłku chorobowego i nie ulega obniżeniu w przypadku ograniczenia podstawy wymiaru zasiłku chorobowego.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§27/ust4",
+   "segment": "",
+   "unit": "§ 27 ust. 4",
+   "path": [
+    "Wynagrodzenie za czas niezdolności do pracy wskutek choroby"
+   ],
+   "text": "4. Za czas niezdolności do pracy, o której mowa w ust. 1, trwającej łącznie dłużej niż 33 dni w ciągu roku kalendarzowego, a w przypadku pracownika, który ukończył 50. rok życia, trwającej łącznie dłużej niż 14 dni w ciągu roku kalendarzowego, pracownikowi przysługuje zasiłek chorobowy na zasadach określonych przepisami ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (t.j. Dz.U. z 2021 r. poz. 1133 z późn. zm.).",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§27/ust5",
+   "segment": "",
+   "unit": "§ 27 ust. 5",
+   "path": [
+    "Wynagrodzenie za czas niezdolności do pracy wskutek choroby"
+   ],
+   "text": "5. Przepisy ust. 1 i 4 w części dotyczącej pracownika, który ukończył 50. rok życia, dotyczą niezdolności pracownika do pracy przypadającej po roku kalendarzowym, w którym pracownik ukończył 50. rok życia.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§28/ust1",
+   "segment": "",
+   "unit": "§ 28 ust. 1",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "1. Członkowi personelu lotniczego i pokładowego zatrudnionemu na stanowisku: kierownika szkolenia lotniczego, starszego instruktora pilota, instruktora pilota, przysługuje równoważnik pieniężny w wysokości określonej przez Ministra Obrony Narodowej w przepisach dotyczących równoważnika pieniężnego w zamian za bezpłatne wyżywienie niewydane w naturze, przysługującego żołnierzom zawodowym i żołnierzom pełniącym służbę kandydacką.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§28/ust2",
+   "segment": "",
+   "unit": "§ 28 ust. 2",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "2. Członkowi personelu lotniczego i pokładowego zatrudnionemu na stanowisku kierownika (dyrektora) albo zastępcy kierownika (dyrektora) ośrodka kształcenia lotniczego, wykonującemu loty w charakterze członka załogi lotniczej lub pokładowej, równoważnik pieniężny przysługuje w okresie posiadania ważnej licencji pilota zawodowego lub licencji wyższej kategorii.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§28/ust3",
+   "segment": "",
+   "unit": "§ 28 ust. 3",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "3. Członkowi personelu lotniczego i pokładowego zatrudnionemu w niepełnym wymiarze czasu pracy równoważnik pieniężny przysługuje w wysokości proporcjonalnej do wymiaru czasu pracy.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§28/ust4",
+   "segment": "",
+   "unit": "§ 28 ust. 4",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "4. Równoważnik pieniężny wypłaca się miesięcznie z dołu, w terminie wypłaty wynagrodzenia.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§28/ust5",
+   "segment": "",
+   "unit": "§ 28 ust. 5",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "5. Za czas niewykonywania pracy z powodu choroby, urlopu, zawieszenia w lotach z przyczyn zdrowotnych na podstawie orzeczenia komisji lekarskiej centrum medycyny lotniczej lub lekarza orzecznika, a także w przypadku innej usprawiedliwionej nieobecności w pracy członkom personelu lotniczego i pokładowego, o których mowa w ust. 1 i 2, równoważnik pieniężny przysługuje nie dłużej niż przez okres 3 miesięcy.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§28/ust6",
+   "segment": "",
+   "unit": "§ 28 ust. 6",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "6. Za czas niezdolności do pracy związanej z nieumyślnie spowodowanym wypadkiem przy pracy członkom personelu lotniczego i pokładowego, o których mowa w ust. 1 i 2, równoważnik pieniężny przysługuje nie dłużej niż przez okres 6 miesięcy.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§28/ust7",
+   "segment": "",
+   "unit": "§ 28 ust. 7",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "7. W okresie niewykonywania lotów z przyczyn innych niż wymienione w ust. 5 i 6 równoważnik pieniężny nie przysługuje.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§29",
+   "segment": "",
+   "unit": "§ 29",
+   "path": [
+    "Równoważnik pieniężny"
+   ],
+   "text": "Pracownikowi posiadającemu licencję pilota samolotowego, pilota śmigłowcowego, pilota zawodowego I lub II klasy albo licencję mechanika pokładowego oraz członkowi personelu lotniczego przysługuje dodatkowe wynagrodzenie za każde 1000 godzin lotu w wysokości miesięcznego wynagrodzenia obliczonego jak wynagrodzenie za urlop wypoczynkowy.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§30/ust1",
+   "segment": "",
+   "unit": "§ 30 ust. 1",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "1. Pracownicy Uczelni mogą otrzymywać nagrody rektora za osiągnięcia w pracy zawodowej.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§30/ust2",
+   "segment": "",
+   "unit": "§ 30 ust. 2",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "2. Nagrody, o których mowa w ust. 1 przyznawane są corocznie. Wysokość nagród ustala rektor.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust3",
+   "segment": "",
+   "unit": "§ 30 ust. 3",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "3. Wysokość środków na nagrody dla pracowników niebędących nauczycielami akademickimi nalicza się w wysokości 1% planowanych przez Uczelnię rocznych środków na wynagrodzenia osobowe dla tej grupy pracowników.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust4",
+   "segment": "",
+   "unit": "§ 30 ust. 4",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "4. Wysokość środków na nagrody dla pracowników będących nauczycielami akademickimi nalicza się w wysokości 2% planowanych przez Uczelnię rocznych środków na wynagrodzenia osobowe dla nauczycieli akademickich;",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust5",
+   "segment": "",
+   "unit": "§ 30 ust. 5",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "5. Zasady podziału środków przeznaczonych na nagrody dla pracowników są ustalane z reprezentatywnymi związkami zawodowymi działającymi na Uczelni.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust6",
+   "segment": "",
+   "unit": "§ 30 ust. 6",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "6. Z puli środków, o których mowa w ust. 3, rektor:\n1) 90% rozdziela proporcjonalnie do planowanych rocznych wynagrodzeń osobowych poszczególnych jednostek organizacyjnych na wydziały, jednostki międzywydziałowe, ogólnouczelniane, pozawydziałowe, jednostki administracji centralnej i obsługi;\n2) 10% pozostawia w rezerwie.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust7",
+   "segment": "",
+   "unit": "§ 30 ust. 7",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "7. Nagroda rektora dla pracowników niebędących nauczycielami akademickimi może być przyznana za przejawianie inicjatywy w pracy, za podnoszenie efektywności i jakości pracy, za rzetelne, sumienne, terminowe wykonywanie powierzonych zadań wynikających z zakresu czynności oraz obowiązków pracowniczych określonych w Kodeksie pracy i Regulaminie pracy Politechniki Rzeszowskiej.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust8",
+   "segment": "",
+   "unit": "§ 30 ust. 8",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "8. Nagrody, o których mowa w ust. 6 mogą być przyznane pracownikom którzy:\n1) posiadają nieprzerwany staż pracy na Uczelni w ramach stosunku pracy wynoszący, co najmniej 1 rok (według stanu na dzień 31 sierpnia);\n2) w okresie 12 miesięcy poprzedzających przyznanie nagrody nie byli karani karą regulaminową.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust9",
+   "segment": "",
+   "unit": "§ 30 ust. 9",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "9. Nagrody dla pracowników niebędących nauczycielami akademickimi są wypłacane raz w roku do dnia 31 października każdego roku.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust10",
+   "segment": "",
+   "unit": "§ 30 ust. 10",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "10. Nagroda rektora dla nauczycieli akademickich może być przyznana za znaczące osiągnięcia w działalności naukowej, dydaktycznej, wdrożeniowej, organizacyjnej lub za całokształt dorobku. Szczegółowe zasady i tryb przyznawania nagród, jak również sposób ustalania wysokości nagród oraz termin ich wypłaty określa odrębny regulamin.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§30/ust11",
+   "segment": "",
+   "unit": "§ 30 ust. 11",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "11. Wysokość nagród, o których mowa w ust. 1 nie ulega pomniejszeniu z tytułu pobierania wynagrodzenia za czas niezdolności do pracy albo zasiłku chorobowego.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§30/ust12",
+   "segment": "",
+   "unit": "§ 30 ust. 12",
+   "path": [
+    "Nagroda rektora"
+   ],
+   "text": "12. Zasady podziału środków przeznaczonych na nagrody dla pracowników są ustalane z reprezentatywnymi związkami zawodowymi działającymi na Uczelni.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§31/ust1",
+   "segment": "",
+   "unit": "§ 31 ust. 1",
+   "path": [
+    "Podwyższenie wynagrodzenia"
+   ],
+   "text": "1. Pracownikowi, który przepracował na Politechnice Rzeszowskiej co najmniej 20 lat i wystąpi do Rektora z wnioskiem o rozwiązanie stosunku pracy w związku z przejściem na emeryturę, wskazując termin jego rozwiązania, może zostać podwyższone wynagrodzenie zasadnicze.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§31/ust2",
+   "segment": "",
+   "unit": "§ 31 ust. 2",
+   "path": [
+    "Podwyższenie wynagrodzenia"
+   ],
+   "text": "2. Podwyższenie wynagrodzenia następuje przez podwyższenie stawki wynagrodzenia zasadniczego pracownika do 25 % minimalnego wynagrodzenia za pracę w przypadku pracowników niebędących nauczycielami akademickimi i do 35% minimalnego wynagrodzenia za pracę dla nauczycieli akademickich ustalanego na podstawie odrębnych przepisów, ale nie więcej niż do maksymalnej stawki wynagrodzenia zasadniczego na zajmowanym stanowisku, wskazanej w załącznikach nr 1-5 do Regulaminu.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§31/ust3",
+   "segment": "",
+   "unit": "§ 31 ust. 3",
+   "path": [
+    "Podwyższenie wynagrodzenia"
+   ],
+   "text": "3. Podwyższenie wynagrodzenia może przyznać rektor na wniosek pracownika, na okres nie dłuższy niż 24 miesiące od pierwszego dnia miesiąca następującego po miesiącu, w którym został złożony wniosek.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§31/ust4",
+   "segment": "",
+   "unit": "§ 31 ust. 4",
+   "path": [
+    "Podwyższenie wynagrodzenia"
+   ],
+   "text": "4. Pracownik, któremu przyznane zostało podwyższone wynagrodzenie, o którym mowa w ust.1, nie może ubiegać się o nie ponownie, oraz nie może się ubiegać o jego podwyższenie.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§32",
+   "segment": "",
+   "unit": "§ 32",
+   "path": [
+    "Podwyższenie wynagrodzenia"
+   ],
+   "text": "Zasady zatrudniania i wynagradzania osób wykonujących pracę w ramach projektów finansowanych ze źródeł innych niż dotacje podmiotowe, w szczególności w projektach finansowanych z funduszy strukturalnych programów Unii Europejskiej regulują przepisy obowiązujące w projektach.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "TABELA PODSTAWOWYCH STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I\nSTAWEK WYNAGRODZENIA ZASADNICZEGO PRACOWNIKÓW ADMINISTRACJI,\nOBSŁUGI, INŻYNIERYJNO-TECHNICZNYCH I NAUKOWO-TECHNICZNYCH\nLp. Stanowisko\nWymagania kwalifikacyjne Kwota w złotych\nwykształcenie liczba lat pracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalnego\ndodatku\nfunkcyjnego\n1 Kanclerz wyższe\nmagisterskie\n8, w tym 4 na\nstanowisku\nkierowniczym\n7175 19373 1000\n2\nGłówny księgowy –\nkwestor\nwyższe\nmagisterskie\n8, w tym 4 na\nstanowisku\nkierowniczym lub\nsamodzielnym\n7175 19373 1000\n3 Zastępca kanclerza Wyższe\n6, w tym 3 na\nstanowisku\nkierowniczym lub\nsamodzielnym\n4811 12990 600\n4 Zastępca kwestora Wyższe\n6, w tym 2 na\nstanowisku\nkierowniczym lub\nsamodzielnym\n4811 12990 600\n5\nDyrektor administracyjny\npodstawowej jednostki\norganizacyjnej lub innej\nwyodrębnionej jednostki\norganizacyjnej\nWyższe 6 5089 13740 500\n6 Zastępca dyrektora Wyższe 5 4811 12990 300\n7\nKierownik\nadministracyjny\npodstawowej jednostki\norganizacyjnej lub innej\nwyodrębnionej jednostki\norganizacyjnej\nWyższe 4 4394 11864 300\nZastępca kierownika\nadministracyjnego\npodstawowej jednostki\norganizacyjnej lub innej\nwyodrębnionej jednostki\norganizacyjnej\nWyższe 3 3838 10363 200\n9 Radca prawny według odrębnych przepisów 3838 10363 -\n10 Audytor wewnętrzny według odrębnych przepisów 3838 10363 -\n11\nPełnomocnik do spraw\nochrony informacji\nniejawnych\nwedług odrębnych przepisów 3838 10363 -\n12 Główny specjalista Wyższe 3838 10363 150\n13\nGłówny specjalista do\nspraw bezpieczeństwa i\nhigieny pracy\nwedług odrębnych przepisów 3838 10363 -\n14\nStarszy specjalista ds.\nadministracyjnotechnicznych, ds.\ninżynieryjnotechnicznych, ds.\ntechnicznych, ds.\nadministracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki, ds. naukowotechnicznych,\nds. zamówień\npublicznych, ds.\nsystemów\naudiowizualnych,\nstarszy chemik, starszy\nelektrotechnik\nWyższe 5 3629 9798 150\n15\nStarszy specjalista ds.\nbezpieczeństwa i higieny\npracy\nwedług odrębnych przepisów 3560 9612 -\n16 Rzecznik patentowy według odrębnych przepisów 3490 9423 -\n17\nSpecjalista ds.\ninżynieryjnotechnicznych, ds.\ntechnicznych,\nds. jakości,\nds. administracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki,\nds. naukowotechnicznych, ds.\nzamówień publicznych,\nds. centrali i instalacji\ntelefonicznej, ds.\ninfrastruktury lotniskowej,\nWyższe 3\n3560 9612 100\nŚrednie 6\nspecjalista-;starszy\nmagazynier, administrator\nobiektu, zastępca\nadministratora obiektu,\nkonstruktor, samodzielny\nkonstruktor, mechatronik,\nprogramista, samodzielny\nchemik, samodzielny\nfizjoterapeuta\n18\nSpecjalista do spraw\nbezpieczeństwa i higieny\npracy\nwedług odrębnych przepisów 3490 9423 -\n19 Psycholog wyższe magisterskie 3838 10363 -\n20\nStarszy referent ds.\ninżynieryjnotechnicznych, ds.\nadministracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki, ds. naukowotechnicznych, ds.\nzamówień publicznych\nWyższe 2\n3560 9612 -\nŚrednie 4\n21\nReferent ds. inżynieryjnotechnicznych, ds.\nadministracyjnych, ds.\nekonomicznofinansowych, ds.\ninformatyki, ds. naukowotechnicznych, ds.\nzamówień publicznych\nWyższe -\n3490 9423 -\nŚrednie 4\n22 Starszy inspektor nadzoru\ninwestorskiego według odrębnych przepisów 3838 10363 200\n23\nStarszy inspektor do\nspraw bezpieczeństwa i\nhigieny pracy\nwedług odrębnych przepisów 3838 10363 -\n24 Inspektor nadzoru\ninwestorskiego według odrębnych przepisów 3699 9987 100\n25\nInspektor do spraw\nbezpieczeństwa i higieny\npracy\nwedług odrębnych przepisów 3560 9612 -\n26 Inspektor ds. P.POŻ według odrębnych przepisów 3560 9612 -\n27 Inspektor ochrony danych według odrębnych przepisów 3560 9612 -\n28\nReferent techniczny,\nekonomiczny,\nadministracyjny,\nfinansowy, technik,\nmagazynier\nŚrednie -\n3490 9423 - zasadnicze\nzawodowe 2\n29 Inspektor ochrony mienia\nŚrednie -\n3490 9423 -\nPodstawowe 2\n30 Starszy mistrz zasadnicze\nzawodowe -\n3490 9423 100\n31 Mistrz zasadnicze\nzawodowe -\n3490 9423 -\n32\nPomoc techniczna,\nlaborant i inne stanowiska\nrównorzędne\nŚrednie - 3490 9423 -\n33 Pomoc administracyjna\nzasadnicze\nzawodowe -\n3490 9423 -\nPodstawowe 2\n34 Strażnik ochrony mienia zasadnicze\nzawodowe - 3490 9423 -\n35 Starszy portier Podstawowe 2 3490 9423\n36 Pracownik gospodarczy Podstawowe - 3490 9423 -\n37 Pomocniczy pracownik\nobsługi Podstawowe - 3490 9423 -\n43 Kierowca samochodu osobowego – według odrębnych\nprzepisów 3490 9423 -",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "TABELA STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I STAWEK\nWYNAGRODZENIA ZASADNICZEGO PRACOWNIKÓW BIBLIOTECZNYCH\nLp. Stanowisko Wymagania kwalifikacyjne Kwota w złotych\nwykształcenie liczba lat\npracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalneg\no dodatku\nfunkcyjnego\n1 Dyrektor\nbiblioteki\nwyższe\nmagisterskie\n6 5089 13740 400\n2 Zastępca\ndyrektora\nbiblioteki\nwyższe\nmagisterskie\n6 4811 12990 300\n3 Kierownik\ndziału (sekcji)\nw bibliotece\nwyższe\nmagisterskie\n3 4394 11864 200\n4 Kustosz\nbiblioteczny\nwyższe magisterskie w zakresie bibliotekoznawstwa i\ninformacji\nnaukowej\n10-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n3629 9798 -\nwyższe\nmagisterskie i\nstudia podyplomowe z\nzakresu bibliotekoznawstwa i\ninformacji\nnaukowej\n10-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\nwyższe\nmagisterskie\n20-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n5 Starszy\nbibliotekarz\nwyższe magisterskie w zakresie bibliotekoznawstwa i\ninformacji\nnaukowej\n6-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n3629 9798 -\nwyższe\nmagisterskie i\nstudia podyplomowe z\nzakresu bibliotekoznawstwa i\n6-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\ninformacji\nnaukowej\nwyższe\nmagisterskie\n15-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n6 Bibliotekarz wyższe 3-letni staż\npracy w\nbibliotece\nnaukowej na\nstanowisku\nbibliotecznym\n3560 9612 -\n7 Młodszy\nbibliotekarz\nwyższe - 3490 9423 -",
+   "page": 25,
+   "note": ""
+  },
+  {
+   "id": "zal3/fragment1",
+   "segment": "zal3",
+   "unit": "zal3 fragment 1",
+   "path": [
+    "Załącznik nr 3 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "TABELA STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I STAWEK\nWYNAGRODZENIA ZASADNICZEGO PRACOWNIKÓW DZIAŁALNOŚCI\nWYDAWNICZEJ I POLIGRAFICZNEJ\nLp Stanowisko\nWymagania kwalifikacyjne Kwota w złotych\nwykształcenie liczba lat\npracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalnego\ndodatku\nfunkcyjnego\n1 Kierownik (dyrektor)\nwydawnictwa lub zakładu\npoligrafii, redaktor naczelny\nwyższe\nmgr\n6-letni staż\npracy\nw redakcji\n4394 11864 300\n2 Zastępca kierownika\n(dyrektora) wydawnictwa\nlub zakładu poligrafii,\nzastępca redaktora\nnaczelnego, sekretarz\nwydawnictwa, kierownik\nredakcji\nwyższe\nmgr\n4-letni staż\npracy\nw redakcji\n3838 10363 200\n3 Szef drukarni\nWyższe\n6-letni staż\npracy\nw drukarni\n3838 10363 200\n4 Starszy redaktor wyższe mgr\n(filologia polska,\ndziennikarstwo)\n4-letni\nstaż pracy\nw redakcji\n3838 10363 -\n5 Redaktor wyższe mgr\n(filologia polska,\ndziennikarstwo)\n– 3560 9612 - 6 Starszy redaktor techniczny\n– programista Wyższe 4-letni staż pracy w redakcji 3560 9612 - 7 Redaktor techniczny\n– programista Średnie - 3560 9612 - 8 Grafik Średnie - 3490 9423 - 9 Informatyk, technolog wyższe (informatyka) - 3490 9423 - 10 Starszy specjalista ds. finansowo-księgowych wyższe (ekonomia, finanse) 3-letni staż pracy 3490 9423 11 Specjalista administracyjny Średnie - 3490 9423 12 Mechanik maszyn poligraficznych - 3490 9423 - 13 Introligator\n– 3490 9423 - 14 Operator maszyn powielających, maszyn offsetowych\n– 3490 9423 - 15 Pracownik pomocniczy\n– 3490 9423 -",
+   "page": 27,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "TABELA STANOWISK PRACY, WYMAGAŃ KWALIFIKACYJNYCH I STAWEK\nWYNAGRODZENIA ZASADNICZEGO PERSONELU LOTNICZEGO\nZATRUDNIONEGO W OŚRODKU KSZTAŁCENIA LOTNICZEGO W JASIONCE\nLp. Stanowisko\nWymagania kwalifikacyjne Kwota w złotych\nwykształcenie\n(inne wymagania\nformalne)\nliczba lat pracy\nminimalnego\nwynagrodzenia\nzasadniczego\nmaksymalnego\nwynagrodzenia\nzasadniczego\nminimalnego\ndodatku\nfunkcyjnego\n1\nKierownik (dyrektor)\nOśrodka\nKształcenia\nLotniczego\nwyższe techniczne o\nspecjalności lotniczej,\nekonomiczne albo\nprawnicze\n8, w tym 4 na\nstanowisku\nkierowniczym\n5784 15617 500\n2\nZastępca\nkierownika\n(dyrektora) Ośrodka\nKształcenia\nLotniczego\nwyższe\nlicencja pilota\nzawodowego\n5 w lotnictwie, w\ntym 3 na\nstanowisku\nkierowniczym\n5089 13740 400\n3\nKierownik szkolenia\nlotniczego\nwyższe\nlicencja pilota\nzawodowego z\nuprawnieniami instruktora\nI klasy\n4 w lotnictwie, w\ntym 2 na\nstanowisku\nkierowniczym\nKierownik działu 5089 13740 400\ntechniki\nwyższe\nlicencja mechanika\nlotniczego\n4 w lotnictwie, w\ntym 2 na\nstanowisku\nkierowniczym\nKierownik działu\nobsługi\nWyższe\nlicencja mechanika\nlotniczego\n4 w lotnictwie, w\ntym 2 na\nstanowisku\nkierowniczym\n4\nStarszy instruktor\npilot\nwyższe\nlicencja pilota\nzawodowego z\nuprawnieniami instruktora\n3 w lotnictwie jako\ninstruktor 4394 11864 -\n5 Instruktor pilot\nśrednie lub wyższe\nlicencja pilota\nzawodowego z\nuprawnieniami instruktora\n– 3838 10363 - Kierownik sekcji technicznej średnie lub wyższe licencja mechanika lotniczego obsługi lub napraw 4 w lotnictwie, w tym 2 na stanowisku samodzielnym 3838 10363 200 7 Mechanik lotniczy obsługi technicznej średnie licencja mechanika lotniczego obsługi lub napraw 1 w lotnictwie 3560 9612 - 8 Mechanik praktykant zasadnicze zawodowe -\n– 3490 9423 -",
+   "page": 29,
+   "note": ""
+  },
+  {
+   "id": "zal5/fragment1",
+   "segment": "zal5",
+   "unit": "zal5 fragment 1",
+   "path": [
+    "Załącznik nr 5 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "TABELA STAWEK WYNAGRODZENIA ZASADNICZEGO NAUCZYCIELI\nAKADEMICKICH\nLp. Stanowisko\nWysokość minimalnego\nmiesięcznego\nwynagrodzenia\nzasadniczego wyrażona,\njako % minimalnego\nmiesięcznego\nwynagrodzenia\nzasadniczego dla\nprofesora w uczelni\npublicznej *\nWysokość\nmaksymalnego\nmiesięcznego\nwynagrodzenia\nzasadniczego *\n1 Profesor 102 %\nx 2,7\n2\nProfesor uczelni posiadający stopień\nnaukowy dr. hab. 86%\n3\nProfesor uczelni posiadający stopień\nnaukowy dr. 83 %\n4 Adiunkt 73 %\n5 Asystent 50 %\n6 Lektor 50 %\n*w zaokrągleniu do pełnych złotych w górę.",
+   "page": 31,
+   "note": ""
+  },
+  {
+   "id": "zal6/fragment1",
+   "segment": "zal6",
+   "unit": "zal6 fragment 1",
+   "path": [
+    "Załącznik nr 6 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "TABELA STAWEK DODATKU FUNKCYJNEGO DLA NAUCZYCIELI\nAKADEMICKICH PEŁNIĄCYCH FUNKCJE KIEROWNICZE\nLp. Stanowisko/pełniona funkcja Stawka dodatku funkcyjnego\nw złotych\n1 Prorektor 4000 – 4294*\n2 Dziekan 3000 – 3800\n3 Prodziekan 2100–2800\n4 Kierownik katedry 500\nStan ksiąg\ninwentarzowyc\nh** > 3 mln zł\nStan\nzatrudnienia**\n15 osób i\nwięcej\n+ 200 +100\n5 Kierownik zakładu 400\nStan ksiąg\ninwentarzowyc\nh** > 3 mln zł\nStan\nzatrudnienia**\n15 osób i\nwięcej\n+ 200 +100\n6 Kierownik jednostki międzywydziałowej 200 – 400\n7 Dyrektor jednostki międzywydziałowej 400 – 600\n8 Kierownik szkoły doktorskiej 1000–1500\n9 Przewodniczący rady dyscypliny 500 – 3000\n*kwota 4294 zł stanowi 67% minimalnego miesięcznego wynagrodzenia zasadniczego\ndla profesora w uczelni publicznej obowiązującego w dniu uchwalania niniejszego\nregulaminu. W przypadku zmiany minimalnego miesięcznego wynagrodzenia\nzasadniczego dla profesora w uczelni publicznej kwota ta ulegnie zmianie i będzie\nstanowiła 67% obowiązującego minimalnego miesięcznego wynagrodzenia\nzasadniczego dla profesora w uczelni publicznej.\n**stan na dzień powołania do pełnienia funkcji.",
+   "page": 32,
+   "note": ""
+  },
+  {
+   "id": "zal7/fragment1",
+   "segment": "zal7",
+   "unit": "zal7 fragment 1",
+   "path": [
+    "Załącznik nr 7 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "(uchylony)",
+   "page": 33,
+   "note": ""
+  },
+  {
+   "id": "zal8/fragment1",
+   "segment": "zal8",
+   "unit": "zal8 fragment 1",
+   "path": [
+    "Załącznik nr 8 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "(uchylony)",
+   "page": 34,
+   "note": ""
+  },
+  {
+   "id": "zal9/fragment1",
+   "segment": "zal9",
+   "unit": "zal9 fragment 1",
+   "path": [
+    "Załącznik nr 9 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "WYSOKOŚĆ WYNAGRODZENIA ZA KIEROWANIE PRAKTYKAMI\nPełniona w komisji funkcja/liczba\nosób\nProcent stawki minimalnego\nmiesięcznego wynagrodzenia\nzasadniczego profesora\nw uczelni publicznej\nWydziałowy kierownik praktyk\ndo 250 osób do 25 %\nod 251 do 500 osób do 35 %\n501 osób i powyżej do 40 %\nKierownik praktyk dla kierunku\ndo 250 osób łącznie dla kierunków do 25 %, do 28% na kier.\npraktycznym\nod 251 do 500 osób do 35 %, do 38 % na kier.\npraktycznym\n501 osób i powyżej do 40 %, do 43 % na kier.\npraktycznym",
+   "page": 35,
+   "note": ""
+  },
+  {
+   "id": "zal10/fragment1",
+   "segment": "zal10",
+   "unit": "zal10 fragment 1",
+   "path": [
+    "Załącznik nr 10 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "WYSOKOŚĆ WYNAGRODZENIA ZA UDZIAŁ W PRACACH KOMISJI\nREKRUTACYJNEJ\nPełniona w komisji funkcja/liczba\nkandydatów\nProcent stawki minimalnego\nmiesięcznego wynagrodzenia\nzasadniczego profesora\nw uczelni publicznej\nPrzewodniczący\ndo 1500 kandydatów do 30 %\nod 1501 do 4000 kandydatów do 40 %\n4001 kandydatów i powyżej do 50 %\nSekretarz\ndo 1500 kandydatów do 30 %\nod 1501 do 4000 kandydatów do 40 %\n4001 kandydatów i powyżej do 50 %\nCzłonek\ndo 1500 kandydatów do 20 %\nod 1501 do 4000 kandydatów do 30 %\n4001 kandydatów i powyżej do 40 %",
+   "page": 36,
+   "note": ""
+  },
+  {
+   "id": "zal11/fragment1",
+   "segment": "zal11",
+   "unit": "zal11 fragment 1",
+   "path": [
+    "Załącznik nr 11 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "STAWKI ZA ZAJĘCIA DYDAKTYCZNE ZREALIZOWANE W RAMACH\nGODZIN PONADWYMIAROWYCH\nStanowisko\nStawka\nza jedną godzinę obliczeniową odpowiadającą 45 minutom\nna studiach stacjonarnych na studiach niestacjonarnych\nProfesor 116,00 174,00\nProfesor\nuczelni 96,00 144,00\nAdiunkt 85,00 127,50\nAsystent,\nlektor 58,00 87,00",
+   "page": 37,
+   "note": ""
+  },
+  {
+   "id": "zal12/fragment1",
+   "segment": "zal12",
+   "unit": "zal12 fragment 1",
+   "path": [
+    "Załącznik nr 12 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "STAWKI ZA PRACĘ W GODZINACH PONADWYMIAROWYCH NA\nODPŁATNYCH STUDIACH PODYPLOMOWYCH, KURSACH I SZKOLENIACH\nStanowisko\nStawka\nza jedną godzinę obliczeniową odpowiadającą 45\nminutom\nProfesor 116,00 – 390,00\nProfesor uczelni 96,00 – 330,00\nAdiunkt 85,00 – 280,00\nAsystent, lektor 58,00 – 190,00",
+   "page": 38,
+   "note": ""
+  },
+  {
+   "id": "zal13/fragment1",
+   "segment": "zal13",
+   "unit": "zal13 fragment 1",
+   "path": [
+    "Załącznik nr 13 do Regulaminu wynagradzania pracowników"
+   ],
+   "text": "ZASADY OBLICZANIA GODZIN DYDAKTYCZNYCH OBOWIĄZUJĄCE PRZY\nUSTALANIU WYNAGRODZENIA ZA CZYNNOŚCI DYDAKTYCZNE ZWIĄZANE\nZ REALIZACJĄ PROCESU DYDAKTYCZNEGO NA ODPŁATNYCH STUDIACH\nPODYPLOMOWYCH, KURSACH I SZKOLENIACH\nLp. Czynności związane z realizacją procesu\ndydaktycznego\nZasady obliczania godzin\ndydaktycznych\n1.\nOpieka nad wykonywaniem pracy końcowej\nprzez uczestnika studiów podyplomowych,\nkursu lub szkolenia\nmax 2 godz. za jednego\nuczestnika studiów\npodyplomowych\n2. Recenzowanie pracy końcowej uczestnika\nstudiów podyplomowych, kursu lub szkolenia\nmax 0,5 godz. za\njednego uczestnika\n3. Przeprowadzenie egzaminu końcowego na\nstudiach podyplomowych, kursie lub szkoleniu\nmax 1 godz. za sześciu\negzaminowanych\nuczestników\n4.\nPrzeprowadzenie przez Centrum Języków\nObcych egzaminu z języka obcego\nniewynikającego z programu studiów wyższych\ni studiów doktoranckich oraz programu\nkształcenia w Szkole Doktorskiej Nauk\nInżynieryjno-Technicznych\nzgodnie z decyzją\nDyrektora Centrum\nJęzyków Obcych",
+   "page": 39,
+   "note": ""
+  }
+ ]
+}

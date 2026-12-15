@@ -1,0 +1,2298 @@
+{
+ "document": "dyplom-wmifs/wkzjk_procedura__postepowania_z_praca_dyplomowa",
+ "work": "dyplom-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Postępowanie z pracą dyplomową",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydanie: II Strona 1 z 6",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowelizacja: 30.04.2025",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Cel procedury",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem niniejszej procedury jest monitorowanie prawidłowego przebiegu procesu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowania oraz przeciwdziałanie naruszaniu praw autorskich przez studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przygotowujących prace dyplomowe.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zakres stosowania procedury",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura stosowana jest na Wydziale Matematyki i Fizyki Stosowanej. Podlegają jej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie prace dyplomowe przygotowane przez studentów studiów stacjonarnych drugiego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stopnia, a także, o ile przewiduje to program studiów, studentów studiów stacjonarnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pierwszego stopnia, prowadzonych na Wydziale. Procedura jest powiązana z Jednolitym",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Systemem Antyplagiatowym (JSA) i z obowiązującym na Uczelni systemem Archiwum Prac",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplomowych (APD).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Definicje",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.1. Praca – pisemna praca dyplomowa w formie elektronicznej wykonana przez studenta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów stacjonarnych prowadzonych na Wydziale, zgodnie z zasadami określonymi w",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Regulaminie studiów wyższych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.2. Wydziałowe wymagania dotyczące przygotowania pracy dyplomowej – wymagania i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zalecenia dotyczące przygotowania pracy dyplomowej, w szczególności: formy, układu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "treści, minimalnej i maksymalnej liczby stron (Załącznik nr 1 do niniejszej procedury).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.3. Wykaz dokumentów wymaganych przed przystąpieniem do obrony pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– spis dokumentów wymaganych przed obroną pracy dyplomowej wraz z informacją",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o osobie odpowiedzialnej za przygotowanie i dostarczenie danego dokumentu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(Załącznik nr 2 do niniejszej procedury).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.4. Narzędzia GenAI (Generative AI) – technologie sztucznej inteligencji do tworzenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "treści tekstowych, wizualnych i innych, z wykorzystaniem algorytmów uczenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "maszynowego. Korzystanie z narzędzi GenAI w pracy dyplomowej musi być zgodne z",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zasadami uczciwości akademickiej, a wszystkie wykorzystane narzędzia należy ujawnić",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w tabeli wykazu narzędzi GenAI dołączonej do pracy. Wykorzystanie GenAI nie może",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naruszać zasad samodzielności pracy dyplomowej i powinno ograniczać się do",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wsparcia merytorycznego oraz analitycznego, a nie do zastępowania pracy studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.5. Plagiat – przypisanie sobie autorstwa fragmentu lub innych elementów cudzego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "utworu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Postępowanie z pracą dyplomową",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydanie: II Strona 2 z 6",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowelizacja: 30.04.2025",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.6. Jednolity System Antyplagiatowy (JSA)– system wykorzystywany do sprawdzenia prac",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowych pod kątem plagiatu, stanowiący wsparcie pracy weryfikacyjnej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "promotora pracy dyplomowej.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.7. Badanie antyplagiatowe – sprawdzenie pracy dyplomowej pod kątem plagiatu z",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykorzystaniem Jednolitego Systemu Antyplagiatowego. W ramach jednego badania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "można wykonać maksymalnie trzy próby sprawdzenia pliku z pracą.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.8. Raport niejednoznaczny - raport wskazujący na możliwość dokonania przez studenta",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "manipulacji w tekście pracy mających na celu ukrycie plagiatu.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.9. Raport ogólny z badania antyplagiatowego – raport dostępny w systemie JSA lub APD",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierający dane ogólne pracy, podstawowe definicje używane w raporcie oraz",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badane statystyki i sumaryczne wskaźniki dotyczące sprawdzanej pracy.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.10. Raport szczegółowy z badania antyplagiatowego - raport dostępny w systemie JSA lub",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "APD zawierający szczegółową analizę badanych statystyk i wskaźników.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.11. Protokół kontroli samodzielności wykonania pracy - raport ogólny z badania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "antyplagiatowego z wypełnioną przez promotora sekcją wnioski.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.12. Protokół egzaminu dyplomowego - dokument sporządzany podczas obrony pracy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowej, zgodnie z obowiązującym na Uczelni wzorem, sporządzany w formie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "papierowej podczas obrony stacjonarnej, a w przypadku obrony zdalnej sporządzany",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w formie elektronicznej.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.13. Informacja o przechowywaniu pracy dyplomowej - dokument sporządzany przez",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracownika dziekanatu (zgodnie ze wzorem z Załącznika nr 2 do Zarządzenia nr 4/2021",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz), przechowywany w teczce akt osobowych studenta, informujący o",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sposobie elektronicznej archiwizacji pracy dyplomowej studenta.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Skróty",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "APD – obowiązujący na Uczelni system Archiwum Prac Dyplomowych",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "JSA – Jednolity System Antyplagiatowy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "S – student Wydziału Matematyki i Fizyki Stosowanej (autor pracy)",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P – promotor pracy dyplomowej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "R – recenzent pracy dyplomowej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PK – przewodniczący komisji egzaminacyjnej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "D – Dziekan Wydziału Matematyki i Fizyki Stosowanej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PD – pracownik dziekanatu odpowiedzialny za kierunek dyplomowania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Postępowanie z pracą dyplomową",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydanie: II Strona 3 z 6",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowelizacja: 30.04.2025",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T – termin realizacji zadania",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Odpowiedzialność",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.1. Dziekan Wydziału MiFS /D/:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− nadzór nad prawidłowym przebiegiem procesu dyplomowania,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− podjęcie działań po otrzymaniu informacji od promotora pracy dyplomowej",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o możliwości popełnienia plagiatu przez studenta,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− skierowanie pisemnego wniosku do rektora o wszczęcie postępowania",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyscyplinarnego wobec studenta podejrzanego o popełnienie plagiatu,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− poinformowanie studenta podejrzanego o popełnienie plagiatu o podjętych wobec",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niego działaniach,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− podpis wydrukowanych przez pracownika dziekanatu recenzji, wypełnionych",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zatwierdzonych uprzednio przez recenzentów pracy dyplomowej.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.2. Promotor pracy dyplomowej /P/:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− analiza tabeli wykazu narzędzi GenAI w celu oceny, czy wykorzystanie narzędzi GenAI",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie narusza zasad samodzielności wykonania pracy dyplomowej, wraz z decyzją o",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "skierowaniu pracy do systemu APD,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− akceptacja danych wprowadzonych przez studenta w systemie APD i skierowanie pliku",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z jego pracą dyplomową do sprawdzenia w systemie JSA,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− analiza raportu ogólnego i szczegółowego z badania antyplagiatowego,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− zlecenie studentowi usunięcia manipulacji w tekście pracy dyplomowej (w przypadku",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "gdy raport z badania antyplagiatowego jest niejednoznaczny),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− akceptacja raportu ogólnego z badania antyplagiatowego oraz podjęcie decyzji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o dopuszczeniu lub niedopuszczeniu pracy do obrony,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− poinformowanie studenta o podejrzeniu popełnienia przez niego plagiatu (jeśli takie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podejrzenie zaistnieje) oraz poinformowanie o tym dziekana,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− złożenie w dziekanacie wydrukowanego i podpisanego protokołu kontroli",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "samodzielności wykonania pracy,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− skierowanie pracy do recenzji i wypełnienie recenzji w systemie APD,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− dopuszczenie pracy do obrony w systemie APD.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.3. Student /S/:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− przygotowanie elektronicznej wersji pisemnej pracy dyplomowej zgodnie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z wydziałowymi wymaganiami dotyczącymi pracy dyplomowej,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Postępowanie z pracą dyplomową",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydanie: II Strona 4 z 6",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowelizacja: 30.04.2025",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− wprowadzenie danych dotyczących pracy oraz umieszczenie pliku z pracą w systemie",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "APD,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− usunięcie (na polecenie promotora pracy dyplomowej) manipulacji w tekście pracy",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "utrudniających badanie antyplagiatowe i ponowne umieszczenie pliku z pracą",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w systemie APD,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− dostarczenie dokumentów wymaganych przed przystąpieniem do obrony pracy",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zgodnie z wykazem z Załącznika nr 2).",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.4. Pracownik Dziekanatu /PD/:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− wydruk zatwierdzonych recenzji z systemu APD,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− sprawdzenie kompletności dokumentacji wymaganej do obrony pracy dyplomowej,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− sporządzenie i umieszczenie w teczce akt osobowych studenta informacji",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o przechowywaniu pracy dyplomowej (pod warunkiem, że egzamin dyplomowy",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakończył się wynikiem pozytywnym).",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.5. Recenzent /R/:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− wypełnienie i zatwierdzenie recenzji w systemie APD.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5.6. Przewodniczący Komisji Egzaminacyjnej /PK/:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "− Nadzór nad prawidłowym przebiegiem obrony pracy dyplomowej.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Sposób postępowania",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "S Przygotowanie pracy w formie elektronicznej zgodnie z wydziałowymi wymaganiami (Załącznik nr 1)",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Raport",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jest niejednoznaczny",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tak",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wprowadzenie danych dotyczących pracy i umieszczenie pliku (pdf/docx) z pracą w systemie APD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgodnie z instrukcją dla studenta w systemie APD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: 10 dni przed planowanym terminem obrony",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: 21 dni przed planowanym terminem obrony",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "S",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P Akceptacja danych w systemie APD i skierowanie pliku z pracą do sprawdzenia w systemie JSA",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Analiza raportu ogólnego i szczegółowego z badania antyplagiatowego",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(za pośrednictwem APD lub bezpośrednio w JSA)",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: 2 dni robocze",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tak",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skierowanie pracy do recenzji w",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "systemie APD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: 1 dzień roboczy",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poinformowanie studenta oraz",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dziekana o podejrzeniu popełnienia",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plagiatu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "D",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skierowanie do rektora",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pisemnego wniosku o wszczęcie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "postępowania dyscyplinarnego",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wobec studenta podejrzanego o",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "popełnienie plagiatu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "R",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wypełnienie i",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zatwierdzenie recenzji",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w systemie APD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: co najmniej 2 dni",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przed obroną",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zlecenie Studentowi usunięcie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "manipulacji w tekście",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i ponowne umieszczenie pliku z",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracą w systemie APD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "S",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "R",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PK",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy oraz",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sporządzenie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "protokołu egzaminu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomowego",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akceptacja raportu z badania antyplagiatowego (za pośrednictwem APD lub bezpośrednio w JSA)",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: 3 dni robocze",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Złożenie w dziekanacie podpisanego protokołu kontroli samodzielności wykonania pracy",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "T: 3 dni robocze",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Plagiat",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "P",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dopuszczenie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracy do",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obrony w",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "systemie APD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydruk recenzji oraz",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawdzenie kompletności",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokumentacji wymaganej",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do przeprowadzenia",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obrony",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PD",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uzupełnienie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokumentacji o",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację o",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przechowywaniu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracy",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Postępowanie z pracą dyplomową",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydanie: II Strona 6 z 6",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nowelizacja: 30.04.2025",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Dokumenty związane",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7.1. Ustawa Prawo o szkolnictwie wyższym i nauce z dnia 20 lipca 2018 r. (Dz. U. z 2024 r.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poz. 1571 z późn. zm.).",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7.2. Regulamin studiów wyższych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązujący od 1.10.2021 z późn. zm.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7.3. Zarządzenie nr 4/2021 Rektora PRz z dn. 12 stycznia 2021 r. w sprawie zasad i trybu",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykonania oraz archiwizacji prac dyplomowych na Politechnice Rzeszowskiej z późn.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zm.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7.4. Zarządzenie nr 122/2020 Rektora Politechniki Rzeszowskiej z dn. 8 grudnia 2020 r.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w sprawie aktualizacji Uczelnianego Systemu Zapewniania Jakości Kształcenia z późn.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zm.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Wykaz dokumentów roboczych",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8.1. Wydziałowe wymagania dotyczące przygotowania pracy dyplomowej (Załącznik nr 1).",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8.2. Wykaz dokumentów wymaganych przed przystąpieniem do obrony pracy dyplomowej",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(Załącznik nr 2).",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Rozdzielnik",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "D, P, PD, R, S",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Postępowanie z pracą dyplomową\nWydanie: II Strona 1 z 6\nNowelizacja: 30.04.2025\n1. Cel procedury\nCelem niniejszej procedury jest monitorowanie prawidłowego przebiegu procesu\ndyplomowania oraz przeciwdziałanie naruszaniu praw autorskich przez studentów\nprzygotowujących prace dyplomowe.\n2. Zakres stosowania procedury\nProcedura stosowana jest na Wydziale Matematyki i Fizyki Stosowanej. Podlegają jej\nwszystkie prace dyplomowe przygotowane przez studentów studiów stacjonarnych drugiego\nstopnia, a także, o ile przewiduje to program studiów, studentów studiów stacjonarnych\npierwszego stopnia, prowadzonych na Wydziale. Procedura jest powiązana z Jednolitym\nSystemem Antyplagiatowym (JSA) i z obowiązującym na Uczelni systemem Archiwum Prac\nDyplomowych (APD).\n3. Definicje\n3.1. Praca – pisemna praca dyplomowa w formie elektronicznej wykonana przez studenta\nstudiów stacjonarnych prowadzonych na Wydziale, zgodnie z zasadami określonymi w\nRegulaminie studiów wyższych.\n3.2. Wydziałowe wymagania dotyczące przygotowania pracy dyplomowej – wymagania i\nzalecenia dotyczące przygotowania pracy dyplomowej, w szczególności: formy, układu",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "treści, minimalnej i maksymalnej liczby stron (Załącznik nr 1 do niniejszej procedury).\n3.3. Wykaz dokumentów wymaganych przed przystąpieniem do obrony pracy dyplomowej\n– spis dokumentów wymaganych przed obroną pracy dyplomowej wraz z informacją\no osobie odpowiedzialnej za przygotowanie i dostarczenie danego dokumentu\n(Załącznik nr 2 do niniejszej procedury).\n3.4. Narzędzia GenAI (Generative AI) – technologie sztucznej inteligencji do tworzenia\ntreści tekstowych, wizualnych i innych, z wykorzystaniem algorytmów uczenia\nmaszynowego. Korzystanie z narzędzi GenAI w pracy dyplomowej musi być zgodne z\nzasadami uczciwości akademickiej, a wszystkie wykorzystane narzędzia należy ujawnić\nw tabeli wykazu narzędzi GenAI dołączonej do pracy. Wykorzystanie GenAI nie może\nnaruszać zasad samodzielności pracy dyplomowej i powinno ograniczać się do\nwsparcia merytorycznego oraz analitycznego, a nie do zastępowania pracy studenta.\n3.5. Plagiat – przypisanie sobie autorstwa fragmentu lub innych elementów cudzego\nutworu.\nPostępowanie z pracą dyplomową\nWydanie: II Strona 2 z 6\nNowelizacja: 30.04.2025\n3.6. Jednolity System Antyplagiatowy (JSA)– system wykorzystywany do sprawdzenia prac",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "dyplomowych pod kątem plagiatu, stanowiący wsparcie pracy weryfikacyjnej\npromotora pracy dyplomowej.\n3.7. Badanie antyplagiatowe – sprawdzenie pracy dyplomowej pod kątem plagiatu z\nwykorzystaniem Jednolitego Systemu Antyplagiatowego. W ramach jednego badania\nmożna wykonać maksymalnie trzy próby sprawdzenia pliku z pracą.\n3.8. Raport niejednoznaczny - raport wskazujący na możliwość dokonania przez studenta\nmanipulacji w tekście pracy mających na celu ukrycie plagiatu.\n3.9. Raport ogólny z badania antyplagiatowego – raport dostępny w systemie JSA lub APD\nzawierający dane ogólne pracy, podstawowe definicje używane w raporcie oraz\nbadane statystyki i sumaryczne wskaźniki dotyczące sprawdzanej pracy.\n3.10. Raport szczegółowy z badania antyplagiatowego - raport dostępny w systemie JSA lub\nAPD zawierający szczegółową analizę badanych statystyk i wskaźników.\n3.11. Protokół kontroli samodzielności wykonania pracy - raport ogólny z badania\nantyplagiatowego z wypełnioną przez promotora sekcją wnioski.\n3.12. Protokół egzaminu dyplomowego - dokument sporządzany podczas obrony pracy\ndyplomowej, zgodnie z obowiązującym na Uczelni wzorem, sporządzany w formie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "papierowej podczas obrony stacjonarnej, a w przypadku obrony zdalnej sporządzany\nw formie elektronicznej.\n3.13. Informacja o przechowywaniu pracy dyplomowej - dokument sporządzany przez\npracownika dziekanatu (zgodnie ze wzorem z Załącznika nr 2 do Zarządzenia nr 4/2021\nRektora PRz), przechowywany w teczce akt osobowych studenta, informujący o\nsposobie elektronicznej archiwizacji pracy dyplomowej studenta.\n4. Skróty\nAPD – obowiązujący na Uczelni system Archiwum Prac Dyplomowych\nJSA – Jednolity System Antyplagiatowy\nS – student Wydziału Matematyki i Fizyki Stosowanej (autor pracy)\nP – promotor pracy dyplomowej\nR – recenzent pracy dyplomowej\nPK – przewodniczący komisji egzaminacyjnej\nD – Dziekan Wydziału Matematyki i Fizyki Stosowanej\nPD – pracownik dziekanatu odpowiedzialny za kierunek dyplomowania\nPostępowanie z pracą dyplomową\nWydanie: II Strona 3 z 6\nNowelizacja: 30.04.2025\nT – termin realizacji zadania\n5. Odpowiedzialność\n5.1. Dziekan Wydziału MiFS /D/:\n− nadzór nad prawidłowym przebiegiem procesu dyplomowania,\n− podjęcie działań po otrzymaniu informacji od promotora pracy dyplomowej\no możliwości popełnienia plagiatu przez studenta,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "− skierowanie pisemnego wniosku do rektora o wszczęcie postępowania\ndyscyplinarnego wobec studenta podejrzanego o popełnienie plagiatu,\n− poinformowanie studenta podejrzanego o popełnienie plagiatu o podjętych wobec\nniego działaniach,\n− podpis wydrukowanych przez pracownika dziekanatu recenzji, wypełnionych\ni zatwierdzonych uprzednio przez recenzentów pracy dyplomowej.\n5.2. Promotor pracy dyplomowej /P/:\n− analiza tabeli wykazu narzędzi GenAI w celu oceny, czy wykorzystanie narzędzi GenAI\nnie narusza zasad samodzielności wykonania pracy dyplomowej, wraz z decyzją o\nskierowaniu pracy do systemu APD,\n− akceptacja danych wprowadzonych przez studenta w systemie APD i skierowanie pliku\nz jego pracą dyplomową do sprawdzenia w systemie JSA,\n− analiza raportu ogólnego i szczegółowego z badania antyplagiatowego,\n− zlecenie studentowi usunięcia manipulacji w tekście pracy dyplomowej (w przypadku\ngdy raport z badania antyplagiatowego jest niejednoznaczny),\n− akceptacja raportu ogólnego z badania antyplagiatowego oraz podjęcie decyzji\no dopuszczeniu lub niedopuszczeniu pracy do obrony,\n− poinformowanie studenta o podejrzeniu popełnienia przez niego plagiatu (jeśli takie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "podejrzenie zaistnieje) oraz poinformowanie o tym dziekana,\n− złożenie w dziekanacie wydrukowanego i podpisanego protokołu kontroli\nsamodzielności wykonania pracy,\n− skierowanie pracy do recenzji i wypełnienie recenzji w systemie APD,\n− dopuszczenie pracy do obrony w systemie APD.\n5.3. Student /S/:\n− przygotowanie elektronicznej wersji pisemnej pracy dyplomowej zgodnie\nz wydziałowymi wymaganiami dotyczącymi pracy dyplomowej,\nPostępowanie z pracą dyplomową\nWydanie: II Strona 4 z 6\nNowelizacja: 30.04.2025\n− wprowadzenie danych dotyczących pracy oraz umieszczenie pliku z pracą w systemie\nAPD,\n− usunięcie (na polecenie promotora pracy dyplomowej) manipulacji w tekście pracy\nutrudniających badanie antyplagiatowe i ponowne umieszczenie pliku z pracą\nw systemie APD,\n− dostarczenie dokumentów wymaganych przed przystąpieniem do obrony pracy\n(zgodnie z wykazem z Załącznika nr 2).\n5.4. Pracownik Dziekanatu /PD/:\n− wydruk zatwierdzonych recenzji z systemu APD,\n− sprawdzenie kompletności dokumentacji wymaganej do obrony pracy dyplomowej,\n− sporządzenie i umieszczenie w teczce akt osobowych studenta informacji\no przechowywaniu pracy dyplomowej (pod warunkiem, że egzamin dyplomowy",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "zakończył się wynikiem pozytywnym).\n5.5. Recenzent /R/:\n− wypełnienie i zatwierdzenie recenzji w systemie APD.\n5.6. Przewodniczący Komisji Egzaminacyjnej /PK/:\n− Nadzór nad prawidłowym przebiegiem obrony pracy dyplomowej.\n6. Sposób postępowania\nS Przygotowanie pracy w formie elektronicznej zgodnie z wydziałowymi wymaganiami (Załącznik nr 1)\nRaport\njest niejednoznaczny\nTak\nNie\nWprowadzenie danych dotyczących pracy i umieszczenie pliku (pdf/docx) z pracą w systemie APD\nzgodnie z instrukcją dla studenta w systemie APD\nT: 10 dni przed planowanym terminem obrony\nT: 21 dni przed planowanym terminem obrony\nS\nP Akceptacja danych w systemie APD i skierowanie pliku z pracą do sprawdzenia w systemie JSA\nAnaliza raportu ogólnego i szczegółowego z badania antyplagiatowego\n(za pośrednictwem APD lub bezpośrednio w JSA)\nT: 2 dni robocze\nP\nTak\nP\nSkierowanie pracy do recenzji w\nsystemie APD\nT: 1 dzień roboczy\nNie\nP\nPoinformowanie studenta oraz\ndziekana o podejrzeniu popełnienia\nplagiatu\nD\nSkierowanie do rektora\npisemnego wniosku o wszczęcie\npostępowania dyscyplinarnego\nwobec studenta podejrzanego o\npopełnienie plagiatu\nR\nWypełnienie i\nzatwierdzenie recenzji\nw systemie APD\nT: co najmniej 2 dni",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "przed obroną\nP\nZlecenie Studentowi usunięcie\nmanipulacji w tekście\ni ponowne umieszczenie pliku z\npracą w systemie APD\nS\nP\nR\nPK\nObrona pracy oraz\nsporządzenie\nprotokołu egzaminu\ndyplomowego\nAkceptacja raportu z badania antyplagiatowego (za pośrednictwem APD lub bezpośrednio w JSA)\nT: 3 dni robocze\nP\nZłożenie w dziekanacie podpisanego protokołu kontroli samodzielności wykonania pracy\nT: 3 dni robocze\nP\nPlagiat\nP\nDopuszczenie\npracy do\nobrony w\nsystemie APD\nPD\nWydruk recenzji oraz\nsprawdzenie kompletności\ndokumentacji wymaganej\ndo przeprowadzenia\nobrony\nPD\nUzupełnienie\ndokumentacji o\ninformację o\nprzechowywaniu\npracy\nPostępowanie z pracą dyplomową\nWydanie: II Strona 6 z 6\nNowelizacja: 30.04.2025\n7. Dokumenty związane\n7.1. Ustawa Prawo o szkolnictwie wyższym i nauce z dnia 20 lipca 2018 r. (Dz. U. z 2024 r.\npoz. 1571 z późn. zm.).\n7.2. Regulamin studiów wyższych na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nobowiązujący od 1.10.2021 z późn. zm.\n7.3. Zarządzenie nr 4/2021 Rektora PRz z dn. 12 stycznia 2021 r. w sprawie zasad i trybu\nwykonania oraz archiwizacji prac dyplomowych na Politechnice Rzeszowskiej z późn.\nzm.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "7.4. Zarządzenie nr 122/2020 Rektora Politechniki Rzeszowskiej z dn. 8 grudnia 2020 r.\nw sprawie aktualizacji Uczelnianego Systemu Zapewniania Jakości Kształcenia z późn.\nzm.\n8. Wykaz dokumentów roboczych\n8.1. Wydziałowe wymagania dotyczące przygotowania pracy dyplomowej (Załącznik nr 1).\n8.2. Wykaz dokumentów wymaganych przed przystąpieniem do obrony pracy dyplomowej\n(Załącznik nr 2).\n9. Rozdzielnik\nD, P, PD, R, S",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Z których przedmiotów są egzaminy w tym semestrze i ile kosztuje powtarzanie Statystyki wielowymiarowej?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\", \"okres\": \"teraz\"}, {\"co\": \"oplata\", \"przedmiot\": \"statystyki wielowymiarowej\"}]}", "prompt_tokens": 6531, "completion_tokens": 102, "finish_reason": "stop"}

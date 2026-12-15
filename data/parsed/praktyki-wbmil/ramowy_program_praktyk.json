@@ -1,0 +1,305 @@
+{
+ "document": "praktyki-wbmil/ramowy_program_praktyk",
+ "work": "praktyki-wbmil",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM PRAKTYK",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYDZIAŁU BUDOWY MASZYN I LOTNICTWA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zatwierdzony przez Radę Wydziału dnia 14 stycznia 2009 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. CEL PRAKTYK",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki programowe mają na celu poznanie specyfiki pracy na róŜnych stanowiskach, w",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "róŜnych branŜach merytorycznie związanych z kierunkiem studiów, wykształcenie umiejętności",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktycznego zastosowania wiedzy teoretycznej zdobytej na studiach (integracja wiedzy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "teoretycznej z praktyką), poznanie praktycznych zagadnień związanych z pracą na stanowiskach",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgodnych z wybraną specjalnością, poznanie własnych moŜliwości na rynku pracy oraz nawiązanie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kontaktów zawodowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. PROGRAM PRAKTYK",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakres tematyczny praktyki programowej dla studentów Wydziału Budowy Maszyn",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i Lotnictwa powinien obejmować następujące zagadnienia:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. InstruktaŜ z przepisów bhp i ppoŜ. obowiązujących na terenie przedsiębiorstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Struktura produkcyjna, organizacyjna i informacyjna przedsiębiorstwa.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Procesy i urządzenia technologiczne w procesie produkcyjnym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Systemy nadzoru procesów technologicznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Systemy zarządzania i kontroli jakości.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Systemy transportu i logistyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Technologie informatyczne w przedsiębiorstwie (w tym systemy CAx).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Dokumentacja techniczna i obieg dokumentów w przedsiębiorstwie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PowyŜszy ramowy program praktyk moŜe podlegać zmianom w zaleŜności od specyfiki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "firmy przyjmującej studentów na praktyki, w zakresie zgodnym z danym kierunkiem kształcenia i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "specjalnością. Szczegółowy program praktyk ustala w porozumieniu z zakładem pracy i opiekunem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk wydziałowy kierownik praktyk studenckich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "RAMOWY PROGRAM PRAKTYK\ndla studentów\nWYDZIAŁU BUDOWY MASZYN I LOTNICTWA\nzatwierdzony przez Radę Wydziału dnia 14 stycznia 2009 r.\n1. CEL PRAKTYK\nPraktyki programowe mają na celu poznanie specyfiki pracy na róŜnych stanowiskach, w\nróŜnych branŜach merytorycznie związanych z kierunkiem studiów, wykształcenie umiejętności\npraktycznego zastosowania wiedzy teoretycznej zdobytej na studiach (integracja wiedzy\nteoretycznej z praktyką), poznanie praktycznych zagadnień związanych z pracą na stanowiskach\nzgodnych z wybraną specjalnością, poznanie własnych moŜliwości na rynku pracy oraz nawiązanie\nkontaktów zawodowych.\n2. PROGRAM PRAKTYK\nZakres tematyczny praktyki programowej dla studentów Wydziału Budowy Maszyn\ni Lotnictwa powinien obejmować następujące zagadnienia:\n1. InstruktaŜ z przepisów bhp i ppoŜ. obowiązujących na terenie przedsiębiorstwa.\n2. Struktura produkcyjna, organizacyjna i informacyjna przedsiębiorstwa.\n3. Procesy i urządzenia technologiczne w procesie produkcyjnym.\n4. Systemy nadzoru procesów technologicznych.\n5. Systemy zarządzania i kontroli jakości.\n6. Systemy transportu i logistyki.\n7. Technologie informatyczne w przedsiębiorstwie (w tym systemy CAx).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "8. Dokumentacja techniczna i obieg dokumentów w przedsiębiorstwie.\nPowyŜszy ramowy program praktyk moŜe podlegać zmianom w zaleŜności od specyfiki\nfirmy przyjmującej studentów na praktyki, w zakresie zgodnym z danym kierunkiem kształcenia i\nspecjalnością. Szczegółowy program praktyk ustala w porozumieniu z zakładem pracy i opiekunem\npraktyk wydziałowy kierownik praktyk studenckich.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

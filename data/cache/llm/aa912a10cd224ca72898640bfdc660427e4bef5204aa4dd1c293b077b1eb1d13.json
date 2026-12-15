@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma osoba na 1. semestrze kierunku Geodezja?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"kierunek\": \"geodezji\", \"semestr\": 1}]}", "prompt_tokens": 7029, "completion_tokens": 73, "finish_reason": "stop"}

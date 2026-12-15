@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile punktów trzeba zdobyć, aby zaliczyć egzamin lektoratowy na poziomie B2?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przepisy\", \"pytanie\": \"Ile punktów trzeba zdobyć, żeby zaliczyć egzamin lektoratowy na poziomie B2?\"}]}", "prompt_tokens": 7105, "completion_tokens": 110, "finish_reason": "stop"}

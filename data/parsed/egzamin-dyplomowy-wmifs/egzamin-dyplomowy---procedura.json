@@ -1,0 +1,254 @@
+{
+ "document": "egzamin-dyplomowy-wmifs/egzamin-dyplomowy---procedura",
+ "work": "egzamin-dyplomowy-wmifs",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy - procedura",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Decyzja Dziekana Wydziału Matematyki i Fizyki Stosowanej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w sprawie ustalenia zasad przeprowadzania egzaminu dyplomowego na studiach pierwszego i drugiego stopnia na Wydziale Matematyki i Fizyki Stosowanej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekan Wydziału Matematyki i Fizyki Stosowanej określa następujące zasady przeprowadzania egzaminu dyplomowego na studiach pierwszego i drugiego stopnia na Wydziale Matematyki i Fizyki Stosowanej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin dyplomowy obejmuje:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "weryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu kształcenia (zwaną krótko weryfikacją),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obronę pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu przeprowadza się według następujących zasad:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekan ustala dwa terminy przeprowadzenia weryfikacji i ogłasza je na stronie internetowej Wydziału, przy czym weryfikacja i obrona pracy dyplomowej mogą odbywać się w różnych terminach.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Każdy student zapisuje się we właściwym dziekanacie na jeden z dwóch ustalonych terminów weryfikacji nie później niż na 7 dni przed tym terminem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikacja jest przeprowadzana w formie egzaminu pisemnego przez Wydziałową Komisję Egzaminacyjną powoływaną przez Dziekana.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci zgłaszają się na weryfikację z ważnym dokumentem tożsamości.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podczas weryfikacji jeden ze studentów losuje zestaw złożony z trzech pytań z listy zagadnień podanych do wiadomości studentów na stronie internetowej Wydziału. Każdy ze zdających studentów z wylosowanego zestawu trzech pytań wybiera dwa pytania i odpowiada na nie pisemnie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W razie konieczności członkowie Wydziałowej Komisji Egzaminacyjnej uściślają zakres wymaganej odpowiedzi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W ciągu trzech dni roboczych od dnia przeprowadzenia weryfikacji Wydziałowa Komisja Egzaminacyjna sporządza protokół i ogłasza wyniki weryfikacji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po ogłoszeniu wyników weryfikacji, jeżeli jest taka konieczność, Dziekan ustala termin weryfikacji poprawkowej dla studentów, którzy nie zaliczyli weryfikacji w pierwszym terminie lub nie uczestniczyli w weryfikacji z uzasadnionego powodu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Obrona pracy dyplomowej obejmuje krótką (do 10 minut) prezentację tej pracy przez studenta oraz odpowiedzi studenta na dwa pytania z zakresu pracy dyplomowej zadane przez członków komisji egzaminacyjnej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku konieczności przeprowadzenia egzaminu dyplomowego w formie zdalnej stosuje się Procedurę zdalnego egzaminu dyplomowego obowiązującą na WMiFS.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W sprawach nieuregulowanych ww. zasadami decyzje podejmuje Dziekan.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Egzamin dyplomowy - procedura\nDecyzja Dziekana Wydziału Matematyki i Fizyki Stosowanej\nPolitechniki Rzeszowskiej im. Ignacego Łukasiewicza\nw sprawie ustalenia zasad przeprowadzania egzaminu dyplomowego na studiach pierwszego i drugiego stopnia na Wydziale Matematyki i Fizyki Stosowanej\nDziekan Wydziału Matematyki i Fizyki Stosowanej określa następujące zasady przeprowadzania egzaminu dyplomowego na studiach pierwszego i drugiego stopnia na Wydziale Matematyki i Fizyki Stosowanej.\nEgzamin dyplomowy obejmuje:\nweryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu kształcenia (zwaną krótko weryfikacją),\nobronę pracy dyplomowej.\nWeryfikację efektów uczenia się osiągniętych podczas studiów na danym kierunku, poziomie i profilu przeprowadza się według następujących zasad:\nDziekan ustala dwa terminy przeprowadzenia weryfikacji i ogłasza je na stronie internetowej Wydziału, przy czym weryfikacja i obrona pracy dyplomowej mogą odbywać się w różnych terminach.\nKażdy student zapisuje się we właściwym dziekanacie na jeden z dwóch ustalonych terminów weryfikacji nie później niż na 7 dni przed tym terminem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Weryfikacja jest przeprowadzana w formie egzaminu pisemnego przez Wydziałową Komisję Egzaminacyjną powoływaną przez Dziekana.\nStudenci zgłaszają się na weryfikację z ważnym dokumentem tożsamości.\nPodczas weryfikacji jeden ze studentów losuje zestaw złożony z trzech pytań z listy zagadnień podanych do wiadomości studentów na stronie internetowej Wydziału. Każdy ze zdających studentów z wylosowanego zestawu trzech pytań wybiera dwa pytania i odpowiada na nie pisemnie.\nW razie konieczności członkowie Wydziałowej Komisji Egzaminacyjnej uściślają zakres wymaganej odpowiedzi.\nW ciągu trzech dni roboczych od dnia przeprowadzenia weryfikacji Wydziałowa Komisja Egzaminacyjna sporządza protokół i ogłasza wyniki weryfikacji.\nPo ogłoszeniu wyników weryfikacji, jeżeli jest taka konieczność, Dziekan ustala termin weryfikacji poprawkowej dla studentów, którzy nie zaliczyli weryfikacji w pierwszym terminie lub nie uczestniczyli w weryfikacji z uzasadnionego powodu.\nObrona pracy dyplomowej obejmuje krótką (do 10 minut) prezentację tej pracy przez studenta oraz odpowiedzi studenta na dwa pytania z zakresu pracy dyplomowej zadane przez członków komisji egzaminacyjnej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "W przypadku konieczności przeprowadzenia egzaminu dyplomowego w formie zdalnej stosuje się Procedurę zdalnego egzaminu dyplomowego obowiązującą na WMiFS.\nW sprawach nieuregulowanych ww. zasadami decyzje podejmuje Dziekan.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

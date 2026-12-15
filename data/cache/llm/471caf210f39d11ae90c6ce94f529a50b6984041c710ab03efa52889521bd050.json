@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Na jakim kierunku na Politechnice Rzeszowskiej jest przedmiot lub zajęcia związane z Dockerem?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"Docker\"}]}", "prompt_tokens": 7009, "completion_tokens": 75, "finish_reason": "stop"}

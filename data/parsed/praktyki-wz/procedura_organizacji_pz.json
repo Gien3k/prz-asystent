@@ -1,0 +1,4359 @@
+{
+ "document": "praktyki-wz/procedura_organizacji_pz",
+ "work": "praktyki-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura organizacji i ewaluacji praktyk zawodowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowanych przez studentów kierunku logistyka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na Wydziale Zarządzania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Wewnętrzne akty normatywne i inne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzenie nr 2/2024 Rektora zmieniające zarządzenie nr 39/2021 Rektora Politechniki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej im. Ignacego Łukasiewicza z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i zaliczania praktyk zawodowych dla studentów Politechniki Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Cel procedury",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem procedury jest zapewnienie rzetelnej organizacji i wieloaspektowej ewaluacji praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowych z uwzględnieniem: oceny opiekunów praktyk, kierownika praktyk na kierunku",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "logistyka, infrastruktury i wyposażenia miejsc praktyk, programu praktyk, hospitacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizowanych przez studentów praktyk, szczegółowej oceny studenta dokonywanej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zarówno przez opiekuna praktyk jak i kierownika praktyk dla kierunku logistyka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Zakres procedury",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.1. Zasady organizacji praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady organizacji praktyk zawarte są w Zarządzeniu Rektora nr 2/2024 Rektora",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zmieniającym zarządzenie nr 39/2021 Rektora Politechniki Rzeszowskiej im. Ignacego",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Łukasiewicza z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji i zaliczania praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowych dla studentów Politechniki Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dodatkowo dla kierunku logistyka wprowadza się kryteria oceny miejsca odbywania praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(Załącznik 1).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.2. Weryfikacja stopnia osiągnięcia efektów uczenia się na przedmiocie praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowe",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proces weryfikacji stopnia osiągnięcia efektów uczenia się na przedmiocie praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowe przebiega dwuetapowo. W pierwszym etapie zastosowanie ma § 8 Załącznika nr",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 do Zarządzenia nr 2/2024 Rektora PRz z dnia 9 stycznia 2024 r. W etapie drugim",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wprowadza się szczegółowe kryteria oceniania dotyczące weryfikacji osiągnięcia przez",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenta efektów kształcenia określonych dla przedmiotu praktyka zawodowa. Ocena",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dokonywana jest przez kierownika praktyk dla kierunku logistyka (ocena X) zgodnie z",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "formularzem zawartym w Załączniku 2 i opiekuna praktyk (ocena Y) zgodnie z formularzem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawartym w Załączniku 3. Ocena końcowa wystawiana jest na podstawie średniej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "arytmetycznej dwóch ocen X i Y zgodnie z tabelą zawartą w § 53 pkt. 5 Regulaminu studiów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyższych Politechniki Rzeszowskiej. Warunkiem przeprowadzenia drugiego etapu oceny jest",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "spełnienie wszystkich wymagań z etapu pierwszego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3.3. Ewaluacja praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ewaluacja praktyk zawodowych na kierunku logistyka powinna być przeprowadzana w",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "następujących obszarach:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• ocena programu praktyk;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• ocena kierownika praktyk dla kierunku logistyka, ocena opiekuna praktyk, ocena",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miejsca odbywania praktyk;",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• hospitacja praktyk zawodowych.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena programu praktyk:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Ocena programu praktyk dokonywana jest w oparciu o zebrane opinie od",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opiekunów praktyk w miejscu ich odbywania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Ustala się próg liczby opiekunów praktyk, których opinia na temat programu praktyk",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zostanie zasięgnięta na 10% z całkowitej liczby opiekunów praktyk realizowanych na",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunku logistyka w ramach danego roku akademickiego.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Do wytypowanych opiekunów praktyk rozsyłany jest przez kierownika praktyk dla",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunku logistyka e-mail z prośbą o wyrażenie opinii na temat programu praktyk",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla kierunku logistyka.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Dopuszczalne jest zbieranie opinii nt. programu praktyk na podstawie rozmów",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telefonicznych (lub z wykorzystaniem innych technik komunikacji), z których",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownik praktyk sporządza odpowiednią notatkę.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Na podstawie zebranych opinii kierownik praktyk dla kierunku logistyka sporządza w",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ciągu 4 tygodni od zakończenia roku akademickiego sprawozdanie, w którym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedstawia opinie i propozycje zmian zgłoszone przez opiekunów praktyk wraz z",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ewentualnym projektem nowego programu praktyk. Sporządzone sprawozdanie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przekazuje wydziałowemu kierownikowi praktyk, który z kolei kieruje sprawozdanie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do Wydziałowej Komisji ds. Zapewnienia Jakości Kształcenia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Po uzyskaniu pozytywnej opinii Wydziałowej Komisji ds. Zapewnienia Jakości",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kształcenia wydziałowy kierownik praktyk zatwierdza nowy program praktyk dla",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunku logistyka.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena kierownika praktyk dla kierunku logistyka, opiekuna praktyk oraz miejsca odbywania",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Ocena jest przeprowadzana w oparciu o anonimową ankietę oceny kierownika",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk dla kierunku logistyka i opiekuna praktyk (Załącznik 4) oraz anonimową",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ankietę oceny miejsca odbywania praktyk (Załącznik 5).",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Za opracowanie wyników ankiet odpowiedzialny jest wydziałowy kierownik praktyk.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Zebrane wyniki powinny być zawarte w rocznym sprawozdaniu przekazywanym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez wydziałowego kierownika praktyk do Wydziałowej Komisji ds. Zapewnienia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jakości Kształcenia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Wydziałowa Komisja ds. Zapewnienia Jakości Kształcenia po zapoznaniu się ze",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawozdaniem zobowiązana jest do przekazania wydziałowemu kierownikowi",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk ewentualnych zaleceń projakościowych.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Hospitacje praktyk zawodowych:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Nadzór nad realizacją hospitacji praktyk zawodowych sprawuje wydziałowy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownik praktyk.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Praktyki zawodowe jako przedmiot realizowany w toku studiów podlegają hospitacji",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w okresie rocznym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Ustala się próg liczby przeprowadzonych hospitacji na 10% osób realizujących",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedmiot praktyka zawodowa na danym kierunku i formie studiów.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Lista studentów i realizowanych przez nich praktyk wytypowanych do hospitacji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "generowana jest w sposób losowy.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Student i opiekun praktyk są informowani o fakcie hospitacji praktyki po",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozpoczęciu praktyki zgodnie z terminem zadeklarowanym w umowie o realizacji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Hospitacje praktyk zawodowych przeprowadza kierownik praktyk dla kierunku",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "logistyka.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Hospitacja przeprowadzana jest w formie zdalnej (rozmowa telefoniczna lub inne",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "techniki komunikacji).",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. W czasie hospitacji pozyskiwane i weryfikowane są informacje dotyczące:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• realizacji praktyki zgodnie z harmonogramem;",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• możliwości osiągnięcia zakładanych dla praktyki efektów uczenia się;",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• oceny zaangażowania studenta odbywającego praktykę.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Z przeprowadzonej hospitacji kierownik praktyk dla kierunku logistyka sporządza",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "protokół hospitacji (Załącznik 6) i wysyła go drogą elektroniczną na uczelnianą",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "skrzynkę pocztową studenta. Student zobligowany jest wydrukować protokół, złożyć",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podpis na protokole, uzyskać podpis i pieczęć organizacji, w której realizuje praktyki",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oraz dostarczyć protokół kierownikowi praktyk dla kierunku logistyka.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Roczne sprawozdanie z procesu hospitacji dotyczące danego roku akademickiego,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przygotowane przez wydziałowego kierownika praktyk przekazywane jest do",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowej Komisji ds. Zapewnienia Jakości Kształcenia najpóźniej w ciągu 4",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tygodni od zakończenia roku akademickiego.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowa Komisja ds. Zapewnienia Jakości Kształcenia uwzględnia wyniki ankietyzacji i",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "hospitacji podczas opracowania raportu z oceny programu studiów.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formularz oceny miejsca odbywania praktyk",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: logistyka",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię i nazwisko Nr indeksu Rok studiów",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pieczęć ocenianej organizacji",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Kryterium oceny Punkty Otrzymane",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punkty",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy organizacja była wybierana jako miejsce odbywania",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyk studenckich?",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tak, wielokrotnie 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pierwszy raz wybrana 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Wykształcenie personelu.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": ">50% z wyższym wykształceniem 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "<50% z wyższym wykształceniem 1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyłącznie średnie wykształcenie 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 Średni staż pracy personelu.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powyżej 5 lat 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "od 3 do 5 lat 1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poniżej 3 lat 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 Doświadczenie personelu w pracy ze studentami.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powyżej 5 lat 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "od 3 do 5 lat 1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poniżej 3 lat 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 Jaki jest główny przedmiot działalności organizacji?1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "handlowy 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "transportowy 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "produkcyjny 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "usługowy 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inny 1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy charakter i zakres działalności organizacji umożliwia",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizację efektów zawartych w programie praktyk?",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tak 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w ograniczonym zakresie 1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7 Czy organizacja wykorzystuje nowoczesne technologie? tak 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy w organizacji odbywają się wewnętrzne szkolenia lub",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykłady, w których mogą brać udział studenci?",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tak, często 2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rzadko 1",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy Jednostka uczestniczy w procedurach kontroli jakości",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "świadczonych usług?",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "posiada akredytację/ certyfikat",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ISO/lub inny dokument",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzający udział w kontroli",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jakości świadczonych usług",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie 0",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Liczba punktów: X",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DECYZJA",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiniowana organizacja otrzymała ........ punktów. W związku z powyższym, spełnia kryteria/nie spełnia kryteriów2",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagane/-ych do realizacji praktyk zawodowych studentów kierunku logistyka na Wydziale Zarządzania Politechniki",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej im. Ignacego Łukasiewicza.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "data, pieczęć i podpis kierownika kierunku",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kryteria oceny:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "18 - 15 punktów – organizacja spełnia kryteria wymagane do prowadzenia praktyk zawodowych;",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "14 - 9 punktów – organizacja warunkowo spełnia kryteria wymagane do prowadzenia praktyk zawodowych",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8 - 0 punktów – organizacja nie spełnia kryteriów wymaganych do prowadzenia praktyk zawodowych",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Zaznaczyć tylko jedną pozycję",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Niepotrzebne skreślić",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formularz oceny praktykanta/praktykantki przez kierownika praktyk",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: logistyka",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię i nazwisko Nr indeksu Rok studiów Forma studiów",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Okres odbywania praktyki",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od Do Miejsce odbycia praktyki",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena praktykanta/praktykantki na podstawie dokumentów dostarczonych po zakończeniu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "praktyki:",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Kryterium oceny 2,0 3,0 3,5 4,0 4,5 5,0",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena kompletności dokumentów i terminowości ich",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostarczenia.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena zgodności profilu organizacji, w której student",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odbył praktykę z kierunkiem kształcenia studenta.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena merytoryczna opisu zadań i zdobytych",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doświadczeń zawodowych.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka potrafi opracować",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sprawozdanie z przebiegu praktyki (pracę pisemną) z",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykorzystaniem fachowego słownictwa z zakresu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "logistyki oceniające efekty jej realizacji w odniesieniu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do wiedzy, umiejętności oraz kompetencji",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "społecznych?",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 Ocena strony językowej i edytorskiej dokumentu.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Średnia z ocen X",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena wystawiona na podstawie opinii opiekuna praktyk o praktykancie/praktykantce",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Y = …………….",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na podstawie ocen wystawionych przez kierownika praktyk i opiekuna praktyk ze strony organizacji",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązkową praktykę zawodową zaliczam/nie zaliczam na ocenę (0,5*X+0,5*Y): …………….",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………..…………………………",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ocena słownie2",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "data, pieczęć i podpis kierownika kierunku",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Średnia ocen jest ustalana do trzech miejsc po przecinku z zaokrągleniem w górę.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Skala ocen stosowana przy ustalaniu oceny końcowej za praktykę zawodową:",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostateczny 3,0 przy wyniku 3,000 - 3,399",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plus dostateczny 3,5 przy wyniku 3,400 - 3,799",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dobry 4,0 przy wyniku 3,800 - 4,199",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plus dobry 4,5 przy wyniku 4,200 - 4,599",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobry 5,0 przy wyniku 4,600 - 5,000",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formularz oceny praktykanta/praktykantki przez opiekuna praktyk",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: logistyka",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szanowny Opiekunie, dziękujemy za współpracę i zwracamy się z uprzejmą prośbą o wystawienie",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oceny praktykantowi/praktykantce.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię i nazwisko Nr indeksu Rok studiów",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pieczęć organizacji",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Okres odbywania praktyki",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od Do",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Kryteria oceny praktykanta/praktykantki Ocena",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2,0 3,0 3,5 4,0 4,5 5,0",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Aktywność",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka wykazywał/a zaangażowanie w realizację praktyki.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Komunikatywność",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka efektywnie porozumiewał/a się ze",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "współpracownikami, nawiązywał/a kontakty międzyludzkie.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3 Analizowanie problemów",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka rozpoznawał/a aspekty techniczne w organizacji.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka wyrażał/a swoje opinie i spostrzeżenia w sposób racjonalny",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i konstruktywny.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka ma wiedzę na temat funkcjonowania przedsiębiorstw",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w wybranych obszarach związanych z logistyką.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka zna zasady funkcjonowania systemów logistycznych oraz",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacji procesów logistycznych w przedsiębiorstwie.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka ma świadomość konieczności korzystania z wiedzy ekspertów",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w trakcie rozwiązywania problemów związanych z logistyką.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 Jakość pracy",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka wykazywał/a się dokładnością, starannością i kompletnością",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykonywanych zadań.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka potrafi korzystać z udostępnionych w przedsiębiorstwie",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "materiałów w postaci procedur, instrukcji, baz danych itp. podczas realizacji",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powierzonych zadań w obszarze logistyki.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5 Współpraca",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka potrafił/a współpracować w zespole, powierzone zadania",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykonywał/a samodzielnie nie angażując innych współpracowników.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6 Organizacja pracy",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka dbał/a o swoje miejsce pracy, powierzony sprzęt, wywiązywał/a",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "się z powierzonych obowiązków w wyznaczonym terminie.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka zna i rozumie oraz stosuje zasady bezpieczeństwa i higieny",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracy podczas wykonywania poszczególnych zadań na danym stanowisku pracy w",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obszarze związanym z logistyką.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7 Wykorzystanie wiedzy",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka wykorzystywał/a w praktyce zdobytą wiedzę teoretyczną",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i praktyczną, stosował/a posiadane umiejętności inżynierskie.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka potrafi zastosować w praktyce na danym stanowisku pracy",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nabytą wiedzę i umiejętności w ramach kierunku logistyka.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktykant/praktykantka umie dobrać odpowiednie metody, techniki i narzędzia oraz",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocenić ich przydatność do rozwiązywania realnych problemów występujących",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w przedsiębiorstwie w obszarze logistyki.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Średnia z ocen Y",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Średnia ocen jest ustalana do trzech miejsc po przecinku z zaokrągleniem w górę.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inne uwagi dotyczące praktykanta/praktykantki (nieobowiązkowe):",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy zdecydowaliby się Państwo przyjąć w następnym roku na praktykę kolejnego studenta/studentkę, gdyby zaistniała taka",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "możliwość? Tak Nie",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "data, pieczęć i podpis opiekuna praktyk",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formularz oceny kierownika praktyk dla kierunku i opiekuna praktyk",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez praktykanta/praktykantkę",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska im. Ignacego Łukasiewicza",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: logistyka",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Pytanie",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 W jaki sposób zostało wybrane miejsce odbywania praktyk?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "samodzielnie przez praktykanta/praktykantkę wskazane przez kierownika praktyk",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy przed realizacją praktyk zawodowych otrzymał/a Pan/Pani wyczerpującą",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informację dotyczącą ich organizacji?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tak nie",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W jakim stopniu jest Pan/Pani zadowolony/a z procesu organizacji praktyk",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodowych przez kierownika praktyk dla kierunku logistyka?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W jaki stopniu jest Pan/Pani zadowolony z relacji praktykant/praktykantka –",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierownik praktyk dla kierunku logistyka?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy uzyskana w trakcie studiów wiedza, umiejętności oraz kompetencje społeczne były",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Panu/Pani przydatne podczas odbywania praktyk zawodowych?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tak nie trudno powiedzieć",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W jakim stopniu spełniły się Pana/Pani oczekiwania odnośnie praktyk zawodowych?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proszę określić poziom zadowolenia:",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jak ocenia Pan/ Pani stosunek opiekuna praktyk ze strony organizacji do Pana/Pani",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jako praktykanta/praktykantki?",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziękuję za udział w badaniu",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowy Kierownik Praktyk",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Formularz oceny miejsca odbywania praktyk",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: logistyka",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię i nazwisko Nr indeksu Rok studiów Forma studiów",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Okres odbywania praktyki",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od Do Miejsce odbycia praktyki",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Pytanie",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 Jak ocenia Pan/Pani warunki, w jakich odbywała się praktyka?",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 Jak ocenia Pan/Pani możliwość doskonalenia umiejętności zawodowych?",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jak ocenia Pan/Pani możliwość uzyskania nowej wiedzy lub możliwość pogłębienia",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "już posiadanej wiedzy?",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4 Jak ocenia Pan/Pani stosunek pracowników organizacji do praktykantów?",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobrze dobrze przeciętnie słabo",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziękuję za udział w badaniu",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydziałowy Kierownik Praktyk",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Protokół hospitacji przedmiotu Praktyka zawodowa",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział Zarządzania",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: logistyka",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Informacje podstawowe",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię i nazwisko Nr indeksu Rok studiów Forma studiów",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Okres odbywania praktyki",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Od Do Miejsce odbycia praktyki",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Imię i nazwisko opiekuna praktyk Data hospitacji Sposób realizacji hospitacji",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Wywiad z opiekunem praktyk",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Pytania Tak/Nie1",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka zgłosił/a się do organizacji w ustalonym terminie i dopełnił/a",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszelkich formalności związanych z realizowaną praktyką?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka zapoznał/a się ze swoim stanowiskiem pracy, zakresem",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "swoich obowiązków i kompetencji, przepisami obowiązującymi wszystkich pracowników",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w organizacji?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka przestrzega dyscypliny pracy (spóźnienia, absencje)?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka ma bezpośredni kontakt z opiekunem praktyki i czy może",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskać jego pomoc w zakresie realizacji zadań praktyki?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktyka zawodowa obejmuje realizację zadań przewidzianych w karcie przedmiotu?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy jednostka, w której odbywa się praktyka, umożliwia osiągnięcie wszystkich efektów",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uczenia się przewidzianych w programie praktyki zawodowej?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy opiekun praktyki ocenia pozytywnie przygotowanie praktykanta/praktykantki do",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "realizacji zadań praktyki?",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1 W przypadku odpowiedzi „Nie” proszę o uzasadnienie w polu uwagi.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Wywiad z praktykantem/praktykantką",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lp. Pytania Tak/Nie2",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka został zapoznany ze stanowiskiem pracy, przepisami BHP,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procedurami i wewnętrznymi przepisami organizacji?",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy odbywana praktyka zgodna jest z programem studiów?",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka ma bezpośredni kontakt z opiekunem praktyki z ramienia",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacji i czy może uzyskać jego pomoc w zakresie realizacji zadań praktyki?",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czy praktykant/praktykantka ma uwagi dotyczące praktyki?",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "……………………………………………………………………………………………………………………………………………",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Ocena infrastruktury miejsca odbywania praktyki:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Uwagi:",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Wynik hospitacji",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "...................................................................................................................................................................",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………….…………………………………………………….",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podpis i pieczęć opiekuna praktyk",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………….…………………………………………………….",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podpis i pieczęć kierownika praktyk na kierunku logistyka",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………….…………………………………………………….",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podpis praktykanta/praktykantki",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2 W przypadku odpowiedzi „Nie” proszę o uzasadnienie w polu uwagi.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Procedura organizacji i ewaluacji praktyk zawodowych\nrealizowanych przez studentów kierunku logistyka\nna Wydziale Zarządzania\n1. Wewnętrzne akty normatywne i inne\nZarządzenie nr 2/2024 Rektora zmieniające zarządzenie nr 39/2021 Rektora Politechniki\nRzeszowskiej im. Ignacego Łukasiewicza z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji\ni zaliczania praktyk zawodowych dla studentów Politechniki Rzeszowskiej.\n2. Cel procedury\nCelem procedury jest zapewnienie rzetelnej organizacji i wieloaspektowej ewaluacji praktyk\nzawodowych z uwzględnieniem: oceny opiekunów praktyk, kierownika praktyk na kierunku\nlogistyka, infrastruktury i wyposażenia miejsc praktyk, programu praktyk, hospitacji\nrealizowanych przez studentów praktyk, szczegółowej oceny studenta dokonywanej\nzarówno przez opiekuna praktyk jak i kierownika praktyk dla kierunku logistyka.\n3. Zakres procedury\n3.1. Zasady organizacji praktyk\nZasady organizacji praktyk zawarte są w Zarządzeniu Rektora nr 2/2024 Rektora\nzmieniającym zarządzenie nr 39/2021 Rektora Politechniki Rzeszowskiej im. Ignacego\nŁukasiewicza z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji i zaliczania praktyk",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "zawodowych dla studentów Politechniki Rzeszowskiej.\nDodatkowo dla kierunku logistyka wprowadza się kryteria oceny miejsca odbywania praktyk\n(Załącznik 1).\n3.2. Weryfikacja stopnia osiągnięcia efektów uczenia się na przedmiocie praktyki\nzawodowe\nProces weryfikacji stopnia osiągnięcia efektów uczenia się na przedmiocie praktyki\nzawodowe przebiega dwuetapowo. W pierwszym etapie zastosowanie ma § 8 Załącznika nr\n5 do Zarządzenia nr 2/2024 Rektora PRz z dnia 9 stycznia 2024 r. W etapie drugim\nwprowadza się szczegółowe kryteria oceniania dotyczące weryfikacji osiągnięcia przez\nstudenta efektów kształcenia określonych dla przedmiotu praktyka zawodowa. Ocena\ndokonywana jest przez kierownika praktyk dla kierunku logistyka (ocena X) zgodnie z\nformularzem zawartym w Załączniku 2 i opiekuna praktyk (ocena Y) zgodnie z formularzem\nzawartym w Załączniku 3. Ocena końcowa wystawiana jest na podstawie średniej\narytmetycznej dwóch ocen X i Y zgodnie z tabelą zawartą w § 53 pkt. 5 Regulaminu studiów\nwyższych Politechniki Rzeszowskiej. Warunkiem przeprowadzenia drugiego etapu oceny jest\nspełnienie wszystkich wymagań z etapu pierwszego.\n3.3. Ewaluacja praktyk",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Ewaluacja praktyk zawodowych na kierunku logistyka powinna być przeprowadzana w\nnastępujących obszarach:\n• ocena programu praktyk;\n• ocena kierownika praktyk dla kierunku logistyka, ocena opiekuna praktyk, ocena\nmiejsca odbywania praktyk;\n• hospitacja praktyk zawodowych.\nOcena programu praktyk:\n1. Ocena programu praktyk dokonywana jest w oparciu o zebrane opinie od\nopiekunów praktyk w miejscu ich odbywania.\n2. Ustala się próg liczby opiekunów praktyk, których opinia na temat programu praktyk\nzostanie zasięgnięta na 10% z całkowitej liczby opiekunów praktyk realizowanych na\nkierunku logistyka w ramach danego roku akademickiego.\n3. Do wytypowanych opiekunów praktyk rozsyłany jest przez kierownika praktyk dla\nkierunku logistyka e-mail z prośbą o wyrażenie opinii na temat programu praktyk\ndla kierunku logistyka.\n4. Dopuszczalne jest zbieranie opinii nt. programu praktyk na podstawie rozmów\ntelefonicznych (lub z wykorzystaniem innych technik komunikacji), z których\nkierownik praktyk sporządza odpowiednią notatkę.\n5. Na podstawie zebranych opinii kierownik praktyk dla kierunku logistyka sporządza w\nciągu 4 tygodni od zakończenia roku akademickiego sprawozdanie, w którym",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "przedstawia opinie i propozycje zmian zgłoszone przez opiekunów praktyk wraz z\newentualnym projektem nowego programu praktyk. Sporządzone sprawozdanie\nprzekazuje wydziałowemu kierownikowi praktyk, który z kolei kieruje sprawozdanie\ndo Wydziałowej Komisji ds. Zapewnienia Jakości Kształcenia.\n6. Po uzyskaniu pozytywnej opinii Wydziałowej Komisji ds. Zapewnienia Jakości\nKształcenia wydziałowy kierownik praktyk zatwierdza nowy program praktyk dla\nkierunku logistyka.\nOcena kierownika praktyk dla kierunku logistyka, opiekuna praktyk oraz miejsca odbywania\npraktyk:\n1. Ocena jest przeprowadzana w oparciu o anonimową ankietę oceny kierownika\npraktyk dla kierunku logistyka i opiekuna praktyk (Załącznik 4) oraz anonimową\nankietę oceny miejsca odbywania praktyk (Załącznik 5).\n2. Za opracowanie wyników ankiet odpowiedzialny jest wydziałowy kierownik praktyk.\n3. Zebrane wyniki powinny być zawarte w rocznym sprawozdaniu przekazywanym\nprzez wydziałowego kierownika praktyk do Wydziałowej Komisji ds. Zapewnienia\nJakości Kształcenia.\n4. Wydziałowa Komisja ds. Zapewnienia Jakości Kształcenia po zapoznaniu się ze\nsprawozdaniem zobowiązana jest do przekazania wydziałowemu kierownikowi",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "praktyk ewentualnych zaleceń projakościowych.\nHospitacje praktyk zawodowych:\n1. Nadzór nad realizacją hospitacji praktyk zawodowych sprawuje wydziałowy\nkierownik praktyk.\n2. Praktyki zawodowe jako przedmiot realizowany w toku studiów podlegają hospitacji\nw okresie rocznym.\n3. Ustala się próg liczby przeprowadzonych hospitacji na 10% osób realizujących\nprzedmiot praktyka zawodowa na danym kierunku i formie studiów.\n4. Lista studentów i realizowanych przez nich praktyk wytypowanych do hospitacji\ngenerowana jest w sposób losowy.\n5. Student i opiekun praktyk są informowani o fakcie hospitacji praktyki po\nrozpoczęciu praktyki zgodnie z terminem zadeklarowanym w umowie o realizacji\npraktyk.\n6. Hospitacje praktyk zawodowych przeprowadza kierownik praktyk dla kierunku\nlogistyka.\n7. Hospitacja przeprowadzana jest w formie zdalnej (rozmowa telefoniczna lub inne\ntechniki komunikacji).\n8. W czasie hospitacji pozyskiwane i weryfikowane są informacje dotyczące:\n• realizacji praktyki zgodnie z harmonogramem;\n• możliwości osiągnięcia zakładanych dla praktyki efektów uczenia się;\n• oceny zaangażowania studenta odbywającego praktykę.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "9. Z przeprowadzonej hospitacji kierownik praktyk dla kierunku logistyka sporządza\nprotokół hospitacji (Załącznik 6) i wysyła go drogą elektroniczną na uczelnianą\nskrzynkę pocztową studenta. Student zobligowany jest wydrukować protokół, złożyć\npodpis na protokole, uzyskać podpis i pieczęć organizacji, w której realizuje praktyki\noraz dostarczyć protokół kierownikowi praktyk dla kierunku logistyka.\n10. Roczne sprawozdanie z procesu hospitacji dotyczące danego roku akademickiego,\nprzygotowane przez wydziałowego kierownika praktyk przekazywane jest do\nWydziałowej Komisji ds. Zapewnienia Jakości Kształcenia najpóźniej w ciągu 4\ntygodni od zakończenia roku akademickiego.\nWydziałowa Komisja ds. Zapewnienia Jakości Kształcenia uwzględnia wyniki ankietyzacji i\nhospitacji podczas opracowania raportu z oceny programu studiów.\nFormularz oceny miejsca odbywania praktyk\nWydział Zarządzania\nKierunek: logistyka\nImię i nazwisko Nr indeksu Rok studiów\nPieczęć ocenianej organizacji\nLp. Kryterium oceny Punkty Otrzymane\npunkty\n1\nCzy organizacja była wybierana jako miejsce odbywania\npraktyk studenckich?\ntak, wielokrotnie 2\npierwszy raz wybrana 0\n2 Wykształcenie personelu.\n>50% z wyższym wykształceniem 2",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "<50% z wyższym wykształceniem 1\nwyłącznie średnie wykształcenie 0\n3 Średni staż pracy personelu.\npowyżej 5 lat 2\nod 3 do 5 lat 1\nponiżej 3 lat 0\n4 Doświadczenie personelu w pracy ze studentami.\npowyżej 5 lat 2\nod 3 do 5 lat 1\nponiżej 3 lat 0\n5 Jaki jest główny przedmiot działalności organizacji?1\nhandlowy 2\ntransportowy 2\nprodukcyjny 2\nusługowy 2\ninny 1\n6\nCzy charakter i zakres działalności organizacji umożliwia\nrealizację efektów zawartych w programie praktyk?\ntak 2\nw ograniczonym zakresie 1\nnie 0\n7 Czy organizacja wykorzystuje nowoczesne technologie? tak 2\nnie 0\n8\nCzy w organizacji odbywają się wewnętrzne szkolenia lub\nwykłady, w których mogą brać udział studenci?\ntak, często 2\nrzadko 1\nnie 0\n9\nCzy Jednostka uczestniczy w procedurach kontroli jakości\nświadczonych usług?\nposiada akredytację/ certyfikat\nISO/lub inny dokument\npotwierdzający udział w kontroli\njakości świadczonych usług\n2\nnie 0\nLiczba punktów: X\nDECYZJA\nOpiniowana organizacja otrzymała ........ punktów. W związku z powyższym, spełnia kryteria/nie spełnia kryteriów2\nwymagane/-ych do realizacji praktyk zawodowych studentów kierunku logistyka na Wydziale Zarządzania Politechniki\nRzeszowskiej im. Ignacego Łukasiewicza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "……………………………………………………………\ndata, pieczęć i podpis kierownika kierunku\nKryteria oceny:\n18 - 15 punktów – organizacja spełnia kryteria wymagane do prowadzenia praktyk zawodowych;\n14 - 9 punktów – organizacja warunkowo spełnia kryteria wymagane do prowadzenia praktyk zawodowych\n8 - 0 punktów – organizacja nie spełnia kryteriów wymaganych do prowadzenia praktyk zawodowych\n1 Zaznaczyć tylko jedną pozycję\n2 Niepotrzebne skreślić\nFormularz oceny praktykanta/praktykantki przez kierownika praktyk\nWydział Zarządzania\nKierunek: logistyka\nImię i nazwisko Nr indeksu Rok studiów Forma studiów\nOkres odbywania praktyki\nOd Do Miejsce odbycia praktyki\nOcena praktykanta/praktykantki na podstawie dokumentów dostarczonych po zakończeniu\npraktyki:\nLp. Kryterium oceny 2,0 3,0 3,5 4,0 4,5 5,0\n1\nOcena kompletności dokumentów i terminowości ich\ndostarczenia.\n2\nOcena zgodności profilu organizacji, w której student\nodbył praktykę z kierunkiem kształcenia studenta.\n3\nOcena merytoryczna opisu zadań i zdobytych\ndoświadczeń zawodowych.\n4\nCzy praktykant/praktykantka potrafi opracować\nsprawozdanie z przebiegu praktyki (pracę pisemną) z\nwykorzystaniem fachowego słownictwa z zakresu",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "logistyki oceniające efekty jej realizacji w odniesieniu\ndo wiedzy, umiejętności oraz kompetencji\nspołecznych?\n5 Ocena strony językowej i edytorskiej dokumentu.\nŚrednia z ocen X\n1\nOcena wystawiona na podstawie opinii opiekuna praktyk o praktykancie/praktykantce\nY = …………….\nNa podstawie ocen wystawionych przez kierownika praktyk i opiekuna praktyk ze strony organizacji\nobowiązkową praktykę zawodową zaliczam/nie zaliczam na ocenę (0,5*X+0,5*Y): …………….\n……………..…………………………\nOcena słownie2\n……………………………………………………………\ndata, pieczęć i podpis kierownika kierunku\n1 Średnia ocen jest ustalana do trzech miejsc po przecinku z zaokrągleniem w górę.\n2 Skala ocen stosowana przy ustalaniu oceny końcowej za praktykę zawodową:\ndostateczny 3,0 przy wyniku 3,000 - 3,399\nplus dostateczny 3,5 przy wyniku 3,400 - 3,799\ndobry 4,0 przy wyniku 3,800 - 4,199\nplus dobry 4,5 przy wyniku 4,200 - 4,599\nbardzo dobry 5,0 przy wyniku 4,600 - 5,000\nFormularz oceny praktykanta/praktykantki przez opiekuna praktyk\nWydział Zarządzania\nKierunek: logistyka\nSzanowny Opiekunie, dziękujemy za współpracę i zwracamy się z uprzejmą prośbą o wystawienie\noceny praktykantowi/praktykantce.\nImię i nazwisko Nr indeksu Rok studiów",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "Pieczęć organizacji\nOkres odbywania praktyki\nOd Do\nLp. Kryteria oceny praktykanta/praktykantki Ocena\n2,0 3,0 3,5 4,0 4,5 5,0\n1 Aktywność\nPraktykant/praktykantka wykazywał/a zaangażowanie w realizację praktyki.\n2 Komunikatywność\nPraktykant/praktykantka efektywnie porozumiewał/a się ze\nwspółpracownikami, nawiązywał/a kontakty międzyludzkie.\n3 Analizowanie problemów\nPraktykant/praktykantka rozpoznawał/a aspekty techniczne w organizacji.\nPraktykant/praktykantka wyrażał/a swoje opinie i spostrzeżenia w sposób racjonalny\ni konstruktywny.\nPraktykant/praktykantka ma wiedzę na temat funkcjonowania przedsiębiorstw\nw wybranych obszarach związanych z logistyką.\nPraktykant/praktykantka zna zasady funkcjonowania systemów logistycznych oraz\norganizacji procesów logistycznych w przedsiębiorstwie.\nPraktykant/praktykantka ma świadomość konieczności korzystania z wiedzy ekspertów\nw trakcie rozwiązywania problemów związanych z logistyką.\n4 Jakość pracy\nPraktykant/praktykantka wykazywał/a się dokładnością, starannością i kompletnością\nwykonywanych zadań.\nPraktykant/praktykantka potrafi korzystać z udostępnionych w przedsiębiorstwie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "materiałów w postaci procedur, instrukcji, baz danych itp. podczas realizacji\npowierzonych zadań w obszarze logistyki.\n5 Współpraca\nPraktykant/praktykantka potrafił/a współpracować w zespole, powierzone zadania\nwykonywał/a samodzielnie nie angażując innych współpracowników.\n6 Organizacja pracy\nPraktykant/praktykantka dbał/a o swoje miejsce pracy, powierzony sprzęt, wywiązywał/a\nsię z powierzonych obowiązków w wyznaczonym terminie.\nPraktykant/praktykantka zna i rozumie oraz stosuje zasady bezpieczeństwa i higieny\npracy podczas wykonywania poszczególnych zadań na danym stanowisku pracy w\nobszarze związanym z logistyką.\n7 Wykorzystanie wiedzy\nPraktykant/praktykantka wykorzystywał/a w praktyce zdobytą wiedzę teoretyczną\ni praktyczną, stosował/a posiadane umiejętności inżynierskie.\nPraktykant/praktykantka potrafi zastosować w praktyce na danym stanowisku pracy\nnabytą wiedzę i umiejętności w ramach kierunku logistyka.\nPraktykant/praktykantka umie dobrać odpowiednie metody, techniki i narzędzia oraz\nocenić ich przydatność do rozwiązywania realnych problemów występujących\nw przedsiębiorstwie w obszarze logistyki.\nŚrednia z ocen Y",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "1 Średnia ocen jest ustalana do trzech miejsc po przecinku z zaokrągleniem w górę.\nInne uwagi dotyczące praktykanta/praktykantki (nieobowiązkowe):\nCzy zdecydowaliby się Państwo przyjąć w następnym roku na praktykę kolejnego studenta/studentkę, gdyby zaistniała taka\nmożliwość? Tak Nie\n……………………………………………………………\ndata, pieczęć i podpis opiekuna praktyk\nFormularz oceny kierownika praktyk dla kierunku i opiekuna praktyk\nprzez praktykanta/praktykantkę\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nWydział Zarządzania\nKierunek: logistyka\nLp. Pytanie\n1 W jaki sposób zostało wybrane miejsce odbywania praktyk?\nsamodzielnie przez praktykanta/praktykantkę wskazane przez kierownika praktyk\n2\nCzy przed realizacją praktyk zawodowych otrzymał/a Pan/Pani wyczerpującą\ninformację dotyczącą ich organizacji?\ntak nie\n3\nW jakim stopniu jest Pan/Pani zadowolony/a z procesu organizacji praktyk\nzawodowych przez kierownika praktyk dla kierunku logistyka?\nbardzo dobrze dobrze przeciętnie słabo\n4\nW jaki stopniu jest Pan/Pani zadowolony z relacji praktykant/praktykantka –\nkierownik praktyk dla kierunku logistyka?\nbardzo dobrze dobrze przeciętnie słabo\n5",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment13",
+   "segment": "",
+   "unit": "fragment 13",
+   "path": [],
+   "text": "Czy uzyskana w trakcie studiów wiedza, umiejętności oraz kompetencje społeczne były\nPanu/Pani przydatne podczas odbywania praktyk zawodowych?\ntak nie trudno powiedzieć\n6\nW jakim stopniu spełniły się Pana/Pani oczekiwania odnośnie praktyk zawodowych?\nProszę określić poziom zadowolenia:\nbardzo dobrze dobrze przeciętnie słabo\n7\nJak ocenia Pan/ Pani stosunek opiekuna praktyk ze strony organizacji do Pana/Pani\njako praktykanta/praktykantki?\nbardzo dobrze dobrze przeciętnie słabo\nDziękuję za udział w badaniu\nWydziałowy Kierownik Praktyk\nFormularz oceny miejsca odbywania praktyk\nWydział Zarządzania\nKierunek: logistyka\nImię i nazwisko Nr indeksu Rok studiów Forma studiów\nOkres odbywania praktyki\nOd Do Miejsce odbycia praktyki\nLp. Pytanie\n1 Jak ocenia Pan/Pani warunki, w jakich odbywała się praktyka?\nbardzo dobrze dobrze przeciętnie słabo\n2 Jak ocenia Pan/Pani możliwość doskonalenia umiejętności zawodowych?\nbardzo dobrze dobrze przeciętnie słabo\n3\nJak ocenia Pan/Pani możliwość uzyskania nowej wiedzy lub możliwość pogłębienia\njuż posiadanej wiedzy?\nbardzo dobrze dobrze przeciętnie słabo\n4 Jak ocenia Pan/Pani stosunek pracowników organizacji do praktykantów?",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment14",
+   "segment": "",
+   "unit": "fragment 14",
+   "path": [],
+   "text": "bardzo dobrze dobrze przeciętnie słabo\nDziękuję za udział w badaniu\nWydziałowy Kierownik Praktyk\nProtokół hospitacji przedmiotu Praktyka zawodowa\nWydział Zarządzania\nKierunek: logistyka\n1. Informacje podstawowe\nImię i nazwisko Nr indeksu Rok studiów Forma studiów\nOkres odbywania praktyki\nOd Do Miejsce odbycia praktyki\nImię i nazwisko opiekuna praktyk Data hospitacji Sposób realizacji hospitacji\n2. Wywiad z opiekunem praktyk\nLp. Pytania Tak/Nie1\n1\nCzy praktykant/praktykantka zgłosił/a się do organizacji w ustalonym terminie i dopełnił/a\nwszelkich formalności związanych z realizowaną praktyką?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n2\nCzy praktykant/praktykantka zapoznał/a się ze swoim stanowiskiem pracy, zakresem\nswoich obowiązków i kompetencji, przepisami obowiązującymi wszystkich pracowników\nw organizacji?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n3\nCzy praktykant/praktykantka przestrzega dyscypliny pracy (spóźnienia, absencje)?\nUwaga:\n……………………………………………………………………………………………………………………………………………",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment15",
+   "segment": "",
+   "unit": "fragment 15",
+   "path": [],
+   "text": "……………………………………………………………………………………………………………………………………………\n4\nCzy praktykant/praktykantka ma bezpośredni kontakt z opiekunem praktyki i czy może\nuzyskać jego pomoc w zakresie realizacji zadań praktyki?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n5\nCzy praktyka zawodowa obejmuje realizację zadań przewidzianych w karcie przedmiotu?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n6\nCzy jednostka, w której odbywa się praktyka, umożliwia osiągnięcie wszystkich efektów\nuczenia się przewidzianych w programie praktyki zawodowej?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n7\nCzy opiekun praktyki ocenia pozytywnie przygotowanie praktykanta/praktykantki do\nrealizacji zadań praktyki?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n1 W przypadku odpowiedzi „Nie” proszę o uzasadnienie w polu uwagi.\n3. Wywiad z praktykantem/praktykantką\nLp. Pytania Tak/Nie2",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment16",
+   "segment": "",
+   "unit": "fragment 16",
+   "path": [],
+   "text": "Czy praktykant/praktykantka został zapoznany ze stanowiskiem pracy, przepisami BHP,\nprocedurami i wewnętrznymi przepisami organizacji?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n2\nCzy odbywana praktyka zgodna jest z programem studiów?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n3\nCzy praktykant/praktykantka ma bezpośredni kontakt z opiekunem praktyki z ramienia\norganizacji i czy może uzyskać jego pomoc w zakresie realizacji zadań praktyki?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n4\nCzy praktykant/praktykantka ma uwagi dotyczące praktyki?\nUwaga:\n……………………………………………………………………………………………………………………………………………\n……………………………………………………………………………………………………………………………………………\n4. Ocena infrastruktury miejsca odbywania praktyki:\n...................................................................................................................................................................",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment17",
+   "segment": "",
+   "unit": "fragment 17",
+   "path": [],
+   "text": "...................................................................................................................................................................\n...................................................................................................................................................................\n5. Uwagi:\n...................................................................................................................................................................\n...................................................................................................................................................................\n...................................................................................................................................................................\n6. Wynik hospitacji\n...................................................................................................................................................................\n...................................................................................................................................................................",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment18",
+   "segment": "",
+   "unit": "fragment 18",
+   "path": [],
+   "text": "...................................................................................................................................................................\n………………….…………………………………………………….\nPodpis i pieczęć opiekuna praktyk\n………………….…………………………………………………….\nPodpis i pieczęć kierownika praktyk na kierunku logistyka\n………………….…………………………………………………….\nPodpis praktykanta/praktykantki\n2 W przypadku odpowiedzi „Nie” proszę o uzasadnienie w polu uwagi.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "document": "cjo-lektoraty/lektoratowe",
+ "work": "cjo-lektoraty",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lektoratowe",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin z języka obcego odbywa się na poziomie B2, wg Europejskiego Systemu Opisu Kształcenia Językowego i jest organizowany w formie pisemnej dla wszystkich uprawnionych studentów studiów stacjonarnych i niestacjonarnych I stopnia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin odbywa się w pierwszym dniu sesji i trwa 70 minut. .",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin poprawkowy obejmuje również część pisemną i odbywa się w sesji poprawkowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin komisyjny może się odbyć zgodnie z §17 Regulaminu Studiów Wyższych w Politechnice Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin B2:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis poziomów biegłości językowej według skali ESOKJ.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin w formie pisemnej trwa 70 minut i można otrzymać za niego maksymalnie 80 punktów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Warunkiem zaliczenia egzaminu jest uzyskanie minimum 48 punktów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Skala ocen z egzaminu lektoratowego na poziomie B2:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bardzo dobry | bdb | 5,0 | A (w systemie ECTS) | 75-80 pkt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plus dobry | bdb: +db | 5,0: 4,5 | A (w systemie ECTS): B (w systemie ECTS) | 75-80 pkt: 68-74 pkt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dobry | bdb: db | 5,0: 4,0 | A (w systemie ECTS): C (w systemie ECTS) | 75-80 pkt: 62-67 pkt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plus dostateczny | bdb: +dst | 5,0: 3,5 | A (w systemie ECTS): D (w systemie ECTS) | 75-80 pkt: 55-61 pkt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostateczny | bdb: dst | 5,0: 3,0 | A (w systemie ECTS): E (w systemie ECTS) | 75-80 pkt: 48-54 pkt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niedostateczny | bdb: ndst | 5,0: 2,0 | A (w systemie ECTS): F (w systemie ECTS) | 75-80 pkt: 0-47 pkt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Jeżeli w trakcie egzaminu prowadzący stwierdzi niesamodzielność pracy studenta lub korzystanie przez niego z niedozwolonych materiałów lub innej pomocy, student otrzymuje ocenę niedostateczną z tego egzaminu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student ma prawo wglądu do swojej pracy egzaminacyjnej w terminie do 2 tygodni od ogłoszenia wyników egzaminu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin jest przeprowadzany i oceniany wg standardowej procedury wspólnej dla wszystkich lektorów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Egzamin powinien być zdany w ostatnim semestrze nauki języka w programie studiów na danym wydziale.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przedstawienie certyfikatu potwierdzającego znajomość języka obcego na poziomie nie niższym niż B2 zwalnia z obowiązku zdawania egzaminu lektoratowego, nie zwalnia natomiast z konieczności uczęszczania na lektoraty.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CJO organizuje dla chętnych studentów egzaminy na poziomach: A1, A2, B1.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy tych egzaminów są podawane do wiadomości studentów najpóźniej 4 tygodnie przed egzaminem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Statystyka zdawalności egzaminów zima 2016/2017",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Statystyka zdawalności egzaminów zima 2016/2017",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Statystyka zdawalności egzaminów CJO sem. letni 2019/2020",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Statystyka zdawalności egzaminów w CJO sem. letni 2019/2020",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STATYSTYKA ZDAWALNOŚCI EGZAMINÓW LEKTORATOWYCH, sesja letnia 2020/21 (egzamin pisemny w formie zdalnej) - język angielski",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "statystyka_zdawalnosci_egzaminy_lektoratowe_s_letni_2020_21.doc (76.00 KB, doc)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Lektoratowe\nEgzamin z języka obcego odbywa się na poziomie B2, wg Europejskiego Systemu Opisu Kształcenia Językowego i jest organizowany w formie pisemnej dla wszystkich uprawnionych studentów studiów stacjonarnych i niestacjonarnych I stopnia.\nEgzamin odbywa się w pierwszym dniu sesji i trwa 70 minut. .\nEgzamin poprawkowy obejmuje również część pisemną i odbywa się w sesji poprawkowej.\nEgzamin komisyjny może się odbyć zgodnie z §17 Regulaminu Studiów Wyższych w Politechnice Rzeszowskiej.\nEgzamin B2:\nOpis poziomów biegłości językowej według skali ESOKJ.\nEgzamin w formie pisemnej trwa 70 minut i można otrzymać za niego maksymalnie 80 punktów.\nWarunkiem zaliczenia egzaminu jest uzyskanie minimum 48 punktów.\nSkala ocen z egzaminu lektoratowego na poziomie B2:\nbardzo dobry | bdb | 5,0 | A (w systemie ECTS) | 75-80 pkt\nplus dobry | bdb: +db | 5,0: 4,5 | A (w systemie ECTS): B (w systemie ECTS) | 75-80 pkt: 68-74 pkt\ndobry | bdb: db | 5,0: 4,0 | A (w systemie ECTS): C (w systemie ECTS) | 75-80 pkt: 62-67 pkt\nplus dostateczny | bdb: +dst | 5,0: 3,5 | A (w systemie ECTS): D (w systemie ECTS) | 75-80 pkt: 55-61 pkt",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "dostateczny | bdb: dst | 5,0: 3,0 | A (w systemie ECTS): E (w systemie ECTS) | 75-80 pkt: 48-54 pkt\nniedostateczny | bdb: ndst | 5,0: 2,0 | A (w systemie ECTS): F (w systemie ECTS) | 75-80 pkt: 0-47 pkt\nJeżeli w trakcie egzaminu prowadzący stwierdzi niesamodzielność pracy studenta lub korzystanie przez niego z niedozwolonych materiałów lub innej pomocy, student otrzymuje ocenę niedostateczną z tego egzaminu.\nStudent ma prawo wglądu do swojej pracy egzaminacyjnej w terminie do 2 tygodni od ogłoszenia wyników egzaminu.\nEgzamin jest przeprowadzany i oceniany wg standardowej procedury wspólnej dla wszystkich lektorów.\nEgzamin powinien być zdany w ostatnim semestrze nauki języka w programie studiów na danym wydziale.\nPrzedstawienie certyfikatu potwierdzającego znajomość języka obcego na poziomie nie niższym niż B2 zwalnia z obowiązku zdawania egzaminu lektoratowego, nie zwalnia natomiast z konieczności uczęszczania na lektoraty.\nCJO organizuje dla chętnych studentów egzaminy na poziomach: A1, A2, B1.\nTerminy tych egzaminów są podawane do wiadomości studentów najpóźniej 4 tygodnie przed egzaminem.\nStatystyka zdawalności egzaminów zima 2016/2017",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Statystyka zdawalności egzaminów zima 2016/2017\nStatystyka zdawalności egzaminów CJO sem. letni 2019/2020\nStatystyka zdawalności egzaminów w CJO sem. letni 2019/2020\nSTATYSTYKA ZDAWALNOŚCI EGZAMINÓW LEKTORATOWYCH, sesja letnia 2020/21 (egzamin pisemny w formie zdalnej) - język angielski\nPliki do pobrania\nstatystyka_zdawalnosci_egzaminy_lektoratowe_s_letni_2020_21.doc (76.00 KB, doc)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

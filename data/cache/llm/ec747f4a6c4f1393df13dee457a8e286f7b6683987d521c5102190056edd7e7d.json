@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Pokaż mój plan, daj wniosek o urlop i powiedz, kto prowadzi Drzewa decyzyjne.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"okres\": \"teraz\"}, {\"co\": \"formularz\", \"temat\": \"urlop\"}, {\"co\": \"kto_prowadzi\", \"przedmiot\": \"drzewa decyzyjne\"}]}", "prompt_tokens": 4821, "completion_tokens": 117, "finish_reason": "stop"}

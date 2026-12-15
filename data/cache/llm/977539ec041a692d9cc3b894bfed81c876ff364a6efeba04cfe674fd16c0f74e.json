@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia są na 2. semestrze kierunku Mechanika i budowa maszyn na studiach stacjonarnych?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"kierunek\": \"mechaniki i budowy maszyn\", \"forma\": \"stacjonarne\", \"semestr\": 2}]}", "prompt_tokens": 7375, "completion_tokens": 100, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba jest na 4. semestrze i pyta o plan zajęć na swoim kierunku.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"semestr\": 4}]}", "prompt_tokens": 7477, "completion_tokens": 61, "finish_reason": "stop"}

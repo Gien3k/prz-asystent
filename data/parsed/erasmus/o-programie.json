@@ -1,0 +1,749 @@
+{
+ "document": "erasmus/o-programie",
+ "work": "erasmus",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O programie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Erasmus+ to program Unii Europejskiej, który umożliwia studentom i pracownikom wyjazdy zagraniczne. Jego głównym celem jest rozwój edukacyjny/dydaktyczny/zawodowy, zdobycie doświadczenia międzynarodowego oraz poznanie innych kultur, krajów i zwyczajów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Erasmus na studia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tym wariancie student:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyjeżdża na 3 do 12 miesięcy na uczelnię partnerską,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uczestniczy tam w zajęciach i zdaje egzaminy,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaliczone przedmioty są uznawane przez jego macierzystą uczelnię.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dzięki temu można studiować np. semestr lub rok w innym kraju, nie przerywając studiów w Polsce.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Erasmus na praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tej opcji student:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyjeżdża do firmy, organizacji lub instytucji zagranicznej,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odbywa praktyki zawodowe od 2 do 12 miesięcy,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zdobywa doświadczenie zawodowe i rozwija język obcy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Erasmus - przeprowadzenie zajęć dydaktycznych (pracownicy naukowi)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyjazd do uczelni partnerskiej w celu przeprowadzenia zajęć dydaktycznych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nawiązanie kontaktów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wspólne projekty/działania/badania naukowe",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Erasmus - odbycie szkolenia (pracownicy niebędący nauczycielami akademickimi)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podnoszenie kompetencji zawodowych i językowych w trakcie szkolenia w instytucji zagranicznej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymiana doświadczeń",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Główne cele programu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Program Erasmus ma kilka ważnych celów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozwój kompetencji językowych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zdobycie doświadczenia zawodowego i akademickiego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poznanie kultury innych krajów,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zwiększenie szans na rynku pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Erasmus to program, który daje studentom możliwość nauki lub pracy za granicą z finansowym wsparciem Unii Europejskiej, bez konieczności przerywania studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Harmonogram działań Działu Współpracy Międzynarodowej (DWM) w zakresie realizacji zadań w ramach Programu Erasmus",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Styczeń – przygotowanie aplikacji o uzyskanie funduszy z programu Erasmus, zaplanowanie działań oraz harmonogramu pracy DWM, przedłużenie i zawieranie nowych umów dwustronnych z instytucjami zagranicznymi",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Luty – złożenie aplikacji o fundusze na realizację działań w ramach Programu Erasmus do Narodowej Agencji Programu Erasmus (NA), rozliczanie wyjazdów studentów ze studiów z partnerskich uczelni zagranicznych, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy studentów z uczelni partnerskich, organizacja Orientation Day/Wellcome Day i Erasmus Day oraz programu turystyczno-krajoznawczego dla przyjeżdżających studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Marzec – nabór studentów na studia i praktyki zagraniczne w ramach programu Erasmus, pomoc i wsparcie dla wyjeżdżających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), zapewnienie wsparcia dla przyjeżdżających studentów i pracowników (dokumenty, legitymacje, pomoc studentów -buddy/Mentor)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kwiecień – przygotowanie aplikacji studentów do uczelni partnerskich, przygotowanie raportów przejściowych do Narodowej Agencji, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy pracowników z uczelni partnerskich (dokumenty, plan pobytu, wsparcie), realizacja programu turystyczno-krajoznawczego dla przyjeżdzających studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Maj – przygotowanie podstawowych dokumentów wyjazdowych: Online Learning Agreement, Learning Agreement oraz Mobility Agreement, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy pracowników z uczelni partnerskich, organizacja Staff Week",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Czerwiec – wsparcie przy przygotowywaniu dokumentacji na wyjazdy studentów, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Lipiec – zakończenie działań i wydatków finansowych, przygotowanie, w uzgodnieniu z Działem Księgowym, i wysłanie raportu końcowy z umowy finansowej do NA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sierpień – wyjazdy studentów, przygotowanie dokumentacji i podpisanie nowej umowy finansowej z Agencją Narodową, planowanie liczby mobilności pracowników, omówienie zasad i kryteriów naboru pracowników",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wrzesień – wyjazdy studentów, pomoc i wsparcie dla wyjeżdżających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy studentów zagranicznych, zaplanowanie naboru dla pracowników",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Październik – wyjazdy i przyjazdy studentów zagranicznych, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), nabór na wyjazdy w celu przeprowadzenia zajęć dydaktycznych (STA) oraz w celach szkoleniowych (STT) z kolejnej umowy finansowej (ogłoszenie naboru, zasad dofinasowania i kwalifikacji, terminów)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Listopad – pomoc i wsparcie dla wyjeżdżających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), wsparcie przyjeżdżających studentów i pracowników (zmiany w LA, organizacja pobytu, program adaptacyjny)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Grudzień – rozliczenia finansowe wydatków na koniec roku, raporty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady zapewnienia widoczności Programu Erasmus+ Politechnice Rzeszowskiej im. Ignacego Łukasiewicza",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Edycja: 2021-2027",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekty Erasmus",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Metryczka projektu Erasmusa musi zawierać następujące dane: numer umowy, nazwę projektu, opis akcji, dane instytucji pośredniczącej, lidera projektu (koordynatora), kierownika projektu, partnerów (jeżeli dotyczy), cele projektu oraz daty rozpoczęcia i zakończenia projektu. Metryczka oraz strona, na której jest publikowana, muszą zawierać obowiązkowe logotypy: emblemat Unii Europejskiej, wymagane oznaczenia dotyczące współfinansowania ze środków UE, logo Programu Erasmus+ (jeżeli dotyczy). Opracowanie metryczki oraz jej aktualność nadzoruje koordynator/kierownik projektu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oznaczenia materiałów graficznych symbolem Unii Europejskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na wszystkich materiałach związanych z realizacją projektów Erasmus+ należy umieszczać: emblemat Unii Europejskiej (flaga UE) oraz obowiązkowe oświadczenie:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Sfinansowano ze środków Unii Europejskiej. Wyrażone opinie i poglądy są wyłącznie opiniami ich autorów i nie muszą odzwierciedlać oficjalnego stanowiska Unii Europejskiej ani Narodowej Agencji Programu Erasmus+. Unia Europejska ani instytucja udzielająca dofinansowania nie ponoszą za nie odpowiedzialności.”",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oznaczenia dotyczą: dokumentów informacyjnych i regulaminów, prezentacji, plakatów, ulotek, certyfikatów, publikacji, materiałów cyfrowych: strony WWW, media społecznościowe, newslettery, materiałów filmowych, fotograficznych oraz materiałów upowszechniających rezultaty mobilności. Emblemat UE musi być dobrze widoczny oraz stosowany w oryginalnej formie, bez zmian proporcji, kolorów i elementów graficznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Widoczność finansowania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na dokumentach księgowych związanych z realizacją projektu należy stosować opis:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Wydatek został sfinansowany ze środków Programu Erasmus+ w ramach realizacji umowy nr ……… ”. Opis powinien być umieszczony w sposób czytelny i trwały oraz umożliwiać jednoznaczną identyfikację projektu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podczas wydarzeń związanych z realizacją programu Erasmus+ (m.in. spotkań informacyjnych, konferencji, szkoleń, działań upowszechniających) należy zapewnić informację o współfinansowaniu poprzez: ulotki, plakaty, roll-upy, baner, oznaczenie sal i materiałów szkoleniowych, prezentacje multimedialne z obowiązkowymi elementami graficznymi, informacje publikowane na stronie Uczelni i w mediach społecznościowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Monitorowanie i odpowiedzialność",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Za prawidłowe stosowanie zasad widoczności odpowiada kierownik projektu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Warunki obowiązywania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie osoby zaangażowane w realizację działań Erasmus+ mają obowiązek stosować niniejsze zasady.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku aktualizacji wytycznych Komisji Europejskiej lub Narodowej Agencji, zasady zostaną zaktualizowane. Zasady obowiązują zarówno uczestników mobilności, jak i pracowników wspierających obsługę Programu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kryteria_formalne_sta.pdf (204.62 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kryteria_formalne_stt-1.pdf (204.46 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procedura_realizacji_wyjazdow_pracownikow_prz_na_szkolenia_za_granica_w_ramach_programu_erasmus.pdf (78.49 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procedura_realizacji_wyjazdow_pracownikow_prz_w_celu_przeprowadzenia_zajec_dydaktycznych_w_ramach_programu_erasmus.pdf (78.66 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "procedura_realizacji_studiow_ipraktyk_za_granica_przez_studentow_politechniki_rzeszowskiej_w_ramach_programu_erasmus.pdf (968.39 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dzialania_w_zakresie_realizacji_zadan_w_ramach_programu_erasmus.pdf (46.01 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plan_wydatkow_z_dzialan_os.pdf (50.28 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "O programie\nErasmus+ to program Unii Europejskiej, który umożliwia studentom i pracownikom wyjazdy zagraniczne. Jego głównym celem jest rozwój edukacyjny/dydaktyczny/zawodowy, zdobycie doświadczenia międzynarodowego oraz poznanie innych kultur, krajów i zwyczajów.\nErasmus na studia\nW tym wariancie student:\nwyjeżdża na 3 do 12 miesięcy na uczelnię partnerską,\nuczestniczy tam w zajęciach i zdaje egzaminy,\nzaliczone przedmioty są uznawane przez jego macierzystą uczelnię.\nDzięki temu można studiować np. semestr lub rok w innym kraju, nie przerywając studiów w Polsce.\nErasmus na praktyki\nW tej opcji student:\nwyjeżdża do firmy, organizacji lub instytucji zagranicznej,\nodbywa praktyki zawodowe od 2 do 12 miesięcy,\nzdobywa doświadczenie zawodowe i rozwija język obcy.\nErasmus - przeprowadzenie zajęć dydaktycznych (pracownicy naukowi)\nwyjazd do uczelni partnerskiej w celu przeprowadzenia zajęć dydaktycznych\nnawiązanie kontaktów\nwspólne projekty/działania/badania naukowe\nErasmus - odbycie szkolenia (pracownicy niebędący nauczycielami akademickimi)\npodnoszenie kompetencji zawodowych i językowych w trakcie szkolenia w instytucji zagranicznej\nwymiana doświadczeń\nGłówne cele programu",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Program Erasmus ma kilka ważnych celów:\nrozwój kompetencji językowych,\nzdobycie doświadczenia zawodowego i akademickiego,\npoznanie kultury innych krajów,\nzwiększenie szans na rynku pracy.\nErasmus to program, który daje studentom możliwość nauki lub pracy za granicą z finansowym wsparciem Unii Europejskiej, bez konieczności przerywania studiów.\nHarmonogram działań Działu Współpracy Międzynarodowej (DWM) w zakresie realizacji zadań w ramach Programu Erasmus\nStyczeń – przygotowanie aplikacji o uzyskanie funduszy z programu Erasmus, zaplanowanie działań oraz harmonogramu pracy DWM, przedłużenie i zawieranie nowych umów dwustronnych z instytucjami zagranicznymi\nLuty – złożenie aplikacji o fundusze na realizację działań w ramach Programu Erasmus do Narodowej Agencji Programu Erasmus (NA), rozliczanie wyjazdów studentów ze studiów z partnerskich uczelni zagranicznych, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy studentów z uczelni partnerskich, organizacja Orientation Day/Wellcome Day i Erasmus Day oraz programu turystyczno-krajoznawczego dla przyjeżdżających studentów",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Marzec – nabór studentów na studia i praktyki zagraniczne w ramach programu Erasmus, pomoc i wsparcie dla wyjeżdżających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), zapewnienie wsparcia dla przyjeżdżających studentów i pracowników (dokumenty, legitymacje, pomoc studentów -buddy/Mentor)\nKwiecień – przygotowanie aplikacji studentów do uczelni partnerskich, przygotowanie raportów przejściowych do Narodowej Agencji, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy pracowników z uczelni partnerskich (dokumenty, plan pobytu, wsparcie), realizacja programu turystyczno-krajoznawczego dla przyjeżdzających studentów\nMaj – przygotowanie podstawowych dokumentów wyjazdowych: Online Learning Agreement, Learning Agreement oraz Mobility Agreement, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy pracowników z uczelni partnerskich, organizacja Staff Week\nCzerwiec – wsparcie przy przygotowywaniu dokumentacji na wyjazdy studentów, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Lipiec – zakończenie działań i wydatków finansowych, przygotowanie, w uzgodnieniu z Działem Księgowym, i wysłanie raportu końcowy z umowy finansowej do NA\nSierpień – wyjazdy studentów, przygotowanie dokumentacji i podpisanie nowej umowy finansowej z Agencją Narodową, planowanie liczby mobilności pracowników, omówienie zasad i kryteriów naboru pracowników\nWrzesień – wyjazdy studentów, pomoc i wsparcie dla wyjeżdżających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), przyjazdy studentów zagranicznych, zaplanowanie naboru dla pracowników\nPaździernik – wyjazdy i przyjazdy studentów zagranicznych, pomoc i wsparcie dla wyjeżdzających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), nabór na wyjazdy w celu przeprowadzenia zajęć dydaktycznych (STA) oraz w celach szkoleniowych (STT) z kolejnej umowy finansowej (ogłoszenie naboru, zasad dofinasowania i kwalifikacji, terminów)\nListopad – pomoc i wsparcie dla wyjeżdżających pracowników (dokumenty, ubezpieczenie, bilety, umowy, fundusze), wsparcie przyjeżdżających studentów i pracowników (zmiany w LA, organizacja pobytu, program adaptacyjny)\nGrudzień – rozliczenia finansowe wydatków na koniec roku, raporty",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "Zasady zapewnienia widoczności Programu Erasmus+ Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nEdycja: 2021-2027\nProjekty Erasmus\nMetryczka projektu Erasmusa musi zawierać następujące dane: numer umowy, nazwę projektu, opis akcji, dane instytucji pośredniczącej, lidera projektu (koordynatora), kierownika projektu, partnerów (jeżeli dotyczy), cele projektu oraz daty rozpoczęcia i zakończenia projektu. Metryczka oraz strona, na której jest publikowana, muszą zawierać obowiązkowe logotypy: emblemat Unii Europejskiej, wymagane oznaczenia dotyczące współfinansowania ze środków UE, logo Programu Erasmus+ (jeżeli dotyczy). Opracowanie metryczki oraz jej aktualność nadzoruje koordynator/kierownik projektu.\nOznaczenia materiałów graficznych symbolem Unii Europejskiej\nNa wszystkich materiałach związanych z realizacją projektów Erasmus+ należy umieszczać: emblemat Unii Europejskiej (flaga UE) oraz obowiązkowe oświadczenie:",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "„Sfinansowano ze środków Unii Europejskiej. Wyrażone opinie i poglądy są wyłącznie opiniami ich autorów i nie muszą odzwierciedlać oficjalnego stanowiska Unii Europejskiej ani Narodowej Agencji Programu Erasmus+. Unia Europejska ani instytucja udzielająca dofinansowania nie ponoszą za nie odpowiedzialności.”\nOznaczenia dotyczą: dokumentów informacyjnych i regulaminów, prezentacji, plakatów, ulotek, certyfikatów, publikacji, materiałów cyfrowych: strony WWW, media społecznościowe, newslettery, materiałów filmowych, fotograficznych oraz materiałów upowszechniających rezultaty mobilności. Emblemat UE musi być dobrze widoczny oraz stosowany w oryginalnej formie, bez zmian proporcji, kolorów i elementów graficznych.\nWidoczność finansowania\nNa dokumentach księgowych związanych z realizacją projektu należy stosować opis:\n„Wydatek został sfinansowany ze środków Programu Erasmus+ w ramach realizacji umowy nr ……… ”. Opis powinien być umieszczony w sposób czytelny i trwały oraz umożliwiać jednoznaczną identyfikację projektu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Podczas wydarzeń związanych z realizacją programu Erasmus+ (m.in. spotkań informacyjnych, konferencji, szkoleń, działań upowszechniających) należy zapewnić informację o współfinansowaniu poprzez: ulotki, plakaty, roll-upy, baner, oznaczenie sal i materiałów szkoleniowych, prezentacje multimedialne z obowiązkowymi elementami graficznymi, informacje publikowane na stronie Uczelni i w mediach społecznościowych.\nMonitorowanie i odpowiedzialność\nZa prawidłowe stosowanie zasad widoczności odpowiada kierownik projektu.\nWarunki obowiązywania\nWszystkie osoby zaangażowane w realizację działań Erasmus+ mają obowiązek stosować niniejsze zasady.\nW przypadku aktualizacji wytycznych Komisji Europejskiej lub Narodowej Agencji, zasady zostaną zaktualizowane. Zasady obowiązują zarówno uczestników mobilności, jak i pracowników wspierających obsługę Programu.\nPliki do pobrania\nkryteria_formalne_sta.pdf (204.62 KB, pdf)\nkryteria_formalne_stt-1.pdf (204.46 KB, pdf)\nprocedura_realizacji_wyjazdow_pracownikow_prz_na_szkolenia_za_granica_w_ramach_programu_erasmus.pdf (78.49 KB, pdf)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "procedura_realizacji_wyjazdow_pracownikow_prz_w_celu_przeprowadzenia_zajec_dydaktycznych_w_ramach_programu_erasmus.pdf (78.66 KB, pdf)\nprocedura_realizacji_studiow_ipraktyk_za_granica_przez_studentow_politechniki_rzeszowskiej_w_ramach_programu_erasmus.pdf (968.39 KB, pdf)\ndzialania_w_zakresie_realizacji_zadan_w_ramach_programu_erasmus.pdf (46.01 KB, pdf)\nplan_wydatkow_z_dzialan_os.pdf (50.28 KB, pdf)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

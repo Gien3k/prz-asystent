@@ -1,0 +1,539 @@
+{
+ "document": "dyplom-wch/procedura-zlozenia-pracy-dyplomowej-magisterskiej-od-roku-akad-2026-2027",
+ "work": "dyplom-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura złożenia pracy dyplomowej magisterskiej od roku akad. 2026/2027",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Koncepcja, tytuł oraz plan pracy zostają sformułowane przez promotora pracy. Zaleca się, aby prace miały charakter doświadczalny i były zgodne z działalnością naukową promotora.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W ramach pracy dyplomowej dyplomant może stworzyć program komputerowy, wykonać pomiary eksperymentalne lub wykonać inne prace związane z wykorzystaniem narzędzi badawczych odpowiednich dla studiowanego obszaru i profilu kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa powinna zawierać:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opracowanie literaturowe (zawierające odpowiednie dane bibliograficzne) dotyczące zarysu problemu pracy, opisujące stan dotychczasowej wiedzy i uzasadniające wybór danej problematyki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opis wykorzystanych metod badawczych oraz uzyskanych wyników wraz z ich dokumentacją (wykresy, grafiki, zdjęcia, tabele);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podsumowanie wyników i płynące z nich wnioski z odniesieniem do literatury przedmiotu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania formalne i redakcyjne dotyczące układu pracy dyplomowej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tekst pracy dyplomowej należy redagować ustalając: czcionkę Times New Roman 12 pkt; odstęp 1,5; marginesy 2 cm;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuł pracy dyplomowej musi być zgodny z kartą pracy dyplomowej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pierwsza strona pracy dyplomowej musi być zgodna ze wzorem strony tytułowej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w wykazie literatury zamieszcza się wyłącznie pozycje, na które powołano się w pracy a kolejność numerów w wykazie ma być zgodna z kolejnością pojawiania się danej pozycji w tekście.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Integralną część pracy dyplomowej stanowi:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oświadczenie o samodzielnym wykonania pracy (załącznik nr 1 do Zarządzenia Nr 11/2025 Rektora Politechniki Rzeszowskiej z dnia 24 lutego 2025 r.) - składane w APD w postaci elektronicznej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tabela stanowiąca wykaz obszarów i narzędzi GenAI stosowanych w pracy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proces składania, zatwierdzania prac dyplomowych odbywa się za pomocą Archiwum Prac Dyplomowych (APD). Instrukcje obsługi APD dedykowane dla studenta, promotora pracy i recenzenta są zamieszczone na stronie https://apd.prz.edu.pl/documents/page/instrukcja/.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po wykonaniu i zredagowaniu pracy, dyplomant wprowadza do APD elektroniczną wersję pracy w formatach doc i pdf.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzającej w Jednolitym Systemie Antyplagiatowym (JSA).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor pracy na podstawie raportu z badania antyplagiatowego podejmuje decyzję o zaakceptowaniu pracy i wnioskuje o dopuszczenie jej do obrony lub decyduje o jej niezaakceptowaniu, w przypadku gdy zawiera istotne podobieństwa wykryte w ramach weryfikacji przez JSA.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku, gdy zachodzi obawa przypisania sobie przez studenta autorstwa istotnego fragmentu lub innych elementów cudzego utworu dziekan, na wniosek promotora pracy, kieruje zawiadomienie do Rektora Uczelni w celu rozpatrzenia sprawy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tym przypadku, dopuszczenie studenta do egzaminu dyplomowego może nastąpić wyłącznie po przygotowaniu pracy na nowy temat, co oznacza konieczność rozwiązania innego problemu inżynierskiego/badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki inżynierskiej/badawczej pracy. Temat nowej pracy zatwierdza dziekan. Nowa praca może być wysłana do systemu APD nie wcześniej niż po upływie 6 tygodni od daty otrzymania negatywnego raport.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku, gdy współczynnik PRP (10 i więcej wyrazów we frazie) przekracza tzw. „wysoki próg podobieństwa” (40%), a promotor pracy wnioskuje o dopuszczenie pracy do obrony, zobowiązany jest do odręcznego uzasadnienia swojej decyzji na ostatniej stronie raportu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor może wnioskować o dopuszczenie pracy do obrony tylko wówczas, gdy uznaje za niezbędne dla pracy zapożyczenia, które wynikają z umieszczenia w niej wymienionych niżej elementów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "cytatów sporządzonych zgodnie z art. 29 ustawy o prawie autorskim i prawach pokrewnych, które nie ograniczają samodzielności pracy;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "załączników, gdy przekazanie ich treści nie może być dokonane w inny sposób (np. poprzez umieszczenie informacji w bibliografii);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ogólnie przyjętych procedur badawczych;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ogólnie przyjętych sformułowań i definicji z zakresu dyscypliny naukowej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nagłówków tabel, schematów, wykresów, rysunków, zdjęć itp.;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opisów bibliograficznych zawartych w przypisach i wykazie literatury.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku akceptacji pracy po zapoznaniu się z wynikami badania JSA, promotor pracy sporządza wydruk raportu ogólnego z uzyskanymi wskaźnikami podobieństwa, podpisuje raport i przekazuje do Dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor pracy na podstawie tabeli stanowiącej wykaz obszarów i narzędzi GenAI stosowanych w pracy (załącznik do pracy dyplomowej) podejmuje decyzję o zaakceptowaniu pracy i wnioskuje o dopuszczenie jej do obrony lub decyduje o jej niezaakceptowaniu (Oświadczenie opiekuna). Podpisane oświadczenie należy złożyć w Dziekanacie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Brak akceptacji ma miejsce, gdy praca zawiera zbyt wiele elementów wygenerowanych przez GenAI, przez co praca dyplomowa nie spełnia regulaminowego wymogu samodzielnego opracowania zagadnienia naukowego lub praktycznego albo dokonania technicznego prezentującego ogólną wiedzę i umiejętności studenta związane ze studiami na danym kierunku, poziomie i profilu oraz umiejętności samodzielnego analizowania i wnioskowania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku spełnienia kryteriów opisanych w pkt 13 i 14 dziekan dopuszcza pracę do obrony na podstawie złożonego raportu i oświadczenia promotora.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student jest zobowiązany złożyć pracę dyplomową w roku planowego ukończenia studiów nie później niż do końca sesji poprawkowej danego semestru. Szczegółowy terminarz obowiązujący w danym semestrze określa dziekan i przekazuje do wiadomości studentów drogą elektroniczną nie później niż 30 dni przed zakończeniem semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekan, na pisemny wniosek studenta, może przesunąć termin złożenia pracy dyplomowej zgodnie z §50 Regulaminu studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor pracy i recenzent zobowiązani są do wypełnienia oraz zatwierdzenia w APD formularza oceny stanowiącej recenzję pracy. Recenzje sporządzone w systemie teleinformatycznym umożliwiającym uwierzytelnienie pracownika nie wymagają opatrywania ich podpisami. Wydruk recenzji podpisany przez dziekana przechowuje się w teczce akt osobowych studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Promotor pracy przekazuje w formie elektronicznej na adres chemia@prz.edu.pl propozycję dwóch recenzentów. Dziekan wybiera recenzenta spośród zaproponowanych kandydatur lub samodzielnie wskazuje recenzenta pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po uzyskaniu przez pracę w APD statusu „Gotowa do obrony”, dyplomant przesyła komplet podpisanych odręcznie dokumentów w formie skanu lub fotografii, jako załączniki do maila kierowanego na adres obronyzdalnewch@prz.edu.pl, z adresu mailowego rejestrowanego w domenie uczelnianej (stud.prz.edu.pl), w temacie wiadomości wpisując IMIĘ i NAZWISKO, KIERUNEK STUDIÓW. W skład kompletu dokumentów wchodzi:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wykaz osiągnięć indywidualnych (również w formie edytowalnej)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wniosek o wydanie dyplomu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgodę na wzięcie udziału w Badaniu losów zawodowych absolwentów Politechniki Rzeszowskiej (opcjonalnie).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dyplomant jest zobowiązany do śledzenia statusu elektronicznej karty obiegowej na stronie USOSWeb https://usos.prz.edu.pl/ (Zakładka: \"DLA WSZYSTKICH\" -> \"MOJE OBIEGÓWKI\"). Na trzy dni przed planowanym terminem obrony pracy dyplomowej status karty obiegowej powinien być „Aktywna (wypełniona)”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Procedura złożenia pracy dyplomowej magisterskiej od roku akad. 2026/2027\nKoncepcja, tytuł oraz plan pracy zostają sformułowane przez promotora pracy. Zaleca się, aby prace miały charakter doświadczalny i były zgodne z działalnością naukową promotora.\nW ramach pracy dyplomowej dyplomant może stworzyć program komputerowy, wykonać pomiary eksperymentalne lub wykonać inne prace związane z wykorzystaniem narzędzi badawczych odpowiednich dla studiowanego obszaru i profilu kształcenia.\nPraca dyplomowa powinna zawierać:\nopracowanie literaturowe (zawierające odpowiednie dane bibliograficzne) dotyczące zarysu problemu pracy, opisujące stan dotychczasowej wiedzy i uzasadniające wybór danej problematyki;\nopis wykorzystanych metod badawczych oraz uzyskanych wyników wraz z ich dokumentacją (wykresy, grafiki, zdjęcia, tabele);\npodsumowanie wyników i płynące z nich wnioski z odniesieniem do literatury przedmiotu.\nWymagania formalne i redakcyjne dotyczące układu pracy dyplomowej:\ntekst pracy dyplomowej należy redagować ustalając: czcionkę Times New Roman 12 pkt; odstęp 1,5; marginesy 2 cm;\ntytuł pracy dyplomowej musi być zgodny z kartą pracy dyplomowej;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "pierwsza strona pracy dyplomowej musi być zgodna ze wzorem strony tytułowej;\nw wykazie literatury zamieszcza się wyłącznie pozycje, na które powołano się w pracy a kolejność numerów w wykazie ma być zgodna z kolejnością pojawiania się danej pozycji w tekście.\nIntegralną część pracy dyplomowej stanowi:\nstreszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);\nnie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);\noświadczenie o samodzielnym wykonania pracy (załącznik nr 1 do Zarządzenia Nr 11/2025 Rektora Politechniki Rzeszowskiej z dnia 24 lutego 2025 r.) - składane w APD w postaci elektronicznej;\ntabela stanowiąca wykaz obszarów i narzędzi GenAI stosowanych w pracy\nProces składania, zatwierdzania prac dyplomowych odbywa się za pomocą Archiwum Prac Dyplomowych (APD). Instrukcje obsługi APD dedykowane dla studenta, promotora pracy i recenzenta są zamieszczone na stronie https://apd.prz.edu.pl/documents/page/instrukcja/.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Po wykonaniu i zredagowaniu pracy, dyplomant wprowadza do APD elektroniczną wersję pracy w formatach doc i pdf.\nPromotor pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzającej w Jednolitym Systemie Antyplagiatowym (JSA).\nPromotor pracy na podstawie raportu z badania antyplagiatowego podejmuje decyzję o zaakceptowaniu pracy i wnioskuje o dopuszczenie jej do obrony lub decyduje o jej niezaakceptowaniu, w przypadku gdy zawiera istotne podobieństwa wykryte w ramach weryfikacji przez JSA.\nW przypadku, gdy zachodzi obawa przypisania sobie przez studenta autorstwa istotnego fragmentu lub innych elementów cudzego utworu dziekan, na wniosek promotora pracy, kieruje zawiadomienie do Rektora Uczelni w celu rozpatrzenia sprawy.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "W tym przypadku, dopuszczenie studenta do egzaminu dyplomowego może nastąpić wyłącznie po przygotowaniu pracy na nowy temat, co oznacza konieczność rozwiązania innego problemu inżynierskiego/badawczego, który nie był podejmowany w poprzedniej pracy. Nowy temat nie może być modyfikacją poprzedniego tematu, bez zasadniczej zmiany problematyki inżynierskiej/badawczej pracy. Temat nowej pracy zatwierdza dziekan. Nowa praca może być wysłana do systemu APD nie wcześniej niż po upływie 6 tygodni od daty otrzymania negatywnego raport.\nW przypadku, gdy współczynnik PRP (10 i więcej wyrazów we frazie) przekracza tzw. „wysoki próg podobieństwa” (40%), a promotor pracy wnioskuje o dopuszczenie pracy do obrony, zobowiązany jest do odręcznego uzasadnienia swojej decyzji na ostatniej stronie raportu.\nPromotor może wnioskować o dopuszczenie pracy do obrony tylko wówczas, gdy uznaje za niezbędne dla pracy zapożyczenia, które wynikają z umieszczenia w niej wymienionych niżej elementów:\ncytatów sporządzonych zgodnie z art. 29 ustawy o prawie autorskim i prawach pokrewnych, które nie ograniczają samodzielności pracy;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "załączników, gdy przekazanie ich treści nie może być dokonane w inny sposób (np. poprzez umieszczenie informacji w bibliografii);\nogólnie przyjętych procedur badawczych;\nogólnie przyjętych sformułowań i definicji z zakresu dyscypliny naukowej;\nnagłówków tabel, schematów, wykresów, rysunków, zdjęć itp.;\nopisów bibliograficznych zawartych w przypisach i wykazie literatury.\nW przypadku akceptacji pracy po zapoznaniu się z wynikami badania JSA, promotor pracy sporządza wydruk raportu ogólnego z uzyskanymi wskaźnikami podobieństwa, podpisuje raport i przekazuje do Dziekanatu.\nPromotor pracy na podstawie tabeli stanowiącej wykaz obszarów i narzędzi GenAI stosowanych w pracy (załącznik do pracy dyplomowej) podejmuje decyzję o zaakceptowaniu pracy i wnioskuje o dopuszczenie jej do obrony lub decyduje o jej niezaakceptowaniu (Oświadczenie opiekuna). Podpisane oświadczenie należy złożyć w Dziekanacie.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Brak akceptacji ma miejsce, gdy praca zawiera zbyt wiele elementów wygenerowanych przez GenAI, przez co praca dyplomowa nie spełnia regulaminowego wymogu samodzielnego opracowania zagadnienia naukowego lub praktycznego albo dokonania technicznego prezentującego ogólną wiedzę i umiejętności studenta związane ze studiami na danym kierunku, poziomie i profilu oraz umiejętności samodzielnego analizowania i wnioskowania.\nW przypadku spełnienia kryteriów opisanych w pkt 13 i 14 dziekan dopuszcza pracę do obrony na podstawie złożonego raportu i oświadczenia promotora.\nStudent jest zobowiązany złożyć pracę dyplomową w roku planowego ukończenia studiów nie później niż do końca sesji poprawkowej danego semestru. Szczegółowy terminarz obowiązujący w danym semestrze określa dziekan i przekazuje do wiadomości studentów drogą elektroniczną nie później niż 30 dni przed zakończeniem semestru.\nDziekan, na pisemny wniosek studenta, może przesunąć termin złożenia pracy dyplomowej zgodnie z §50 Regulaminu studiów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Promotor pracy i recenzent zobowiązani są do wypełnienia oraz zatwierdzenia w APD formularza oceny stanowiącej recenzję pracy. Recenzje sporządzone w systemie teleinformatycznym umożliwiającym uwierzytelnienie pracownika nie wymagają opatrywania ich podpisami. Wydruk recenzji podpisany przez dziekana przechowuje się w teczce akt osobowych studenta.\nPromotor pracy przekazuje w formie elektronicznej na adres chemia@prz.edu.pl propozycję dwóch recenzentów. Dziekan wybiera recenzenta spośród zaproponowanych kandydatur lub samodzielnie wskazuje recenzenta pracy.\nPo uzyskaniu przez pracę w APD statusu „Gotowa do obrony”, dyplomant przesyła komplet podpisanych odręcznie dokumentów w formie skanu lub fotografii, jako załączniki do maila kierowanego na adres obronyzdalnewch@prz.edu.pl, z adresu mailowego rejestrowanego w domenie uczelnianej (stud.prz.edu.pl), w temacie wiadomości wpisując IMIĘ i NAZWISKO, KIERUNEK STUDIÓW. W skład kompletu dokumentów wchodzi:\nwykaz osiągnięć indywidualnych (również w formie edytowalnej)\nwniosek o wydanie dyplomu\nzgodę na wzięcie udziału w Badaniu losów zawodowych absolwentów Politechniki Rzeszowskiej (opcjonalnie).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "Dyplomant jest zobowiązany do śledzenia statusu elektronicznej karty obiegowej na stronie USOSWeb https://usos.prz.edu.pl/ (Zakładka: \"DLA WSZYSTKICH\" -> \"MOJE OBIEGÓWKI\"). Na trzy dni przed planowanym terminem obrony pracy dyplomowej status karty obiegowej powinien być „Aktywna (wypełniona)”.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

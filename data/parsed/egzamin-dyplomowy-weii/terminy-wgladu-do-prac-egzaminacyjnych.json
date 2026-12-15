@@ -1,0 +1,106 @@
+{
+ "document": "egzamin-dyplomowy-weii/terminy-wgladu-do-prac-egzaminacyjnych",
+ "work": "egzamin-dyplomowy-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Terminy wglądu do prac egzaminacyjnych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikacja efektów uczenia się z dnia 11.01.2027",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wgląd do prac: 14.01.2027, sala A-108, od 10:30 do 11:30",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikacja efektów uczenia się z dnia 18.01.2027",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wgląd do prac: 21.01.2027, sala A-108, od 10:30 do 11:30",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Weryfikacja efektów uczenia się z dnia 01.02.2027",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wgląd do prac: 04.02.2027, sala A-108, od 10:30 do 11:30",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Terminy wglądu do prac egzaminacyjnych\nWeryfikacja efektów uczenia się z dnia 11.01.2027\nwgląd do prac: 14.01.2027, sala A-108, od 10:30 do 11:30\nWeryfikacja efektów uczenia się z dnia 18.01.2027\nwgląd do prac: 21.01.2027, sala A-108, od 10:30 do 11:30\nWeryfikacja efektów uczenia się z dnia 01.02.2027\nwgląd do prac: 04.02.2027, sala A-108, od 10:30 do 11:30",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

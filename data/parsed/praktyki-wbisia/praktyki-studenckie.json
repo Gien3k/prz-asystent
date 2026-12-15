@@ -1,0 +1,783 @@
+{
+ "document": "praktyki-wbisia/praktyki-studenckie",
+ "work": "praktyki-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki studenckie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Informacje ogólne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyki zawodowe stanowią integralną część programu nauczania i podlegają zaliczeniu. Praktyki programowe realizowane są na studiach stacjonarnych i niestacjonarnych zgodnie z uchwalonym przez Radę Wydziału planem studiów dla danego kierunku i poziomu kształcenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student ma obowiązek odbyć praktykę programową w wymiarze godzinowym określonym w planie studiów. Studenckie praktyki zawodowe powinny obywać się w okresie wakacji. Istnieje możliwość odbycia praktyki w ciągu roku akademickiego, pod warunkiem, że ich organizacja nie zakłóci realizacji zajęć dydaktycznych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady organizacji praktyk dla studentów Politechniki Rzeszowskiej określa Zarządzenie Nr 2/2024 Rektora PRz z dnia 9 stycznia 2024 r. zmieniające Zarządzenie Nr 39/2021 Rektora PRz z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji praktyk dla studentów Politechniki Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowych informacji na temat praktyk udzielają wydziałowi pełnomocnicy ds. praktyk studenckich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekunowie praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2026-07-17",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek ARCHITEKTURA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. arch. Karolina Kozłowska, Bud V-D, pokój 38",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun praktyk studenckich",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: kkozlowska@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telefon 17 865 1712",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek BUDOWNICTWO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Zakarya Kamel, Bud. P, pokój 41",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierownik praktyk studenckich na WBIŚiA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun praktyk studenckich",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mailt: kamzak@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "strona domowa: https://v.prz.edu.pl/kamzak",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telefon 17 865 1984",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek INŻYNIERIA ŚRODOWISKA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr hab. inż. Kamil Pochwat, prof. PRz, Bud K, pokój 58",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun praktyk studenckich",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: kp@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telefon 17 743 2409",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek ENERGETYKA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr hab. inż. Kamil Pochwat, prof. PRz, Bud K, pokój 58",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun praktyk studenckich",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: kp@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telefon 17 743 2409",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek GEODEZJA I PLANOWANIE PRZESTRZENNE",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Paweł Matuła Bud P, pokój 32",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun praktyk studenckich",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: p.matula@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek TRANSPORT",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Andrzej Wojnar Bud P, pokój 209",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun praktyk studenckich",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: awojnar@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "telefon 17 865 1615",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Programy praktyk",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2026-06-11",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek ARCHITEKTURA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Semestralna Praktyka Zawodowa Architektoniczna",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek BUDOWNICTWO",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia stacjonarne pierwszego stopnia, IV rok",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka budowlana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia niestacjonarne pierwszego stopnia, III rok",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka budowlana",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek ENERGETYKA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia stacjonarne pierwszego stopnia, III rok",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka technologiczna",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek INŻYNIERIA ŚRODOWISKA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia stacjonarne pierwszego stopnia, IV rok",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka zawodowa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia niestacjonarne pierwszego stopnia, III rok",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praktyka budowlana (technologiczna)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty niezbędne w procesie realizacji i zaliczenia praktyk zawodowych:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2026-03-23",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 1 - Skierowanie na praktyki zawodowe (14.27 KB, docx)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 1 - Skierowanie na praktyki zawodowe (89.75 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 2 - Oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe (13.08 KB, docx)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 2 - Oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe (117.36 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 3 - Umowa w sprawie organizacji praktyki zawodowej (401.49 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 5 - Zaświadczenie o odbyciu praktyki zawodowej (9.92 KB, bin)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 5 - Zaświadczenie o odbyciu praktyki zawodowej (281.60 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 6 - Informacja o efektach uczenia się w zakresie wiedzy, umiejętności i kompetencji społecznych określonych w programie studiów dla zajęć praktyka zawodowa (12.32 KB, bin)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 6 - Informacja o efektach uczenia się w zakresie wiedzy, umiejętności i kompetencji społecznych określonych w programie studiów dla zajęć praktyka zawodowa (282.68 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 7a - Umowa w sprawie organizacji nieobowiązkowej praktyki (398.89 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 8 - Wniosek o ubezpieczenie od następstw nieszczęśliwych wypadków (13.22 KB, docx)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 8 - Wniosek o ubezpieczenie od następstw nieszczęśliwych wypadków (121.53 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Harmonogram praktyki (31.32 KB, docx)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Praktyki studenckie\nInformacje ogólne\nPraktyki zawodowe stanowią integralną część programu nauczania i podlegają zaliczeniu. Praktyki programowe realizowane są na studiach stacjonarnych i niestacjonarnych zgodnie z uchwalonym przez Radę Wydziału planem studiów dla danego kierunku i poziomu kształcenia.\nStudent ma obowiązek odbyć praktykę programową w wymiarze godzinowym określonym w planie studiów. Studenckie praktyki zawodowe powinny obywać się w okresie wakacji. Istnieje możliwość odbycia praktyki w ciągu roku akademickiego, pod warunkiem, że ich organizacja nie zakłóci realizacji zajęć dydaktycznych.\nZasady organizacji praktyk dla studentów Politechniki Rzeszowskiej określa Zarządzenie Nr 2/2024 Rektora PRz z dnia 9 stycznia 2024 r. zmieniające Zarządzenie Nr 39/2021 Rektora PRz z dnia 7 kwietnia 2021 r. w sprawie zasad organizacji praktyk dla studentów Politechniki Rzeszowskiej.\nSzczegółowych informacji na temat praktyk udzielają wydziałowi pełnomocnicy ds. praktyk studenckich.\nOpiekunowie praktyk\n2026-07-17\nKierunek ARCHITEKTURA\ndr inż. arch. Karolina Kozłowska, Bud V-D, pokój 38\nOpiekun praktyk studenckich\ne-mail: kkozlowska@prz.edu.pl\ntelefon 17 865 1712\nKierunek BUDOWNICTWO",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "dr inż. Zakarya Kamel, Bud. P, pokój 41\nKierownik praktyk studenckich na WBIŚiA\nOpiekun praktyk studenckich\ne-mailt: kamzak@prz.edu.pl\nstrona domowa: https://v.prz.edu.pl/kamzak\ntelefon 17 865 1984\nKierunek INŻYNIERIA ŚRODOWISKA\ndr hab. inż. Kamil Pochwat, prof. PRz, Bud K, pokój 58\nOpiekun praktyk studenckich\ne-mail: kp@prz.edu.pl\ntelefon 17 743 2409\nKierunek ENERGETYKA\ndr hab. inż. Kamil Pochwat, prof. PRz, Bud K, pokój 58\nOpiekun praktyk studenckich\ne-mail: kp@prz.edu.pl\ntelefon 17 743 2409\nKierunek GEODEZJA I PLANOWANIE PRZESTRZENNE\ndr inż. Paweł Matuła Bud P, pokój 32\nOpiekun praktyk studenckich\ne-mail: p.matula@prz.edu.pl\nKierunek TRANSPORT\ndr inż. Andrzej Wojnar Bud P, pokój 209\nOpiekun praktyk studenckich\ne-mail: awojnar@prz.edu.pl\ntelefon 17 865 1615\nProgramy praktyk\n2026-06-11\nKierunek ARCHITEKTURA\nSemestralna Praktyka Zawodowa Architektoniczna\nKierunek BUDOWNICTWO\nStudia stacjonarne pierwszego stopnia, IV rok\nPraktyka budowlana\nStudia niestacjonarne pierwszego stopnia, III rok\nPraktyka budowlana\nKierunek ENERGETYKA\nStudia stacjonarne pierwszego stopnia, III rok\nPraktyka technologiczna\nKierunek INŻYNIERIA ŚRODOWISKA\nStudia stacjonarne pierwszego stopnia, IV rok",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Praktyka zawodowa\nStudia niestacjonarne pierwszego stopnia, III rok\nPraktyka budowlana (technologiczna)\nDokumenty niezbędne w procesie realizacji i zaliczenia praktyk zawodowych:\n2026-03-23\nPliki do pobrania\nZałącznik nr 1 - Skierowanie na praktyki zawodowe (14.27 KB, docx)\nZałącznik nr 1 - Skierowanie na praktyki zawodowe (89.75 KB, pdf)\nZałącznik nr 2 - Oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe (13.08 KB, docx)\nZałącznik nr 2 - Oświadczenie w sprawie przyjęcia studenta na praktyki zawodowe (117.36 KB, pdf)\nZałącznik nr 3 - Umowa w sprawie organizacji praktyki zawodowej (401.49 KB, pdf)\nZałącznik nr 5 - Zaświadczenie o odbyciu praktyki zawodowej (9.92 KB, bin)\nZałącznik nr 5 - Zaświadczenie o odbyciu praktyki zawodowej (281.60 KB, pdf)\nZałącznik nr 6 - Informacja o efektach uczenia się w zakresie wiedzy, umiejętności i kompetencji społecznych określonych w programie studiów dla zajęć praktyka zawodowa (12.32 KB, bin)\nZałącznik nr 6 - Informacja o efektach uczenia się w zakresie wiedzy, umiejętności i kompetencji społecznych określonych w programie studiów dla zajęć praktyka zawodowa (282.68 KB, pdf)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "Załącznik nr 7a - Umowa w sprawie organizacji nieobowiązkowej praktyki (398.89 KB, pdf)\nZałącznik nr 8 - Wniosek o ubezpieczenie od następstw nieszczęśliwych wypadków (13.22 KB, docx)\nZałącznik nr 8 - Wniosek o ubezpieczenie od następstw nieszczęśliwych wypadków (121.53 KB, pdf)\nHarmonogram praktyki (31.32 KB, docx)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

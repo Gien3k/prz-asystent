@@ -1,0 +1,3132 @@
+{
+ "document": "stopien-doktora/zalacznik_1_uchwaly_senatu_46_2023",
+ "work": "stopien-doktora",
+ "role": "tekst",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 1 do uchwały nr 46/2023",
+    "Senatu PRz z dnia 25 maja 2023 r.",
+    "Sposób postępowania w sprawie nadania stopnia doktora",
+    "na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza",
+    "Przepisy ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Przedmiotem niniejszej regulacji jest określenie sposobu postępowania w sprawie nadania stopnia doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza. Użyte w niniejszym dokumencie określenia oznaczają:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742 z późn. zm.);",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "Uczelnia lub PRz – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "Rektor – Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "5",
+        "title": "",
+        "text": "szkoła doktorska – Szkołę Doktorską Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "6",
+        "title": "",
+        "text": "komisja doktorska – komisję powołaną przez radę dyscypliny działającą na Uczelni właściwą do dokonywania czynności w postępowaniu w sprawie nadania stopnia naukowego doktora;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "7",
+        "title": "",
+        "text": "poziom 8 PRK – poziom 8 Polskiej Ramy Kwalifikacji w znaczeniu określonym ustawą z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji (Dz.U. z 2020 r., poz. 226 z późn. zm.);",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "8",
+        "title": "",
+        "text": "rada dyscypliny – radę dyscypliny działającą na Uczelni, właściwą ze względu na dyscyplinę naukową, do której należą zagadnienia naukowe objęte rozprawą doktorską;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "9",
+        "title": "",
+        "text": "RDN – Radę Doskonałości Naukowej w znaczeniu określonym ustawą;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "10",
+        "title": "",
+        "text": "kandydat – osobę ubiegającą się o nadanie stopnia naukowego doktora.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Na Uczelni stopień doktora nadaje, w drodze decyzji administracyjnej rada dyscypliny – w przypadku nadawania stopnia doktora w dyscyplinie albo Senat – w przypadku nadawania stopnia doktora w dziedzinie.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadku, gdy stopień doktora ma być nadany w dziedzinie, to postępowanie prowadzi Senat i wykonuje czynności identyczne jak rada dyscypliny.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Stopień naukowy doktora nadaje się osobie, która:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "posiada tytuł zawodowy magistra, magistra inżyniera albo równorzędny lub posiada dyplom, o którym mowa w art. 326 ust. 2 pkt 2 lub art. 327 ust. 2 ustawy, dający prawo do ubiegania się o nadanie stopnia doktora w państwie, w którego systemie szkolnictwa wyższego działa uczelnia, która go wydała;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "uzyskała efekty uczenia się dla kwalifikacji na poziomie 8 PRK, przy czym efekty uczenia się w zakresie znajomości nowożytnego języka obcego są potwierdzone certyfikatem lub dyplomem ukończenia studiów, poświadczającymi znajomość tego języka na poziomie biegłości językowej co najmniej B2;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "posiada w dorobku co najmniej:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "jeden artykuł naukowy opublikowany w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowej, które w roku opublikowania artykułu w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy, lub",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "jedną monografię naukową wydaną przez wydawnictwo, które w roku opublikowania monografii w ostatecznej formie było ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. a ustawy, albo rozdział w takiej monografii, lub",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "dzieło artystyczne o istotnym znaczeniu;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "przedstawiła i obroniła rozprawę doktorską;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "spełniła inne wymagania określone przez Uczelnię.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W celu weryfikacji spełnienia wymagania, o którym mowa w ust. 1 pkt 2, w przypadku osoby ubiegającej się o nadanie stopnia doktora, która nie posiada odpowiedniego certyfikatu lub dyplomu ukończenia studiów, możliwe jest przeprowadzenie na Uczelni egzaminu potwierdzającego znajomość nowożytnego języka obcego na poziomie biegłości językowej B2.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W wyjątkowych przypadkach, uzasadnionych najwyższą jakością osiągnięć naukowych, stopień doktora można nadać osobie niespełniającej wymagań określonych w ust. 1 pkt 1, będącej absolwentem studiów pierwszego stopnia lub studentem, który ukończył trzeci rok jednolitych studiów magisterskich.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W przypadku posiadania w dorobku publikacji wieloautorskiej, kandydat przedkłada oświadczenie określające swój wkład w jej powstanie. Jeżeli złożone oświadczenie zawiera błędy lub budzi wątpliwości, przewodniczący rady dyscypliny wzywa osobę ubiegającą się o nadanie stopnia doktora do poprawienia lub uzupełnienia oświadczenia lub do udzielenia wyjaśnień w terminie i formie wskazanych przez radę dyscypliny.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Kandydat zobowiązany jest złożyć oświadczenie, że rozprawa doktorska nie była przedmiotem innego postępowania o nadanie stopnia doktora, ani nie toczy się z jego udziałem postępowanie o nadanie stopnia w tej samej dyscyplinie. W przypadku, gdy kandydat występował wcześniej o nadanie stopnia doktora w tej samej dyscyplinie należy dołączyć dokument potwierdzający zakończenie tego postępowania.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Rozprawa doktorska prezentuje ogólną wiedzę teoretyczną kandydata w dyscyplinie albo dyscyplinach oraz umiejętność samodzielnego prowadzenia pracy naukowej lub artystycznej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Przedmiotem rozprawy doktorskiej jest oryginalne rozwiązanie problemu naukowego, oryginalne rozwiązanie w zakresie zastosowania wyników własnych badań naukowych w sferze gospodarczej lub społecznej albo oryginalne dokonanie artystyczne.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Rozprawę doktorską może stanowić praca pisemna, w tym monografia naukowa, zbiór opublikowanych i powiązanych tematycznie artykułów naukowych, praca projektowa, konstrukcyjna, technologiczna, wdrożeniowa lub artystyczna, a także samodzielna i wyodrębniona część pracy zbiorowej.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "W przypadku, gdy rozprawa doktorska jest samodzielną i wyodrębnioną częścią pracy zbiorowej lub zbiorem opublikowanych i powiązanych tematycznie wieloautorskich artykułów naukowych wymagane jest przedstawienie przez kandydata jego merytorycznego i procentowego wkładu w powstanie pracy, potwierdzonego odpowiednim oświadczeniem współautorów w tym zakresie. Jeżeli praca posiada pięciu lub więcej niż pięciu współautorów, kandydat przedstawia nie mniej niż cztery oświadczenia.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "W przypadku niedopuszczenia do obrony rozprawy doktorskiej albo wydania decyzji o odmowie nadania stopnia doktora, ta sama rozprawa nie może być podstawą do ponownego ubiegania się o nadanie stopnia doktora.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Przed wszczęciem postępowania w sprawie nadania stopnia doktora kandydat zwraca się z wnioskiem do rady dyscypliny o przeprowadzenie weryfikacji uzyskania efektów uczenia się dla kwalifikacji na poziomie 8 PRK, o ile ich nie uzyskał.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadku osoby ubiegającej się o nadanie stopnia doktora weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK dokonuje zespół powołany przez radę dyscypliny spośród członków rady lub innych osób posiadających, co najmniej stopień doktora habilitowanego w dziedzinie objętej tematyką planowanej rozprawy doktorskiej.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zespół, o którym mowa w ust. 2, składa się z co najmniej 3 członków, w tym przewodniczącego oraz sekretarza wskazanych przez radę dyscypliny, przy czym sekretarz i przewodniczący są członkami rady dyscypliny.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zespół, o którym mowa w ust. 2, weryfikuje efekty uczenia się dla kwalifikacji na poziomie 8 PRK w oparciu o zasady określone w załączniku nr 1 niniejszego Sposobu postępowania w sprawie nadania stopnia doktora. W przypadku, gdy dokonanie weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK nie jest możliwe w sposób określony w zdaniu poprzednim, przeprowadza się kandydatowi seminarium na temat wskazany przez zespół oraz egzamin z dyscypliny podstawowej.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Zespół, o którym mowa w ust. 2, sporządza protokół z przebiegu weryfikacji, w którym zawarte będzie stwierdzenie, czy osoba ubiegająca się o nadanie stopnia doktora w trybie eksternistycznym uzyskała efekty uczenia się dla kwalifikacji na poziomie 8 PRK oraz w oparciu o jakie okoliczności dokonano tego stwierdzenia.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Zespół, o którym mowa w ust. 2 podejmuje uchwały w głosowaniu tajnym, zwykłą większością głosów, w obecności co najmniej połowy liczby jego członków.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Kandydat ma prawo ubiegać się tylko jeden raz o ponowne dokonanie weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK, w sposób określony w ust. 4 zdanie pierwsze i nie wcześniej niż po upływie 6 miesięcy od zakończenia negatywnej weryfikacji.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "W przypadku uzyskania oceny negatywnej z egzaminu z dyscypliny podstawowej kandydat ma prawo przystąpić ponownie do tego egzaminu w terminie wyznaczonym przez przewodniczącego zespołu, jednak nie wcześniej niż po upływie sześciu tygodni od daty pierwszego egzaminu i nie więcej niż jeden raz. Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego w przypadku osób ubiegających się o nadanie stopnia doktora w trybie eksternistycznym",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Osoba ubiegająca się o nadanie stopnia doktora w trybie eksternistycznym przed wszczęciem postępowania składa do właściwej rady dyscypliny wniosek o wyznaczenie promotora lub promotorów albo promotora i promotora pomocniczego.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wniosek o wyznaczenie promotora składa się za pośrednictwem przewodniczącego właściwej rady dyscypliny. Wzór wniosku stanowi załącznik nr 2 do niniejszego Sposobu postępowania w sprawie nadania stopnia doktora.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Wniosek o wyznaczenie promotora musi zawierać:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "kwestionariusz osobowy kandydata wraz z wykazem osiągnięć naukowych, dydaktycznych oraz informacją na temat zatrudnienia;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "proponowaną tematykę rozprawy;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "deklaracje osoby proponowanej na promotora o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej wraz z oświadczeniem o spełnianiu warunków określonych w ustawie oraz warunku, o którym mowa w § 6 ust. 4;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "wykaz publikacji i prac badawczych proponowanego promotora lub promotorów z okresu ostatnich 5 lat powiązanych z dyscypliną, w której ma być prowadzone postępowanie;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "oświadczenie o zobowiązaniu się do pokrycia kosztów postępowania, o których mowa w § 16; wzór oświadczenia stanowi załącznik nr 4 do niniejszego Sposobu postępowania w sprawie nadania stopnia doktora.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Promotora lub promotorów wyznacza rada dyscypliny, po ocenie dotyczącej posiadania przez osobę proponowaną na promotora, znaczących osiągnięć w zakresie zagadnień naukowych, których dotyczy proponowana tematyka przyszłej rozprawy doktorskiej oraz innych wymogów wynikających z ustawy.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Drugiego promotora można wyznaczyć w szczególności w przypadku:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "kształcenia w ramach współpracy z inną uczelnią (w tym zagraniczną) lub inną jednostką; drugi promotor wyznaczony zostaje w porozumieniu z właściwym podmiotem współpracującym z Uczelnią;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "interdyscyplinarnego charakteru rozprawy.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Promotor lub promotorzy sporządzają opinie o rozprawie doktorskiej przygotowanej w trybie eksternistycznym w terminie 2 miesięcy od dnia jej przekazania do zaopiniowania.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego dla doktorantów odbywających kształcenie w szkole doktorskiej określa regulamin szkoły doktorskiej.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Promotorem może być osoba posiadająca co najmniej stopień doktora habilitowanego, a promotorem pomocniczym – osoba posiadająca co najmniej stopień doktora.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Promotorem może być osoba niespełniająca warunków określonych w ust. 1, która jest pracownikiem zagranicznej uczelni lub instytucji naukowej, jeżeli rada dyscypliny uzna, że osoba ta posiada znaczące osiągnięcia w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Promotorem nie może zostać osoba, która w okresie ostatnich 5 lat:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "była promotorem 4 doktorantów, którzy zostali skreśleni z listy doktorantów z powodu negatywnego wyniku oceny śródokresowej, lub",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "sprawowała opiekę nad przygotowaniem rozprawy przez co najmniej 2 osoby ubiegające się o stopień doktora, które nie uzyskały pozytywnych recenzji, o których mowa w art. 191 ust. 1 ustawy.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Promotor nie może sprawować opieki naukowej nad więcej niż 4 doktorantami. W wyjątkowych przypadkach rada dyscypliny może wyrazić zgodę na inną liczbę doktorantów.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Do obowiązków promotora należy w szczególności:",
+        "page": 7,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "udzielanie kandydatowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "kontrola i ocena postępu realizacji prac kandydata w zakresie rozprawy doktorskiej;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "współpraca w systematycznym publikowaniu osiągnięć badawczych kandydata w czasopismach naukowych lub w recenzowanych materiałach z konferencji międzynarodowych, które w roku opublikowania artykułów w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "pomoc kandydatowi w organizacji warsztatu badawczego.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Do obowiązków promotora pomocniczego należy w szczególności:",
+        "page": 7,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "udzielanie kandydatowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "pomoc kandydatowi w procesie planowania badań, ich realizacji i analizy wyników w czasie przygotowywania rozprawy doktorskiej.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kandydat może złożyć wniosek o zmianę promotora wraz z uzasadnieniem. Wniosek o zmianę promotora musi spełniać wymogi określone w § 5 ust 3.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W uzasadnionych przypadkach rada dyscypliny może odwołać dotychczasowego promotora oraz wyznaczyć na jego miejsce nowego promotora.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Po odwołaniu promotora przez radę dyscypliny wyznaczenie nowego promotora nastąpić powinno na wniosek kandydata, najpóźniej na kolejnym posiedzeniu rady dyscypliny.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Przepisy ust. 2 stosuje się odpowiednio do promotora pomocniczego.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wszczęcie postępowania w sprawie nadawania stopnia doktora",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Postępowanie w sprawie nadania stopnia doktora wszczyna się na wniosek osoby spełniającej wymagania określone w § 3 ust. 1 pkt 1-3 albo ust. 3 skierowany do rady dyscypliny za pośrednictwem jej przewodniczącego. We wniosku należy wskazać dziedzinę i dyscyplinę albo dziedzinę, w których kandydat ubiega się o nadanie stopnia doktora. Do wniosku dołącza się:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "rozprawę doktorską w 4 egzemplarzach oraz w wersji elektronicznej w formacie pdf wraz ze streszczeniem w języku polskim i angielskim, zapisaną na trwałym nośniku danych;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "pozytywną opinię promotora lub promotorów o rozprawie doktorskiej;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "dokumenty, o których mowa w § 3 ust. 4, 5 i 9;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "dokument potwierdzający spełnienie wymagań określonych w § 3 ust. 1 pkt 1;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "dokument potwierdzający uzyskanie efektów uczenia się dla kwalifikacji na poziomie 8 PRK, przy czym efekty uczenia się w zakresie znajomości nowożytnego języka obcego są potwierdzone certyfikatem lub dyplomem ukończenia studiów, poświadczającymi znajomość tego języka na poziomie biegłości językowej co najmniej B2;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "kopię co najmniej jednej publikacji potwierdzającej spełnienie wymagań określonych § 3 ust. 1 pkt 3;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "wykaz publikacji;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "raport potwierdzający sprawdzenie rozprawy doktorskiej z wykorzystaniem Jednolitego Systemu Antyplagiatowego, podpisany przez promotora lub promotorów;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "kwestionariusz osobowy.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wniosek o wszczęcie postępowania wraz z załącznikami wymienionymi w ust. 1, kandydat składa do przewodniczącego właściwej rady dyscypliny, który dokonuje jego wstępnej oceny formalnej. Wzór wniosku stanowi załącznik nr 3 niniejszego Sposobu postępowania w sprawie nadania stopnia doktora.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Rada dyscypliny podejmuje uchwałę w formie postanowienia o odmowie wszczęcia postępowania w sprawie nadania stopnia doktora, jeżeli osoba, która złożyła wniosek o wszczęcie tego postępowania, nie spełnia wymagań określonych w § 3 ust. 1 pkt 1–3 albo ust. 3 albo nie dołączy do wniosku rozprawy doktorskiej wraz z pozytywną opinią promotora lub promotorów. Na postanowienie o odmowie wszczęcia postępowania przysługuje zażalenie do RDN.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "W przypadku osób, które rozpoczęły studia doktoranckie przed rokiem akademickim 2019/2020 i ubiegają się o nadanie stopnia doktora na zasadach określonych w ustawie, postępowanie w sprawie nadania stopnia doktora wszczyna złożenie wniosku o wyznaczenie promotora lub promotorów albo promotora i promotora pomocniczego.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Tok postępowania w sprawie nadania stopnia doktora",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Do dokonywania czynności w postępowaniu w sprawie nadania stopnia doktora rada dyscypliny może powołać odrębną dla każdego postępowania komisję doktorską.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W skład komisji doktorskiej wchodzi co najmniej 5 osób, w tym promotor lub promotorzy, z wyłączeniem promotora pomocniczego. Członkowie komisji doktorskiej muszą posiadać stopień doktora habilitowanego lub tytuł profesora.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Rada dyscypliny powołując komisję doktorską wskazuje jej przewodniczącego oraz sekretarza będących członkami rady.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Do zadań przewodniczącego komisji doktorskiej należy organizowanie i koordynowanie prac komisji.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W posiedzeniach komisji doktorskiej oraz rady dyscypliny promotor lub promotorzy uczestniczą bez prawa głosu.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Posiedzenia komisji mogą być przeprowadzane przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:",
+          "page": 9,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy posiedzenia mogą wypowiadać się w jego toku",
+            "page": 9,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "z zachowaniem niezbędnych zasad bezpieczeństwa, w tym w szczególności w zakresie ochrony danych osobowych i tajności głosowań.",
+              "page": 9,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Posiedzenia komisji doktorskiej są protokołowane przez sekretarza lub inną osobę wskazaną przez przewodniczącego.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Protokoły są podpisywane przez przewodniczącego komisji doktorskiej.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W postępowaniu w sprawie nadania stopnia doktora rada dyscypliny wyznacza 3 recenzentów spośród osób niebędących pracownikami PRz oraz uczelni, instytutu PAN, instytutu badawczego, instytutu międzynarodowego, Centrum Łukasiewicz albo instytutu Sieci Badawczej Łukasiewicz, których pracownikiem jest osoba ubiegająca się o nadanie stopnia doktora.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Recenzentem może być osoba posiadająca stopień doktora habilitowanego lub tytuł profesora i posiadająca dorobek naukowy w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Recenzentem może być osoba niespełniająca warunków dotyczących posiadanego stopnia lub tytułu naukowego, o których mowa w ust. 2, która jest pracownikiem zagranicznej uczelni, jeśli rada dyscypliny uzna, że osoba ta posiada znaczące osiągnięcia w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Recenzentem nie może być osoba, w stosunku do której zachodzą uzasadnione wątpliwości co do jej bezstronności.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Recenzenci sporządzają recenzje rozprawy doktorskiej w terminie 2 miesięcy od dnia jej doręczenia.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Recenzenci sporządzone recenzje w postaci papierowej wraz z ich kopiami w postaci elektronicznej przekazują do właściwego przewodniczącego rady dyscypliny, który następnie przekazuje je niezwłocznie do komisji doktorskiej.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Po otrzymaniu wszystkich recenzji przewodniczący komisji doktorskiej zwołuje niezwłocznie posiedzenie w celu podjęcia uchwały w sprawie dopuszczenia do publicznej obrony rozprawy doktorskiej.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Do obrony rozprawy doktorskiej może być dopuszczona osoba, która uzyskała pozytywne recenzje od co najmniej 2 recenzentów oraz spełniła wymagania, o których mowa w § 3 ust. 1 pkt 5.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisja doktorska dopuszcza do obrony, wyznaczając termin obrony. W przypadku niedopuszczenia do obrony komisja wydaje negatywną opinię w formie uchwały i wnioskuje do rady dyscypliny o niedopuszczenie do obrony. Rada dyscypliny wydaje postanowienie w tej sprawie w formie uchwały. W przypadku, gdy Rada, pomimo negatywnej opinii komisji, dopuści do obrony, wyznacza jej termin. Na postanowienie o odmowie dopuszczenia do obrony przysługuje zażalenie do RDN.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przewodniczący komisji doktorskiej niezwłocznie przekazuje przewodniczącemu rady dyscypliny niezbędne materiały i informacje, celem zapewnienia udostępnienia w Biuletynie Informacji Publicznej Uczelni informacji i materiałów wskazanych w ust. 2.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przewodniczący rady dyscypliny zapewnia udostępnienie w Biuletynie Informacji Publicznej Uczelni, nie później niż w terminie:",
+          "page": 11,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "30 dni przed wyznaczonym terminem obrony rozprawy doktorskiej:",
+            "page": 11,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "rozprawy doktorskiej będącej pracą pisemną wraz z jej streszczeniem albo opisu rozprawy doktorskiej niebędącej pracą pisemną,",
+              "page": 11,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "recenzji;",
+              "page": 11,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "10 dni przed wyznaczonym terminem obrony rozprawy doktorskiej – informacji o terminie, miejscu i sposobie jej przeprowadzenia.",
+            "page": 11,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku rozprawy doktorskiej, której przedmiot jest objęty tajemnicą prawnie chronioną, udostępnia się tylko recenzje z wyłączeniem treści objętych tą tajemnicą.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Dokumenty, o których mowa w ust. 2, niezwłocznie po ich udostępnieniu zamieszcza się w Zintegrowanym Systemie Informacji o Szkolnictwie Wyższym i Nauce POL-on.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Obrona rozprawy doktorskiej ma charakter publiczny, z wyłączeniem obrony rozprawy doktorskiej, o której mowa w § 13 ust. 3.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Obrona rozprawy doktorskiej odbywa się przed komisją doktorską w składzie poszerzonym o recenzentów z prawem głosu.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Publiczną obronę prowadzi przewodniczący komisji doktorskiej lub osoba przez niego upoważniona spośród członków komisji doktorskiej.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Kandydat, w trakcie publicznej obrony, przedstawia rozprawę, a następnie recenzenci przedstawiają recenzje i odbywa się dyskusja. W przypadku nieobecności recenzenta, jego recenzję w całości odczytuje wskazany przez prowadzącego obronę członek komisji doktorskiej.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Po zakończeniu publicznej obrony komisja doktorska na posiedzeniu niejawnym podejmuje uchwałę w sprawie przyjęcia publicznej obrony rozprawy doktorskiej oraz przygotowuje projekt uchwały dla rady dyscypliny w sprawie nadania stopnia doktora. Komisja doktorska może także podjąć uchwałę zawierającą wniosek do rady dyscypliny o wyróżnienie rozprawy doktorskiej, której co najmniej dwie recenzje zawierały taki wniosek.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Rada dyscypliny, po otrzymaniu od przewodniczącego komisji doktorskiej projektu uchwały w sprawie nadania stopnia doktora, na najbliższym posiedzeniu, wydaje decyzję w formie uchwały w sprawie nadania lub odmowy nadania stopnia doktora. Decyzję w przedmiocie nadania stopnia naukowego doktora podpisuje przewodniczący rady dyscypliny i doręcza się ją niezwłocznie kandydatowi.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Decyzja o odmowie nadania wymaga szczegółowego uzasadnienia.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Od decyzji rady o odmowie nadania stopnia doktora przysługuje odwołanie do RDN za pośrednictwem rady dyscypliny. Termin na wniesienie odwołania wynosi 30 dni od dnia doręczenia decyzji.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Rada dyscypliny przekazuje odwołanie RDN wraz ze swoją opinią i aktami sprawy w terminie 3 miesięcy od dnia złożenia odwołania.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Po rozpatrzeniu odwołania, w terminie nie dłuższym niż 6 miesięcy, RDN utrzymuje w mocy zaskarżoną decyzję albo uchyla ją i przekazuje sprawę do ponownego rozpatrzenia organowi, o którym mowa w art. 178 ust. 1 ustawy, tego samego albo innego podmiotu doktoryzującego.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "W przypadku niedopuszczenia do obrony rozprawy doktorskiej albo wydania decyzji o odmowie nadania stopnia doktora, ta sama rozprawa nie może być podstawą do ponownego ubiegania się o nadanie stopnia doktora.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "12",
+          "title": "",
+          "text": "Obrona rozprawy doktorskiej może być przeprowadzona poza siedzibą Uczelni przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:",
+          "page": 12,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "transmisję obrony w czasie rzeczywistym między jej uczestnikami;",
+            "page": 12,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy obrony mogą wypowiadać się w jej toku − z zachowaniem niezbędnych zasad bezpieczeństwa.",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "13",
+          "title": "",
+          "text": "W uzasadnionych przypadkach posiedzenia rady dyscypliny, komisji doktorskiej oraz publiczna obrona mogą być przeprowadzane w sposób umożliwiający części ich uczestników udział w nich za pomocą środków komunikacji elektronicznej.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady podejmowania uchwał",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "Jeżeli ustawa nie stanowi inaczej, w sprawach dotyczących nadawania stopnia doktora, w tym:",
+        "page": 13,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "wyznaczania promotora lub promotorów oraz promotora pomocniczego;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zmiany promotora, promotorów lub promotora pomocniczego;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "powoływania zespołu w celu weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK w przypadku osób ubiegających się o nadanie stopnia doktora w trybie eksternistycznym;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "powoływania komisji doktorskiej;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "wyznaczania recenzentów;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "wyróżnienia rozprawy doktorskiej, w tym wnioskowania o dokonanie takiego wyróżnienia;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "dopuszczenia do obrony;",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "przyjęcia obrony i nadania stopnia doktora",
+          "page": 13,
+          "children": [
+           {
+            "kind": "tiret",
+            "number": "",
+            "title": "",
+            "text": "odpowiednio rada dyscypliny lub komisja doktorska podejmują uchwały w głosowaniu tajnym, bezwzględną większością głosów, w obecności, co najmniej połowy ogólnej liczby jej członków.",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Osoba, która ubiega się o nadanie stopnia doktora w trybie eksternistycznym, wnosi na rzecz Uczelni opłatę za przeprowadzenie postępowania w tej sprawie.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Opłaty, o której mowa w ust. 1 nie pobiera się od osoby, która ukończyła kształcenie w szkole doktorskiej w Uczelni, a także będącej nauczycielem akademickim zatrudnionym na Uczelni.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Opłata za przeprowadzenie postępowania w sprawie nadania stopnia doktora obejmuje w szczególności:",
+          "page": 14,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "koszty wynagrodzenia promotora lub promotorów oraz promotora pomocniczego;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "koszty wynagrodzenia recenzentów;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "koszty podróży służbowych promotora lub recenzenta poniesione w związku z przeprowadzeniem obrony;",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "koszty pośrednie naliczane w wysokości wynikającej z odrębnych przepisów.",
+            "page": 14,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wysokość i warunki wypłacania wynagrodzenia promotorowi, promotorowi pomocniczemu i recenzentowi określa ustawa.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wysokość i warunki wnoszenia opłaty za przeprowadzenie postępowania w sprawie nadania stopnia doktora określa umowa pomiędzy Uczelnią i osobą ubiegającą się o nadanie stopnia doktora, zawierana przed wszczęciem postępowania.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W przypadku, gdy opłatę za przeprowadzenie postępowania w sprawie nadania stopnia doktora wnosi pracodawca osoby ubiegającej się o nadanie stopnia doktora, umowa określająca wysokość i warunki wnoszenia opłaty jest zawierana między Uczelnią i pracodawcą tej osoby.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W przypadku podjęcia uchwały o umorzeniu postępowania w sprawie nadania stopnia doktora albo uchwały o odmowie nadania stopnia doktora, osoba ubiegająca się o nadanie stopnia doktora albo pracodawca tej osoby wnosi opłatę w części odpowiadającej poniesionym przez Uczelnię rzeczywistym kosztom przeprowadzania postępowania w sprawie nadania stopnia doktora.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "W uzasadnionych przypadkach Rektor może zwolnić z opłaty w całości lub w części osobę, która ubiega się o nadanie stopnia doktora, na jej wniosek złożony w terminie 30 dni od dnia wszczęcia postępowania w sprawie nadania stopnia doktora. Wnioski złożone po upływie terminu określonego w zdaniu uprzednim postawia się bez rozpoznania.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Wniosek o zwolnienie z opłaty wymaga zaopiniowania przez właściwą radę dyscypliny.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do Sposobu postępowania w sprawie nadania stopnia",
+   "page": 15,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nZasady weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK",
+      "page": 15,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kandydat do stopnia doktora, który nie uzyskał efektów uczenia się dla kwalifikacji na poziomie 8 PRK, na wniosek zespołu, o którym mowa w § 4 ust. 2 Sposobu postępowania w sprawie nadania stopnia doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, zwanego dalej „Zespołem”, i w terminie przez niego określonym, składa uzupełniony formularz, którego wzór stanowi załącznik do niniejszych Zasad i załącza do niego dokumenty stanowiące podstawę okoliczności w nim wskazanych.",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zespół po zapoznaniu się z uzupełnionym formularzem i załączoną do niego dokumentacją, dokonuje ich weryfikacji i informuje kandydata o jej wyniku.",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Kandydatowi potwierdza się uzyskanie efektów uczenia się dla kwalifikacji na poziomie 8 PRK w przypadku, gdy Zespół pozytywnie zweryfikuje przedstawione przez niego osiągnięcia. Warunkiem wystarczającym do uzyskania pozytywnej oceny jest udokumentowanie przez kandydata zrealizowania przynajmniej jednej aktywności dla każdej z charakterystyk 8. poziomu PRK – wg przedstawionej matrycy powiązań.",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Dla uczestnika studiów doktoranckich weryfikację efektów uczenia się dla kwalifikacji na poziomie 8 PRK dokonuje się na podstawie oceny uzyskanych efektów uczenia. Postanowienia ustępów powyższych mają zastosowanie. Kwalifikacje dla 8 poziomu Polskiej Ramy Kwalifikacji Aktywności Kandydata Charakterystyka kwalifikacji Artykuły naukowe, monografie, rozdziały w monografiach opublikowanie z udziałem Kandydata Zgłoszenia patentowe lub patenty Kandydata Udział Kandydata w konferencjach naukowych Udział Kandydata w seminariach naukowych lub warsztatach Udział Kandydata w stażach lub praktykach Uczestnictwo Kandydata w zajęciach, szkoleniach lub kursach dotyczących rozwoju kompetencji społecznych Uczestnictwo w zajęciach, szkoleniach lub kursach związanych z poznaniem uwarunkowań działalności naukowej Uczestnictwo w zajęciach, szkoleniach lub kursach związanych z transferem wiedzy do sfery gospodarczej i społecznej, a także komercjalizacją wyników działalności naukowej Praktyczne zastosowanie wyników badań naukowych w sferze gospodarczej lub społecznej Udział w projektach naukowych, badawczo-rozwojowych Lub wdrożeniowych Udział w organizacji konferencji naukowych lub wydarzeń popularyzujących naukę Umiejętność posługiwania się językiem obcym na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego Inne aktywności W Zna i rozumie (wiedza) P8S_WG w stopniu umożliwiającym rewizję istniejących paradygmatów",
+        "page": 15,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "światowy dorobek, obejmujący podstawy teoretyczne oraz zagadnienia ogólne i wybrane zagadnienia szczegółowe",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "właściwe dla dyscypliny naukowej lub artystycznej główne tendencje rozwojowe dyscyplin naukowych lub artystycznych, w których odbywa się kształcenie metodologię badań naukowych zasady upowszechniania wyników działalności naukowej, także w trybie otwartego dostępu + + + + + + P8S_WK fundamentalne dylematy współczesnej cywilizacji ekonomiczne, prawne, etyczne i inne uwarunkowania działalności naukowej podstawowe zasady transferu wiedzy do sfery gospodarczej i społecznej oraz komercjalizacji wyników działalności naukowej i know -how związanego z tymi wynikami + + + + + + + U Potrafi (umiejętności) P8S_UW wykorzystywać wiedzę z różnych dziedzin nauki lub dziedziny sztuki do twórczego identyfikowania, formułowania i innowacyjnego rozwiązywania złożonych problemów lub wykonywania zadań o charakterze badawczym, a w szczególności: • definiować cel i przedmiot badań naukowych, formułować hipotezę badawczą • rozwijać metody, techniki i narzędzia badawcze oraz twórczo je stosować • wnioskować na podstawie wyników badań naukowych dokonywać krytycznej analizy i oceny wyników badań naukowych, działalności eksperckiej i innych prac o charakterze twórczym oraz ich wkładu w rozwój wiedzy transferować wyniki działalności naukowej do sfery gospodarczej i społecznej + + + + + + + P8S_UK komunikować się na tematy specjalistyczne w stopniu umożliwiającym aktywne uczestnictwo w międzynarodowym środowisku naukowym upowszechniać wyniki działalności naukowej, także w formach popularnych inicjować debatę uczestniczyć w dyskursie naukowym posługiwać się językiem obcym na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego w stopniu umożliwiającym uczestnictwo w międzynarodowym środowisku naukowym i zawodowym + + + + + + + P8S_UO planować i realizować indywidualne i zespołowe przedsięwzięcia badawcze lub twórcze, także w środowisku międzynarodowym + + + + + + P8S_UU samodzielnie planować i działać na rzecz własnego rozwoju oraz inspirować i organizować rozwój innych osób planować zajęcia lub grupy zajęć i realizować je z wykorzystaniem nowoczesnych metod i narzędzi + + + + K Jest gotów do (kompetencje społeczne) P8S_KK krytycznej oceny dorobku w ramach danej dyscypliny naukowej lub artystycznej krytycznej oceny własnego wkładu w rozwój danej dyscypliny naukowej lub artystycznej uznawania znaczenia wiedzy w rozwiązywaniu problemów poznawczych i praktycznych + + + + + + + + P8S_KO O wypełniania zobowiązań społecznych badaczy i twórców inicjowania działań na rzecz interesu publicznego myślenia i działania w sposób przedsiębiorczy + + + + + + + + + + + P8S_KR podtrzymania i rozwijania etosu środowisk badawczych i twórczych, w tym: •prowadzenia działalności naukowej w sposób niezależny •respektowana zasady publicznej własności wyników działalności naukowej, z uwzględnieniem zasad ochrony własności intelektualnej + + + + + + + + + + + +",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "czesc",
+   "heading": "Załącznik do Zasad weryfikacji efektów uczenia się",
+   "page": 21,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dla kwalifikacji na poziomie 8 PRK\nWniosek o dokonanie weryfikacji uzyskania efektów uczenia się dla kwalifikacji\nna poziomie 8 PRK dla postępowań w sprawie nadania stopnia doktora\nprowadzonych na Politechniki Rzeszowskiej.\nDane Kandydata\nImię:\n………………………………………………………………………………………………….\nNazwisko:\n………………………………………………………………………………………………….\nMiejsce i data urodzenia:\n………………………………………………………………………………………………….\nRodzaj dokumentu tożsamości:\n………………………………………………………………………………………………….\nNumer i seria dokumentu tożsamości:\n………………………………………………………………………………………………….",
+      "page": 21,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Artykuły naukowe, monografie, rozdziały w monografiach opublikowanie z udziałem Kandydata Wykaz artykułów naukowych, monografii, rozdziałów w monografiach autorstwa lub współautorstwa Kandydata wraz z informacją o procentowym udziale Kandydata w powstaniu pracy oraz o zakresie udziału Kandydata w ramach jej przygotowania.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zgłoszenia patentowe i patenty Kandydata Wykaz zgłoszeń patentowych i uzyskanych patentów.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Udział Kandydata w konferencjach naukowych Wykaz konferencji, w których uczestniczył Kandydat, charakteru udziału (czynne/bierne, wygłoszenie referatu, prezentacja plakatu, itp.) oraz zasięgu konferencji (krajowa/międzynarodowa).",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Udział Kandydata w seminariach naukowych i warsztatach Wykaz seminariów naukowych i warsztatów podczas, których Kandydat prezentował efekty własnych prac. Dla każdego wystąpienia należy podać datę, nazwę, tytuł wystąpienia.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Udział Kandydata w stażach i praktykach Wykaz staży i praktyk, w których Kandydat brał udział wraz z podaniem daty, czasu trwania, nazwy ośrodka i zakresu tematycznego.",
+        "page": 22,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Uczestnictwo Kandydata w zajęciach, szkoleniach i kursach dotyczących rozwoju kompetencji społecznych Wykaz zajęć, szkoleń i kursów w zakresie rozwoju kompetencji społecznych, w których Kandydat wziął udział wraz z podaniem daty, czasu trwania, nazwy kursu, zakresu tematycznego i miejsca. Wskazane jest załączenie potwierdzenia uczestnictwa, w każdej z aktywności odpowiednim dokumentem (np. certyfikatem ukończenia kursu lub jego kopią potwierdzoną za zgodność z oryginałem przez Dziekanat).",
+        "page": 22,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Uczestnictwo w zajęciach, szkoleniach i kursach związanych z poznaniem uwarunkowań działalności naukowej Wykaz zajęć, szkoleń i kursów dedykowanych poznaniu uwarunkowań działalności naukowej, w których Kandydat wziął udział wraz z podaniem daty, czasu trwania, nazwy kursu i miejsca. Wskazane jest załączenie potwierdzenia uczestnictwa, w każdej z aktywności odpowiednim dokumentem (np. certyfikatem ukończenia kursu lub jego kopią potwierdzoną za zgodność z oryginałem przez Dziekanat).",
+        "page": 22,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Uczestnictwo w zajęciach, szkoleniach i kursach związanych z transferem wiedzy do sfery gospodarczej i społecznej, a także komercjalizacją wyników działalności naukowej Wykaz zajęć, szkoleń i kursów dedykowanych związanych z transferem wiedzy do sfery działalności gospodarczej i społecznej oraz komercjalizacją wyników działalności naukowej, w których Kandydat wziął udział wraz z podaniem daty, czasu trwania, nazwy kursu i miejsca. Wskazane jest załączenie potwierdzenia uczestnictwa, w każdej z aktywności odpowiednim dokumentem (np. certyfikatem ukończenia kursu lub jego kopią potwierdzoną za zgodność z oryginałem przez Dziekanat).",
+        "page": 22,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Praktyczne zastosowanie wyników badań naukowych w sferze gospodarczej lub społecznej Wykaz aktywności Kandydata mających na celu praktyczne zastosowanie wyników badań naukowych w sferze gospodarczej lub społecznej wraz z określeniem nazwy instytucji lub firmy, przedmiotu i zakresu tematycznego współpracy oraz miejsca.",
+        "page": 22,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Udział w projektach naukowych, badawczo-rozwojowych i wdrożeniowych Wykaz projektów naukowych, badawczo-rozwojowych lub wdrożeniowych, w realizacji których Kandydat wziął udział wraz z podaniem tytułu projektu, zakresu realizowanych Kandydata prac, okresu zaangażowania, nazwy instytucji/firmy, miejsca, charakteru projektu i jego zasięgu. (lokalny/krajowy/międzynarodowy).",
+        "page": 23,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Udział w organizacji konferencji naukowych lub wydarzeń popularyzujących naukę Wykaz aktywności Kandydata w pracach organizacyjnych konferencji naukowych lub wydarzeniach popularyzujących naukę wraz z podaniem daty i miejsca, nazwy wydarzenia lub projektu, charakteru aktywności.",
+        "page": 23,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "12",
+        "title": "",
+        "text": "Umiejętność posługiwania się językiem obcym na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego Wykaz nowożytnych języków obcych, w których kandydat posiada biegłość językową na poziomie co najmniej B2 Europejskiego Systemu Opisu Kształcenia Językowego w stopniu umożliwiającym uczestnictwo w międzynarodowym środowisku naukowym i zawodowym (należy załączyć dokument(y) potwierdzające poziom posiadanej biegłości językowej np. certyfikat, dyplom ukończenia studiów).",
+        "page": 23,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "13",
+        "title": "",
+        "text": "Inne aktywności Wykaz innych aktywności, które umożliwiły Kandydatowi zdobycie wiedzy, umiejętności i kompetencji społecznych 8 poziomu Polskiej Ramy Kwalifikacji wraz z podaniem informacji, które pozwolą dokonać ich oceny. Przykładowe aktywności: uczestnictwo lub współuczestnictwo w prowadzeniu zajęć dydaktycznych, udział w realizacji projektów dydaktycznych, wyjazdy dydaktyczne, działalność popularno-naukowa, działalność organizacyjna. Imię i nazwisko Kandydata ……………………………….. (podpis) data i miejscowość",
+        "page": 23,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do Sposobu postępowania w sprawie nadania stopnia",
+   "page": 24,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\n………………, dnia ………………………\n(miejscowość)\n…………………………………………………………….\n(imię nazwisko kandydata, tytuł zawodowy)\n…………………………………......................................\n(adres zamieszkania)\n…………………………………………………………….\n(adres e-mail)\n…………………………………………………………….\n(numer telefonu)\nRada Dyscypliny…………………...............…\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nza pośrednictwem\nPrzewodniczącego Rady Dyscypliny\nZwracam się z prośbą o wyznaczenie promotora/promotorów/promotora i promotora\npomocniczego* mojej rozprawy doktorskiej na temat:\n…………………………….....…………………………………………………………………\nw osobie/osobach\n…………………………….....…………………………………………………………………\nZ poważaniem\n……………………………………………\n(czytelny podpis kandydata)\nZałączniki:",
+      "page": 24,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "kwestionariusz osobowy kandydata do stopnia doktora wraz z wykazem osiągnięć naukowych, dydaktycznych oraz informacją na temat zatrudnienia;",
+        "page": 25,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "proponowana tematyka rozprawy doktorskiej;",
+        "page": 25,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "deklaracje osoby proponowanej na promotora o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej wraz z oświadczeniem o spełnianiu warunków określonych w ustawie Prawo o szkolnictwie wyższym i nauce oraz warunku, o którym mowa w § 6 ust. 4 Sposobu postępowania w sprawie nadania stopnia doktora;",
+        "page": 25,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "wykaz publikacji i prac badawczych proponowanego promotora lub promotorów z okresu ostatnich 5 lat powiązanych z dyscypliną, w której ma być prowadzone postępowanie;",
+        "page": 25,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "5",
+        "title": "",
+        "text": "oświadczenie o zobowiązaniu się do pokrycia kosztów postępowania, o których mowa w § 16 Sposobu postępowania w sprawie nadania stopnia doktora. * - niepotrzebne skreślić.",
+        "page": 25,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do Sposobu postępowania w sprawie nadania stopnia",
+   "page": 26,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\n………………, dnia ………………………\n(miejscowość)\n…………………………………………………………….\n(imię nazwisko kandydata, tytuł zawodowy)\n…………………………………......................................\n(adres zamieszkania)\n…………………………………………………………….\n(adres e-mail)\n…………………………………………………………….\n(numer telefonu)\nRada Dyscypliny…………………...............…\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nza pośrednictwem\nPrzewodniczącego Rady Dyscypliny\nZwracam się z prośbą o wszczęcie postępowania w sprawie nadania stopnia doktora\nw dziedzinie nauk …….........................……………………. w dyscyplinie:\n…………………………….....…………………………………………………………………\nTytuł rozprawy doktorskiej\n…………………………….....…………………………………………………………………\nPromotor/ promotorzy rozprawy doktorskiej:\n…………………………….....…………………………………………………………………\nPromotor pomocniczy:\n…………………………….....…………………………………………………………………\nOświadczam, że ubiegam się/nie ubiegam* się, ubiegałem się/nie ubiegałem* się\nwcześniej o nadanie stopnia doktora na podstawie wymienionej powyżej rozprawy\ndoktorskiej.\nZ poważaniem\n……………………………………………\n(czytelny podpis kandydata)\nZałączniki*:",
+      "page": 26,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "rozprawa doktorska w 4 egzemplarzach oraz w wersji elektronicznej w formacie PDF wraz ze streszczeniem w języku polskim i angielskim, zapisana na trwałym nośniku danych;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "pozytywna opinia promotora lub promotorów o rozprawie doktorskiej;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "dokumenty, o których mowa w § 3 ust. 4, 5 i 9 Sposobu postępowania w sprawie nadania stopnia doktora;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "dokument potwierdzający spełnienie wymagań określonych w § 3 ust. 1 pkt 1 Sposobu postępowania w sprawie nadania stopnia doktora;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "5",
+        "title": "",
+        "text": "dokument potwierdzający uzyskanie efektów uczenia się dla kwalifikacji na poziomie 8 PRK;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "6",
+        "title": "",
+        "text": "kopia co najmniej jednej publikacji potwierdzającej spełnienie wymagań określonych § 3 ust. 1 pkt 3 Sposobu postępowania w sprawie nadania stopnia doktora;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "7",
+        "title": "",
+        "text": "wykaz publikacji;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "8",
+        "title": "",
+        "text": "raport potwierdzający sprawdzenie rozprawy doktorskiej z wykorzystaniem Jednolitego Systemu Antyplagiatowego, podpisany przez promotora lub promotorów;",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "9",
+        "title": "",
+        "text": "kwestionariusz osobowy. * - niepotrzebne skreślić.",
+        "page": 27,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do Sposobu postępowania w sprawie nadania stopnia",
+   "page": 28,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\n………………, dnia ………………………\n(miejscowość)\n…………………………………………………………….\n(imię nazwisko kandydata, tytuł zawodowy)\n…………………………………......................................\n(adres zamieszkania)\n…………………………………………………………….\n(adres e-mail)\n…………………………………………………………….\n(numer telefonu)\nOświadczenie kandydata o zobowiązaniu do zapłaty kosztów za postępowanie\no nadanie stopnia doktora w trybie eksternistycznym\nOświadczam, że zobowiązuje się pokryć koszty za przeprowadzenie mojego\npostępowania o nadanie stopnia doktora na Politechnice Rzeszowskiej im. Ignacego\nŁukasiewicza, w wysokości i na zasadach określonych w Sposobie postępowania w\nsprawie nadania stopnia doktora.\nZ poważaniem\n……………………………………………\n(czytelny podpis kandydata)",
+      "page": 28,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Przedmiotem niniejszej regulacji jest określenie sposobu postępowania w sprawie nadania stopnia doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza. Użyte w niniejszym dokumencie określenia oznaczają:\n1) ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742 z późn. zm.);\n2) Uczelnia lub PRz – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;\n3) Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n4) Rektor – Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n5) szkoła doktorska – Szkołę Doktorską Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n6) komisja doktorska – komisję powołaną przez radę dyscypliny działającą na Uczelni właściwą do dokonywania czynności w postępowaniu w sprawie nadania stopnia naukowego doktora;\n7) poziom 8 PRK – poziom 8 Polskiej Ramy Kwalifikacji w znaczeniu określonym ustawą z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji (Dz.U. z 2020 r., poz. 226 z późn. zm.);\n8) rada dyscypliny – radę dyscypliny działającą na Uczelni, właściwą ze względu na dyscyplinę naukową, do której należą zagadnienia naukowe objęte rozprawą doktorską;\n9) RDN – Radę Doskonałości Naukowej w znaczeniu określonym ustawą;\n10) kandydat – osobę ubiegającą się o nadanie stopnia naukowego doktora.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Na Uczelni stopień doktora nadaje, w drodze decyzji administracyjnej rada dyscypliny – w przypadku nadawania stopnia doktora w dyscyplinie albo Senat – w przypadku nadawania stopnia doktora w dziedzinie.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. W przypadku, gdy stopień doktora ma być nadany w dziedzinie, to postępowanie prowadzi Senat i wykonuje czynności identyczne jak rada dyscypliny.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Stopień naukowy doktora nadaje się osobie, która:\n1) posiada tytuł zawodowy magistra, magistra inżyniera albo równorzędny lub posiada dyplom, o którym mowa w art. 326 ust. 2 pkt 2 lub art. 327 ust. 2 ustawy, dający prawo do ubiegania się o nadanie stopnia doktora w państwie, w którego systemie szkolnictwa wyższego działa uczelnia, która go wydała;\n2) uzyskała efekty uczenia się dla kwalifikacji na poziomie 8 PRK, przy czym efekty uczenia się w zakresie znajomości nowożytnego języka obcego są potwierdzone certyfikatem lub dyplomem ukończenia studiów, poświadczającymi znajomość tego języka na poziomie biegłości językowej co najmniej B2;\n3) posiada w dorobku co najmniej:\na) jeden artykuł naukowy opublikowany w czasopiśmie naukowym lub w recenzowanych materiałach z konferencji międzynarodowej, które w roku opublikowania artykułu w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy, lub\nb) jedną monografię naukową wydaną przez wydawnictwo, które w roku opublikowania monografii w ostatecznej formie było ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. a ustawy, albo rozdział w takiej monografii, lub\nc) dzieło artystyczne o istotnym znaczeniu;\n4) przedstawiła i obroniła rozprawę doktorską;\n5) spełniła inne wymagania określone przez Uczelnię.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. W celu weryfikacji spełnienia wymagania, o którym mowa w ust. 1 pkt 2, w przypadku osoby ubiegającej się o nadanie stopnia doktora, która nie posiada odpowiedniego certyfikatu lub dyplomu ukończenia studiów, możliwe jest przeprowadzenie na Uczelni egzaminu potwierdzającego znajomość nowożytnego języka obcego na poziomie biegłości językowej B2.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. W wyjątkowych przypadkach, uzasadnionych najwyższą jakością osiągnięć naukowych, stopień doktora można nadać osobie niespełniającej wymagań określonych w ust. 1 pkt 1, będącej absolwentem studiów pierwszego stopnia lub studentem, który ukończył trzeci rok jednolitych studiów magisterskich.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. W przypadku posiadania w dorobku publikacji wieloautorskiej, kandydat przedkłada oświadczenie określające swój wkład w jej powstanie. Jeżeli złożone oświadczenie zawiera błędy lub budzi wątpliwości, przewodniczący rady dyscypliny wzywa osobę ubiegającą się o nadanie stopnia doktora do poprawienia lub uzupełnienia oświadczenia lub do udzielenia wyjaśnień w terminie i formie wskazanych przez radę dyscypliny.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. Kandydat zobowiązany jest złożyć oświadczenie, że rozprawa doktorska nie była przedmiotem innego postępowania o nadanie stopnia doktora, ani nie toczy się z jego udziałem postępowanie o nadanie stopnia w tej samej dyscyplinie. W przypadku, gdy kandydat występował wcześniej o nadanie stopnia doktora w tej samej dyscyplinie należy dołączyć dokument potwierdzający zakończenie tego postępowania.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [],
+   "text": "6. Rozprawa doktorska prezentuje ogólną wiedzę teoretyczną kandydata w dyscyplinie albo dyscyplinach oraz umiejętność samodzielnego prowadzenia pracy naukowej lub artystycznej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [],
+   "text": "7. Przedmiotem rozprawy doktorskiej jest oryginalne rozwiązanie problemu naukowego, oryginalne rozwiązanie w zakresie zastosowania wyników własnych badań naukowych w sferze gospodarczej lub społecznej albo oryginalne dokonanie artystyczne.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust8",
+   "segment": "",
+   "unit": "§ 3 ust. 8",
+   "path": [],
+   "text": "8. Rozprawę doktorską może stanowić praca pisemna, w tym monografia naukowa, zbiór opublikowanych i powiązanych tematycznie artykułów naukowych, praca projektowa, konstrukcyjna, technologiczna, wdrożeniowa lub artystyczna, a także samodzielna i wyodrębniona część pracy zbiorowej.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust9",
+   "segment": "",
+   "unit": "§ 3 ust. 9",
+   "path": [],
+   "text": "9. W przypadku, gdy rozprawa doktorska jest samodzielną i wyodrębnioną częścią pracy zbiorowej lub zbiorem opublikowanych i powiązanych tematycznie wieloautorskich artykułów naukowych wymagane jest przedstawienie przez kandydata jego merytorycznego i procentowego wkładu w powstanie pracy, potwierdzonego odpowiednim oświadczeniem współautorów w tym zakresie. Jeżeli praca posiada pięciu lub więcej niż pięciu współautorów, kandydat przedstawia nie mniej niż cztery oświadczenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust10",
+   "segment": "",
+   "unit": "§ 3 ust. 10",
+   "path": [],
+   "text": "10. W przypadku niedopuszczenia do obrony rozprawy doktorskiej albo wydania decyzji o odmowie nadania stopnia doktora, ta sama rozprawa nie może być podstawą do ponownego ubiegania się o nadanie stopnia doktora.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Przed wszczęciem postępowania w sprawie nadania stopnia doktora kandydat zwraca się z wnioskiem do rady dyscypliny o przeprowadzenie weryfikacji uzyskania efektów uczenia się dla kwalifikacji na poziomie 8 PRK, o ile ich nie uzyskał.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. W przypadku osoby ubiegającej się o nadanie stopnia doktora weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK dokonuje zespół powołany przez radę dyscypliny spośród członków rady lub innych osób posiadających, co najmniej stopień doktora habilitowanego w dziedzinie objętej tematyką planowanej rozprawy doktorskiej.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Zespół, o którym mowa w ust. 2, składa się z co najmniej 3 członków, w tym przewodniczącego oraz sekretarza wskazanych przez radę dyscypliny, przy czym sekretarz i przewodniczący są członkami rady dyscypliny.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Zespół, o którym mowa w ust. 2, weryfikuje efekty uczenia się dla kwalifikacji na poziomie 8 PRK w oparciu o zasady określone w załączniku nr 1 niniejszego Sposobu postępowania w sprawie nadania stopnia doktora. W przypadku, gdy dokonanie weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK nie jest możliwe w sposób określony w zdaniu poprzednim, przeprowadza się kandydatowi seminarium na temat wskazany przez zespół oraz egzamin z dyscypliny podstawowej.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [],
+   "text": "5. Zespół, o którym mowa w ust. 2, sporządza protokół z przebiegu weryfikacji, w którym zawarte będzie stwierdzenie, czy osoba ubiegająca się o nadanie stopnia doktora w trybie eksternistycznym uzyskała efekty uczenia się dla kwalifikacji na poziomie 8 PRK oraz w oparciu o jakie okoliczności dokonano tego stwierdzenia.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust6",
+   "segment": "",
+   "unit": "§ 4 ust. 6",
+   "path": [],
+   "text": "6. Zespół, o którym mowa w ust. 2 podejmuje uchwały w głosowaniu tajnym, zwykłą większością głosów, w obecności co najmniej połowy liczby jego członków.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust7",
+   "segment": "",
+   "unit": "§ 4 ust. 7",
+   "path": [],
+   "text": "7. Kandydat ma prawo ubiegać się tylko jeden raz o ponowne dokonanie weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK, w sposób określony w ust. 4 zdanie pierwsze i nie wcześniej niż po upływie 6 miesięcy od zakończenia negatywnej weryfikacji.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust8",
+   "segment": "",
+   "unit": "§ 4 ust. 8",
+   "path": [],
+   "text": "8. W przypadku uzyskania oceny negatywnej z egzaminu z dyscypliny podstawowej kandydat ma prawo przystąpić ponownie do tego egzaminu w terminie wyznaczonym przez przewodniczącego zespołu, jednak nie wcześniej niż po upływie sześciu tygodni od daty pierwszego egzaminu i nie więcej niż jeden raz. Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego w przypadku osób ubiegających się o nadanie stopnia doktora w trybie eksternistycznym",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Osoba ubiegająca się o nadanie stopnia doktora w trybie eksternistycznym przed wszczęciem postępowania składa do właściwej rady dyscypliny wniosek o wyznaczenie promotora lub promotorów albo promotora i promotora pomocniczego.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Wniosek o wyznaczenie promotora składa się za pośrednictwem przewodniczącego właściwej rady dyscypliny. Wzór wniosku stanowi załącznik nr 2 do niniejszego Sposobu postępowania w sprawie nadania stopnia doktora.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [],
+   "text": "3. Wniosek o wyznaczenie promotora musi zawierać:\n1) kwestionariusz osobowy kandydata wraz z wykazem osiągnięć naukowych, dydaktycznych oraz informacją na temat zatrudnienia;\n2) proponowaną tematykę rozprawy;\n3) deklaracje osoby proponowanej na promotora o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej wraz z oświadczeniem o spełnianiu warunków określonych w ustawie oraz warunku, o którym mowa w § 6 ust. 4;\n4) wykaz publikacji i prac badawczych proponowanego promotora lub promotorów z okresu ostatnich 5 lat powiązanych z dyscypliną, w której ma być prowadzone postępowanie;\n5) oświadczenie o zobowiązaniu się do pokrycia kosztów postępowania, o których mowa w § 16; wzór oświadczenia stanowi załącznik nr 4 do niniejszego Sposobu postępowania w sprawie nadania stopnia doktora.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [],
+   "text": "4. Promotora lub promotorów wyznacza rada dyscypliny, po ocenie dotyczącej posiadania przez osobę proponowaną na promotora, znaczących osiągnięć w zakresie zagadnień naukowych, których dotyczy proponowana tematyka przyszłej rozprawy doktorskiej oraz innych wymogów wynikających z ustawy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [],
+   "text": "5. Drugiego promotora można wyznaczyć w szczególności w przypadku:\n1) kształcenia w ramach współpracy z inną uczelnią (w tym zagraniczną) lub inną jednostką; drugi promotor wyznaczony zostaje w porozumieniu z właściwym podmiotem współpracującym z Uczelnią;\n2) interdyscyplinarnego charakteru rozprawy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust6",
+   "segment": "",
+   "unit": "§ 5 ust. 6",
+   "path": [],
+   "text": "6. Promotor lub promotorzy sporządzają opinie o rozprawie doktorskiej przygotowanej w trybie eksternistycznym w terminie 2 miesięcy od dnia jej przekazania do zaopiniowania.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust7",
+   "segment": "",
+   "unit": "§ 5 ust. 7",
+   "path": [],
+   "text": "7. Sposób wyznaczania i zmiany promotora, promotorów lub promotora pomocniczego dla doktorantów odbywających kształcenie w szkole doktorskiej określa regulamin szkoły doktorskiej.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Promotorem może być osoba posiadająca co najmniej stopień doktora habilitowanego, a promotorem pomocniczym – osoba posiadająca co najmniej stopień doktora.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. Promotorem może być osoba niespełniająca warunków określonych w ust. 1, która jest pracownikiem zagranicznej uczelni lub instytucji naukowej, jeżeli rada dyscypliny uzna, że osoba ta posiada znaczące osiągnięcia w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. Promotorem nie może zostać osoba, która w okresie ostatnich 5 lat:\n1) była promotorem 4 doktorantów, którzy zostali skreśleni z listy doktorantów z powodu negatywnego wyniku oceny śródokresowej, lub\n2) sprawowała opiekę nad przygotowaniem rozprawy przez co najmniej 2 osoby ubiegające się o stopień doktora, które nie uzyskały pozytywnych recenzji, o których mowa w art. 191 ust. 1 ustawy.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [],
+   "text": "4. Promotor nie może sprawować opieki naukowej nad więcej niż 4 doktorantami. W wyjątkowych przypadkach rada dyscypliny może wyrazić zgodę na inną liczbę doktorantów.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [],
+   "text": "5. Do obowiązków promotora należy w szczególności:\n1) udzielanie kandydatowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej;\n2) kontrola i ocena postępu realizacji prac kandydata w zakresie rozprawy doktorskiej;\n3) współpraca w systematycznym publikowaniu osiągnięć badawczych kandydata w czasopismach naukowych lub w recenzowanych materiałach z konferencji międzynarodowych, które w roku opublikowania artykułów w ostatecznej formie były ujęte w wykazie sporządzonym zgodnie z przepisami wydanymi na podstawie art. 267 ust. 2 pkt 2 lit. b ustawy;\n4) pomoc kandydatowi w organizacji warsztatu badawczego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust6",
+   "segment": "",
+   "unit": "§ 6 ust. 6",
+   "path": [],
+   "text": "6. Do obowiązków promotora pomocniczego należy w szczególności:\n1) udzielanie kandydatowi niezbędnej pomocy merytorycznej i metodycznej w pracy naukowej;\n2) pomoc kandydatowi w procesie planowania badań, ich realizacji i analizy wyników w czasie przygotowywania rozprawy doktorskiej.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. Kandydat może złożyć wniosek o zmianę promotora wraz z uzasadnieniem. Wniosek o zmianę promotora musi spełniać wymogi określone w § 5 ust 3.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. W uzasadnionych przypadkach rada dyscypliny może odwołać dotychczasowego promotora oraz wyznaczyć na jego miejsce nowego promotora.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [],
+   "text": "3. Po odwołaniu promotora przez radę dyscypliny wyznaczenie nowego promotora nastąpić powinno na wniosek kandydata, najpóźniej na kolejnym posiedzeniu rady dyscypliny.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [],
+   "text": "4. Przepisy ust. 2 stosuje się odpowiednio do promotora pomocniczego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadawania stopnia doktora"
+   ],
+   "text": "1. Postępowanie w sprawie nadania stopnia doktora wszczyna się na wniosek osoby spełniającej wymagania określone w § 3 ust. 1 pkt 1-3 albo ust. 3 skierowany do rady dyscypliny za pośrednictwem jej przewodniczącego. We wniosku należy wskazać dziedzinę i dyscyplinę albo dziedzinę, w których kandydat ubiega się o nadanie stopnia doktora. Do wniosku dołącza się:\n1) rozprawę doktorską w 4 egzemplarzach oraz w wersji elektronicznej w formacie pdf wraz ze streszczeniem w języku polskim i angielskim, zapisaną na trwałym nośniku danych;\n2) pozytywną opinię promotora lub promotorów o rozprawie doktorskiej;\n3) dokumenty, o których mowa w § 3 ust. 4, 5 i 9;\n4) dokument potwierdzający spełnienie wymagań określonych w § 3 ust. 1 pkt 1;\n5) dokument potwierdzający uzyskanie efektów uczenia się dla kwalifikacji na poziomie 8 PRK, przy czym efekty uczenia się w zakresie znajomości nowożytnego języka obcego są potwierdzone certyfikatem lub dyplomem ukończenia studiów, poświadczającymi znajomość tego języka na poziomie biegłości językowej co najmniej B2;\n6) kopię co najmniej jednej publikacji potwierdzającej spełnienie wymagań określonych § 3 ust. 1 pkt 3;\n7) wykaz publikacji;\n8) raport potwierdzający sprawdzenie rozprawy doktorskiej z wykorzystaniem Jednolitego Systemu Antyplagiatowego, podpisany przez promotora lub promotorów;\n9) kwestionariusz osobowy.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadawania stopnia doktora"
+   ],
+   "text": "2. Wniosek o wszczęcie postępowania wraz z załącznikami wymienionymi w ust. 1, kandydat składa do przewodniczącego właściwej rady dyscypliny, który dokonuje jego wstępnej oceny formalnej. Wzór wniosku stanowi załącznik nr 3 niniejszego Sposobu postępowania w sprawie nadania stopnia doktora.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadawania stopnia doktora"
+   ],
+   "text": "3. Rada dyscypliny podejmuje uchwałę w formie postanowienia o odmowie wszczęcia postępowania w sprawie nadania stopnia doktora, jeżeli osoba, która złożyła wniosek o wszczęcie tego postępowania, nie spełnia wymagań określonych w § 3 ust. 1 pkt 1–3 albo ust. 3 albo nie dołączy do wniosku rozprawy doktorskiej wraz z pozytywną opinią promotora lub promotorów. Na postanowienie o odmowie wszczęcia postępowania przysługuje zażalenie do RDN.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [
+    "Wszczęcie postępowania w sprawie nadawania stopnia doktora"
+   ],
+   "text": "W przypadku osób, które rozpoczęły studia doktoranckie przed rokiem akademickim 2019/2020 i ubiegają się o nadanie stopnia doktora na zasadach określonych w ustawie, postępowanie w sprawie nadania stopnia doktora wszczyna złożenie wniosku o wyznaczenie promotora lub promotorów albo promotora i promotora pomocniczego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "1. Do dokonywania czynności w postępowaniu w sprawie nadania stopnia doktora rada dyscypliny może powołać odrębną dla każdego postępowania komisję doktorską.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "2. W skład komisji doktorskiej wchodzi co najmniej 5 osób, w tym promotor lub promotorzy, z wyłączeniem promotora pomocniczego. Członkowie komisji doktorskiej muszą posiadać stopień doktora habilitowanego lub tytuł profesora.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "3. Rada dyscypliny powołując komisję doktorską wskazuje jej przewodniczącego oraz sekretarza będących członkami rady.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust4",
+   "segment": "",
+   "unit": "§ 10 ust. 4",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "4. Do zadań przewodniczącego komisji doktorskiej należy organizowanie i koordynowanie prac komisji.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust5",
+   "segment": "",
+   "unit": "§ 10 ust. 5",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "5. W posiedzeniach komisji doktorskiej oraz rady dyscypliny promotor lub promotorzy uczestniczą bez prawa głosu.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust6",
+   "segment": "",
+   "unit": "§ 10 ust. 6",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "6. Posiedzenia komisji mogą być przeprowadzane przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:\n1) transmisję posiedzenia w czasie rzeczywistym między jego uczestnikami;\n2) wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy posiedzenia mogą wypowiadać się w jego toku\n– z zachowaniem niezbędnych zasad bezpieczeństwa, w tym w szczególności w zakresie ochrony danych osobowych i tajności głosowań.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust7",
+   "segment": "",
+   "unit": "§ 10 ust. 7",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "7. Posiedzenia komisji doktorskiej są protokołowane przez sekretarza lub inną osobę wskazaną przez przewodniczącego.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§10/ust8",
+   "segment": "",
+   "unit": "§ 10 ust. 8",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "8. Protokoły są podpisywane przez przewodniczącego komisji doktorskiej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "1. W postępowaniu w sprawie nadania stopnia doktora rada dyscypliny wyznacza 3 recenzentów spośród osób niebędących pracownikami PRz oraz uczelni, instytutu PAN, instytutu badawczego, instytutu międzynarodowego, Centrum Łukasiewicz albo instytutu Sieci Badawczej Łukasiewicz, których pracownikiem jest osoba ubiegająca się o nadanie stopnia doktora.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "2. Recenzentem może być osoba posiadająca stopień doktora habilitowanego lub tytuł profesora i posiadająca dorobek naukowy w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "3. Recenzentem może być osoba niespełniająca warunków dotyczących posiadanego stopnia lub tytułu naukowego, o których mowa w ust. 2, która jest pracownikiem zagranicznej uczelni, jeśli rada dyscypliny uzna, że osoba ta posiada znaczące osiągnięcia w zakresie zagadnień naukowych, których dotyczy rozprawa doktorska.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "4. Recenzentem nie może być osoba, w stosunku do której zachodzą uzasadnione wątpliwości co do jej bezstronności.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust5",
+   "segment": "",
+   "unit": "§ 11 ust. 5",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "5. Recenzenci sporządzają recenzje rozprawy doktorskiej w terminie 2 miesięcy od dnia jej doręczenia.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§11/ust6",
+   "segment": "",
+   "unit": "§ 11 ust. 6",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "6. Recenzenci sporządzone recenzje w postaci papierowej wraz z ich kopiami w postaci elektronicznej przekazują do właściwego przewodniczącego rady dyscypliny, który następnie przekazuje je niezwłocznie do komisji doktorskiej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "1. Po otrzymaniu wszystkich recenzji przewodniczący komisji doktorskiej zwołuje niezwłocznie posiedzenie w celu podjęcia uchwały w sprawie dopuszczenia do publicznej obrony rozprawy doktorskiej.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "2. Do obrony rozprawy doktorskiej może być dopuszczona osoba, która uzyskała pozytywne recenzje od co najmniej 2 recenzentów oraz spełniła wymagania, o których mowa w § 3 ust. 1 pkt 5.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "3. Komisja doktorska dopuszcza do obrony, wyznaczając termin obrony. W przypadku niedopuszczenia do obrony komisja wydaje negatywną opinię w formie uchwały i wnioskuje do rady dyscypliny o niedopuszczenie do obrony. Rada dyscypliny wydaje postanowienie w tej sprawie w formie uchwały. W przypadku, gdy Rada, pomimo negatywnej opinii komisji, dopuści do obrony, wyznacza jej termin. Na postanowienie o odmowie dopuszczenia do obrony przysługuje zażalenie do RDN.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "1. Przewodniczący komisji doktorskiej niezwłocznie przekazuje przewodniczącemu rady dyscypliny niezbędne materiały i informacje, celem zapewnienia udostępnienia w Biuletynie Informacji Publicznej Uczelni informacji i materiałów wskazanych w ust. 2.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "2. Przewodniczący rady dyscypliny zapewnia udostępnienie w Biuletynie Informacji Publicznej Uczelni, nie później niż w terminie:\n1) 30 dni przed wyznaczonym terminem obrony rozprawy doktorskiej:\na) rozprawy doktorskiej będącej pracą pisemną wraz z jej streszczeniem albo opisu rozprawy doktorskiej niebędącej pracą pisemną,\nb) recenzji;\n2) 10 dni przed wyznaczonym terminem obrony rozprawy doktorskiej – informacji o terminie, miejscu i sposobie jej przeprowadzenia.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§13/ust3",
+   "segment": "",
+   "unit": "§ 13 ust. 3",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "3. W przypadku rozprawy doktorskiej, której przedmiot jest objęty tajemnicą prawnie chronioną, udostępnia się tylko recenzje z wyłączeniem treści objętych tą tajemnicą.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§13/ust4",
+   "segment": "",
+   "unit": "§ 13 ust. 4",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "4. Dokumenty, o których mowa w ust. 2, niezwłocznie po ich udostępnieniu zamieszcza się w Zintegrowanym Systemie Informacji o Szkolnictwie Wyższym i Nauce POL-on.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§14/ust1",
+   "segment": "",
+   "unit": "§ 14 ust. 1",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "1. Obrona rozprawy doktorskiej ma charakter publiczny, z wyłączeniem obrony rozprawy doktorskiej, o której mowa w § 13 ust. 3.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§14/ust2",
+   "segment": "",
+   "unit": "§ 14 ust. 2",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "2. Obrona rozprawy doktorskiej odbywa się przed komisją doktorską w składzie poszerzonym o recenzentów z prawem głosu.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§14/ust3",
+   "segment": "",
+   "unit": "§ 14 ust. 3",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "3. Publiczną obronę prowadzi przewodniczący komisji doktorskiej lub osoba przez niego upoważniona spośród członków komisji doktorskiej.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust4",
+   "segment": "",
+   "unit": "§ 14 ust. 4",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "4. Kandydat, w trakcie publicznej obrony, przedstawia rozprawę, a następnie recenzenci przedstawiają recenzje i odbywa się dyskusja. W przypadku nieobecności recenzenta, jego recenzję w całości odczytuje wskazany przez prowadzącego obronę członek komisji doktorskiej.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust5",
+   "segment": "",
+   "unit": "§ 14 ust. 5",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "5. Po zakończeniu publicznej obrony komisja doktorska na posiedzeniu niejawnym podejmuje uchwałę w sprawie przyjęcia publicznej obrony rozprawy doktorskiej oraz przygotowuje projekt uchwały dla rady dyscypliny w sprawie nadania stopnia doktora. Komisja doktorska może także podjąć uchwałę zawierającą wniosek do rady dyscypliny o wyróżnienie rozprawy doktorskiej, której co najmniej dwie recenzje zawierały taki wniosek.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust6",
+   "segment": "",
+   "unit": "§ 14 ust. 6",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "6. Rada dyscypliny, po otrzymaniu od przewodniczącego komisji doktorskiej projektu uchwały w sprawie nadania stopnia doktora, na najbliższym posiedzeniu, wydaje decyzję w formie uchwały w sprawie nadania lub odmowy nadania stopnia doktora. Decyzję w przedmiocie nadania stopnia naukowego doktora podpisuje przewodniczący rady dyscypliny i doręcza się ją niezwłocznie kandydatowi.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust7",
+   "segment": "",
+   "unit": "§ 14 ust. 7",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "7. Decyzja o odmowie nadania wymaga szczegółowego uzasadnienia.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust8",
+   "segment": "",
+   "unit": "§ 14 ust. 8",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "8. Od decyzji rady o odmowie nadania stopnia doktora przysługuje odwołanie do RDN za pośrednictwem rady dyscypliny. Termin na wniesienie odwołania wynosi 30 dni od dnia doręczenia decyzji.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust9",
+   "segment": "",
+   "unit": "§ 14 ust. 9",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "9. Rada dyscypliny przekazuje odwołanie RDN wraz ze swoją opinią i aktami sprawy w terminie 3 miesięcy od dnia złożenia odwołania.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust10",
+   "segment": "",
+   "unit": "§ 14 ust. 10",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "10. Po rozpatrzeniu odwołania, w terminie nie dłuższym niż 6 miesięcy, RDN utrzymuje w mocy zaskarżoną decyzję albo uchyla ją i przekazuje sprawę do ponownego rozpatrzenia organowi, o którym mowa w art. 178 ust. 1 ustawy, tego samego albo innego podmiotu doktoryzującego.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust11",
+   "segment": "",
+   "unit": "§ 14 ust. 11",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "11. W przypadku niedopuszczenia do obrony rozprawy doktorskiej albo wydania decyzji o odmowie nadania stopnia doktora, ta sama rozprawa nie może być podstawą do ponownego ubiegania się o nadanie stopnia doktora.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust12",
+   "segment": "",
+   "unit": "§ 14 ust. 12",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "12. Obrona rozprawy doktorskiej może być przeprowadzona poza siedzibą Uczelni przy użyciu środków komunikacji elektronicznej, zapewniających w szczególności:\n1) transmisję obrony w czasie rzeczywistym między jej uczestnikami;\n2) wielostronną komunikację w czasie rzeczywistym, w ramach której uczestnicy obrony mogą wypowiadać się w jej toku − z zachowaniem niezbędnych zasad bezpieczeństwa.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§14/ust13",
+   "segment": "",
+   "unit": "§ 14 ust. 13",
+   "path": [
+    "Tok postępowania w sprawie nadania stopnia doktora"
+   ],
+   "text": "13. W uzasadnionych przypadkach posiedzenia rady dyscypliny, komisji doktorskiej oraz publiczna obrona mogą być przeprowadzane w sposób umożliwiający części ich uczestników udział w nich za pomocą środków komunikacji elektronicznej.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§15",
+   "segment": "",
+   "unit": "§ 15",
+   "path": [
+    "Zasady podejmowania uchwał"
+   ],
+   "text": "Jeżeli ustawa nie stanowi inaczej, w sprawach dotyczących nadawania stopnia doktora, w tym:\n1) wyznaczania promotora lub promotorów oraz promotora pomocniczego;\n2) zmiany promotora, promotorów lub promotora pomocniczego;\n3) powoływania zespołu w celu weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK w przypadku osób ubiegających się o nadanie stopnia doktora w trybie eksternistycznym;\n4) powoływania komisji doktorskiej;\n5) wyznaczania recenzentów;\n6) wyróżnienia rozprawy doktorskiej, w tym wnioskowania o dokonanie takiego wyróżnienia;\n7) dopuszczenia do obrony;\n8) przyjęcia obrony i nadania stopnia doktora\n– odpowiednio rada dyscypliny lub komisja doktorska podejmują uchwały w głosowaniu tajnym, bezwzględną większością głosów, w obecności, co najmniej połowy ogólnej liczby jej członków.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§16/ust1",
+   "segment": "",
+   "unit": "§ 16 ust. 1",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "1. Osoba, która ubiega się o nadanie stopnia doktora w trybie eksternistycznym, wnosi na rzecz Uczelni opłatę za przeprowadzenie postępowania w tej sprawie.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§16/ust2",
+   "segment": "",
+   "unit": "§ 16 ust. 2",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "2. Opłaty, o której mowa w ust. 1 nie pobiera się od osoby, która ukończyła kształcenie w szkole doktorskiej w Uczelni, a także będącej nauczycielem akademickim zatrudnionym na Uczelni.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust3",
+   "segment": "",
+   "unit": "§ 16 ust. 3",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "3. Opłata za przeprowadzenie postępowania w sprawie nadania stopnia doktora obejmuje w szczególności:\n1) koszty wynagrodzenia promotora lub promotorów oraz promotora pomocniczego;\n2) koszty wynagrodzenia recenzentów;\n3) koszty podróży służbowych promotora lub recenzenta poniesione w związku z przeprowadzeniem obrony;\n4) koszty pośrednie naliczane w wysokości wynikającej z odrębnych przepisów.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust4",
+   "segment": "",
+   "unit": "§ 16 ust. 4",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "4. Wysokość i warunki wypłacania wynagrodzenia promotorowi, promotorowi pomocniczemu i recenzentowi określa ustawa.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust5",
+   "segment": "",
+   "unit": "§ 16 ust. 5",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "5. Wysokość i warunki wnoszenia opłaty za przeprowadzenie postępowania w sprawie nadania stopnia doktora określa umowa pomiędzy Uczelnią i osobą ubiegającą się o nadanie stopnia doktora, zawierana przed wszczęciem postępowania.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust6",
+   "segment": "",
+   "unit": "§ 16 ust. 6",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "6. W przypadku, gdy opłatę za przeprowadzenie postępowania w sprawie nadania stopnia doktora wnosi pracodawca osoby ubiegającej się o nadanie stopnia doktora, umowa określająca wysokość i warunki wnoszenia opłaty jest zawierana między Uczelnią i pracodawcą tej osoby.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust7",
+   "segment": "",
+   "unit": "§ 16 ust. 7",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "7. W przypadku podjęcia uchwały o umorzeniu postępowania w sprawie nadania stopnia doktora albo uchwały o odmowie nadania stopnia doktora, osoba ubiegająca się o nadanie stopnia doktora albo pracodawca tej osoby wnosi opłatę w części odpowiadającej poniesionym przez Uczelnię rzeczywistym kosztom przeprowadzania postępowania w sprawie nadania stopnia doktora.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust8",
+   "segment": "",
+   "unit": "§ 16 ust. 8",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "8. W uzasadnionych przypadkach Rektor może zwolnić z opłaty w całości lub w części osobę, która ubiega się o nadanie stopnia doktora, na jej wniosek złożony w terminie 30 dni od dnia wszczęcia postępowania w sprawie nadania stopnia doktora. Wnioski złożone po upływie terminu określonego w zdaniu uprzednim postawia się bez rozpoznania.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§16/ust9",
+   "segment": "",
+   "unit": "§ 16 ust. 9",
+   "path": [
+    "Zasady ustalania wysokości opłaty za postępowanie w sprawie nadania stopnia doktora w trybie eksternistycznym oraz zwalniania z tej opłaty"
+   ],
+   "text": "9. Wniosek o zwolnienie z opłaty wymaga zaopiniowania przez właściwą radę dyscypliny.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do Sposobu postępowania w sprawie nadania stopnia"
+   ],
+   "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nZasady weryfikacji efektów uczenia się dla kwalifikacji na poziomie 8 PRK\n1. Kandydat do stopnia doktora, który nie uzyskał efektów uczenia się dla kwalifikacji na poziomie 8 PRK, na wniosek zespołu, o którym mowa w § 4 ust. 2 Sposobu postępowania w sprawie nadania stopnia doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza, zwanego dalej „Zespołem”, i w terminie przez niego określonym, składa uzupełniony formularz, którego wzór stanowi załącznik do niniejszych Zasad i załącza do niego dokumenty stanowiące podstawę okoliczności w nim wskazanych.\n2. Zespół po zapoznaniu się z uzupełnionym formularzem i załączoną do niego dokumentacją, dokonuje ich weryfikacji i informuje kandydata o jej wyniku.\n3. Kandydatowi potwierdza się uzyskanie efektów uczenia się dla kwalifikacji na poziomie 8 PRK w przypadku, gdy Zespół pozytywnie zweryfikuje przedstawione przez niego osiągnięcia. Warunkiem wystarczającym do uzyskania pozytywnej oceny jest udokumentowanie przez kandydata zrealizowania przynajmniej jednej aktywności dla każdej z charakterystyk 8. poziomu PRK – wg przedstawionej matrycy powiązań.\n4. Dla uczestnika studiów doktoranckich weryfikację efektów uczenia się dla kwalifikacji na poziomie 8 PRK dokonuje się na podstawie oceny uzyskanych efektów uczenia. Postanowienia ustępów powyższych mają zastosowanie. Kwalifikacje dla 8 poziomu Polskiej Ramy Kwalifikacji Aktywności Kandydata Charakterystyka kwalifikacji Artykuły naukowe, monografie, rozdziały w monografiach opublikowanie z udziałem Kandydata Zgłoszenia patentowe lub patenty Kandydata Udział Kandydata w konferencjach naukowych Udział Kandydata w seminariach naukowych lub warsztatach Udział Kandydata w stażach lub praktykach Uczestnictwo Kandydata w zajęciach, szkoleniach lub kursach dotyczących rozwoju kompetencji społecznych Uczestnictwo w zajęciach, szkoleniach lub kursach związanych z poznaniem uwarunkowań działalności naukowej Uczestnictwo w zajęciach, szkoleniach lub kursach związanych z transferem wiedzy do sfery gospodarczej i społecznej, a także komercjalizacją wyników działalności naukowej Praktyczne zastosowanie wyników badań naukowych w sferze gospodarczej lub społecznej Udział w projektach naukowych, badawczo-rozwojowych Lub wdrożeniowych Udział w organizacji konferencji naukowych lub wydarzeń popularyzujących naukę Umiejętność posługiwania się językiem obcym na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego Inne aktywności W Zna i rozumie (wiedza) P8S_WG w stopniu umożliwiającym rewizję istniejących paradygmatów\n– światowy dorobek, obejmujący podstawy teoretyczne oraz zagadnienia ogólne i wybrane zagadnienia szczegółowe\n– właściwe dla dyscypliny naukowej lub artystycznej główne tendencje rozwojowe dyscyplin naukowych lub artystycznych, w których odbywa się kształcenie metodologię badań naukowych zasady upowszechniania wyników działalności naukowej, także w trybie otwartego dostępu + + + + + + P8S_WK fundamentalne dylematy współczesnej cywilizacji ekonomiczne, prawne, etyczne i inne uwarunkowania działalności naukowej podstawowe zasady transferu wiedzy do sfery gospodarczej i społecznej oraz komercjalizacji wyników działalności naukowej i know -how związanego z tymi wynikami + + + + + + + U Potrafi (umiejętności) P8S_UW wykorzystywać wiedzę z różnych dziedzin nauki lub dziedziny sztuki do twórczego identyfikowania, formułowania i innowacyjnego rozwiązywania złożonych problemów lub wykonywania zadań o charakterze badawczym, a w szczególności: • definiować cel i przedmiot badań naukowych, formułować hipotezę badawczą • rozwijać metody, techniki i narzędzia badawcze oraz twórczo je stosować • wnioskować na podstawie wyników badań naukowych dokonywać krytycznej analizy i oceny wyników badań naukowych, działalności eksperckiej i innych prac o charakterze twórczym oraz ich wkładu w rozwój wiedzy transferować wyniki działalności naukowej do sfery gospodarczej i społecznej + + + + + + + P8S_UK komunikować się na tematy specjalistyczne w stopniu umożliwiającym aktywne uczestnictwo w międzynarodowym środowisku naukowym upowszechniać wyniki działalności naukowej, także w formach popularnych inicjować debatę uczestniczyć w dyskursie naukowym posługiwać się językiem obcym na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego w stopniu umożliwiającym uczestnictwo w międzynarodowym środowisku naukowym i zawodowym + + + + + + + P8S_UO planować i realizować indywidualne i zespołowe przedsięwzięcia badawcze lub twórcze, także w środowisku międzynarodowym + + + + + + P8S_UU samodzielnie planować i działać na rzecz własnego rozwoju oraz inspirować i organizować rozwój innych osób planować zajęcia lub grupy zajęć i realizować je z wykorzystaniem nowoczesnych metod i narzędzi + + + + K Jest gotów do (kompetencje społeczne) P8S_KK krytycznej oceny dorobku w ramach danej dyscypliny naukowej lub artystycznej krytycznej oceny własnego wkładu w rozwój danej dyscypliny naukowej lub artystycznej uznawania znaczenia wiedzy w rozwiązywaniu problemów poznawczych i praktycznych + + + + + + + + P8S_KO O wypełniania zobowiązań społecznych badaczy i twórców inicjowania działań na rzecz interesu publicznego myślenia i działania w sposób przedsiębiorczy + + + + + + + + + + + P8S_KR podtrzymania i rozwijania etosu środowisk badawczych i twórczych, w tym: •prowadzenia działalności naukowej w sposób niezależny •respektowana zasady publicznej własności wyników działalności naukowej, z uwzględnieniem zasad ochrony własności intelektualnej + + + + + + + + + + + +",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "czesc/fragment1",
+   "segment": "czesc",
+   "unit": "czesc fragment 1",
+   "path": [
+    "Załącznik do Zasad weryfikacji efektów uczenia się"
+   ],
+   "text": "dla kwalifikacji na poziomie 8 PRK\nWniosek o dokonanie weryfikacji uzyskania efektów uczenia się dla kwalifikacji\nna poziomie 8 PRK dla postępowań w sprawie nadania stopnia doktora\nprowadzonych na Politechniki Rzeszowskiej.\nDane Kandydata\nImię:\n………………………………………………………………………………………………….\nNazwisko:\n………………………………………………………………………………………………….\nMiejsce i data urodzenia:\n………………………………………………………………………………………………….\nRodzaj dokumentu tożsamości:\n………………………………………………………………………………………………….\nNumer i seria dokumentu tożsamości:\n………………………………………………………………………………………………….\n1. Artykuły naukowe, monografie, rozdziały w monografiach opublikowanie z udziałem Kandydata Wykaz artykułów naukowych, monografii, rozdziałów w monografiach autorstwa lub współautorstwa Kandydata wraz z informacją o procentowym udziale Kandydata w powstaniu pracy oraz o zakresie udziału Kandydata w ramach jej przygotowania.\n2. Zgłoszenia patentowe i patenty Kandydata Wykaz zgłoszeń patentowych i uzyskanych patentów.\n3. Udział Kandydata w konferencjach naukowych Wykaz konferencji, w których uczestniczył Kandydat, charakteru udziału (czynne/bierne, wygłoszenie referatu, prezentacja plakatu, itp.) oraz zasięgu konferencji (krajowa/międzynarodowa).\n4. Udział Kandydata w seminariach naukowych i warsztatach Wykaz seminariów naukowych i warsztatów podczas, których Kandydat prezentował efekty własnych prac. Dla każdego wystąpienia należy podać datę, nazwę, tytuł wystąpienia.\n5. Udział Kandydata w stażach i praktykach Wykaz staży i praktyk, w których Kandydat brał udział wraz z podaniem daty, czasu trwania, nazwy ośrodka i zakresu tematycznego.\n6. Uczestnictwo Kandydata w zajęciach, szkoleniach i kursach dotyczących rozwoju kompetencji społecznych Wykaz zajęć, szkoleń i kursów w zakresie rozwoju kompetencji społecznych, w których Kandydat wziął udział wraz z podaniem daty, czasu trwania, nazwy kursu, zakresu tematycznego i miejsca. Wskazane jest załączenie potwierdzenia uczestnictwa, w każdej z aktywności odpowiednim dokumentem (np. certyfikatem ukończenia kursu lub jego kopią potwierdzoną za zgodność z oryginałem przez Dziekanat).\n7. Uczestnictwo w zajęciach, szkoleniach i kursach związanych z poznaniem uwarunkowań działalności naukowej Wykaz zajęć, szkoleń i kursów dedykowanych poznaniu uwarunkowań działalności naukowej, w których Kandydat wziął udział wraz z podaniem daty, czasu trwania, nazwy kursu i miejsca. Wskazane jest załączenie potwierdzenia uczestnictwa, w każdej z aktywności odpowiednim dokumentem (np. certyfikatem ukończenia kursu lub jego kopią potwierdzoną za zgodność z oryginałem przez Dziekanat).\n8. Uczestnictwo w zajęciach, szkoleniach i kursach związanych z transferem wiedzy do sfery gospodarczej i społecznej, a także komercjalizacją wyników działalności naukowej Wykaz zajęć, szkoleń i kursów dedykowanych związanych z transferem wiedzy do sfery działalności gospodarczej i społecznej oraz komercjalizacją wyników działalności naukowej, w których Kandydat wziął udział wraz z podaniem daty, czasu trwania, nazwy kursu i miejsca. Wskazane jest załączenie potwierdzenia uczestnictwa, w każdej z aktywności odpowiednim dokumentem (np. certyfikatem ukończenia kursu lub jego kopią potwierdzoną za zgodność z oryginałem przez Dziekanat).\n9. Praktyczne zastosowanie wyników badań naukowych w sferze gospodarczej lub społecznej Wykaz aktywności Kandydata mających na celu praktyczne zastosowanie wyników badań naukowych w sferze gospodarczej lub społecznej wraz z określeniem nazwy instytucji lub firmy, przedmiotu i zakresu tematycznego współpracy oraz miejsca.\n10. Udział w projektach naukowych, badawczo-rozwojowych i wdrożeniowych Wykaz projektów naukowych, badawczo-rozwojowych lub wdrożeniowych, w realizacji których Kandydat wziął udział wraz z podaniem tytułu projektu, zakresu realizowanych Kandydata prac, okresu zaangażowania, nazwy instytucji/firmy, miejsca, charakteru projektu i jego zasięgu. (lokalny/krajowy/międzynarodowy).\n11. Udział w organizacji konferencji naukowych lub wydarzeń popularyzujących naukę Wykaz aktywności Kandydata w pracach organizacyjnych konferencji naukowych lub wydarzeniach popularyzujących naukę wraz z podaniem daty i miejsca, nazwy wydarzenia lub projektu, charakteru aktywności.\n12. Umiejętność posługiwania się językiem obcym na poziomie B2 Europejskiego Systemu Opisu Kształcenia Językowego Wykaz nowożytnych języków obcych, w których kandydat posiada biegłość językową na poziomie co najmniej B2 Europejskiego Systemu Opisu Kształcenia Językowego w stopniu umożliwiającym uczestnictwo w międzynarodowym środowisku naukowym i zawodowym (należy załączyć dokument(y) potwierdzające poziom posiadanej biegłości językowej np. certyfikat, dyplom ukończenia studiów).\n13. Inne aktywności Wykaz innych aktywności, które umożliwiły Kandydatowi zdobycie wiedzy, umiejętności i kompetencji społecznych 8 poziomu Polskiej Ramy Kwalifikacji wraz z podaniem informacji, które pozwolą dokonać ich oceny. Przykładowe aktywności: uczestnictwo lub współuczestnictwo w prowadzeniu zajęć dydaktycznych, udział w realizacji projektów dydaktycznych, wyjazdy dydaktyczne, działalność popularno-naukowa, działalność organizacyjna. Imię i nazwisko Kandydata ……………………………….. (podpis) data i miejscowość",
+   "page": 21,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do Sposobu postępowania w sprawie nadania stopnia"
+   ],
+   "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\n………………, dnia ………………………\n(miejscowość)\n…………………………………………………………….\n(imię nazwisko kandydata, tytuł zawodowy)\n…………………………………......................................\n(adres zamieszkania)\n…………………………………………………………….\n(adres e-mail)\n…………………………………………………………….\n(numer telefonu)\nRada Dyscypliny…………………...............…\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nza pośrednictwem\nPrzewodniczącego Rady Dyscypliny\nZwracam się z prośbą o wyznaczenie promotora/promotorów/promotora i promotora\npomocniczego* mojej rozprawy doktorskiej na temat:\n…………………………….....…………………………………………………………………\nw osobie/osobach\n…………………………….....…………………………………………………………………\nZ poważaniem\n……………………………………………\n(czytelny podpis kandydata)\nZałączniki:\n1) kwestionariusz osobowy kandydata do stopnia doktora wraz z wykazem osiągnięć naukowych, dydaktycznych oraz informacją na temat zatrudnienia;\n2) proponowana tematyka rozprawy doktorskiej;\n3) deklaracje osoby proponowanej na promotora o podjęciu się opieki naukowej w zakresie określonej dyscypliny naukowej wraz z oświadczeniem o spełnianiu warunków określonych w ustawie Prawo o szkolnictwie wyższym i nauce oraz warunku, o którym mowa w § 6 ust. 4 Sposobu postępowania w sprawie nadania stopnia doktora;\n4) wykaz publikacji i prac badawczych proponowanego promotora lub promotorów z okresu ostatnich 5 lat powiązanych z dyscypliną, w której ma być prowadzone postępowanie;\n5) oświadczenie o zobowiązaniu się do pokrycia kosztów postępowania, o których mowa w § 16 Sposobu postępowania w sprawie nadania stopnia doktora. * - niepotrzebne skreślić.",
+   "page": 24,
+   "note": ""
+  },
+  {
+   "id": "zal3/fragment1",
+   "segment": "zal3",
+   "unit": "zal3 fragment 1",
+   "path": [
+    "Załącznik nr 3 do Sposobu postępowania w sprawie nadania stopnia"
+   ],
+   "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\n………………, dnia ………………………\n(miejscowość)\n…………………………………………………………….\n(imię nazwisko kandydata, tytuł zawodowy)\n…………………………………......................................\n(adres zamieszkania)\n…………………………………………………………….\n(adres e-mail)\n…………………………………………………………….\n(numer telefonu)\nRada Dyscypliny…………………...............…\nPolitechnika Rzeszowska im. Ignacego Łukasiewicza\nza pośrednictwem\nPrzewodniczącego Rady Dyscypliny\nZwracam się z prośbą o wszczęcie postępowania w sprawie nadania stopnia doktora\nw dziedzinie nauk …….........................……………………. w dyscyplinie:\n…………………………….....…………………………………………………………………\nTytuł rozprawy doktorskiej\n…………………………….....…………………………………………………………………\nPromotor/ promotorzy rozprawy doktorskiej:\n…………………………….....…………………………………………………………………\nPromotor pomocniczy:\n…………………………….....…………………………………………………………………\nOświadczam, że ubiegam się/nie ubiegam* się, ubiegałem się/nie ubiegałem* się\nwcześniej o nadanie stopnia doktora na podstawie wymienionej powyżej rozprawy\ndoktorskiej.\nZ poważaniem\n……………………………………………\n(czytelny podpis kandydata)\nZałączniki*:\n1) rozprawa doktorska w 4 egzemplarzach oraz w wersji elektronicznej w formacie PDF wraz ze streszczeniem w języku polskim i angielskim, zapisana na trwałym nośniku danych;\n2) pozytywna opinia promotora lub promotorów o rozprawie doktorskiej;\n3) dokumenty, o których mowa w § 3 ust. 4, 5 i 9 Sposobu postępowania w sprawie nadania stopnia doktora;\n4) dokument potwierdzający spełnienie wymagań określonych w § 3 ust. 1 pkt 1 Sposobu postępowania w sprawie nadania stopnia doktora;\n5) dokument potwierdzający uzyskanie efektów uczenia się dla kwalifikacji na poziomie 8 PRK;\n6) kopia co najmniej jednej publikacji potwierdzającej spełnienie wymagań określonych § 3 ust. 1 pkt 3 Sposobu postępowania w sprawie nadania stopnia doktora;\n7) wykaz publikacji;\n8) raport potwierdzający sprawdzenie rozprawy doktorskiej z wykorzystaniem Jednolitego Systemu Antyplagiatowego, podpisany przez promotora lub promotorów;\n9) kwestionariusz osobowy. * - niepotrzebne skreślić.",
+   "page": 26,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do Sposobu postępowania w sprawie nadania stopnia"
+   ],
+   "text": "doktora na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\n………………, dnia ………………………\n(miejscowość)\n…………………………………………………………….\n(imię nazwisko kandydata, tytuł zawodowy)\n…………………………………......................................\n(adres zamieszkania)\n…………………………………………………………….\n(adres e-mail)\n…………………………………………………………….\n(numer telefonu)\nOświadczenie kandydata o zobowiązaniu do zapłaty kosztów za postępowanie\no nadanie stopnia doktora w trybie eksternistycznym\nOświadczam, że zobowiązuje się pokryć koszty za przeprowadzenie mojego\npostępowania o nadanie stopnia doktora na Politechnice Rzeszowskiej im. Ignacego\nŁukasiewicza, w wysokości i na zasadach określonych w Sposobie postępowania w\nsprawie nadania stopnia doktora.\nZ poważaniem\n……………………………………………\n(czytelny podpis kandydata)",
+   "page": 28,
+   "note": ""
+  }
+ ]
+}

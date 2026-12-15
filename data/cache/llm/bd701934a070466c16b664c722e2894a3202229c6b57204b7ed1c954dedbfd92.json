@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile zapłacę za powtarzanie dwóch przedmiotów po 5 ECTS, jeśli ich nie zdam?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kalkulator\", \"numery\": [1, 2], \"aspekt\": \"ects\"}]}", "prompt_tokens": 6912, "completion_tokens": 83, "finish_reason": "stop"}

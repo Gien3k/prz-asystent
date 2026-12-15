@@ -1,0 +1,374 @@
+{
+ "document": "erasmus/rekrutacja",
+ "work": "erasmus",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rekrutacja",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nabór na rok akademicki 2026/2027",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do 20.11.2026r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "______________________________________________________________________________________________________________________",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WZÓR PODANIA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Instrukcja składania podań",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "_____________________________________________________________________________________________________________________",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uzupełnienie swoich danych oraz wybór firmy/instytucji przyjmującej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wstępne ustalenie terminu wyjazdu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uzyskanie zgody i podpis Prodziekana ds. kształcenia oraz z dziekanatu wydziału studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Osoby, które pobierają stypendium socjalne zobowiązane są uzyskać potwierdzenie i podpis z Biura Pomocy Materialnej dla Studentów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dostarczenie podania do Działu Współpracy Międzynarodowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura rekrutacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "___________________________________________________________________________________________________________________",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wstępną decyzję o przyjęciu studenta do programu podejmuje Komisja Kwalifikująca, której przewodniczy Prorektor ds. studenckich i umiędzynarodowienia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ostateczną decyzję o akceptacji studenta podejmuje instytucja przyjmująca na podstawie CV oraz Listu motywacyjnego. Studenci architektury dodatkowo przygotowują Portfolio.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku rezygnacji osób z wyjazdu, zwolnione miejsca będą przypadały osobom z listy rezerwowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pierwszej kolejności miejsca zostaną przydzielone na wyjazdy studentów, którzy przedstawią własną firmę przyjmującą, do podania załączą wstępną zgodę o przyjęciu na praktykę oraz znajdą się na liście rankingowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci, którzy zgłoszą chęć udziału w programie po zakończonej rekrutacji zostaną wpisani na listę rezerwową. Więcej informacji w Zasadach rekrutacji na wyjazdy stypendialne dla studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dodatkowe informacje",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "_____________________________________________________________________________________________________________________",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nabór na praktyki w ramach programu Erasmus odbywa się w trybie ciągłym tzn. student w trakcie roku akademickiego może złożyć podanie do DWM (posiadając status studenta), a jego zgłoszenie zostanie rozpatrzone biorąc pod uwagę aktualnie posiadane środki na wybraną przez studenta mobilność.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Osoby, które będą starały się o wyjazd na praktykę absolwencką, mogą wyjechać do miesiąca czasu od obrony pracy dyplomowej, pozostali studenci w miesiącach wakacyjnych roku następnego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studenci mają możliwość ubiegania się o wyjazd na praktyki zagraniczne do jednej z instytucji przedstawionych w Ofertach lub instytucji przez siebie znalezionej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku rezygnacji z programu po otrzymaniu należnego dofinansowania, student jest zobowiązany do zwrotu wypłaconej kwoty uwzględniając różnice kursowe.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kontakt",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "_____________________________________________________________________________________________________________________",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dział Współpracy Międzynarodowej Politechniki Rzeszowskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Budynek V",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Al. Powstańców Warszawy 12, 36-959 Rzeszów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 2545",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: m.warzybok@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Rekrutacja\nNabór na rok akademicki 2026/2027\ndo 20.11.2026r.\n______________________________________________________________________________________________________________________\nWZÓR PODANIA\nInstrukcja składania podań\n_____________________________________________________________________________________________________________________\nUzupełnienie swoich danych oraz wybór firmy/instytucji przyjmującej\nWstępne ustalenie terminu wyjazdu.\nUzyskanie zgody i podpis Prodziekana ds. kształcenia oraz z dziekanatu wydziału studenta.\nOsoby, które pobierają stypendium socjalne zobowiązane są uzyskać potwierdzenie i podpis z Biura Pomocy Materialnej dla Studentów.\nDostarczenie podania do Działu Współpracy Międzynarodowej.\nProcedura rekrutacji\n___________________________________________________________________________________________________________________\nWstępną decyzję o przyjęciu studenta do programu podejmuje Komisja Kwalifikująca, której przewodniczy Prorektor ds. studenckich i umiędzynarodowienia.\nOstateczną decyzję o akceptacji studenta podejmuje instytucja przyjmująca na podstawie CV oraz Listu motywacyjnego. Studenci architektury dodatkowo przygotowują Portfolio.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "W przypadku rezygnacji osób z wyjazdu, zwolnione miejsca będą przypadały osobom z listy rezerwowej.\nW pierwszej kolejności miejsca zostaną przydzielone na wyjazdy studentów, którzy przedstawią własną firmę przyjmującą, do podania załączą wstępną zgodę o przyjęciu na praktykę oraz znajdą się na liście rankingowej.\nStudenci, którzy zgłoszą chęć udziału w programie po zakończonej rekrutacji zostaną wpisani na listę rezerwową. Więcej informacji w Zasadach rekrutacji na wyjazdy stypendialne dla studentów\nDodatkowe informacje\n_____________________________________________________________________________________________________________________\nNabór na praktyki w ramach programu Erasmus odbywa się w trybie ciągłym tzn. student w trakcie roku akademickiego może złożyć podanie do DWM (posiadając status studenta), a jego zgłoszenie zostanie rozpatrzone biorąc pod uwagę aktualnie posiadane środki na wybraną przez studenta mobilność.\nOsoby, które będą starały się o wyjazd na praktykę absolwencką, mogą wyjechać do miesiąca czasu od obrony pracy dyplomowej, pozostali studenci w miesiącach wakacyjnych roku następnego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Studenci mają możliwość ubiegania się o wyjazd na praktyki zagraniczne do jednej z instytucji przedstawionych w Ofertach lub instytucji przez siebie znalezionej.\nW przypadku rezygnacji z programu po otrzymaniu należnego dofinansowania, student jest zobowiązany do zwrotu wypłaconej kwoty uwzględniając różnice kursowe.\nKontakt\n_____________________________________________________________________________________________________________________\nDział Współpracy Międzynarodowej Politechniki Rzeszowskiej\nBudynek V\nAl. Powstańców Warszawy 12, 36-959 Rzeszów\ntel. 17 743 2545\ne-mail: m.warzybok@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

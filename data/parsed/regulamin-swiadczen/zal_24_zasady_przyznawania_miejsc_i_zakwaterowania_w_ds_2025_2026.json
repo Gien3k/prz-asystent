@@ -1,0 +1,1831 @@
+{
+ "document": "regulamin-swiadczen/zal_24_zasady_przyznawania_miejsc_i_zakwaterowania_w_ds_2025_2026",
+ "work": "regulamin-swiadczen",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 2 do zarządzenia nr 31/2025",
+    "Rektora PRz z dnia 8 maja 2025 r.",
+    "Załącznik nr 24 do Regulaminu świadczeń dla studentów",
+    "Politechniki Rzeszowskiej z dnia 17 lipca 2019 r.",
+    "Szczegółowe zasady przyznawania miejsc",
+    "i zakwaterowania w domach studenckich",
+    "Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "Postanowienia ogólne"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Szczegółowe zasady przyznawania miejsc i zakwaterowania w domach studenckich Politechniki Rzeszowskiej im. Ignacego Łukasiewicza, dalej zwane „zasadami”, określają szczegółowe kryteria i tryb przyznawania miejsc oraz zakwaterowania w domach studenckich Politechniki Rzeszowskiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Użyte w niniejszych zasadach określenia oznaczają:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "PRz – Politechnika Rzeszowska im. Ignacego Łukasiewicza;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "DS – dom studencki PRz;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "student – student lub doktorant PRz;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "mieszkaniec – osoba zakwaterowana w DS;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "kierownik DS – pracownik PRz kierujący pracą i administrowaniem wszystkich domów studenckich PRz. Przyznawanie miejsca do zakwaterowania w DS.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "O przyznanie miejsca do zakwaterowania w DS, może się ubiegać student PRz, który:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "nie zalega z opłatą za miejsce w DS;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "nie przebywa na urlopie od zajęć trwającym dłużej niż 4 tygodnie;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "nie jest studentem ostatniego roku studiów pierwszego lub drugiego stopnia.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Student może ubiegać się o przyznanie:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "miejsca w DS;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "miejsca lub pokoju w DS dla działacza Samorządu Studenckiego/Doktorantów;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "miejsca lub pokoju dla osoby niepełnosprawnej w DS;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "miejsca lub pokoju dla zawodnika KU AZS PRz w DS;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "miejsca lub pokoju dla osoby przewlekle chorej w DS;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "miejsca dla sieroty zupełnej lub półsieroty w DS;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "pokoju małżeńskiego w DS;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "pokoju dla matki lub ojca z dzieckiem w DS.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Miejsce w DS jest przyznawane raz w roku, przed rozpoczęciem roku akademickiego, na który jest przyznawane, w terminie ustalonym przez prorektora właściwego do spraw studenckich na wniosek kierownika DS.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Przyznanie miejsca w DS następuje na wniosek studenta, złożony w formie elektronicznej (skan uzupełnionego i podpisanego wniosku) na adres mailowy akademiki6@prz.edu.pl. Wzór wniosku określa załącznik nr 1 do niniejszych zasad.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Przyznanie miejsca w DS dla kandydata przyjętego na pierwszy rok studiów następuje na jego wniosek złożony wyłącznie w formie papierowej u kierownika DS. Wzór wniosku o przyznanie miejsca w DS dla kandydata przyjętego na pierwszy rok studiów określa załącznik nr 2 do niniejszych zasad.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Kierownik DS w terminie do 15 maja, na stronie internetowej miasteczka studenckiego pod adresem https://os.prz.edu.pl/ w zakładce „AKTUALNOŚCI” umieszcza zatwierdzony przez prorektora właściwego do spraw studenckich harmonogram przydziału miejsc w domach studenckich na kolejny rok akademicki.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Decyzję w sprawie przyznania miejsca w DS podejmuje kierownik DS.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Z zastrzeżeniem ust. 4, o przyznaniu, bądź odmowie przyznania miejsca w domu studenckim decyduje jedno kryterium jakim jest odległość miejsca stałego zamieszkania studenta lub kandydata przyjętego na pierwszy rok studiów od uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Pierwszeństwo do zakwaterowania przysługuje studentom lub kandydatom przyjętym na pierwszy rok studiów, którym codzienny dojazd uniemożliwia lub w znacznym stopniu utrudnia studiowanie tj. odległość od miejsca stałego zamieszkania, mierzona najkrótszym połączeniem wzdłuż istniejącej sieci dróg publicznych do uczelni wynosi powyżej 30 km. Utrudniony dojazd do uczelni dokumentuje się poprzez dołączenie do wniosku, stanowiącego załącznik nr 1 lub 2 do niniejszych zasad, kopii biletu komunikacji publicznej z powszechnie dostępnym regularnym przewozem osób albo wydruku z internetowej przeglądarki Google Maps (bądź jej odpowiednika), uwzględniającego odległość miejsca stałego zamieszkania od siedziby uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W przypadku wpływu wniosków w ilości przekraczającej ilość dostępnych miejsc w domach studenckich, niezależnie od kryterium odległości miejsca stałego zamieszkania od uczelni może zostać wprowadzone dodatkowe kryterium decydujące o przyznaniu miejsca w DS, tj. dochód na 1 członka rodziny studenta, obliczany na zasadach, jak do ubiegania się o stypendium socjalne. Wysokość miesięcznego dochodu na 1 członka rodziny studenta uprawniająca do ubiegania się o przydział miejsca w DS będzie tożsama jak do ubiegania się o stypendium socjalne na dany rok akademicki ( § 25 Regulaminu świadczeń dla studentów).",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W przypadku niezłożenia wniosku o przyznanie miejsca w DS w obowiązującym terminie student może złożyć do kierownika DS podanie o przywrócenie terminu do złożenia wniosku, wskazując w nim szczegółowe przyczyny niezłożenia wniosku w terminie. Kierownik DS rozpoznając wniosek bierze pod uwagę okoliczności opisane we wniosku oraz istniejący etap postępowania w zakresie przyznawania miejsc w domach studenckich.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Decyzję o przyznaniu miejsca w DS studenci lat wyższych oraz kandydaci przyjęci na pierwszy rok studiów otrzymują w formie elektronicznej na adres email podany we wniosku o przyznanie miejsca w domu studenckim.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "W przypadku rezygnacji z przyznanego miejsca w DS przed rozpoczęciem roku akademickiego, zarówno student jak i kandydat przyjęty na pierwszy rok studiów zobowiązany jest powiadomić o tym kierownika DS, nie później niż do dnia 15 września danego roku kalendarzowego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Miejsca w DS przyznawane są corocznie na okres od 1 października do 30 czerwca następnego roku kalendarzowego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Decyzją kierownika DS studenci, którzy będąc mieszkańcami DS w poprzednich latach akademickich rażąco naruszali przepisy Regulaminu domów studenckich, mogą być pozbawieni prawa do przyznania miejsca w DS na kolejny rok akademicki. Decyzja wymaga uzasadnienia. Od decyzji kierownika DS przysługuje odwołanie do prorektora właściwego do spraw studenckich w terminie 7 dni od jej otrzymania. Zakwaterowanie w DS.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Student lub kandydat przyjęty na pierwszy rok studiów, któremu przyznano miejsce w DS i dopełnił formalności związanych z zakwaterowaniem w DS tj. dokonał wpłaty opłaty rezerwacyjnej i kaucji w obowiązujących terminach zobowiązany jest zakwaterować się w terminie do 3 dni od daty rozpoczęcia roku akademickiego. Po upływie tego terminu traci on prawo do zamieszkania w DS.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W uzasadnionych wypadkach losowych, student lub kandydat przyjęty na pierwszy rok studiów może wnioskować o przesunięcie terminu zakwaterowania, drogą elektroniczną na adres mailowy akademiki6@prz.edu.pl, w terminie do 28 września. Decyzję o przesunięciu terminu zakwaterowania przekazuje kierownik DS w mailu zwrotnym. Późniejsze zakwaterowanie nie zwalnia studenta lub kandydata przyjętego na pierwszy rok studiów z terminowego wniesienia wymaganych opłat.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W przypadku nie zakwaterowania się studenta lub kandydata przyjętego na pierwszy rok studiów w przyznanym pokoju dwuosobowym, pozostająca w nim osoba może być w pierwszej kolejności rozlokowana w innym pokoju. W przypadku wolnych miejsc w DS, na wniosek studenta i za zgodą kierownika DS, mieszkaniec może pozostać zakwaterowany pojedynczo w pokoju dwuosobowym pod warunkiem dopłaty 50% opłaty za miejsce w pokoju dwuosobowym za samodzielne zajmowanie pokoju dwuosobowego.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zakwaterowanie następuje na podstawie umowy na zakwaterowanie podpisanej przez mieszkańca oraz uprawnioną osobę ze strony PRz. W przypadku, gdy osoba kwaterowana jest osobą nieletnią tzn. w dniu kwaterowania nie ma ukończonego 18-go roku życia, umowę podpisuje rodzic lub inny opiekun prawny. W przypadku nie niepodpisania umowy na zakwaterowanie przez rodzica lub opiekuna prawnego, osoba nieletnia nie zostanie zakwaterowana.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Osoby płci przeciwnej, które chcą razem zamieszkać w pokoju dwuosobowym, składają u kierownika DS oświadczenie o chęci wspólnego zamieszkania wyrażając w nim nieodwołalną zgodę, że w przypadku zmiany decyzji w sprawie wspólnego zamieszkania przez chociażby jedną z nich, zostaną przekwaterowani wg uznania kierownika DS biorąc pod uwagę możliwości lokalowe. Osoba wskazana w zdaniu poprzednim chcąc przekwaterować się na swój wniosek do wspólnego segmentu, zobowiązana jest przedstawić pisemną zgodę osób zamieszkujących ten segment na takie przekwaterowanie.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Wydanie i zwrot pokoju następuje na podstawie protokołu zdawczo-odbiorczego zawierającego m.in. wykaz wyposażenia pokoju/segmentu mieszkalnego, z którego mieszkaniec będzie korzystał podczas zamieszkania.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Pokój/segment mieszkalny przeznaczony do zakwaterowania jest przygotowany do zamieszkania oraz wyposażony w sprawny technicznie sprzęt i meble.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Przed zakwaterowaniem, każdy mieszkaniec zobowiązany jest do zaznajomienia się z Regulaminem domów studenckich i zarządzeniem rektora dotyczącym opłat za korzystanie z zakwaterowania w domach studenckich.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "W przypadku gdy PRz dysponuje wolnymi miejscami w domach studenckich, o zakwaterowanie w DS ubiegać się mogą także inne osoby tj. absolwenci i pracownicy PRz, studenci innych uczelni.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "W przypadku, o którym mowa w ust. 9, zgodę na zakwaterowanie wydaje kierownik DS.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Osoby, którym przyznano miejsce w DS na okres dłuższy niż jeden miesiąc, zobowiązane są do terminowego wniesienia opłaty rezerwacyjnej oraz kaucji, których wysokość i termin wpłaty określa odrębne zarządzenie rektora obowiązujące na dany rok akademicki. Opłata rezerwacyjna zaliczana jest na poczet opłaty za zakwaterowanie za m-c październik, zaś kaucja, która stanowi podstawę do zakwaterowania w DS, płatna jest jednorazowo przed zakwaterowaniem i podlega zwrotowi na koniec okresu zakwaterowania.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Mieszkaniec DS ma obowiązek terminowego uiszczania opłat z tytułu wynajmowanego miejsca/pokoju/segmentu mieszkalnego oraz zużycia mediów. Opłaty wnosi się z góry, w terminie do 15. dnia każdego miesiąca lub w terminie wskazanym na fakturze VAT, w wysokości określonej w odrębnym zarządzeniu rektora. W przypadku zaksięgowania na koncie bankowym DS wpłaty za zakwaterowanie lub za zużycie mediów po terminie, system księgowy automatycznie naliczał będzie odsetki ustawowe za każdy dzień opóźnienia w zapłacie.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Okres rozliczeniowy zakwaterowań trwa jeden miesiąc kalendarzowy. W wyjątkowej sytuacji dopuszcza się możliwość rozliczania w okresach półmiesięcznych. Jeżeli okres zamieszkania jest krótszy niż 15 dni i rozpoczyna się na początku albo w połowie miesiąca, to opłata za zakwaterowanie wynosi połowę obowiązującej stawki za miesiąc.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Mieszkaniec DS ma prawo zrezygnować z zajmowanego miejsca w trakcie roku akademickiego bez podania przyczyny, na podstawie pisemnie złożonego u kierownika DS wypowiedzenia umowy z okresem wypowiedzenia umowy wynoszącym 14 dni.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "W ramach liczby miejsc będącej w dyspozycji wszystkich DS na dany rok akademicki, na wniosek kierownika DS, prorektor właściwy do spraw studenckich ustala limit miejsc dla:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "osób przyjętych na pierwszy rok studiów stacjonarnych pierwszego stopnia, w tym dla kandydatów cudzoziemców przyjętych na pierwszy rok studiów pierwszego stopnia decyzją rektora, w liczbie nie przekraczającej 30% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "osób przyjętych na pierwszy rok studiów stacjonarnych drugiego stopnia, w liczbie nie przekraczającej 2% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "doktorantów, w liczbie nie przekraczającej 0,4% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "kandydatów przyjętych na pierwszy rok studiów i studentów studiów stacjonarnych pierwszego i drugiego stopnia posiadających orzeczenie o stopniu niepełnosprawności, w liczbie nie przekraczającej 1% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "osób ubiegających się o pokój małżeński w DS, w liczbie nie przekraczającej 0,2% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "osób ubiegających się o pokój matki lub ojca z dzieckiem w DS, w liczbie nie przekraczającej 0,2% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "studentów cudzoziemców kształcących się na PRz w ramach wymiany międzynarodowej (program Erasmus) oraz uczestników kursu języka polskiego (Wietnam), w liczbie nie przekraczającej 10% wszystkich miejsc w domach studenckich;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "dla kandydatów przyjętych na pierwszy rok studiów i studentów znajdujących się w szczególnie trudnej sytuacji losowej, rodzinnej, materialnej albo zdrowotnej lub studentów zaangażowanych w działania służące PRz, w tym dla działaczy Samorządu Studenckiego, Samorządu Doktorantów i zawodników KU AZS Politechniki Rzeszowskiej będących studentami PRz, w liczbie nie przekraczającej 2% wszystkich miejsc w domach studenckich.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Decyzję o przyznaniu miejsca z puli, o których mowa w ust.1 pkt. 4 – 8, podejmuje prorektor właściwy do spraw studenckich w uzgodnieniu z kierownikiem DS, po rozpatrzeniu indywidualnego pisemnego wniosku studenta lub kandydata przyjętego na pierwszy rok studiów, stanowiącego załącznik nr 3 do niniejszych zasad.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Miejsca niewykorzystane z puli, o których mowa w ust.1 pkt. 4 – 8, od dnia 1 października zostają przeznaczone do kwaterowania osób na zasadach ogólnych.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Student posiadający miejsce w DS, który ukończył w semestrze zimowym w danym roku akademickim studia pierwszego stopnia i który od semestru letniego będzie kontynuował kształcenie na studiach stacjonarnych drugiego stopnia, zachowuje prawo do zamieszkania w DS bez konieczności składania wniosku w trakcie rekrutacji na studia drugiego stopnia, pod warunkiem przedstawienia administratorowi właściwego DS potwierdzenia wpisania na listę studentów studiów stacjonarnych drugiego stopnia, wydanego przez Międzywydziałową Komisją Rekrutacyjną w terminie 7 dni od dnia otrzymania potwierdzenia o przyjęciu na studia stacjonarne drugiego stopnia.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Student przyjęty na studia stacjonarne pierwszego lub drugiego stopnia, rozpoczynające się w danym roku akademickim od semestru letniego, który nie był mieszkańcem DS a chciałby otrzymać miejsce w DS, jest obowiązany we własnym zakresie uzyskać informację u administratora danego DS na temat możliwości zakwaterowania.",
+        "page": 7,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Kwaterowanie wakacyjne",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W okresie wakacyjnym student może ubiegać się o zakwaterowanie w DS na okres od 1 lipca do 15 września.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pierwszeństwo w otrzymaniu miejsca w domu studenckim na okres wakacji mają:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "studenci w okresie trwającej letniej sesji egzaminacyjnej;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "studenci odbywający praktykę obowiązkową związaną z programem kształcenia w PRz lub pracą na rzecz PRz;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "studenci cudzoziemcy, którzy zamieszkiwali w DS od 1 października do 30 czerwca, którzy będą kontynuować naukę w kolejnym roku akademickim, po uprzednim udokumentowaniu konieczności pozostania w okresie przerwy wakacyjnej w Polsce.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zgodę na zakwaterowanie studenta w domu studenckim w okresie wakacyjnym tj. od 1 lipca do 15 września wydaje kierownik DS.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Kierownik DS w terminie do 15 czerwca, na stronie internetowej miasteczka studenckiego pod adresem https://os.prz.edu.pl/ w zakładce „AKTUALNOŚCI” umieszcza informację, w których domach studenckich odbywać się będzie kwaterowanie w okresie wakacyjnym.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Warunkiem otrzymania miejsca na okres wakacji jest uregulowanie wszystkich dotychczasowych należności wynikających z zakwaterowania w DS oraz złożenie w terminie od 15 - 25 czerwca u kierownika DS w formie pisemnej lub elektronicznej na adres mailowy akademiki6@prz.edu.pl wniosku o zakwaterowanie w DS na okres wakacji, nie dłużej jednak niż do 15 września, stanowiącego załącznik nr 4 do niniejszych zasad.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Zakwaterowanie studenta po 15 września jest możliwe po przyznaniu studentowi miejsca w DS na nowy rok akademicki lub w innych uzasadnionych sytuacjach.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wykwaterowanie",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "Utrata prawa do miejsca w DS oraz wykwaterowanie mieszkańca następuje w przypadkach, na zasadach i w terminach określonych w umowie na zakwaterowanie, o której mowa w § 4 ust. 4.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Postanowienia końcowe",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Spory pomiędzy mieszkańcami DS rozpatruje kierownik DS.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W sprawach nieuregulowanych w niniejszym regulaminie, a dotyczących zamieszkiwania w DS, decyzje podejmuje kierownik DS.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do Zasad przyznawania miejsc i zakwaterowania",
+   "page": 9,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nDLA STUDENTA\nDANE OSOBOWE STUDENTA:",
+      "page": 9,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Nazwisko i imię ………………………………………………………………………….",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "PESEL: ………………………………………………………………………………......",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Seria i nr paszportu (jeśli brak PESEL): ……………………………………………...",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Numer albumu: ………………………………………………………………………….",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Wydział / Rok studiów / Kierunek: ……………………………………..…………......",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Rodzaj studiów (I-stopnia, II-stopnia, doktorant szkoły doktorskiej): ……………...",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Adres stałego zamieszkania: ………………………………..…………………………",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Adres do korespondencji: ………………………...……………………………………",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Obywatelstwo: ……………………...…………………………………………….…......",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Adres e-mail: …………………………..…………………………………………………",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Numer telefonu: ………………………...……………………………………………….. I. PROSZĘ O PRZYZNANIE MIEJSCA W DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ, ponieważ codzienny dojazd z miejsca stałego zamieszkania do uczelni uniemożliwia/utrudnia mi studiowanie z uwagi na odległość, która wynosi ………….. km (wpisać odległość w km od miejscowości stałego zamieszkania do siedziby uczelni przy Al. Powstańców Warszawy 12 w Rzeszowie zgodnie z Google Maps w linii prostej). Dom Studencki Miejsce w DS – zaznaczyć X: Dom Studencki (pierwszego wyboru) Dom Studencki (drugiego wyboru) Dom Studencki AKAPIT - ul. Akademicka 4 ☐ ☐ Dowolny dom studencki w przypadku wyczerpania miejsc w domu studenckim pierwszego i drugiego wyboru ☐ TAK ☐ NIE d o m s t ALCHEMIK - ul. Poznańska 2B ☐ ☐ IKAR - ul. Akademicka 6 ☐ ☐ NESTOR - ul. Akademicka 3 ☐ ☐ PINGWIN - ul. Akademicka 5 ☐ ☐ PROMIEŃ - ul. Akademicka 1 ☐ ☐ II. OŚWIADCZENIA STUDENTA: Uprzedzony/a o odpowiedzialności za przestępstwo określone w art. 286 § 1 Kodeksu karnego oraz o odpowiedzialności dyscyplinarnej, o której mowa w art. 307 ust. 1 ustawy Prawo o szkolnictwie wyższym i nauce, oświadczam, że: ☐Zapoznałem/am się z obowiązującym Regulaminem świadczeń dla studentów PRz, w tym z Zasadami przydziału miejsc i zakwaterowania w domach studenckich oraz Regulaminem domów studenckich Politechniki Rzeszowskiej. ☐Oświadczam, że w poprzednim roku akademickim byłem/am mieszkańcem domu studenckiego PRz i na dzień składania niniejszego wniosku nie zalegam z żadnymi opłatami. ☐Zobowiązuję się do poinformowania kierownika DS o rezygnacji z ubiegania się o miejsce w DS osobiście, drogą telefoniczną lub mailową. ☐Proszę o doręczanie pism za pomocą środków komunikacji elektronicznej na adres email podany w niniejszym wniosku. Rzeszów, dnia ........................ czytelny podpis studenta .................................................. III. DECYZJA O PRZYZNANIU MIEJSCA W DOMU STUDENCKIM: ☐ nie przyznano wnioskowanego miejsca w DS z powodu: ☐ wyczerpania limitu miejsc w DS pierwszego wyboru ☐ wyczerpania limitu miejsc w DS drugiego wyboru ☐ braku wolnych miejsc do zakwaterowania w domach studenckich ☐ przyznano miejsce w DS: ☐ AKAPIT ☐ IKAR ☐ PINGWIN ☐ ALCHEMIK ☐ NESTOR ☐ PROMIEŃ ☐ w pokoju 3-osobowym ☐ w pokoju 2-osobowym dużym ☐ w pokoju 2-osobowym standard ☐ w pokoju 2-osobowym o podwyższonym standardzie ☐ w pokoju 2-osobowym ☐ w pokoju 1-osobowym na rok akademicki ………….... /…………….. w okresie od 01 października do 30 czerwca. Dodatkowe uwagi / adnotacje: ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… …..…………………………………………………………………………………………………………. ………………………………… Podpis osoby upoważnionej UWAGA: Wniosek należy wypełnić drukowanymi literami. Wnioski wypełnione nieczytelnie mogą być nierozpatrywane.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do Zasad przyznawania miejsc i zakwaterowania",
+   "page": 12,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nDLA KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW\nDANE OSOBOWE KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW:",
+      "page": 12,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Nazwisko i imię …………………………………………………………………………………….",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "PESEL: …………………………...………………………………………………………………...",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Data i miejsce urodzenia: …………………………………..…………………………………….",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Seria i nr paszportu (jeśli brak PESEL): ………………………………………………………...",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Numer albumu: …………………………………………………………………………………….",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Wydział / Rok studiów / Kierunek: ……………………………………………………………….",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Adres stałego zamieszkania: …………………………………………………………………….",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Adres do korespondencji: ………………………………………………………………………...",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Obywatelstwo: ………………………………………………………………………………….….",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Adres e-mail: ……………………………………………………………………………………… 12.Numer telefonu: …………………………………………………………………………………… DANE OSOBOWE RODZICA LUB OPIEKUNA PRAWNEGO (dotyczy rodzica/opiekuna prawnego kandydata przyjętego na pierwszy rok studiów nieletniego): 1. Nazwisko i imię: …………………………………………………………………………….……. 2. Seria/numer dowodu osobistego lub paszportu: ……………………………………………… 3. Adres stałego zamieszkania: …………………………………………………………………… 4. Adres do korespondencji: ……………………………………………………………….….…… 5. Obywatelstwo: …………………………………………………………………………….….…… 6. Adres e-mail: ………………………………………………………………………………………. 7. Numer telefonu: …………………………………………………………………………………… I. PROSZĘ O PRZYZNANIE MIEJSCA W DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ, ponieważ codzienny dojazd z miejsca stałego zamieszkania do uczelni uniemożliwia/utrudnia mi studiowanie z uwagi na odległość, która wynosi ………….. km (wpisać odległość w km od miejscowości stałego zamieszkania do siedziby uczelni przy Al. Powstańców Warszawy 12 w Rzeszowie zgodnie z Google Maps w linii prostej). II. OŚWIADCZENIA KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW I RODZICA/OPIEKUNA PRAWNEGO: Uprzedzony/a o odpowiedzialności za przestępstwo określone w art. 286 § 1 Kodeksu karnego oraz o odpowiedzialności dyscyplinarnej, o której mowa w art. 307 ust. 1 ustawy Prawo o szkolnictwie wyższym i nauce, oświadczam, że: ☐Zapoznałem/am się z obowiązującym Regulaminem świadczeń dla studentów PRz, w tym z Zasadami przydziału miejsc i zakwaterowania w domach studenckich oraz Regulaminem domów studenckich Politechniki Rzeszowskiej. ☐Oświadczam, że w poprzednim roku akademickim byłem/am mieszkańcem domu studenckiego PRz i na dzień składania niniejszego wniosku nie zalegam z żadnymi opłatami. ☐Zobowiązuję się do poinformowania kierownika DS o rezygnacji z ubiegania się o miejsce w DS osobiście, drogą telefoniczną lub mailową. ☐Proszę o doręczanie pism za pomocą środków komunikacji elektronicznej na adres email podany w niniejszym wniosku. Rzeszów, dnia ...................................... czytelny podpis studenta ............................................................................................................ czytelny podpis rodzica/opiekuna prawnego ………………………………………………………… III. DECYZJA O PRZYZNANIU MIEJSCA W DOMU STUDENCKIM: ☐ nie przyznano wnioskowanego miejsca w DS z powodu wyczerpania limitu miejsc przeznaczonych dla kandydatów przyjętych na pierwszy rok studiów. ☐ nie przyznano miejsca w DS z powodu braku wolnych miejsc do zakwaterowania w DS. ☐ przyznano miejsce w DS: ☐ ALCHEMIK ☐ IKAR ☐ NESTOR ☐ PROMIEŃ ☐ w pokoju 3-osobowym ☐ w pokoju 2-osobowym ☐ w pokoju 2-osobowym dużym ☐ w pokoju 2-osobowym standard ☐ w pokoju 2-osobowym o podwyższonym standardzie na rok akademicki ………….... /…………….. w okresie od 01 października do 30 czerwca. Dodatkowe uwagi / adnotacje: …………………………………………..………………………………………………………………..... ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… …..…………………………………………………………………………………………………………. ………………………………… Podpis osoby upoważnionej UWAGA: Wniosek należy wypełnić drukowanymi literami. Wnioski wypełnione nieczytelnie mogą być nierozpatrywane. Wniosek o przyznanie miejsca w domu studenckim dla kandydatów przyjętych na pierwszy rok studiów należy dostarczyć tylko i wyłącznie w formie papierowej do kierownika domów studenckich tj. Dom Studencki NESTOR, ul. Akademicka 3, pokój nr 4 lub 8.",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do Zasad przyznawania miejsc i zakwaterowania",
+   "page": 15,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nNA PODSTAWIE § 6 ust.1 pkt. 4-8\nDLA STUDENTA LUB KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW\nDANE OSOBOWE STUDENTA LUB KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK\nSTUDIÓW:",
+      "page": 15,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Nazwisko i imię …………………………………………………………………………………….",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "PESEL: ………………………………………………...…………………………………………...",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Data i miejsce urodzenia: …………………………………………………………………………..",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Seria i nr paszportu (jeśli brak PESEL): ……………………………………………….…………",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Numer albumu: ……………………………………………………………………………….……..",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Wydział / Rok studiów / Kierunek: ………………………………………………………………...",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Rodzaj studiów (I-stopnia, II-stopnia, doktorant szkoły doktorskiej): ……………....………….",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Adres stałego zamieszkania: ……………………………………………………………..……..…",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Adres do korespondencji: ……………..…………………………………………………..……….",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Obywatelstwo: ……………………………..………………………………………………….…...",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Adres e-mail: ……………………………………………….………………………………………",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "12",
+        "title": "",
+        "text": "Numer telefonu: ……………………………..…………………………………………………….. DANE OSOBOWE RODZICA LUB OPIEKUNA PRAWNEGO (dotyczy rodzica/opiekuna prawnego kandydata przyjętego na pierwszy rok studiów lub studenta nieletniego): 1. Nazwisko i imię: …………………………………………………………………………….……. 2. Seria/numer dowodu osobistego lub paszportu: ……………………………………………… 3. Adres stałego zamieszkania: …………………………………………………………………… 4. Adres do korespondencji: ……………………………………………………………….….…… 5. Obywatelstwo: …………………………………………………………………………….….…… 6. Adres e-mail: ………………………………………………………………………………………. 7. Numer telefonu: …………………………………………………………………………………… I. PROSZĘ O PRZYZNANIE MIEJSCA/POKOJU W DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ (na podstawie §2 ust.2 pkt. b – h): ☐ dla działacza Samorządu Studenckiego/Doktorantów * ☐ dla osoby niepełnosprawnej * ☐ dla zawodnika KU AZS PRz * ☐ dla osoby przewlekle chorej * ☐ dla sieroty zupełnej lub półsieroty * ☐ pokoju małżeńskiego * ☐ pokoju dla matki lub ojca z dzieckiem * * do wniosku należy dołączyć kopię lub skan w pliku .pdf odpowiedniego zaświadczenia potwierdzającego działalność w Samorządzie Studenckim/Doktorantów lub w KU AZS PRz, kopię lub skan orzeczenia komisji lekarskiej stwierdzającej stopień niepełnosprawności, kopię lub skan zaświadczenia lekarskiego potwierdzającego chorobę przewlekłą, kopię lub skan dokumentu potwierdzającego zawarcie małżeństwa lub skan dokumentu potwierdzającego urodzenie dziecka. II. OŚWIADCZENIA STUDENTA LUB KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW ORAZ RODZICA/OPIEKUNA PRAWNEGO: Uprzedzony/a o odpowiedzialności za przestępstwo określone w art. 286 § 1 Kodeksu karnego oraz o odpowiedzialności dyscyplinarnej, o której mowa w art. 307 ust. 1 ustawy Prawo o szkolnictwie wyższym i nauce, oświadczam, że: ☐Zapoznałem/am się z obowiązującym Regulaminem świadczeń dla studentów PRz, w tym z Zasadami przydziału miejsc i zakwaterowania w domach studenckich oraz Regulaminem Domów Studenckich Politechniki Rzeszowskiej. ☐Oświadczam, że w poprzednim roku akademickim byłem/am mieszkańcem domu studenckiego PRz i na dzień składania niniejszego wniosku nie zalegam z żadnymi opłatami. ☐Zobowiązuję się do poinformowania kierownika DS o rezygnacji z ubiegania się o miejsce w DS osobiście, drogą telefoniczną lub mailową. ☐Proszę o doręczanie pism za pomocą środków komunikacji elektronicznej na adres email podany w niniejszym wniosku. Rzeszów, dnia ...................................... czytelny podpis studenta ............................................................................................................ czytelny podpis rodzica/opiekuna prawnego ………………………………………………………… III. DECYZJA O PRZYZNANIU MIEJSCA/POKOJU W DOMU STUDENCKIM: ☐ nie przyznano wnioskowanego miejsca/pokoju w DS z powodu: ☐wyczerpania limitu miejsc/pokoi w DS określonych w § 6 ust.1 pkt. 4 - 8 ☐złożenia wniosku bez wymaganych zaświadczeń/potwierdzeń ☐ przyznano miejsce w DS: ☐ AKAPIT ☐ IKAR ☐ PINGWIN ☐ ALCHEMIK ☐ NESTOR ☐ PROMIEŃ ☐w 2-osobowym segmencie mieszkalnym z aneksem kuchennym, łazienką z WC, przystosowanym dla osób z niepełnosprawnościami ☐w pokoju 1-osobowym z aneksem kuchennym i łazienką z WC dostępnymi z korytarza ☐w pokoju 1-osobowym w 2-pokojowym segmencie mieszkalnym z kuchnią i łazienką ☐w pokoju 1-osobowym z aneksem kuchennym i łazienką ☐w 2-osobowym segmencie mieszkalnym z aneksem kuchennym, łazienką i WC na rok akademicki ………….... /…………….. w okresie od 01 października do 30 czerwca. Dodatkowe uwagi / adnotacje: ………………………………………………………………………………………………………..…..... ………………………………………………………………………………………………………….….. ……………………………………………………………………………………………………………… …..…………………………………………………………………………………………………………. ………………………………… Podpis osoby upoważnionej UWAGA: Wniosek należy wypełnić drukowanymi literami. Wnioski wypełnione nieczytelnie mogą być nierozpatrywane. Wniosek o przyznanie miejsca/pokoju w domu studenckim na podstawie § 2 ust.2 pkt. b – h należy dostarczyć tylko i wyłącznie w formie papierowej do kierownika domów studenckich w Domu Studenckim NESTOR, ul. Akademicka 3, pokój nr 4 lub 8.",
+        "page": 15,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do Zasad przyznawania miejsc i zakwaterowania",
+   "page": 18,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nW OKRESIE WAKACYJNYM\nDANE OSOBOWE STUDENTA:",
+      "page": 18,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Nazwisko i imię …………………………………………………………………………………….",
+        "page": 18,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Numer albumu: ………………………………………...…………………………………………..",
+        "page": 18,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Adres e-mail: …………………………………………………………...…………………………..",
+        "page": 18,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Numer telefonu: …………………………………………………………..……………………….. Zwracam się z prośbą o przyznanie miejsca w domu studenckim …………………………….. w okresie wakacyjnym, tj. od…………..………………….. do ……..……………..……..………….. Uzasadnienie: ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ☐Oświadczam, że w dniu składania wniosku jestem mieszkańcem DS ….………..………….. ☐Oświadczam, że w dniu składania wniosku nie jestem mieszkańcem żadnego DS. czytelny podpis studenta ............................................................................................................ czytelny podpis rodzica/opiekuna prawnego studenta nieletniego ………………………………… DECYZJA O PRZYZNANIU MIEJSCA W DOMU STUDENCKIM W OKRESIE WAKACYJNYM: ☐ZGODA w okresie od ………………….. do ……………………….. ☐BRAK ZGODY ………………………………… Podpis osoby upoważnionej",
+        "page": 18,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Szczegółowe zasady przyznawania miejsc i zakwaterowania w domach studenckich Politechniki Rzeszowskiej im. Ignacego Łukasiewicza, dalej zwane „zasadami”, określają szczegółowe kryteria i tryb przyznawania miejsc oraz zakwaterowania w domach studenckich Politechniki Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Użyte w niniejszych zasadach określenia oznaczają:\n1) PRz – Politechnika Rzeszowska im. Ignacego Łukasiewicza;\n2) DS – dom studencki PRz;\n3) student – student lub doktorant PRz;\n4) mieszkaniec – osoba zakwaterowana w DS;\n5) kierownik DS – pracownik PRz kierujący pracą i administrowaniem wszystkich domów studenckich PRz. Przyznawanie miejsca do zakwaterowania w DS.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. O przyznanie miejsca do zakwaterowania w DS, może się ubiegać student PRz, który:\n1) nie zalega z opłatą za miejsce w DS;\n2) nie przebywa na urlopie od zajęć trwającym dłużej niż 4 tygodnie;\n3) nie jest studentem ostatniego roku studiów pierwszego lub drugiego stopnia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Student może ubiegać się o przyznanie:\n1) miejsca w DS;\n2) miejsca lub pokoju w DS dla działacza Samorządu Studenckiego/Doktorantów;\n3) miejsca lub pokoju dla osoby niepełnosprawnej w DS;\n4) miejsca lub pokoju dla zawodnika KU AZS PRz w DS;\n5) miejsca lub pokoju dla osoby przewlekle chorej w DS;\n6) miejsca dla sieroty zupełnej lub półsieroty w DS;\n7) pokoju małżeńskiego w DS;\n8) pokoju dla matki lub ojca z dzieckiem w DS.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Miejsce w DS jest przyznawane raz w roku, przed rozpoczęciem roku akademickiego, na który jest przyznawane, w terminie ustalonym przez prorektora właściwego do spraw studenckich na wniosek kierownika DS.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Przyznanie miejsca w DS następuje na wniosek studenta, złożony w formie elektronicznej (skan uzupełnionego i podpisanego wniosku) na adres mailowy akademiki6@prz.edu.pl. Wzór wniosku określa załącznik nr 1 do niniejszych zasad.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Przyznanie miejsca w DS dla kandydata przyjętego na pierwszy rok studiów następuje na jego wniosek złożony wyłącznie w formie papierowej u kierownika DS. Wzór wniosku o przyznanie miejsca w DS dla kandydata przyjętego na pierwszy rok studiów określa załącznik nr 2 do niniejszych zasad.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. Kierownik DS w terminie do 15 maja, na stronie internetowej miasteczka studenckiego pod adresem https://os.prz.edu.pl/ w zakładce „AKTUALNOŚCI” umieszcza zatwierdzony przez prorektora właściwego do spraw studenckich harmonogram przydziału miejsc w domach studenckich na kolejny rok akademicki.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Decyzję w sprawie przyznania miejsca w DS podejmuje kierownik DS.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Z zastrzeżeniem ust. 4, o przyznaniu, bądź odmowie przyznania miejsca w domu studenckim decyduje jedno kryterium jakim jest odległość miejsca stałego zamieszkania studenta lub kandydata przyjętego na pierwszy rok studiów od uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Pierwszeństwo do zakwaterowania przysługuje studentom lub kandydatom przyjętym na pierwszy rok studiów, którym codzienny dojazd uniemożliwia lub w znacznym stopniu utrudnia studiowanie tj. odległość od miejsca stałego zamieszkania, mierzona najkrótszym połączeniem wzdłuż istniejącej sieci dróg publicznych do uczelni wynosi powyżej 30 km. Utrudniony dojazd do uczelni dokumentuje się poprzez dołączenie do wniosku, stanowiącego załącznik nr 1 lub 2 do niniejszych zasad, kopii biletu komunikacji publicznej z powszechnie dostępnym regularnym przewozem osób albo wydruku z internetowej przeglądarki Google Maps (bądź jej odpowiednika), uwzględniającego odległość miejsca stałego zamieszkania od siedziby uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. W przypadku wpływu wniosków w ilości przekraczającej ilość dostępnych miejsc w domach studenckich, niezależnie od kryterium odległości miejsca stałego zamieszkania od uczelni może zostać wprowadzone dodatkowe kryterium decydujące o przyznaniu miejsca w DS, tj. dochód na 1 członka rodziny studenta, obliczany na zasadach, jak do ubiegania się o stypendium socjalne. Wysokość miesięcznego dochodu na 1 członka rodziny studenta uprawniająca do ubiegania się o przydział miejsca w DS będzie tożsama jak do ubiegania się o stypendium socjalne na dany rok akademicki ( § 25 Regulaminu świadczeń dla studentów).",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. W przypadku niezłożenia wniosku o przyznanie miejsca w DS w obowiązującym terminie student może złożyć do kierownika DS podanie o przywrócenie terminu do złożenia wniosku, wskazując w nim szczegółowe przyczyny niezłożenia wniosku w terminie. Kierownik DS rozpoznając wniosek bierze pod uwagę okoliczności opisane we wniosku oraz istniejący etap postępowania w zakresie przyznawania miejsc w domach studenckich.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [],
+   "text": "6. Decyzję o przyznaniu miejsca w DS studenci lat wyższych oraz kandydaci przyjęci na pierwszy rok studiów otrzymują w formie elektronicznej na adres email podany we wniosku o przyznanie miejsca w domu studenckim.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [],
+   "text": "7. W przypadku rezygnacji z przyznanego miejsca w DS przed rozpoczęciem roku akademickiego, zarówno student jak i kandydat przyjęty na pierwszy rok studiów zobowiązany jest powiadomić o tym kierownika DS, nie później niż do dnia 15 września danego roku kalendarzowego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust8",
+   "segment": "",
+   "unit": "§ 3 ust. 8",
+   "path": [],
+   "text": "8. Miejsca w DS przyznawane są corocznie na okres od 1 października do 30 czerwca następnego roku kalendarzowego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust9",
+   "segment": "",
+   "unit": "§ 3 ust. 9",
+   "path": [],
+   "text": "9. Decyzją kierownika DS studenci, którzy będąc mieszkańcami DS w poprzednich latach akademickich rażąco naruszali przepisy Regulaminu domów studenckich, mogą być pozbawieni prawa do przyznania miejsca w DS na kolejny rok akademicki. Decyzja wymaga uzasadnienia. Od decyzji kierownika DS przysługuje odwołanie do prorektora właściwego do spraw studenckich w terminie 7 dni od jej otrzymania. Zakwaterowanie w DS.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Student lub kandydat przyjęty na pierwszy rok studiów, któremu przyznano miejsce w DS i dopełnił formalności związanych z zakwaterowaniem w DS tj. dokonał wpłaty opłaty rezerwacyjnej i kaucji w obowiązujących terminach zobowiązany jest zakwaterować się w terminie do 3 dni od daty rozpoczęcia roku akademickiego. Po upływie tego terminu traci on prawo do zamieszkania w DS.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. W uzasadnionych wypadkach losowych, student lub kandydat przyjęty na pierwszy rok studiów może wnioskować o przesunięcie terminu zakwaterowania, drogą elektroniczną na adres mailowy akademiki6@prz.edu.pl, w terminie do 28 września. Decyzję o przesunięciu terminu zakwaterowania przekazuje kierownik DS w mailu zwrotnym. Późniejsze zakwaterowanie nie zwalnia studenta lub kandydata przyjętego na pierwszy rok studiów z terminowego wniesienia wymaganych opłat.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. W przypadku nie zakwaterowania się studenta lub kandydata przyjętego na pierwszy rok studiów w przyznanym pokoju dwuosobowym, pozostająca w nim osoba może być w pierwszej kolejności rozlokowana w innym pokoju. W przypadku wolnych miejsc w DS, na wniosek studenta i za zgodą kierownika DS, mieszkaniec może pozostać zakwaterowany pojedynczo w pokoju dwuosobowym pod warunkiem dopłaty 50% opłaty za miejsce w pokoju dwuosobowym za samodzielne zajmowanie pokoju dwuosobowego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Zakwaterowanie następuje na podstawie umowy na zakwaterowanie podpisanej przez mieszkańca oraz uprawnioną osobę ze strony PRz. W przypadku, gdy osoba kwaterowana jest osobą nieletnią tzn. w dniu kwaterowania nie ma ukończonego 18-go roku życia, umowę podpisuje rodzic lub inny opiekun prawny. W przypadku nie niepodpisania umowy na zakwaterowanie przez rodzica lub opiekuna prawnego, osoba nieletnia nie zostanie zakwaterowana.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [],
+   "text": "5. Osoby płci przeciwnej, które chcą razem zamieszkać w pokoju dwuosobowym, składają u kierownika DS oświadczenie o chęci wspólnego zamieszkania wyrażając w nim nieodwołalną zgodę, że w przypadku zmiany decyzji w sprawie wspólnego zamieszkania przez chociażby jedną z nich, zostaną przekwaterowani wg uznania kierownika DS biorąc pod uwagę możliwości lokalowe. Osoba wskazana w zdaniu poprzednim chcąc przekwaterować się na swój wniosek do wspólnego segmentu, zobowiązana jest przedstawić pisemną zgodę osób zamieszkujących ten segment na takie przekwaterowanie.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4/ust6",
+   "segment": "",
+   "unit": "§ 4 ust. 6",
+   "path": [],
+   "text": "6. Wydanie i zwrot pokoju następuje na podstawie protokołu zdawczo-odbiorczego zawierającego m.in. wykaz wyposażenia pokoju/segmentu mieszkalnego, z którego mieszkaniec będzie korzystał podczas zamieszkania.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust7",
+   "segment": "",
+   "unit": "§ 4 ust. 7",
+   "path": [],
+   "text": "7. Pokój/segment mieszkalny przeznaczony do zakwaterowania jest przygotowany do zamieszkania oraz wyposażony w sprawny technicznie sprzęt i meble.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust8",
+   "segment": "",
+   "unit": "§ 4 ust. 8",
+   "path": [],
+   "text": "8. Przed zakwaterowaniem, każdy mieszkaniec zobowiązany jest do zaznajomienia się z Regulaminem domów studenckich i zarządzeniem rektora dotyczącym opłat za korzystanie z zakwaterowania w domach studenckich.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust9",
+   "segment": "",
+   "unit": "§ 4 ust. 9",
+   "path": [],
+   "text": "9. W przypadku gdy PRz dysponuje wolnymi miejscami w domach studenckich, o zakwaterowanie w DS ubiegać się mogą także inne osoby tj. absolwenci i pracownicy PRz, studenci innych uczelni.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust10",
+   "segment": "",
+   "unit": "§ 4 ust. 10",
+   "path": [],
+   "text": "10. W przypadku, o którym mowa w ust. 9, zgodę na zakwaterowanie wydaje kierownik DS.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Osoby, którym przyznano miejsce w DS na okres dłuższy niż jeden miesiąc, zobowiązane są do terminowego wniesienia opłaty rezerwacyjnej oraz kaucji, których wysokość i termin wpłaty określa odrębne zarządzenie rektora obowiązujące na dany rok akademicki. Opłata rezerwacyjna zaliczana jest na poczet opłaty za zakwaterowanie za m-c październik, zaś kaucja, która stanowi podstawę do zakwaterowania w DS, płatna jest jednorazowo przed zakwaterowaniem i podlega zwrotowi na koniec okresu zakwaterowania.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Mieszkaniec DS ma obowiązek terminowego uiszczania opłat z tytułu wynajmowanego miejsca/pokoju/segmentu mieszkalnego oraz zużycia mediów. Opłaty wnosi się z góry, w terminie do 15. dnia każdego miesiąca lub w terminie wskazanym na fakturze VAT, w wysokości określonej w odrębnym zarządzeniu rektora. W przypadku zaksięgowania na koncie bankowym DS wpłaty za zakwaterowanie lub za zużycie mediów po terminie, system księgowy automatycznie naliczał będzie odsetki ustawowe za każdy dzień opóźnienia w zapłacie.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [],
+   "text": "3. Okres rozliczeniowy zakwaterowań trwa jeden miesiąc kalendarzowy. W wyjątkowej sytuacji dopuszcza się możliwość rozliczania w okresach półmiesięcznych. Jeżeli okres zamieszkania jest krótszy niż 15 dni i rozpoczyna się na początku albo w połowie miesiąca, to opłata za zakwaterowanie wynosi połowę obowiązującej stawki za miesiąc.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [],
+   "text": "4. Mieszkaniec DS ma prawo zrezygnować z zajmowanego miejsca w trakcie roku akademickiego bez podania przyczyny, na podstawie pisemnie złożonego u kierownika DS wypowiedzenia umowy z okresem wypowiedzenia umowy wynoszącym 14 dni.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. W ramach liczby miejsc będącej w dyspozycji wszystkich DS na dany rok akademicki, na wniosek kierownika DS, prorektor właściwy do spraw studenckich ustala limit miejsc dla:\n1) osób przyjętych na pierwszy rok studiów stacjonarnych pierwszego stopnia, w tym dla kandydatów cudzoziemców przyjętych na pierwszy rok studiów pierwszego stopnia decyzją rektora, w liczbie nie przekraczającej 30% wszystkich miejsc w domach studenckich;\n2) osób przyjętych na pierwszy rok studiów stacjonarnych drugiego stopnia, w liczbie nie przekraczającej 2% wszystkich miejsc w domach studenckich;\n3) doktorantów, w liczbie nie przekraczającej 0,4% wszystkich miejsc w domach studenckich;\n4) kandydatów przyjętych na pierwszy rok studiów i studentów studiów stacjonarnych pierwszego i drugiego stopnia posiadających orzeczenie o stopniu niepełnosprawności, w liczbie nie przekraczającej 1% wszystkich miejsc w domach studenckich;\n5) osób ubiegających się o pokój małżeński w DS, w liczbie nie przekraczającej 0,2% wszystkich miejsc w domach studenckich;\n6) osób ubiegających się o pokój matki lub ojca z dzieckiem w DS, w liczbie nie przekraczającej 0,2% wszystkich miejsc w domach studenckich;\n7) studentów cudzoziemców kształcących się na PRz w ramach wymiany międzynarodowej (program Erasmus) oraz uczestników kursu języka polskiego (Wietnam), w liczbie nie przekraczającej 10% wszystkich miejsc w domach studenckich;\n8) dla kandydatów przyjętych na pierwszy rok studiów i studentów znajdujących się w szczególnie trudnej sytuacji losowej, rodzinnej, materialnej albo zdrowotnej lub studentów zaangażowanych w działania służące PRz, w tym dla działaczy Samorządu Studenckiego, Samorządu Doktorantów i zawodników KU AZS Politechniki Rzeszowskiej będących studentami PRz, w liczbie nie przekraczającej 2% wszystkich miejsc w domach studenckich.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. Decyzję o przyznaniu miejsca z puli, o których mowa w ust.1 pkt. 4 – 8, podejmuje prorektor właściwy do spraw studenckich w uzgodnieniu z kierownikiem DS, po rozpatrzeniu indywidualnego pisemnego wniosku studenta lub kandydata przyjętego na pierwszy rok studiów, stanowiącego załącznik nr 3 do niniejszych zasad.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. Miejsca niewykorzystane z puli, o których mowa w ust.1 pkt. 4 – 8, od dnia 1 października zostają przeznaczone do kwaterowania osób na zasadach ogólnych.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [],
+   "text": "4. Student posiadający miejsce w DS, który ukończył w semestrze zimowym w danym roku akademickim studia pierwszego stopnia i który od semestru letniego będzie kontynuował kształcenie na studiach stacjonarnych drugiego stopnia, zachowuje prawo do zamieszkania w DS bez konieczności składania wniosku w trakcie rekrutacji na studia drugiego stopnia, pod warunkiem przedstawienia administratorowi właściwego DS potwierdzenia wpisania na listę studentów studiów stacjonarnych drugiego stopnia, wydanego przez Międzywydziałową Komisją Rekrutacyjną w terminie 7 dni od dnia otrzymania potwierdzenia o przyjęciu na studia stacjonarne drugiego stopnia.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [],
+   "text": "5. Student przyjęty na studia stacjonarne pierwszego lub drugiego stopnia, rozpoczynające się w danym roku akademickim od semestru letniego, który nie był mieszkańcem DS a chciałby otrzymać miejsce w DS, jest obowiązany we własnym zakresie uzyskać informację u administratora danego DS na temat możliwości zakwaterowania.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Kwaterowanie wakacyjne"
+   ],
+   "text": "1. W okresie wakacyjnym student może ubiegać się o zakwaterowanie w DS na okres od 1 lipca do 15 września.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Kwaterowanie wakacyjne"
+   ],
+   "text": "2. Pierwszeństwo w otrzymaniu miejsca w domu studenckim na okres wakacji mają:\n1) studenci w okresie trwającej letniej sesji egzaminacyjnej;\n2) studenci odbywający praktykę obowiązkową związaną z programem kształcenia w PRz lub pracą na rzecz PRz;\n3) studenci cudzoziemcy, którzy zamieszkiwali w DS od 1 października do 30 czerwca, którzy będą kontynuować naukę w kolejnym roku akademickim, po uprzednim udokumentowaniu konieczności pozostania w okresie przerwy wakacyjnej w Polsce.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Kwaterowanie wakacyjne"
+   ],
+   "text": "3. Zgodę na zakwaterowanie studenta w domu studenckim w okresie wakacyjnym tj. od 1 lipca do 15 września wydaje kierownik DS.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [
+    "Kwaterowanie wakacyjne"
+   ],
+   "text": "4. Kierownik DS w terminie do 15 czerwca, na stronie internetowej miasteczka studenckiego pod adresem https://os.prz.edu.pl/ w zakładce „AKTUALNOŚCI” umieszcza informację, w których domach studenckich odbywać się będzie kwaterowanie w okresie wakacyjnym.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust5",
+   "segment": "",
+   "unit": "§ 7 ust. 5",
+   "path": [
+    "Kwaterowanie wakacyjne"
+   ],
+   "text": "5. Warunkiem otrzymania miejsca na okres wakacji jest uregulowanie wszystkich dotychczasowych należności wynikających z zakwaterowania w DS oraz złożenie w terminie od 15 - 25 czerwca u kierownika DS w formie pisemnej lub elektronicznej na adres mailowy akademiki6@prz.edu.pl wniosku o zakwaterowanie w DS na okres wakacji, nie dłużej jednak niż do 15 września, stanowiącego załącznik nr 4 do niniejszych zasad.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust6",
+   "segment": "",
+   "unit": "§ 7 ust. 6",
+   "path": [
+    "Kwaterowanie wakacyjne"
+   ],
+   "text": "6. Zakwaterowanie studenta po 15 września jest możliwe po przyznaniu studentowi miejsca w DS na nowy rok akademicki lub w innych uzasadnionych sytuacjach.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8",
+   "segment": "",
+   "unit": "§ 8",
+   "path": [
+    "Wykwaterowanie"
+   ],
+   "text": "Utrata prawa do miejsca w DS oraz wykwaterowanie mieszkańca następuje w przypadkach, na zasadach i w terminach określonych w umowie na zakwaterowanie, o której mowa w § 4 ust. 4.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "1. Spory pomiędzy mieszkańcami DS rozpatruje kierownik DS.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Postanowienia końcowe"
+   ],
+   "text": "2. W sprawach nieuregulowanych w niniejszym regulaminie, a dotyczących zamieszkiwania w DS, decyzje podejmuje kierownik DS.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do Zasad przyznawania miejsc i zakwaterowania"
+   ],
+   "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nDLA STUDENTA\nDANE OSOBOWE STUDENTA:\n1. Nazwisko i imię ………………………………………………………………………….\n2. PESEL: ………………………………………………………………………………......\n3. Seria i nr paszportu (jeśli brak PESEL): ……………………………………………...\n4. Numer albumu: ………………………………………………………………………….\n5. Wydział / Rok studiów / Kierunek: ……………………………………..…………......\n6. Rodzaj studiów (I-stopnia, II-stopnia, doktorant szkoły doktorskiej): ……………...\n7. Adres stałego zamieszkania: ………………………………..…………………………\n8. Adres do korespondencji: ………………………...……………………………………\n9. Obywatelstwo: ……………………...…………………………………………….…......\n10. Adres e-mail: …………………………..…………………………………………………\n11. Numer telefonu: ………………………...……………………………………………….. I. PROSZĘ O PRZYZNANIE MIEJSCA W DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ, ponieważ codzienny dojazd z miejsca stałego zamieszkania do uczelni uniemożliwia/utrudnia mi studiowanie z uwagi na odległość, która wynosi ………….. km (wpisać odległość w km od miejscowości stałego zamieszkania do siedziby uczelni przy Al. Powstańców Warszawy 12 w Rzeszowie zgodnie z Google Maps w linii prostej). Dom Studencki Miejsce w DS – zaznaczyć X: Dom Studencki (pierwszego wyboru) Dom Studencki (drugiego wyboru) Dom Studencki AKAPIT - ul. Akademicka 4 ☐ ☐ Dowolny dom studencki w przypadku wyczerpania miejsc w domu studenckim pierwszego i drugiego wyboru ☐ TAK ☐ NIE d o m s t ALCHEMIK - ul. Poznańska 2B ☐ ☐ IKAR - ul. Akademicka 6 ☐ ☐ NESTOR - ul. Akademicka 3 ☐ ☐ PINGWIN - ul. Akademicka 5 ☐ ☐ PROMIEŃ - ul. Akademicka 1 ☐ ☐ II. OŚWIADCZENIA STUDENTA: Uprzedzony/a o odpowiedzialności za przestępstwo określone w art. 286 § 1 Kodeksu karnego oraz o odpowiedzialności dyscyplinarnej, o której mowa w art. 307 ust. 1 ustawy Prawo o szkolnictwie wyższym i nauce, oświadczam, że: ☐Zapoznałem/am się z obowiązującym Regulaminem świadczeń dla studentów PRz, w tym z Zasadami przydziału miejsc i zakwaterowania w domach studenckich oraz Regulaminem domów studenckich Politechniki Rzeszowskiej. ☐Oświadczam, że w poprzednim roku akademickim byłem/am mieszkańcem domu studenckiego PRz i na dzień składania niniejszego wniosku nie zalegam z żadnymi opłatami. ☐Zobowiązuję się do poinformowania kierownika DS o rezygnacji z ubiegania się o miejsce w DS osobiście, drogą telefoniczną lub mailową. ☐Proszę o doręczanie pism za pomocą środków komunikacji elektronicznej na adres email podany w niniejszym wniosku. Rzeszów, dnia ........................ czytelny podpis studenta .................................................. III. DECYZJA O PRZYZNANIU MIEJSCA W DOMU STUDENCKIM: ☐ nie przyznano wnioskowanego miejsca w DS z powodu: ☐ wyczerpania limitu miejsc w DS pierwszego wyboru ☐ wyczerpania limitu miejsc w DS drugiego wyboru ☐ braku wolnych miejsc do zakwaterowania w domach studenckich ☐ przyznano miejsce w DS: ☐ AKAPIT ☐ IKAR ☐ PINGWIN ☐ ALCHEMIK ☐ NESTOR ☐ PROMIEŃ ☐ w pokoju 3-osobowym ☐ w pokoju 2-osobowym dużym ☐ w pokoju 2-osobowym standard ☐ w pokoju 2-osobowym o podwyższonym standardzie ☐ w pokoju 2-osobowym ☐ w pokoju 1-osobowym na rok akademicki ………….... /…………….. w okresie od 01 października do 30 czerwca. Dodatkowe uwagi / adnotacje: ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… …..…………………………………………………………………………………………………………. ………………………………… Podpis osoby upoważnionej UWAGA: Wniosek należy wypełnić drukowanymi literami. Wnioski wypełnione nieczytelnie mogą być nierozpatrywane.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do Zasad przyznawania miejsc i zakwaterowania"
+   ],
+   "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nDLA KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW\nDANE OSOBOWE KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW:\n1. Nazwisko i imię …………………………………………………………………………………….\n2. PESEL: …………………………...………………………………………………………………...\n3. Data i miejsce urodzenia: …………………………………..…………………………………….\n4. Seria i nr paszportu (jeśli brak PESEL): ………………………………………………………...\n5. Numer albumu: …………………………………………………………………………………….\n6. Wydział / Rok studiów / Kierunek: ……………………………………………………………….\n7. Adres stałego zamieszkania: …………………………………………………………………….\n8. Adres do korespondencji: ………………………………………………………………………...\n9. Obywatelstwo: ………………………………………………………………………………….….\n10. Adres e-mail: ……………………………………………………………………………………… 12.Numer telefonu: …………………………………………………………………………………… DANE OSOBOWE RODZICA LUB OPIEKUNA PRAWNEGO (dotyczy rodzica/opiekuna prawnego kandydata przyjętego na pierwszy rok studiów nieletniego): 1. Nazwisko i imię: …………………………………………………………………………….……. 2. Seria/numer dowodu osobistego lub paszportu: ……………………………………………… 3. Adres stałego zamieszkania: …………………………………………………………………… 4. Adres do korespondencji: ……………………………………………………………….….…… 5. Obywatelstwo: …………………………………………………………………………….….…… 6. Adres e-mail: ………………………………………………………………………………………. 7. Numer telefonu: …………………………………………………………………………………… I. PROSZĘ O PRZYZNANIE MIEJSCA W DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ, ponieważ codzienny dojazd z miejsca stałego zamieszkania do uczelni uniemożliwia/utrudnia mi studiowanie z uwagi na odległość, która wynosi ………….. km (wpisać odległość w km od miejscowości stałego zamieszkania do siedziby uczelni przy Al. Powstańców Warszawy 12 w Rzeszowie zgodnie z Google Maps w linii prostej). II. OŚWIADCZENIA KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW I RODZICA/OPIEKUNA PRAWNEGO: Uprzedzony/a o odpowiedzialności za przestępstwo określone w art. 286 § 1 Kodeksu karnego oraz o odpowiedzialności dyscyplinarnej, o której mowa w art. 307 ust. 1 ustawy Prawo o szkolnictwie wyższym i nauce, oświadczam, że: ☐Zapoznałem/am się z obowiązującym Regulaminem świadczeń dla studentów PRz, w tym z Zasadami przydziału miejsc i zakwaterowania w domach studenckich oraz Regulaminem domów studenckich Politechniki Rzeszowskiej. ☐Oświadczam, że w poprzednim roku akademickim byłem/am mieszkańcem domu studenckiego PRz i na dzień składania niniejszego wniosku nie zalegam z żadnymi opłatami. ☐Zobowiązuję się do poinformowania kierownika DS o rezygnacji z ubiegania się o miejsce w DS osobiście, drogą telefoniczną lub mailową. ☐Proszę o doręczanie pism za pomocą środków komunikacji elektronicznej na adres email podany w niniejszym wniosku. Rzeszów, dnia ...................................... czytelny podpis studenta ............................................................................................................ czytelny podpis rodzica/opiekuna prawnego ………………………………………………………… III. DECYZJA O PRZYZNANIU MIEJSCA W DOMU STUDENCKIM: ☐ nie przyznano wnioskowanego miejsca w DS z powodu wyczerpania limitu miejsc przeznaczonych dla kandydatów przyjętych na pierwszy rok studiów. ☐ nie przyznano miejsca w DS z powodu braku wolnych miejsc do zakwaterowania w DS. ☐ przyznano miejsce w DS: ☐ ALCHEMIK ☐ IKAR ☐ NESTOR ☐ PROMIEŃ ☐ w pokoju 3-osobowym ☐ w pokoju 2-osobowym ☐ w pokoju 2-osobowym dużym ☐ w pokoju 2-osobowym standard ☐ w pokoju 2-osobowym o podwyższonym standardzie na rok akademicki ………….... /…………….. w okresie od 01 października do 30 czerwca. Dodatkowe uwagi / adnotacje: …………………………………………..………………………………………………………………..... ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… …..…………………………………………………………………………………………………………. ………………………………… Podpis osoby upoważnionej UWAGA: Wniosek należy wypełnić drukowanymi literami. Wnioski wypełnione nieczytelnie mogą być nierozpatrywane. Wniosek o przyznanie miejsca w domu studenckim dla kandydatów przyjętych na pierwszy rok studiów należy dostarczyć tylko i wyłącznie w formie papierowej do kierownika domów studenckich tj. Dom Studencki NESTOR, ul. Akademicka 3, pokój nr 4 lub 8.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "zal3/fragment1",
+   "segment": "zal3",
+   "unit": "zal3 fragment 1",
+   "path": [
+    "Załącznik nr 3 do Zasad przyznawania miejsc i zakwaterowania"
+   ],
+   "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nNA PODSTAWIE § 6 ust.1 pkt. 4-8\nDLA STUDENTA LUB KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW\nDANE OSOBOWE STUDENTA LUB KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK\nSTUDIÓW:\n1. Nazwisko i imię …………………………………………………………………………………….\n2. PESEL: ………………………………………………...…………………………………………...\n3. Data i miejsce urodzenia: …………………………………………………………………………..\n4. Seria i nr paszportu (jeśli brak PESEL): ……………………………………………….…………\n5. Numer albumu: ……………………………………………………………………………….……..\n6. Wydział / Rok studiów / Kierunek: ………………………………………………………………...\n7. Rodzaj studiów (I-stopnia, II-stopnia, doktorant szkoły doktorskiej): ……………....………….\n8. Adres stałego zamieszkania: ……………………………………………………………..……..…\n9. Adres do korespondencji: ……………..…………………………………………………..……….\n10. Obywatelstwo: ……………………………..………………………………………………….…...\n11. Adres e-mail: ……………………………………………….………………………………………\n12. Numer telefonu: ……………………………..…………………………………………………….. DANE OSOBOWE RODZICA LUB OPIEKUNA PRAWNEGO (dotyczy rodzica/opiekuna prawnego kandydata przyjętego na pierwszy rok studiów lub studenta nieletniego): 1. Nazwisko i imię: …………………………………………………………………………….……. 2. Seria/numer dowodu osobistego lub paszportu: ……………………………………………… 3. Adres stałego zamieszkania: …………………………………………………………………… 4. Adres do korespondencji: ……………………………………………………………….….…… 5. Obywatelstwo: …………………………………………………………………………….….…… 6. Adres e-mail: ………………………………………………………………………………………. 7. Numer telefonu: …………………………………………………………………………………… I. PROSZĘ O PRZYZNANIE MIEJSCA/POKOJU W DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ (na podstawie §2 ust.2 pkt. b – h): ☐ dla działacza Samorządu Studenckiego/Doktorantów * ☐ dla osoby niepełnosprawnej * ☐ dla zawodnika KU AZS PRz * ☐ dla osoby przewlekle chorej * ☐ dla sieroty zupełnej lub półsieroty * ☐ pokoju małżeńskiego * ☐ pokoju dla matki lub ojca z dzieckiem * * do wniosku należy dołączyć kopię lub skan w pliku .pdf odpowiedniego zaświadczenia potwierdzającego działalność w Samorządzie Studenckim/Doktorantów lub w KU AZS PRz, kopię lub skan orzeczenia komisji lekarskiej stwierdzającej stopień niepełnosprawności, kopię lub skan zaświadczenia lekarskiego potwierdzającego chorobę przewlekłą, kopię lub skan dokumentu potwierdzającego zawarcie małżeństwa lub skan dokumentu potwierdzającego urodzenie dziecka. II. OŚWIADCZENIA STUDENTA LUB KANDYDATA PRZYJĘTEGO NA PIERWSZY ROK STUDIÓW ORAZ RODZICA/OPIEKUNA PRAWNEGO: Uprzedzony/a o odpowiedzialności za przestępstwo określone w art. 286 § 1 Kodeksu karnego oraz o odpowiedzialności dyscyplinarnej, o której mowa w art. 307 ust. 1 ustawy Prawo o szkolnictwie wyższym i nauce, oświadczam, że: ☐Zapoznałem/am się z obowiązującym Regulaminem świadczeń dla studentów PRz, w tym z Zasadami przydziału miejsc i zakwaterowania w domach studenckich oraz Regulaminem Domów Studenckich Politechniki Rzeszowskiej. ☐Oświadczam, że w poprzednim roku akademickim byłem/am mieszkańcem domu studenckiego PRz i na dzień składania niniejszego wniosku nie zalegam z żadnymi opłatami. ☐Zobowiązuję się do poinformowania kierownika DS o rezygnacji z ubiegania się o miejsce w DS osobiście, drogą telefoniczną lub mailową. ☐Proszę o doręczanie pism za pomocą środków komunikacji elektronicznej na adres email podany w niniejszym wniosku. Rzeszów, dnia ...................................... czytelny podpis studenta ............................................................................................................ czytelny podpis rodzica/opiekuna prawnego ………………………………………………………… III. DECYZJA O PRZYZNANIU MIEJSCA/POKOJU W DOMU STUDENCKIM: ☐ nie przyznano wnioskowanego miejsca/pokoju w DS z powodu: ☐wyczerpania limitu miejsc/pokoi w DS określonych w § 6 ust.1 pkt. 4 - 8 ☐złożenia wniosku bez wymaganych zaświadczeń/potwierdzeń ☐ przyznano miejsce w DS: ☐ AKAPIT ☐ IKAR ☐ PINGWIN ☐ ALCHEMIK ☐ NESTOR ☐ PROMIEŃ ☐w 2-osobowym segmencie mieszkalnym z aneksem kuchennym, łazienką z WC, przystosowanym dla osób z niepełnosprawnościami ☐w pokoju 1-osobowym z aneksem kuchennym i łazienką z WC dostępnymi z korytarza ☐w pokoju 1-osobowym w 2-pokojowym segmencie mieszkalnym z kuchnią i łazienką ☐w pokoju 1-osobowym z aneksem kuchennym i łazienką ☐w 2-osobowym segmencie mieszkalnym z aneksem kuchennym, łazienką i WC na rok akademicki ………….... /…………….. w okresie od 01 października do 30 czerwca. Dodatkowe uwagi / adnotacje: ………………………………………………………………………………………………………..…..... ………………………………………………………………………………………………………….….. ……………………………………………………………………………………………………………… …..…………………………………………………………………………………………………………. ………………………………… Podpis osoby upoważnionej UWAGA: Wniosek należy wypełnić drukowanymi literami. Wnioski wypełnione nieczytelnie mogą być nierozpatrywane. Wniosek o przyznanie miejsca/pokoju w domu studenckim na podstawie § 2 ust.2 pkt. b – h należy dostarczyć tylko i wyłącznie w formie papierowej do kierownika domów studenckich w Domu Studenckim NESTOR, ul. Akademicka 3, pokój nr 4 lub 8.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do Zasad przyznawania miejsc i zakwaterowania"
+   ],
+   "text": "w domach studenckich Politechniki Rzeszowskiej\nWniosek wpłynął: …………………...………………\nWNIOSEK O PRZYZNANIE MIEJSCA\nW DOMU STUDENCKIM POLITECHNIKI RZESZOWSKIEJ\nW OKRESIE WAKACYJNYM\nDANE OSOBOWE STUDENTA:\n1. Nazwisko i imię …………………………………………………………………………………….\n2. Numer albumu: ………………………………………...…………………………………………..\n3. Adres e-mail: …………………………………………………………...…………………………..\n4. Numer telefonu: …………………………………………………………..……………………….. Zwracam się z prośbą o przyznanie miejsca w domu studenckim …………………………….. w okresie wakacyjnym, tj. od…………..………………….. do ……..……………..……..………….. Uzasadnienie: ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ……………………………………………………………………………………………………………… ☐Oświadczam, że w dniu składania wniosku jestem mieszkańcem DS ….………..………….. ☐Oświadczam, że w dniu składania wniosku nie jestem mieszkańcem żadnego DS. czytelny podpis studenta ............................................................................................................ czytelny podpis rodzica/opiekuna prawnego studenta nieletniego ………………………………… DECYZJA O PRZYZNANIU MIEJSCA W DOMU STUDENCKIM W OKRESIE WAKACYJNYM: ☐ZGODA w okresie od ………………….. do ……………………….. ☐BRAK ZGODY ………………………………… Podpis osoby upoważnionej",
+   "page": 18,
+   "note": ""
+  }
+ ]
+}

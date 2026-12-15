@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile punktów ECTS mają przedmioty Analiza danych przemysłowych, Analizy statystyczne i Drzewa decyzyjne?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przedmiot\", \"numery\": [1, 2, 3], \"aspekt\": \"ects\"}]}", "prompt_tokens": 6246, "completion_tokens": 97, "finish_reason": "stop"}

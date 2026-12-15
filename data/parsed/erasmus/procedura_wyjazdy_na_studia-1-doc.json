@@ -1,0 +1,787 @@
+{
+ "document": "erasmus/procedura_wyjazdy_na_studia-1-doc",
+ "work": "erasmus",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PROCEDURA REALIZACJI STUDIÓW/PRAKTYK ZA GRANICĄ PRZEZ STUDENTÓW POLITECHNIKI RZESZOWSKIEJ W RAMACH PROGRAMU ERASMUS+",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Program ERASMUS+ jest programem dla szkolnictwa wyższego - skierowanym przede wszystkim do studentów i absolwentów uczelni wyższych, którzy w ramach programu mogą wyjeżdżać na studia oraz praktyki do krajów uczestniczących w programie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Występujące skróty:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "NA – Narodowa Agencja, Fundacja Rozwoju Systemu Edukacji, Program Erasmus, Erasmus Mundus, Tempus, Eksperci Bolońscy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz – Politechnika Rzeszowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DWM – Dział Współpracy Międzynarodowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "LA - Learning Agreement „Porozumienie o programie studiów” między studentem PRz oraz uczelnią przyjmującą, określające plan studiów, w jakim uczestniczyć ma student w uczelni partnerskiej oraz liczbę punktów ECTS, jaka będzie przyznana za ich zaliczenie, dokument ten musi zostać podpisany przez wszystkie trzy strony przed wyjazdem studenta, a jego kopię powinna otrzymać każda ze stron.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Changes to LA – „Zmiany do porozumienia o programie studiów, zmiany w LA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "AC – Acceptance Letter, list potwierdzający przyjęcie studenta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CL – Confirmation Letter, list potwierdzający zrealizowanie okresu studiów/praktyki za granicą",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "TR – Transcript of Records, „Wykaz zaliczeń” modułów zajęć wraz z ocenami, które uzyskał student",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Rekrutacja studentów na wyjazd za granicę:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Złożenie do DWM podania skierowanego do prorektora ds. współpracy międzynarodowej wg wzoru i zgodnie z zasadami umieszczonymi pod adresem: http://fao.portal.prz.edu.pl/pl/program-erasmus/dla-studentow/studia/procedury-rekrutacji-kandydatow/, zawierającego:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zgodę dziekana/prodziekana na wyjazd na studia/praktykę,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• poświadczenie średniej ważonej ocen z ostatniego semestru oraz z dotychczasowego toku studiów,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• poświadczenie informacji na temat pobierania stypendium socjalnego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Przystąpienie do egzaminu językowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Decyzja Komisji Kwalifikacyjnej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwagi:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Od decyzji Komisji Kwalifikacyjnej studentowi przysługuje odwołanie do Rektora w terminie 7 dni od dnia ogłoszenia wyników.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Terminy rekrutacji w ramach Programu Erasmus+, ogłoszenia wyników oraz realizacji wyjazdów znajdują się w „Harmonogramie działań” na stronie internetowej DWM.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. UCZELNIE/FIRMY PARTNERSKIE",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student może wyjechać na studia lub praktykę odpowiednio do uczelni lub firmy, z którymi PRz podpisała stosowną umowę dwustronną. Aktualny wykaz umów znajduje się na stronie internetowej DWM.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "III. USTALENIE PROGRAMU STUDIÓW/PRAKTYKI - LA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Osoba zakwalifikowana do uczestnictwa w programie jest zobowiązana wypełnić wszelkie wymagania określone przez PRz jak i instytucję partnerską, związane",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z przygotowaniem, realizacją oraz rozliczeniem wyjazdu. Niezastosowanie się do powyższych wymogów może skutkować skreśleniem studenta z listy uczestników programu. Prawa i obowiązki studenta określa m.in. umowa podpisywana przed wyjazdem studenta za granicę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Przed wyjazdem studenta do uczelni partnerskiej trzy zainteresowane strony tj. uczelnia macierzysta (wysyłająca), uczelnia partnerska (przyjmująca) oraz student podpisują LA, które powinno być przygotowane w taki sposób, aby zminimalizować różnice pomiędzy programami studiów w uczelni macierzystej i partnerskiej, a w przypadku praktyk – określać plan i ich przebieg. Student ustala program studiów na uczelni partnerskiej w porozumieniu z dziekanem. Program powinien obejmować 30 ECTS na semestr (60 ECTS na rok akademicki).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. O jakichkolwiek zmianach w LA student musi powiadomić DWM oraz koordynatora wydziałowego uczelni partnerskiej w terminie do miesiąca po rozpoczęciu studiów na uczelni partnerskiej, wysyłając dokument Changes to LA, podpisany przez studenta, uczelnię przyjmującą do zatwierdzenia przez właściwego dla kierunku studiów dziekana.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "IV. STATUS STUDENTA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Uczestnik programu jest wpisywany na studia w uczelni partnerskiej. Oznacza to, że ma prawa i obowiązki, jakie posiadają studenci uczelni partnerskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Uczestnik programu ma prawo do pobierania przyznanych mu w PRz stypendiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Przed wyjazdem na studia za granicą, w trakcie pobytu oraz po powrocie uczestnik programu musi posiadać status studenta PRz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Przy wyjazdach na praktykę studencką student musi posiadać status studenta  PRz przez cały okres pobytu, z wyjątkiem absolwentów wyjeżdzających na praktyki w ramach programów do nich skierowanych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. W przypadku wyjazdu studenta na ostatnim roku studiów konieczna jest pisemna zgoda opiekuna pracy dyplomowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "V. ZALICZENIE SEMESTRU POPRZEDZAJĄCEGO WYJAZD",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uczestnik programu, który zadeklarował chęć odbycia części studiów w uczelni partnerskiej musi być zarejestrowany na kolejny semestr studiów przed wyjazdem za granicę.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "VI. OKRES POBYTU",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Student jest kwalifikowany do odbycia studiów w uczelni partnerskiej na okres jednego semestru, na praktykę - na okres 3 miesięcy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. W przypadku wyjazdu na praktykę w trakcie trwania semestru student powinien uzyskać zgodę właściwego dla kierunku studiów dziekana na indywidualną organizację toku studiów i ustalić z wykładowcami sposób zaliczania zaległości wynikający z jego nieobecności.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Przedłużenie pobytu za granicą może nastąpić tylko w ramach jednego roku akademickiego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Przedłużenie pobytu na kolejny semestr nastąpi na podstawie nadesłanego  LA podpisanego przez instytucje partnerską, która jednocześnie tym podpisem deklaruje możliwość przedłużenia pobytu przez studenta. Podpis właściwego dla kierunku studiów prodziekana ds. kształcenia będzie także zgodą na przedłużenie pobytu studenta za granicą.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Wcześniejszy powrót bez zwrotu grantu jest możliwy tylko i wyłącznie w wypadku wystąpienia tzw. „siły wyższej”  (wypadek, choroba studenta, choroba członka rodziny itp.).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "VII. ROZLICZENIE POBYTU",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Dokumentami stanowiącymi podstawę rozliczenia studenta z pobytu w instytucji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "partnerskiej są: CL zaświadczenie określające długość pobytu na studiach/praktyce oraz przy wyjazdach na studia wykaz zaliczeń TR czyli wykaz modułów zajęć, ocenę oraz liczbę punktów ECTS.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. W obowiązku studenta jest dostarczenie powyższych dokumentów z instytucji partnerskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Dokumenty powyższe należy po powrocie dostarczyć do DWM, a następnie do dziekanatu (nie później niż w terminie 7 dni od dnia powrotu z uczelni partnerskiej).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Decyzję o uznaniu osiągnięć po zapoznaniu się z przedstawioną przez studenta dokumentacją przebiegu studiów w uczelni przyjmującej podejmuje dziekan, zatwierdza w wersji oryginalnej nazwy modułów zajęć,  zaś dla ocen wyrażonych w odmiennej skali - odpowiednie oceny obowiązujące w PRz zgodnie z Regulaminem studiów wyższych i dokonuje rejestracji na następny semestr.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Oceny uzyskane przez studenta za granicą wliczają się do średniej ocen za dany okres studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Pobyt za granicą zostanie wpisany w Suplemencie do dyplomu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Po powrocie studenta z uczelni partnerskiej oryginały dokumentów gromadzone są w jego dokumentacji  przebiegu studiów, a kopie zostają w DWM.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Po powrocie  studenta z praktyki oryginały dokumentów pozostają w DWM.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "VIII.  ZALICZENIE MODUŁÓW ZAJĘĆ I PRAKTYK ZREALIZOWANYCH ZA GRANICĄ",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Student podejmujący za zgodą PRz na uczelni przyjmującej studia jedno- lub dwusemestralne na kierunku, na którym studiuje na PRz lub na kierunku pokrewnym, po spełnieniu warunków do zaliczenia semestru zgodnie z regulaminem PRz po powrocie kontynuuje studia na kolejnym semestrze.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Studentowi, o którym mowa w pkt. 1, zalicza się semestr, na którym był zarejestrowany w PRz przed wyjazdem do uczelni przyjmującej na podstawie TR dostarczonego przez studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Warunki zaliczenia modułów zajęć powinny być uregulowane w trójstronnym porozumieniu, tak aby zminimalizować różnice programowe pomiędzy programami studiów w obu uczelniach.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. W przypadku gdy w uczelni przyjmującej (zagranicznej lub krajowej) program studiów nie uwzględniał modułów zajęć obowiązujących studenta według programu studiów danego kierunku na PRz, dziekan zalicza studentowi semestr studiów z obowiązkiem zaliczenia tych modułów zajęć jako różnice programowe w następnym roku akademickim pod warunkiem uzyskania przez studenta wymaganej liczby punktów na uczelni przyjmującej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Praktyka zagraniczna może zostać uznana jako praktyka obowiązkowa/wpisana w tok studiów, po uzgodnieniu zakresu praktyki z kierownikiem praktyk na danym wydziale przed rozpoczęciem praktyki. Zaliczenie odbywa się na podstawie CL oraz zgodnie z zasadami obowiązującymi w PRz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Do uczestnika programu nadal stosuje się też postanowienia „Regulaminu studiów wyższych na Politechnice Rzeszowskiej” oraz „Regulaminu przyznawania pomocy materialnej dla studentów PRz”.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "XIX.  ODMOWA ZALICZENIA SEMESTRU/ROKU/OKRESU PRAKTYKI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Jeżeli student nie zrealizuje programu studiów/praktyk, albo w trakcie przebywania w instytucji partnerskiej uchybi obowiązkom wynikającym z „Regulaminu studiów wyższych na PRz”, dziekan może odmówić zaliczenia semestru/roku/okresu praktyki, w czasie którego student przebywał w instytucji partnerskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. W przypadku odmowy zaliczenia semestru/roku/okresu praktyki dziekan informuje koordynatora uczelnianego ds. programu Erasmus+ celem podjęcia decyzji o żądaniu zwrotu całości lub części stypendium wyjazdowego, a za naruszenie obowiązków student ponosi odpowiedzialność dyscyplinarną, na zasadach określonych odrębnymi przepisami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Podejmując decyzję o odmowie zaliczenia semestru/roku dziekan może skierować studenta na powtarzanie semestru/roku.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Uczestnik programu, który nie ze swojej winy nie zrealizował programu studiów określonego w LA może wystąpić do dziekana z wnioskiem o uznanie przyczyn niewykonania programu za usprawiedliwione.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Dziekan uznając przyczyny niezrealizowania programu studiów określonego w LA za usprawiedliwione postępuje zgodnie z Regulaminem studiów wyższych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Student, któremu nie został uznany pobyt na stypendium za granicą może odwołać się do Rektora PRz w terminie 7 dni od otrzymania decyzji o niezaliczeniu semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "[pic]",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "PROCEDURA REALIZACJI STUDIÓW/PRAKTYK ZA GRANICĄ PRZEZ STUDENTÓW POLITECHNIKI RZESZOWSKIEJ W RAMACH PROGRAMU ERASMUS+\nProgram ERASMUS+ jest programem dla szkolnictwa wyższego - skierowanym przede wszystkim do studentów i absolwentów uczelni wyższych, którzy w ramach programu mogą wyjeżdżać na studia oraz praktyki do krajów uczestniczących w programie.\nWystępujące skróty:\nNA – Narodowa Agencja, Fundacja Rozwoju Systemu Edukacji, Program Erasmus, Erasmus Mundus, Tempus, Eksperci Bolońscy\nPRz – Politechnika Rzeszowska\nDWM – Dział Współpracy Międzynarodowej\nLA - Learning Agreement „Porozumienie o programie studiów” między studentem PRz oraz uczelnią przyjmującą, określające plan studiów, w jakim uczestniczyć ma student w uczelni partnerskiej oraz liczbę punktów ECTS, jaka będzie przyznana za ich zaliczenie, dokument ten musi zostać podpisany przez wszystkie trzy strony przed wyjazdem studenta, a jego kopię powinna otrzymać każda ze stron.\nChanges to LA – „Zmiany do porozumienia o programie studiów, zmiany w LA\nAC – Acceptance Letter, list potwierdzający przyjęcie studenta\nCL – Confirmation Letter, list potwierdzający zrealizowanie okresu studiów/praktyki za granicą",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "TR – Transcript of Records, „Wykaz zaliczeń” modułów zajęć wraz z ocenami, które uzyskał student\nI. Rekrutacja studentów na wyjazd za granicę:\n1. Złożenie do DWM podania skierowanego do prorektora ds. współpracy międzynarodowej wg wzoru i zgodnie z zasadami umieszczonymi pod adresem: http://fao.portal.prz.edu.pl/pl/program-erasmus/dla-studentow/studia/procedury-rekrutacji-kandydatow/, zawierającego:\n• zgodę dziekana/prodziekana na wyjazd na studia/praktykę,\n• poświadczenie średniej ważonej ocen z ostatniego semestru oraz z dotychczasowego toku studiów,\n• poświadczenie informacji na temat pobierania stypendium socjalnego.\n2. Przystąpienie do egzaminu językowego.\n3. Decyzja Komisji Kwalifikacyjnej.\nUwagi:\n1. Od decyzji Komisji Kwalifikacyjnej studentowi przysługuje odwołanie do Rektora w terminie 7 dni od dnia ogłoszenia wyników.\n2. Terminy rekrutacji w ramach Programu Erasmus+, ogłoszenia wyników oraz realizacji wyjazdów znajdują się w „Harmonogramie działań” na stronie internetowej DWM.\nII. UCZELNIE/FIRMY PARTNERSKIE",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Student może wyjechać na studia lub praktykę odpowiednio do uczelni lub firmy, z którymi PRz podpisała stosowną umowę dwustronną. Aktualny wykaz umów znajduje się na stronie internetowej DWM.\nIII. USTALENIE PROGRAMU STUDIÓW/PRAKTYKI - LA\n1. Osoba zakwalifikowana do uczestnictwa w programie jest zobowiązana wypełnić wszelkie wymagania określone przez PRz jak i instytucję partnerską, związane\nz przygotowaniem, realizacją oraz rozliczeniem wyjazdu. Niezastosowanie się do powyższych wymogów może skutkować skreśleniem studenta z listy uczestników programu. Prawa i obowiązki studenta określa m.in. umowa podpisywana przed wyjazdem studenta za granicę.\n2. Przed wyjazdem studenta do uczelni partnerskiej trzy zainteresowane strony tj. uczelnia macierzysta (wysyłająca), uczelnia partnerska (przyjmująca) oraz student podpisują LA, które powinno być przygotowane w taki sposób, aby zminimalizować różnice pomiędzy programami studiów w uczelni macierzystej i partnerskiej, a w przypadku praktyk – określać plan i ich przebieg. Student ustala program studiów na uczelni partnerskiej w porozumieniu z dziekanem. Program powinien obejmować 30 ECTS na semestr (60 ECTS na rok akademicki).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "3. O jakichkolwiek zmianach w LA student musi powiadomić DWM oraz koordynatora wydziałowego uczelni partnerskiej w terminie do miesiąca po rozpoczęciu studiów na uczelni partnerskiej, wysyłając dokument Changes to LA, podpisany przez studenta, uczelnię przyjmującą do zatwierdzenia przez właściwego dla kierunku studiów dziekana.\nIV. STATUS STUDENTA\n1. Uczestnik programu jest wpisywany na studia w uczelni partnerskiej. Oznacza to, że ma prawa i obowiązki, jakie posiadają studenci uczelni partnerskiej.\n2. Uczestnik programu ma prawo do pobierania przyznanych mu w PRz stypendiów.\n3. Przed wyjazdem na studia za granicą, w trakcie pobytu oraz po powrocie uczestnik programu musi posiadać status studenta PRz.\n4. Przy wyjazdach na praktykę studencką student musi posiadać status studenta  PRz przez cały okres pobytu, z wyjątkiem absolwentów wyjeżdzających na praktyki w ramach programów do nich skierowanych.\n5. W przypadku wyjazdu studenta na ostatnim roku studiów konieczna jest pisemna zgoda opiekuna pracy dyplomowej.\nV. ZALICZENIE SEMESTRU POPRZEDZAJĄCEGO WYJAZD",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "Uczestnik programu, który zadeklarował chęć odbycia części studiów w uczelni partnerskiej musi być zarejestrowany na kolejny semestr studiów przed wyjazdem za granicę.\nVI. OKRES POBYTU\n1. Student jest kwalifikowany do odbycia studiów w uczelni partnerskiej na okres jednego semestru, na praktykę - na okres 3 miesięcy.\n2. W przypadku wyjazdu na praktykę w trakcie trwania semestru student powinien uzyskać zgodę właściwego dla kierunku studiów dziekana na indywidualną organizację toku studiów i ustalić z wykładowcami sposób zaliczania zaległości wynikający z jego nieobecności.\n3. Przedłużenie pobytu za granicą może nastąpić tylko w ramach jednego roku akademickiego.\n4. Przedłużenie pobytu na kolejny semestr nastąpi na podstawie nadesłanego  LA podpisanego przez instytucje partnerską, która jednocześnie tym podpisem deklaruje możliwość przedłużenia pobytu przez studenta. Podpis właściwego dla kierunku studiów prodziekana ds. kształcenia będzie także zgodą na przedłużenie pobytu studenta za granicą.\n5. Wcześniejszy powrót bez zwrotu grantu jest możliwy tylko i wyłącznie w wypadku wystąpienia tzw. „siły wyższej”  (wypadek, choroba studenta, choroba członka rodziny itp.).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "VII. ROZLICZENIE POBYTU\n1. Dokumentami stanowiącymi podstawę rozliczenia studenta z pobytu w instytucji\npartnerskiej są: CL zaświadczenie określające długość pobytu na studiach/praktyce oraz przy wyjazdach na studia wykaz zaliczeń TR czyli wykaz modułów zajęć, ocenę oraz liczbę punktów ECTS.\n1. W obowiązku studenta jest dostarczenie powyższych dokumentów z instytucji partnerskiej.\n2. Dokumenty powyższe należy po powrocie dostarczyć do DWM, a następnie do dziekanatu (nie później niż w terminie 7 dni od dnia powrotu z uczelni partnerskiej).\n3. Decyzję o uznaniu osiągnięć po zapoznaniu się z przedstawioną przez studenta dokumentacją przebiegu studiów w uczelni przyjmującej podejmuje dziekan, zatwierdza w wersji oryginalnej nazwy modułów zajęć,  zaś dla ocen wyrażonych w odmiennej skali - odpowiednie oceny obowiązujące w PRz zgodnie z Regulaminem studiów wyższych i dokonuje rejestracji na następny semestr.\n4. Oceny uzyskane przez studenta za granicą wliczają się do średniej ocen za dany okres studiów.\n5. Pobyt za granicą zostanie wpisany w Suplemencie do dyplomu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "6. Po powrocie studenta z uczelni partnerskiej oryginały dokumentów gromadzone są w jego dokumentacji  przebiegu studiów, a kopie zostają w DWM.\n7. Po powrocie  studenta z praktyki oryginały dokumentów pozostają w DWM.\nVIII.  ZALICZENIE MODUŁÓW ZAJĘĆ I PRAKTYK ZREALIZOWANYCH ZA GRANICĄ\n1. Student podejmujący za zgodą PRz na uczelni przyjmującej studia jedno- lub dwusemestralne na kierunku, na którym studiuje na PRz lub na kierunku pokrewnym, po spełnieniu warunków do zaliczenia semestru zgodnie z regulaminem PRz po powrocie kontynuuje studia na kolejnym semestrze.\n2. Studentowi, o którym mowa w pkt. 1, zalicza się semestr, na którym był zarejestrowany w PRz przed wyjazdem do uczelni przyjmującej na podstawie TR dostarczonego przez studenta.\n3. Warunki zaliczenia modułów zajęć powinny być uregulowane w trójstronnym porozumieniu, tak aby zminimalizować różnice programowe pomiędzy programami studiów w obu uczelniach.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "4. W przypadku gdy w uczelni przyjmującej (zagranicznej lub krajowej) program studiów nie uwzględniał modułów zajęć obowiązujących studenta według programu studiów danego kierunku na PRz, dziekan zalicza studentowi semestr studiów z obowiązkiem zaliczenia tych modułów zajęć jako różnice programowe w następnym roku akademickim pod warunkiem uzyskania przez studenta wymaganej liczby punktów na uczelni przyjmującej.\n5. Praktyka zagraniczna może zostać uznana jako praktyka obowiązkowa/wpisana w tok studiów, po uzgodnieniu zakresu praktyki z kierownikiem praktyk na danym wydziale przed rozpoczęciem praktyki. Zaliczenie odbywa się na podstawie CL oraz zgodnie z zasadami obowiązującymi w PRz.\n6. Do uczestnika programu nadal stosuje się też postanowienia „Regulaminu studiów wyższych na Politechnice Rzeszowskiej” oraz „Regulaminu przyznawania pomocy materialnej dla studentów PRz”.\nXIX.  ODMOWA ZALICZENIA SEMESTRU/ROKU/OKRESU PRAKTYKI",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "1. Jeżeli student nie zrealizuje programu studiów/praktyk, albo w trakcie przebywania w instytucji partnerskiej uchybi obowiązkom wynikającym z „Regulaminu studiów wyższych na PRz”, dziekan może odmówić zaliczenia semestru/roku/okresu praktyki, w czasie którego student przebywał w instytucji partnerskiej.\n2. W przypadku odmowy zaliczenia semestru/roku/okresu praktyki dziekan informuje koordynatora uczelnianego ds. programu Erasmus+ celem podjęcia decyzji o żądaniu zwrotu całości lub części stypendium wyjazdowego, a za naruszenie obowiązków student ponosi odpowiedzialność dyscyplinarną, na zasadach określonych odrębnymi przepisami.\n3. Podejmując decyzję o odmowie zaliczenia semestru/roku dziekan może skierować studenta na powtarzanie semestru/roku.\n4. Uczestnik programu, który nie ze swojej winy nie zrealizował programu studiów określonego w LA może wystąpić do dziekana z wnioskiem o uznanie przyczyn niewykonania programu za usprawiedliwione.\n5. Dziekan uznając przyczyny niezrealizowania programu studiów określonego w LA za usprawiedliwione postępuje zgodnie z Regulaminem studiów wyższych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "6. Student, któremu nie został uznany pobyt na stypendium za granicą może odwołać się do Rektora PRz w terminie 7 dni od otrzymania decyzji o niezaliczeniu semestru.\n[pic]",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

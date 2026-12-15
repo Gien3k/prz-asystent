@@ -1,0 +1,166 @@
+{
+ "document": "rzecznik-praw-studentow/rzecznik-praw-studentow",
+ "work": "rzecznik-praw-studentow",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzecznik Praw Studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na Politechnice Rzeszowskiej funkcję Rzecznika Praw Studentów pełni dr inż. Marta Żyłka.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzecznik Praw Studentów jest Rzecznikiem również dla doktorantów i uczestników studiów podyplomowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dane kontaktowe:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dr inż. Marta Żyłka",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: rzecznik.praw@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "www: https://ssprz.prz.edu.pl/rzecznik-praw-studenta/",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyżur: środa, godz. 9:15-10:15, L-33.207",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZARZĄDZENIE Nr 92/2021 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 30 września 2021 r. (411.82 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w sprawie ustanowienia funkcji Rzecznika Praw Studentów na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZARZĄDZENIE NR 103/2024 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 17 października 2024 r. (261.21 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w sprawie powołania Rzecznika Praw Studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Rzecznik Praw Studentów\nNa Politechnice Rzeszowskiej funkcję Rzecznika Praw Studentów pełni dr inż. Marta Żyłka.\nRzecznik Praw Studentów jest Rzecznikiem również dla doktorantów i uczestników studiów podyplomowych.\nDane kontaktowe:\ndr inż. Marta Żyłka\nemail: rzecznik.praw@prz.edu.pl\nwww: https://ssprz.prz.edu.pl/rzecznik-praw-studenta/\ndyżur: środa, godz. 9:15-10:15, L-33.207\nPliki do pobrania\nZARZĄDZENIE Nr 92/2021 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 30 września 2021 r. (411.82 KB, pdf)\nw sprawie ustanowienia funkcji Rzecznika Praw Studentów na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nZARZĄDZENIE NR 103/2024 REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA z dnia 17 października 2024 r. (261.21 KB, pdf)\nw sprawie powołania Rzecznika Praw Studentów",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

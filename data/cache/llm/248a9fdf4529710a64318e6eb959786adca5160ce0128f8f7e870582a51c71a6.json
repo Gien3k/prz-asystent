@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty są na 3. semestrze kierunku Informatyka I stopnia dla rocznika 2024/2025?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"kierunek\": \"informatyki\", \"stopien\": \"I\", \"rocznik\": \"2024/2025\", \"semestr\": 3}]}", "prompt_tokens": 7004, "completion_tokens": 112, "finish_reason": "stop"}

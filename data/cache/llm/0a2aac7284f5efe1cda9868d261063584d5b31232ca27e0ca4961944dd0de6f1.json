@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kiedy dr inż. Andrzej Paszkiewicz ma konsultacje i jakie inne przedmioty prowadzi?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"konsultacje\", \"osoba\": \"Paszkiewiz\"}, {\"co\": \"zajecia_osoby\", \"osoba\": \"Paszkiewiz\"}]}", "prompt_tokens": 6973, "completion_tokens": 99, "finish_reason": "stop"}

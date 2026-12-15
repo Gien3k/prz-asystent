@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy na kierunku Inżynieria i analiza danych jest przedmiot dotyczący uczenia maszynowego i kto go prowadzi?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"gdzie_temat\", \"temat\": \"uczenie maszynowe\"}, {\"co\": \"kto_prowadzi\", \"przedmiot\": \"uczenie maszynowe\"}]}", "prompt_tokens": 6525, "completion_tokens": 112, "finish_reason": "stop"}

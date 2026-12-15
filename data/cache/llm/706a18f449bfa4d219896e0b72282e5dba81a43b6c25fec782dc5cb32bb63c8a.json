@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile książek może mieć jednocześnie wypożyczonych student w bibliotece Politechniki Rzeszowskiej?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przepisy\", \"pytanie\": \"Ile książek może mieć jednocześnie wypożyczonych student w bibliotece Politechniki Rzeszowskiej?\"}]}", "prompt_tokens": 7075, "completion_tokens": 113, "finish_reason": "stop"}

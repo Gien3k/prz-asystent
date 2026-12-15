@@ -1,0 +1,929 @@
+[
+ {
+  "id": "BA-DI/20",
+  "nazwa": "Architektura, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BA",
+  "uwagi": null
+ },
+ {
+  "id": "BA-DU/16",
+  "nazwa": "Architektura, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BA",
+  "uwagi": null
+ },
+ {
+  "id": "BB-DI",
+  "nazwa": "Budownictwo, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BB",
+  "uwagi": null
+ },
+ {
+  "id": "BB-DIA",
+  "nazwa": "Civil Engineering",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BB",
+  "uwagi": null
+ },
+ {
+  "id": "BB-DU",
+  "nazwa": "Budownictwo, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BB",
+  "uwagi": null
+ },
+ {
+  "id": "BB-ZI",
+  "nazwa": "Budownictwo, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BB",
+  "uwagi": null
+ },
+ {
+  "id": "BB-ZU/07",
+  "nazwa": "Budownictwo, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BB",
+  "uwagi": null
+ },
+ {
+  "id": "BG-DI",
+  "nazwa": "Geodezja i planowanie przestrzenne, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BG",
+  "uwagi": null
+ },
+ {
+  "id": "BG-DU",
+  "nazwa": "Geodezja i planowanie przestrzenne, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BG",
+  "uwagi": null
+ },
+ {
+  "id": "BG-ZI",
+  "nazwa": "Geodezja i planowanie przestrzenne, nst. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BG",
+  "uwagi": null
+ },
+ {
+  "id": "BG-ZU",
+  "nazwa": "Geodezja i planowanie przestrzenne, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BG",
+  "uwagi": null
+ },
+ {
+  "id": "BN-DI",
+  "nazwa": "Energetyka, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BN",
+  "uwagi": null
+ },
+ {
+  "id": "BN-DU",
+  "nazwa": "Energetyka, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BN",
+  "uwagi": null
+ },
+ {
+  "id": "BS-DI",
+  "nazwa": "Inżynieria środowiska, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BS",
+  "uwagi": null
+ },
+ {
+  "id": "BS-ZI",
+  "nazwa": "Inżynieria środowiska, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BS",
+  "uwagi": null
+ },
+ {
+  "id": "BS/K-DU",
+  "nazwa": "Inżynieria środowiska - inżynieria komunalna, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BS",
+  "uwagi": null
+ },
+ {
+  "id": "BS/K-ZU",
+  "nazwa": "Inżynieria środowiska - inżynieria komunalna, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BS",
+  "uwagi": null
+ },
+ {
+  "id": "BT-DI",
+  "nazwa": "Transport, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": "BTD",
+  "uwagi": null
+ },
+ {
+  "id": "BW-ZP",
+  "nazwa": "Architektura wnętrz i wystawiennictwa, niestacjonarne studia podyplomowe",
+  "stopien": null,
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budownictwa, Inżynierii Środowiska i Architektury",
+  "kierunek": null,
+  "uwagi": "poziom nieznany — poza studiami I i II stopnia"
+ },
+ {
+  "id": "CC-DI",
+  "nazwa": "Technologia chemiczna, st. I-go st.",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CC",
+  "uwagi": null
+ },
+ {
+  "id": "CC-DUI",
+  "nazwa": "Technologia chemiczna, st. II-go st. (po inż.)",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CC",
+  "uwagi": null
+ },
+ {
+  "id": "CF-DI",
+  "nazwa": "Inżynieria farmaceutyczna, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CF",
+  "uwagi": null
+ },
+ {
+  "id": "CF-DU",
+  "nazwa": "Inżynieria farmaceutyczna, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CF",
+  "uwagi": null
+ },
+ {
+  "id": "CH-DI",
+  "nazwa": "Biotechnologia, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CH",
+  "uwagi": null
+ },
+ {
+  "id": "CH-DUI",
+  "nazwa": "Biotechnologia, st. II-go stopnia (po inż.)",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CH",
+  "uwagi": null
+ },
+ {
+  "id": "CP-DI",
+  "nazwa": "Inżynieria chemiczna i procesowa, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Chemiczny",
+  "kierunek": "CP",
+  "uwagi": null
+ },
+ {
+  "id": "EA-DI",
+  "nazwa": "Automatyka i robotyka, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EA",
+  "uwagi": null
+ },
+ {
+  "id": "EA-DU",
+  "nazwa": "Automatyka i robotyka, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EA",
+  "uwagi": null
+ },
+ {
+  "id": "EE-DI",
+  "nazwa": "Elektrotechnika, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EE",
+  "uwagi": null
+ },
+ {
+  "id": "EE-DU",
+  "nazwa": "Elektrotechnika, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EE",
+  "uwagi": null
+ },
+ {
+  "id": "EE-ZI",
+  "nazwa": "Elektrotechnika, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EE",
+  "uwagi": null
+ },
+ {
+  "id": "EE-ZU/08",
+  "nazwa": "Elektrotechnika, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EE",
+  "uwagi": null
+ },
+ {
+  "id": "EE-ZU/25",
+  "nazwa": "Elektrotechnika, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EE",
+  "uwagi": null
+ },
+ {
+  "id": "EF-DI",
+  "nazwa": "Informatyka, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EF",
+  "uwagi": null
+ },
+ {
+  "id": "EF-DU",
+  "nazwa": "Informatyka, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EF",
+  "uwagi": null
+ },
+ {
+  "id": "EF-ZI",
+  "nazwa": "Informatyka, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EF",
+  "uwagi": null
+ },
+ {
+  "id": "EF-ZU",
+  "nazwa": "Informatyka, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EF",
+  "uwagi": null
+ },
+ {
+  "id": "EM-DI",
+  "nazwa": "Elektromobilność, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "EM",
+  "uwagi": null
+ },
+ {
+  "id": "ET-DI",
+  "nazwa": "Elektronika i telekomunikacja, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "ET",
+  "uwagi": null
+ },
+ {
+  "id": "ET/E-DU",
+  "nazwa": "Elektronika i telekomunikacja-systemy elektroniczne, st. II-go stopnia (po inż.)",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Elektrotechniki i Informatyki",
+  "kierunek": "ET",
+  "uwagi": null
+ },
+ {
+  "id": "FIM-DI",
+  "nazwa": "Inżynieria w medycynie, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Matematyki i Fizyki Stosowanej",
+  "kierunek": "FI",
+  "uwagi": null
+ },
+ {
+  "id": "FIM-DU",
+  "nazwa": "Inżynieria w medycynie, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Matematyki i Fizyki Stosowanej",
+  "kierunek": "FI",
+  "uwagi": null
+ },
+ {
+  "id": "FK/E-DL",
+  "nazwa": "Matematyka-zastosowania matematyki w ekonomii, st. I-go stopnia (lic.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Matematyki i Fizyki Stosowanej",
+  "kierunek": "FK",
+  "uwagi": null
+ },
+ {
+  "id": "FK/E-DU",
+  "nazwa": "Matematyka-zastosowania matematyki w ekonomii, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Matematyki i Fizyki Stosowanej",
+  "kierunek": "FK",
+  "uwagi": null
+ },
+ {
+  "id": "FS-DI",
+  "nazwa": "Inżynieria i analiza danych, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Matematyki i Fizyki Stosowanej",
+  "kierunek": "FDP",
+  "uwagi": null
+ },
+ {
+  "id": "FS-DU",
+  "nazwa": "Inżynieria i analiza danych, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Matematyki i Fizyki Stosowanej",
+  "kierunek": "FDP",
+  "uwagi": null
+ },
+ {
+  "id": "KIP-DI",
+  "nazwa": "Inteligentne systemy i technologie produkcji, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KIP",
+  "uwagi": null
+ },
+ {
+  "id": "KIP-ZI",
+  "nazwa": "Inteligentne systemy i technologie produkcji, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KIP",
+  "uwagi": null
+ },
+ {
+  "id": "KM-DU",
+  "nazwa": "Mechanika i budowa maszyn, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KM",
+  "uwagi": null
+ },
+ {
+  "id": "KM-ZI",
+  "nazwa": "Mechanika i budowa maszyn, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KM",
+  "uwagi": null
+ },
+ {
+  "id": "KM-ZU",
+  "nazwa": "Mechanika i budowa maszyn, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KM",
+  "uwagi": null
+ },
+ {
+  "id": "KP-DI",
+  "nazwa": "Zarządzanie i inżynieria produkcji, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KP",
+  "uwagi": null
+ },
+ {
+  "id": "KP-ZI",
+  "nazwa": "Zarządzanie i inżynieria produkcji, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Mechaniczno-Technologiczny w Stalowej Woli",
+  "kierunek": "KP",
+  "uwagi": null
+ },
+ {
+  "id": "MC-DI",
+  "nazwa": "Inżynieria mechaniczna, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MC",
+  "uwagi": null
+ },
+ {
+  "id": "ME-DI",
+  "nazwa": "Mechatronika, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ME",
+  "uwagi": null
+ },
+ {
+  "id": "ME-DU",
+  "nazwa": "Mechatronika, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ME",
+  "uwagi": null
+ },
+ {
+  "id": "MI-DI",
+  "nazwa": "Inżynieria materiałowa, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MI",
+  "uwagi": null
+ },
+ {
+  "id": "MI-DU",
+  "nazwa": "Inżynieria materiałowa, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MI",
+  "uwagi": null
+ },
+ {
+  "id": "ML-DI/14",
+  "nazwa": "Lotnictwo i kosmonautyka, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/A-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - płatowce, st. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/B-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - silniki lotnicze, st. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/C-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - pilotaż, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/K-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - samoloty, st. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/M-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - śmigłowce, st. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/S-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - awionika, st. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "ML/Z-DU",
+  "nazwa": "Lotnictwo i kosmonautyka - zarządzanie ruchem lotniczym, st. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "ML",
+  "uwagi": null
+ },
+ {
+  "id": "MM-DI",
+  "nazwa": "Mechanika i budowa maszyn, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MM",
+  "uwagi": null
+ },
+ {
+  "id": "MM-DU",
+  "nazwa": "Mechanika i budowa maszyn, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MM",
+  "uwagi": null
+ },
+ {
+  "id": "MM-ZI",
+  "nazwa": "Mechanika i budowa maszyn, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MM",
+  "uwagi": null
+ },
+ {
+  "id": "MM-ZU",
+  "nazwa": "Mechanika i budowa maszyn, nst. II-stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MM",
+  "uwagi": null
+ },
+ {
+  "id": "MN-DI",
+  "nazwa": "Nowoczesne materiały lotnicze, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MN",
+  "uwagi": null
+ },
+ {
+  "id": "MN-DU",
+  "nazwa": "Nowoczesne materiały lotnicze, st. II-go stopnia (inż.)",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MN",
+  "uwagi": null
+ },
+ {
+  "id": "MP-DI",
+  "nazwa": "Zarządzanie i inżynieria produkcji, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MP",
+  "uwagi": null
+ },
+ {
+  "id": "MP-DU",
+  "nazwa": "Zarządzanie i inżynieria produkcji, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MP",
+  "uwagi": null
+ },
+ {
+  "id": "MP-ZI",
+  "nazwa": "Zarządzanie i inżynieria produkcji, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MP",
+  "uwagi": null
+ },
+ {
+  "id": "MP-ZU",
+  "nazwa": "Zarządzanie i inżynieria produkcji, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MP",
+  "uwagi": null
+ },
+ {
+  "id": "MS-DI",
+  "nazwa": "Inżynieria środków transportu, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MS",
+  "uwagi": null
+ },
+ {
+  "id": "MS-DU",
+  "nazwa": "Inżynieria środków transportu, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MS",
+  "uwagi": null
+ },
+ {
+  "id": "MW-DI",
+  "nazwa": "Inżynieria wzornictwa przemysłowego, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MW",
+  "uwagi": null
+ },
+ {
+  "id": "MW-DU",
+  "nazwa": "Inżynieria wzornictwa przemysłowego, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Budowy Maszyn i Lotnictwa",
+  "kierunek": "MW",
+  "uwagi": null
+ },
+ {
+  "id": "ZBP-DL",
+  "nazwa": "Bezpieczeństwo wewnętrzne, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZB",
+  "uwagi": null
+ },
+ {
+  "id": "ZBP-DU",
+  "nazwa": "Bezpieczeństwo wewnętrzne, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZB",
+  "uwagi": null
+ },
+ {
+  "id": "ZBP-ZL",
+  "nazwa": "Bezpieczeństwo wewnętrzne, nst. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZB",
+  "uwagi": null
+ },
+ {
+  "id": "ZBP-ZU",
+  "nazwa": "Bezpieczeństwo wewnętrzne, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZB",
+  "uwagi": null
+ },
+ {
+  "id": "ZF-DL",
+  "nazwa": "finanse i rachunkowość, st. I-go stopnia (lic.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZF",
+  "uwagi": null
+ },
+ {
+  "id": "ZF-ZL",
+  "nazwa": "finanse i rachunkowość, nst. I-go stopnia (lic.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZF",
+  "uwagi": null
+ },
+ {
+  "id": "ZFP-DU",
+  "nazwa": "finanse i rachunkowość, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZFP",
+  "uwagi": null
+ },
+ {
+  "id": "ZFP-ZU",
+  "nazwa": "finanse i rachunkowość, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZFP",
+  "uwagi": null
+ },
+ {
+  "id": "ZL-DI",
+  "nazwa": "logistyka, st. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZL",
+  "uwagi": null
+ },
+ {
+  "id": "ZL-DU",
+  "nazwa": "Logistyka, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZL",
+  "uwagi": null
+ },
+ {
+  "id": "ZL-ZI",
+  "nazwa": "logistyka, nst. I-go stopnia (inż.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZL",
+  "uwagi": null
+ },
+ {
+  "id": "ZL-ZU",
+  "nazwa": "Logistyka, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZL",
+  "uwagi": null
+ },
+ {
+  "id": "ZMM-DL",
+  "nazwa": "Modern Management",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZME",
+  "uwagi": null
+ },
+ {
+  "id": "ZMM-DU",
+  "nazwa": "Modern Management",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZME",
+  "uwagi": null
+ },
+ {
+  "id": "ZP-DI",
+  "nazwa": "inżynieria procesów biznesowych, st. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZIZ",
+  "uwagi": null
+ },
+ {
+  "id": "ZP-ZI",
+  "nazwa": "inżynieria procesów biznesowych, nst. I-go stopnia",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZIZ",
+  "uwagi": null
+ },
+ {
+  "id": "ZZ-DL",
+  "nazwa": "zarządzanie, st. I-go stopnia (lic.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZZ",
+  "uwagi": null
+ },
+ {
+  "id": "ZZ-DU/07",
+  "nazwa": "zarządzanie, st. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "stacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZZ",
+  "uwagi": null
+ },
+ {
+  "id": "ZZ-ZL",
+  "nazwa": "zarządzanie, nst. I-go stopnia (lic.)",
+  "stopien": "pierwszego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZZ",
+  "uwagi": null
+ },
+ {
+  "id": "ZZ-ZU/07",
+  "nazwa": "zarządzanie, nst. II-go stopnia",
+  "stopien": "drugiego stopnia",
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": "ZZ",
+  "uwagi": null
+ },
+ {
+  "id": "ZZ/BH-ZP",
+  "nazwa": "Zarządzanie bezpieczeństwem i higieną pracy, niestacjonarne studia podyplomowe",
+  "stopien": null,
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": null,
+  "uwagi": "poziom nieznany — poza studiami I i II stopnia"
+ },
+ {
+  "id": "ZZ/ZF-ZP",
+  "nazwa": "Zarządzanie finansami i controlling menedżerski, niestacjonarne studia podyplomowe",
+  "stopien": null,
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": null,
+  "uwagi": "poziom nieznany — poza studiami I i II stopnia"
+ },
+ {
+  "id": "ZZ/ZL-ZP",
+  "nazwa": "Zarządzanie zasobami ludzkimi, niestacjonarne studia podyplomowe",
+  "stopien": null,
+  "forma": "niestacjonarne",
+  "wydzial": "Wydział Zarządzania",
+  "kierunek": null,
+  "uwagi": "poziom nieznany — poza studiami I i II stopnia"
+ }
+]

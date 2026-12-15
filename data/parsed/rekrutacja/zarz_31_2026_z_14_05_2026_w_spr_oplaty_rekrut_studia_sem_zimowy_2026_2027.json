@@ -1,0 +1,439 @@
+{
+ "document": "rekrutacja/zarz_31_2026_z_14_05_2026_w_spr_oplaty_rekrut_studia_sem_zimowy_2026_2027",
+ "work": "rekrutacja",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 31/2026",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 14 maja 2026 r.",
+    "w sprawie określenia zasad i terminu wnoszenia opłaty za przeprowadzenie",
+    "rekrutacji na studia rozpoczynające się od semestru zimowego w roku",
+    "akademickim 2026/2027 oraz warunków i trybu zwrotu wniesionej opłaty.",
+    "Na podstawie art. 79 ust. 2 pkt 1 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2024 r. poz. 1571 z późn. zm.) oraz § 38 Rozporządzenia",
+    "Ministra Nauki i Szkolnictwa Wyższego z dnia 27 września 2018 r. w sprawie studiów",
+    "(t.j. Dz. U. z 2023 r. poz. 2787) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wysokość opłaty za przeprowadzenie rekrutacji na studia wyższe na Politechnice Rzeszowskiej, zwanej dalej „opłatą rekrutacyjną” wynosi:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "na studia pierwszego i drugiego stopnia na kierunek architektura – 150 zł;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "na studia pierwszego i drugiego stopnia na pozostałe kierunki – 85 zł.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Osoba ubiegająca się o przyjęcie na studia, zwana dalej „kandydatem” jest zobowiązana wnieść opłatę rekrutacyjną w terminie ustalonym odpowiednio w poniższej tabeli: do dnia 23 czerwca 2026 r. kandydat na studia pierwszego stopnia na kierunek architektura do dnia 14 lipca 2026 r. kandydat na studia stacjonarne pierwszego stopnia na pozostałe kierunki studiów do dnia 14 września 2026 r. kandydat na studia stacjonarne pierwszego stopnia rekrutacja uzupełniająca oraz niestacjonarne pierwszego stopnia do dnia 14 września 2026 r. kandydat na studia stacjonarne i niestacjonarne drugiego stopnia",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kandydat na studia pierwszego stopnia, który w ramach jednej rejestracji w Systemie Internetowej Rekrutacji, zwanym dalej „SIR”, dokonuje wyboru dwóch kierunków studiów podstawowego i równoległego na tej samej formie studiów stacjonarnych lub niestacjonarnych wnosi jednorazową opłatę rekrutacyjną w wysokości określonej odpowiednio w § 1 ust. 1.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Kandydat, który nie został przyjęty na wybrany kierunek studiów stacjonarnych pierwszego stopnia w rekrutacji podstawowej, ubiegający się ponownie o przyjęcie na studia stacjonarne pierwszego stopnia w rekrutacji uzupełniającej lub na studia niestacjonarne pierwszego stopnia wnosi ponownie opłatę za postępowanie związane z przyjęciem na studia w wysokości określonej odpowiednio w § 1 ust. 1, z uwzględnieniem ust. 1 powyżej.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kandydat wnosi opłatę rekrutacyjną, o której mowa w § 1 ust. 1, na indywidualny numer konta bankowego wygenerowany przez SIR podczas procesu rejestracji, w terminie określonym odpowiednio w § 1 ust. 2. Uczelnia dopuszcza również formy płatności elektronicznej, na zasadach określonych w regulaminie płatności elektronicznych za opłaty rekrutacyjne uiszczane w ramach postępowania rekrutacyjnego na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Opłata rekrutacyjna zostanie odnotowana w SIR na osobistym koncie kandydata.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Kandydat, który nie wniesie opłaty rekrutacyjnej w wysokości i w terminie określonym odpowiednio w § 1, nie zostanie uwzględniony w postępowaniu rekrutacyjnym na wybranym kierunku lub kierunkach studiów.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Opłata rekrutacyjna podlega zwrotowi w przypadku:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "rezygnacji kandydata z ubiegania się o przyjęcie na studia wyższe zgłoszonej przed terminem zakończenia rejestracji w SIR, określonym odpowiednio w § 1 ust. 2;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "unieważnienia rejestracji wskutek wniesienia opłaty po terminach określonych odpowiednio w § 1 ust. 2;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "umotywowanej nieobecności kandydata na egzaminie wstępnym z uzdolnień artystycznych na kierunek architektura;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "nieuruchomienia kierunku studiów z powodu niewystarczającej liczby kandydatów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "nadpłaty (wniesienie opłaty za kierunek równoległy).",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zwrotu opłaty rekrutacyjnej dokonuje się na pisemny wniosek kandydata, na wskazany przez niego rachunek bankowy. Wzór wniosku jest dostępny w SIR.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Wniosek o zwrot opłaty rekrutacyjnej wraz z potwierdzeniem dowodu wpłaty kandydat jest zobowiązany złożyć do Międzywydziałowej Komisji Rekrutacyjnej w terminie do dnia 31 października 2026 r.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Kandydat ponosi wszelkie koszty związane z wniesieniem opłaty rekrutacyjnej, w tym koszty manipulacyjne, opłaty bankowe, prowizje, a także koszty związane ze zwrotem środków nadpłaconych w postępowaniu rekrutacyjnym z przyczyn nieleżących po stronie Uczelni.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Zarządzenie stosuje się odpowiednio do cudzoziemców przyjmowanych na studia na podstawie decyzji administracyjnej rektora, przy czym wniosek o zwrot opłaty rekrutacyjnej wraz z potwierdzeniem dowodu wpłaty kandydat jest zobowiązany złożyć do rektora za pośrednictwem Komisji ds. rekrutacji cudzoziemców.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 3,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Wysokość opłaty za przeprowadzenie rekrutacji na studia wyższe na Politechnice Rzeszowskiej, zwanej dalej „opłatą rekrutacyjną” wynosi:\n1) na studia pierwszego i drugiego stopnia na kierunek architektura – 150 zł;\n2) na studia pierwszego i drugiego stopnia na pozostałe kierunki – 85 zł.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Osoba ubiegająca się o przyjęcie na studia, zwana dalej „kandydatem” jest zobowiązana wnieść opłatę rekrutacyjną w terminie ustalonym odpowiednio w poniższej tabeli: do dnia 23 czerwca 2026 r. kandydat na studia pierwszego stopnia na kierunek architektura do dnia 14 lipca 2026 r. kandydat na studia stacjonarne pierwszego stopnia na pozostałe kierunki studiów do dnia 14 września 2026 r. kandydat na studia stacjonarne pierwszego stopnia rekrutacja uzupełniająca oraz niestacjonarne pierwszego stopnia do dnia 14 września 2026 r. kandydat na studia stacjonarne i niestacjonarne drugiego stopnia",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Kandydat na studia pierwszego stopnia, który w ramach jednej rejestracji w Systemie Internetowej Rekrutacji, zwanym dalej „SIR”, dokonuje wyboru dwóch kierunków studiów podstawowego i równoległego na tej samej formie studiów stacjonarnych lub niestacjonarnych wnosi jednorazową opłatę rekrutacyjną w wysokości określonej odpowiednio w § 1 ust. 1.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Kandydat, który nie został przyjęty na wybrany kierunek studiów stacjonarnych pierwszego stopnia w rekrutacji podstawowej, ubiegający się ponownie o przyjęcie na studia stacjonarne pierwszego stopnia w rekrutacji uzupełniającej lub na studia niestacjonarne pierwszego stopnia wnosi ponownie opłatę za postępowanie związane z przyjęciem na studia w wysokości określonej odpowiednio w § 1 ust. 1, z uwzględnieniem ust. 1 powyżej.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Kandydat wnosi opłatę rekrutacyjną, o której mowa w § 1 ust. 1, na indywidualny numer konta bankowego wygenerowany przez SIR podczas procesu rejestracji, w terminie określonym odpowiednio w § 1 ust. 2. Uczelnia dopuszcza również formy płatności elektronicznej, na zasadach określonych w regulaminie płatności elektronicznych za opłaty rekrutacyjne uiszczane w ramach postępowania rekrutacyjnego na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Opłata rekrutacyjna zostanie odnotowana w SIR na osobistym koncie kandydata.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Kandydat, który nie wniesie opłaty rekrutacyjnej w wysokości i w terminie określonym odpowiednio w § 1, nie zostanie uwzględniony w postępowaniu rekrutacyjnym na wybranym kierunku lub kierunkach studiów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Opłata rekrutacyjna podlega zwrotowi w przypadku:\n1) rezygnacji kandydata z ubiegania się o przyjęcie na studia wyższe zgłoszonej przed terminem zakończenia rejestracji w SIR, określonym odpowiednio w § 1 ust. 2;\n2) unieważnienia rejestracji wskutek wniesienia opłaty po terminach określonych odpowiednio w § 1 ust. 2;\n3) umotywowanej nieobecności kandydata na egzaminie wstępnym z uzdolnień artystycznych na kierunek architektura;\n4) nieuruchomienia kierunku studiów z powodu niewystarczającej liczby kandydatów;\n5) nadpłaty (wniesienie opłaty za kierunek równoległy).",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Zwrotu opłaty rekrutacyjnej dokonuje się na pisemny wniosek kandydata, na wskazany przez niego rachunek bankowy. Wzór wniosku jest dostępny w SIR.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Wniosek o zwrot opłaty rekrutacyjnej wraz z potwierdzeniem dowodu wpłaty kandydat jest zobowiązany złożyć do Międzywydziałowej Komisji Rekrutacyjnej w terminie do dnia 31 października 2026 r.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Kandydat ponosi wszelkie koszty związane z wniesieniem opłaty rekrutacyjnej, w tym koszty manipulacyjne, opłaty bankowe, prowizje, a także koszty związane ze zwrotem środków nadpłaconych w postępowaniu rekrutacyjnym z przyczyn nieleżących po stronie Uczelni.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Zarządzenie stosuje się odpowiednio do cudzoziemców przyjmowanych na studia na podstawie decyzji administracyjnej rektora, przy czym wniosek o zwrot opłaty rekrutacyjnej wraz z potwierdzeniem dowodu wpłaty kandydat jest zobowiązany złożyć do rektora za pośrednictwem Komisji ds. rekrutacji cudzoziemców.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni.",
+   "page": 3,
+   "note": ""
+  }
+ ]
+}

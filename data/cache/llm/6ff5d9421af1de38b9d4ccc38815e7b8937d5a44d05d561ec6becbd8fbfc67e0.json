@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma kolega na 3. semestrze kierunku Lotnictwo i kosmonautyka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"kolega\", \"kierunek\": \"lotnictwa i kosmonautyki\", \"semestr\": 3}]}", "prompt_tokens": 7035, "completion_tokens": 107, "finish_reason": "stop"}

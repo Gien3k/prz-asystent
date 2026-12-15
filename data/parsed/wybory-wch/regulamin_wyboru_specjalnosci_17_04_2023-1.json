@@ -1,0 +1,254 @@
+{
+ "document": "wybory-wch/regulamin_wyboru_specjalnosci_17_04_2023-1",
+ "work": "wybory-wch",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Regulamin wyboru specjalności na studiach I i II stopnia",
+    "obowiązujący na Wydziale Chemicznym Politechniki Rzeszowskiej",
+    "z dnia 17 kwietnia 2023 r."
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Ilekroć w Regulaminie jest mowa o:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "specjalności – oznacza to uporządkowany zbiór zajęć lub grupy zajęć stanowiących pewną określoną ścieżkę kształcenia, której charakter jest zdefiniowany w nazwie specjalności;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "opiekunie specjalności – oznacza to nauczyciela akademickiego powołanego przez Dziekana Wydziału Chemicznego, na czas trwania kadencji dziekańskiej, w celu sprawowania bieżącego nadzoru nad realizacją procesu kształcenia w obrębie danej specjalności, inicjowania zmian w programie studiów wynikających z dostosowania do aktualnych trendów na rynku pracy oraz uczestnictwa w promocji specjalności, aktualny wykaz opiekunów specjalności jest dostępny na stronie https://wch.prz.edu.pl/jakosc-ksztalcenia/system-zapewniania-jakosci-ksztalcenia;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "stronie internetowej Wydziału – oznacza to stronę https://wch.prz.edu.pl/;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "Panelu wyboru specjalności i przedmiotów wybieranych – oznacza to panel implementowany w uczelnianym systemie KRK, dostępny pod adresem https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow-obieralnych",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Studenci w trakcie sem. IV (studia I stopnia) oraz sem. I (studia II stopnia) zapoznają się z ofertą specjalności prowadzonych na każdym kierunku studiów w danym roku akademickim.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Prezentacje specjalności są dostępne na stronie internetowej Wydziału; dodatkowych informacji udzielają opiekunowie specjalności.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W terminie określonym przez prodziekana ds. kształcenia studenci mogą podejmować decyzje o wyborze specjalności, przy czym zakres wyborów (dostępne specjalności) wynika z programu studiów zatwierdzonego na dany rok akademicki na danym kierunku przez Senat Uczelni..",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Wyboru specjalności studenci dokonują z wykorzystaniem dedykowanego w tym celu Panelu wyboru specjalności i przedmiotów wybieranych.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W wyznaczonym czasie studenci logują się do Panelu wyboru specjalności i przedmiotów wybieranych, wykorzystując jako identyfikator numer albumu i wskazując specjalność, na której chcieliby się kształcić a następnie zatwierdzają swój wybór.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Po zakończeniu terminu, w którym studenci powinni dokonać wyboru, w przypadku osób, które nie złożą deklaracji, w drodze arbitralnej decyzji prodziekana ds. kształcenia następuje przypisanie tych studentów do jednej z tworzonych specjalności.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Mając na uwadze skutki finansowe dla wydziału, możliwości lokalowe i kadrowe a także zalecaną liczebność grup studenckich, Dziekan podejmuje decyzje o uruchomieniu specjalności. Uruchomienie specjalności dla liczby studentów mniejszej niż 15 wymaga zgody rektora.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "W przypadku, gdy liczba studentów chętnych do podjęcia kształcenia na danej specjalności jest większa niż liczba miejsc, o kwalifikacji na daną specjalność decyduje średnia ważona ze studiów z sem. I-III (dot. studiów I stopnia) lub średnia ważona ze studiów I stopnia (dot. studiów II stopnia). § 2 Regulamin wchodzi w życie z dniem podpisania. Prof. dr hab. inż. Dorota Antos Dziekan Wydziału Chemicznego",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Ilekroć w Regulaminie jest mowa o:\n1) specjalności – oznacza to uporządkowany zbiór zajęć lub grupy zajęć stanowiących pewną określoną ścieżkę kształcenia, której charakter jest zdefiniowany w nazwie specjalności;\n2) opiekunie specjalności – oznacza to nauczyciela akademickiego powołanego przez Dziekana Wydziału Chemicznego, na czas trwania kadencji dziekańskiej, w celu sprawowania bieżącego nadzoru nad realizacją procesu kształcenia w obrębie danej specjalności, inicjowania zmian w programie studiów wynikających z dostosowania do aktualnych trendów na rynku pracy oraz uczestnictwa w promocji specjalności, aktualny wykaz opiekunów specjalności jest dostępny na stronie https://wch.prz.edu.pl/jakosc-ksztalcenia/system-zapewniania-jakosci-ksztalcenia;\n3) stronie internetowej Wydziału – oznacza to stronę https://wch.prz.edu.pl/;\n4) Panelu wyboru specjalności i przedmiotów wybieranych – oznacza to panel implementowany w uczelnianym systemie KRK, dostępny pod adresem https://wch.prz.edu.pl/studenci/wybory-specjalnosci-i-przedmiotow-obieralnych",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Studenci w trakcie sem. IV (studia I stopnia) oraz sem. I (studia II stopnia) zapoznają się z ofertą specjalności prowadzonych na każdym kierunku studiów w danym roku akademickim.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Prezentacje specjalności są dostępne na stronie internetowej Wydziału; dodatkowych informacji udzielają opiekunowie specjalności.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. W terminie określonym przez prodziekana ds. kształcenia studenci mogą podejmować decyzje o wyborze specjalności, przy czym zakres wyborów (dostępne specjalności) wynika z programu studiów zatwierdzonego na dany rok akademicki na danym kierunku przez Senat Uczelni..",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Wyboru specjalności studenci dokonują z wykorzystaniem dedykowanego w tym celu Panelu wyboru specjalności i przedmiotów wybieranych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. W wyznaczonym czasie studenci logują się do Panelu wyboru specjalności i przedmiotów wybieranych, wykorzystując jako identyfikator numer albumu i wskazując specjalność, na której chcieliby się kształcić a następnie zatwierdzają swój wybór.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. Po zakończeniu terminu, w którym studenci powinni dokonać wyboru, w przypadku osób, które nie złożą deklaracji, w drodze arbitralnej decyzji prodziekana ds. kształcenia następuje przypisanie tych studentów do jednej z tworzonych specjalności.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [],
+   "text": "7. Mając na uwadze skutki finansowe dla wydziału, możliwości lokalowe i kadrowe a także zalecaną liczebność grup studenckich, Dziekan podejmuje decyzje o uruchomieniu specjalności. Uruchomienie specjalności dla liczby studentów mniejszej niż 15 wymaga zgody rektora.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust8",
+   "segment": "",
+   "unit": "§ 2 ust. 8",
+   "path": [],
+   "text": "8. W przypadku, gdy liczba studentów chętnych do podjęcia kształcenia na danej specjalności jest większa niż liczba miejsc, o kwalifikacji na daną specjalność decyduje średnia ważona ze studiów z sem. I-III (dot. studiów I stopnia) lub średnia ważona ze studiów I stopnia (dot. studiów II stopnia). § 2 Regulamin wchodzi w życie z dniem podpisania. Prof. dr hab. inż. Dorota Antos Dziekan Wydziału Chemicznego",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

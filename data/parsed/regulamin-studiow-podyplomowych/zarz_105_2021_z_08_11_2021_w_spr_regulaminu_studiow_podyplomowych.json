@@ -1,0 +1,4773 @@
+{
+ "document": "regulamin-studiow-podyplomowych/zarz_105_2021_z_08_11_2021_w_spr_regulaminu_studiow_podyplomowych",
+ "work": "regulamin-studiow-podyplomowych",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "akt",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE NR 105/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 8 listopada 2021 r.",
+    "w sprawie Regulaminu studiów podyplomowych na Politechnice Rzeszowskiej",
+    "Na podstawie art. 11 ust. 1 pkt 2 oraz art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. Prawo",
+    "o szkolnictwie wyższym i nauce (Dz. U. z 2021 r. poz. 478 z późn. zm.) zarządza się, co",
+    "następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadza się Regulamin studiów podyplomowych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza, stanowiący załącznik do niniejszego zarządzenia, określający organizację i tok studiów podyplomowych, obowiązki kierownika studiów podyplomowych oraz prawa i obowiązki uczestnika studiów podyplomowych, a także zasady ustalania programu studiów podyplomowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Traci moc zarządzenie:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "nr 55/2019 Rektora Politechniki Rzeszowskiej im. I. Łukasiewicza z dnia 20 listopada 2019 r. w sprawie zasad ustalania programu studiów podyplomowych;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "nr 56/2019 Rektora Politechniki Rzeszowskiej im. I. Łukasiewicza z dnia 20 listopada 2019 r. w sprawie Regulaminu studiów podyplomowych w Politechnice Rzeszowskiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "",
+   "heading": "Załącznik do zarządzenia nr 105/2021",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz z dnia 8 listopada 2021 r.\nRegulamin studiów podyplomowych\nna Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nPrzepisy ogólne",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Regulamin studiów podyplomowych określa organizację i tok studiów podyplomowych, obowiązki kierownika studiów podyplomowych oraz prawa i obowiązki uczestnika studiów podyplomowych, a także zasady ustalania programu studiów podyplomowych.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Regulamin obowiązuje wszystkich uczestników studiów podyplomowych, pracowników Uczelni, w tym w szczególności nauczycieli akademickich oraz inne osoby prowadzące zajęcia na studiach podyplomowych.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Użyte w Regulaminie określenia oznaczają:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "Ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "Uczelnia/PRz – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "Regulamin – niniejszy regulamin studiów podyplomowych;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "studia podyplomowe - formę kształcenia prowadzoną na Uczelni, na którą są przyjmowani kandydaci posiadający kwalifikację pełną co najmniej na poziomie 6 uzyskaną w systemie szkolnictwa wyższego i nauki, kończącą się uzyskaniem kwalifikacji cząstkowych na poziomie 6, 7 albo 8 PRK;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "kwalifikacje podyplomowe - osiągnięcie zakładanych efektów uczenia się na studiach podyplomowych, potwierdzone świadectwem;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "Polska Rama Kwalifikacji [PRK] – opis ośmiu wyodrębnionych poziomów kwalifikacji odpowiadających odpowiednim poziomom europejskich ram kwalifikacji, o których mowa w ustawie z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji, sformułowany za pomocą ogólnych charakterystyk efektów uczenia się dla kwalifikacji na poszczególnych poziomach, ujętych w kategoriach wiedzy, umiejętności i kompetencji społecznych;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "poziom 6, 7 albo 8 PRK – odpowiedni poziom Polskiej Ramy Kwalifikacji;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "efekty uczenia się – wiedzę, umiejętności oraz kompetencje społeczne nabyte w procesie uczenia się;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "10",
+          "title": "",
+          "text": "punkty ECTS – punkty zdefiniowane w europejskim systemie akumulacji i transferu punktów zaliczeniowych (European Credit Transfer System) jako miara średniego nakładu pracy studenta, niezbędnego do uzyskania efektów uczenia się;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "11",
+          "title": "",
+          "text": "weryfikacja efektów uczenia się – formalny proces sprawdzania wyników pracy i określania, czy i na jakim poziomie zostały osiągnięte zdefiniowane dla zajęć efekty uczenia się we wszystkich kategoriach (wiedzy, umiejętności, kompetencji społecznych);",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "12",
+          "title": "",
+          "text": "program studiów – opis określonych przez Uczelnię efektów uczenia się uwzględniający odpowiednio uniwersalne charakterystyki pierwszego lub drugiego stopnia oraz opis procesu prowadzącego do uzyskania efektów uczenia się, wraz z przypisaną do poszczególnych zajęć liczbą punktów ECTS;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "13",
+          "title": "",
+          "text": "zajęcia lub grupa zajęć (przedmiot) – wyodrębniony element programu studiów, składający się co najmniej z jednej formy, któremu przypisane są efekty uczenia się oraz liczba punktów ECTS;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "14",
+          "title": "",
+          "text": "nauczyciel akademicki – nauczyciel akademicki lub inna osoba prowadząca zajęcia w ramach studiów podyplomowych;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "15",
+          "title": "",
+          "text": "kandydat – osoba ubiegająca się o przyjęcie na studia podyplomowe;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "16",
+          "title": "",
+          "text": "uczestnik – osoba kształcąca się na studiach podyplomowych;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "17",
+          "title": "",
+          "text": "kierownik – osoba powołana na kierownika studiów podyplomowych;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "18",
+          "title": "",
+          "text": "USOS – Uniwersytecki System Obsługi Studiów – system informatyczny, za pomocą którego wspomagana jest obsługa przebiegu studiów podyplomowych.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Celem studiów podyplomowych jest doskonalenie lub uzyskanie kwalifikacji cząstkowych na poziomie 6, 7 albo 8 PRK.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Uczestnikiem studiów podyplomowych może być osoba posiadająca kwalifikację pełną, co najmniej na poziomie 6 PRK uzyskaną w systemie szkolnictwa wyższego i nauki.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Studia podyplomowe na Uczelni są prowadzone przez wydziały zgodnie z wymogami przewidzianymi w Ustawie oraz w ustawie z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji a także zgodnie z przepisami wewnętrznymi obowiązującymi na Uczelni.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Studia podyplomowe mogą być prowadzone wspólnie z innymi uczelniami.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Studia podyplomowe mogą być prowadzone we współpracy z podmiotami spoza Uczelni na podstawie zawartego porozumienia, zawierającego w szczególności:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zasady rekrutacji;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zasady prowadzenia studiów podyplomowych;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "warunki otrzymania świadectwa ukończenia studiów podyplomowych;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "sposób finansowania studiów oraz rozliczania kosztów i przychodów.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Inicjatorem utworzenia studiów podyplomowych może być jednostka międzywydziałowa, wydział, katedra/zakład lub zespół kilku katedr/zakładów w ramach jednego lub kilku wydziałów.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Nadzór nad studiami podyplomowymi sprawuje dziekan właściwego wydziału, a w przypadku studiów podyplomowych prowadzonych wspólnie przez jednostki Uczelni dziekan wydziału, który występuje z wnioskiem do rektora o powołanie kierownika studiów podyplomowych.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Studia podyplomowe odbywają się w systemie semestralnym i trwają nie krócej niż dwa semestry.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Studia podyplomowe są realizowane zgodnie z programem studiów. Program studiów umożliwia uzyskanie co najmniej 30 punktów ECTS.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Organizacja roku akademickiego, w szczególności terminy rozpoczęcia i zakończenia semestrów studiów podyplomowych pokrywają się z terminami rozpoczęcia i zakończenia semestrów studiów wyższych prowadzonych na Uczelni.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Organizację zajęć dydaktycznych, w tym szczegółowy rozkład zajęć na studiach podyplomowych ustala kierownik lub osoba przez niego wskazana i podaje do wiadomości uczestników w formie elektronicznej, publikowanej na stronie internetowej Uczelni co najmniej 7 dni przed rozpoczęciem zajęć dydaktycznych.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Zasady zmiany terminu odbywania zajęć dydaktycznych oraz ich realizowania w zastępstwie przez nauczycieli akademickich określają odrębne przepisy.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Zajęcia dydaktyczne na studiach podyplomowych mogą być prowadzone w języku obcym. Jeżeli program studiów podyplomowych przewiduje zajęcia dydaktyczne w języku obcym to weryfikacja efektów uczenia się, egzaminy końcowe oraz sprawdziany wiedzy i umiejętności powinny być prowadzone w języku obcym.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Za zgodą kierownika praca końcowa na studiach podyplomowych może być przygotowana w języku obcym.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zajęcia dydaktyczne na studiach podyplomowych mogą być prowadzone także przy użyciu środków komunikacji elektronicznej na zasadach określonych w odrębnych przepisach.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Weryfikacja osiągniętych efektów uczenia się określonych w programie studiów podyplomowych, w szczególności zaliczenia zajęć i egzaminy kończące określone zajęcia w tym egzaminy końcowe mogą się odbywać poza siedzibą Uczelni lub poza jej filią przy użyciu środków komunikacji elektronicznej na zasadach określonych w odrębnych przepisach.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Obowiązki kierownika studiów podyplomowych",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kierownika studiów podyplomowych powołuje rektor na wniosek dziekana określając termin pełnienia przez niego funkcji. Uruchomienie każdej kolejnej edycji studiów podyplomowych wymaga odrębnego powołania. Wzór wniosku o powołanie kierownika określa załącznik nr 1 do Regulaminu.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Do obowiązków kierownika należy organizacja studiów podyplomowych i całościowy nadzór nad ich przebiegiem w szczególności:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "opracowanie programu studiów zgodnie z obowiązującymi przepisami;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "opracowanie kalkulacji kosztów kształcenia na studiach podyplomowych;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "przygotowanie wykazu kadry dydaktycznej proponowanej do realizacji poszczególnych przedmiotów;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "przygotowanie wykazu osób do obsługi administracyjnej studiów podyplomowych wraz z uzyskaniem dla tych osób niezbędnych upoważnień;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "organizacja i przeprowadzenie rekrutacji na studia podyplomowe;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "opracowanie szczegółowego harmonogramu zajęć, uwzględniającego poszczególne okresy zaliczeniowe (semestry);",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "przygotowywanie merytorycznych treści na temat studiów podyplomowych zamieszczanych na stronie internetowej;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "nadzór nad obsługą administracyjną studiów podyplomowych, w szczególności kontrola prowadzonej dokumentacji studiów podyplomowych obejmująca ewidencję uczestników, teczki osobowe, protokoły zaliczenia zajęć i inne materiały dotyczące przebiegu studiów podyplomowych;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "nadzór nad właściwym przechowywaniem i przekazaniem do archiwum dokumentacji studiów podyplomowych;",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "przeprowadzanie okresowych ankietyzacji i hospitacji prowadzonych zajęć.",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wykonanie obowiązków wymienionych w ust. 2 pkt 1-2 dziekan może powierzyć również osobie, która nie pełni funkcji kierownika.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Program studiów",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Studia są prowadzone na podstawie programu studiów.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Program studiów określa:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "efekty uczenia się;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "opis procesu prowadzącego do uzyskania efektów uczenia się;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "liczbę punktów ECTS przypisaną do poszczególnych zajęć.",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Program studiów może określać zajęcia, w których udział i zaliczenie jest uwarunkowane wcześniejszym zaliczeniem odpowiednich zajęć.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Jeżeli studia podyplomowe kończą się otrzymaniem przez uczestnika odpowiednich uprawnień zawodowych, program studiów powinien spełniać wszelkie wymagania zawarte w przepisach regulujących nadanie rzeczonych uprawnień.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Dokument „Program studiów” jest przygotowywany i generowany z systemu KRK i obejmuje w szczególności:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "podstawowe informacje o studiach podyplomowych, w tym zasady rekrutacji;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "opis efektów uczenia się;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "plan studiów, w tym w szczególności jego parametry, metody weryfikacji efektów uczenia się oraz treści kształcenia.",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Zajęcia dydaktyczne są prowadzone w szczególności w formie: wykładu, ćwiczeń, laboratorium, projektu oraz seminarium.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "Dokumentem zawierającym szczegółowy opis zajęć jest „Karta zajęć”.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "Uchwałę w sprawie ustalenia programu studiów podejmuje Senat po zaopiniowaniu przez Senacką Komisję ds. Kształcenia.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Wniosek o skierowanie programu studiów do zaopiniowania przez Senacką Komisję ds. Kształcenia składa dziekan do prorektora ds. kształcenia nie później niż na miesiąc przed planowanym terminem posiedzenia.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "Program studiów wraz z uchwałą Senatu w sprawie ustalenia programu studiów Uczelnia udostępnia w Biuletynie Informacji Publicznej nie później niż w terminie 14 dni od dnia jego przyjęcia.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W celu doskonalenia ustalonych programów studiów można dokonać w nich zmian, nie później niż do dnia:",
+          "page": 7,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "30 kwietnia w przypadku studiów podyplomowych rozpoczynających się od semestru zimowego;",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "30 listopada w przypadku studiów podyplomowych rozpoczynających się od semestru letniego.",
+            "page": 7,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Po upływie terminu, o którym mowa w ust. 1 zmiany do programu studiów mogą zostać wprowadzone także, w przypadku gdy z inicjatywą tych zmian wystąpi podmiot zewnętrzny z zastrzeżeniem, że będzie możliwe spełnienie wymagań wskazanych w Regulaminie.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zmiana programu studiów nie może być wprowadzona w trakcie danego cyklu kształcenia.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Do zmiany programu studiów przepisy § 6 ust. 8 - 10 stosuje się odpowiednio.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Tworzenie studiów podyplomowych",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rektor może utworzyć studia podyplomowe na wniosek dziekana.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dziekan występuje z wnioskiem o utworzenie studiów podyplomowych zawierającym projekt programu studiów spełniający wymogi określone w Regulaminie.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wniosek, o którym mowa w ust. 2 składa się nie później niż do dnia:",
+          "page": 8,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "30 kwietnia w przypadku studiów podyplomowych rozpoczynających się od semestru zimowego;",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "30 listopada w przypadku studiów podyplomowych rozpoczynających się od semestru letniego.",
+            "page": 8,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wnioski złożone po terminie określonym w ust. 3 pozostawia się bez rozpatrzenia, chyba że wystąpi potrzeba utworzenia studiów podyplomowych z inicjatywy podmiotów zewnętrznych z zastrzeżeniem, że będzie możliwe spełnienie wymagań wskazanych w Regulaminie.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Uruchomienie studiów podyplomowych",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Uruchomienie pierwszej i kolejnej edycji studiów podyplomowych wymaga zgody rektora.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dziekan występuje z wnioskiem o uruchomienie pierwszej i kolejnej lub kolejnych edycji studiów podyplomowych zawierającym obowiązujący program studiów spełniający wymogi określone w Regulaminie, ramowy termin rozpoczęcia i zakończenia rekrutacji, oraz kalkulację kosztów kształcenia opracowaną na zasadach określonych w odrębnych przepisach.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wniosek, o którym mowa w ust. 2 składa się nie później niż na jeden miesiąc przed planowanym terminem rozpoczęcia rekrutacji.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wnioski złożone po terminie określonym odpowiednio w ust. 3 pozostawia się bez rozpatrzenia, chyba że wystąpi potrzeba uruchomienia studiów podyplomowych z inicjatywy podmiotów zewnętrznych.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Zakończenie danej edycji studiów podyplomowych następuje z upływem trzech miesięcy od zakończenia zajęć przewidzianych w programie studiów.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Rekrutacja i przyjęcie na studia podyplomowe",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Szczegółowe warunki i tryb rekrutacji, limit miejsc wraz ze wskazaniem minimalnej liczby osób warunkującej uruchomienie danej edycji studiów podyplomowych, wymagane dokumenty oraz miejsce ich złożenia, a także termin rozpoczęcia i zakończenia rekrutacji, ustala kierownik w porozumieniu z dziekanem.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W terminie 7 dni od uzyskania zgody rektora na uruchomienie pierwszej albo kolejnej edycji studiów podyplomowych kierownik podaje do wiadomości publicznej informacje, o których mowa w ust. 1 oraz informację o wysokości opłat.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku niewystarczającej liczby kandydatów, na wniosek kierownika prorektor ds. kształcenia może przedłużyć okres rekrutacji.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "Osoby niebędące obywatelami polskimi mogą odbywać i podejmować studia podyplomowe na warunkach określonych w ustawie.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rekrutacja na studia podyplomowe odbywa się w Systemie Internetowej Rekrutacji kandydatów „SIR” przez stronę internetową: www.prz.edu.pl.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Rejestracja kandydata w SIR jest warunkiem przystąpienia do postępowania kwalifikacyjnego.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Rejestrację internetową uznaje się za dokonaną prawidłowo, w przypadku gdy zostaną wprowadzone przez kandydata wszystkie niezbędne i prawdziwe dane.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Nie pobiera się opłaty rekrutacyjnej od kandydatów na studia podyplomowe.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Rekrutacja odbywa się w terminach ustalonych przez kierownika jednak nie dłużej niż do dnia:",
+          "page": 9,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "15 października w przypadku studiów podyplomowych rozpoczynających się od semestru zimowego;",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "15 marca w przypadku studiów podyplomowych rozpoczynających się od semestru letniego.",
+            "page": 9,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przyjęcie na studia podyplomowe odbywa się w sposób wskazany w zasadach rekrutacji.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przyjęcie na studia podyplomowe następuje w drodze wpisu na listę uczestników.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Odmowa przyjęcia na studia podyplomowe następuje w drodze decyzji. Od decyzji przysługuje odwołanie do rektora.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Decyzję w sprawie przyjęcia lub nieprzyjęcia na studia podyplomowe podejmuje kierownik.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kandydat na studia podyplomowe jest zobowiązany złożyć następujące dokumenty:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "ankietę osobową (formularz PODANIA SIR) – wydrukowaną z Systemu Internetowej Rekrutacji i podpisaną przez kandydata;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "kopię dyplomu ukończenia studiów wyższych – oryginał dyplomu należy przedstawić do wglądu kierownikowi lub osobie przez niego upoważnionej w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "oświadczenie dotyczące pokrycia kosztów kształcenia, w przypadku gdy koszty kształcenia pokrywa pracodawca;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "inne dokumenty, o ile są wskazane w zasadach rekrutacji lub w odrębnych przepisach.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Niedostarczenie w ustalonym terminie dokumentów, o których mowa w ust. 1 skutkuje niedopuszczeniem kandydata do dalszego postępowania rekrutacyjnego.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Opłaty związane z odbywaniem studiów podyplomowych",
+      "text": "",
+      "page": 10,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Studia podyplomowe są prowadzone na zasadach pełnej odpłatności.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wysokość opłat na studiach podyplomowych ustala rektor na podstawie kalkulacji kosztów kształcenia. Zasady opracowania kalkulacji kosztów kształcenia określają odrębne przepisy.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wysokość opłat jest podawana do wiadomości uczestników w sposób zwyczajowo przyjęty na Uczelni.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Opłata za studia podyplomowe jest wnoszona semestralnie w terminie 14 dni od dnia rozpoczęcia zajęć w danym semestrze.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Opłata jest zwracana w całości w przypadku niepodjęcia studiów podyplomowych lub rezygnacji kandydata złożonej przed rozpoczęciem zajęć.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "W przypadku rezygnacji złożonej w trakcie trwania zajęć uiszczona opłata podlega zwrotowi. Kwota zwrotu jest ustalana według zasady proporcjonalności łącznej liczby niezrealizowanych godzin zajęć do całkowitej liczby godzin zajęć określonej programem studiów - licząc od daty rezygnacji.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "7",
+          "title": "",
+          "text": "W przypadku konieczności ponownego udziału w zajęciach, których uczestnik nie zaliczył pobierana jest opłata ustalana według zasady proporcjonalności łącznej liczby godzin zajęć przewidzianych do ponownej realizacji do ogólnej liczby godzin zajęć określonej w programie studiów.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "8",
+          "title": "",
+          "text": "W przypadku konieczności realizacji wyznaczonych różnic programowych pobierana jest opłata ustalana według zasady proporcjonalności łącznej liczby godzin zajęć przewidzianych do realizacji do ogólnej liczby godzin zajęć określonej w programie studiów.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "9",
+          "title": "",
+          "text": "Wniosek o zwrot opłaty, o której mowa w ust. 5 i 6 składa się na piśmie do kierownika.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "10",
+          "title": "",
+          "text": "W szczególnie uzasadnionych przypadkach uczestnik może się ubiegać o zwolnienie w całości lub w części z opłaty za studia podyplomowe, a także o jej rozłożenie na raty, w szczególności gdy znalazł się w trudnej sytuacji materialnej.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "11",
+          "title": "",
+          "text": "Wniosek o zwolnienie z opłaty za studia podyplomowe lub jej rozłożenie na raty składa się do rektora, przy czym wymaga on zaopiniowania przez kierownika.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "12",
+          "title": "",
+          "text": "Wniosek o zwolnienie z opłaty za studia podyplomowe składa się w terminie 14 dni od dnia rozpoczęcia zajęć w danym semestrze.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "13",
+          "title": "",
+          "text": "Wnioski złożone po terminie, o którym mowa w ust. 12 pozostawia się bez rozpatrzenia.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Prawa i obowiązki uczestnika studiów podyplomowych",
+      "text": "",
+      "page": 11,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "Uczestnik ma prawo do:",
+        "page": 11,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zdobywania wiedzy, umiejętności i kompetencji społecznych, a także rozwijania własnych zainteresowań naukowych;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "korzystania ze zbiorów bibliotecznych (na zasadach określonych przez Bibliotekę PRz);",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "korzystania ze sprzętu komputerowego i laboratoryjnego poza zajęciami dydaktycznymi na zasadach ustalonych przez kierownika;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "wyrażania opinii o nauczycielach akademickich prowadzonych zajęciach na zasadach ustalonych na Uczelni;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "ochrony danych osobowych.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "17",
+        "title": "",
+        "text": "Uczestnik jest zobowiązany do:",
+        "page": 11,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "postępowania zgodnego z Regulaminem;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "przestrzegania przepisów obowiązujących na Uczelni;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "uczestniczenia w zajęciach dydaktycznych i organizacyjnych;",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "terminowego składania egzaminów i uzyskiwania zaliczeń, jak również wypełniania innych obowiązków określonych programem studiów;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "złożenia w terminie pracy końcowej i przystąpienia do egzaminu końcowego w wyznaczonym terminie, o ile takie formy przewidziano;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "terminowego wnoszenia na rzecz Uczelni obowiązkowych opłat za zajęcia dydaktyczne;",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "niezwłocznego powiadamiania kierownika o zmianie nazwiska, miejsca stałego zameldowania, adresu do korespondencji, numeru telefonu, adresu e-mail - w razie niewywiązania się z obowiązku pisma wysłane na nazwisko i ostatni podany adres uważa się za doręczone.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "18",
+        "title": "",
+        "text": "Prawa i obowiązki uczestnika wygasają z dniem ukończenia studiów podyplomowych lub ostatecznego skreślenia z listy uczestników.",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Warunki i tryb odbywania zajęć na studiach podyplomowych",
+      "text": "",
+      "page": 12,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "19",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Obecność na zajęciach jest obowiązkowa.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku usprawiedliwionej nieobecności na zajęciach sposób i termin uzupełnienia zajęć ustala nauczyciel akademicki prowadzący zajęcia.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W zajęciach mogą uczestniczyć asystenci osób z niepełnosprawnościami, w tym tłumacze języka migowego. Osoby pomagające uczestnikom z niepełnosprawnościami powinny posiadać zgodę kierownika na uczestniczenie w zajęciach.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W uzasadnionych przypadkach uczestnik, w szczególności będący osobą z niepełnosprawnościami, może za zgodą nauczyciela akademickiego prowadzącego zajęcia na użytek własny: nagrywać, robić zdjęcia, a także korzystać z innych urządzeń lub pomocy osób robiących notatki.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zaliczanie okresu studiów na studiach podyplomowych",
+      "text": "",
+      "page": 12,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "20",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Uczestnik jest rozliczany z postępów w nauce co semestr.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Szczegółowy zakres wymagań z poszczególnych zajęć ustala nauczyciel akademicki prowadzący zajęcia.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zaliczenie semestru potwierdza się odpowiednim wpisem w dokumentacji przebiegu studiów podyplomowych.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Przebieg studiów podyplomowych jest dokumentowany w:",
+          "page": 13,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "protokołach zaliczenia zajęć sporządzanych w postaci wydruków danych elektronicznych z USOS;",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "kartach okresowych osiągnięć studenta sporządzanych w postaci wydruków danych elektronicznych z USOS;",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "USOS.",
+            "page": 13,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "21",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Zaliczeniu podlegają wszystkie formy zajęć.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Terminy zaliczeń oraz egzaminów są ustalane przez nauczyciela akademickiego prowadzącego zajęcia w porozumieniu z uczestnikami.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Sposób ogłaszania wyników zaliczeń i egzaminów nauczyciel akademicki prowadzący zajęcia lub przeprowadzający egzamin ustala z uczestnikami.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Usprawiedliwiona nieobecność podczas zaliczenia lub egzaminu jest podstawą do ustalenia nowego terminu.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Skala ocen, średnia ocen",
+      "text": "",
+      "page": 13,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "22",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Przy egzaminach i zaliczeniach stosuje się następujące oceny oraz odpowiadające im oceny w systemie ECTS: bardzo dobry bdb 5,0 A (w systemie ECTS) plus dobry +db 4,5 B (w systemie ECTS) dobry db 4,0 C (w systemie ECTS) plus dostateczny +dst 3,5 D (w systemie ECTS) dostateczny dst 3,0 E (w systemie ECTS) niedostateczny ndst 2,0 F (w systemie ECTS)",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Powyższa skala ocen jest stosowana również przy ocenie pracy końcowej i przy egzaminie końcowym.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Ocena „niedostateczny” (ndst; 2,0; F) lub brak oceny oznacza niezaliczenie zajęć.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Ocenę średnią z okresu rozliczeniowego lub przebiegu studiów podyplomowych wyznacza się jako średnią ważoną ocen końcowych poszczególnych zajęć określoną wzorem: ∑ ∑ = i i i i i P O P wynik średni gdzie: Oi – ocena końcowa i-tych zajęć, Pi – punkty ECTS przyporządkowane do i-tych zajęć, i-te zajęcia.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Średnia ocen jest ustalana do trzech miejsc po przecinku z zaokrągleniem w górę.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Zaliczanie zajęć",
+      "text": "",
+      "page": 14,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "23",
+        "title": "",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Zaliczenia zajęć w semestrze i wpis do obowiązującej dokumentacji uczestnika dokonuje nauczyciel akademicki prowadzący zajęcia.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Zaliczenia zajęć odbywają się po zakończeniu zajęć, a przed upływem semestru.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Uczestnik ma obowiązek uzyskania zaliczeń ze wszystkich form danych zajęć przewidzianych w programie studiów w ustalonym terminie.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "24",
+        "title": "",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W ciągu 7 dni od dnia ogłoszenia wyników zaliczenia uczestnik, który zgłasza umotywowane zastrzeżenia co do bezstronności, formy, trybu lub przebiegu zaliczenia ma prawo złożyć wniosek do kierownika o przeprowadzenie zaliczenia komisyjnego.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisyjne zaliczenie odbywa się przed komisją w składzie: kierownik lub dziekan - przewodniczący komisji, nauczyciel akademicki prowadzący zajęcia oraz specjalista z zajęć objętych zaliczeniem lub zajęć pokrewnych.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisji nie może przewodniczyć osoba uprzednio przeprowadzająca zaliczenie.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Zaliczenie komisyjne odnotowywane jest w dokumentacji przebiegu studiów podyplomowych oddzielnym wpisem potwierdzanym przez przewodniczącego komisji.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Egzaminy",
+      "text": "",
+      "page": 14,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "25",
+        "title": "",
+        "text": "",
+        "page": 14,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Egzaminy odbywają się po zakończeniu zajęć, a przed upływem semestru.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Uczestnik ma obowiązek przystąpić do egzaminu w ustalonym terminie.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Warunkiem dopuszczenia do egzaminu z danych zajęć jest posiadanie zaliczeń ze wszystkich form danych zajęć.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Nieprzystąpienie do egzaminu z danych zajęć spowodowane niespełnieniem warunku z ust. 2 lub nieusprawiedliwioną nieobecnością jest równoznaczne z uzyskaniem oceny „niedostateczny” (ndst; 2,0).",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Za przeprowadzenie egzaminu i dokonanie wpisu do dokumentacji przebiegu studiów podyplomowych odpowiada nauczyciel akademicki prowadzący zajęcia.",
+          "page": 14,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "26",
+        "title": "",
+        "text": "",
+        "page": 15,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dla każdych zajęć jest wystawiana jedna ocena końcowa z zastosowaniem skali ocen, o której mowa w § 22 ust. 1, wpisywana do dokumentacji przebiegu studiów podyplomowych uczestnika, z wyłączeniem zaliczenia oraz egzaminu komisyjnego.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku uzyskania z egzaminu z danych zajęć oceny „niedostateczny” (ndst; 2,0) uczestnikowi przysługuje prawo do jednego egzaminu poprawkowego z każdych niezaliczonych zajęć w ustalonym terminie.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Uczestnik ma prawo wglądu do ocenionej pracy w obecności nauczyciela akademickiego prowadzącego zajęcia w terminie do 7 dni od daty ogłoszenia wyników. Nauczyciel akademicki prowadzący zajęcia ma obowiązek uzasadnienia wystawionej oceny.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "27",
+        "title": "",
+        "text": "",
+        "page": 15,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W ciągu 7 dni od dnia ogłoszenia wyników egzaminu uczestnik, który zgłasza umotywowane zastrzeżenia co do bezstronności, formy, trybu lub przebiegu egzaminu ma prawo złożyć wniosek do kierownika o przeprowadzenie egzaminu komisyjnego.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Egzamin komisyjny odbywa się przed komisją w składzie: kierownik lub dziekan - przewodniczący komisji, nauczyciel akademicki prowadzący zajęcia oraz specjalista z zajęć objętych egzaminem lub zajęć pokrewnych.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Komisji egzaminacyjnej nie może przewodniczyć osoba uprzednio egzaminująca.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Egzamin komisyjny jest odnotowywany w dokumentacji uczestnika oddzielnym wpisem potwierdzanym przez przewodniczącego.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "28",
+        "title": "",
+        "text": "",
+        "page": 15,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Warunkiem zaliczenia semestru i rejestracji na kolejny semestr jest uzyskanie wszystkich zaliczeń i zdanie wszystkich egzaminów przewidzianych programem studiów w danym semestrze.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku niespełnienia warunku określonego w ust. 1 kierownik podejmuje decyzję o skreśleniu z listy uczestników studiów podyplomowych.",
+          "page": 15,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Skreślenie z listy uczestników studiów podyplomowych",
+      "text": "",
+      "page": 15,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "29",
+        "title": "",
+        "text": "",
+        "page": 15,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Kierownik skreśla z listy uczestników w przypadku:",
+          "page": 15,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "rezygnacji ze studiów podyplomowych złożonej w formie pisemnej;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "niezaliczenia w terminie zajęć przewidzianych programem studiów;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "niewniesienia opłaty za studia podyplomowe w ustalonym terminie;",
+            "page": 15,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "niezłożenia pracy końcowej w terminie trzech miesięcy od zakończenia zajęć, jeżeli taka forma jest przewidziana w programie studiów;",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "nieprzystąpienia do egzaminu końcowego w wyznaczonym terminie, jeżeli taka forma jest przewidziana w programie studiów;",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "uzyskania negatywnej oceny pracy końcowej, jeżeli taka forma jest przewidziana w programie studiów;",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "uzyskania negatywnej oceny z egzaminu końcowego, jeżeli taka forma jest przewidziana w programie studiów.",
+            "page": 16,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Od decyzji kierownika w sprawie skreślenia z listy uczestników przysługuje odwołanie do prorektora ds. kształcenia.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Procedura skreślenia z listy uczestników rozpoczyna się od zawiadomienia uczestnika o zaistnieniu podstaw do skreślenia go z listy uczestników oraz wyznaczeniu terminu, w jakim uczestnik może złożyć wyjaśnienie o zaistniałej sytuacji.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Osoba skreślona z listy uczestników ma obowiązek rozliczyć się z Uczelnią, w szczególności uiścić zaległe opłaty.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Wznawianie studiów podyplomowych",
+      "text": "",
+      "page": 16,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "30",
+        "title": "",
+        "text": "",
+        "page": 16,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Osoba, która została skreślona z listy uczestników, może wznowić studia podyplomowe po przerwie nie dłuższej niż 2 lata, w przypadku realizacji kolejnego cyklu kształcenia danych studiów podyplomowych.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "O wznowienie studiów podyplomowych w kolejnej ich edycji może się ubiegać osoba, która je przerwała po zaliczeniu, co najmniej pierwszego semestru. Wznowienie studiów podyplomowych następuje od początku semestru.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Decyzję w sprawie wznowienia studiów podyplomowych podejmuje kierownik, który określa szczegółowe zasady realizacji różnic programowych oraz ustala wysokość opłaty za ich realizację.",
+          "page": 16,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Ukończenie studiów podyplomowych",
+      "text": "",
+      "page": 16,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "31",
+        "title": "",
+        "text": "Warunkiem ukończenia studiów podyplomowych jest spełnienie wszystkich wymagań określonych w programie studiów.",
+        "page": 16,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "32",
+        "title": "",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W przypadku, gdy program studiów przewiduje wykonanie przez uczestnika pracy końcowej, jej oceny dokonuje opiekun pracy oraz recenzent. Opiekuna pracy oraz recenzenta powołuje kierownik spośród nauczycieli akademickich posiadających co najmniej stopień doktora.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Ocenę końcową pracy ustala się jako średnią arytmetyczną pozytywnych ocen opiekuna pracy i recenzenta. Przy ustalaniu oceny z pracy końcowej stosuje się skalę określoną w § 22 ust. 1.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku uzyskania oceny niedostatecznej z pracy końcowej kierownik wyznacza nowy termin złożenia pracy.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Uczestnik jest zobowiązany do złożenia pracy końcowej w terminie trzech miesięcy od zakończenia zajęć.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "33",
+        "title": "",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W przypadku gdy program studiów przewiduje egzamin końcowy, odbywa się on przed komisją powoływaną przez kierownika.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Komisja składa się z przewodniczącego oraz dwóch członków.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Szczegółowe zasady przeprowadzania egzaminu końcowego określa kierownik i podaje do wiadomości uczestników, co najmniej dwa miesiące przed planowanym terminem egzaminu.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Termin egzaminu końcowego wyznacza kierownik w porozumieniu z uczestnikami.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku uzyskania z egzaminu końcowego oceny niedostatecznej uczestnikowi przysługuje prawo do powtórnego przystąpienia do tego egzaminu w ciągu miesiąca od daty złożenia pierwszego egzaminu.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Po uzyskaniu przez uczestnika pozytywnej oceny z egzaminu końcowego komisja ustala wynik końcowy studiów podyplomowych, zgodnie z zasadami określonymi w § 34.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "34",
+        "title": "",
+        "text": "",
+        "page": 17,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Absolwent studiów podyplomowych po uregulowaniu wszystkich zobowiązań wobec Uczelni otrzymuje świadectwo ukończenia studiów podyplomowych.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Ostateczny wynik ukończenia studiów podyplomowych, wpisywany na świadectwie ich ukończenia, ustala się na podstawie średniej ważonej ocen końcowych wszystkich zajęć objętych programem studiów.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku studiów podyplomowych, których program obejmował dodatkowo wykonanie pracy końcowej i/lub zdanie egzaminu końcowego, w ostatecznym wyniku uwzględnia się ocenę pracy końcowej i/lub ocenę z egzaminu końcowego, każdą z nich z wagą 0,1. Dla średniej obliczonej zgodnie z ust. 2 przyjmuje się wagę o takiej wartości, żeby suma wszystkich wag wynosiła 1.",
+          "page": 17,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Na świadectwie ukończenia studiów podyplomowych wpisuje się ostateczny wynik ustalony zgodnie z poniższą tabelą: dostateczny 3,0 przy wyniku 3,000 –3,399 plus dostateczny 3,5 przy wyniku 3,400 –3,799 dobry 4,0 przy wyniku 3,800 –4,199 plus dobry 4,5 przy wyniku 4,200 –4,599 bardzo dobry 5,0 przy wyniku 4,600 –5,000",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "35",
+        "title": "",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W przypadku gdy w ramach studiów podyplomowych przeprowadzane są egzaminy specjalistyczne kończące się uzyskiwaniem przez uczestników odpowiednich certyfikatów lub innych potwierdzeń uczestnictwa, w szczególności wydawanych przez instytucje zewnętrzne, komisję egzaminacyjną powołuje kierownik i pełni nadzór nad dokumentacją tych egzaminów.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Certyfikat lub inne potwierdzenie uczestnictwa, o którym mowa w ust. 1, mogą być wydane wyłącznie, w przypadku gdy instytucja lub osoba przeprowadzająca egzamin ma do tego niezbędne uprawnienia. Weryfikacji tych uprawnień dokonuje dziekan.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wydawanie innych dokumentów niż świadectwo ukończenia studiów podyplomowych, w szczególności certyfikatów lub zaświadczeń wymaga zgody rektora.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Zgodę, o której mowa w ust. 3 należy uzyskać przed uruchomieniem danej edycji studiów podyplomowych.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wniosek o wydanie zgody na wydanie dokumentów, o których mowa w ust. 3 wymaga pozytywnego zaopiniowania przez prorektora ds. kształcenia.",
+          "page": 18,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Dokumentacja przebiegu studiów podyplomowych",
+      "text": "",
+      "page": 18,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "36",
+        "title": "",
+        "text": "",
+        "page": 18,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dla każdego uczestnika zakłada się teczkę akt osobowych, w której gromadzi się następującą dokumentację:",
+          "page": 18,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "ankietę osobową (formularz PODANIA SIR) – wydrukowaną z Systemu Internetowej Rekrutacji na studia podyplomowe i podpisaną przez kandydata;",
+            "page": 18,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "poświadczoną (przez kierownika lub osobę przez niego upoważnioną) kopię dyplomu ukończenia studiów wyższych;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "wpis na listę uczestników;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "oświadczenie dotyczące pokrycia kosztów kształcenia, w przypadku gdy koszty kształcenia pokrywa pracodawca;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "karty okresowych osiągnięć;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "dokument potwierdzający odbycie praktyki, jeśli taka jest przewidziana programem studiów;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "decyzje dotyczące przebiegu studiów podyplomowych;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "protokół egzaminu końcowego, egzaminu na określone kwalifikacje lub uprawnienia;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "jeden egzemplarz pracy końcowej, jeżeli program studiów przewiduje wykonanie takiej pracy;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "kopię świadectwa ukończenia studiów podyplomowych;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "11",
+            "title": "",
+            "text": "potwierdzenie odbioru świadectwa ukończenia studiów podyplomowych;",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "12",
+            "title": "",
+            "text": "inne dokumenty, o ile są wymagane w trakcie realizacji studiów podyplomowych.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Dokumenty uczestników dotyczące odbywania przez nich studiów podyplomowych archiwizuje się zgodnie z zasadami obowiązującymi na Uczelni.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Znoszenie studiów podyplomowych",
+      "text": "",
+      "page": 19,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "37",
+        "title": "",
+        "text": "",
+        "page": 19,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Decyzję w sprawie zniesienia studiów podyplomowych podejmuje rektor na wniosek dziekana.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wniosek w sprawie zniesienia studiów podyplomowych zawiera:",
+          "page": 19,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "datę zniesienia studiów podyplomowych (rok akademicki);",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "zasady postepowania w stosunku do uczestników odbywających zajęcia w ramach znoszonych studiów podyplomowych.",
+            "page": 19,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku studiów podyplomowych, które nie zostały uruchomione w kolejnych 3 latach od ostatniego naboru dziekan jest zobowiązany wystąpić z wnioskiem do rektora o zniesienie danych studiów podyplomowych.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Przepisy końcowe",
+      "text": "",
+      "page": 19,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "38",
+        "title": "",
+        "text": "",
+        "page": 19,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "W sprawach dotyczących porządku i trybu odbywania studiów podyplomowych nieobjętych przepisami Regulaminu decyduje rektor.",
+          "page": 19,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W indywidualnych sprawach nieuregulowanych w Regulaminie dotyczących uczestników decyzję podejmuje kierownik.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Do spraw wszczętych, a niezakończonych przed wejściem w życie Regulaminu stosuje się dotychczasowe przepisy.",
+          "page": 20,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do Regulaminu studiów",
+   "page": 21,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podyplomowych na Politechnice Rzeszowskiej\n(zarządzenia nr 105/2021 Rektora PRz z dnia 8 listopada 2021 r.)\nJM Rektor Politechniki Rzeszowskiej\n………………………………………\nWniosek o powołanie kierownika studiów podyplomowych\nW związku z planowanym uruchomieniem od semestru……………….. roku akademickiego\n……………. pierwszej/kolejnej edycji studiów podyplomowych ……………………………..\nzwracam się z prośbą o powierzenie funkcji kierownika\nPani/Panu ………………………………………. od dnia …………………….. do końca\ntrwania tej edycji studiów podyplomowych w przypadku ich uruchomienia.\nKierując ww. studiami podyplomowymi Pani/Pan ………………………. będzie pełnił niżej\nwymienione obowiązki:",
+      "page": 21,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "………………………………………………………….;",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "………………………………………………………….;",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "………………………………………………………….;",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "……………………………………………………..…... W przypadku wyrażenia zgody na pełnienie funkcji kierownika studiów podyplomowych …………………. proszę o zapewnienie udzielenia niezbędnego upoważnienia do przetwarzania danych osobowych. …………………………………..……….. Dziekan Wydziału, data i podpis Decyzja Rektora: …………………………… Decyzję Rektora otrzymują: 1) Wnioskodawca, 2) Dział Spraw Osobowych, 3) Dział Planowania i Rozliczeń Dydaktycznych, 4) Inspektor Ochrony Danych Osobowych - celem zapewnienia niezbędnego upoważnienia do przetwarzania danych osobowych.",
+        "page": 21,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "akt/§1",
+   "segment": "akt",
+   "unit": "akt § 1",
+   "path": [],
+   "text": "Wprowadza się Regulamin studiów podyplomowych na Politechnice Rzeszowskiej im. Ignacego Łuksiewicza, stanowiący załącznik do niniejszego zarządzenia, określający organizację i tok studiów podyplomowych, obowiązki kierownika studiów podyplomowych oraz prawa i obowiązki uczestnika studiów podyplomowych, a także zasady ustalania programu studiów podyplomowych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§2",
+   "segment": "akt",
+   "unit": "akt § 2",
+   "path": [],
+   "text": "Traci moc zarządzenie:\n1) nr 55/2019 Rektora Politechniki Rzeszowskiej im. I. Łukasiewicza z dnia 20 listopada 2019 r. w sprawie zasad ustalania programu studiów podyplomowych;\n2) nr 56/2019 Rektora Politechniki Rzeszowskiej im. I. Łukasiewicza z dnia 20 listopada 2019 r. w sprawie Regulaminu studiów podyplomowych w Politechnice Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§3",
+   "segment": "akt",
+   "unit": "akt § 3",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "tekst1",
+   "segment": "",
+   "unit": "tekst 1",
+   "path": [],
+   "text": "Rektora PRz z dnia 8 listopada 2021 r.\nRegulamin studiów podyplomowych\nna Politechnice Rzeszowskiej im. Ignacego Łukasiewicza\nPrzepisy ogólne",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Regulamin studiów podyplomowych określa organizację i tok studiów podyplomowych, obowiązki kierownika studiów podyplomowych oraz prawa i obowiązki uczestnika studiów podyplomowych, a także zasady ustalania programu studiów podyplomowych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Regulamin obowiązuje wszystkich uczestników studiów podyplomowych, pracowników Uczelni, w tym w szczególności nauczycieli akademickich oraz inne osoby prowadzące zajęcia na studiach podyplomowych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Użyte w Regulaminie określenia oznaczają:\n1) Ustawa – ustawę z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce;\n2) Uczelnia/PRz – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;\n3) Statut – Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n4) Regulamin – niniejszy regulamin studiów podyplomowych;\n5) studia podyplomowe - formę kształcenia prowadzoną na Uczelni, na którą są przyjmowani kandydaci posiadający kwalifikację pełną co najmniej na poziomie 6 uzyskaną w systemie szkolnictwa wyższego i nauki, kończącą się uzyskaniem kwalifikacji cząstkowych na poziomie 6, 7 albo 8 PRK;\n6) kwalifikacje podyplomowe - osiągnięcie zakładanych efektów uczenia się na studiach podyplomowych, potwierdzone świadectwem;\n7) Polska Rama Kwalifikacji [PRK] – opis ośmiu wyodrębnionych poziomów kwalifikacji odpowiadających odpowiednim poziomom europejskich ram kwalifikacji, o których mowa w ustawie z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji, sformułowany za pomocą ogólnych charakterystyk efektów uczenia się dla kwalifikacji na poszczególnych poziomach, ujętych w kategoriach wiedzy, umiejętności i kompetencji społecznych;\n8) poziom 6, 7 albo 8 PRK – odpowiedni poziom Polskiej Ramy Kwalifikacji;\n9) efekty uczenia się – wiedzę, umiejętności oraz kompetencje społeczne nabyte w procesie uczenia się;\n10) punkty ECTS – punkty zdefiniowane w europejskim systemie akumulacji i transferu punktów zaliczeniowych (European Credit Transfer System) jako miara średniego nakładu pracy studenta, niezbędnego do uzyskania efektów uczenia się;\n11) weryfikacja efektów uczenia się – formalny proces sprawdzania wyników pracy i określania, czy i na jakim poziomie zostały osiągnięte zdefiniowane dla zajęć efekty uczenia się we wszystkich kategoriach (wiedzy, umiejętności, kompetencji społecznych);\n12) program studiów – opis określonych przez Uczelnię efektów uczenia się uwzględniający odpowiednio uniwersalne charakterystyki pierwszego lub drugiego stopnia oraz opis procesu prowadzącego do uzyskania efektów uczenia się, wraz z przypisaną do poszczególnych zajęć liczbą punktów ECTS;\n13) zajęcia lub grupa zajęć (przedmiot) – wyodrębniony element programu studiów, składający się co najmniej z jednej formy, któremu przypisane są efekty uczenia się oraz liczba punktów ECTS;\n14) nauczyciel akademicki – nauczyciel akademicki lub inna osoba prowadząca zajęcia w ramach studiów podyplomowych;\n15) kandydat – osoba ubiegająca się o przyjęcie na studia podyplomowe;\n16) uczestnik – osoba kształcąca się na studiach podyplomowych;\n17) kierownik – osoba powołana na kierownika studiów podyplomowych;\n18) USOS – Uniwersytecki System Obsługi Studiów – system informatyczny, za pomocą którego wspomagana jest obsługa przebiegu studiów podyplomowych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Celem studiów podyplomowych jest doskonalenie lub uzyskanie kwalifikacji cząstkowych na poziomie 6, 7 albo 8 PRK.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Uczestnikiem studiów podyplomowych może być osoba posiadająca kwalifikację pełną, co najmniej na poziomie 6 PRK uzyskaną w systemie szkolnictwa wyższego i nauki.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Studia podyplomowe na Uczelni są prowadzone przez wydziały zgodnie z wymogami przewidzianymi w Ustawie oraz w ustawie z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji a także zgodnie z przepisami wewnętrznymi obowiązującymi na Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Studia podyplomowe mogą być prowadzone wspólnie z innymi uczelniami.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Studia podyplomowe mogą być prowadzone we współpracy z podmiotami spoza Uczelni na podstawie zawartego porozumienia, zawierającego w szczególności:\n1) zasady rekrutacji;\n2) zasady prowadzenia studiów podyplomowych;\n3) warunki otrzymania świadectwa ukończenia studiów podyplomowych;\n4) sposób finansowania studiów oraz rozliczania kosztów i przychodów.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. Inicjatorem utworzenia studiów podyplomowych może być jednostka międzywydziałowa, wydział, katedra/zakład lub zespół kilku katedr/zakładów w ramach jednego lub kilku wydziałów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [],
+   "text": "7. Nadzór nad studiami podyplomowymi sprawuje dziekan właściwego wydziału, a w przypadku studiów podyplomowych prowadzonych wspólnie przez jednostki Uczelni dziekan wydziału, który występuje z wnioskiem do rektora o powołanie kierownika studiów podyplomowych.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Studia podyplomowe odbywają się w systemie semestralnym i trwają nie krócej niż dwa semestry.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Studia podyplomowe są realizowane zgodnie z programem studiów. Program studiów umożliwia uzyskanie co najmniej 30 punktów ECTS.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Organizacja roku akademickiego, w szczególności terminy rozpoczęcia i zakończenia semestrów studiów podyplomowych pokrywają się z terminami rozpoczęcia i zakończenia semestrów studiów wyższych prowadzonych na Uczelni.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Organizację zajęć dydaktycznych, w tym szczegółowy rozkład zajęć na studiach podyplomowych ustala kierownik lub osoba przez niego wskazana i podaje do wiadomości uczestników w formie elektronicznej, publikowanej na stronie internetowej Uczelni co najmniej 7 dni przed rozpoczęciem zajęć dydaktycznych.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. Zasady zmiany terminu odbywania zajęć dydaktycznych oraz ich realizowania w zastępstwie przez nauczycieli akademickich określają odrębne przepisy.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Zajęcia dydaktyczne na studiach podyplomowych mogą być prowadzone w języku obcym. Jeżeli program studiów podyplomowych przewiduje zajęcia dydaktyczne w języku obcym to weryfikacja efektów uczenia się, egzaminy końcowe oraz sprawdziany wiedzy i umiejętności powinny być prowadzone w języku obcym.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Za zgodą kierownika praca końcowa na studiach podyplomowych może być przygotowana w języku obcym.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Zajęcia dydaktyczne na studiach podyplomowych mogą być prowadzone także przy użyciu środków komunikacji elektronicznej na zasadach określonych w odrębnych przepisach.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Weryfikacja osiągniętych efektów uczenia się określonych w programie studiów podyplomowych, w szczególności zaliczenia zajęć i egzaminy kończące określone zajęcia w tym egzaminy końcowe mogą się odbywać poza siedzibą Uczelni lub poza jej filią przy użyciu środków komunikacji elektronicznej na zasadach określonych w odrębnych przepisach.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Obowiązki kierownika studiów podyplomowych"
+   ],
+   "text": "1. Kierownika studiów podyplomowych powołuje rektor na wniosek dziekana określając termin pełnienia przez niego funkcji. Uruchomienie każdej kolejnej edycji studiów podyplomowych wymaga odrębnego powołania. Wzór wniosku o powołanie kierownika określa załącznik nr 1 do Regulaminu.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Obowiązki kierownika studiów podyplomowych"
+   ],
+   "text": "2. Do obowiązków kierownika należy organizacja studiów podyplomowych i całościowy nadzór nad ich przebiegiem w szczególności:\n1) opracowanie programu studiów zgodnie z obowiązującymi przepisami;\n2) opracowanie kalkulacji kosztów kształcenia na studiach podyplomowych;\n3) przygotowanie wykazu kadry dydaktycznej proponowanej do realizacji poszczególnych przedmiotów;\n4) przygotowanie wykazu osób do obsługi administracyjnej studiów podyplomowych wraz z uzyskaniem dla tych osób niezbędnych upoważnień;\n5) organizacja i przeprowadzenie rekrutacji na studia podyplomowe;\n6) opracowanie szczegółowego harmonogramu zajęć, uwzględniającego poszczególne okresy zaliczeniowe (semestry);\n7) przygotowywanie merytorycznych treści na temat studiów podyplomowych zamieszczanych na stronie internetowej;\n8) nadzór nad obsługą administracyjną studiów podyplomowych, w szczególności kontrola prowadzonej dokumentacji studiów podyplomowych obejmująca ewidencję uczestników, teczki osobowe, protokoły zaliczenia zajęć i inne materiały dotyczące przebiegu studiów podyplomowych;\n9) nadzór nad właściwym przechowywaniem i przekazaniem do archiwum dokumentacji studiów podyplomowych;\n10) przeprowadzanie okresowych ankietyzacji i hospitacji prowadzonych zajęć.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Obowiązki kierownika studiów podyplomowych"
+   ],
+   "text": "3. Wykonanie obowiązków wymienionych w ust. 2 pkt 1-2 dziekan może powierzyć również osobie, która nie pełni funkcji kierownika.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "1. Studia są prowadzone na podstawie programu studiów.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "2. Program studiów określa:\n1) efekty uczenia się;\n2) opis procesu prowadzącego do uzyskania efektów uczenia się;\n3) liczbę punktów ECTS przypisaną do poszczególnych zajęć.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "3. Program studiów może określać zajęcia, w których udział i zaliczenie jest uwarunkowane wcześniejszym zaliczeniem odpowiednich zajęć.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "4. Jeżeli studia podyplomowe kończą się otrzymaniem przez uczestnika odpowiednich uprawnień zawodowych, program studiów powinien spełniać wszelkie wymagania zawarte w przepisach regulujących nadanie rzeczonych uprawnień.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "5. Dokument „Program studiów” jest przygotowywany i generowany z systemu KRK i obejmuje w szczególności:\n1) podstawowe informacje o studiach podyplomowych, w tym zasady rekrutacji;\n2) opis efektów uczenia się;\n3) plan studiów, w tym w szczególności jego parametry, metody weryfikacji efektów uczenia się oraz treści kształcenia.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust6",
+   "segment": "",
+   "unit": "§ 6 ust. 6",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "6. Zajęcia dydaktyczne są prowadzone w szczególności w formie: wykładu, ćwiczeń, laboratorium, projektu oraz seminarium.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust7",
+   "segment": "",
+   "unit": "§ 6 ust. 7",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "7. Dokumentem zawierającym szczegółowy opis zajęć jest „Karta zajęć”.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust8",
+   "segment": "",
+   "unit": "§ 6 ust. 8",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "8. Uchwałę w sprawie ustalenia programu studiów podejmuje Senat po zaopiniowaniu przez Senacką Komisję ds. Kształcenia.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust9",
+   "segment": "",
+   "unit": "§ 6 ust. 9",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "9. Wniosek o skierowanie programu studiów do zaopiniowania przez Senacką Komisję ds. Kształcenia składa dziekan do prorektora ds. kształcenia nie później niż na miesiąc przed planowanym terminem posiedzenia.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§6/ust10",
+   "segment": "",
+   "unit": "§ 6 ust. 10",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "10. Program studiów wraz z uchwałą Senatu w sprawie ustalenia programu studiów Uczelnia udostępnia w Biuletynie Informacji Publicznej nie później niż w terminie 14 dni od dnia jego przyjęcia.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "1. W celu doskonalenia ustalonych programów studiów można dokonać w nich zmian, nie później niż do dnia:\n1) 30 kwietnia w przypadku studiów podyplomowych rozpoczynających się od semestru zimowego;\n2) 30 listopada w przypadku studiów podyplomowych rozpoczynających się od semestru letniego.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "2. Po upływie terminu, o którym mowa w ust. 1 zmiany do programu studiów mogą zostać wprowadzone także, w przypadku gdy z inicjatywą tych zmian wystąpi podmiot zewnętrzny z zastrzeżeniem, że będzie możliwe spełnienie wymagań wskazanych w Regulaminie.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "3. Zmiana programu studiów nie może być wprowadzona w trakcie danego cyklu kształcenia.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [
+    "Program studiów"
+   ],
+   "text": "4. Do zmiany programu studiów przepisy § 6 ust. 8 - 10 stosuje się odpowiednio.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Tworzenie studiów podyplomowych"
+   ],
+   "text": "1. Rektor może utworzyć studia podyplomowe na wniosek dziekana.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Tworzenie studiów podyplomowych"
+   ],
+   "text": "2. Dziekan występuje z wnioskiem o utworzenie studiów podyplomowych zawierającym projekt programu studiów spełniający wymogi określone w Regulaminie.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Tworzenie studiów podyplomowych"
+   ],
+   "text": "3. Wniosek, o którym mowa w ust. 2 składa się nie później niż do dnia:\n1) 30 kwietnia w przypadku studiów podyplomowych rozpoczynających się od semestru zimowego;\n2) 30 listopada w przypadku studiów podyplomowych rozpoczynających się od semestru letniego.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Tworzenie studiów podyplomowych"
+   ],
+   "text": "4. Wnioski złożone po terminie określonym w ust. 3 pozostawia się bez rozpatrzenia, chyba że wystąpi potrzeba utworzenia studiów podyplomowych z inicjatywy podmiotów zewnętrznych z zastrzeżeniem, że będzie możliwe spełnienie wymagań wskazanych w Regulaminie.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Uruchomienie studiów podyplomowych"
+   ],
+   "text": "1. Uruchomienie pierwszej i kolejnej edycji studiów podyplomowych wymaga zgody rektora.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Uruchomienie studiów podyplomowych"
+   ],
+   "text": "2. Dziekan występuje z wnioskiem o uruchomienie pierwszej i kolejnej lub kolejnych edycji studiów podyplomowych zawierającym obowiązujący program studiów spełniający wymogi określone w Regulaminie, ramowy termin rozpoczęcia i zakończenia rekrutacji, oraz kalkulację kosztów kształcenia opracowaną na zasadach określonych w odrębnych przepisach.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Uruchomienie studiów podyplomowych"
+   ],
+   "text": "3. Wniosek, o którym mowa w ust. 2 składa się nie później niż na jeden miesiąc przed planowanym terminem rozpoczęcia rekrutacji.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust4",
+   "segment": "",
+   "unit": "§ 9 ust. 4",
+   "path": [
+    "Uruchomienie studiów podyplomowych"
+   ],
+   "text": "4. Wnioski złożone po terminie określonym odpowiednio w ust. 3 pozostawia się bez rozpatrzenia, chyba że wystąpi potrzeba uruchomienia studiów podyplomowych z inicjatywy podmiotów zewnętrznych.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§9/ust5",
+   "segment": "",
+   "unit": "§ 9 ust. 5",
+   "path": [
+    "Uruchomienie studiów podyplomowych"
+   ],
+   "text": "5. Zakończenie danej edycji studiów podyplomowych następuje z upływem trzech miesięcy od zakończenia zajęć przewidzianych w programie studiów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "1. Szczegółowe warunki i tryb rekrutacji, limit miejsc wraz ze wskazaniem minimalnej liczby osób warunkującej uruchomienie danej edycji studiów podyplomowych, wymagane dokumenty oraz miejsce ich złożenia, a także termin rozpoczęcia i zakończenia rekrutacji, ustala kierownik w porozumieniu z dziekanem.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "2. W terminie 7 dni od uzyskania zgody rektora na uruchomienie pierwszej albo kolejnej edycji studiów podyplomowych kierownik podaje do wiadomości publicznej informacje, o których mowa w ust. 1 oraz informację o wysokości opłat.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "3. W przypadku niewystarczającej liczby kandydatów, na wniosek kierownika prorektor ds. kształcenia może przedłużyć okres rekrutacji.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§11",
+   "segment": "",
+   "unit": "§ 11",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "Osoby niebędące obywatelami polskimi mogą odbywać i podejmować studia podyplomowe na warunkach określonych w ustawie.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "1. Rekrutacja na studia podyplomowe odbywa się w Systemie Internetowej Rekrutacji kandydatów „SIR” przez stronę internetową: www.prz.edu.pl.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "2. Rejestracja kandydata w SIR jest warunkiem przystąpienia do postępowania kwalifikacyjnego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "3. Rejestrację internetową uznaje się za dokonaną prawidłowo, w przypadku gdy zostaną wprowadzone przez kandydata wszystkie niezbędne i prawdziwe dane.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "4. Nie pobiera się opłaty rekrutacyjnej od kandydatów na studia podyplomowe.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "5. Rekrutacja odbywa się w terminach ustalonych przez kierownika jednak nie dłużej niż do dnia:\n1) 15 października w przypadku studiów podyplomowych rozpoczynających się od semestru zimowego;\n2) 15 marca w przypadku studiów podyplomowych rozpoczynających się od semestru letniego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "1. Przyjęcie na studia podyplomowe odbywa się w sposób wskazany w zasadach rekrutacji.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "2. Przyjęcie na studia podyplomowe następuje w drodze wpisu na listę uczestników.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§13/ust3",
+   "segment": "",
+   "unit": "§ 13 ust. 3",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "3. Odmowa przyjęcia na studia podyplomowe następuje w drodze decyzji. Od decyzji przysługuje odwołanie do rektora.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§13/ust4",
+   "segment": "",
+   "unit": "§ 13 ust. 4",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "4. Decyzję w sprawie przyjęcia lub nieprzyjęcia na studia podyplomowe podejmuje kierownik.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§14/ust1",
+   "segment": "",
+   "unit": "§ 14 ust. 1",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "1. Kandydat na studia podyplomowe jest zobowiązany złożyć następujące dokumenty:\n1) ankietę osobową (formularz PODANIA SIR) – wydrukowaną z Systemu Internetowej Rekrutacji i podpisaną przez kandydata;\n2) kopię dyplomu ukończenia studiów wyższych – oryginał dyplomu należy przedstawić do wglądu kierownikowi lub osobie przez niego upoważnionej w celu poświadczenia zgodności kopii składanego dokumentu z jego oryginałem;\n3) oświadczenie dotyczące pokrycia kosztów kształcenia, w przypadku gdy koszty kształcenia pokrywa pracodawca;\n4) inne dokumenty, o ile są wskazane w zasadach rekrutacji lub w odrębnych przepisach.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§14/ust2",
+   "segment": "",
+   "unit": "§ 14 ust. 2",
+   "path": [
+    "Rekrutacja i przyjęcie na studia podyplomowe"
+   ],
+   "text": "2. Niedostarczenie w ustalonym terminie dokumentów, o których mowa w ust. 1 skutkuje niedopuszczeniem kandydata do dalszego postępowania rekrutacyjnego.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust1",
+   "segment": "",
+   "unit": "§ 15 ust. 1",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "1. Studia podyplomowe są prowadzone na zasadach pełnej odpłatności.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust2",
+   "segment": "",
+   "unit": "§ 15 ust. 2",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "2. Wysokość opłat na studiach podyplomowych ustala rektor na podstawie kalkulacji kosztów kształcenia. Zasady opracowania kalkulacji kosztów kształcenia określają odrębne przepisy.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust3",
+   "segment": "",
+   "unit": "§ 15 ust. 3",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "3. Wysokość opłat jest podawana do wiadomości uczestników w sposób zwyczajowo przyjęty na Uczelni.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust4",
+   "segment": "",
+   "unit": "§ 15 ust. 4",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "4. Opłata za studia podyplomowe jest wnoszona semestralnie w terminie 14 dni od dnia rozpoczęcia zajęć w danym semestrze.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust5",
+   "segment": "",
+   "unit": "§ 15 ust. 5",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "5. Opłata jest zwracana w całości w przypadku niepodjęcia studiów podyplomowych lub rezygnacji kandydata złożonej przed rozpoczęciem zajęć.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust6",
+   "segment": "",
+   "unit": "§ 15 ust. 6",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "6. W przypadku rezygnacji złożonej w trakcie trwania zajęć uiszczona opłata podlega zwrotowi. Kwota zwrotu jest ustalana według zasady proporcjonalności łącznej liczby niezrealizowanych godzin zajęć do całkowitej liczby godzin zajęć określonej programem studiów - licząc od daty rezygnacji.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust7",
+   "segment": "",
+   "unit": "§ 15 ust. 7",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "7. W przypadku konieczności ponownego udziału w zajęciach, których uczestnik nie zaliczył pobierana jest opłata ustalana według zasady proporcjonalności łącznej liczby godzin zajęć przewidzianych do ponownej realizacji do ogólnej liczby godzin zajęć określonej w programie studiów.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§15/ust8",
+   "segment": "",
+   "unit": "§ 15 ust. 8",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "8. W przypadku konieczności realizacji wyznaczonych różnic programowych pobierana jest opłata ustalana według zasady proporcjonalności łącznej liczby godzin zajęć przewidzianych do realizacji do ogólnej liczby godzin zajęć określonej w programie studiów.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§15/ust9",
+   "segment": "",
+   "unit": "§ 15 ust. 9",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "9. Wniosek o zwrot opłaty, o której mowa w ust. 5 i 6 składa się na piśmie do kierownika.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§15/ust10",
+   "segment": "",
+   "unit": "§ 15 ust. 10",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "10. W szczególnie uzasadnionych przypadkach uczestnik może się ubiegać o zwolnienie w całości lub w części z opłaty za studia podyplomowe, a także o jej rozłożenie na raty, w szczególności gdy znalazł się w trudnej sytuacji materialnej.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§15/ust11",
+   "segment": "",
+   "unit": "§ 15 ust. 11",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "11. Wniosek o zwolnienie z opłaty za studia podyplomowe lub jej rozłożenie na raty składa się do rektora, przy czym wymaga on zaopiniowania przez kierownika.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§15/ust12",
+   "segment": "",
+   "unit": "§ 15 ust. 12",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "12. Wniosek o zwolnienie z opłaty za studia podyplomowe składa się w terminie 14 dni od dnia rozpoczęcia zajęć w danym semestrze.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§15/ust13",
+   "segment": "",
+   "unit": "§ 15 ust. 13",
+   "path": [
+    "Opłaty związane z odbywaniem studiów podyplomowych"
+   ],
+   "text": "13. Wnioski złożone po terminie, o którym mowa w ust. 12 pozostawia się bez rozpatrzenia.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§16",
+   "segment": "",
+   "unit": "§ 16",
+   "path": [
+    "Prawa i obowiązki uczestnika studiów podyplomowych"
+   ],
+   "text": "Uczestnik ma prawo do:\n1) zdobywania wiedzy, umiejętności i kompetencji społecznych, a także rozwijania własnych zainteresowań naukowych;\n2) korzystania ze zbiorów bibliotecznych (na zasadach określonych przez Bibliotekę PRz);\n3) korzystania ze sprzętu komputerowego i laboratoryjnego poza zajęciami dydaktycznymi na zasadach ustalonych przez kierownika;\n4) wyrażania opinii o nauczycielach akademickich prowadzonych zajęciach na zasadach ustalonych na Uczelni;\n5) ochrony danych osobowych.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§17",
+   "segment": "",
+   "unit": "§ 17",
+   "path": [
+    "Prawa i obowiązki uczestnika studiów podyplomowych"
+   ],
+   "text": "Uczestnik jest zobowiązany do:\n1) postępowania zgodnego z Regulaminem;\n2) przestrzegania przepisów obowiązujących na Uczelni;\n3) uczestniczenia w zajęciach dydaktycznych i organizacyjnych;\n4) terminowego składania egzaminów i uzyskiwania zaliczeń, jak również wypełniania innych obowiązków określonych programem studiów;\n5) złożenia w terminie pracy końcowej i przystąpienia do egzaminu końcowego w wyznaczonym terminie, o ile takie formy przewidziano;\n6) terminowego wnoszenia na rzecz Uczelni obowiązkowych opłat za zajęcia dydaktyczne;\n7) niezwłocznego powiadamiania kierownika o zmianie nazwiska, miejsca stałego zameldowania, adresu do korespondencji, numeru telefonu, adresu e-mail - w razie niewywiązania się z obowiązku pisma wysłane na nazwisko i ostatni podany adres uważa się za doręczone.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§18",
+   "segment": "",
+   "unit": "§ 18",
+   "path": [
+    "Prawa i obowiązki uczestnika studiów podyplomowych"
+   ],
+   "text": "Prawa i obowiązki uczestnika wygasają z dniem ukończenia studiów podyplomowych lub ostatecznego skreślenia z listy uczestników.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§19/ust1",
+   "segment": "",
+   "unit": "§ 19 ust. 1",
+   "path": [
+    "Warunki i tryb odbywania zajęć na studiach podyplomowych"
+   ],
+   "text": "1. Obecność na zajęciach jest obowiązkowa.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§19/ust2",
+   "segment": "",
+   "unit": "§ 19 ust. 2",
+   "path": [
+    "Warunki i tryb odbywania zajęć na studiach podyplomowych"
+   ],
+   "text": "2. W przypadku usprawiedliwionej nieobecności na zajęciach sposób i termin uzupełnienia zajęć ustala nauczyciel akademicki prowadzący zajęcia.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§19/ust3",
+   "segment": "",
+   "unit": "§ 19 ust. 3",
+   "path": [
+    "Warunki i tryb odbywania zajęć na studiach podyplomowych"
+   ],
+   "text": "3. W zajęciach mogą uczestniczyć asystenci osób z niepełnosprawnościami, w tym tłumacze języka migowego. Osoby pomagające uczestnikom z niepełnosprawnościami powinny posiadać zgodę kierownika na uczestniczenie w zajęciach.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§19/ust4",
+   "segment": "",
+   "unit": "§ 19 ust. 4",
+   "path": [
+    "Warunki i tryb odbywania zajęć na studiach podyplomowych"
+   ],
+   "text": "4. W uzasadnionych przypadkach uczestnik, w szczególności będący osobą z niepełnosprawnościami, może za zgodą nauczyciela akademickiego prowadzącego zajęcia na użytek własny: nagrywać, robić zdjęcia, a także korzystać z innych urządzeń lub pomocy osób robiących notatki.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§20/ust1",
+   "segment": "",
+   "unit": "§ 20 ust. 1",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "1. Uczestnik jest rozliczany z postępów w nauce co semestr.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§20/ust2",
+   "segment": "",
+   "unit": "§ 20 ust. 2",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "2. Szczegółowy zakres wymagań z poszczególnych zajęć ustala nauczyciel akademicki prowadzący zajęcia.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§20/ust3",
+   "segment": "",
+   "unit": "§ 20 ust. 3",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "3. Zaliczenie semestru potwierdza się odpowiednim wpisem w dokumentacji przebiegu studiów podyplomowych.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§20/ust4",
+   "segment": "",
+   "unit": "§ 20 ust. 4",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "4. Przebieg studiów podyplomowych jest dokumentowany w:\n1) protokołach zaliczenia zajęć sporządzanych w postaci wydruków danych elektronicznych z USOS;\n2) kartach okresowych osiągnięć studenta sporządzanych w postaci wydruków danych elektronicznych z USOS;\n3) USOS.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§21/ust1",
+   "segment": "",
+   "unit": "§ 21 ust. 1",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "1. Zaliczeniu podlegają wszystkie formy zajęć.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§21/ust2",
+   "segment": "",
+   "unit": "§ 21 ust. 2",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "2. Terminy zaliczeń oraz egzaminów są ustalane przez nauczyciela akademickiego prowadzącego zajęcia w porozumieniu z uczestnikami.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§21/ust3",
+   "segment": "",
+   "unit": "§ 21 ust. 3",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "3. Sposób ogłaszania wyników zaliczeń i egzaminów nauczyciel akademicki prowadzący zajęcia lub przeprowadzający egzamin ustala z uczestnikami.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§21/ust4",
+   "segment": "",
+   "unit": "§ 21 ust. 4",
+   "path": [
+    "Zaliczanie okresu studiów na studiach podyplomowych"
+   ],
+   "text": "4. Usprawiedliwiona nieobecność podczas zaliczenia lub egzaminu jest podstawą do ustalenia nowego terminu.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§22/ust1",
+   "segment": "",
+   "unit": "§ 22 ust. 1",
+   "path": [
+    "Skala ocen, średnia ocen"
+   ],
+   "text": "1. Przy egzaminach i zaliczeniach stosuje się następujące oceny oraz odpowiadające im oceny w systemie ECTS: bardzo dobry bdb 5,0 A (w systemie ECTS) plus dobry +db 4,5 B (w systemie ECTS) dobry db 4,0 C (w systemie ECTS) plus dostateczny +dst 3,5 D (w systemie ECTS) dostateczny dst 3,0 E (w systemie ECTS) niedostateczny ndst 2,0 F (w systemie ECTS)",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§22/ust2",
+   "segment": "",
+   "unit": "§ 22 ust. 2",
+   "path": [
+    "Skala ocen, średnia ocen"
+   ],
+   "text": "2. Powyższa skala ocen jest stosowana również przy ocenie pracy końcowej i przy egzaminie końcowym.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§22/ust3",
+   "segment": "",
+   "unit": "§ 22 ust. 3",
+   "path": [
+    "Skala ocen, średnia ocen"
+   ],
+   "text": "3. Ocena „niedostateczny” (ndst; 2,0; F) lub brak oceny oznacza niezaliczenie zajęć.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§22/ust4",
+   "segment": "",
+   "unit": "§ 22 ust. 4",
+   "path": [
+    "Skala ocen, średnia ocen"
+   ],
+   "text": "4. Ocenę średnią z okresu rozliczeniowego lub przebiegu studiów podyplomowych wyznacza się jako średnią ważoną ocen końcowych poszczególnych zajęć określoną wzorem: ∑ ∑ = i i i i i P O P wynik średni gdzie: Oi – ocena końcowa i-tych zajęć, Pi – punkty ECTS przyporządkowane do i-tych zajęć, i-te zajęcia.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§22/ust5",
+   "segment": "",
+   "unit": "§ 22 ust. 5",
+   "path": [
+    "Skala ocen, średnia ocen"
+   ],
+   "text": "5. Średnia ocen jest ustalana do trzech miejsc po przecinku z zaokrągleniem w górę.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§23/ust1",
+   "segment": "",
+   "unit": "§ 23 ust. 1",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "1. Zaliczenia zajęć w semestrze i wpis do obowiązującej dokumentacji uczestnika dokonuje nauczyciel akademicki prowadzący zajęcia.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§23/ust2",
+   "segment": "",
+   "unit": "§ 23 ust. 2",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "2. Zaliczenia zajęć odbywają się po zakończeniu zajęć, a przed upływem semestru.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§23/ust3",
+   "segment": "",
+   "unit": "§ 23 ust. 3",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "3. Uczestnik ma obowiązek uzyskania zaliczeń ze wszystkich form danych zajęć przewidzianych w programie studiów w ustalonym terminie.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§24/ust1",
+   "segment": "",
+   "unit": "§ 24 ust. 1",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "1. W ciągu 7 dni od dnia ogłoszenia wyników zaliczenia uczestnik, który zgłasza umotywowane zastrzeżenia co do bezstronności, formy, trybu lub przebiegu zaliczenia ma prawo złożyć wniosek do kierownika o przeprowadzenie zaliczenia komisyjnego.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§24/ust2",
+   "segment": "",
+   "unit": "§ 24 ust. 2",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "2. Komisyjne zaliczenie odbywa się przed komisją w składzie: kierownik lub dziekan - przewodniczący komisji, nauczyciel akademicki prowadzący zajęcia oraz specjalista z zajęć objętych zaliczeniem lub zajęć pokrewnych.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§24/ust3",
+   "segment": "",
+   "unit": "§ 24 ust. 3",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "3. Komisji nie może przewodniczyć osoba uprzednio przeprowadzająca zaliczenie.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§24/ust4",
+   "segment": "",
+   "unit": "§ 24 ust. 4",
+   "path": [
+    "Zaliczanie zajęć"
+   ],
+   "text": "4. Zaliczenie komisyjne odnotowywane jest w dokumentacji przebiegu studiów podyplomowych oddzielnym wpisem potwierdzanym przez przewodniczącego komisji.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§25/ust1",
+   "segment": "",
+   "unit": "§ 25 ust. 1",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "1. Egzaminy odbywają się po zakończeniu zajęć, a przed upływem semestru.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§25/ust2",
+   "segment": "",
+   "unit": "§ 25 ust. 2",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "2. Uczestnik ma obowiązek przystąpić do egzaminu w ustalonym terminie.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§25/ust3",
+   "segment": "",
+   "unit": "§ 25 ust. 3",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "3. Warunkiem dopuszczenia do egzaminu z danych zajęć jest posiadanie zaliczeń ze wszystkich form danych zajęć.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§25/ust4",
+   "segment": "",
+   "unit": "§ 25 ust. 4",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "4. Nieprzystąpienie do egzaminu z danych zajęć spowodowane niespełnieniem warunku z ust. 2 lub nieusprawiedliwioną nieobecnością jest równoznaczne z uzyskaniem oceny „niedostateczny” (ndst; 2,0).",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§25/ust5",
+   "segment": "",
+   "unit": "§ 25 ust. 5",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "5. Za przeprowadzenie egzaminu i dokonanie wpisu do dokumentacji przebiegu studiów podyplomowych odpowiada nauczyciel akademicki prowadzący zajęcia.",
+   "page": 14,
+   "note": ""
+  },
+  {
+   "id": "§26/ust1",
+   "segment": "",
+   "unit": "§ 26 ust. 1",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "1. Dla każdych zajęć jest wystawiana jedna ocena końcowa z zastosowaniem skali ocen, o której mowa w § 22 ust. 1, wpisywana do dokumentacji przebiegu studiów podyplomowych uczestnika, z wyłączeniem zaliczenia oraz egzaminu komisyjnego.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§26/ust2",
+   "segment": "",
+   "unit": "§ 26 ust. 2",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "2. W przypadku uzyskania z egzaminu z danych zajęć oceny „niedostateczny” (ndst; 2,0) uczestnikowi przysługuje prawo do jednego egzaminu poprawkowego z każdych niezaliczonych zajęć w ustalonym terminie.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§26/ust3",
+   "segment": "",
+   "unit": "§ 26 ust. 3",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "3. Uczestnik ma prawo wglądu do ocenionej pracy w obecności nauczyciela akademickiego prowadzącego zajęcia w terminie do 7 dni od daty ogłoszenia wyników. Nauczyciel akademicki prowadzący zajęcia ma obowiązek uzasadnienia wystawionej oceny.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§27/ust1",
+   "segment": "",
+   "unit": "§ 27 ust. 1",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "1. W ciągu 7 dni od dnia ogłoszenia wyników egzaminu uczestnik, który zgłasza umotywowane zastrzeżenia co do bezstronności, formy, trybu lub przebiegu egzaminu ma prawo złożyć wniosek do kierownika o przeprowadzenie egzaminu komisyjnego.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§27/ust2",
+   "segment": "",
+   "unit": "§ 27 ust. 2",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "2. Egzamin komisyjny odbywa się przed komisją w składzie: kierownik lub dziekan - przewodniczący komisji, nauczyciel akademicki prowadzący zajęcia oraz specjalista z zajęć objętych egzaminem lub zajęć pokrewnych.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§27/ust3",
+   "segment": "",
+   "unit": "§ 27 ust. 3",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "3. Komisji egzaminacyjnej nie może przewodniczyć osoba uprzednio egzaminująca.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§27/ust4",
+   "segment": "",
+   "unit": "§ 27 ust. 4",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "4. Egzamin komisyjny jest odnotowywany w dokumentacji uczestnika oddzielnym wpisem potwierdzanym przez przewodniczącego.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§28/ust1",
+   "segment": "",
+   "unit": "§ 28 ust. 1",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "1. Warunkiem zaliczenia semestru i rejestracji na kolejny semestr jest uzyskanie wszystkich zaliczeń i zdanie wszystkich egzaminów przewidzianych programem studiów w danym semestrze.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§28/ust2",
+   "segment": "",
+   "unit": "§ 28 ust. 2",
+   "path": [
+    "Egzaminy"
+   ],
+   "text": "2. W przypadku niespełnienia warunku określonego w ust. 1 kierownik podejmuje decyzję o skreśleniu z listy uczestników studiów podyplomowych.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§29/ust1",
+   "segment": "",
+   "unit": "§ 29 ust. 1",
+   "path": [
+    "Skreślenie z listy uczestników studiów podyplomowych"
+   ],
+   "text": "1. Kierownik skreśla z listy uczestników w przypadku:\n1) rezygnacji ze studiów podyplomowych złożonej w formie pisemnej;\n2) niezaliczenia w terminie zajęć przewidzianych programem studiów;\n3) niewniesienia opłaty za studia podyplomowe w ustalonym terminie;\n4) niezłożenia pracy końcowej w terminie trzech miesięcy od zakończenia zajęć, jeżeli taka forma jest przewidziana w programie studiów;\n5) nieprzystąpienia do egzaminu końcowego w wyznaczonym terminie, jeżeli taka forma jest przewidziana w programie studiów;\n6) uzyskania negatywnej oceny pracy końcowej, jeżeli taka forma jest przewidziana w programie studiów;\n7) uzyskania negatywnej oceny z egzaminu końcowego, jeżeli taka forma jest przewidziana w programie studiów.",
+   "page": 15,
+   "note": ""
+  },
+  {
+   "id": "§29/ust2",
+   "segment": "",
+   "unit": "§ 29 ust. 2",
+   "path": [
+    "Skreślenie z listy uczestników studiów podyplomowych"
+   ],
+   "text": "2. Od decyzji kierownika w sprawie skreślenia z listy uczestników przysługuje odwołanie do prorektora ds. kształcenia.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§29/ust3",
+   "segment": "",
+   "unit": "§ 29 ust. 3",
+   "path": [
+    "Skreślenie z listy uczestników studiów podyplomowych"
+   ],
+   "text": "3. Procedura skreślenia z listy uczestników rozpoczyna się od zawiadomienia uczestnika o zaistnieniu podstaw do skreślenia go z listy uczestników oraz wyznaczeniu terminu, w jakim uczestnik może złożyć wyjaśnienie o zaistniałej sytuacji.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§29/ust4",
+   "segment": "",
+   "unit": "§ 29 ust. 4",
+   "path": [
+    "Skreślenie z listy uczestników studiów podyplomowych"
+   ],
+   "text": "4. Osoba skreślona z listy uczestników ma obowiązek rozliczyć się z Uczelnią, w szczególności uiścić zaległe opłaty.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§30/ust1",
+   "segment": "",
+   "unit": "§ 30 ust. 1",
+   "path": [
+    "Wznawianie studiów podyplomowych"
+   ],
+   "text": "1. Osoba, która została skreślona z listy uczestników, może wznowić studia podyplomowe po przerwie nie dłuższej niż 2 lata, w przypadku realizacji kolejnego cyklu kształcenia danych studiów podyplomowych.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§30/ust2",
+   "segment": "",
+   "unit": "§ 30 ust. 2",
+   "path": [
+    "Wznawianie studiów podyplomowych"
+   ],
+   "text": "2. O wznowienie studiów podyplomowych w kolejnej ich edycji może się ubiegać osoba, która je przerwała po zaliczeniu, co najmniej pierwszego semestru. Wznowienie studiów podyplomowych następuje od początku semestru.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§30/ust3",
+   "segment": "",
+   "unit": "§ 30 ust. 3",
+   "path": [
+    "Wznawianie studiów podyplomowych"
+   ],
+   "text": "3. Decyzję w sprawie wznowienia studiów podyplomowych podejmuje kierownik, który określa szczegółowe zasady realizacji różnic programowych oraz ustala wysokość opłaty za ich realizację.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§31",
+   "segment": "",
+   "unit": "§ 31",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "Warunkiem ukończenia studiów podyplomowych jest spełnienie wszystkich wymagań określonych w programie studiów.",
+   "page": 16,
+   "note": ""
+  },
+  {
+   "id": "§32/ust1",
+   "segment": "",
+   "unit": "§ 32 ust. 1",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "1. W przypadku, gdy program studiów przewiduje wykonanie przez uczestnika pracy końcowej, jej oceny dokonuje opiekun pracy oraz recenzent. Opiekuna pracy oraz recenzenta powołuje kierownik spośród nauczycieli akademickich posiadających co najmniej stopień doktora.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§32/ust2",
+   "segment": "",
+   "unit": "§ 32 ust. 2",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "2. Ocenę końcową pracy ustala się jako średnią arytmetyczną pozytywnych ocen opiekuna pracy i recenzenta. Przy ustalaniu oceny z pracy końcowej stosuje się skalę określoną w § 22 ust. 1.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§32/ust3",
+   "segment": "",
+   "unit": "§ 32 ust. 3",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "3. W przypadku uzyskania oceny niedostatecznej z pracy końcowej kierownik wyznacza nowy termin złożenia pracy.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§32/ust4",
+   "segment": "",
+   "unit": "§ 32 ust. 4",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "4. Uczestnik jest zobowiązany do złożenia pracy końcowej w terminie trzech miesięcy od zakończenia zajęć.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§33/ust1",
+   "segment": "",
+   "unit": "§ 33 ust. 1",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "1. W przypadku gdy program studiów przewiduje egzamin końcowy, odbywa się on przed komisją powoływaną przez kierownika.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§33/ust2",
+   "segment": "",
+   "unit": "§ 33 ust. 2",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "2. Komisja składa się z przewodniczącego oraz dwóch członków.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§33/ust3",
+   "segment": "",
+   "unit": "§ 33 ust. 3",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "3. Szczegółowe zasady przeprowadzania egzaminu końcowego określa kierownik i podaje do wiadomości uczestników, co najmniej dwa miesiące przed planowanym terminem egzaminu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§33/ust4",
+   "segment": "",
+   "unit": "§ 33 ust. 4",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "4. Termin egzaminu końcowego wyznacza kierownik w porozumieniu z uczestnikami.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§33/ust5",
+   "segment": "",
+   "unit": "§ 33 ust. 5",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "5. W przypadku uzyskania z egzaminu końcowego oceny niedostatecznej uczestnikowi przysługuje prawo do powtórnego przystąpienia do tego egzaminu w ciągu miesiąca od daty złożenia pierwszego egzaminu.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§33/ust6",
+   "segment": "",
+   "unit": "§ 33 ust. 6",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "6. Po uzyskaniu przez uczestnika pozytywnej oceny z egzaminu końcowego komisja ustala wynik końcowy studiów podyplomowych, zgodnie z zasadami określonymi w § 34.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§34/ust1",
+   "segment": "",
+   "unit": "§ 34 ust. 1",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "1. Absolwent studiów podyplomowych po uregulowaniu wszystkich zobowiązań wobec Uczelni otrzymuje świadectwo ukończenia studiów podyplomowych.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§34/ust2",
+   "segment": "",
+   "unit": "§ 34 ust. 2",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "2. Ostateczny wynik ukończenia studiów podyplomowych, wpisywany na świadectwie ich ukończenia, ustala się na podstawie średniej ważonej ocen końcowych wszystkich zajęć objętych programem studiów.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§34/ust3",
+   "segment": "",
+   "unit": "§ 34 ust. 3",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "3. W przypadku studiów podyplomowych, których program obejmował dodatkowo wykonanie pracy końcowej i/lub zdanie egzaminu końcowego, w ostatecznym wyniku uwzględnia się ocenę pracy końcowej i/lub ocenę z egzaminu końcowego, każdą z nich z wagą 0,1. Dla średniej obliczonej zgodnie z ust. 2 przyjmuje się wagę o takiej wartości, żeby suma wszystkich wag wynosiła 1.",
+   "page": 17,
+   "note": ""
+  },
+  {
+   "id": "§34/ust4",
+   "segment": "",
+   "unit": "§ 34 ust. 4",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "4. Na świadectwie ukończenia studiów podyplomowych wpisuje się ostateczny wynik ustalony zgodnie z poniższą tabelą: dostateczny 3,0 przy wyniku 3,000 –3,399 plus dostateczny 3,5 przy wyniku 3,400 –3,799 dobry 4,0 przy wyniku 3,800 –4,199 plus dobry 4,5 przy wyniku 4,200 –4,599 bardzo dobry 5,0 przy wyniku 4,600 –5,000",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§35/ust1",
+   "segment": "",
+   "unit": "§ 35 ust. 1",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "1. W przypadku gdy w ramach studiów podyplomowych przeprowadzane są egzaminy specjalistyczne kończące się uzyskiwaniem przez uczestników odpowiednich certyfikatów lub innych potwierdzeń uczestnictwa, w szczególności wydawanych przez instytucje zewnętrzne, komisję egzaminacyjną powołuje kierownik i pełni nadzór nad dokumentacją tych egzaminów.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§35/ust2",
+   "segment": "",
+   "unit": "§ 35 ust. 2",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "2. Certyfikat lub inne potwierdzenie uczestnictwa, o którym mowa w ust. 1, mogą być wydane wyłącznie, w przypadku gdy instytucja lub osoba przeprowadzająca egzamin ma do tego niezbędne uprawnienia. Weryfikacji tych uprawnień dokonuje dziekan.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§35/ust3",
+   "segment": "",
+   "unit": "§ 35 ust. 3",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "3. Wydawanie innych dokumentów niż świadectwo ukończenia studiów podyplomowych, w szczególności certyfikatów lub zaświadczeń wymaga zgody rektora.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§35/ust4",
+   "segment": "",
+   "unit": "§ 35 ust. 4",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "4. Zgodę, o której mowa w ust. 3 należy uzyskać przed uruchomieniem danej edycji studiów podyplomowych.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§35/ust5",
+   "segment": "",
+   "unit": "§ 35 ust. 5",
+   "path": [
+    "Ukończenie studiów podyplomowych"
+   ],
+   "text": "5. Wniosek o wydanie zgody na wydanie dokumentów, o których mowa w ust. 3 wymaga pozytywnego zaopiniowania przez prorektora ds. kształcenia.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§36/ust1",
+   "segment": "",
+   "unit": "§ 36 ust. 1",
+   "path": [
+    "Dokumentacja przebiegu studiów podyplomowych"
+   ],
+   "text": "1. Dla każdego uczestnika zakłada się teczkę akt osobowych, w której gromadzi się następującą dokumentację:\n1) ankietę osobową (formularz PODANIA SIR) – wydrukowaną z Systemu Internetowej Rekrutacji na studia podyplomowe i podpisaną przez kandydata;\n2) poświadczoną (przez kierownika lub osobę przez niego upoważnioną) kopię dyplomu ukończenia studiów wyższych;\n3) wpis na listę uczestników;\n4) oświadczenie dotyczące pokrycia kosztów kształcenia, w przypadku gdy koszty kształcenia pokrywa pracodawca;\n5) karty okresowych osiągnięć;\n6) dokument potwierdzający odbycie praktyki, jeśli taka jest przewidziana programem studiów;\n7) decyzje dotyczące przebiegu studiów podyplomowych;\n8) protokół egzaminu końcowego, egzaminu na określone kwalifikacje lub uprawnienia;\n9) jeden egzemplarz pracy końcowej, jeżeli program studiów przewiduje wykonanie takiej pracy;\n10) kopię świadectwa ukończenia studiów podyplomowych;\n11) potwierdzenie odbioru świadectwa ukończenia studiów podyplomowych;\n12) inne dokumenty, o ile są wymagane w trakcie realizacji studiów podyplomowych.",
+   "page": 18,
+   "note": ""
+  },
+  {
+   "id": "§36/ust2",
+   "segment": "",
+   "unit": "§ 36 ust. 2",
+   "path": [
+    "Dokumentacja przebiegu studiów podyplomowych"
+   ],
+   "text": "2. Dokumenty uczestników dotyczące odbywania przez nich studiów podyplomowych archiwizuje się zgodnie z zasadami obowiązującymi na Uczelni.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§37/ust1",
+   "segment": "",
+   "unit": "§ 37 ust. 1",
+   "path": [
+    "Znoszenie studiów podyplomowych"
+   ],
+   "text": "1. Decyzję w sprawie zniesienia studiów podyplomowych podejmuje rektor na wniosek dziekana.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§37/ust2",
+   "segment": "",
+   "unit": "§ 37 ust. 2",
+   "path": [
+    "Znoszenie studiów podyplomowych"
+   ],
+   "text": "2. Wniosek w sprawie zniesienia studiów podyplomowych zawiera:\n1) datę zniesienia studiów podyplomowych (rok akademicki);\n2) zasady postepowania w stosunku do uczestników odbywających zajęcia w ramach znoszonych studiów podyplomowych.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§37/ust3",
+   "segment": "",
+   "unit": "§ 37 ust. 3",
+   "path": [
+    "Znoszenie studiów podyplomowych"
+   ],
+   "text": "3. W przypadku studiów podyplomowych, które nie zostały uruchomione w kolejnych 3 latach od ostatniego naboru dziekan jest zobowiązany wystąpić z wnioskiem do rektora o zniesienie danych studiów podyplomowych.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§38/ust1",
+   "segment": "",
+   "unit": "§ 38 ust. 1",
+   "path": [
+    "Przepisy końcowe"
+   ],
+   "text": "1. W sprawach dotyczących porządku i trybu odbywania studiów podyplomowych nieobjętych przepisami Regulaminu decyduje rektor.",
+   "page": 19,
+   "note": ""
+  },
+  {
+   "id": "§38/ust2",
+   "segment": "",
+   "unit": "§ 38 ust. 2",
+   "path": [
+    "Przepisy końcowe"
+   ],
+   "text": "2. W indywidualnych sprawach nieuregulowanych w Regulaminie dotyczących uczestników decyzję podejmuje kierownik.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "§38/ust3",
+   "segment": "",
+   "unit": "§ 38 ust. 3",
+   "path": [
+    "Przepisy końcowe"
+   ],
+   "text": "3. Do spraw wszczętych, a niezakończonych przed wejściem w życie Regulaminu stosuje się dotychczasowe przepisy.",
+   "page": 20,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do Regulaminu studiów"
+   ],
+   "text": "podyplomowych na Politechnice Rzeszowskiej\n(zarządzenia nr 105/2021 Rektora PRz z dnia 8 listopada 2021 r.)\nJM Rektor Politechniki Rzeszowskiej\n………………………………………\nWniosek o powołanie kierownika studiów podyplomowych\nW związku z planowanym uruchomieniem od semestru……………….. roku akademickiego\n……………. pierwszej/kolejnej edycji studiów podyplomowych ……………………………..\nzwracam się z prośbą o powierzenie funkcji kierownika\nPani/Panu ………………………………………. od dnia …………………….. do końca\ntrwania tej edycji studiów podyplomowych w przypadku ich uruchomienia.\nKierując ww. studiami podyplomowymi Pani/Pan ………………………. będzie pełnił niżej\nwymienione obowiązki:\n1) ………………………………………………………….;\n2) ………………………………………………………….;\n3) ………………………………………………………….;\n4) ……………………………………………………..…... W przypadku wyrażenia zgody na pełnienie funkcji kierownika studiów podyplomowych …………………. proszę o zapewnienie udzielenia niezbędnego upoważnienia do przetwarzania danych osobowych. …………………………………..……….. Dziekan Wydziału, data i podpis Decyzja Rektora: …………………………… Decyzję Rektora otrzymują: 1) Wnioskodawca, 2) Dział Spraw Osobowych, 3) Dział Planowania i Rozliczeń Dydaktycznych, 4) Inspektor Ochrony Danych Osobowych - celem zapewnienia niezbędnego upoważnienia do przetwarzania danych osobowych.",
+   "page": 21,
+   "note": ""
+  }
+ ]
+}

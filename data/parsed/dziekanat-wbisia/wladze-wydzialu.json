@@ -1,0 +1,86 @@
+{
+ "document": "dziekanat-wbisia/wladze-wydzialu",
+ "work": "dziekanat-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Władze wydziału",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DZIEKAN prof. dr hab. inż. Lech LICHOŁAI Budynek P, pok. 135 tel.: 17 865 15 67 Godziny przyjęć wtorek: 13:00 - 15:00 e-mail: Lech.Licholai@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: Lech.Licholai@prz.edu.pl: Prodziekan ds. Rozwoju dr hab. inż. Piotr NAZARKO, prof. Uczelni Budynek P, pok. 122 tel.: 17 743 24 04 Godziny przyjęć wtorek: 10:00 - 12:00 e-mail: pnazarko@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: Lech.Licholai@prz.edu.pl: Prodziekan ds. Kształcenia dla kierunków Budownictwo, Architektura oraz Transport dr inż. Marzena KŁOS, prof. Uczelni Budynek P, pok. 123 tel.: 17 865 17 54 Godziny przyjęć poniedziałek: 10:00 - 12:00 wtorek: 13:00 - 14:00 e-mail: marklos@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "e-mail: Lech.Licholai@prz.edu.pl: Prodziekan ds. Kształcenia dla kierunków Inżynieria Środowiska, Energetyka oraz Geodezja i Planowanie Przestrzenne dr inż. Krzysztof Boryczko Budynek P, pok. 124 tel.: 17 865 16 70 Godziny przyjęć poniedziałek: 9:00 - 10:30 wtorek: 10:30 - 12:00 e-mail: kb@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Władze wydziału\nDZIEKAN prof. dr hab. inż. Lech LICHOŁAI Budynek P, pok. 135 tel.: 17 865 15 67 Godziny przyjęć wtorek: 13:00 - 15:00 e-mail: Lech.Licholai@prz.edu.pl\ne-mail: Lech.Licholai@prz.edu.pl: Prodziekan ds. Rozwoju dr hab. inż. Piotr NAZARKO, prof. Uczelni Budynek P, pok. 122 tel.: 17 743 24 04 Godziny przyjęć wtorek: 10:00 - 12:00 e-mail: pnazarko@prz.edu.pl\ne-mail: Lech.Licholai@prz.edu.pl: Prodziekan ds. Kształcenia dla kierunków Budownictwo, Architektura oraz Transport dr inż. Marzena KŁOS, prof. Uczelni Budynek P, pok. 123 tel.: 17 865 17 54 Godziny przyjęć poniedziałek: 10:00 - 12:00 wtorek: 13:00 - 14:00 e-mail: marklos@prz.edu.pl\ne-mail: Lech.Licholai@prz.edu.pl: Prodziekan ds. Kształcenia dla kierunków Inżynieria Środowiska, Energetyka oraz Geodezja i Planowanie Przestrzenne dr inż. Krzysztof Boryczko Budynek P, pok. 124 tel.: 17 865 16 70 Godziny przyjęć poniedziałek: 9:00 - 10:30 wtorek: 10:30 - 12:00 e-mail: kb@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

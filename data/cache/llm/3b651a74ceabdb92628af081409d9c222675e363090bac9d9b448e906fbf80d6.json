@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzą dr inż. Andrzej Paszkiewicz i dr Strzałka?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr inż. Andrzej Paszkiewicz\"}, {\"co\": \"zajecia_osoby\", \"osoba\": \"dr Strzałka\"}]}", "prompt_tokens": 6055, "completion_tokens": 101, "finish_reason": "stop"}

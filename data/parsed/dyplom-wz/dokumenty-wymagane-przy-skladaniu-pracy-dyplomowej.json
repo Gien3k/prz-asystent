@@ -1,0 +1,146 @@
+{
+ "document": "dyplom-wz/dokumenty-wymagane-przy-skladaniu-pracy-dyplomowej",
+ "work": "dyplom-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty wymagane przy składaniu pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "red. Witold Mazur",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Raport z Antyplagiatu - wydrukowany i podpisany dostarcza promotor do dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa - w wersji elektronicznej w systemie APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Oświadczenie o samodzielnym wykonaniu pracy - w wersji elektronicznej w systemie APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosek o wydanie dyplomu – wydrukowany i podpisany student dostarcza do dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Karta obiegowa - wg zarządzenia nr 108/2021 Rektora PRz obowiązuje elektroniczna karta obiegowa (dotyczy tylko Biblioteki PRz). Elektroniczną obiegówkę wystawia pracownik dziekanatu, zaś student ma obowiązek zwrócić książki przed obroną. Proces można śledzić na stronie USOSWeb po zalogowaniu się (Zakładki: \"DLA WSZYSTKICH\" -> \"MOJE OBIEGÓWKI\").",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Po obronie pracy dyplomowej nie ma obowiązku zwrotu legitymacji studenckiej do dziekanatu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Legitymacja absolwentów studiów I stopnia zachowuje ważność do 31 października roku ukończenia studiów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Legitymacja absolwentów studiów II stopnia zachowuje ważność do dnia obrony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W dniu odbioru dyplomu absolwent ma możliwość złożenia Deklaracji przystąpienia do \"Badania losów zawodowych absolwentów Politechniki Rzeszowskiej\". (Zarządzenie nr 68/2021 Rektora PRz)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Dokumenty wymagane przy składaniu pracy dyplomowej\nred. Witold Mazur\nRaport z Antyplagiatu - wydrukowany i podpisany dostarcza promotor do dziekanatu.\nPraca dyplomowa - w wersji elektronicznej w systemie APD.\nOświadczenie o samodzielnym wykonaniu pracy - w wersji elektronicznej w systemie APD.\nWniosek o wydanie dyplomu – wydrukowany i podpisany student dostarcza do dziekanatu.\nKarta obiegowa - wg zarządzenia nr 108/2021 Rektora PRz obowiązuje elektroniczna karta obiegowa (dotyczy tylko Biblioteki PRz). Elektroniczną obiegówkę wystawia pracownik dziekanatu, zaś student ma obowiązek zwrócić książki przed obroną. Proces można śledzić na stronie USOSWeb po zalogowaniu się (Zakładki: \"DLA WSZYSTKICH\" -> \"MOJE OBIEGÓWKI\").\nPo obronie pracy dyplomowej nie ma obowiązku zwrotu legitymacji studenckiej do dziekanatu.\nLegitymacja absolwentów studiów I stopnia zachowuje ważność do 31 października roku ukończenia studiów.\nLegitymacja absolwentów studiów II stopnia zachowuje ważność do dnia obrony.\nW dniu odbioru dyplomu absolwent ma możliwość złożenia Deklaracji przystąpienia do \"Badania losów zawodowych absolwentów Politechniki Rzeszowskiej\". (Zarządzenie nr 68/2021 Rektora PRz)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

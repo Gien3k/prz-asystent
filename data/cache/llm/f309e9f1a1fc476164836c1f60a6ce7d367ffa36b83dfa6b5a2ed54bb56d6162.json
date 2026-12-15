@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Z których przedmiotów są egzaminy na 3. semestrze kierunku Informatyka na studiach stacjonarnych?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"egzaminy\", \"kierunek\": \"informatyki\", \"forma\": \"stacjonarne\", \"semestr\": 3}]}", "prompt_tokens": 7648, "completion_tokens": 99, "finish_reason": "stop"}

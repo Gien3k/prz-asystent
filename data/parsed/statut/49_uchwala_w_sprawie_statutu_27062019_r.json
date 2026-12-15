@@ -1,0 +1,94 @@
+{
+ "document": "statut/49_uchwala_w_sprawie_statutu_27062019_r",
+ "work": "statut",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Uchwała Nr 49/2019",
+    "Senatu Politechniki Rzeszowskiej im. Ignacego Łukasiewicza",
+    "z dnia 27 czerwca 2019 r.",
+    "w sprawie Statutu Politechniki Rzeszowskiej",
+    "Na podstawie art. 28 ust. 1 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie",
+    "wyższym i nauce (Dz. U. z 2018 r. poz. 1668, z późn. zm.) w związku z art. 227 ust. 1 pkt 1",
+    "z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2018 r. poz. 1669, z późn. zm.) Senat Politechniki Rzeszowskiej uchwala,",
+    "co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Senat uchwala Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do niniejszej uchwały.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Statut wchodzi w życie z dniem 1 października 2019 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Z dniem wejścia w życie Statutu o którym mowa w § 2 traci moc Statut Politechniki Rzeszowskiej uchwalony przez Senat uchwałą nr 52/2015 z dnia 25 czerwca 2015 r. z późn. zm. REKTOR Prof. dr hab. inż. Tadeusz Markowski",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Senat uchwala Statut Politechniki Rzeszowskiej im. Ignacego Łukasiewicza stanowiący załącznik do niniejszej uchwały.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Statut wchodzi w życie z dniem 1 października 2019 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Z dniem wejścia w życie Statutu o którym mowa w § 2 traci moc Statut Politechniki Rzeszowskiej uchwalony przez Senat uchwałą nr 52/2015 z dnia 25 czerwca 2015 r. z późn. zm. REKTOR Prof. dr hab. inż. Tadeusz Markowski",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

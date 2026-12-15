@@ -1,0 +1,1639 @@
+{
+ "document": "domy-studenckie/regulamin_domow_studenckich_z_dn_14092023r",
+ "work": "domy-studenckie",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "akt",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 67/2023",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 14 września 2023 r.",
+    "w sprawie Regulaminu domów studenckich Politechniki Rzeszowskiej",
+    "Na podstawie art. 95 ust. 2 ustawy z dnia 20 lipca 2018 r. Prawo o szkolnictwie",
+    "wyższym i nauce (Dz.U z 2023 r. poz. 742 z późn. zm.) zarządzam, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadzam jako obowiązujący Regulamin domów studenckich Politechniki Rzeszowskiej stanowiący załącznik do niniejszego zarządzenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Regulamin obowiązuje wszystkich mieszkańców domów studenckich Politechniki Rzeszowskiej, zamieszkujących w nich na stałe lub doraźnie oraz osoby czasowo przebywające na ich terenie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Traci moc Regulamin domów studenckich Politechniki Rzeszowskiej wprowadzony zarządzeniem nr 86/2022 Rektora PRz z dnia 27 września 2022 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie jednostki organizacyjne Uczelni.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "",
+   "heading": "Załącznik do zarządzenia nr 67/2023",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz z dnia 14 września 2023 r.\nREGULAMIN DOMÓW STUDENCKICH\nPOLITECHNIKI RZESZOWSKIEJ",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Regulamin domów studenckich Politechniki Rzeszowskiej określa ogólne zasady ich funkcjonowania, prawa i obowiązki mieszkańców oraz osób przebywających na terenie domów studenckich, a także administracji domu studenckiego.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Domy studenckie stanowią integralną część Uczelni, są miejscem zamieszkania, pracy indywidualnej i wypoczynku jej mieszkańców.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Dla zachowania właściwych form życia zbiorowego i zapewnienia w domu studenckim odpowiedniej atmosfery do nauki i wypoczynku wymagane jest bezwzględne przestrzeganie przez mieszkańców i osoby postronne przebywające na terenie domu studenckiego niniejszego Regulaminu oraz zarządzeń władz Uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Kierownik domów studenckich lub administrator domu studenckiego zobowiązany jest do wywieszenia w miejscu ogólnodostępnym oraz na stronie internetowej osiedla studenckiego pod adresem https://os.prz.edu.pl/ niniejszego Regulaminu w wersji polskiej oraz angielskiej i innych obowiązujących zarządzeń dotyczących funkcjonowania domów studenckich.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Użyte w niniejszym Regulaminie pojęcia oznaczają odpowiednio:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "litera",
+          "number": "a",
+          "title": "",
+          "text": "Uczelnia – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "b",
+          "title": "",
+          "text": "Rektor – Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "c",
+          "title": "",
+          "text": "Dom studencki – dom studencki Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "d",
+          "title": "",
+          "text": "Osiedle Studenckie – kampus Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "e",
+          "title": "",
+          "text": "Administracja – pracowników administracyjnych domów studenckich;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "f",
+          "title": "",
+          "text": "Kwestionariusz – formularz kwaterunkowy stanowiący załącznik nr 1 do niniejszego Regulaminu;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "g",
+          "title": "",
+          "text": "Umowa - umowę na zakwaterowanie studenta/doktoranta w domu studenckim, stanowiąca załącznik nr 2 lub umowę najmu miejsca / pokoju / segmentu mieszkalnego w domu studenckim, stanowiąca załącznik nr 3 do niniejszego Regulaminu;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "litera",
+          "number": "h",
+          "title": "",
+          "text": "Karta Mieszkańca – kartę mieszkańca domu studenckiego, będącą dokumentem poświadczającym fakt zamieszkania na terenie domu studenckiego, którą mieszkaniec otrzymuje w dniu zawarcia umowy na zakwaterowanie/najmu w domu studenckim.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Władze Uczelni wobec mieszkańców, organów Samorządu Studenckiego i organów Samorządu Doktorantów, w sprawach związanych z domem studenckim oraz Osiedlem Studenckim reprezentują odpowiednio administracja domu studenckiego oraz kierownik domów studenckich.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Administracja domu studenckiego, za pośrednictwem kierownika domów studenckich, informuje władze Uczelni o potrzebach zgłaszanych przez mieszkańców oraz realizuje zadania administracyjno-gospodarcze i wychowawcze Uczelni, stojąc na straży dyscypliny, porządku, poszanowania praw współżycia społecznego i przestrzegania niniejszego Regulaminu.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Prawo do zamieszkania na terenie domu studenckiego mają studenci i doktoranci Politechniki Rzeszowskiej im. Ignacego Łukasiewicza na zasadach określonych przez rektora lub osoby działające na podstawie upoważnienia rektora.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadku wolnych miejsc w domu studenckim dopuszcza się zakwaterowanie pracowników Uczelni i innych osób niż wymienione w ust.1, na odrębnych zasadach określonych przez rektora lub przez osoby działające na podstawie upoważnienia rektora.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kwaterowanie studentów/doktorantów Politechniki Rzeszowskiej i innych mieszkańców na dany rok akademicki odbywa się zgodnie z harmonogramem zatwierdzonym przez rektora lub osoby działające na podstawie upoważnienia rektora, w porozumieniu z Samorządem Studenckim i Samorządem Doktorantów.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zakwaterowanie pracownika Uczelni w domu studenckim odbywa się za zgodą rektora na pisemny wniosek pracownika. Okres zamieszkania pracownika w domu studenckim ustala rektor.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Podczas kwaterowania każdy mieszkaniec domu studenckiego zobowiązany jest do zapoznania się z postanowieniami niniejszego Regulaminu oraz świadomego wypełnienia i podpisania formularza kwaterunkowego, zawierającego dane niezbędne do zawarcia umowy na zakwaterowanie lub umowy najmu miejsca / pokoju / segmentu mieszkalnego w domu studenckim.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Pokoje/segmenty mieszkalne wraz z wyposażeniem są przekazywane protokolarnie ich mieszkańcom przez administrację domu studenckiego.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zmiany w wyposażeniu pokoi dopuszczalne są wyłącznie za zgodą administracji domu studenckiego.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Za zniszczenia i uszkodzenia na terenie domu studenckiego odpowiedzialność materialną ponoszą winni powstałych szkód lub mieszkańcy, których goście wyrządzili szkody.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Mieszkańcy domu studenckiego zobowiązani są do przestrzegania warunków umowy na zakwaterowanie w domu studenckim lub umowy najmu miejsca/pokoju/segmentu mieszkalnego w domu studenckim, w tym do regularnego uiszczania opłat za zamieszkanie, nie później niż do 15 dnia danego miesiąca lub w terminie wskazanym na fakturze Vat za najem miejsca / pokoju / segmentu mieszkalnego lub zużycie mediów.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zmiana miejsca zakwaterowania mieszkańca domu studenckiego wewnątrz danego domu studenckiego dopuszczalna jest wyłącznie za zgodą kierownika domów studenckich lub administracji domu studenckiego.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Kierownik domów studenckich lub administracja domu studenckiego, w uzasadnionych przypadkach ma prawo do zmiany miejsca zakwaterowania mieszkańców wewnątrz danego domu studenckiego.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "Zamiar wykwaterowania się z domu studenckiego przed upływem okresu/terminu zakwaterowania zawartego w umowie na zakwaterowanie lub przed upływem okresu najmu określonego w umowie najmu miejsca/pokoju/segmentu mieszkalnego w domu studenckim, mieszkaniec ma obowiązek zgłosić składając wypowiedzenie w formie pisemnej do administracji domu studenckiego, z co najmniej 2 - tygodniowym wyprzedzeniem.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "9",
+      "title": "",
+      "text": "",
+      "page": 5,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Mieszkaniec domu studenckiego może utracić prawo do zamieszkania oraz podlegać wykwaterowaniu, w przypadku:",
+        "page": 5,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zalegania z opłatą za zakwaterowanie za 2 miesiące;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "skreślenia z listy studentów/doktorantów;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "rozwiązania umowy o pracę z Uczelnią;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "rażącego naruszenia niniejszego Regulaminu;",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "gdy uzyskał miejsce w domu studenckim na podstawie nieprawdziwych danych,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "ustąpił swoje miejsce w domu studenckim innej osobie,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "narusza zasady określone w niniejszym Regulaminie,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "rażących naruszeń zasad współżycia społecznego, w szczególności narażania innych osób na szkodliwe i uciążliwe skutki swojego zachowania poprzez m.in. brak poszanowania ciszy w czasie nauki czy wypoczynku, brak obowiązku utrzymania czystości w pokoju lub segmencie czy zachowania naruszające tzw. dobre obyczaje,",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "gdy wystąpiły inne uzasadnione przyczyny.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Kierownik domów studenckich, w związku z sytuacją, o której mowa w ust.1, w sprawach dotyczących cudzoziemców – studentów/doktorantów PRz lub uczestników kursu języka polskiego, zobowiązany jest do niezwłocznego poinformowania na piśmie Prorektora ds. studenckich.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Pracownicy administracji domu studenckiego zobowiązani są do przekazywania za pośrednictwem kierownika domów studenckich pisemnej informacji do Prorektora ds. studenckich o opóźnieniu w uiszczaniu opłat za korzystanie z miejsca w domu studenckim przez cudzoziemców – studentów/doktorantów PRz lub uczestników kursu języka polskiego jeżeli jest ona dłuższa niż 1 miesiąc.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Mieszkaniec, który utracił prawo do zamieszkania w domu studenckim z przyczyn wskazanych w ust.1, zobowiązany jest dokonać wykwaterowania w terminie 3 dni od dnia wydania właściwej temu decyzji.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "10",
+      "title": "",
+      "text": "",
+      "page": 6,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Mieszkaniec domu studenckiego ma prawo do odpowiednich warunków zamieszkania w domu studenckim, w tym do:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zmiany pościeli co najmniej 1 raz w miesiącu,",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "korzystania ze wszystkich pomieszczeń i urządzeń domu studenckiego przeznaczonych do ogólnego użytku na zasadach określonych w Regulaminie domów studenckich, przez kierownika domów studenckich i administrację domu studenckiego,",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Mieszkańcy oraz osoby przebywające na terenie domu studenckiego mają obowiązek:",
+        "page": 6,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "przestrzegania zasad współżycia społecznego oraz przepisów porządkowych związanych z funkcjonowaniem domu studenckiego;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "przestrzegania Regulaminu domów studenckich, przepisów ppoż. i bhp oraz zarządzeń władz Uczelni;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "bieżącego segregowania uzyskiwanych / wytwarzanych odpadów zgodnie z obowiązującymi w Uczelni zasadami i wynoszenia ich do odpowiednio oznakowanych pojemników w wiatach śmietnikowych;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "dbania o mienie domu studenckiego, utrzymania porządku i czystości w pokojach mieszkalnych i pomieszczeniach ogólnego użytku oraz zgłaszania wszelkich zauważonych usterek technicznych w administracji lub u pracownika portierni domu studenckiego, którego zgłoszenie dotyczy;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "okazywania karty mieszkańca uprawnionym pracownikom administracji osiedla, portierowi oraz pracownikom ochrony;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "przestrzegania ciszy nocnej od godz. 2300 do 600;",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "przestrzegania Regulaminu korzystania z pralni w domach studenckich Politechniki Rzeszowskiej stanowiącego załącznik nr 4 do niniejszego Regulaminu.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Mieszkańcom oraz osobom przebywającym na terenie domu studenckiego zabrania się:",
+        "page": 7,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "samowolnego zakładania, przerabiania i naprawy instalacji elektrycznej, internetowej, telewizyjnej i telefonicznej oraz montowania innych urządzeń niebędących na wyposażeniu pokoju;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "samowolnego dorabiania kluczy oraz przerabiania zamków;",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "odstępowania lub samowolnej zmiany zajmowanego miejsca, odstępowania karty mieszkańca bądź legitymacji studenckiej osobom nieuprawnionym,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "wpuszczania na teren domu studenckiego osób nieuprawnionych,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "używania urządzeń nagłaśniających w sposób utrudniający innym mieszkańcom naukę lub wypoczynek,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "sprzedaży artykułów tytoniowych i alkoholu,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "posiadania, rozpowszechniania, sprzedaży oraz konsumowania środków odurzających i substancji psychotropowych w szczególności narkotyków,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "wynoszenia poza budynek przedmiotów stanowiących wyposażenie domu studenckiego,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "9",
+          "title": "",
+          "text": "organizowania w domu studenckim gier hazardowych,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "10",
+          "title": "",
+          "text": "posiadania broni palnej i pneumatycznej,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "11",
+          "title": "",
+          "text": "oklejania ścian, drzwi, mebli i innego wyposażenia domu studenckiego,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "12",
+          "title": "",
+          "text": "umieszczania ogłoszeń, napisów, druków, plakatów i informacji poza miejscami do tego przeznaczonymi oraz prowadzenia akwizycji lub roznoszenia ulotek reklamowych na terenie domu studenckiego bez zgody kierownika domów studenckich,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "13",
+          "title": "",
+          "text": "wyrzucania śmieci poza miejscami do tego przeznaczonymi,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "14",
+          "title": "",
+          "text": "wystawiania przedmiotów na parapetach zewnętrznych oraz wyrzucania śmieci, butelek i innych przedmiotów przez okno,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "15",
+          "title": "",
+          "text": "organizowania spotkań towarzyskich (imprez) w pomieszczeniach ogólnego użytku bez pisemnej zgody kierownika domów studenckich lub administracji domu studenckiego,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "16",
+          "title": "",
+          "text": "palenia e-papierosów i wyrobów tytoniowych na terenie całego domu studenckiego",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "17",
+          "title": "",
+          "text": "spożywania alkoholu,",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "18",
+          "title": "",
+          "text": "niszczenia wszelkiego rodzaju sprzętu i urządzeń w wyposażeniu domu studenckiego oraz ścian i elewacji budynków, znaków ewakuacyjnych, gaśnic i innego sprzętu ppoż.,",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "19",
+          "title": "",
+          "text": "udzielania noclegów w domu studenckim osobom postronnym bez uzgodnienia z administracją domu studenckiego; nie dostosowanie się do zakazu skutkuje opłatą w wysokości 200% opłaty za zakwaterowanie doraźne,",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "20",
+          "title": "",
+          "text": "posiadania oraz przetrzymywania zwierząt,",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "21",
+          "title": "",
+          "text": "trzymania pojazdów silnikowych, hulajnóg elektrycznych i rowerów w pokojach oraz pomieszczeniach ogólnego dostępu;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "22",
+          "title": "",
+          "text": "przechowywania w pokojach oraz pomieszczeniach ogólnego dostępu materiałów i substancji niebezpiecznych stanowiących zagrożenie dla zdrowia lub życia człowieka lub mających szkodliwy wpływ na środowisko naturalne;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "23",
+          "title": "",
+          "text": "użytkowania w pokojach/segmentach mieszkalnych oraz pomieszczeniach ogólnego dostępu prywatnego sprzętu i urządzeń małego AGD tj. kuchenek mikrofalowych, kuchenek elektrycznych, piekarników i grilli elektrycznych, frytkownic, opiekaczy, których użytkowanie może spowodować uszkodzenie, zniszczenie mebli będących na wyposażeniu pokoju/segmentu mieszkalnego oraz bezzasadną interwencję straży pożarnej poprzez uruchomienie systemu p.poż.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "24",
+          "title": "",
+          "text": "użytkowania przenośnych grzejników elektrycznych, wentylatorów, klimatyzatorów stacjonarnych oraz sprzętu komputerowego zużywającego ponadnormatywne zużycie energii elektrycznej, w tym drukarek 3D.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "11",
+      "title": "",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Przyjmowanie gości przez mieszkańców domu studenckiego może się odbywać w godzinach od 600 do 2300, przy zachowaniu następujących zasad:",
+        "page": 8,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "odwiedziny w pokoju/segmencie mieszkalnym mogą się odbywać wyłącznie za zgodą współmieszkańców;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "gość, na prośbę portiera lub pracownika administracji domu studenckiego zobowiązany jest okazać dokument tożsamości oraz podać informacje o tym, do kogo się udaje;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "gość jest zobowiązany do przestrzegania postanowień niniejszego Regulaminu;",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "mieszkaniec przyjmujący gościa jest zobowiązany do pouczenia go o zasadach przebywania na terenie domu studenckiego oraz ponosi odpowiedzialność za zachowanie gościa.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W uzasadnionych przypadkach administracja domu studenckiego lub portier może zezwolić na wizytę w innych godzinach niż wskazane w ust.1.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W godzinach od 2300 do 600, jak również w innych uzasadnionych przypadkach, drzwi wejściowe do domu studenckiego pozostają zamknięte, a możliwość wstępu ograniczona jest wyłącznie do mieszkańców domu studenckiego.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "W celu wejścia do domu studenckiego w godzinach nocnych, gdy drzwi wejściowe pozostają zamknięte, mieszkaniec domu studenckiego zobowiązany jest do użycia legitymacji studenckiej lub karty wstępu MiFare poprzez zbliżenie jej do kontrolera dostępu znajdującego przy drzwiach wejściowych do domu studenckiego.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "12",
+      "title": "",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kierownik domów studenckich i administracja domu studenckiego w obecności portiera lub innego mieszkańca domu studenckiego w uzasadnionych przypadkach ma prawo wstępu do pokoju / segmentu mieszkalnego bez względu na porę dnia i nocy.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadku zagrożenia porządku i bezpieczeństwa mieszkańców – kierownik domów studenckich, pracownik administracji domu studenckiego lub portier mają prawo wezwania odpowiednich służb porządkowych tj. ochrony lub Policji.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Prawo kontroli przestrzegania przez mieszkańców przepisów Regulaminu domów studenckich przysługuje również innym pracownikom Uczelni, upoważnionym przez rektora, za wcześniejszym powiadomieniem kierownika domów studenckich lub administracji domu studenckiego.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Administrator domu studenckiego, na podstawie §10 ust.2 pkt.4 niniejszego Regulaminu, ma prawo kontroli stanu czystości użytkowanych przez nich pokoi/segmentów mieszkalnych.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W razie awarii wywołującej szkodę lub grożącej powstaniem szkody w zajmowanym pokoju/segmencie mieszkalnym, mieszkaniec obowiązany jest do natychmiastowego udostępnienia uprawnionym osobom (tj. pracownikom obsługi technicznej i pionu technicznego Uczelni lub odpowiednim służbom publicznym) zajmowanych pomieszczeń w celu jej usunięcia. Jeżeli mieszkaniec pokoju/segmentu mieszkalnego jest nieobecny, a konieczne jest otwarcie zajmowanych pomieszczeń ze względu na usunięcie awarii lub stanu zagrożenia, można dokonać komisyjnego otwarcia tych pomieszczeń. Kierownik domów studenckich lub administracja domu studenckiego zobowiązany jest wówczas zabezpieczyć otwarte pomieszczenia i znajdujące się w nich rzeczy. Z czynności tych sporządzany jest protokół.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Mieszkaniec domu studenckiego obowiązany jest, na żądanie kierownika domów studenckich lub administracji domu studenckiego udostępniać zajmowane pomieszczenia w celu dokonania okresowych lub doraźnych przeglądów stanu technicznego zajmowanych pomieszczeń i instalacji, w tym obowiązkowych, wynikających z artykułu 62 ustawy o Prawie Budowlanym dotyczącym prawidłowości funkcjonowania instalacji kominowej, przeglądów kominiarskich.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "13",
+      "title": "",
+      "text": "Kierownik domów studenckich ma obowiązek występowania z wnioskiem do władz Uczelni o ukaranie mieszkańca za rażące naruszenie postanowień niniejszego Regulaminu.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "14",
+      "title": "",
+      "text": "Postanowienia niniejszego Regulaminu domów studenckich obowiązują zarówno w trakcie trwania roku akademickiego jak również w czasie wakacji, podczas których mogą być wprowadzone dodatkowe przepisy porządkowe.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "15",
+      "title": "",
+      "text": "Przepisy końcowe",
+      "page": 10,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Administracja domu studenckiego nie ponosi odpowiedzialności za prywatne rzeczy pozostawione w pokoju mieszkańca oraz w pomieszczeniach ogólnodostępnych.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Przez wykwaterowanie rozumie się: opuszczenie przydzielonego miejsca / pokoju / segmentu mieszkalnego, po uprzednim uregulowaniu wszystkich płatności, w tym również ewentualnych kosztów naprawy zniszczeń spowodowanych przez mieszkańca, pozostawieniu miejsca /pokoju/segmentu mieszkalnego w należytym stanie czystości i porządku tj. w stanie nie gorszym niż w dniu przyjęcia do użytkowania go przez mieszkańca, zabraniu wszystkich rzeczy osobistych mieszkańca, rozliczeniu się z magazynem (pobraną pościelą), oddaniu karty mieszkańca/karty gościa/karty Mifare i oddaniu klucza do pokoju w administracji domu studenckiego.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W sprawach nieuregulowanych przepisami niniejszego Regulaminu decyzję każdorazowo podejmuje Rektor.",
+        "page": 11,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "akt/§1",
+   "segment": "akt",
+   "unit": "akt § 1",
+   "path": [],
+   "text": "Wprowadzam jako obowiązujący Regulamin domów studenckich Politechniki Rzeszowskiej stanowiący załącznik do niniejszego zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§2",
+   "segment": "akt",
+   "unit": "akt § 2",
+   "path": [],
+   "text": "Regulamin obowiązuje wszystkich mieszkańców domów studenckich Politechniki Rzeszowskiej, zamieszkujących w nich na stałe lub doraźnie oraz osoby czasowo przebywające na ich terenie.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§3",
+   "segment": "akt",
+   "unit": "akt § 3",
+   "path": [],
+   "text": "Traci moc Regulamin domów studenckich Politechniki Rzeszowskiej wprowadzony zarządzeniem nr 86/2022 Rektora PRz z dnia 27 września 2022 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "akt/§4",
+   "segment": "akt",
+   "unit": "akt § 4",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "Wszystkie jednostki organizacyjne Uczelni.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "tekst1",
+   "segment": "",
+   "unit": "tekst 1",
+   "path": [],
+   "text": "Rektora PRz z dnia 14 września 2023 r.\nREGULAMIN DOMÓW STUDENCKICH\nPOLITECHNIKI RZESZOWSKIEJ",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Regulamin domów studenckich Politechniki Rzeszowskiej określa ogólne zasady ich funkcjonowania, prawa i obowiązki mieszkańców oraz osób przebywających na terenie domów studenckich, a także administracji domu studenckiego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Domy studenckie stanowią integralną część Uczelni, są miejscem zamieszkania, pracy indywidualnej i wypoczynku jej mieszkańców.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Dla zachowania właściwych form życia zbiorowego i zapewnienia w domu studenckim odpowiedniej atmosfery do nauki i wypoczynku wymagane jest bezwzględne przestrzeganie przez mieszkańców i osoby postronne przebywające na terenie domu studenckiego niniejszego Regulaminu oraz zarządzeń władz Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust4",
+   "segment": "",
+   "unit": "§ 1 ust. 4",
+   "path": [],
+   "text": "4. Kierownik domów studenckich lub administrator domu studenckiego zobowiązany jest do wywieszenia w miejscu ogólnodostępnym oraz na stronie internetowej osiedla studenckiego pod adresem https://os.prz.edu.pl/ niniejszego Regulaminu w wersji polskiej oraz angielskiej i innych obowiązujących zarządzeń dotyczących funkcjonowania domów studenckich.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1/ust5",
+   "segment": "",
+   "unit": "§ 1 ust. 5",
+   "path": [],
+   "text": "5. Użyte w niniejszym Regulaminie pojęcia oznaczają odpowiednio:\na) Uczelnia – Politechnikę Rzeszowską im. Ignacego Łukasiewicza;\nb) Rektor – Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\nc) Dom studencki – dom studencki Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\nd) Osiedle Studenckie – kampus Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\ne) Administracja – pracowników administracyjnych domów studenckich;\nf) Kwestionariusz – formularz kwaterunkowy stanowiący załącznik nr 1 do niniejszego Regulaminu;\ng) Umowa - umowę na zakwaterowanie studenta/doktoranta w domu studenckim, stanowiąca załącznik nr 2 lub umowę najmu miejsca / pokoju / segmentu mieszkalnego w domu studenckim, stanowiąca załącznik nr 3 do niniejszego Regulaminu;\nh) Karta Mieszkańca – kartę mieszkańca domu studenckiego, będącą dokumentem poświadczającym fakt zamieszkania na terenie domu studenckiego, którą mieszkaniec otrzymuje w dniu zawarcia umowy na zakwaterowanie/najmu w domu studenckim.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Władze Uczelni wobec mieszkańców, organów Samorządu Studenckiego i organów Samorządu Doktorantów, w sprawach związanych z domem studenckim oraz Osiedlem Studenckim reprezentują odpowiednio administracja domu studenckiego oraz kierownik domów studenckich.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Administracja domu studenckiego, za pośrednictwem kierownika domów studenckich, informuje władze Uczelni o potrzebach zgłaszanych przez mieszkańców oraz realizuje zadania administracyjno-gospodarcze i wychowawcze Uczelni, stojąc na straży dyscypliny, porządku, poszanowania praw współżycia społecznego i przestrzegania niniejszego Regulaminu.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Prawo do zamieszkania na terenie domu studenckiego mają studenci i doktoranci Politechniki Rzeszowskiej im. Ignacego Łukasiewicza na zasadach określonych przez rektora lub osoby działające na podstawie upoważnienia rektora.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. W przypadku wolnych miejsc w domu studenckim dopuszcza się zakwaterowanie pracowników Uczelni i innych osób niż wymienione w ust.1, na odrębnych zasadach określonych przez rektora lub przez osoby działające na podstawie upoważnienia rektora.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Kwaterowanie studentów/doktorantów Politechniki Rzeszowskiej i innych mieszkańców na dany rok akademicki odbywa się zgodnie z harmonogramem zatwierdzonym przez rektora lub osoby działające na podstawie upoważnienia rektora, w porozumieniu z Samorządem Studenckim i Samorządem Doktorantów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Zakwaterowanie pracownika Uczelni w domu studenckim odbywa się za zgodą rektora na pisemny wniosek pracownika. Okres zamieszkania pracownika w domu studenckim ustala rektor.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Podczas kwaterowania każdy mieszkaniec domu studenckiego zobowiązany jest do zapoznania się z postanowieniami niniejszego Regulaminu oraz świadomego wypełnienia i podpisania formularza kwaterunkowego, zawierającego dane niezbędne do zawarcia umowy na zakwaterowanie lub umowy najmu miejsca / pokoju / segmentu mieszkalnego w domu studenckim.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Pokoje/segmenty mieszkalne wraz z wyposażeniem są przekazywane protokolarnie ich mieszkańcom przez administrację domu studenckiego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. Zmiany w wyposażeniu pokoi dopuszczalne są wyłącznie za zgodą administracji domu studenckiego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. Za zniszczenia i uszkodzenia na terenie domu studenckiego odpowiedzialność materialną ponoszą winni powstałych szkód lub mieszkańcy, których goście wyrządzili szkody.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. Mieszkańcy domu studenckiego zobowiązani są do przestrzegania warunków umowy na zakwaterowanie w domu studenckim lub umowy najmu miejsca/pokoju/segmentu mieszkalnego w domu studenckim, w tym do regularnego uiszczania opłat za zamieszkanie, nie później niż do 15 dnia danego miesiąca lub w terminie wskazanym na fakturze Vat za najem miejsca / pokoju / segmentu mieszkalnego lub zużycie mediów.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. Zmiana miejsca zakwaterowania mieszkańca domu studenckiego wewnątrz danego domu studenckiego dopuszczalna jest wyłącznie za zgodą kierownika domów studenckich lub administracji domu studenckiego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [],
+   "text": "3. Kierownik domów studenckich lub administracja domu studenckiego, w uzasadnionych przypadkach ma prawo do zmiany miejsca zakwaterowania mieszkańców wewnątrz danego domu studenckiego.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8",
+   "segment": "",
+   "unit": "§ 8",
+   "path": [],
+   "text": "Zamiar wykwaterowania się z domu studenckiego przed upływem okresu/terminu zakwaterowania zawartego w umowie na zakwaterowanie lub przed upływem okresu najmu określonego w umowie najmu miejsca/pokoju/segmentu mieszkalnego w domu studenckim, mieszkaniec ma obowiązek zgłosić składając wypowiedzenie w formie pisemnej do administracji domu studenckiego, z co najmniej 2 - tygodniowym wyprzedzeniem.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [],
+   "text": "1. Mieszkaniec domu studenckiego może utracić prawo do zamieszkania oraz podlegać wykwaterowaniu, w przypadku:\n1) zalegania z opłatą za zakwaterowanie za 2 miesiące;\n2) skreślenia z listy studentów/doktorantów;\n3) rozwiązania umowy o pracę z Uczelnią;\n4) rażącego naruszenia niniejszego Regulaminu;\n5) gdy uzyskał miejsce w domu studenckim na podstawie nieprawdziwych danych,\n6) ustąpił swoje miejsce w domu studenckim innej osobie,\n7) narusza zasady określone w niniejszym Regulaminie,\n8) rażących naruszeń zasad współżycia społecznego, w szczególności narażania innych osób na szkodliwe i uciążliwe skutki swojego zachowania poprzez m.in. brak poszanowania ciszy w czasie nauki czy wypoczynku, brak obowiązku utrzymania czystości w pokoju lub segmencie czy zachowania naruszające tzw. dobre obyczaje,\n9) gdy wystąpiły inne uzasadnione przyczyny.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [],
+   "text": "2. Kierownik domów studenckich, w związku z sytuacją, o której mowa w ust.1, w sprawach dotyczących cudzoziemców – studentów/doktorantów PRz lub uczestników kursu języka polskiego, zobowiązany jest do niezwłocznego poinformowania na piśmie Prorektora ds. studenckich.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [],
+   "text": "3. Pracownicy administracji domu studenckiego zobowiązani są do przekazywania za pośrednictwem kierownika domów studenckich pisemnej informacji do Prorektora ds. studenckich o opóźnieniu w uiszczaniu opłat za korzystanie z miejsca w domu studenckim przez cudzoziemców – studentów/doktorantów PRz lub uczestników kursu języka polskiego jeżeli jest ona dłuższa niż 1 miesiąc.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust4",
+   "segment": "",
+   "unit": "§ 9 ust. 4",
+   "path": [],
+   "text": "4. Mieszkaniec, który utracił prawo do zamieszkania w domu studenckim z przyczyn wskazanych w ust.1, zobowiązany jest dokonać wykwaterowania w terminie 3 dni od dnia wydania właściwej temu decyzji.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [],
+   "text": "1. Mieszkaniec domu studenckiego ma prawo do odpowiednich warunków zamieszkania w domu studenckim, w tym do:\n1) zmiany pościeli co najmniej 1 raz w miesiącu,\n2) korzystania ze wszystkich pomieszczeń i urządzeń domu studenckiego przeznaczonych do ogólnego użytku na zasadach określonych w Regulaminie domów studenckich, przez kierownika domów studenckich i administrację domu studenckiego,",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [],
+   "text": "2. Mieszkańcy oraz osoby przebywające na terenie domu studenckiego mają obowiązek:\n1) przestrzegania zasad współżycia społecznego oraz przepisów porządkowych związanych z funkcjonowaniem domu studenckiego;\n2) przestrzegania Regulaminu domów studenckich, przepisów ppoż. i bhp oraz zarządzeń władz Uczelni;\n3) bieżącego segregowania uzyskiwanych / wytwarzanych odpadów zgodnie z obowiązującymi w Uczelni zasadami i wynoszenia ich do odpowiednio oznakowanych pojemników w wiatach śmietnikowych;\n4) dbania o mienie domu studenckiego, utrzymania porządku i czystości w pokojach mieszkalnych i pomieszczeniach ogólnego użytku oraz zgłaszania wszelkich zauważonych usterek technicznych w administracji lub u pracownika portierni domu studenckiego, którego zgłoszenie dotyczy;\n5) okazywania karty mieszkańca uprawnionym pracownikom administracji osiedla, portierowi oraz pracownikom ochrony;\n6) przestrzegania ciszy nocnej od godz. 2300 do 600;\n7) przestrzegania Regulaminu korzystania z pralni w domach studenckich Politechniki Rzeszowskiej stanowiącego załącznik nr 4 do niniejszego Regulaminu.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [],
+   "text": "3. Mieszkańcom oraz osobom przebywającym na terenie domu studenckiego zabrania się:\n1) samowolnego zakładania, przerabiania i naprawy instalacji elektrycznej, internetowej, telewizyjnej i telefonicznej oraz montowania innych urządzeń niebędących na wyposażeniu pokoju;\n2) samowolnego dorabiania kluczy oraz przerabiania zamków;\n3) odstępowania lub samowolnej zmiany zajmowanego miejsca, odstępowania karty mieszkańca bądź legitymacji studenckiej osobom nieuprawnionym,\n4) wpuszczania na teren domu studenckiego osób nieuprawnionych,\n5) używania urządzeń nagłaśniających w sposób utrudniający innym mieszkańcom naukę lub wypoczynek,\n6) sprzedaży artykułów tytoniowych i alkoholu,\n7) posiadania, rozpowszechniania, sprzedaży oraz konsumowania środków odurzających i substancji psychotropowych w szczególności narkotyków,\n8) wynoszenia poza budynek przedmiotów stanowiących wyposażenie domu studenckiego,\n9) organizowania w domu studenckim gier hazardowych,\n10) posiadania broni palnej i pneumatycznej,\n11) oklejania ścian, drzwi, mebli i innego wyposażenia domu studenckiego,\n12) umieszczania ogłoszeń, napisów, druków, plakatów i informacji poza miejscami do tego przeznaczonymi oraz prowadzenia akwizycji lub roznoszenia ulotek reklamowych na terenie domu studenckiego bez zgody kierownika domów studenckich,\n13) wyrzucania śmieci poza miejscami do tego przeznaczonymi,\n14) wystawiania przedmiotów na parapetach zewnętrznych oraz wyrzucania śmieci, butelek i innych przedmiotów przez okno,\n15) organizowania spotkań towarzyskich (imprez) w pomieszczeniach ogólnego użytku bez pisemnej zgody kierownika domów studenckich lub administracji domu studenckiego,\n16) palenia e-papierosów i wyrobów tytoniowych na terenie całego domu studenckiego\n17) spożywania alkoholu,\n18) niszczenia wszelkiego rodzaju sprzętu i urządzeń w wyposażeniu domu studenckiego oraz ścian i elewacji budynków, znaków ewakuacyjnych, gaśnic i innego sprzętu ppoż.,\n19) udzielania noclegów w domu studenckim osobom postronnym bez uzgodnienia z administracją domu studenckiego; nie dostosowanie się do zakazu skutkuje opłatą w wysokości 200% opłaty za zakwaterowanie doraźne,\n20) posiadania oraz przetrzymywania zwierząt,\n21) trzymania pojazdów silnikowych, hulajnóg elektrycznych i rowerów w pokojach oraz pomieszczeniach ogólnego dostępu;\n22) przechowywania w pokojach oraz pomieszczeniach ogólnego dostępu materiałów i substancji niebezpiecznych stanowiących zagrożenie dla zdrowia lub życia człowieka lub mających szkodliwy wpływ na środowisko naturalne;\n23) użytkowania w pokojach/segmentach mieszkalnych oraz pomieszczeniach ogólnego dostępu prywatnego sprzętu i urządzeń małego AGD tj. kuchenek mikrofalowych, kuchenek elektrycznych, piekarników i grilli elektrycznych, frytkownic, opiekaczy, których użytkowanie może spowodować uszkodzenie, zniszczenie mebli będących na wyposażeniu pokoju/segmentu mieszkalnego oraz bezzasadną interwencję straży pożarnej poprzez uruchomienie systemu p.poż.\n24) użytkowania przenośnych grzejników elektrycznych, wentylatorów, klimatyzatorów stacjonarnych oraz sprzętu komputerowego zużywającego ponadnormatywne zużycie energii elektrycznej, w tym drukarek 3D.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [],
+   "text": "1. Przyjmowanie gości przez mieszkańców domu studenckiego może się odbywać w godzinach od 600 do 2300, przy zachowaniu następujących zasad:\n1) odwiedziny w pokoju/segmencie mieszkalnym mogą się odbywać wyłącznie za zgodą współmieszkańców;\n2) gość, na prośbę portiera lub pracownika administracji domu studenckiego zobowiązany jest okazać dokument tożsamości oraz podać informacje o tym, do kogo się udaje;\n3) gość jest zobowiązany do przestrzegania postanowień niniejszego Regulaminu;\n4) mieszkaniec przyjmujący gościa jest zobowiązany do pouczenia go o zasadach przebywania na terenie domu studenckiego oraz ponosi odpowiedzialność za zachowanie gościa.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [],
+   "text": "2. W uzasadnionych przypadkach administracja domu studenckiego lub portier może zezwolić na wizytę w innych godzinach niż wskazane w ust.1.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [],
+   "text": "3. W godzinach od 2300 do 600, jak również w innych uzasadnionych przypadkach, drzwi wejściowe do domu studenckiego pozostają zamknięte, a możliwość wstępu ograniczona jest wyłącznie do mieszkańców domu studenckiego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§11/ust4",
+   "segment": "",
+   "unit": "§ 11 ust. 4",
+   "path": [],
+   "text": "4. W celu wejścia do domu studenckiego w godzinach nocnych, gdy drzwi wejściowe pozostają zamknięte, mieszkaniec domu studenckiego zobowiązany jest do użycia legitymacji studenckiej lub karty wstępu MiFare poprzez zbliżenie jej do kontrolera dostępu znajdującego przy drzwiach wejściowych do domu studenckiego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [],
+   "text": "1. Kierownik domów studenckich i administracja domu studenckiego w obecności portiera lub innego mieszkańca domu studenckiego w uzasadnionych przypadkach ma prawo wstępu do pokoju / segmentu mieszkalnego bez względu na porę dnia i nocy.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [],
+   "text": "2. W przypadku zagrożenia porządku i bezpieczeństwa mieszkańców – kierownik domów studenckich, pracownik administracji domu studenckiego lub portier mają prawo wezwania odpowiednich służb porządkowych tj. ochrony lub Policji.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [],
+   "text": "3. Prawo kontroli przestrzegania przez mieszkańców przepisów Regulaminu domów studenckich przysługuje również innym pracownikom Uczelni, upoważnionym przez rektora, za wcześniejszym powiadomieniem kierownika domów studenckich lub administracji domu studenckiego.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [],
+   "text": "4. Administrator domu studenckiego, na podstawie §10 ust.2 pkt.4 niniejszego Regulaminu, ma prawo kontroli stanu czystości użytkowanych przez nich pokoi/segmentów mieszkalnych.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [],
+   "text": "5. W razie awarii wywołującej szkodę lub grożącej powstaniem szkody w zajmowanym pokoju/segmencie mieszkalnym, mieszkaniec obowiązany jest do natychmiastowego udostępnienia uprawnionym osobom (tj. pracownikom obsługi technicznej i pionu technicznego Uczelni lub odpowiednim służbom publicznym) zajmowanych pomieszczeń w celu jej usunięcia. Jeżeli mieszkaniec pokoju/segmentu mieszkalnego jest nieobecny, a konieczne jest otwarcie zajmowanych pomieszczeń ze względu na usunięcie awarii lub stanu zagrożenia, można dokonać komisyjnego otwarcia tych pomieszczeń. Kierownik domów studenckich lub administracja domu studenckiego zobowiązany jest wówczas zabezpieczyć otwarte pomieszczenia i znajdujące się w nich rzeczy. Z czynności tych sporządzany jest protokół.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§12/ust6",
+   "segment": "",
+   "unit": "§ 12 ust. 6",
+   "path": [],
+   "text": "6. Mieszkaniec domu studenckiego obowiązany jest, na żądanie kierownika domów studenckich lub administracji domu studenckiego udostępniać zajmowane pomieszczenia w celu dokonania okresowych lub doraźnych przeglądów stanu technicznego zajmowanych pomieszczeń i instalacji, w tym obowiązkowych, wynikających z artykułu 62 ustawy o Prawie Budowlanym dotyczącym prawidłowości funkcjonowania instalacji kominowej, przeglądów kominiarskich.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§13",
+   "segment": "",
+   "unit": "§ 13",
+   "path": [],
+   "text": "Kierownik domów studenckich ma obowiązek występowania z wnioskiem do władz Uczelni o ukaranie mieszkańca za rażące naruszenie postanowień niniejszego Regulaminu.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§14",
+   "segment": "",
+   "unit": "§ 14",
+   "path": [],
+   "text": "Postanowienia niniejszego Regulaminu domów studenckich obowiązują zarówno w trakcie trwania roku akademickiego jak również w czasie wakacji, podczas których mogą być wprowadzone dodatkowe przepisy porządkowe.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15",
+   "segment": "",
+   "unit": "§ 15",
+   "path": [],
+   "text": "Przepisy końcowe",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust1",
+   "segment": "",
+   "unit": "§ 15 ust. 1",
+   "path": [],
+   "text": "1. Administracja domu studenckiego nie ponosi odpowiedzialności za prywatne rzeczy pozostawione w pokoju mieszkańca oraz w pomieszczeniach ogólnodostępnych.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust2",
+   "segment": "",
+   "unit": "§ 15 ust. 2",
+   "path": [],
+   "text": "2. Przez wykwaterowanie rozumie się: opuszczenie przydzielonego miejsca / pokoju / segmentu mieszkalnego, po uprzednim uregulowaniu wszystkich płatności, w tym również ewentualnych kosztów naprawy zniszczeń spowodowanych przez mieszkańca, pozostawieniu miejsca /pokoju/segmentu mieszkalnego w należytym stanie czystości i porządku tj. w stanie nie gorszym niż w dniu przyjęcia do użytkowania go przez mieszkańca, zabraniu wszystkich rzeczy osobistych mieszkańca, rozliczeniu się z magazynem (pobraną pościelą), oddaniu karty mieszkańca/karty gościa/karty Mifare i oddaniu klucza do pokoju w administracji domu studenckiego.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§15/ust3",
+   "segment": "",
+   "unit": "§ 15 ust. 3",
+   "path": [],
+   "text": "3. W sprawach nieuregulowanych przepisami niniejszego Regulaminu decyzję każdorazowo podejmuje Rektor.",
+   "page": 11,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,763 @@
+{
+ "document": "praktyki-weii/rpp_elektrotechnika",
+ "work": "praktyki-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechnika Rzeszowska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydział: Elektrotechniki i Informatyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kierunek: Elektrotechnika",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "RAMOWY PROGRAM",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "I. Cel i zakres praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Celem praktyki jest zapoznanie studenta z praktycznymi wykonaniami i zastosowaniami w przemyśle",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nowoczesnych urządzeń elektroenergetycznych. Zakres praktyki obejmuje również zapoznanie się",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z organizacją i profilem działalności zakładów przemysłowych, technikami produkcji i eksploatacji",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "urządzeń elektroenergetycznych, zastosowania nabytych umiejętności (analitycznych, projektowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i programistycznych); poznanie podstawowych metod, form oraz narzędzi pracy, organizacji i sposobu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "planowania pracy oraz prowadzenia dokumentacji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II. Ramowy program praktyki",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy i",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zarządzania stosowanymi w miejscu odbywania praktyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zgodnymi z aktualnym Kodeksem Pracy).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Elektrotechnika,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "występujące w miejscu odbywania praktyki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z dokumentacją techniczną urządzeń elektroenergetycznych i sposobami",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jej sporządzania,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się ze sposobami sporządzania dokumentacji,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– rozpoznawanie problemów związanych z eksploatacją urządzeń i aparatów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektroenergetycznych w obiektach przemysłowych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z typowymi awariami urządzeń elektroenergetycznych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i metodami ich usuwania,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z montażem urządzeń elektroenergetycznych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z możliwościami rozbudowy i modyfikacji urządzeń, systemów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i sieci elektroenergetycznych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z tendencjami rozwoju urządzeń elektroenergetycznych,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z techniką pomiarów stosowaną w elektroenergetyce,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z wymogami bezpieczeństwa przy produkcji lub eksploatacji urządzeń",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektroenergetycznych oraz ochrony przed porażeniem,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z oprogramowaniem stosowanym w elektroenergetyce,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z zabezpieczeniami stosowanymi w elektroenergetyce",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– poznanie procesów inwestycyjnych w elektroenergetyce,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się ze strukturą organizacyjną zakładu przemysłowego,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– zapoznanie się z nowoczesnymi sposobami przesyłu informacji i zarządzania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cel i program praktyki powinien pozwolić na praktyczną weryfikację wiedzy nabytej podczas studiów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oraz nabycie umiejętności pracy w zespole przy wykonywaniu zadań z dziedziny elektroenergetyki.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "EFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DLA ZAJĘĆ PRAKTYKA ZAWODOWA",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi używać języka specjalistycznego i porozumiewać się przy użyciu różnych form",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przekazu informacji ze specjalistami w zakresie elektrotechniki oraz z osobami spoza",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "grona specjalistów.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Ma umiejętność ukierunkowanego samokształcenia się, m.in. w celu podnoszenia",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kompetencji zawodowych.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi - przy formułowaniu i rozwiązywaniu zadań obejmujących projektowanie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elementów, urządzeń lub systemów elektrycznych - dostrzegać ich aspekty",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pozatechniczne, w tym aspekty środowiskowe, ekonomiczne i prawne.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Stosuje zasady bezpieczeństwa i higieny pracy w zakresie niezbędnym do pracy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w środowisku przemysłowym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Rozumie potrzebę uczenia się przez całe życie, potrafi inspirować i organizować proces",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uczenia się innych osób; zna możliwości podnoszenia kompetencji zawodowych,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osobistych i społecznych.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Rozumie pozatechniczne aspekty i skutki działalności inżyniera elektryka, w tym jej wpływ",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na środowisko i związaną z tym odpowiedzialność za podejmowane decyzje.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji; potrafi",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podporządkować się zasadom pracy w grupie w roli lidera i członka zespołu; jest",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odpowiedzialny za wspólnie realizowane zadania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Potrafi myśleć i działać w sposób przedsiębiorczy.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Ma świadomość społecznej roli absolwenta Politechniki Rzeszowskiej; rozumie potrzebę",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "formułowania i przekazywania społeczeństwu - m.in. poprzez środki masowego przekazu -",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacji i opinii dotyczących osiągnięć elektrotechniki oraz innych aspektów działalności",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "inżyniera elektryka; podejmuje starania, aby przekazać takie informacje i opinie w sposób",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "powszechnie zrozumiały.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– Rozumie potrzebę praktycznego stosowania nabytej wiedzy.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": ".........................................",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Data, Podpis Dyrektora Zakładu Pracy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub Osoby Upoważnionej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Politechnika Rzeszowska\nWydział: Elektrotechniki i Informatyki\nKierunek: Elektrotechnika\nRAMOWY PROGRAM\nPRAKTYKI KIERUNKOWEJ (ZAWODOWEJ)\nI. Cel i zakres praktyki\nCelem praktyki jest zapoznanie studenta z praktycznymi wykonaniami i zastosowaniami w przemyśle\nnowoczesnych urządzeń elektroenergetycznych. Zakres praktyki obejmuje również zapoznanie się\nz organizacją i profilem działalności zakładów przemysłowych, technikami produkcji i eksploatacji\nurządzeń elektroenergetycznych, zastosowania nabytych umiejętności (analitycznych, projektowych\ni programistycznych); poznanie podstawowych metod, form oraz narzędzi pracy, organizacji i sposobu\nplanowania pracy oraz prowadzenia dokumentacji.\nII. Ramowy program praktyki\n1. Zapoznanie z podstawowymi przepisami BHP, zasadami organizacji pracy i\nzarządzania stosowanymi w miejscu odbywania praktyki.\n2. Zapoznanie z prawami i obowiązkami pracownika wynikającymi z umowy o pracę\n(zgodnymi z aktualnym Kodeksem Pracy).\n3. Problemy inżynieryjno-techniczne związane z kierunkiem studiów Elektrotechnika,\nwystępujące w miejscu odbywania praktyki:\n– zapoznanie się z dokumentacją techniczną urządzeń elektroenergetycznych i sposobami\njej sporządzania,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "– zapoznanie się ze sposobami sporządzania dokumentacji,\n– rozpoznawanie problemów związanych z eksploatacją urządzeń i aparatów\nelektroenergetycznych w obiektach przemysłowych,\n– zapoznanie się z typowymi awariami urządzeń elektroenergetycznych\ni metodami ich usuwania,\n– zapoznanie się z montażem urządzeń elektroenergetycznych,\n– zapoznanie się z możliwościami rozbudowy i modyfikacji urządzeń, systemów\ni sieci elektroenergetycznych,\n– zapoznanie się z tendencjami rozwoju urządzeń elektroenergetycznych,\n– zapoznanie się z techniką pomiarów stosowaną w elektroenergetyce,\n– zapoznanie się z wymogami bezpieczeństwa przy produkcji lub eksploatacji urządzeń\nelektroenergetycznych oraz ochrony przed porażeniem,\n– zapoznanie się z oprogramowaniem stosowanym w elektroenergetyce,\n– zapoznanie się z zabezpieczeniami stosowanymi w elektroenergetyce\n– poznanie procesów inwestycyjnych w elektroenergetyce,\n– zapoznanie się ze strukturą organizacyjną zakładu przemysłowego,\n– zapoznanie się z nowoczesnymi sposobami przesyłu informacji i zarządzania.\nCel i program praktyki powinien pozwolić na praktyczną weryfikację wiedzy nabytej podczas studiów",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "oraz nabycie umiejętności pracy w zespole przy wykonywaniu zadań z dziedziny elektroenergetyki.\nEFEKTY KIERUNKOWE UCZENIA SIĘ OKREŚLONE W PROGRAMIE STUDIÓW\nDLA ZAJĘĆ PRAKTYKA ZAWODOWA\n– Potrafi używać języka specjalistycznego i porozumiewać się przy użyciu różnych form\nprzekazu informacji ze specjalistami w zakresie elektrotechniki oraz z osobami spoza\ngrona specjalistów.\n– Ma umiejętność ukierunkowanego samokształcenia się, m.in. w celu podnoszenia\nkompetencji zawodowych.\n– Potrafi - przy formułowaniu i rozwiązywaniu zadań obejmujących projektowanie\nelementów, urządzeń lub systemów elektrycznych - dostrzegać ich aspekty\npozatechniczne, w tym aspekty środowiskowe, ekonomiczne i prawne.\n– Stosuje zasady bezpieczeństwa i higieny pracy w zakresie niezbędnym do pracy\nw środowisku przemysłowym.\n– Rozumie potrzebę uczenia się przez całe życie, potrafi inspirować i organizować proces\nuczenia się innych osób; zna możliwości podnoszenia kompetencji zawodowych,\nosobistych i społecznych.\n– Rozumie pozatechniczne aspekty i skutki działalności inżyniera elektryka, w tym jej wpływ\nna środowisko i związaną z tym odpowiedzialność za podejmowane decyzje.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "– Jest odpowiedzialny za pracę własną i skutki podejmowanych decyzji; potrafi\npodporządkować się zasadom pracy w grupie w roli lidera i członka zespołu; jest\nodpowiedzialny za wspólnie realizowane zadania.\n– Potrafi myśleć i działać w sposób przedsiębiorczy.\n– Ma świadomość społecznej roli absolwenta Politechniki Rzeszowskiej; rozumie potrzebę\nformułowania i przekazywania społeczeństwu - m.in. poprzez środki masowego przekazu -\ninformacji i opinii dotyczących osiągnięć elektrotechniki oraz innych aspektów działalności\ninżyniera elektryka; podejmuje starania, aby przekazać takie informacje i opinie w sposób\npowszechnie zrozumiały.\n– Rozumie potrzebę praktycznego stosowania nabytej wiedzy.\n.........................................\nData, Podpis Dyrektora Zakładu Pracy\nlub Osoby Upoważnionej",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma kolega na 1. semestrze studiów na kierunku Inżynieria wzornictwa przemysłowego?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"kolega\", \"kierunek\": \"inżynierii wzornictwa przemysłowego\", \"semestr\": 1}]}", "prompt_tokens": 7039, "completion_tokens": 119, "finish_reason": "stop"}

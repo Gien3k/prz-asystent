@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia są na 3. semestrze kierunku Informatyka na Wydziale Elektrotechniki i Informatyki w Stalowej Woli?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"kierunek\": \"informatyki\", \"wydzial\": \"WEiI w Stalowej Woli\"}]}", "prompt_tokens": 7605, "completion_tokens": 101, "finish_reason": "stop"}

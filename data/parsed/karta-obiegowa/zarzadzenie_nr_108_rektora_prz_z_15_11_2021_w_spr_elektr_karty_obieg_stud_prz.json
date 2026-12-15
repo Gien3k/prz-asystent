@@ -1,0 +1,288 @@
+{
+ "document": "karta-obiegowa/zarzadzenie_nr_108_rektora_prz_z_15_11_2021_w_spr_elektr_karty_obieg_stud_prz",
+ "work": "karta-obiegowa",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE NR 108/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. I. ŁUKASIEWICZA",
+    "z dnia 17 listopada 2021 r.",
+    "w sprawie elektronicznej karty obiegowej dla studentów Politechniki Rzeszowskiej.",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2021 r. poz. 478 z późn. zm.) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Elektroniczna karta obiegowa jest dokumentem potwierdzającym uregulowanie zobowiązań studenta lub absolwenta wobec Politechniki Rzeszowskiej z tytułu korzystania z usług świadczonych przez Bibliotekę Politechniki Rzeszowskiej.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Proces składania i archiwizacji elektronicznych kart obiegowych odbywa się przez system USOSweb.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Instrukcje dla osób potwierdzających brak zobowiązań studentów lub absolwentów oraz dziekanatów są dostępne pod adresem:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "https://usos.prz.edu.pl/instrukcja_udzielania_odpowiedzi_na_pytania_obiegowki.pdf,",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "https://usos.prz.edu.pl/instrukcja_wydawania_obiegowki_przez_pracownikow_dzieka natow.pdf.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Fakt uregulowania zobowiązań studenta lub absolwenta, o których mowa w §1 ust. 1 potwierdza pracownik Biblioteki.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Potwierdzona karta obiegowa ma status „Aktywna (wypełniona)”.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Status karty „Aktywna (wypełniona)”:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "w przypadku studentów jest wymagany najpóźniej na trzy dni robocze przed wyznaczonym terminem egzaminu dyplomowego;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "w przypadku absolwentów i osób skreślonych z listy studentów odpowiednio najpóźniej w dniu odbioru dyplomu albo skreślenia z listy studentów (ostatecznego).",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Traci moc zarządzenie nr 38/2020 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 18 maja 2020 r. w sprawie wprowadzenia elektronicznej karty obiegowej dla studentów Politechniki Rzeszowskiej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Elektroniczna karta obiegowa jest dokumentem potwierdzającym uregulowanie zobowiązań studenta lub absolwenta wobec Politechniki Rzeszowskiej z tytułu korzystania z usług świadczonych przez Bibliotekę Politechniki Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Proces składania i archiwizacji elektronicznych kart obiegowych odbywa się przez system USOSweb.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Instrukcje dla osób potwierdzających brak zobowiązań studentów lub absolwentów oraz dziekanatów są dostępne pod adresem:\n1) https://usos.prz.edu.pl/instrukcja_udzielania_odpowiedzi_na_pytania_obiegowki.pdf,\n2) https://usos.prz.edu.pl/instrukcja_wydawania_obiegowki_przez_pracownikow_dzieka natow.pdf.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Fakt uregulowania zobowiązań studenta lub absolwenta, o których mowa w §1 ust. 1 potwierdza pracownik Biblioteki.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Potwierdzona karta obiegowa ma status „Aktywna (wypełniona)”.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Status karty „Aktywna (wypełniona)”:\n1) w przypadku studentów jest wymagany najpóźniej na trzy dni robocze przed wyznaczonym terminem egzaminu dyplomowego;\n2) w przypadku absolwentów i osób skreślonych z listy studentów odpowiednio najpóźniej w dniu odbioru dyplomu albo skreślenia z listy studentów (ostatecznego).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "Traci moc zarządzenie nr 38/2020 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 18 maja 2020 r. w sprawie wprowadzenia elektronicznej karty obiegowej dla studentów Politechniki Rzeszowskiej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni.",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

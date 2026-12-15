@@ -1,0 +1,2542 @@
+{
+ "document": "biblioteka/regulamin_cib-1",
+ "work": "biblioteka",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Regulamin korzystania ze zbiorów i usług",
+    "Centrum Informacyjno-Bibliotecznego"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "rozdzial",
+      "number": "1",
+      "title": "Postanowienia ogólne",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "1",
+        "title": "",
+        "text": "",
+        "page": 1,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Niniejszy Regulamin określa zasady udostępniania zbiorów i świadczenia innych usług przez Centrum Informacyjno-Biblioteczne, zwane dalej CIB.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Każda osoba korzystająca ze zbiorów lub usług CIB, zwana dalej Użytkownikiem jest zobowiązana do przestrzegania postanowień niniejszego Regulaminu.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Prawo do korzystania ze zbiorów i usług CIB mają wszyscy zainteresowani na zasadach określonych w niniejszym Regulaminie.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "2",
+      "title": "Wypożyczanie na zewnątrz",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "",
+        "page": 1,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Prawo wypożyczania zbiorów poza CIB mają:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "pracownicy, studenci i doktoranci Politechniki Rzeszowskiej im. Ignacego Łukasiewicza, zwanej dalej Politechniką Rzeszowską;",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "słuchacze studiów podyplomowych Politechniki Rzeszowskiej, jeżeli opiekun studiów podyplomowych dostarczył do CIB pisemną deklarację, w której zobowiązał się, że przed ostatecznym rozliczeniem słuchacza skieruje go do CIB z kartą obiegową;",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "pracownicy, studenci i doktoranci Uniwersytetu Rzeszowskiego.",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wypożyczanie zbiorów jest możliwe po utworzeniu konta w systemie bibliotecznym CIB, na podstawie:",
+          "page": 1,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku pracowników Politechniki Rzeszowskiej – aktywowanej w systemie bibliotecznym CIB ważnej Elektronicznej Karty Pracownika Politechniki Rzeszowskiej (zasady wydawania kart określa odrębne zarządzenie wydane przez rektora);",
+            "page": 1,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku studentów i doktorantów Politechniki Rzeszowskiej – aktywowanej w systemie bibliotecznym CIB ważnej elektronicznej legitymacji studenckiej lub doktoranta;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "w przypadku słuchaczy studiów podyplomowych Politechniki Rzeszowskiej – wydanej przez CIB imiennej karty użytkownika lub dokumentu tożsamości;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "w przypadku pracowników, studentów i doktorantów Uniwersytetu Rzeszowskiego – zarejestrowanej w systemie bibliotecznym CIB ważnej elektronicznej legitymacji studenckiej, doktoranta lub pracowniczej wydanej przez Uniwersytet Rzeszowski, a w przypadku braku takiej legitymacji lub braku możliwości jej rejestracji – wydanej przez CIB imiennej karty użytkownika lub dokumentu tożsamości.",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Warunkiem aktywacji lub rejestracji legitymacji studenckiej, doktoranta oraz pracowniczej w systemie bibliotecznym lub otrzymania imiennej karty użytkownika jest wypełnienie i podpisanie stosownego oświadczenia oraz:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku pracowników Politechniki Rzeszowskiej – okazanie ważnej Elektronicznej Karty Pracownika Politechniki Rzeszowskiej;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku studentów i doktorantów Politechniki Rzeszowskiej – okazanie ważnej legitymacji studenckiej/doktoranta;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "w przypadku słuchaczy studiów podyplomowych Politechniki Rzeszowskiej, którzy uzyskali deklarację opiekuna studiów, o której mowa w § 2 ust. 1 pkt 2",
+            "page": 2,
+            "children": [
+             {
+              "kind": "tiret",
+              "number": "",
+              "title": "",
+              "text": "okazanie dokumentu tożsamości;",
+              "page": 2,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "w przypadku pracowników Uniwersytetu Rzeszowskiego – okazanie dokumentu tożsamości i przedłożenie dokumentu potwierdzającego zatrudnienie wydanego przez bibliotekę Uniwersytetu Rzeszowskiego;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "w przypadku studentów i doktorantów Uniwersytetu Rzeszowskiego – okazanie ważnej legitymacji studenckiej/doktoranta.",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku studentów i doktorantów Politechniki Rzeszowskiej oświadczenie, o którym mowa w ust. 1 może być złożone w formie elektronicznej w systemie USOS.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Ważność konta w systemie bibliotecznym wynosi:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku pracowników Politechniki Rzeszowskiej – do końca okresu zatrudnienia;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku studentów, doktorantów i słuchaczy studiów podyplomowych Politechniki Rzeszowskiej – do czasu ukończenia studiów/studiów podyplomowych;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "w przypadku pracowników Uniwersytetu Rzeszowskiego – do końca okresu zatrudnienia;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "w przypadku studentów i doktorantów Uniwersytetu Rzeszowskiego – na okres jednego semestru, tj. w semestrze zimowym do 31 marca, a w semestrze letnim do 31 października.",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Przedłużenie ważności konta w systemie bibliotecznym następuje po okazaniu dokumentów wymienionych w § 3 ust. 1 pkt 1-5.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Aktywacja lub rejestracja w systemie bibliotecznymi posiadanej legitymacji studenckiej lub doktoranta oraz karty pracowniczej jest bezpłatna.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Imienna karta użytkownika wydawana jest nieodpłatnie.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Wszystkie wypożyczenia rejestrowane są na koncie Użytkownika w systemie bibliotecznym.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Do obowiązków Użytkownika należy sprawdzenie stanu swojego konta po każdej transakcji.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wątpliwości należy niezwłocznie zgłosić dyżurującemu pracownikowi CIB.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Posiadacz aktywowanego w systemie bibliotecznym dokumentu, o którym mowa w § 2 ust. 2 odpowiedzialny jest za wszelkie czynności dokonane z użyciem tego dokumentu, w tym za stan konta, do którego dokument został przypisany. O zgubieniu dokumentu oraz o wszelkich zmianach danych osobowych (nazwisko, adres, wydział, nr legitymacji studenckiej/doktoranta itp.) należy niezwłocznie powiadomić CIB.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownik ma prawo posiadać na koncie maksymalnie:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "pracownicy Politechniki Rzeszowskiej – 50 woluminów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "studenci, doktoranci i słuchacze studiów podyplomowych Politechniki Rzeszowskiej – 25 woluminów;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "pracownicy, studenci i doktoranci Uniwersytetu Rzeszowskiego – 10 woluminów.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Użytkownik może posiadać na koncie tylko jeden egzemplarz konkretnego tytułu i wydania.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Poza CIB można wypożyczać książki, dla których w systemie bibliotecznym wskazana jest lokalizacja „do wypożyczenia”, z zastrzeżeniem §15 ust. 2.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wypożyczanie książek znajdujących się w strefie wolnego dostępu jest możliwe bez ich wcześniejszego zamówienia. CIB może uruchomić możliwość zamawiania tych książek poprzez system biblioteczny w godzinach wskazanych w systemie bibliotecznym i na stronie internetowej CIB (poza godzinami otwarcia CIB).",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Książki znajdujące się w magazynach można zamawiać całodobowo poprzez system biblioteczny po zalogowaniu na konto w systemie bibliotecznym, a także bezpośrednio u pracownika CIB dyżurującego przy ladzie głównej.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Odbiór książki zamówionej przez system biblioteczny (dostępnej w CIB w chwili składania zamówienia) jest możliwy w ciągu trzech dni roboczych (wliczając dzień złożenia zamówienia).",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Odbiór książki zamówionej, która w chwili składania zamówienia była wypożyczona przez innego Użytkownika możliwy jest w ciągu sześciu dni roboczych od jej zwrotu przez poprzedniego Użytkownika (wliczając dzień zwrotu książki).",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Przedłużenie terminu odbioru możliwe jest wyłącznie:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "w przypadku studentów studiów niestacjonarnych zamieszkałych poza Rzeszowem – do najbliższego zjazdu;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "w przypadku pracowników Politechniki Rzeszowskiej – na szczególnie uzasadniony wniosek złożony telefonicznie u dyżurującego pracownika CIB lub pocztą elektroniczną na adres: zbiory@prz.edu.pl – do 10 dni.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Rejestracji wypożyczenia można dokonać u dyżurującego pracownika CIB, a w przypadku książek objętych wolnym dostępem – również na urządzeniu samoobsługowym.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Rejestracji zwrotu można dokonać u dyżurującego pracownika CIB lub na urządzeniach samoobsługowych.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "CIB może ograniczyć możliwość wypożyczania i zwrotów niektórych książek na urządzeniach samoobsługowych. Informacja o rodzajach ograniczeń umieszczana jest na stronie internetowej CIB.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Maksymalny okres wypożyczenia dla każdego egzemplarza określony jest w systemie bibliotecznym, z zastrzeżeniem ust. 2.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracownicy, studenci i doktoranci Uniwersytetu Rzeszowskiego mogą wypożyczać książki maksymalnie na 3 miesiące, przy czym jeżeli w systemie bibliotecznym jest dla danego egzemplarza wskazany okres krótszy, to na ten okres.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W uzasadnionych przypadkach pracownik CIB może ustalić krótszy termin wypożyczenia lub zażądać zwrotu książki przed upływem ustalonego terminu.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Prolongata wypożyczonej książki jest możliwa w przypadku, gdy inny Użytkownik nie zamówił jej w systemie bibliotecznym oraz gdy nie upłynął termin zwrotu. Prolongaty można dokonać zdalnie (po zalogowaniu na konto w systemie bibliotecznym), na urządzeniu samoobsługowym lub u dyżurującego pracownika CIB bez okazywania prolongowanego egzemplarza.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku gdy termin zwrotu upłynął, lecz na książkę nie oczekuje inny Użytkownik, dokonanie prolongaty jest możliwe wyłącznie u dyżurującego pracownika CIB pod warunkiem okazania prolongowanego egzemplarza.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku przekroczenia terminu zwrotu książki konto w systemie bibliotecznym zostaje zablokowane do momentu zwrotu tej książki.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "12",
+        "title": "",
+        "text": "",
+        "page": 6,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownik jest odpowiedzialny za stan wypożyczonych książek. Wszelkie zauważone defekty należy zgłosić dyżurującemu pracownikowi CIB w momencie wypożyczenia.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku zagubienia albo zniszczenia wypożyczonej książki Użytkownik zobowiązany jest do:",
+          "page": 6,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "odkupienia identycznego lub nowszego wydania tej samej publikacji, albo",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "dostarczenia publikacji znajdujących się na liście szczególnie poszukiwanych przez CIB (listę udostępnia dyżurujący pracownik CIB), przy czym wartość dostarczanych publikacji nie może być niższa niż wartość ekwiwalentu określonego w pkt 3, albo",
+            "page": 6,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "wpłaty na rachunek bankowy Uczelni ekwiwalentu pieniężnego w wysokości:",
+            "page": 6,
+            "children": [
+             {
+              "kind": "litera",
+              "number": "a",
+              "title": "",
+              "text": "50,00 zł – za książki wydane do końca 1989 roku,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "b",
+              "title": "",
+              "text": "5-krotnie wyższej od wartości inwentarzowej zagubionej/zniszczonej książki, ale nie mniejszej niż 50,00 zł – za książki wydane od 1990 roku do końca 1993 roku,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "c",
+              "title": "",
+              "text": "3-krotnie wyższej od wartości inwentarzowej zagubionej/zniszczonej książki, ale nie mniejszej niż 50,00 zł – za książki wydane od 1994 roku do końca 1999 roku,",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             },
+             {
+              "kind": "litera",
+              "number": "d",
+              "title": "",
+              "text": "2-krotnie wyższej od wartości inwentarzowej zagubionej/zniszczonej książki, ale nie mniejszej niż 50,00 zł – za książki wydane od 2000 roku.",
+              "page": 6,
+              "children": [],
+              "status": "",
+              "note": ""
+             }
+            ],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Informacja o wartości inwentarzowej książek udzielana jest przez dyżurującego pracownika CIB.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W przypadku zagubienia lub zniszczenia dodatku do książki posiadającego osobny rekord w systemie bibliotecznym Użytkownik zobowiązany jest do wpłaty na rachunek bankowy Uczelni ekwiwalentu pieniężnego w wysokości 15,00 zł.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku książek wydanych od 1990 roku do końca 1999 roku, jeżeli wysokość ekwiwalentu przekracza 150,00 zł, Użytkownik może ubiegać się o jego obniżenie do kwoty nie mniejszej niż 150,00 zł, składając wniosek do nadzorującego prorektora za pośrednictwem dyżurującego pracownika CIB.",
+          "page": 6,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "13",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownik traci uprawnienia do wypożyczania z chwilą dokonania wpisu przez CIB w karcie obiegowej lub utraty statusu osoby uprawnionej do wypożyczania zbiorów poza CIB.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracownicy Politechniki Rzeszowskiej oraz studenci Politechniki Rzeszowskiej posiadający indeksy elektroniczne muszą przed dokonaniem wpisu przez CIB w karcie obiegowej uregulować również zobowiązania wobec Wypożyczalni Biblioteki Uniwersytetu Rzeszowskiego, jeżeli korzystali z tej Wypożyczalni.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "3",
+      "title": "Udostępnianie na miejscu",
+      "text": "",
+      "page": 7,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "14",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Prawo korzystania ze zbiorów CIB na miejscu mają wszyscy zainteresowani z uwzględnieniem postanowień niniejszego Regulaminu.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Ze zbiorów znajdujących się w strefie wolnego dostępu można korzystać samodzielnie na terenie CIB. Wykorzystane zbiory należy odkładać na specjalnie wydzielone i oznaczone miejsca.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Materiały biblioteczne znajdujące się w magazynach są udostępniane na podstawie czytelnie wypełnionego rewersu.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "15",
+        "title": "",
+        "text": "",
+        "page": 7,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Nie jest dozwolone wynoszenie poza CIB materiałów, dla których w systemie bibliotecznym wskazana jest lokalizacja „na miejscu”.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W uzasadnionych przypadkach zbiory takie mogą być na krótki czas wypożyczone poza CIB. Uznanie uzasadnienia i określenie czasu wypożyczenia pozostawia się w gestii dyżurującego pracownika CIB. W przypadku nieterminowego zwrotu Użytkownik zostaje pozbawiony możliwości wypożyczeń krótkoterminowych na okres 6 miesięcy.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zbiory specjalne udostępniane są tylko w wyznaczonym miejscu. Przenoszenie tych zbiorów w inne miejsca na terenie CIB wymaga zgody dyżurującego pracownika CIB.",
+          "page": 7,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "4",
+      "title": "Udostępnianie dokumentów elektronicznych",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "16",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Warunki dostępu do dokumentów elektronicznych i ich użytkowania wynikają z umów zawartych przez Politechnikę Rzeszowską z ich dostawcami lub wydawcami. Użytkownicy są informowani o tych warunkach na stronie internetowej CIB.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W przypadku użytkowania dokumentów elektronicznych niezgodnie z zasadami wskazanymi w ust. 1 Użytkownik ponosi konsekwencje wynikające z postanowień właściwych umów oraz przepisów prawa powszechnie obowiązującego.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "5",
+      "title": "Wypożyczenia międzybiblioteczne",
+      "text": "",
+      "page": 8,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "17",
+        "title": "",
+        "text": "",
+        "page": 8,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Materiały z innych bibliotek sprowadza się dla pracowników i doktorantów Politechniki Rzeszowskiej oraz studentów Politechniki Rzeszowskiej piszących prace dyplomowe. Studenci muszą posiadać pisemne skierowanie od promotora.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Udostępnianie sprowadzonych materiałów odbywa się zgodnie z wymaganiami bibliotek wypożyczających.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Warunkiem przyjęcia zamówienia międzybibliotecznego jest brak poszukiwanego dzieła w bibliotekach znajdujących się na terenie Rzeszowa, a w przypadku zamówień zagranicznych brak poszukiwanego tytułu w bibliotekach na terenie Polski.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W uzasadnionych przypadkach można, na tydzień przed upływem terminu zwrotu, złożyć w CIB wniosek o prolongatę wypożyczenia materiałów sprowadzonych z bibliotek krajowych.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Wszelkie koszty związane z wypożyczeniem międzybibliotecznym (w tym koszty kserokopii lub skanów, a także inne koszty określone przez bibliotekę wypożyczającą) obciążają macierzystą jednostkę wypożyczającego. Złożenie zamówienia międzybibliotecznego przez CIB następuje po przedstawieniu Użytkownikowi informacji o przewidywanej wysokości tych kosztów i potwierdzeniu rezerwacji środków na ich pokrycie przez właściwego dysponenta.",
+          "page": 8,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "18",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "CIB wypożycza własne zbiory innym bibliotekom krajowym i zagranicznym, zastrzegając sobie prawo decyzji dotyczącej liczby wypożyczanych zbiorów i terminu ich zwrotu.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wypożyczaniu międzybibliotecznemu nie podlegają zbiory, dla których w systemie bibliotecznym wskazana jest lokalizacja „na miejscu”. W uzasadnionych przypadkach wymagających indywidualnego rozpatrzenia materiały te mogą zostać wypożyczone.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Biblioteka zamawiająca jest zobowiązana do pełnego zabezpieczenia wypożyczanych materiałów oraz odpowiada za ich terminowy zwrot, a także uszkodzenie lub utratę.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Biblioteka zamawiająca jest zobowiązana zwrócić zamawiane oryginały w terminie, właściwie opakowaną przesyłką wartościową lub poleconą.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "W przypadku wypożyczenia do biblioteki zagranicznej koszty wypożyczenia ponosi biblioteka zamawiająca. Rozliczenia są dokonywane w voucherach IFLA.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "19",
+        "title": "",
+        "text": "CIB i biblioteki współpracujące wykonują kopie artykułów z czasopism lub fragmentów publikacji w granicach dozwolonych przepisami prawa oraz wymogami licencji udzielonych przez dostawców na użytkowanie źródeł elektronicznych.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "6",
+      "title": "Pozostałe usługi",
+      "text": "",
+      "page": 9,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "20",
+        "title": "",
+        "text": "",
+        "page": 9,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownicy mogą korzystać ze znajdujących się na terenie CIB stanowisk komputerowych (w tym stanowisk terminalowych i stanowisk dla osób z dysfunkcją wzroku) oraz z własnych komputerów przenośnych i innych urządzeń mobilnych. Urządzenia przenośne Użytkowników mogą być podpinane do zasilania lub innych urządzeń tylko w wyznaczonych miejscach i we wskazanym zakresie, bez ingerencji w konfigurację sprzętu należącego do CIB.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Korzystanie ze stanowisk dla osób z dysfunkcją wzroku przez innych Użytkowników jest dopuszczalne wyłącznie wówczas, gdy na dostęp do stanowiska nie oczekuje osoba uprawniona. W przypadku oczekiwania przez osobę uprawnioną inny Użytkownik musi niezwłocznie zwolnić stanowisko.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "21",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dyżurujący pracownik CIB świadczy pomoc w zakresie korzystania z katalogu bibliotecznego oraz udostępnianych przez CIB baz danych i czasopism elektronicznych, nie jest natomiast zobowiązany do pomocy w zakresie korzystania z innych aplikacji dostępnych na stanowiskach komputerowych.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "CIB nie zapewnia możliwości zabezpieczenia danych zapisanych na stanowiskach komputerowych przez Użytkowników przed dostępem innych osób oraz przed usunięciem.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Użytkownicy mogą zapisywać dane na własnych nośnikach USB. Czas podtrzymania sesji na stanowiskach terminalowych jest podawany do wiadomości Użytkowników na stronie internetowej CIB.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "22",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownicy korzystający ze stanowisk komputerowych udostępnionych przez CIB nie mogą:",
+          "page": 10,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "wprowadzać jakichkolwiek zmian w konfiguracji urządzeń, dokonywać prób łamania istniejących zabezpieczeń systemu oraz ingerować w zawartość gromadzonych danych;",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "wykorzystywać urządzeń do celów niezgodnych z prawem.",
+            "page": 10,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Za działania niezgodne z prawem oraz niniejszym Regulaminem Użytkownik ponosi pełną odpowiedzialność.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "23",
+        "title": "",
+        "text": "",
+        "page": 10,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Korzystanie ze skanerów samoobsługowych jest bezpłatne. Czas pojedynczej sesji wynosi 15 minut. Ograniczenie to nie obowiązuje w przypadku, gdy na dostęp do urządzeń nie oczekuje inny Użytkownik.",
+          "page": 10,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Użytkownicy korzystający z własnego sprzętu korzystać mogą z bezprzewodowego Internetu (sieć Eduroam). Pracownicy CIB nie konfigurują komputerów przenośnych użytkowników w celu uzyskania dostępu do Internetu.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "24",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownicy, którzy chcą skorzystać z czytelni pracy grupowej, mogą dokonywać rezerwacji czytelni telefonicznie lub u dyżurującego pracownika CIB. Czas pojedynczej rezerwacji nie może przekraczać trzech godzin. Przedłużenie rezerwacji jest możliwe pod warunkiem, że na czytelnię nie oczekują inni użytkownicy.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "CIB nie prowadzi rezerwacji kabin do indywidualnej nauki.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "25",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dyżurujący pracownik CIB udziela ogólnych informacji dotyczących dostępnych baz danych i narzędzi informacyjno-bibliograficznych.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Pracownicy, doktoranci i studenci Politechniki Rzeszowskiej mogą skorzystać z indywidualnych konsultacji z zakresu korzystania z baz danych i narzędzi informacyjno-bibliograficznych po wcześniejszym ustaleniu terminu.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Zasady rejestracji osiągnięć naukowych pracowników i doktorantów PRz określa odrębne zarządzenie wydane przez rektora.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "7",
+      "title": "Przepisy porządkowe",
+      "text": "",
+      "page": 11,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "26",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dyżurujący pracownik CIB może poprosić Użytkownika przebywającego na terenie CIB o okazanie dokumentu uprawniającego do korzystania z CIB lub ważnego dokumentu tożsamości.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "CIB może wprowadzić obowiązek rejestracji odwiedzin przez Użytkowników, w tym w ewidencji elektronicznej za pomocą posiadanej karty/legitymacji.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "27",
+        "title": "",
+        "text": "",
+        "page": 11,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Użytkownik jest zobowiązany do zachowywania się na terenie CIB w sposób niezakłócający pracy innych osób, a także do przestrzegania zasad współżycia społecznego i kultury osobistej oraz powszechnie przyjętych w miejscach publicznych norm zachowania.",
+          "page": 11,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Spożywanie napojów i posiłków na terenie CIB dozwolone jest tylko w wyznaczonych do tego celu miejscach.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "28",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Korzystanie ze zbiorów i usług CIB (w tym kopiowanie materiałów bibliotecznych) nie może naruszać warunków umów licencyjnych zawartych przez CIB oraz przepisów prawa powszechnie obowiązującego, w tym ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (t.j. Dz.U. z 2022, poz. 2509 z późn. zm.).",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Użytkownik ponosi odpowiedzialność materialną za materiały i urządzenia należące do Politechniki Rzeszowskiej, z których korzysta na terenie CIB lub wypożycza poza CIB.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "W przypadku zniszczenia etykiety i oznaczenia znajdującego się na materiałach bibliotecznych Użytkownik zobowiązany jest do zapłaty Politechnice Rzeszowskiej opłaty specjalnej w wysokości 15,00 zł za każdy egzemplarz.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "29",
+        "title": "",
+        "text": "W przypadku nieprzestrzegania niniejszego regulaminu Użytkownik może być okresowo lub całkowicie pozbawiony prawa korzystania z CIB. Decyzję o pozbawieniu prawa korzystania podejmuje Dyrektor CIB w uzgodnieniu z nadzorującym prorektorem.",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "rozdzial",
+      "number": "8",
+      "title": "Postanowienia końcowe",
+      "text": "",
+      "page": 12,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "30",
+        "title": "",
+        "text": "",
+        "page": 12,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Godziny otwarcia CIB zatwierdza nadzorujący prorektor, na wniosek Dyrektora CIB.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Godziny otwarcia CIB podaje się do ogólnej wiadomości przy wejściu do CIB oraz na stronie internetowej CIB. O czasowym ograniczeniu godzin otwarcia uprzedza się stosownym komunikatem.",
+          "page": 12,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "CIB nie ponosi odpowiedzialności za pozostawione na jego terenie rzeczy osobiste.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "31",
+        "title": "",
+        "text": "",
+        "page": 13,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Każdy Użytkownik zobowiązany jest do zapoznania się z niniejszym Regulaminem przed rozpoczęciem korzystania ze zbiorów lub usług CIB.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Rozpoczęcie korzystania ze zbiorów lub usług CIB jest równoznaczne z akceptacją postanowień niniejszego Regulaminu.",
+          "page": 13,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [
+    "Rozdział 1 Postanowienia ogólne"
+   ],
+   "text": "1. Niniejszy Regulamin określa zasady udostępniania zbiorów i świadczenia innych usług przez Centrum Informacyjno-Biblioteczne, zwane dalej CIB.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [
+    "Rozdział 1 Postanowienia ogólne"
+   ],
+   "text": "2. Każda osoba korzystająca ze zbiorów lub usług CIB, zwana dalej Użytkownikiem jest zobowiązana do przestrzegania postanowień niniejszego Regulaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [
+    "Rozdział 1 Postanowienia ogólne"
+   ],
+   "text": "3. Prawo do korzystania ze zbiorów i usług CIB mają wszyscy zainteresowani na zasadach określonych w niniejszym Regulaminie.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Prawo wypożyczania zbiorów poza CIB mają:\n1) pracownicy, studenci i doktoranci Politechniki Rzeszowskiej im. Ignacego Łukasiewicza, zwanej dalej Politechniką Rzeszowską;\n2) słuchacze studiów podyplomowych Politechniki Rzeszowskiej, jeżeli opiekun studiów podyplomowych dostarczył do CIB pisemną deklarację, w której zobowiązał się, że przed ostatecznym rozliczeniem słuchacza skieruje go do CIB z kartą obiegową;\n3) pracownicy, studenci i doktoranci Uniwersytetu Rzeszowskiego.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Wypożyczanie zbiorów jest możliwe po utworzeniu konta w systemie bibliotecznym CIB, na podstawie:\n1) w przypadku pracowników Politechniki Rzeszowskiej – aktywowanej w systemie bibliotecznym CIB ważnej Elektronicznej Karty Pracownika Politechniki Rzeszowskiej (zasady wydawania kart określa odrębne zarządzenie wydane przez rektora);\n2) w przypadku studentów i doktorantów Politechniki Rzeszowskiej – aktywowanej w systemie bibliotecznym CIB ważnej elektronicznej legitymacji studenckiej lub doktoranta;\n3) w przypadku słuchaczy studiów podyplomowych Politechniki Rzeszowskiej – wydanej przez CIB imiennej karty użytkownika lub dokumentu tożsamości;\n4) w przypadku pracowników, studentów i doktorantów Uniwersytetu Rzeszowskiego – zarejestrowanej w systemie bibliotecznym CIB ważnej elektronicznej legitymacji studenckiej, doktoranta lub pracowniczej wydanej przez Uniwersytet Rzeszowski, a w przypadku braku takiej legitymacji lub braku możliwości jej rejestracji – wydanej przez CIB imiennej karty użytkownika lub dokumentu tożsamości.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Warunkiem aktywacji lub rejestracji legitymacji studenckiej, doktoranta oraz pracowniczej w systemie bibliotecznym lub otrzymania imiennej karty użytkownika jest wypełnienie i podpisanie stosownego oświadczenia oraz:\n1) w przypadku pracowników Politechniki Rzeszowskiej – okazanie ważnej Elektronicznej Karty Pracownika Politechniki Rzeszowskiej;\n2) w przypadku studentów i doktorantów Politechniki Rzeszowskiej – okazanie ważnej legitymacji studenckiej/doktoranta;\n3) w przypadku słuchaczy studiów podyplomowych Politechniki Rzeszowskiej, którzy uzyskali deklarację opiekuna studiów, o której mowa w § 2 ust. 1 pkt 2\n– okazanie dokumentu tożsamości;\n4) w przypadku pracowników Uniwersytetu Rzeszowskiego – okazanie dokumentu tożsamości i przedłożenie dokumentu potwierdzającego zatrudnienie wydanego przez bibliotekę Uniwersytetu Rzeszowskiego;\n5) w przypadku studentów i doktorantów Uniwersytetu Rzeszowskiego – okazanie ważnej legitymacji studenckiej/doktoranta.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. W przypadku studentów i doktorantów Politechniki Rzeszowskiej oświadczenie, o którym mowa w ust. 1 może być złożone w formie elektronicznej w systemie USOS.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Ważność konta w systemie bibliotecznym wynosi:\n1) w przypadku pracowników Politechniki Rzeszowskiej – do końca okresu zatrudnienia;\n2) w przypadku studentów, doktorantów i słuchaczy studiów podyplomowych Politechniki Rzeszowskiej – do czasu ukończenia studiów/studiów podyplomowych;\n3) w przypadku pracowników Uniwersytetu Rzeszowskiego – do końca okresu zatrudnienia;\n4) w przypadku studentów i doktorantów Uniwersytetu Rzeszowskiego – na okres jednego semestru, tj. w semestrze zimowym do 31 marca, a w semestrze letnim do 31 października.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Przedłużenie ważności konta w systemie bibliotecznym następuje po okazaniu dokumentów wymienionych w § 3 ust. 1 pkt 1-5.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Aktywacja lub rejestracja w systemie bibliotecznymi posiadanej legitymacji studenckiej lub doktoranta oraz karty pracowniczej jest bezpłatna.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Imienna karta użytkownika wydawana jest nieodpłatnie.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Wszystkie wypożyczenia rejestrowane są na koncie Użytkownika w systemie bibliotecznym.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Do obowiązków Użytkownika należy sprawdzenie stanu swojego konta po każdej transakcji.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "3. Wątpliwości należy niezwłocznie zgłosić dyżurującemu pracownikowi CIB.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "4. Posiadacz aktywowanego w systemie bibliotecznym dokumentu, o którym mowa w § 2 ust. 2 odpowiedzialny jest za wszelkie czynności dokonane z użyciem tego dokumentu, w tym za stan konta, do którego dokument został przypisany. O zgubieniu dokumentu oraz o wszelkich zmianach danych osobowych (nazwisko, adres, wydział, nr legitymacji studenckiej/doktoranta itp.) należy niezwłocznie powiadomić CIB.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Użytkownik ma prawo posiadać na koncie maksymalnie:\n1) pracownicy Politechniki Rzeszowskiej – 50 woluminów;\n2) studenci, doktoranci i słuchacze studiów podyplomowych Politechniki Rzeszowskiej – 25 woluminów;\n3) pracownicy, studenci i doktoranci Uniwersytetu Rzeszowskiego – 10 woluminów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Użytkownik może posiadać na koncie tylko jeden egzemplarz konkretnego tytułu i wydania.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Poza CIB można wypożyczać książki, dla których w systemie bibliotecznym wskazana jest lokalizacja „do wypożyczenia”, z zastrzeżeniem §15 ust. 2.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Wypożyczanie książek znajdujących się w strefie wolnego dostępu jest możliwe bez ich wcześniejszego zamówienia. CIB może uruchomić możliwość zamawiania tych książek poprzez system biblioteczny w godzinach wskazanych w systemie bibliotecznym i na stronie internetowej CIB (poza godzinami otwarcia CIB).",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "3. Książki znajdujące się w magazynach można zamawiać całodobowo poprzez system biblioteczny po zalogowaniu na konto w systemie bibliotecznym, a także bezpośrednio u pracownika CIB dyżurującego przy ladzie głównej.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "4. Odbiór książki zamówionej przez system biblioteczny (dostępnej w CIB w chwili składania zamówienia) jest możliwy w ciągu trzech dni roboczych (wliczając dzień złożenia zamówienia).",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "5. Odbiór książki zamówionej, która w chwili składania zamówienia była wypożyczona przez innego Użytkownika możliwy jest w ciągu sześciu dni roboczych od jej zwrotu przez poprzedniego Użytkownika (wliczając dzień zwrotu książki).",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust6",
+   "segment": "",
+   "unit": "§ 8 ust. 6",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "6. Przedłużenie terminu odbioru możliwe jest wyłącznie:\n1) w przypadku studentów studiów niestacjonarnych zamieszkałych poza Rzeszowem – do najbliższego zjazdu;\n2) w przypadku pracowników Politechniki Rzeszowskiej – na szczególnie uzasadniony wniosek złożony telefonicznie u dyżurującego pracownika CIB lub pocztą elektroniczną na adres: zbiory@prz.edu.pl – do 10 dni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§9/ust1",
+   "segment": "",
+   "unit": "§ 9 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Rejestracji wypożyczenia można dokonać u dyżurującego pracownika CIB, a w przypadku książek objętych wolnym dostępem – również na urządzeniu samoobsługowym.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust2",
+   "segment": "",
+   "unit": "§ 9 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Rejestracji zwrotu można dokonać u dyżurującego pracownika CIB lub na urządzeniach samoobsługowych.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9/ust3",
+   "segment": "",
+   "unit": "§ 9 ust. 3",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "3. CIB może ograniczyć możliwość wypożyczania i zwrotów niektórych książek na urządzeniach samoobsługowych. Informacja o rodzajach ograniczeń umieszczana jest na stronie internetowej CIB.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Maksymalny okres wypożyczenia dla każdego egzemplarza określony jest w systemie bibliotecznym, z zastrzeżeniem ust. 2.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Pracownicy, studenci i doktoranci Uniwersytetu Rzeszowskiego mogą wypożyczać książki maksymalnie na 3 miesiące, przy czym jeżeli w systemie bibliotecznym jest dla danego egzemplarza wskazany okres krótszy, to na ten okres.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "3. W uzasadnionych przypadkach pracownik CIB może ustalić krótszy termin wypożyczenia lub zażądać zwrotu książki przed upływem ustalonego terminu.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust1",
+   "segment": "",
+   "unit": "§ 11 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Prolongata wypożyczonej książki jest możliwa w przypadku, gdy inny Użytkownik nie zamówił jej w systemie bibliotecznym oraz gdy nie upłynął termin zwrotu. Prolongaty można dokonać zdalnie (po zalogowaniu na konto w systemie bibliotecznym), na urządzeniu samoobsługowym lub u dyżurującego pracownika CIB bez okazywania prolongowanego egzemplarza.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust2",
+   "segment": "",
+   "unit": "§ 11 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. W przypadku gdy termin zwrotu upłynął, lecz na książkę nie oczekuje inny Użytkownik, dokonanie prolongaty jest możliwe wyłącznie u dyżurującego pracownika CIB pod warunkiem okazania prolongowanego egzemplarza.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11/ust3",
+   "segment": "",
+   "unit": "§ 11 ust. 3",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "3. W przypadku przekroczenia terminu zwrotu książki konto w systemie bibliotecznym zostaje zablokowane do momentu zwrotu tej książki.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§12/ust1",
+   "segment": "",
+   "unit": "§ 12 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Użytkownik jest odpowiedzialny za stan wypożyczonych książek. Wszelkie zauważone defekty należy zgłosić dyżurującemu pracownikowi CIB w momencie wypożyczenia.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§12/ust2",
+   "segment": "",
+   "unit": "§ 12 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. W przypadku zagubienia albo zniszczenia wypożyczonej książki Użytkownik zobowiązany jest do:\n1) odkupienia identycznego lub nowszego wydania tej samej publikacji, albo\n2) dostarczenia publikacji znajdujących się na liście szczególnie poszukiwanych przez CIB (listę udostępnia dyżurujący pracownik CIB), przy czym wartość dostarczanych publikacji nie może być niższa niż wartość ekwiwalentu określonego w pkt 3, albo\n3) wpłaty na rachunek bankowy Uczelni ekwiwalentu pieniężnego w wysokości:\na) 50,00 zł – za książki wydane do końca 1989 roku,\nb) 5-krotnie wyższej od wartości inwentarzowej zagubionej/zniszczonej książki, ale nie mniejszej niż 50,00 zł – za książki wydane od 1990 roku do końca 1993 roku,\nc) 3-krotnie wyższej od wartości inwentarzowej zagubionej/zniszczonej książki, ale nie mniejszej niż 50,00 zł – za książki wydane od 1994 roku do końca 1999 roku,\nd) 2-krotnie wyższej od wartości inwentarzowej zagubionej/zniszczonej książki, ale nie mniejszej niż 50,00 zł – za książki wydane od 2000 roku.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§12/ust3",
+   "segment": "",
+   "unit": "§ 12 ust. 3",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "3. Informacja o wartości inwentarzowej książek udzielana jest przez dyżurującego pracownika CIB.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§12/ust4",
+   "segment": "",
+   "unit": "§ 12 ust. 4",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "4. W przypadku zagubienia lub zniszczenia dodatku do książki posiadającego osobny rekord w systemie bibliotecznym Użytkownik zobowiązany jest do wpłaty na rachunek bankowy Uczelni ekwiwalentu pieniężnego w wysokości 15,00 zł.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§12/ust5",
+   "segment": "",
+   "unit": "§ 12 ust. 5",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "5. W przypadku książek wydanych od 1990 roku do końca 1999 roku, jeżeli wysokość ekwiwalentu przekracza 150,00 zł, Użytkownik może ubiegać się o jego obniżenie do kwoty nie mniejszej niż 150,00 zł, składając wniosek do nadzorującego prorektora za pośrednictwem dyżurującego pracownika CIB.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "§13/ust1",
+   "segment": "",
+   "unit": "§ 13 ust. 1",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "1. Użytkownik traci uprawnienia do wypożyczania z chwilą dokonania wpisu przez CIB w karcie obiegowej lub utraty statusu osoby uprawnionej do wypożyczania zbiorów poza CIB.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§13/ust2",
+   "segment": "",
+   "unit": "§ 13 ust. 2",
+   "path": [
+    "Rozdział 2 Wypożyczanie na zewnątrz"
+   ],
+   "text": "2. Pracownicy Politechniki Rzeszowskiej oraz studenci Politechniki Rzeszowskiej posiadający indeksy elektroniczne muszą przed dokonaniem wpisu przez CIB w karcie obiegowej uregulować również zobowiązania wobec Wypożyczalni Biblioteki Uniwersytetu Rzeszowskiego, jeżeli korzystali z tej Wypożyczalni.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust1",
+   "segment": "",
+   "unit": "§ 14 ust. 1",
+   "path": [
+    "Rozdział 3 Udostępnianie na miejscu"
+   ],
+   "text": "1. Prawo korzystania ze zbiorów CIB na miejscu mają wszyscy zainteresowani z uwzględnieniem postanowień niniejszego Regulaminu.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust2",
+   "segment": "",
+   "unit": "§ 14 ust. 2",
+   "path": [
+    "Rozdział 3 Udostępnianie na miejscu"
+   ],
+   "text": "2. Ze zbiorów znajdujących się w strefie wolnego dostępu można korzystać samodzielnie na terenie CIB. Wykorzystane zbiory należy odkładać na specjalnie wydzielone i oznaczone miejsca.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§14/ust3",
+   "segment": "",
+   "unit": "§ 14 ust. 3",
+   "path": [
+    "Rozdział 3 Udostępnianie na miejscu"
+   ],
+   "text": "3. Materiały biblioteczne znajdujące się w magazynach są udostępniane na podstawie czytelnie wypełnionego rewersu.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§15/ust1",
+   "segment": "",
+   "unit": "§ 15 ust. 1",
+   "path": [
+    "Rozdział 3 Udostępnianie na miejscu"
+   ],
+   "text": "1. Nie jest dozwolone wynoszenie poza CIB materiałów, dla których w systemie bibliotecznym wskazana jest lokalizacja „na miejscu”.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§15/ust2",
+   "segment": "",
+   "unit": "§ 15 ust. 2",
+   "path": [
+    "Rozdział 3 Udostępnianie na miejscu"
+   ],
+   "text": "2. W uzasadnionych przypadkach zbiory takie mogą być na krótki czas wypożyczone poza CIB. Uznanie uzasadnienia i określenie czasu wypożyczenia pozostawia się w gestii dyżurującego pracownika CIB. W przypadku nieterminowego zwrotu Użytkownik zostaje pozbawiony możliwości wypożyczeń krótkoterminowych na okres 6 miesięcy.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§15/ust3",
+   "segment": "",
+   "unit": "§ 15 ust. 3",
+   "path": [
+    "Rozdział 3 Udostępnianie na miejscu"
+   ],
+   "text": "3. Zbiory specjalne udostępniane są tylko w wyznaczonym miejscu. Przenoszenie tych zbiorów w inne miejsca na terenie CIB wymaga zgody dyżurującego pracownika CIB.",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "§16/ust1",
+   "segment": "",
+   "unit": "§ 16 ust. 1",
+   "path": [
+    "Rozdział 4 Udostępnianie dokumentów elektronicznych"
+   ],
+   "text": "1. Warunki dostępu do dokumentów elektronicznych i ich użytkowania wynikają z umów zawartych przez Politechnikę Rzeszowską z ich dostawcami lub wydawcami. Użytkownicy są informowani o tych warunkach na stronie internetowej CIB.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§16/ust2",
+   "segment": "",
+   "unit": "§ 16 ust. 2",
+   "path": [
+    "Rozdział 4 Udostępnianie dokumentów elektronicznych"
+   ],
+   "text": "2. W przypadku użytkowania dokumentów elektronicznych niezgodnie z zasadami wskazanymi w ust. 1 Użytkownik ponosi konsekwencje wynikające z postanowień właściwych umów oraz przepisów prawa powszechnie obowiązującego.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust1",
+   "segment": "",
+   "unit": "§ 17 ust. 1",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "1. Materiały z innych bibliotek sprowadza się dla pracowników i doktorantów Politechniki Rzeszowskiej oraz studentów Politechniki Rzeszowskiej piszących prace dyplomowe. Studenci muszą posiadać pisemne skierowanie od promotora.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust2",
+   "segment": "",
+   "unit": "§ 17 ust. 2",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "2. Udostępnianie sprowadzonych materiałów odbywa się zgodnie z wymaganiami bibliotek wypożyczających.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust3",
+   "segment": "",
+   "unit": "§ 17 ust. 3",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "3. Warunkiem przyjęcia zamówienia międzybibliotecznego jest brak poszukiwanego dzieła w bibliotekach znajdujących się na terenie Rzeszowa, a w przypadku zamówień zagranicznych brak poszukiwanego tytułu w bibliotekach na terenie Polski.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust4",
+   "segment": "",
+   "unit": "§ 17 ust. 4",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "4. W uzasadnionych przypadkach można, na tydzień przed upływem terminu zwrotu, złożyć w CIB wniosek o prolongatę wypożyczenia materiałów sprowadzonych z bibliotek krajowych.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§17/ust5",
+   "segment": "",
+   "unit": "§ 17 ust. 5",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "5. Wszelkie koszty związane z wypożyczeniem międzybibliotecznym (w tym koszty kserokopii lub skanów, a także inne koszty określone przez bibliotekę wypożyczającą) obciążają macierzystą jednostkę wypożyczającego. Złożenie zamówienia międzybibliotecznego przez CIB następuje po przedstawieniu Użytkownikowi informacji o przewidywanej wysokości tych kosztów i potwierdzeniu rezerwacji środków na ich pokrycie przez właściwego dysponenta.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§18/ust1",
+   "segment": "",
+   "unit": "§ 18 ust. 1",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "1. CIB wypożycza własne zbiory innym bibliotekom krajowym i zagranicznym, zastrzegając sobie prawo decyzji dotyczącej liczby wypożyczanych zbiorów i terminu ich zwrotu.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§18/ust2",
+   "segment": "",
+   "unit": "§ 18 ust. 2",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "2. Wypożyczaniu międzybibliotecznemu nie podlegają zbiory, dla których w systemie bibliotecznym wskazana jest lokalizacja „na miejscu”. W uzasadnionych przypadkach wymagających indywidualnego rozpatrzenia materiały te mogą zostać wypożyczone.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§18/ust3",
+   "segment": "",
+   "unit": "§ 18 ust. 3",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "3. Biblioteka zamawiająca jest zobowiązana do pełnego zabezpieczenia wypożyczanych materiałów oraz odpowiada za ich terminowy zwrot, a także uszkodzenie lub utratę.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§18/ust4",
+   "segment": "",
+   "unit": "§ 18 ust. 4",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "4. Biblioteka zamawiająca jest zobowiązana zwrócić zamawiane oryginały w terminie, właściwie opakowaną przesyłką wartościową lub poleconą.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§18/ust5",
+   "segment": "",
+   "unit": "§ 18 ust. 5",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "5. W przypadku wypożyczenia do biblioteki zagranicznej koszty wypożyczenia ponosi biblioteka zamawiająca. Rozliczenia są dokonywane w voucherach IFLA.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§19",
+   "segment": "",
+   "unit": "§ 19",
+   "path": [
+    "Rozdział 5 Wypożyczenia międzybiblioteczne"
+   ],
+   "text": "CIB i biblioteki współpracujące wykonują kopie artykułów z czasopism lub fragmentów publikacji w granicach dozwolonych przepisami prawa oraz wymogami licencji udzielonych przez dostawców na użytkowanie źródeł elektronicznych.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§20/ust1",
+   "segment": "",
+   "unit": "§ 20 ust. 1",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "1. Użytkownicy mogą korzystać ze znajdujących się na terenie CIB stanowisk komputerowych (w tym stanowisk terminalowych i stanowisk dla osób z dysfunkcją wzroku) oraz z własnych komputerów przenośnych i innych urządzeń mobilnych. Urządzenia przenośne Użytkowników mogą być podpinane do zasilania lub innych urządzeń tylko w wyznaczonych miejscach i we wskazanym zakresie, bez ingerencji w konfigurację sprzętu należącego do CIB.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§20/ust2",
+   "segment": "",
+   "unit": "§ 20 ust. 2",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "2. Korzystanie ze stanowisk dla osób z dysfunkcją wzroku przez innych Użytkowników jest dopuszczalne wyłącznie wówczas, gdy na dostęp do stanowiska nie oczekuje osoba uprawniona. W przypadku oczekiwania przez osobę uprawnioną inny Użytkownik musi niezwłocznie zwolnić stanowisko.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§21/ust1",
+   "segment": "",
+   "unit": "§ 21 ust. 1",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "1. Dyżurujący pracownik CIB świadczy pomoc w zakresie korzystania z katalogu bibliotecznego oraz udostępnianych przez CIB baz danych i czasopism elektronicznych, nie jest natomiast zobowiązany do pomocy w zakresie korzystania z innych aplikacji dostępnych na stanowiskach komputerowych.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§21/ust2",
+   "segment": "",
+   "unit": "§ 21 ust. 2",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "2. CIB nie zapewnia możliwości zabezpieczenia danych zapisanych na stanowiskach komputerowych przez Użytkowników przed dostępem innych osób oraz przed usunięciem.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§21/ust3",
+   "segment": "",
+   "unit": "§ 21 ust. 3",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "3. Użytkownicy mogą zapisywać dane na własnych nośnikach USB. Czas podtrzymania sesji na stanowiskach terminalowych jest podawany do wiadomości Użytkowników na stronie internetowej CIB.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§22/ust1",
+   "segment": "",
+   "unit": "§ 22 ust. 1",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "1. Użytkownicy korzystający ze stanowisk komputerowych udostępnionych przez CIB nie mogą:\n1) wprowadzać jakichkolwiek zmian w konfiguracji urządzeń, dokonywać prób łamania istniejących zabezpieczeń systemu oraz ingerować w zawartość gromadzonych danych;\n2) wykorzystywać urządzeń do celów niezgodnych z prawem.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§22/ust2",
+   "segment": "",
+   "unit": "§ 22 ust. 2",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "2. Za działania niezgodne z prawem oraz niniejszym Regulaminem Użytkownik ponosi pełną odpowiedzialność.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§23/ust1",
+   "segment": "",
+   "unit": "§ 23 ust. 1",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "1. Korzystanie ze skanerów samoobsługowych jest bezpłatne. Czas pojedynczej sesji wynosi 15 minut. Ograniczenie to nie obowiązuje w przypadku, gdy na dostęp do urządzeń nie oczekuje inny Użytkownik.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§23/ust2",
+   "segment": "",
+   "unit": "§ 23 ust. 2",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "2. Użytkownicy korzystający z własnego sprzętu korzystać mogą z bezprzewodowego Internetu (sieć Eduroam). Pracownicy CIB nie konfigurują komputerów przenośnych użytkowników w celu uzyskania dostępu do Internetu.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§24/ust1",
+   "segment": "",
+   "unit": "§ 24 ust. 1",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "1. Użytkownicy, którzy chcą skorzystać z czytelni pracy grupowej, mogą dokonywać rezerwacji czytelni telefonicznie lub u dyżurującego pracownika CIB. Czas pojedynczej rezerwacji nie może przekraczać trzech godzin. Przedłużenie rezerwacji jest możliwe pod warunkiem, że na czytelnię nie oczekują inni użytkownicy.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§24/ust2",
+   "segment": "",
+   "unit": "§ 24 ust. 2",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "2. CIB nie prowadzi rezerwacji kabin do indywidualnej nauki.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§25/ust1",
+   "segment": "",
+   "unit": "§ 25 ust. 1",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "1. Dyżurujący pracownik CIB udziela ogólnych informacji dotyczących dostępnych baz danych i narzędzi informacyjno-bibliograficznych.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§25/ust2",
+   "segment": "",
+   "unit": "§ 25 ust. 2",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "2. Pracownicy, doktoranci i studenci Politechniki Rzeszowskiej mogą skorzystać z indywidualnych konsultacji z zakresu korzystania z baz danych i narzędzi informacyjno-bibliograficznych po wcześniejszym ustaleniu terminu.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§25/ust3",
+   "segment": "",
+   "unit": "§ 25 ust. 3",
+   "path": [
+    "Rozdział 6 Pozostałe usługi"
+   ],
+   "text": "3. Zasady rejestracji osiągnięć naukowych pracowników i doktorantów PRz określa odrębne zarządzenie wydane przez rektora.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§26/ust1",
+   "segment": "",
+   "unit": "§ 26 ust. 1",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "1. Dyżurujący pracownik CIB może poprosić Użytkownika przebywającego na terenie CIB o okazanie dokumentu uprawniającego do korzystania z CIB lub ważnego dokumentu tożsamości.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§26/ust2",
+   "segment": "",
+   "unit": "§ 26 ust. 2",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "2. CIB może wprowadzić obowiązek rejestracji odwiedzin przez Użytkowników, w tym w ewidencji elektronicznej za pomocą posiadanej karty/legitymacji.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§27/ust1",
+   "segment": "",
+   "unit": "§ 27 ust. 1",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "1. Użytkownik jest zobowiązany do zachowywania się na terenie CIB w sposób niezakłócający pracy innych osób, a także do przestrzegania zasad współżycia społecznego i kultury osobistej oraz powszechnie przyjętych w miejscach publicznych norm zachowania.",
+   "page": 11,
+   "note": ""
+  },
+  {
+   "id": "§27/ust2",
+   "segment": "",
+   "unit": "§ 27 ust. 2",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "2. Spożywanie napojów i posiłków na terenie CIB dozwolone jest tylko w wyznaczonych do tego celu miejscach.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§28/ust1",
+   "segment": "",
+   "unit": "§ 28 ust. 1",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "1. Korzystanie ze zbiorów i usług CIB (w tym kopiowanie materiałów bibliotecznych) nie może naruszać warunków umów licencyjnych zawartych przez CIB oraz przepisów prawa powszechnie obowiązującego, w tym ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (t.j. Dz.U. z 2022, poz. 2509 z późn. zm.).",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§28/ust2",
+   "segment": "",
+   "unit": "§ 28 ust. 2",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "2. Użytkownik ponosi odpowiedzialność materialną za materiały i urządzenia należące do Politechniki Rzeszowskiej, z których korzysta na terenie CIB lub wypożycza poza CIB.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§28/ust3",
+   "segment": "",
+   "unit": "§ 28 ust. 3",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "3. W przypadku zniszczenia etykiety i oznaczenia znajdującego się na materiałach bibliotecznych Użytkownik zobowiązany jest do zapłaty Politechnice Rzeszowskiej opłaty specjalnej w wysokości 15,00 zł za każdy egzemplarz.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§29",
+   "segment": "",
+   "unit": "§ 29",
+   "path": [
+    "Rozdział 7 Przepisy porządkowe"
+   ],
+   "text": "W przypadku nieprzestrzegania niniejszego regulaminu Użytkownik może być okresowo lub całkowicie pozbawiony prawa korzystania z CIB. Decyzję o pozbawieniu prawa korzystania podejmuje Dyrektor CIB w uzgodnieniu z nadzorującym prorektorem.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§30/ust1",
+   "segment": "",
+   "unit": "§ 30 ust. 1",
+   "path": [
+    "Rozdział 8 Postanowienia końcowe"
+   ],
+   "text": "1. Godziny otwarcia CIB zatwierdza nadzorujący prorektor, na wniosek Dyrektora CIB.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§30/ust2",
+   "segment": "",
+   "unit": "§ 30 ust. 2",
+   "path": [
+    "Rozdział 8 Postanowienia końcowe"
+   ],
+   "text": "2. Godziny otwarcia CIB podaje się do ogólnej wiadomości przy wejściu do CIB oraz na stronie internetowej CIB. O czasowym ograniczeniu godzin otwarcia uprzedza się stosownym komunikatem.",
+   "page": 12,
+   "note": ""
+  },
+  {
+   "id": "§30/ust3",
+   "segment": "",
+   "unit": "§ 30 ust. 3",
+   "path": [
+    "Rozdział 8 Postanowienia końcowe"
+   ],
+   "text": "3. CIB nie ponosi odpowiedzialności za pozostawione na jego terenie rzeczy osobiste.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§31/ust1",
+   "segment": "",
+   "unit": "§ 31 ust. 1",
+   "path": [
+    "Rozdział 8 Postanowienia końcowe"
+   ],
+   "text": "1. Każdy Użytkownik zobowiązany jest do zapoznania się z niniejszym Regulaminem przed rozpoczęciem korzystania ze zbiorów lub usług CIB.",
+   "page": 13,
+   "note": ""
+  },
+  {
+   "id": "§31/ust2",
+   "segment": "",
+   "unit": "§ 31 ust. 2",
+   "path": [
+    "Rozdział 8 Postanowienia końcowe"
+   ],
+   "text": "2. Rozpoczęcie korzystania ze zbiorów lub usług CIB jest równoznaczne z akceptacją postanowień niniejszego Regulaminu.",
+   "page": 13,
+   "note": ""
+  }
+ ]
+}

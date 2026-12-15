@@ -1,0 +1,454 @@
+{
+ "document": "erasmus/rekrutacja-kandydatow",
+ "work": "erasmus",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rekrutacja kandydatów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rekrutacja na studia na semestr zimowy i letni 2026/2027. Termin do 20 marca 2026 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rekrutacja kandydatów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Na wyjazdy w ramach programu Erasmus+ mogą być kwalifikowani tylko i wyłącznie studenci, którzy:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "są na stacjonarnych lub niestacjonarnych studiach I stopnia (licencjackich, inżynierskich), II stopnia lub uczestnikami Szkół Doktorskich;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w momencie wyjazdu na studia kandydaci są studentami co najmniej 2 roku studiów pierwszego stopnia;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w kwalifikacjach mogą brać udział studenci ostatniego roku studiów I stopnia, pod warunkiem odbycia mobilności w 2. semestrze studiów II stopnia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w momencie składania podania na praktyki są studentami 2. semestru studiów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pierwszego stopnia lub 1 semestru studiów drugiego stopnia;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w trakcie mobilności studenci nie mogą przebywać na urlopie dziekańskim;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwaga, studenci cudzoziemcy zarejestrowani na stacjonarnych lub niestacjonarnych studiach I-go stopnia (licencjackich, inżynierskich), studiach II–go stopnia lub uczestnicy Szkół Doktorskich mają prawo ubiegać się o wyjazd na studia i praktykę w ramach programu Erasmus+. Niedozwolone są jedynie wyjazdy do kraju macierzystego studenta zagranicznego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagane dokumenty i terminy",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podanie wg. wzoru (plik poniżej) adresowane do prorektora ds. studenckich i umiędzynarodowienia, złożone do Działu Współpracy Międzynarodowej (DWM) zawierające:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwę wybranej uczelni/instytucji partnerskiej;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgodę dziekana macierzystego wydziału;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poświadczoną przez dziekanat średnią ocen ważoną z dotychczasowego toku studiów i za ostatni semestr;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poziom znajomości języka angielskiego lub języka w którym będzie prowadzone kształcenie w uczelni partnerskiej, udokumentowany jednym z dokumentów:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wynik testu poziomującego wykonanego przed rozpoczęciem lektoratu z języka na PRz;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wynik egzaminu końcowego z lektoratu na PRz;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "międzynarodowy certyfikat językowy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poświadczenie przez Centrum Pomocy Materialnej faktu otrzymywania stypendium socjalnego przez kandydata w roku akademickim 2025/2026 (jeśli dotyczy);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "deklarację długości wcześniejszych pobytów za granicą w ramach Erasmus+ na tym samym stopniu studiów (jeśli dotyczy).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Termin składania podania: od 9 do 20 marca 2026 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Miejsce składania podania: Powstańców Warszawy 12, 35- 959 Rzeszów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dział Współpracy Międzynarodowej, budynek V, pok. 214",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Harmonogram działań",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Składanie podań – w nieprzekraczalnym terminie do 20 marca 2025 r. w Dziale Współpracy Międzynarodowej , bud. V, II piętro, p. 214, (do pobrania w pliku poniżej)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kwalifikacja kandydatów – posiedzenie Komisji Kwalifikacyjnej - 27 marca 2026 r",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ogłoszenie wyników nastąpi drogą e-mailową nie później niż 10 kwietnia 2026 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przygotowanie dokumentów aplikacyjnych kandydatów do uczelni partnerskich z uwzględnieniem terminów przyjmowania zgłoszeń na poszczególnych uczelniach partnerskich - do 30 czerwca 2026 r.,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wyjazdy studentów – wrzesień/październik 2026 r. na semestr zimowy i styczeń/luty/marzec 2027 r. na semestr letni,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasady rekrutacji i dofinansowania (w plikach poniżej).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bliższe informacje można uzyskać w Dziale Współpracy Międzynarodowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bud. V, II piętro, p. 214",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 25 45, email: m.warzybok@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tel. 17 743 22 07, email: k.kadaj@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podanie_studia_erasmus_2026-2027.pdf (171.45 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2026-2027_uczelniane_zasady_dofinansowania_w_ramach_programu_erasmus__dla_studentow.pdf (260.67 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2026-2027_uczelniane_zasady_rekrutacji_w_ramach_programu_erasmus__dla_studentow.pdf (241.33 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Rekrutacja kandydatów\nRekrutacja na studia na semestr zimowy i letni 2026/2027. Termin do 20 marca 2026 r.\nRekrutacja kandydatów\nNa wyjazdy w ramach programu Erasmus+ mogą być kwalifikowani tylko i wyłącznie studenci, którzy:\nsą na stacjonarnych lub niestacjonarnych studiach I stopnia (licencjackich, inżynierskich), II stopnia lub uczestnikami Szkół Doktorskich;\nw momencie wyjazdu na studia kandydaci są studentami co najmniej 2 roku studiów pierwszego stopnia;\nw kwalifikacjach mogą brać udział studenci ostatniego roku studiów I stopnia, pod warunkiem odbycia mobilności w 2. semestrze studiów II stopnia.\nw momencie składania podania na praktyki są studentami 2. semestru studiów\npierwszego stopnia lub 1 semestru studiów drugiego stopnia;\nw trakcie mobilności studenci nie mogą przebywać na urlopie dziekańskim;\nUwaga, studenci cudzoziemcy zarejestrowani na stacjonarnych lub niestacjonarnych studiach I-go stopnia (licencjackich, inżynierskich), studiach II–go stopnia lub uczestnicy Szkół Doktorskich mają prawo ubiegać się o wyjazd na studia i praktykę w ramach programu Erasmus+. Niedozwolone są jedynie wyjazdy do kraju macierzystego studenta zagranicznego.\nWymagane dokumenty i terminy",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Podanie wg. wzoru (plik poniżej) adresowane do prorektora ds. studenckich i umiędzynarodowienia, złożone do Działu Współpracy Międzynarodowej (DWM) zawierające:\nnazwę wybranej uczelni/instytucji partnerskiej;\nzgodę dziekana macierzystego wydziału;\npoświadczoną przez dziekanat średnią ocen ważoną z dotychczasowego toku studiów i za ostatni semestr;\nPoziom znajomości języka angielskiego lub języka w którym będzie prowadzone kształcenie w uczelni partnerskiej, udokumentowany jednym z dokumentów:\nwynik testu poziomującego wykonanego przed rozpoczęciem lektoratu z języka na PRz;\nwynik egzaminu końcowego z lektoratu na PRz;\nmiędzynarodowy certyfikat językowy.\npoświadczenie przez Centrum Pomocy Materialnej faktu otrzymywania stypendium socjalnego przez kandydata w roku akademickim 2025/2026 (jeśli dotyczy);\ndeklarację długości wcześniejszych pobytów za granicą w ramach Erasmus+ na tym samym stopniu studiów (jeśli dotyczy).\nTermin składania podania: od 9 do 20 marca 2026 r.\nMiejsce składania podania: Powstańców Warszawy 12, 35- 959 Rzeszów\nDział Współpracy Międzynarodowej, budynek V, pok. 214\nHarmonogram działań",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Składanie podań – w nieprzekraczalnym terminie do 20 marca 2025 r. w Dziale Współpracy Międzynarodowej , bud. V, II piętro, p. 214, (do pobrania w pliku poniżej)\nKwalifikacja kandydatów – posiedzenie Komisji Kwalifikacyjnej - 27 marca 2026 r\nOgłoszenie wyników nastąpi drogą e-mailową nie później niż 10 kwietnia 2026 r.\nPrzygotowanie dokumentów aplikacyjnych kandydatów do uczelni partnerskich z uwzględnieniem terminów przyjmowania zgłoszeń na poszczególnych uczelniach partnerskich - do 30 czerwca 2026 r.,\nWyjazdy studentów – wrzesień/październik 2026 r. na semestr zimowy i styczeń/luty/marzec 2027 r. na semestr letni,\nZasady rekrutacji i dofinansowania (w plikach poniżej).\nBliższe informacje można uzyskać w Dziale Współpracy Międzynarodowej\nbud. V, II piętro, p. 214\ntel. 17 743 25 45, email: m.warzybok@prz.edu.pl\ntel. 17 743 22 07, email: k.kadaj@prz.edu.pl\nPliki do pobrania\npodanie_studia_erasmus_2026-2027.pdf (171.45 KB, pdf)\n2026-2027_uczelniane_zasady_dofinansowania_w_ramach_programu_erasmus__dla_studentow.pdf (260.67 KB, pdf)\n2026-2027_uczelniane_zasady_rekrutacji_w_ramach_programu_erasmus__dla_studentow.pdf (241.33 KB, pdf)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

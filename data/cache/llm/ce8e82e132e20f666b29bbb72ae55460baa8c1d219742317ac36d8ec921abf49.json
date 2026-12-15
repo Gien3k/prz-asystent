@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie przedmioty prowadzi dr Paszkiewicz w tym semestrze i daj formularz rezygnacji.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr Paszkiewicz\"}, {\"co\": \"formularz\", \"temat\": \"rezygnacja\"}]}", "prompt_tokens": 6071, "completion_tokens": 94, "finish_reason": "stop"}

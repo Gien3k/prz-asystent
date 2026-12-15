@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Potrzebuję wniosku o wznowienie studiów, druku rezygnacji oraz listy zagadnień na egzamin dyplomowy.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"formularz\", \"temat\": \"wznowienie\"}, {\"co\": \"formularz\", \"temat\": \"rezygnacja\"}, {\"co\": \"zagadnienia\"}]}", "prompt_tokens": 7037, "completion_tokens": 111, "finish_reason": "stop"}

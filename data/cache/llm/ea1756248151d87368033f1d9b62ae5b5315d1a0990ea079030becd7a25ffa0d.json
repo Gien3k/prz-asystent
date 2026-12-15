@@ -1,0 +1,1 @@
+{"text": "{\"data_stanu_prawnego\": null, \"rozpoczecie_studiow\": null, \"podpytania\": [\"Jakie przedmioty maturalne są wymagane na kierunek informatyka?\", \"Czy przedmioty maturalne różnią się w zależności od uczelni?\", \"Jakie są progi punktowe dla przedmiotów maturalnych na informatykę?\"]}", "prompt_tokens": 615, "completion_tokens": 112, "finish_reason": "stop"}

@@ -1,0 +1,1176 @@
+{
+ "document": "stypendium-wlasny-fundusz/zal_do_zarz_19_2026_z_20_04_2026_regulamin_wlasnego_funduszu_na_stypendia_prz",
+ "work": "stypendium-wlasny-fundusz",
+ "role": "tekst_jednolity",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 1 do Zarządzenia nr 19/2026",
+    "Rektora PRz z dnia 20 kwietnia 2026 r.",
+    "Regulamin przyznawania i wypłacania stypendiów za wyniki w nauce dla",
+    "studentów, finansowanych z Własnego funduszu na stypendia Politechniki",
+    "Rzeszowskiej im. Ignacego Łukasiewicza"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "POSTANOWIENIA OGÓLNE",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Regulamin określa zasady i tryb przyznawania w danym roku akademickim jednorazowych stypendiów za wyniki w nauce z Własnego funduszu na stypendia, zwanego dalej „Własnym funduszem na stypendia” Politechniki Rzeszowskiej im. Ignacego Łukasiewicza.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Środki Własnego funduszu na stypendia pochodzą z następujących źródeł:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "z odpisów w ciężar kosztów działalności w zakresie kształcenia i działalności naukowej,",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "z wpłat osób fizycznych i osób prawnych.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Dysponentem Własnego funduszu na stypendia jest Rektor, który decyduje, czy w danym roku akademicki będzie prowadzony nabór wniosków o przyznanie stypendiów z Własnego funduszu na stypendia.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "ZASADY UBIEGANIA SIĘ O STYPENDIUM",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Z Własnego funduszu na stypendia mogą być wypłacane wyłącznie stypendia za wyniki w nauce dla studentów.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Stypendia z Własnego funduszu na stypendia, o których mowa w ust. 1 mogą być przyznawane:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "za wyniki w nauce studentom pierwszego roku studiów I stopnia, którzy w roku poprzedzającym rok akademicki, w którym ogłaszany jest nabór wniosków stypendialnych uzyskali wynik z egzaminu maturalnego na poziomie, co najmniej 80% punktów na poziomie rozszerzonym z jednego z przedmiotów z grupy obowiązkowych egzaminów w części pisemnej matury;",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "za wyniki w nauce studentom pozostałych lat studiów I stopnia (innych niż wskazane w pkt 1) oraz II stopnia, którzy w roku poprzedzającym rok akademicki, w którym ogłaszany jest nabór wniosków stypendialnych:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "litera",
+            "number": "a",
+            "title": "",
+            "text": "osiągnęli wysoką średnią ocen za poprzedni rok studiów nie niższą niż 4,800;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "b",
+            "title": "",
+            "text": "brali czynny udział w konferencjach o zasięgu co najmniej ogólnopolskim;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "c",
+            "title": "",
+            "text": "uzyskali nagrody w konkursach o zasięgu międzynarodowym lub ogólnopolskim;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "d",
+            "title": "",
+            "text": "brali udział w projektach badawczych związanych z kierunkiem studiów, na którym składany jest wniosek;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "e",
+            "title": "",
+            "text": "stali się autorami publikacji naukowych o zasięgu krajowym lub międzynarodowym;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "f",
+            "title": "",
+            "text": "stali się autorami lub współautorami patentu/wynalazku;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "g",
+            "title": "",
+            "text": "odbywali studia według indywidualnej organizacji studiów przyznanej na podstawie § 20 ust. 1 pkt 1, 5 lub 6 Regulaminu studiów wyższych na Politechnice Rzeszowskiej im. Ignacego;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "litera",
+            "number": "h",
+            "title": "",
+            "text": "odbywali studia częściowe w innej uczelni w ramach programu ERASMUS trwające minimum semestr.",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Osiągnięcia, o których mowa w ust. 2 muszą być uzyskane w okresie od 1 października roku kalendarzowego poprzedzającego złożenie wniosku do 30 września roku, w którym składany jest wniosek, a ponadto muszą być związane z kierunkiem studiów, na którym student ubiega się o przyznanie stypendium.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Spełnienie wymogu średniej ocen, o którym mowa w ust. 2 pkt 2 lit. a) jest obligatoryjne dla studentów studiów I i II stopnia, o których mowa w ust. 2 pkt 2, zaś wymogu osiągnięć naukowych, o których mowa w ust. 2 pkt 1 lit b-h) jest fakultatywne, za spełnienie którego mogą zostać przyznane dodatkowe punkty.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Stypendia, o których mowa w ust. 1, są przyznawane na wniosek studenta. Wniosek jest dostępny w formie elektronicznej po zalogowaniu do systemu USOSweb pod adresem https://usos.prz.edu.pl. Wzór wniosku określa załącznik do niniejszego Regulaminu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Wydrukowany i podpisany przez studenta wniosek student składa w jednostce organizacyjnej uczelni mającej w zakresie obowiązków prowadzenie spraw dotyczących świadczeń dla studentów.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Szczegółowe terminy składania wniosków o przyznanie stypendium ustala Rektor i podaje do wiadomości studentów w sposób zwyczajowo przyjęty w uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "Stypendium z Własnego funduszu na stypendia przyznaje się jednorazowo.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Rektor podejmując decyzję o prowadzeniu naboru wniosków o przyznanie stypendiów z Własnego funduszu na stypendia w danym roku akademickim, w odrębnym komunikacie określi liczbę stypendiów z w tym roku akademickim, przy czym liczba stypendiów nie może być większa niż 100, z uwzględnieniem ust. 10 i 12. W uzasadnionych przypadkach Rektor może dokonać zwiększenia liczby stypendiów.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Liczba stypendiów ustalana jest z podziałem na wydziały, proporcjonalnie do liczby studentów danego wydziału, z uwzględnieniem ust. 11 i 12.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Za 100% studentów przyjmuje się liczbę studentów posiadających status studenta i zarejestrowanych według stanu na dzień 15 października danego roku akademickiego. Do 100% wlicza się także studentów powtarzających zajęcia (przedmiot)/semestr, oczekujących na powtarzanie, przebywających na urlopie od zajęć i realizujących część programu studiów w innej uczelni, w tym zagranicznej. Do 100% nie wlicza się osób, które nie złożyły ślubowania.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "12",
+        "title": "",
+        "text": "15 % z ogólnej liczby stypendiów, o której mowa w ust. 9, przeznacza się dla studentów przyjętych na pierwszy rok studiów w roku złożenia egzaminu maturalnego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "13",
+        "title": "",
+        "text": "Niewykorzystane stypendia na poszczególnych wydziałach mogą być przeznaczone do zwiększenia liczby przyznanych stypendiów na pozostałych wydziałach proporcjonalnie do liczby studentów. Decyzję o zwiększeniu liczby stypendiów dla poszczególnych wydziałów podejmuje Rektor.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "14",
+        "title": "",
+        "text": "Rektor w odrębnym komunikacie ustala wysokość stypendium.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "15",
+        "title": "",
+        "text": "Student ubiegający się o przyznanie stypendium z Własnego funduszu na stypendia zobowiązany jest udokumentować osiągnięcia, o których mowa w ust. 2 poprzez załączenie do wniosków stosownych dowodów.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "PUNKTACJA I SPOSÓB DOKUMENTOWANIA OSIĄGNIĘĆ",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Za wyniki w nauce, o których mowa w § 2 ust. 2 pkt 2 lit. a) przyznaje się liczbę punktów ustaloną według wzoru: (SO-4)x100, gdzie SO oznacza średnią ocen.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Średnią ocen, o której mowa w ust. 1, wyznacza się jako średnią ważoną na podstawie ocen końcowych ze wszystkich zajęć (przedmiotów) przewidzianych w programie studiów danego okresu rozliczeniowego, z uwzględnieniem ust. 3. Średnia ocen jest automatycznie generowana z sytemu USOSweb na podstawie odpowiedniego rankingu sporządzonego przez dziekanat właściwego wydziału.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "W przypadku studenta pierwszego roku studiów II stopnia średnią ocen, o której mowa w ust. 1, ustala się jako średnią arytmetyczną na podstawie ocen końcowych ze wszystkich zajęć (przedmiotów) uzyskanych na ostatnim roku studiów I stopnia.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Student pierwszego roku studiów II stopnia niebędący absolwentem Politechniki Rzeszowskiej im. Ignacego Łukasiewicza składa oświadczenie o średniej arytmetycznej ocen wraz z kopią suplementu do dyplomu oraz dołącza do oświadczenia zaświadczenie z ukończonej szkoły wyższej o obowiązującej skali ocen. Oryginał suplementu do dyplomu należy przedstawić do wglądu celem stwierdzenia zgodności kopii z oryginałem. Za osiągnięcia naukowe studentów zostaną przyznane punkty zgodnie z zasadami określonymi w poniższej tabeli: Osiągnięcie Liczba punktów Sposób potwierdzenia Czynny udział w konferencji o zasięgu międzynarodowym poprzez wygłoszenie referatu jako autor 20 pkt • zaświadczenie organizatora konferencji zawierające datę i miejsce konferencji, nazwę konferencji, nazwę organizatora konferencji, zasięg konferencji, rodzaj wystąpienia, tytuł konferencji, liczbę ośrodków akademickich Czynny udział w konferencji o zasięgu 10 pkt ogólnopolskim poprzez wygłoszenie referatu jako autor reprezentowanych na konferencji; • kopię materiału pokonferencyjnego zawierającego nazwisko osoby występującej z referatem. Zajęcie od 1. do 3. miejsca w konkursie o zasięgu międzynarodowym Indywidualnie 30 pkt • zaświadczenie organizatora konkursu zawierające datę i miejsce uzyskania nagrody w konkursie, nazwę konkursu, nazwę organizatora konkursu, uzyskane miejsce, rodzaj nagrody, zakres tematyczny konkursu, lub • dyplom (certyfikat) zawierający datę i miejsce uzyskania nagrody w konkursie, nazwę konkursu, nazwę organizatora konkursu, uzyskane miejsce, rodzaj nagrody. Grupowo 20 pkt Zajęcie od 1. do 3. miejsca w konkursie o zasięgu ogólnopolskim Indywidualnie 20 pkt Grupowo 10 pkt Udział w projekcie badawczym 15 pkt • zaświadczenie kierownika projektu badawczego zawierające informacje o numerze, źródle finansowania, okresie trwania i celu projektu, roli pełnionej przez studenta w projekcie i zakresie realizowanych przez niego zadań oraz o efektach projektu. Autorstwo publikacji książkowej lub publikacji w czasopiśmie o zasięgu międzynarodowym 25 pkt • zaświadczenie wydawcy o ukazaniu się drukiem publikacji (książki/rozdziału książki lub monografii/rozdziału w monografii, etc.), zawierające informacje: tytuł publikacji, autor/współautor, miejsce wydania (nazwa czasopisma/tytuł książki), miejsce publikacji, rodzaj publikacji (artykuł w czasopiśmie/publikacja książkowa/monografia, etc.), wydawnictwo, data wydania publikacji (miesiąc i rok), numer ISBN lub ISSN, jeżeli został nadany, w przypadku internetowych wersji czasopism naukowych należy podać adres strony www, na której jest dostępna publikacja; lub • kserokopia stron zawierających nazwisko Autorstwo publikacji książkowej lub publikacji w czasopiśmie o zasięgu krajowym, ujęte w wykazie MEiN 18 pkt Wydanie monografii/rozdziału w monografii o zasięgu krajowym – samodzielne autorstwo 14 pkt autora, tytuł publikacji/nazwę czasopisma, książki lub monografii, miejsce i datę wydania, nr ISBN lub ISSN, w przypadku elektronicznej publikacji, należy przedstawić zaświadczenie wydawcy internetowego potwierdzającego publikację elektroniczną na stronie www lub zaświadczenie wydawcy o ukazaniu się wydawnictwa elektronicznego na nośnikach fizycznych (np. CD-ROM, DVD-ROM), zawierające powyższe informacje. Autorstwo patentu/wynalazku 25 pkt •wyciąg z rejestru Urzędu Patentowego RP zawierający numer i nazwę patentu. Współautorstwo patentu/wynalazku 15 pkt Studia według indywidualnej organizacji studiów 10 pkt •zaświadczenie z dziekanatu. Odbyte studia częściowe w innej uczelni w ramach programu ERASMUS trwające minimum semestr 18 pkt •potwierdzenie odbycia studiów w ramach programu ERASMUS oraz czasu ich trwania wystawione przez dziekanat. 6. Łączna liczba punktów jest sumą punktów uzyskanych z tytułu średniej ocen i pozostałych osiągnięć.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "PRZYZNANIE I WYPŁATA STYPENDIUM",
+      "page": 8,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rektor może powołać Komisję ds. Stypendiów z Własnego funduszu na stypendia, zwaną dalej „Komisją”, celem wstępnej oceny wniosków. Powołując Komisję Rektor określi jej skład, przy czym obowiązkowo w skład Komisji wchodzi co najmniej jeden przedstawiciel Samorządu Studenckiego.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Zadaniem Komisji jest wstępna ocena wniosku oraz przekazanie Rektorowi list rankingowych z zaznaczeniem studentów proponowanych do przyznania lub odmowy przyznania stypendium.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Stypendium może otrzymać student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego, który uzyskał wynik z egzaminu maturalnego na poziomie co najmniej 80 % punktów na poziomie rozszerzonym z jednego z przedmiotów z grupy obowiązkowych egzaminów w części pisemnej matury, z uwzględnieniem § 2 ust. 12.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Stypendia dla studentów pierwszego roku studiów pierwszego stopnia są przyznawane w oparciu o listy rankingowe studentów sporządzone w ramach Uczelni na podstawie liczby punktów uzyskanych z egzaminu maturalnego, o których mowa w ust. 3. W przypadku, gdy na ostatniej pozycji listy rankingowej znajduje się więcej studentów z taką samą liczbą punktów, a liczba uprawnionych do otrzymania stypendium spowoduje przekroczenie limitu stypendiów ustalonego przez Rektora, o przyznaniu decyduje kolejność złożenia wniosku. Student jest zobowiązany do złożenia kopii świadectwa dojrzałości (oryginał należy przedstawić do wglądu w celu potwierdzenia zgodności kopii z oryginałem).",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Stypendia dla studentów wyższych lat są przyznawane w oparciu o listy rankingowe studentów sporządzone w ramach wydziału na podstawie liczby punktów uzyskanych za osiągnięcia opisane w § 2 ust. 2.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Listy rankingowe sporządzane przez Biuro Pomocy Materialnej dla Studentów malejąco w oparciu o zgromadzone punkty, począwszy od wyniku największego.",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Stypendia są przyznawane od najwyższego wyniku, a „próg odcięcia” na liście rankingowej jest określany po wyczerpaniu kwoty dostępnej w danym roku akademickim.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "8",
+        "title": "",
+        "text": "W przypadku, gdy na ostatniej pozycji listy rankingowej, o której mowa w ust. 5 znajduje się więcej studentów z taką samą liczbą punktów, a liczba uprawnionych do otrzymania stypendium spowoduje przekroczenie limitu stypendiów ustalonego przez Rektora, o którym mowa w § 2 ust. 9, decyduje najwyższa średnia ocen uzyskana z egzaminów za poprzedni rok studiów. Jeżeli zastosowanie dodatkowego kryterium, o którym mowa w zdaniu poprzednim nie pozwoli na rozstrzygnięcie, to brana jest pod uwagę średnia ważona ocen z całego toku studiów. W przypadku, gdy nie ma możliwości zastosowania kryterium średniej ocen uzyskanej z egzaminów o przyznaniu decyduje średnia ważona ocen z całego toku studiów.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "9",
+        "title": "",
+        "text": "Listy rankingowe zatwierdza Rektor.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "10",
+        "title": "",
+        "text": "Rozstrzygnięcie w sprawie przyznania lub odmowy przyznania stypendium podejmuje Rektor.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "11",
+        "title": "",
+        "text": "Rozstrzygnięcie o przyznaniu lub odmowie przyznania stypendium z Własnego funduszu na stypendia nie jest decyzją administracyjną w rozumieniu Kodeksu postępowania administracyjnego i nie przysługuje od niej odwołanie.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "12",
+        "title": "",
+        "text": "Brak środków na Własnym funduszu na stypendia może stanowić przyczynę odmowy przyznania stypendium, bądź wstrzymania wypłaty przyznanych świadczeń.",
+        "page": 9,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "13",
+        "title": "",
+        "text": "Rektor odmawia przyznania stypendium wnioskodawcy, w przypadku zaistnienia w dniu wydania rozstrzygnięcia następujących okoliczności:",
+        "page": 9,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zostało w stosunku do wnioskodawcy wszczęte postępowanie w przedmiocie skreślenia go z listy studentów;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "wnioskodawca nie posiada statusu studenta Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "wnioskodawca nie dopełnił obowiązków wynikających z Regulaminu studiów, w szczególności nie otrzymał niezbędnych zaliczeń pozwalających na kontynuację studiów w danym roku akademickim;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "wnioskodawca został ukarany karą dyscyplinarną na podstawie prawomocnego orzeczenia komisji dyscyplinarnej dla studentów;",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "wnioskodawca podał dane nieprawdziwe lub niepełne istotne dla przyznania stypendium.",
+          "page": 9,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "WYŁĄCZENIA",
+      "page": 10,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "Każdy przedstawiony wynik w nauce i osiągnięcie naukowe może być podstawą do przyznania stypendium z Własnego funduszu na stypendia tylko jeden raz.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "O stypendium nie może ubiegać się student: 1) przebywający na urlopie od zajęć w roku składania wniosku; 2) przebywający na urlopie od zajęć w roku poprzedzającym rok składania wniosku;",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "powtarzający rok lub semestr studiów;",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "posiadający warunkowy wpis na kolejny rok lub semestr studiów.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "POSTANOWIENIA KOŃCOWE",
+      "page": 10,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wszelkie zmiany regulaminu są możliwe jedynie w uzgodnieniu z Samorządem Studenckim.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "W przypadkach, których nie rozstrzyga niniejszy regulamin decyzje podejmuje Rektor.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Obsługę formalną i finansową Własnego funduszu na stypendia prowadzi Biuro Pomocy Materialnej dla Studentów.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Wypłata przyznanego stypendium odbywać się będzie na rachunek bankowy wskazany przez wnioskodawcę we wniosku.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Stypendium jest przyznawane niezależnie od innych stypendiów i świadczeń.",
+        "page": 10,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "czesc",
+   "heading": "Załącznik do Regulaminu przyznawania i wypłacania stypendiów",
+   "page": 11,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za wyniki w nauce dla studentów, finansowanych z Własnego funduszu na stypendia\nPolitechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 29 maja 2023 r.\n(zarządzenie nr 40/2023 Rektora PRz)\nRzeszów, ………………………\nImię i Nazwisko ………………………………..\nKierunek: ………………………………..\nRok/semestr: ………………………………..\nPoziom studiów: ………………………………..\nForma studiów : ………………………………..\nTelefon: ………………………………..\nAdres: ………………………………..\n………………………………..\nEmail: ………………………………..\nRektor\nPolitechniki Rzeszowskiej im. Ignacego Łukasiewicza\nWniosek o przyznanie stypendium za wyniki w nauce z Własnego funduszu na\nstypendia Politechniki Rzeszowskiej im. Ignacego Łukasiewicza w roku\nakademickim ………/………..\nUprzejmie proszę o przyznanie stypendium z Własnego funduszu na stypendia\nPolitechniki Rzeszowskiej w roku akademickim ………../………. na podstawie\nnastępujących osiągnięć:\nI. W poprzednim roku akademickim uzyskałem/am średnią ocen ....... (Punkty:\nXX,XXX), obliczoną na podstawie rankingu o nazwie: …………………………….\nII. Osiągnięcia uzyskane w poprzednim roku studiów:\nLp. Typ osiągnięcia Osiągnięcie\nPunkty\n1.\nXX,XXX\nSuma uzyskanych punktów: XX,XXX\nIII. Za wyniki w nauce dla studentów przyjętych na pierwszy rok studiów\nw roku złożenia egzaminu maturalnego:",
+      "page": 11,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rok złożenia egzaminu maturalnego: ...................... Uzyskany wynik z egzaminu maturalnego z przedmiotu ……………………………….. na poziomie rozszerzonym - …….. % IV. Załączniki: Dokumenty potwierdzające każde wpisane osiągnięcie. Kopia świadectwa maturalnego. Oświadczenie Świadomy/a odpowiedzialności za podanie nieprawdziwych danych, w tym odpowiedzialności dyscyplinarnej, aż do wydalenia z Uczelni i obowiązku zwrotu nienależnie pobranego stypendium oświadczam, że przedstawione we wniosku informacje i dane oraz załączone do wniosku dokumenty, dotyczące wnioskowanego stypendium są kompletne i zgodne ze stanem faktycznym. Oświadczam, że zapoznałem/am się z obowiązującym „Regulaminem przyznawania i wypłacania stypendiów za wyniki w nauce dla studentów, finansowanych z Własnego funduszu na stypendia Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 29 maja 2023 r.”. ………………….……….... ……….…………..……… data czytelny podpis studenta",
+        "page": 12,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "POSTANOWIENIA OGÓLNE",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Regulamin określa zasady i tryb przyznawania w danym roku akademickim jednorazowych stypendiów za wyniki w nauce z Własnego funduszu na stypendia, zwanego dalej „Własnym funduszem na stypendia” Politechniki Rzeszowskiej im. Ignacego Łukasiewicza.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Środki Własnego funduszu na stypendia pochodzą z następujących źródeł:\n1) z odpisów w ciężar kosztów działalności w zakresie kształcenia i działalności naukowej,\n2) z wpłat osób fizycznych i osób prawnych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust3",
+   "segment": "",
+   "unit": "§ 1 ust. 3",
+   "path": [],
+   "text": "3. Dysponentem Własnego funduszu na stypendia jest Rektor, który decyduje, czy w danym roku akademicki będzie prowadzony nabór wniosków o przyznanie stypendiów z Własnego funduszu na stypendia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "ZASADY UBIEGANIA SIĘ O STYPENDIUM",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Z Własnego funduszu na stypendia mogą być wypłacane wyłącznie stypendia za wyniki w nauce dla studentów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Stypendia z Własnego funduszu na stypendia, o których mowa w ust. 1 mogą być przyznawane:\n1) za wyniki w nauce studentom pierwszego roku studiów I stopnia, którzy w roku poprzedzającym rok akademicki, w którym ogłaszany jest nabór wniosków stypendialnych uzyskali wynik z egzaminu maturalnego na poziomie, co najmniej 80% punktów na poziomie rozszerzonym z jednego z przedmiotów z grupy obowiązkowych egzaminów w części pisemnej matury;\n2) za wyniki w nauce studentom pozostałych lat studiów I stopnia (innych niż wskazane w pkt 1) oraz II stopnia, którzy w roku poprzedzającym rok akademicki, w którym ogłaszany jest nabór wniosków stypendialnych:\na) osiągnęli wysoką średnią ocen za poprzedni rok studiów nie niższą niż 4,800;\nb) brali czynny udział w konferencjach o zasięgu co najmniej ogólnopolskim;\nc) uzyskali nagrody w konkursach o zasięgu międzynarodowym lub ogólnopolskim;\nd) brali udział w projektach badawczych związanych z kierunkiem studiów, na którym składany jest wniosek;\ne) stali się autorami publikacji naukowych o zasięgu krajowym lub międzynarodowym;\nf) stali się autorami lub współautorami patentu/wynalazku;\ng) odbywali studia według indywidualnej organizacji studiów przyznanej na podstawie § 20 ust. 1 pkt 1, 5 lub 6 Regulaminu studiów wyższych na Politechnice Rzeszowskiej im. Ignacego;\nh) odbywali studia częściowe w innej uczelni w ramach programu ERASMUS trwające minimum semestr.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Osiągnięcia, o których mowa w ust. 2 muszą być uzyskane w okresie od 1 października roku kalendarzowego poprzedzającego złożenie wniosku do 30 września roku, w którym składany jest wniosek, a ponadto muszą być związane z kierunkiem studiów, na którym student ubiega się o przyznanie stypendium.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [],
+   "text": "4. Spełnienie wymogu średniej ocen, o którym mowa w ust. 2 pkt 2 lit. a) jest obligatoryjne dla studentów studiów I i II stopnia, o których mowa w ust. 2 pkt 2, zaś wymogu osiągnięć naukowych, o których mowa w ust. 2 pkt 1 lit b-h) jest fakultatywne, za spełnienie którego mogą zostać przyznane dodatkowe punkty.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [],
+   "text": "5. Stypendia, o których mowa w ust. 1, są przyznawane na wniosek studenta. Wniosek jest dostępny w formie elektronicznej po zalogowaniu do systemu USOSweb pod adresem https://usos.prz.edu.pl. Wzór wniosku określa załącznik do niniejszego Regulaminu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [],
+   "text": "6. Wydrukowany i podpisany przez studenta wniosek student składa w jednostce organizacyjnej uczelni mającej w zakresie obowiązków prowadzenie spraw dotyczących świadczeń dla studentów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust7",
+   "segment": "",
+   "unit": "§ 2 ust. 7",
+   "path": [],
+   "text": "7. Szczegółowe terminy składania wniosków o przyznanie stypendium ustala Rektor i podaje do wiadomości studentów w sposób zwyczajowo przyjęty w uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust8",
+   "segment": "",
+   "unit": "§ 2 ust. 8",
+   "path": [],
+   "text": "8. Stypendium z Własnego funduszu na stypendia przyznaje się jednorazowo.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust9",
+   "segment": "",
+   "unit": "§ 2 ust. 9",
+   "path": [],
+   "text": "9. Rektor podejmując decyzję o prowadzeniu naboru wniosków o przyznanie stypendiów z Własnego funduszu na stypendia w danym roku akademickim, w odrębnym komunikacie określi liczbę stypendiów z w tym roku akademickim, przy czym liczba stypendiów nie może być większa niż 100, z uwzględnieniem ust. 10 i 12. W uzasadnionych przypadkach Rektor może dokonać zwiększenia liczby stypendiów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust10",
+   "segment": "",
+   "unit": "§ 2 ust. 10",
+   "path": [],
+   "text": "10. Liczba stypendiów ustalana jest z podziałem na wydziały, proporcjonalnie do liczby studentów danego wydziału, z uwzględnieniem ust. 11 i 12.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust11",
+   "segment": "",
+   "unit": "§ 2 ust. 11",
+   "path": [],
+   "text": "11. Za 100% studentów przyjmuje się liczbę studentów posiadających status studenta i zarejestrowanych według stanu na dzień 15 października danego roku akademickiego. Do 100% wlicza się także studentów powtarzających zajęcia (przedmiot)/semestr, oczekujących na powtarzanie, przebywających na urlopie od zajęć i realizujących część programu studiów w innej uczelni, w tym zagranicznej. Do 100% nie wlicza się osób, które nie złożyły ślubowania.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust12",
+   "segment": "",
+   "unit": "§ 2 ust. 12",
+   "path": [],
+   "text": "12. 15 % z ogólnej liczby stypendiów, o której mowa w ust. 9, przeznacza się dla studentów przyjętych na pierwszy rok studiów w roku złożenia egzaminu maturalnego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust13",
+   "segment": "",
+   "unit": "§ 2 ust. 13",
+   "path": [],
+   "text": "13. Niewykorzystane stypendia na poszczególnych wydziałach mogą być przeznaczone do zwiększenia liczby przyznanych stypendiów na pozostałych wydziałach proporcjonalnie do liczby studentów. Decyzję o zwiększeniu liczby stypendiów dla poszczególnych wydziałów podejmuje Rektor.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust14",
+   "segment": "",
+   "unit": "§ 2 ust. 14",
+   "path": [],
+   "text": "14. Rektor w odrębnym komunikacie ustala wysokość stypendium.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§2/ust15",
+   "segment": "",
+   "unit": "§ 2 ust. 15",
+   "path": [],
+   "text": "15. Student ubiegający się o przyznanie stypendium z Własnego funduszu na stypendia zobowiązany jest udokumentować osiągnięcia, o których mowa w ust. 2 poprzez załączenie do wniosków stosownych dowodów.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3",
+   "segment": "",
+   "unit": "§ 3",
+   "path": [],
+   "text": "PUNKTACJA I SPOSÓB DOKUMENTOWANIA OSIĄGNIĘĆ",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Za wyniki w nauce, o których mowa w § 2 ust. 2 pkt 2 lit. a) przyznaje się liczbę punktów ustaloną według wzoru: (SO-4)x100, gdzie SO oznacza średnią ocen.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Średnią ocen, o której mowa w ust. 1, wyznacza się jako średnią ważoną na podstawie ocen końcowych ze wszystkich zajęć (przedmiotów) przewidzianych w programie studiów danego okresu rozliczeniowego, z uwzględnieniem ust. 3. Średnia ocen jest automatycznie generowana z sytemu USOSweb na podstawie odpowiedniego rankingu sporządzonego przez dziekanat właściwego wydziału.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. W przypadku studenta pierwszego roku studiów II stopnia średnią ocen, o której mowa w ust. 1, ustala się jako średnią arytmetyczną na podstawie ocen końcowych ze wszystkich zajęć (przedmiotów) uzyskanych na ostatnim roku studiów I stopnia.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Student pierwszego roku studiów II stopnia niebędący absolwentem Politechniki Rzeszowskiej im. Ignacego Łukasiewicza składa oświadczenie o średniej arytmetycznej ocen wraz z kopią suplementu do dyplomu oraz dołącza do oświadczenia zaświadczenie z ukończonej szkoły wyższej o obowiązującej skali ocen. Oryginał suplementu do dyplomu należy przedstawić do wglądu celem stwierdzenia zgodności kopii z oryginałem. Za osiągnięcia naukowe studentów zostaną przyznane punkty zgodnie z zasadami określonymi w poniższej tabeli: Osiągnięcie Liczba punktów Sposób potwierdzenia Czynny udział w konferencji o zasięgu międzynarodowym poprzez wygłoszenie referatu jako autor 20 pkt • zaświadczenie organizatora konferencji zawierające datę i miejsce konferencji, nazwę konferencji, nazwę organizatora konferencji, zasięg konferencji, rodzaj wystąpienia, tytuł konferencji, liczbę ośrodków akademickich Czynny udział w konferencji o zasięgu 10 pkt ogólnopolskim poprzez wygłoszenie referatu jako autor reprezentowanych na konferencji; • kopię materiału pokonferencyjnego zawierającego nazwisko osoby występującej z referatem. Zajęcie od 1. do 3. miejsca w konkursie o zasięgu międzynarodowym Indywidualnie 30 pkt • zaświadczenie organizatora konkursu zawierające datę i miejsce uzyskania nagrody w konkursie, nazwę konkursu, nazwę organizatora konkursu, uzyskane miejsce, rodzaj nagrody, zakres tematyczny konkursu, lub • dyplom (certyfikat) zawierający datę i miejsce uzyskania nagrody w konkursie, nazwę konkursu, nazwę organizatora konkursu, uzyskane miejsce, rodzaj nagrody. Grupowo 20 pkt Zajęcie od 1. do 3. miejsca w konkursie o zasięgu ogólnopolskim Indywidualnie 20 pkt Grupowo 10 pkt Udział w projekcie badawczym 15 pkt • zaświadczenie kierownika projektu badawczego zawierające informacje o numerze, źródle finansowania, okresie trwania i celu projektu, roli pełnionej przez studenta w projekcie i zakresie realizowanych przez niego zadań oraz o efektach projektu. Autorstwo publikacji książkowej lub publikacji w czasopiśmie o zasięgu międzynarodowym 25 pkt • zaświadczenie wydawcy o ukazaniu się drukiem publikacji (książki/rozdziału książki lub monografii/rozdziału w monografii, etc.), zawierające informacje: tytuł publikacji, autor/współautor, miejsce wydania (nazwa czasopisma/tytuł książki), miejsce publikacji, rodzaj publikacji (artykuł w czasopiśmie/publikacja książkowa/monografia, etc.), wydawnictwo, data wydania publikacji (miesiąc i rok), numer ISBN lub ISSN, jeżeli został nadany, w przypadku internetowych wersji czasopism naukowych należy podać adres strony www, na której jest dostępna publikacja; lub • kserokopia stron zawierających nazwisko Autorstwo publikacji książkowej lub publikacji w czasopiśmie o zasięgu krajowym, ujęte w wykazie MEiN 18 pkt Wydanie monografii/rozdziału w monografii o zasięgu krajowym – samodzielne autorstwo 14 pkt autora, tytuł publikacji/nazwę czasopisma, książki lub monografii, miejsce i datę wydania, nr ISBN lub ISSN, w przypadku elektronicznej publikacji, należy przedstawić zaświadczenie wydawcy internetowego potwierdzającego publikację elektroniczną na stronie www lub zaświadczenie wydawcy o ukazaniu się wydawnictwa elektronicznego na nośnikach fizycznych (np. CD-ROM, DVD-ROM), zawierające powyższe informacje. Autorstwo patentu/wynalazku 25 pkt •wyciąg z rejestru Urzędu Patentowego RP zawierający numer i nazwę patentu. Współautorstwo patentu/wynalazku 15 pkt Studia według indywidualnej organizacji studiów 10 pkt •zaświadczenie z dziekanatu. Odbyte studia częściowe w innej uczelni w ramach programu ERASMUS trwające minimum semestr 18 pkt •potwierdzenie odbycia studiów w ramach programu ERASMUS oraz czasu ich trwania wystawione przez dziekanat. 6. Łączna liczba punktów jest sumą punktów uzyskanych z tytułu średniej ocen i pozostałych osiągnięć.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "PRZYZNANIE I WYPŁATA STYPENDIUM",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Rektor może powołać Komisję ds. Stypendiów z Własnego funduszu na stypendia, zwaną dalej „Komisją”, celem wstępnej oceny wniosków. Powołując Komisję Rektor określi jej skład, przy czym obowiązkowo w skład Komisji wchodzi co najmniej jeden przedstawiciel Samorządu Studenckiego.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Zadaniem Komisji jest wstępna ocena wniosku oraz przekazanie Rektorowi list rankingowych z zaznaczeniem studentów proponowanych do przyznania lub odmowy przyznania stypendium.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Stypendium może otrzymać student przyjęty na pierwszy rok studiów w roku złożenia egzaminu maturalnego, który uzyskał wynik z egzaminu maturalnego na poziomie co najmniej 80 % punktów na poziomie rozszerzonym z jednego z przedmiotów z grupy obowiązkowych egzaminów w części pisemnej matury, z uwzględnieniem § 2 ust. 12.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Stypendia dla studentów pierwszego roku studiów pierwszego stopnia są przyznawane w oparciu o listy rankingowe studentów sporządzone w ramach Uczelni na podstawie liczby punktów uzyskanych z egzaminu maturalnego, o których mowa w ust. 3. W przypadku, gdy na ostatniej pozycji listy rankingowej znajduje się więcej studentów z taką samą liczbą punktów, a liczba uprawnionych do otrzymania stypendium spowoduje przekroczenie limitu stypendiów ustalonego przez Rektora, o przyznaniu decyduje kolejność złożenia wniosku. Student jest zobowiązany do złożenia kopii świadectwa dojrzałości (oryginał należy przedstawić do wglądu w celu potwierdzenia zgodności kopii z oryginałem).",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [],
+   "text": "5. Stypendia dla studentów wyższych lat są przyznawane w oparciu o listy rankingowe studentów sporządzone w ramach wydziału na podstawie liczby punktów uzyskanych za osiągnięcia opisane w § 2 ust. 2.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust6",
+   "segment": "",
+   "unit": "§ 4 ust. 6",
+   "path": [],
+   "text": "6. Listy rankingowe sporządzane przez Biuro Pomocy Materialnej dla Studentów malejąco w oparciu o zgromadzone punkty, począwszy od wyniku największego.",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "§4/ust7",
+   "segment": "",
+   "unit": "§ 4 ust. 7",
+   "path": [],
+   "text": "7. Stypendia są przyznawane od najwyższego wyniku, a „próg odcięcia” na liście rankingowej jest określany po wyczerpaniu kwoty dostępnej w danym roku akademickim.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§4/ust8",
+   "segment": "",
+   "unit": "§ 4 ust. 8",
+   "path": [],
+   "text": "8. W przypadku, gdy na ostatniej pozycji listy rankingowej, o której mowa w ust. 5 znajduje się więcej studentów z taką samą liczbą punktów, a liczba uprawnionych do otrzymania stypendium spowoduje przekroczenie limitu stypendiów ustalonego przez Rektora, o którym mowa w § 2 ust. 9, decyduje najwyższa średnia ocen uzyskana z egzaminów za poprzedni rok studiów. Jeżeli zastosowanie dodatkowego kryterium, o którym mowa w zdaniu poprzednim nie pozwoli na rozstrzygnięcie, to brana jest pod uwagę średnia ważona ocen z całego toku studiów. W przypadku, gdy nie ma możliwości zastosowania kryterium średniej ocen uzyskanej z egzaminów o przyznaniu decyduje średnia ważona ocen z całego toku studiów.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§4/ust9",
+   "segment": "",
+   "unit": "§ 4 ust. 9",
+   "path": [],
+   "text": "9. Listy rankingowe zatwierdza Rektor.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§4/ust10",
+   "segment": "",
+   "unit": "§ 4 ust. 10",
+   "path": [],
+   "text": "10. Rozstrzygnięcie w sprawie przyznania lub odmowy przyznania stypendium podejmuje Rektor.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§4/ust11",
+   "segment": "",
+   "unit": "§ 4 ust. 11",
+   "path": [],
+   "text": "11. Rozstrzygnięcie o przyznaniu lub odmowie przyznania stypendium z Własnego funduszu na stypendia nie jest decyzją administracyjną w rozumieniu Kodeksu postępowania administracyjnego i nie przysługuje od niej odwołanie.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§4/ust12",
+   "segment": "",
+   "unit": "§ 4 ust. 12",
+   "path": [],
+   "text": "12. Brak środków na Własnym funduszu na stypendia może stanowić przyczynę odmowy przyznania stypendium, bądź wstrzymania wypłaty przyznanych świadczeń.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§4/ust13",
+   "segment": "",
+   "unit": "§ 4 ust. 13",
+   "path": [],
+   "text": "13. Rektor odmawia przyznania stypendium wnioskodawcy, w przypadku zaistnienia w dniu wydania rozstrzygnięcia następujących okoliczności:\n1) zostało w stosunku do wnioskodawcy wszczęte postępowanie w przedmiocie skreślenia go z listy studentów;\n2) wnioskodawca nie posiada statusu studenta Politechniki Rzeszowskiej im. Ignacego Łukasiewicza;\n3) wnioskodawca nie dopełnił obowiązków wynikających z Regulaminu studiów, w szczególności nie otrzymał niezbędnych zaliczeń pozwalających na kontynuację studiów w danym roku akademickim;\n4) wnioskodawca został ukarany karą dyscyplinarną na podstawie prawomocnego orzeczenia komisji dyscyplinarnej dla studentów;\n5) wnioskodawca podał dane nieprawdziwe lub niepełne istotne dla przyznania stypendium.",
+   "page": 9,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "WYŁĄCZENIA\n1) Każdy przedstawiony wynik w nauce i osiągnięcie naukowe może być podstawą do przyznania stypendium z Własnego funduszu na stypendia tylko jeden raz.\n2) O stypendium nie może ubiegać się student: 1) przebywający na urlopie od zajęć w roku składania wniosku; 2) przebywający na urlopie od zajęć w roku poprzedzającym rok składania wniosku;\n3) powtarzający rok lub semestr studiów;\n4) posiadający warunkowy wpis na kolejny rok lub semestr studiów.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "POSTANOWIENIA KOŃCOWE",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Wszelkie zmiany regulaminu są możliwe jedynie w uzgodnieniu z Samorządem Studenckim.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. W przypadkach, których nie rozstrzyga niniejszy regulamin decyzje podejmuje Rektor.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. Obsługę formalną i finansową Własnego funduszu na stypendia prowadzi Biuro Pomocy Materialnej dla Studentów.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [],
+   "text": "4. Wypłata przyznanego stypendium odbywać się będzie na rachunek bankowy wskazany przez wnioskodawcę we wniosku.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [],
+   "text": "5. Stypendium jest przyznawane niezależnie od innych stypendiów i świadczeń.",
+   "page": 10,
+   "note": ""
+  },
+  {
+   "id": "czesc/fragment1",
+   "segment": "czesc",
+   "unit": "czesc fragment 1",
+   "path": [
+    "Załącznik do Regulaminu przyznawania i wypłacania stypendiów"
+   ],
+   "text": "za wyniki w nauce dla studentów, finansowanych z Własnego funduszu na stypendia\nPolitechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 29 maja 2023 r.\n(zarządzenie nr 40/2023 Rektora PRz)\nRzeszów, ………………………\nImię i Nazwisko ………………………………..\nKierunek: ………………………………..\nRok/semestr: ………………………………..\nPoziom studiów: ………………………………..\nForma studiów : ………………………………..\nTelefon: ………………………………..\nAdres: ………………………………..\n………………………………..\nEmail: ………………………………..\nRektor\nPolitechniki Rzeszowskiej im. Ignacego Łukasiewicza\nWniosek o przyznanie stypendium za wyniki w nauce z Własnego funduszu na\nstypendia Politechniki Rzeszowskiej im. Ignacego Łukasiewicza w roku\nakademickim ………/………..\nUprzejmie proszę o przyznanie stypendium z Własnego funduszu na stypendia\nPolitechniki Rzeszowskiej w roku akademickim ………../………. na podstawie\nnastępujących osiągnięć:\nI. W poprzednim roku akademickim uzyskałem/am średnią ocen ....... (Punkty:\nXX,XXX), obliczoną na podstawie rankingu o nazwie: …………………………….\nII. Osiągnięcia uzyskane w poprzednim roku studiów:\nLp. Typ osiągnięcia Osiągnięcie\nPunkty\n1.\nXX,XXX\nSuma uzyskanych punktów: XX,XXX\nIII. Za wyniki w nauce dla studentów przyjętych na pierwszy rok studiów\nw roku złożenia egzaminu maturalnego:\n1. Rok złożenia egzaminu maturalnego: ...................... Uzyskany wynik z egzaminu maturalnego z przedmiotu ……………………………….. na poziomie rozszerzonym - …….. % IV. Załączniki: Dokumenty potwierdzające każde wpisane osiągnięcie. Kopia świadectwa maturalnego. Oświadczenie Świadomy/a odpowiedzialności za podanie nieprawdziwych danych, w tym odpowiedzialności dyscyplinarnej, aż do wydalenia z Uczelni i obowiązku zwrotu nienależnie pobranego stypendium oświadczam, że przedstawione we wniosku informacje i dane oraz załączone do wniosku dokumenty, dotyczące wnioskowanego stypendium są kompletne i zgodne ze stanem faktycznym. Oświadczam, że zapoznałem/am się z obowiązującym „Regulaminem przyznawania i wypłacania stypendiów za wyniki w nauce dla studentów, finansowanych z Własnego funduszu na stypendia Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 29 maja 2023 r.”. ………………….……….... ……….…………..……… data czytelny podpis studenta",
+   "page": 11,
+   "note": ""
+  }
+ ]
+}

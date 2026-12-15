@@ -1,0 +1,115 @@
+{
+ "document": "dyplom-wbisia/procedura-zlozenia-pracy-dyplomowej",
+ "work": "dyplom-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura złożenia pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student jest zobowiązany złożyć pracę dyplomową w roku planowego ukończenia studiów, nie później niż do końca sesji poprawkowej danego semestru.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student składa pracę dyplomową w formie elektronicznej w systemie Archiwum Prac Dyplomowych (APD; apd.prz.edu.pl).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student wprowadza elektroniczną wersję pracy (w formatach preferowany pdf lub doc lub docx lub odt lub rtf ) do Archiwum Prac Dyplomowych (APD) wybierając w APD rodzaj pliku \"Praca\", oraz załączniki związanie z pracą (rysunki, koniecznie plakat jako załącznik PDF, modele obliczeniowe itp.) wybierając w APD rodzaj pliku \"Inny\" (o dopuszczalnych formatach pdf, zip, doc, docx, rtf, odt).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzenia za pomocą Jednolitego Systemu Antyplagiatowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opiekun pracy na podstawie raportu podobieństwa podejmuje decyzję o dopuszczeniu pracy do obrony. Wydruk raportu z systemu antyplagiatowego, wraz z opinią opiekuna pracy student przekazuje do dziekanatu (podpisany skan) drogą elektroniczną.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student ma obowiązek wskazać w pracy, czy i w jakim zakresie korzystał z narzędzi GenAI. Wzór oświadczenia zawierającego wykaz obszarów i narzędzi GenAI wykorzystanych w pracy znajduje się w załączniku (plik DOCX).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Procedura złożenia pracy dyplomowej\nStudent jest zobowiązany złożyć pracę dyplomową w roku planowego ukończenia studiów, nie później niż do końca sesji poprawkowej danego semestru.\nStudent składa pracę dyplomową w formie elektronicznej w systemie Archiwum Prac Dyplomowych (APD; apd.prz.edu.pl).\nStudent wprowadza elektroniczną wersję pracy (w formatach preferowany pdf lub doc lub docx lub odt lub rtf ) do Archiwum Prac Dyplomowych (APD) wybierając w APD rodzaj pliku \"Praca\", oraz załączniki związanie z pracą (rysunki, koniecznie plakat jako załącznik PDF, modele obliczeniowe itp.) wybierając w APD rodzaj pliku \"Inny\" (o dopuszczalnych formatach pdf, zip, doc, docx, rtf, odt).\nOpiekun pracy, w celu weryfikacji oryginalności i samodzielności jej wykonania, poddaje tekst pracy dostępny w systemie APD procedurze sprawdzenia za pomocą Jednolitego Systemu Antyplagiatowego.\nOpiekun pracy na podstawie raportu podobieństwa podejmuje decyzję o dopuszczeniu pracy do obrony. Wydruk raportu z systemu antyplagiatowego, wraz z opinią opiekuna pracy student przekazuje do dziekanatu (podpisany skan) drogą elektroniczną.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Student ma obowiązek wskazać w pracy, czy i w jakim zakresie korzystał z narzędzi GenAI. Wzór oświadczenia zawierającego wykaz obszarów i narzędzi GenAI wykorzystanych w pracy znajduje się w załączniku (plik DOCX).",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "document": "dziekanat-wbisia/studia-niestacjonarne",
+ "work": "dziekanat-wbisia",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studia niestacjonarne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dziekanat nieczynny w dniu 4 lipca 2026 r. (sobota).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Starszy specjalista ds. administracyjnych - tok studiów niestacjonarnych na kierunkach budownictwo, inżynieria środowiska oraz geodezja i planowanie przestrzenne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "mgr Anna Drążek",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Budynek P, pok. P-121a, tel. 17 865 1248",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Godziny przyjęć:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poniedziałek: zamknięte",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wtorek - piątek: 11:00 - 14:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sobota - w terminach zjazdów: 11:00 - 14:00",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niedziela: zamknięte",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "email: adrazek@prz.edu.pl",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Studia niestacjonarne\nDziekanat nieczynny w dniu 4 lipca 2026 r. (sobota).\nStarszy specjalista ds. administracyjnych - tok studiów niestacjonarnych na kierunkach budownictwo, inżynieria środowiska oraz geodezja i planowanie przestrzenne\nmgr Anna Drążek\nBudynek P, pok. P-121a, tel. 17 865 1248\nGodziny przyjęć:\nponiedziałek: zamknięte\nwtorek - piątek: 11:00 - 14:00\nsobota - w terminach zjazdów: 11:00 - 14:00\nniedziela: zamknięte\nemail: adrazek@prz.edu.pl",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jak zaliczyć przedmiot Drzewa decyzyjne i kto go prowadzi?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przedmiot\", \"przedmiot\": \"drzewa decyzyjne\", \"aspekt\": \"zaliczenie\"}, {\"co\": \"kto_prowadzi\", \"przedmiot\": \"drzewa decyzyjne\"}]}", "prompt_tokens": 6059, "completion_tokens": 116, "finish_reason": "stop"}

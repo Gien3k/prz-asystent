@@ -1,0 +1,265 @@
+{
+ "document": "dyplom-wbmil/praca-dyplomowa",
+ "work": "dyplom-wbmil",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wytyczne do opracowania i redakcji pracy dyplomowej (2025)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zobowiązany jest do złożenia karty przebiegu pracy dyplomowej na co najmniej 9 miesięcy przed obroną.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zobowiązany jest wgrać pracę dyplomową do APD min 17 dni przed planowanym terminem obrony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegóły znajdują się w procedurze.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student zobowiązany jest do poinformowania opiekuna pracy o terminie obrony.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Instrukcja dla studentów - ARCHIWUM PRAC DYPLOMOWYCH na stronie: https://apd.prz.edu.pl/ (dostępna po zalogowaniu w zakładce Informacje)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokumenty do obrony pracy dyplomowej:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Praca dyplomowa składana w wersji elektronicznej w systemie APD, której integralną część muszą stanowić (Zarządzenie nr 11/2025 Rektora PRz):",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "a) strona tytułowa (karta przebiegu pracy dyplomowej - KPPD);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "b) streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "c) nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "d) tabela zawierająca wykaz obszarów i narzędzi GenAI wykorzystanych przez studenta w trakcie wykonywania pracy dyplomowej (obowiązuje studentów wybierających tematy prac dyplomowych począwszy od semestru letniego roku akademickiego 2024/2025)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Oświadczenie o samodzielnym wykonaniu pracy – w wersji elektronicznej w systemie APD.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Wniosek o wydanie kompletu dyplomu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Karta obiegowa - od dnia 17.11.2021 (zgodnie z zarządzeniem Rektora nr 108/2021 z dnia 17 listopada 2021 obowiązuje elektroniczna karta obiegowa, którą generuje pracownik dziekanatu).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Proces należy śledzić na stronie USOSWeb po zalogowaniu się (Zakładki: \"DLA WSZYSTKICH\" -> \"MOJE OBIEGÓWKI\").",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W dniu odbioru dyplomu absolwent ma możliwość złożenia Deklaracji przystąpienia do \"Badania losów zawodowych absolwentów Politechniki Rzeszowskiej\". (Zarządzenie nr 68/2021 Rektora PRz)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Druki dostępne na stronie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbiór dyplomu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbiór osobisty we właściwym dziekanacie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W uzasadnionych przypadkach dyplom może być wydany osobie z upoważnieniem notarialnym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Praca dyplomowa\nWytyczne do opracowania i redakcji pracy dyplomowej (2025)\nStudent zobowiązany jest do złożenia karty przebiegu pracy dyplomowej na co najmniej 9 miesięcy przed obroną.\nStudent zobowiązany jest wgrać pracę dyplomową do APD min 17 dni przed planowanym terminem obrony.\nSzczegóły znajdują się w procedurze.\nStudent zobowiązany jest do poinformowania opiekuna pracy o terminie obrony.\nInstrukcja dla studentów - ARCHIWUM PRAC DYPLOMOWYCH na stronie: https://apd.prz.edu.pl/ (dostępna po zalogowaniu w zakładce Informacje)\nDokumenty do obrony pracy dyplomowej:\n1. Praca dyplomowa składana w wersji elektronicznej w systemie APD, której integralną część muszą stanowić (Zarządzenie nr 11/2025 Rektora PRz):\na) strona tytułowa (karta przebiegu pracy dyplomowej - KPPD);\nb) streszczenie w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski);\nc) nie więcej niż 5 słów kluczowych w języku oryginału i języku angielskim (a także w języku polskim, jeżeli język oryginału jest inny niż język polski;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "d) tabela zawierająca wykaz obszarów i narzędzi GenAI wykorzystanych przez studenta w trakcie wykonywania pracy dyplomowej (obowiązuje studentów wybierających tematy prac dyplomowych począwszy od semestru letniego roku akademickiego 2024/2025)\n2. Oświadczenie o samodzielnym wykonaniu pracy – w wersji elektronicznej w systemie APD.\n3. Wniosek o wydanie kompletu dyplomu.\n4. Karta obiegowa - od dnia 17.11.2021 (zgodnie z zarządzeniem Rektora nr 108/2021 z dnia 17 listopada 2021 obowiązuje elektroniczna karta obiegowa, którą generuje pracownik dziekanatu).\nProces należy śledzić na stronie USOSWeb po zalogowaniu się (Zakładki: \"DLA WSZYSTKICH\" -> \"MOJE OBIEGÓWKI\").\nW dniu odbioru dyplomu absolwent ma możliwość złożenia Deklaracji przystąpienia do \"Badania losów zawodowych absolwentów Politechniki Rzeszowskiej\". (Zarządzenie nr 68/2021 Rektora PRz)\nDruki dostępne na stronie.\nOdbiór dyplomu\nOdbiór osobisty we właściwym dziekanacie\nW uzasadnionych przypadkach dyplom może być wydany osobie z upoważnieniem notarialnym.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1347 @@
+{
+ "document": "dyplom-wz/wymogi_pisania_prac_inzynierskich_2026-doc",
+ "work": "dyplom-wz",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYMOGI DOTYCZĄCE REDAKCJI",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRAC DYPLOMOWYCH",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(inżynierskich)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przygotowywanych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na Wydziale Zarządzania PRz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(aktualizacja 09.11.2024 r.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wprowadzenie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dokument ma na celu przedstawienie podstawowych wymagań podczas pisania pracy dyplomowej inżynierskiej. Przedstawiono w nim następujące zagadnienia:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagania ogólne,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagania formalne (objętość pracy inżynierskiej, struktura pracy inżynierskiej, bibliografia),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagania merytoryczne,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wymagania edytorskie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa realizowana na kierunkach inżynierskich prowadzonych na Wydziale Zarządzania Politechniki Rzeszowskiej stanowi podsumowanie 3,5 letniego cyklu kształcenia na studiach pierwszego stopnia. Praca inżynierska powinna spełniać wymagania stawiane opracowaniom naukowym i być przygotowana w pełnej zgodności z obowiązującymi wymaganiami formalnymi i merytorycznymi.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowe zasady dotyczące pracy dyplomowej oraz egzaminu dyplomowego określa Regulamin Studiów PRz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pracę dyplomową wykonuje samodzielnie student pod opieką promotora – nauczyciela akademickiego z tytułem profesora, ze stopniem doktora habilitowanego lub doktora. Zakres tematyczny pracy powinien być związany z kierunkiem studiowanym przez studenta oraz z dorobkiem i działalnością badawczą promotora.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymogi ogólne pracy dyplomowej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nadrzędną zasadą obowiązującą przy wyborze problematyki pracy inżynierskiej jest zgodność z kierunkiem studiów i efektami uczenia się absolwenta, określonych w standardach kształcenia. Zatem, praca dyplomowa musi dotyczyć dokładnie sprecyzowanego problemu, zgodnego z kierunkiem studiów, co powinno mieć odzwierciadlenie w jej tytule. Tematyka pracy powinna dotyczyć wąskiego zakresu zagadnień, z wyraźnym ukierunkowaniem zawodowym. Praca inżynierska powinna zawierać treści oryginalne, które stanowią wkład własny przygotowującego ją studenta. Autor jest zobowiązany do przestrzegania zasad dobrej praktyki i rzetelności badań naukowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Należy pamiętać, że nie jest dopuszczalne kilkakrotne wykorzystywanie danej pracy (lub jej obszernych fragmentów) do uzyskania różnych tytułów naukowych i zawodowych, co oznacza, że praca magisterska nie powinna być bezpośrednią kontynuacją pracy inżynierskiej. Zasady funkcjonowania procedury antyplagiatowej na Wydziale Zarządzania PRz są dostępne na stronie: http://wz.prz.edu.pl/pl/studenci/praca-dyplomowa/procedura-antyplagiatowa/.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa inżynierska powinna mieć charakter:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projektowy lub projekcyjny (np. projekt organizacji, projekt systemu zarządzania, projekt systemu ekonomicznego, projekt systemu informacyjnego dla zarządzania, biznes plan przedsięwzięcia, plan marketingowy, projekcja ekonomiczno-finansowa, projekt rozwiązania technicznego, projekt organizacji magazynu),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "aplikacyjny (projekt i propozycja jego wdrożenia u konkretnego adresata),",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "metodyczny (opracowanie nowej lub znaczące zmodyfikowanie istniejącej metody analitycznej, pomiarowej z potencjałem zastosowania w obszarze studiowanego kierunku).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Problem inżynierski może być rozwiązywany poprzez:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projekt systemu lub jego fragmentu, urządzenia;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wdrożenie lub jego koncepcja: urządzenia, instalacji, systemu lub jego fragmentu;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opracowanie nowych lub istotnie udoskonalonych algorytmów, procedur lub instrukcji dotyczących funkcjonowania urządzeń, systemów lub ich fragmentów;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "krytyczną analizę literatury w zakresie możliwych rozwiązań problemu i wybór optymalnego rozwiązania wraz z jego uzasadnieniem dla konkretnego zastosowania w założonych warunkach;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przeprowadzenie obliczeń technicznych (i ewentualnie ekonomicznych) dotyczących urządzenia, systemu lub jego fragmentu, połączone z analizą uzyskanych rezultatów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przy formułowaniu i realizacji pracy inżynierskiej należy uwzględnić profil studiów, który determinuje charakter oraz zakres wymagań stawianych pracy. Różnice pomiędzy profilami studiów dotyczą sposobu opracowania rozwiązania problemu inżynierskiego, a nie jego formy. W przypadku profilu ogólnoakademickiego szczególny nacisk kładzie się na pogłębioną analizę problemu, rozważenie wariantów rozwiązania oraz merytoryczne uzasadnienie dokonanego wyboru z wykorzystaniem wiedzy teoretycznej i metod inżynierskich. Natomiast w profilu praktycznym zasadnicze znaczenie ma opracowanie i realizacja konkretnego rozwiązania technicznego oraz przygotowanie kompletnej dokumentacji umożliwiającej jego odtworzenie lub wdrożenie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca inżynierska powinna być przygotowana w oparciu o badania własne dyplomanta lub przeprowadzone z jego udziałem w jednostce, w której realizowane są badania. Podstawą do wykonania pracy mogą być też dane udostępnione przez instytucje lub podmioty związane z dyscypliną obejmującą zakres tematyczny pracy, a także ogólnodostępne dane statystyki publicznej. Podstawą realizacji części oryginalnej pracy mogą być dane pozyskane w specjalistycznych laboratoriach wydziałowych, oferujących dedykowane oprogramowanie lub aparaturę specjalistyczną.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zgromadzone materiały należy opracować i zinterpretować z wykorzystaniem metod statystycznych i skonfrontować z aktualną literaturą w formie omówienia wyników lub dyskusji. W przypadku zastosowania metody dyskusji zalecane jest wyodrębnienie tego elementu nadając mu status podrozdziału.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca powinna być napisana poprawnie językowo, bez błędów gramatycznych i stylistycznych. Promotor ma prawo nie przyjąć pracy z istotnymi błędami merytorycznymi, formalnymi, gramatycznymi i stylistycznymi. Prawo dyskwalifikacji takich prac przysługuje również recenzentowi i komisji egzaminacyjnej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Student powinien poprawnie uzasadnić wybór tematu pracy. Uzasadnienie nie powinno być osobiste, ale uwzględniać przesłanki gospodarcze oraz wynikające z tematyki studiowanej przez dyplomanta. Należy zwrócić szczególną uwagę na precyzyjne, jasne sformułowanie celu pracy, problemów inżynierskich oraz narzędzi wykorzystanych w celu rozwiązania problemów, a przez to realizacji celu pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "„Zakończenie” powinno zawierać odwołanie do celu pracy oraz musi zawierać syntetyczne ujęcie efektów uzyskanych w wyniku realizacji pracy. W przypadku pracy projektowej, w tej części powinny zostać przedstawione główne zalety oraz ograniczenia zaprojektowanego rozwiązania. Zakończenie powinno odnosić się do całej pracy. Nie jest to podsumowanie jedynie rozdziału badawczego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Całość pracy powinna być potwierdzeniem kompetencji inżynierskich dyplomanta. Oznacza to, że student potrafi prawidłowo identyfikować i formułować problemy inżynierskie, dobierać właściwe narzędzia inżynierskie do rozwiązania tych problemów oraz umiejętnie je wykorzystywać. Student powinien również wykazać umiejętność formułowania krytycznych wniosków, dostrzegania ograniczeń przedstawionego rozwiązania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania formalne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Objętość pracy inżynierskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Podstawowe kryterium dotyczące rozmiaru pracy dyplomowej wynika przede wszystkim z wyczerpującego opracowania tematu. Niemniej jednak wieloletnie doświadczenia wskazują, że objętość minimalna zasadniczej części pracy dyplomowej inżynierskiej powinna liczyć co najmniej 35 znormalizowanych stron wydruku komputerowego, natomiast zalecana objętość wynosi od 40 do 50 stron. Do podanych wielkości nie wlicza się dodatków, aneksów i załączników. Wskazane zalecenia mają charakter umowny. W uzasadnionych przypadkach istnieje możliwość przyjęcia prac o większej lub mniejszej objętości.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasadniczym powodem wyznaczenia limitów objętości jest przesłanka dyscypliny pracy. W pracach, w których wskazano zalecaną objętość student musi selektywnie podejść do omawianych zagadnień. Tak narzucona dyscyplina pobudza do przestrzegania zasady oszczędności słowa, zmierzającej do formułowania zwięzłych wypowiedzi, ogranicza również ryzyko powtórzeń.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Struktura pracy inżynierskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przez strukturę pracy inżynierskiej należy rozumieć układ i wzajemne relacje elementów tworzących jej całość. Klasyczna konstrukcja pracy dyplomowej składa się z trzech części: wstępnej, głównej i końcowej. Oznacza to, że praca dyplomowa musi być odpowiednio uporządkowana, mieć odpowiedni układ, w którym zostaną zachowane wzajemne relacje poszczególnych elementów pracy. Wymaga się, aby struktura pracy była przejrzysta i odpowiadała zasadom kompletności, wyłączności i podporządkowania oraz miała właściwe proporcje pomiędzy przeglądem literatury, a częścią empiryczną. Dyplomant w strukturze pracy powinien uwzględnić podział pracy na trzy poziomy, tj. na rozdziały oraz podrozdziały pierwszego i drugiego rzędu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zgodnie z obowiązującymi na WZ wytycznymi w strukturze pracy inżynierskiej należy wyodrębnić:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stronę tytułową pracy;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "spis treści;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wstęp;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poszczególne rozdziały (trzy lub cztery);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakończenie;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "bibliografię;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "spisy tabel, wykresów, rysunków;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "załączniki;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "streszczenie w języku polskim i angielskim.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tabela. Zalecana objętość składowych pracy inżynierskiej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "L.p. Element pracy Liczba stron",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Strona tytułowa 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Spis treści 1-2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Wstęp 1-2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Rozdział 1. Literaturowy ogólny 10-15",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Rozdział 2. Literaturowy szczegółowy 10-15",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Rozdział 3. projektowy (empiryczny) 15- 20",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Zakończenie 2-3",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Bibliografia 1-2",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Wykaz rysunków, tabel i załączników 3",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Załączniki -",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "11. Streszczenie w języku polskim 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12. Streszczenie w języku angielskim 1",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Razem (to nie jest prosta suma wierszy 1 – 12) Zakres 40 - 50",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bibliografia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W pracy inżynierskiej student powinien wykazać się podstawową znajomością literatury badanego obszaru i umiejętnością krytycznej analizy materiałów źródłowych. Przeprowadzone studia literaturowe i zgromadzone zasoby piśmiennictwa należy wykorzystać do opracowania rozdziałów teoretycznych i założeń metodycznych. Zalecane jest również wykorzystanie materiałów źródłowych do omówienia wyników własnych. Krytyka piśmiennictwa dotyczy publikacji naukowych w postaci książkowych opracowań zwartych i artykułów w czasopismach, w których rozpatrywany jest przedmiot badań. Analiza powinna polegać na prezentacji badanego problemu na tle wiedzy już istniejącej (dotychczasowej). Zastosowanie metody analizy i krytyki literatury ma na celu: wskazanie różnic, podobieństw i związków pomiędzy istniejącymi źródłami wiedzy w odniesieniu do badanego problemu, wskazanie na ile podjęty problem jest inny (oryginalny) w porównaniu z dotychczasowym stanem wiedzy na dany temat.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Bibliografia powinna być zaprezentowana w kolejności alfabetycznej, zawierać ponadto wszystkie pozycje, z których autor korzystał, pisząc pracę. Bibliografia pracy inżynierskiej powinna obejmować co najmniej 20 pozycji naukowych. Należy wykorzystywać najnowsze wydania każdej z publikacji. Pisząc pracę dyplomową, koniecznie należy korzystać z pozycji bibliograficznych obcojęzycznych. Należy zacytować co najmniej 5-7 pozycji.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie wykazane w bibliografii pozycje powinny być podzielona na:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) Artykuły naukowe;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) Pozycje książkowe;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) Artykuły z czasopism branżowych;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4) Źródła internetowe (Netografia);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5) Akty prawne.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania merytoryczne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W świetle powyższych zaleceń, praca inżynierska powinna spełniać podstawowe wymagania merytoryczne przedstawione na rysunku 1.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zgodność treści pracy z tytułem pracyKrytyczna analiza wyników badańPoprawność struktury pracyUmiejętność formułowania problemów badawczychUmiejętność doboru metod badawczychZasadność i kompletność wykorzystania źródełNakłady pracy własnej dyplomantaZgodność treści pracy z tytułem pracyKrytyczna analiza wyników badańPoprawność struktury pracyUmiejętność formułowania problemów badawczychUmiejętność doboru metod badawczychZasadność i kompletność wykorzystania źródełNakłady pracy własnej dyplomanta",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rys. 1. Podstawowe wymagania merytoryczne stawiane pracom inżynierskim",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Źródło: ................",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zgodność treści pracy z tytułem - temat i treść pracy muszą być zgodne z kierunkiem studiów i odpowiadać efektom uczenia się absolwenta, określonym w standardach kształcenia. Zatem, praca dyplomowa musi dotyczyć dokładnie sprecyzowanego problemu, co powinno mieć odzwierciedlenie w tytule pracy. Tytuł pracy, tytuły rozdziałów powinny odpowiadać zamieszczonym w pracy treściom i kolejno z siebie wynikać, umożliwiając dokonanie obserwacji i interpretacji zjawisk społecznych i gospodarczych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poprawność struktury pracy - dla prac inżynierskich zaleca się stosowanie klasycznej konstrukcji pracy (tab. 1). Rozdziały główne w pracy powinny się rozpoczynać kilkuzdaniowym wprowadzeniem dalej rozwinięciem zagadnień z wyodrębnieniem uzasadnionych podrozdziałów i podsumowaniem. Treści poszczególnych rozdziałów powinny być ze sobą logicznie powiązane.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Umiejętność formułowania problemów - właściwe sformułowanie celu badawczego oraz pytań badawczych (problemów inżynierskich), na które odpowiedzi dyplomant będzie dążył na drodze postępowania naukowego. Problem badawczy powinien być nowy dotyczący zagadnień wymagających wyjaśnienia, Problem badawczy stanowiący przedmiot pracy powinien być sformułowany w ścisłej współpracy z promotorem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Umiejętność doboru metod badawczych - zastosowanie właściwej metody badawczej jest podstawowym warunkiem poprawnego rozwiązania problemu badawczego. Zaleca się stosowanie metod sprawdzonych, Zastosowane metody należy dobrać w sposób umożliwiający skuteczne rozwiązanie podjętego problemu badawczego i spełniający kryteria obiektywności, trafności, rzetelności.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasadność i kompletność wykorzystania źródeł - autor zobowiązany jest do przeprowadzenia rzetelnych studiów literaturowych, wyselekcjonowania materiałów niezbędnych do napisania pracy i opracowania spisów wykorzystanych materiałów. W pracy obowiązuje stosowanie przypisów i odnośników do literatury przedmiotu. Obowiązuje zasada uczciwości cytowania oraz przestrzeganie praw autorskich.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krytyczna analiza wyników badań - w pracy inżynierskiej konieczne jest zachowanie dbałości o naukowy charakter opracowania, a w szczególności obiektywizmu poglądów, definiowania pojęć w oparciu o różne źródła, unikania stronniczości i nadinterpretacji treści. Zachowanie opisu materiałów w sposób umożliwiający odróżnienie badań i wnioskowania autora pracy od cudzych. Za niedopuszczalne należy uznać zmyślanie, fałszowanie wyników.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nakład pracy własnej dyplomanta - minimalny nakład pracy mierzony objętością części badawczej pracy wynosi 30%. Dyplomant jest odpowiedzialny również za poprawność merytoryczną, redakcyjną, edytorską, językową i stylistyczną pracy.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wymagania edytorskie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Strona tytułowa pracy dyplomowej musi zawierać informację o uczelni, wydziale, kierunku studiów, tytuł pracy (wyróżniony rozmiarem czcionki), imię i nazwisko autora, tytuł i stopnie naukowe oraz imię i nazwisko promotora, rodzaj pracy (inżynierska), miejsce (Rzeszów) oraz rok złożenia w dziekanacie.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tekst pracy dyplomowej musi być spójny merytorycznie. Kolejne kwestie, wątki powinny się wyraźnie wiązać ze sobą. Musi istnieć między nimi merytoryczna łączność. W żadnym wypadku tekst nie może być zbiorem rwanych, niepowiązanych ze sobą myśli.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przy omawianiu różnych metod, technik, sposobów, okoliczności itp. pożądane jest stosowanie wyliczenia punktowego (zaleca się przyjęcie i konsekwentne stosowanie w całej pracy jednego sposobu wyliczania, np. a), b), c) ...; 1., 2., 3., ...; · ...). Do oddzielania kolejnych punktów stosuje się przecinki, średniki lub kropki, w zależności od rodzaju wypunktowania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Średniki zamiast przecinków stosuje się w przypadku obszernego tekstu, rozdzielanego przecinkami (wewnątrz takiego tekstu nie należy stosować kropek i zapisów dużymi literami);",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "po wyliczeniu punktowym typu: 1., 2. tekst należy rozpoczynać dużą literą i kończyć kropką (zastosowana tutaj kreska – dłuższa, ze spacjami przed i po, ma charakter myślnika i należy ją odróżnić od łącznika, czyli krótkiej kreski – np. 5-7 lub dr hab. Janina Małecka-Nowak, prof. PRz).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poszczególne punkty wyliczenia muszą być tak sformułowane, aby każdy kolejny punkt był rozumiany jako ciąg dalszy zdania zapowiadającego wyliczenie. Cała praca powinna być pisana krótkimi, jasnymi, poprawnie sformułowanymi zdaniami. Należy unikać zdań długich o skomplikowanej, niejasnej treści.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akapitów nie należy zaczynać od słów: jeśli, dlatego, jeżeli, niech, żeby, nawet,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "właśnie itp.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie zaleca się rozpoczynania akapitów od nazwisk: Kołodko, G. Kołodko, G.W. Kołodko, Grzegorz W. Kołodko – należy dodać określenie, np. Były dwukrotny minister finansów Grzegorz W. Kołodko...",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przywołując nazwisko autora danej koncepcji po raz pierwszy w tekście, należy podać jego imię w pełnym brzmieniu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tekst należy redagować, używając form bezosobowych czasowników w czasie przeszłym, np. wyszukano, poddano analizie, obliczono, ustalono, przedstawiono, omówiono, zilustrowano.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W tekście nie można stosować zwrotów frazeologicznych informujących o zamierzeniach,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "np. „spróbuję przedstawić”, „chciałbym zacząć od”. Należy od razu przejść do prezentacji i omówienia wyników badań oraz analiz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wnioski prezentowane zarówno w kolejnych rozdziałach (szczególnie w części badawczej), jak i w zakończeniu pracy powinny stanowić ustalenia własne studenta, autora pracy dyplomowej. Wnioski i komentarze muszą być jednoznaczne (nie ogólnikowe) i oparte na badanym materiale.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wniosków nie stanowią: definicje, objaśnienia, postulaty, zestawienia ustaleń faktycznych i statystycznych (ustalenia faktyczne i statystyczne są wynikami badań, a wnioski mają być budowane na podstawie tych wyników).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa może zawierać indeks skrótów oraz aneksy (załączniki).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca inżynierska powinna liczyć co najmniej 3 rozdziały. Tekst poszczególnych rozdziałów pracy nie może być „ciągły”, lecz powinien być podzielony na podrozdziały i punkty (te z kolei, ewentualnie, na podpunkty). Zaleca się stosowanie podziału co najmniej drugiego stopnia. Gdy dane zagadnienie jest szczególnie obszerne lub omawiane bardzo szczegółowo, można wprowadzić do tekstu tytuły niższego rzędu. Należy jednak dążyć do zachowania w poszczególnych rozdziałach identycznej głębokości podziału omawianej problematyki. Rozdziału nie powinny kończyć rysunki, tabele itp. – niezbędny jest komentarz do nich. Na końcu jednego rozdziału należy w treści nawiązać do zawartości kolejnego rozdziału.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tytuły (każdego stopnia) powinny być krótkie, komunikatywne, napisane pogrubioną czcionką Times New Roman, a tytuły rozdziałów – czcionką DRUKOWANĄ. Ranga, rząd i stopień ważności tytułów powinny być w tekście zaznaczone (wyróżnione) wielkością czcionki:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuły rozdziałów (1. stopień podziału) – rozmiar czcionki 16, bold;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuły podrozdziałów, np. 4.1 (2. stopień podziału) – rozmiar czcionki 14, bold;",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tytuły punktów np. 4.1.1 (3. stopień podziału) – rozmiar czcionki 12, bold.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku konieczności zastosowania podrozdziałów niższego stopnia (np. 4.1.1.1) należy zastosować czcionkę o rozmiarze 12, a rozmiar czcionki wcześniejszych podrozdziałów odpowiednio skorygować, stosując czcionkę o 1 pkt wyższą.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie tytuły (każdego stopnia) należy pisać bez kropki na końcu.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Tytuł główny rozdziału należy wyśrodkować i poprzedzić go słowem „rozdział”, (z odpowiednim numerem), również wyśrodkowanym, napisanym czcionką Times New Roman (rozmiar 18, bold, wszystkie wersaliki).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pozostałe tytuły mają być wyrównane do lewej, z zachowaniem wcięcia pierwszego wiersza w akapicie 0,75.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szczegółowe informacje dotyczące formatowania można znaleźć na stronie wydziału w pliku: Wymagania_edytorskie_praca_inżynierska.docx",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "WYMOGI DOTYCZĄCE REDAKCJI\nPRAC DYPLOMOWYCH\n(inżynierskich)\nprzygotowywanych\nna Wydziale Zarządzania PRz\n(aktualizacja 09.11.2024 r.)\nWprowadzenie\nDokument ma na celu przedstawienie podstawowych wymagań podczas pisania pracy dyplomowej inżynierskiej. Przedstawiono w nim następujące zagadnienia:\nwymagania ogólne,\nwymagania formalne (objętość pracy inżynierskiej, struktura pracy inżynierskiej, bibliografia),\nwymagania merytoryczne,\nwymagania edytorskie.\nPraca dyplomowa realizowana na kierunkach inżynierskich prowadzonych na Wydziale Zarządzania Politechniki Rzeszowskiej stanowi podsumowanie 3,5 letniego cyklu kształcenia na studiach pierwszego stopnia. Praca inżynierska powinna spełniać wymagania stawiane opracowaniom naukowym i być przygotowana w pełnej zgodności z obowiązującymi wymaganiami formalnymi i merytorycznymi.\nSzczegółowe zasady dotyczące pracy dyplomowej oraz egzaminu dyplomowego określa Regulamin Studiów PRz.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Pracę dyplomową wykonuje samodzielnie student pod opieką promotora – nauczyciela akademickiego z tytułem profesora, ze stopniem doktora habilitowanego lub doktora. Zakres tematyczny pracy powinien być związany z kierunkiem studiowanym przez studenta oraz z dorobkiem i działalnością badawczą promotora.\nWymogi ogólne pracy dyplomowej\nNadrzędną zasadą obowiązującą przy wyborze problematyki pracy inżynierskiej jest zgodność z kierunkiem studiów i efektami uczenia się absolwenta, określonych w standardach kształcenia. Zatem, praca dyplomowa musi dotyczyć dokładnie sprecyzowanego problemu, zgodnego z kierunkiem studiów, co powinno mieć odzwierciadlenie w jej tytule. Tematyka pracy powinna dotyczyć wąskiego zakresu zagadnień, z wyraźnym ukierunkowaniem zawodowym. Praca inżynierska powinna zawierać treści oryginalne, które stanowią wkład własny przygotowującego ją studenta. Autor jest zobowiązany do przestrzegania zasad dobrej praktyki i rzetelności badań naukowych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "Należy pamiętać, że nie jest dopuszczalne kilkakrotne wykorzystywanie danej pracy (lub jej obszernych fragmentów) do uzyskania różnych tytułów naukowych i zawodowych, co oznacza, że praca magisterska nie powinna być bezpośrednią kontynuacją pracy inżynierskiej. Zasady funkcjonowania procedury antyplagiatowej na Wydziale Zarządzania PRz są dostępne na stronie: http://wz.prz.edu.pl/pl/studenci/praca-dyplomowa/procedura-antyplagiatowa/.\nPraca dyplomowa inżynierska powinna mieć charakter:\nprojektowy lub projekcyjny (np. projekt organizacji, projekt systemu zarządzania, projekt systemu ekonomicznego, projekt systemu informacyjnego dla zarządzania, biznes plan przedsięwzięcia, plan marketingowy, projekcja ekonomiczno-finansowa, projekt rozwiązania technicznego, projekt organizacji magazynu),\naplikacyjny (projekt i propozycja jego wdrożenia u konkretnego adresata),\nmetodyczny (opracowanie nowej lub znaczące zmodyfikowanie istniejącej metody analitycznej, pomiarowej z potencjałem zastosowania w obszarze studiowanego kierunku).\nProblem inżynierski może być rozwiązywany poprzez:\nprojekt systemu lub jego fragmentu, urządzenia;",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "wdrożenie lub jego koncepcja: urządzenia, instalacji, systemu lub jego fragmentu;\nopracowanie nowych lub istotnie udoskonalonych algorytmów, procedur lub instrukcji dotyczących funkcjonowania urządzeń, systemów lub ich fragmentów;\nkrytyczną analizę literatury w zakresie możliwych rozwiązań problemu i wybór optymalnego rozwiązania wraz z jego uzasadnieniem dla konkretnego zastosowania w założonych warunkach;\nprzeprowadzenie obliczeń technicznych (i ewentualnie ekonomicznych) dotyczących urządzenia, systemu lub jego fragmentu, połączone z analizą uzyskanych rezultatów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "Przy formułowaniu i realizacji pracy inżynierskiej należy uwzględnić profil studiów, który determinuje charakter oraz zakres wymagań stawianych pracy. Różnice pomiędzy profilami studiów dotyczą sposobu opracowania rozwiązania problemu inżynierskiego, a nie jego formy. W przypadku profilu ogólnoakademickiego szczególny nacisk kładzie się na pogłębioną analizę problemu, rozważenie wariantów rozwiązania oraz merytoryczne uzasadnienie dokonanego wyboru z wykorzystaniem wiedzy teoretycznej i metod inżynierskich. Natomiast w profilu praktycznym zasadnicze znaczenie ma opracowanie i realizacja konkretnego rozwiązania technicznego oraz przygotowanie kompletnej dokumentacji umożliwiającej jego odtworzenie lub wdrożenie.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "Praca inżynierska powinna być przygotowana w oparciu o badania własne dyplomanta lub przeprowadzone z jego udziałem w jednostce, w której realizowane są badania. Podstawą do wykonania pracy mogą być też dane udostępnione przez instytucje lub podmioty związane z dyscypliną obejmującą zakres tematyczny pracy, a także ogólnodostępne dane statystyki publicznej. Podstawą realizacji części oryginalnej pracy mogą być dane pozyskane w specjalistycznych laboratoriach wydziałowych, oferujących dedykowane oprogramowanie lub aparaturę specjalistyczną.\nZgromadzone materiały należy opracować i zinterpretować z wykorzystaniem metod statystycznych i skonfrontować z aktualną literaturą w formie omówienia wyników lub dyskusji. W przypadku zastosowania metody dyskusji zalecane jest wyodrębnienie tego elementu nadając mu status podrozdziału.\nPraca powinna być napisana poprawnie językowo, bez błędów gramatycznych i stylistycznych. Promotor ma prawo nie przyjąć pracy z istotnymi błędami merytorycznymi, formalnymi, gramatycznymi i stylistycznymi. Prawo dyskwalifikacji takich prac przysługuje również recenzentowi i komisji egzaminacyjnej.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "Student powinien poprawnie uzasadnić wybór tematu pracy. Uzasadnienie nie powinno być osobiste, ale uwzględniać przesłanki gospodarcze oraz wynikające z tematyki studiowanej przez dyplomanta. Należy zwrócić szczególną uwagę na precyzyjne, jasne sformułowanie celu pracy, problemów inżynierskich oraz narzędzi wykorzystanych w celu rozwiązania problemów, a przez to realizacji celu pracy.\n„Zakończenie” powinno zawierać odwołanie do celu pracy oraz musi zawierać syntetyczne ujęcie efektów uzyskanych w wyniku realizacji pracy. W przypadku pracy projektowej, w tej części powinny zostać przedstawione główne zalety oraz ograniczenia zaprojektowanego rozwiązania. Zakończenie powinno odnosić się do całej pracy. Nie jest to podsumowanie jedynie rozdziału badawczego.\nCałość pracy powinna być potwierdzeniem kompetencji inżynierskich dyplomanta. Oznacza to, że student potrafi prawidłowo identyfikować i formułować problemy inżynierskie, dobierać właściwe narzędzia inżynierskie do rozwiązania tych problemów oraz umiejętnie je wykorzystywać. Student powinien również wykazać umiejętność formułowania krytycznych wniosków, dostrzegania ograniczeń przedstawionego rozwiązania.\nWymagania formalne",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "Objętość pracy inżynierskiej\nPodstawowe kryterium dotyczące rozmiaru pracy dyplomowej wynika przede wszystkim z wyczerpującego opracowania tematu. Niemniej jednak wieloletnie doświadczenia wskazują, że objętość minimalna zasadniczej części pracy dyplomowej inżynierskiej powinna liczyć co najmniej 35 znormalizowanych stron wydruku komputerowego, natomiast zalecana objętość wynosi od 40 do 50 stron. Do podanych wielkości nie wlicza się dodatków, aneksów i załączników. Wskazane zalecenia mają charakter umowny. W uzasadnionych przypadkach istnieje możliwość przyjęcia prac o większej lub mniejszej objętości.\nZasadniczym powodem wyznaczenia limitów objętości jest przesłanka dyscypliny pracy. W pracach, w których wskazano zalecaną objętość student musi selektywnie podejść do omawianych zagadnień. Tak narzucona dyscyplina pobudza do przestrzegania zasady oszczędności słowa, zmierzającej do formułowania zwięzłych wypowiedzi, ogranicza również ryzyko powtórzeń.\nStruktura pracy inżynierskiej",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "Przez strukturę pracy inżynierskiej należy rozumieć układ i wzajemne relacje elementów tworzących jej całość. Klasyczna konstrukcja pracy dyplomowej składa się z trzech części: wstępnej, głównej i końcowej. Oznacza to, że praca dyplomowa musi być odpowiednio uporządkowana, mieć odpowiedni układ, w którym zostaną zachowane wzajemne relacje poszczególnych elementów pracy. Wymaga się, aby struktura pracy była przejrzysta i odpowiadała zasadom kompletności, wyłączności i podporządkowania oraz miała właściwe proporcje pomiędzy przeglądem literatury, a częścią empiryczną. Dyplomant w strukturze pracy powinien uwzględnić podział pracy na trzy poziomy, tj. na rozdziały oraz podrozdziały pierwszego i drugiego rzędu.\nZgodnie z obowiązującymi na WZ wytycznymi w strukturze pracy inżynierskiej należy wyodrębnić:\nstronę tytułową pracy;\nspis treści;\nwstęp;\nposzczególne rozdziały (trzy lub cztery);\nzakończenie;\nbibliografię;\nspisy tabel, wykresów, rysunków;\nzałączniki;\nstreszczenie w języku polskim i angielskim.\nTabela. Zalecana objętość składowych pracy inżynierskiej\nL.p. Element pracy Liczba stron\n1. Strona tytułowa 1\n2. Spis treści 1-2\n3. Wstęp 1-2\n4. Rozdział 1. Literaturowy ogólny 10-15",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "5. Rozdział 2. Literaturowy szczegółowy 10-15\n6. Rozdział 3. projektowy (empiryczny) 15- 20\n7. Zakończenie 2-3\n8. Bibliografia 1-2\n9. Wykaz rysunków, tabel i załączników 3\n10. Załączniki -\n11. Streszczenie w języku polskim 1\n12. Streszczenie w języku angielskim 1\nRazem (to nie jest prosta suma wierszy 1 – 12) Zakres 40 - 50\nBibliografia",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "W pracy inżynierskiej student powinien wykazać się podstawową znajomością literatury badanego obszaru i umiejętnością krytycznej analizy materiałów źródłowych. Przeprowadzone studia literaturowe i zgromadzone zasoby piśmiennictwa należy wykorzystać do opracowania rozdziałów teoretycznych i założeń metodycznych. Zalecane jest również wykorzystanie materiałów źródłowych do omówienia wyników własnych. Krytyka piśmiennictwa dotyczy publikacji naukowych w postaci książkowych opracowań zwartych i artykułów w czasopismach, w których rozpatrywany jest przedmiot badań. Analiza powinna polegać na prezentacji badanego problemu na tle wiedzy już istniejącej (dotychczasowej). Zastosowanie metody analizy i krytyki literatury ma na celu: wskazanie różnic, podobieństw i związków pomiędzy istniejącymi źródłami wiedzy w odniesieniu do badanego problemu, wskazanie na ile podjęty problem jest inny (oryginalny) w porównaniu z dotychczasowym stanem wiedzy na dany temat.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "Bibliografia powinna być zaprezentowana w kolejności alfabetycznej, zawierać ponadto wszystkie pozycje, z których autor korzystał, pisząc pracę. Bibliografia pracy inżynierskiej powinna obejmować co najmniej 20 pozycji naukowych. Należy wykorzystywać najnowsze wydania każdej z publikacji. Pisząc pracę dyplomową, koniecznie należy korzystać z pozycji bibliograficznych obcojęzycznych. Należy zacytować co najmniej 5-7 pozycji.\nWszystkie wykazane w bibliografii pozycje powinny być podzielona na:\n1) Artykuły naukowe;\n2) Pozycje książkowe;\n3) Artykuły z czasopism branżowych;\n4) Źródła internetowe (Netografia);\n5) Akty prawne.\nWymagania merytoryczne\nW świetle powyższych zaleceń, praca inżynierska powinna spełniać podstawowe wymagania merytoryczne przedstawione na rysunku 1.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment13",
+   "segment": "",
+   "unit": "fragment 13",
+   "path": [],
+   "text": "Zgodność treści pracy z tytułem pracyKrytyczna analiza wyników badańPoprawność struktury pracyUmiejętność formułowania problemów badawczychUmiejętność doboru metod badawczychZasadność i kompletność wykorzystania źródełNakłady pracy własnej dyplomantaZgodność treści pracy z tytułem pracyKrytyczna analiza wyników badańPoprawność struktury pracyUmiejętność formułowania problemów badawczychUmiejętność doboru metod badawczychZasadność i kompletność wykorzystania źródełNakłady pracy własnej dyplomanta\nRys. 1. Podstawowe wymagania merytoryczne stawiane pracom inżynierskim\nŹródło: ................\nZgodność treści pracy z tytułem - temat i treść pracy muszą być zgodne z kierunkiem studiów i odpowiadać efektom uczenia się absolwenta, określonym w standardach kształcenia. Zatem, praca dyplomowa musi dotyczyć dokładnie sprecyzowanego problemu, co powinno mieć odzwierciedlenie w tytule pracy. Tytuł pracy, tytuły rozdziałów powinny odpowiadać zamieszczonym w pracy treściom i kolejno z siebie wynikać, umożliwiając dokonanie obserwacji i interpretacji zjawisk społecznych i gospodarczych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment14",
+   "segment": "",
+   "unit": "fragment 14",
+   "path": [],
+   "text": "Poprawność struktury pracy - dla prac inżynierskich zaleca się stosowanie klasycznej konstrukcji pracy (tab. 1). Rozdziały główne w pracy powinny się rozpoczynać kilkuzdaniowym wprowadzeniem dalej rozwinięciem zagadnień z wyodrębnieniem uzasadnionych podrozdziałów i podsumowaniem. Treści poszczególnych rozdziałów powinny być ze sobą logicznie powiązane.\nUmiejętność formułowania problemów - właściwe sformułowanie celu badawczego oraz pytań badawczych (problemów inżynierskich), na które odpowiedzi dyplomant będzie dążył na drodze postępowania naukowego. Problem badawczy powinien być nowy dotyczący zagadnień wymagających wyjaśnienia, Problem badawczy stanowiący przedmiot pracy powinien być sformułowany w ścisłej współpracy z promotorem.\nUmiejętność doboru metod badawczych - zastosowanie właściwej metody badawczej jest podstawowym warunkiem poprawnego rozwiązania problemu badawczego. Zaleca się stosowanie metod sprawdzonych, Zastosowane metody należy dobrać w sposób umożliwiający skuteczne rozwiązanie podjętego problemu badawczego i spełniający kryteria obiektywności, trafności, rzetelności.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment15",
+   "segment": "",
+   "unit": "fragment 15",
+   "path": [],
+   "text": "Zasadność i kompletność wykorzystania źródeł - autor zobowiązany jest do przeprowadzenia rzetelnych studiów literaturowych, wyselekcjonowania materiałów niezbędnych do napisania pracy i opracowania spisów wykorzystanych materiałów. W pracy obowiązuje stosowanie przypisów i odnośników do literatury przedmiotu. Obowiązuje zasada uczciwości cytowania oraz przestrzeganie praw autorskich.\nKrytyczna analiza wyników badań - w pracy inżynierskiej konieczne jest zachowanie dbałości o naukowy charakter opracowania, a w szczególności obiektywizmu poglądów, definiowania pojęć w oparciu o różne źródła, unikania stronniczości i nadinterpretacji treści. Zachowanie opisu materiałów w sposób umożliwiający odróżnienie badań i wnioskowania autora pracy od cudzych. Za niedopuszczalne należy uznać zmyślanie, fałszowanie wyników.\nNakład pracy własnej dyplomanta - minimalny nakład pracy mierzony objętością części badawczej pracy wynosi 30%. Dyplomant jest odpowiedzialny również za poprawność merytoryczną, redakcyjną, edytorską, językową i stylistyczną pracy.\nWymagania edytorskie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment16",
+   "segment": "",
+   "unit": "fragment 16",
+   "path": [],
+   "text": "Strona tytułowa pracy dyplomowej musi zawierać informację o uczelni, wydziale, kierunku studiów, tytuł pracy (wyróżniony rozmiarem czcionki), imię i nazwisko autora, tytuł i stopnie naukowe oraz imię i nazwisko promotora, rodzaj pracy (inżynierska), miejsce (Rzeszów) oraz rok złożenia w dziekanacie.\nTekst pracy dyplomowej musi być spójny merytorycznie. Kolejne kwestie, wątki powinny się wyraźnie wiązać ze sobą. Musi istnieć między nimi merytoryczna łączność. W żadnym wypadku tekst nie może być zbiorem rwanych, niepowiązanych ze sobą myśli.\nPrzy omawianiu różnych metod, technik, sposobów, okoliczności itp. pożądane jest stosowanie wyliczenia punktowego (zaleca się przyjęcie i konsekwentne stosowanie w całej pracy jednego sposobu wyliczania, np. a), b), c) ...; 1., 2., 3., ...; · ...). Do oddzielania kolejnych punktów stosuje się przecinki, średniki lub kropki, w zależności od rodzaju wypunktowania.\nŚredniki zamiast przecinków stosuje się w przypadku obszernego tekstu, rozdzielanego przecinkami (wewnątrz takiego tekstu nie należy stosować kropek i zapisów dużymi literami);",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment17",
+   "segment": "",
+   "unit": "fragment 17",
+   "path": [],
+   "text": "po wyliczeniu punktowym typu: 1., 2. tekst należy rozpoczynać dużą literą i kończyć kropką (zastosowana tutaj kreska – dłuższa, ze spacjami przed i po, ma charakter myślnika i należy ją odróżnić od łącznika, czyli krótkiej kreski – np. 5-7 lub dr hab. Janina Małecka-Nowak, prof. PRz).\nPoszczególne punkty wyliczenia muszą być tak sformułowane, aby każdy kolejny punkt był rozumiany jako ciąg dalszy zdania zapowiadającego wyliczenie. Cała praca powinna być pisana krótkimi, jasnymi, poprawnie sformułowanymi zdaniami. Należy unikać zdań długich o skomplikowanej, niejasnej treści.\nAkapitów nie należy zaczynać od słów: jeśli, dlatego, jeżeli, niech, żeby, nawet,\nwłaśnie itp.\nNie zaleca się rozpoczynania akapitów od nazwisk: Kołodko, G. Kołodko, G.W. Kołodko, Grzegorz W. Kołodko – należy dodać określenie, np. Były dwukrotny minister finansów Grzegorz W. Kołodko...\nPrzywołując nazwisko autora danej koncepcji po raz pierwszy w tekście, należy podać jego imię w pełnym brzmieniu.\nTekst należy redagować, używając form bezosobowych czasowników w czasie przeszłym, np. wyszukano, poddano analizie, obliczono, ustalono, przedstawiono, omówiono, zilustrowano.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment18",
+   "segment": "",
+   "unit": "fragment 18",
+   "path": [],
+   "text": "W tekście nie można stosować zwrotów frazeologicznych informujących o zamierzeniach,\nnp. „spróbuję przedstawić”, „chciałbym zacząć od”. Należy od razu przejść do prezentacji i omówienia wyników badań oraz analiz.\nWnioski prezentowane zarówno w kolejnych rozdziałach (szczególnie w części badawczej), jak i w zakończeniu pracy powinny stanowić ustalenia własne studenta, autora pracy dyplomowej. Wnioski i komentarze muszą być jednoznaczne (nie ogólnikowe) i oparte na badanym materiale.\nWniosków nie stanowią: definicje, objaśnienia, postulaty, zestawienia ustaleń faktycznych i statystycznych (ustalenia faktyczne i statystyczne są wynikami badań, a wnioski mają być budowane na podstawie tych wyników).\nPraca dyplomowa może zawierać indeks skrótów oraz aneksy (załączniki).",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment19",
+   "segment": "",
+   "unit": "fragment 19",
+   "path": [],
+   "text": "Praca inżynierska powinna liczyć co najmniej 3 rozdziały. Tekst poszczególnych rozdziałów pracy nie może być „ciągły”, lecz powinien być podzielony na podrozdziały i punkty (te z kolei, ewentualnie, na podpunkty). Zaleca się stosowanie podziału co najmniej drugiego stopnia. Gdy dane zagadnienie jest szczególnie obszerne lub omawiane bardzo szczegółowo, można wprowadzić do tekstu tytuły niższego rzędu. Należy jednak dążyć do zachowania w poszczególnych rozdziałach identycznej głębokości podziału omawianej problematyki. Rozdziału nie powinny kończyć rysunki, tabele itp. – niezbędny jest komentarz do nich. Na końcu jednego rozdziału należy w treści nawiązać do zawartości kolejnego rozdziału.\nTytuły (każdego stopnia) powinny być krótkie, komunikatywne, napisane pogrubioną czcionką Times New Roman, a tytuły rozdziałów – czcionką DRUKOWANĄ. Ranga, rząd i stopień ważności tytułów powinny być w tekście zaznaczone (wyróżnione) wielkością czcionki:\ntytuły rozdziałów (1. stopień podziału) – rozmiar czcionki 16, bold;\ntytuły podrozdziałów, np. 4.1 (2. stopień podziału) – rozmiar czcionki 14, bold;\ntytuły punktów np. 4.1.1 (3. stopień podziału) – rozmiar czcionki 12, bold.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment20",
+   "segment": "",
+   "unit": "fragment 20",
+   "path": [],
+   "text": "W przypadku konieczności zastosowania podrozdziałów niższego stopnia (np. 4.1.1.1) należy zastosować czcionkę o rozmiarze 12, a rozmiar czcionki wcześniejszych podrozdziałów odpowiednio skorygować, stosując czcionkę o 1 pkt wyższą.\nWszystkie tytuły (każdego stopnia) należy pisać bez kropki na końcu.\nTytuł główny rozdziału należy wyśrodkować i poprzedzić go słowem „rozdział”, (z odpowiednim numerem), również wyśrodkowanym, napisanym czcionką Times New Roman (rozmiar 18, bold, wszystkie wersaliki).\nPozostałe tytuły mają być wyrównane do lewej, z zachowaniem wcięcia pierwszego wiersza w akapicie 0,75.\nSzczegółowe informacje dotyczące formatowania można znaleźć na stronie wydziału w pliku: Wymagania_edytorskie_praca_inżynierska.docx",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

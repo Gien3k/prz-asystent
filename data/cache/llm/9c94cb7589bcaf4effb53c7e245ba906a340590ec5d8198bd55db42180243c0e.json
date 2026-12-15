@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Podaj wszystkie przedmioty, które prowadzi dr inż. Andrzej Paszkiewicz na kierunku Inżynieria i analiza danych.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"to_samo\": true, \"kierunek\": \"inżynieri i analzie danych\"}]}", "prompt_tokens": 7485, "completion_tokens": 102, "finish_reason": "stop"}

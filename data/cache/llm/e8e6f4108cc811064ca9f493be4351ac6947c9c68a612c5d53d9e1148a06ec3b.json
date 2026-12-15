@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Które przedmioty prowadził dr inż. Andrzej Paszkiewicz rok wcześniej?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"to_samo\": true, \"rok\": -1}]}", "prompt_tokens": 6561, "completion_tokens": 77, "finish_reason": "stop"}

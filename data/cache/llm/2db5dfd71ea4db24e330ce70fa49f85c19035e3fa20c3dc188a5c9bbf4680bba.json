@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Czy dr inż. Marcin Kowalik prowadzi więcej przedmiotów w tym semestrze?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"to_samo\": true, \"okres\": \"teraz\"}]}", "prompt_tokens": 7094, "completion_tokens": 80, "finish_reason": "stop"}

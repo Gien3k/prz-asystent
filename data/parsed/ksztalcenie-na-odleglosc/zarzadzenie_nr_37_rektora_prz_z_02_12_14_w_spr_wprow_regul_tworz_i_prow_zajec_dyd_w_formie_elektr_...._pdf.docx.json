@@ -1,0 +1,1426 @@
+{
+ "document": "ksztalcenie-na-odleglosc/zarzadzenie_nr_37_rektora_prz_z_02_12_14_w_spr_wprow_regul_tworz_i_prow_zajec_dyd_w_formie_elektr_...._pdf.docx",
+ "work": "ksztalcenie-na-odleglosc",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "czesc",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZAR ZĄ D ZEN IE N r 37/ 2014",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 2 grudnia 2014 r.",
+    "w sprawie wprowadzenia Regulaminu tworzenia i prowadzenia zajęć dydaktycznych",
+    "w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość",
+    "Na podstawie art. 66 ust. 2, art. 164 ust. 3 i 4 ustawy – Prawo o szkolnictwie wyższym z dnia",
+    "27 lipca 2005 r. (t.j.: Dz. U. z 2012 r. poz. 572 z późn. zm.), rozporządzenia Ministra Nauki",
+    "i Szkolnictwa Wyższego z dnia 25 września 2007 r. w sprawie warunków, jakie muszą być",
+    "spełnione, aby zajęcia dydaktyczne na studiach mogły być prowadzone z wykorzystaniem",
+    "metod i technik kształcenia na odległość (Dz. U. Nr 188 poz. 1347 z późn. zm.) oraz § 1 ust. 4",
+    "zarządzenia nr 3/2014 Rektora Politechniki Rzeszowskiej z dnia 7 lutego 2014 r. w sprawie",
+    "utworzenia Centrum e-Learningu Politechniki Rzeszowskiej oraz powołania pełnomocnika",
+    "rektora ds. e-learningu zarządzam, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Wprowadza się Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość stanowiący załącznik do niniejszego zarządzenia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Zobowiązuje się wszystkich kierowników jednostek organizacyjnych Politechniki Rzeszowskiej do zapoznania podległych nauczycieli akademickich z niniejszym zarządzeniem.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wszyscy nauczyciele akademiccy Politechniki Rzeszowskiej zobowiązani są do przestrzegania podanych w nim zasad.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "Z dniem wejścia w życie niniejszego zarządzenia, traci moc Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość wprowadzony w życie zarządzeniem Rektora PRz nr 6/2014 z dnia 24 marca 2014 r. § 3 Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wszystkie jednostki organizacyjne Uczelni",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "",
+   "heading": "Załącznik do zarządzenia nr 37/2014",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora Politechniki Rzeszowskiej z dnia 2 grudnia 2014 r.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "oddzial",
+      "number": "",
+      "title": "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "paragraf",
+        "number": "1",
+        "title": "",
+        "text": "Użyte w niniejszym Regulaminie określenia oznaczają odpowiednio:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "PRz − Politechnika Rzeszowska;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "e-kurs – forma zajęć dydaktycznych prowadzonych z wykorzystaniem narzędzi, metod i technik kształcenia na odległość, spełniająca wymagania określone w niniejszym Regulaminie;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "Platforma – platforma e-learningowa wykorzystywana na PRz jako platforma do tworzenia i prowadzenia e-kursów, zarządzana przez Centrum e-Learningu PRz.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "2",
+        "title": "",
+        "text": "",
+        "page": 2,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Zakres przedmiotowy Regulaminu tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość, zwanego dalej „Regulaminem”, obejmuje zasady organizacji e-kursów oraz sposób ich rozliczania.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "E-kursy na Politechnice Rzeszowskiej, mogą być prowadzone na wszystkich rodzajach i kierunkach studiów, przy uwzględnieniu ich specyfiki, na wszystkich poziomach kształcenia studiów stacjonarnych i niestacjonarnych.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Liczba godzin e-kursu na studiach stacjonarnych i niestacjonarnych, nie może być większa niż 60% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów oraz poziomów kształcenia, z wyłączeniem zajęć praktycznych i laboratoryjnych. Metody i techniki kształcenia na odległość, w tym wirtualne laboratoria, mogą mieć w tym zakresie jedynie charakter wspomagający. Zajęcia warsztatowe, zajęcia terenowe i co do zasady laboratoria powinny odbywać się w warunkach rzeczywistych na zajęciach dydaktycznych wymagających osobistej styczności nauczyciela akademickiego i studentów.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "W związku z ust. 3 ustala się, że:",
+          "page": 2,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "na pierwszym roku studiów pierwszego stopnia liczba godzin e-kursu nie może być większa niż 20% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "na drugim roku na studiów pierwszego stopnia liczba godzin e-kursu nie może być większa niż 40% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów;",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "na trzecim i następnym roku na studiów pierwszego stopnia oraz studiach drugiego i trzeciego stopnia liczba godzin e-kursu nie może być większa niż 60% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów.",
+            "page": 2,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Studenci (doktoranci, słuchacze) przygotowujący się do udziału w e-kursie zobowiązani są do odbycia szkolenia z zakresu korzystania z Platformy.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "6",
+          "title": "",
+          "text": "Kurs objaśniający sposób korzystania z Platformy będzie dostępny po pierwszym zalogowaniu studenta (doktoranta, słuchacza).",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "3",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "E-kursy są przygotowywane przez nauczycieli akademickich Politechniki Rzeszowskiej z wykorzystaniem Platformy.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "W ramach Platformy udostępniany jest dla studentów (doktorantów, słuchaczy studiów podyplomowych lub kursów dokształcających) PRz katalog e-kursów stanowiących aktualną ofertę PRz w zakresie kształcenia na odległość.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Na Platformę można się zalogować ze strony http://e-learning.prz.edu.pl .",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "4",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Nauczyciel akademicki planujący realizację e-kursu zobowiązany jest do odbycia szkolenia z zakresu tworzenia materiałów dydaktycznych w formie elektronicznej oraz obsługi wykorzystywanej Platformy.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Nauczyciel akademicki odpowiedzialny za e-kurs zobowiązany jest do:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "przygotowania scenariusza e-kursu i materiałów źródłowych we współpracy z Centrum e-Learningu PRz i umieszczenia ich na Platformie;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "zgłoszenia zakończenia prac nad implementacją e-kursu na platformie i gotowości udostępnienia go studentom poprzez wysłanie wypełnionego formularza pocztą elektroniczną na adres administratora Platformy − formularz ten stanowi załącznik nr 1 do niniejszego Regulaminu;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "zgłoszenia modułu (e-kursu, przedmiotu) realizowanego metodą blended learning i wysłania wypełnionego formularza na adres Centrum e-Learningu PRz − formularz ten stanowi załącznik nr 2 do niniejszego Regulaminu;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "odwiedzania forum e-kursu prowadzonego częściowo metodą zdalną i regularnego komunikowania się ze studentami drogą elektroniczną;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "monitorowania i oceniania aktywności studentów (doktorantów, słuchaczy) na Platformie;",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "zorganizowania procesu sprawdzania i oceniania wiedzy studentów (doktorantów, słuchaczy).",
+            "page": 3,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Nauczyciel akademicki, odpowiedzialny za przedmiot, powinien w karcie przedmiotu/modułu kształcenia umieścić zapis o prowadzeniu określonej części zajęć poprzez uczelnianą platformę e-learningową.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Nauczyciel akademicki prowadzący e-kurs odpowiada za treści merytoryczne zawarte w materiałach do tego kursu oraz za jego prawidłową realizację.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "5",
+          "title": "",
+          "text": "Nauczyciel akademicki o zasadach szkolenia, o którym mowa w § 4 ust.1, zasadach i terminach realizacji oraz zaliczania e-kursu informuje studentów (doktorantów, słuchaczy) przed rozpoczęciem zajęć.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "5",
+        "title": "",
+        "text": "",
+        "page": 3,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "E-kursy umieszczane na Platformie powinny być ściśle związane z daną formą zajęć.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "E-kurs powinien być umieszczony na Platformie we właściwej kategorii kursów (np. wydział, jednostka międzywydziałowa, kierunek studiów, studia stacjonarne, niestacjonarne, I, II, III stopnia).",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "E-kurs nie może powstać jedynie poprzez umieszczenie materiałów tekstowych na Platformie, lecz ma być interaktywny.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Tworzenie i prowadzenie e-kursów obejmuje:",
+          "page": 3,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "określenie nazwy e-kursu i formy zajęć;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "określenie zasad dostępu do kursu − elementy informacyjne, o charakterze wstępnym „i organizacyjnym, dotyczące danej formy zajęć (tj. warunki przystąpienia do zajęć i ich zaliczenia, informacje wstępne dotyczące samodzielnej pracy studenta w ramach e-kursu i sposobu rozliczania pracy studenta w ramach e-kursu);",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "opracowanie sylabusu e-kursu;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "implementację materiałów elektronicznych − elementy edukacyjne (tj. materiały wykładowe, materiały wykorzystywane na zajęciach i dodatkowe, instrukcje do zajęć laboratoryjnych, przykładowe zadania z rozwiązaniami, przykładowe prace studentów, linki do zasobów w Internecie i inne dokumenty PDF, prezentacje, filmy, pliki DOC, itp.) dostępne na Platformie;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "przygotowanie materiałów do sprawdzenia wiedzy nabytej przez studenta − elementy weryfikacji wiedzy – tj. quizy, testy, zestawy zadań do samodzielnego rozwiązania – wykorzystujące mechanizmy losowości zaimplementowane na Platformie;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "umieszczanie zadań do samodzielnego rozwiązywania przez studentów i określenie terminów przesyłania rozwiązań do nauczyciela;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "osadzenie w kursie forum lub/oraz czatu, prowadzenie ze studentami (doktorantami, słuchaczami) dyskusji poprzez e-mail, forum lub czat;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "8",
+            "title": "",
+            "text": "dzielenie studentów uczestniczących w e-kursie na grupy i przydzielanie im zadań do realizacji;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "9",
+            "title": "",
+            "text": "opracowanie ankiet oraz przeprowadzanie głosowań na tematy związane z kształceniem metodą zdalną;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "10",
+            "title": "",
+            "text": "ustalenie trybu przeprowadzania egzaminu/zaliczenia końcowego. Ogólna liczba punktów zgromadzonych przez studenta w czasie jego aktywności w e-kursie powinna być uwzględniana przy wystawianiu oceny końcowej z modułu kształcenia.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "6",
+        "title": "",
+        "text": "",
+        "page": 4,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Dziekan lub kierownik jednostki międzywydziałowej odpowiada za kształcenie z wykorzystaniem metod i technik kształcenia na odległość, a w szczególności:",
+          "page": 4,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "zatwierdza dopuszczenie e-kursu danego modułu kształcenia do realizacji na Platformie;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "nadzoruje zajęcia dydaktyczne prowadzone w formie e-kursu;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "zapewnia każdemu studentowi możliwość osobistych konsultacji z osobami prowadzącymi zajęcia dydaktyczne w formie e-kursu w siedzibie PRz;",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "zapewnia bieżącą kontrolę postępów w nauce studentów, weryfikację wiedzy, umiejętności i kompetencji, w tym również poprzez przeprowadzenie zaliczeń i egzaminów kończących zajęcia z określonego modułu kształcenia w siedzibie PRz.",
+            "page": 4,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Na podstawie raportu aktywności nauczyciela akademickiego, o którym mowa w § 10 ust. 1 pkt 7, dziekan rozlicza zajęcia dydaktyczne prowadzone w ramach e-kursu.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "7",
+        "title": "",
+        "text": "Kierowników katedr/zakładów zobowiązuje się do:",
+        "page": 4,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "sprawowania kontroli nad sposobem prowadzenia zajęć metodą blended learning w swoich jednostkach;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "przydzielania pracownikom dydaktycznym tych zajęć, dla których opracowali materiały dydaktyczne do nauczania na odległość. W szczególnych przypadkach i za zgodą nauczyciela, który jest autorem e-kursu, można zajęcia zlecić innym pracownikom katedry/zakładu;",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "uwzględniania aktywności pracowników w tej dziedzinie przy ocenie ich osiągnięć dydaktycznych (ocena okresowa pracowników, wnioski o nagrody rektora).",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "8",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Nauczyciel akademicki, udostępniając e-kurs na Platformie, ponosi pełną odpowiedzialność za treści w nim umieszczone, a w szczególności ponosi odpowiedzialność wynikającą z ustawy o prawie autorskim i prawach pokrewnych. Wszelkie cytowanie i wykorzystywanie materiałów obcych powinno być dokumentowane.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Wszystkie materiały udostępniane na Platformie podlegają ochronie zgodnie z ustawą o prawie autorskim i prawach pokrewnych.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Wszelkie zasoby udostępniane w ramach Platformy, o ile nie zostało podane inaczej, można wykorzystywać wyłącznie na użytek własny w celach edukacyjnych.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Wykorzystanie materiałów wchodzących w skład e-kursu do celów innych niż podane w ust. 3 wymaga każdorazowo zgody jego autora.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "9",
+        "title": "",
+        "text": "Przeliczniki dla godzin zajęć dydaktycznych prowadzonych w formie e-kursu określa Senat PRz w drodze uchwały w sprawie ustalania pensum dydaktycznego dla nauczycieli akademickich.",
+        "page": 5,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "10",
+        "title": "",
+        "text": "",
+        "page": 5,
+        "children": [
+         {
+          "kind": "ustep",
+          "number": "1",
+          "title": "",
+          "text": "Do podstawowych zadań Centrum e-Learningu PRz należy w szczególności:",
+          "page": 5,
+          "children": [
+           {
+            "kind": "punkt",
+            "number": "1",
+            "title": "",
+            "text": "administrowanie Platformą;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "2",
+            "title": "",
+            "text": "przygotowanie i prowadzenie szkoleń skierowanych do nauczycieli akademickich i studentów (doktorantów, słuchaczy) z zakresu posługiwania się Platformą oraz wspomaganie opracowywania multimedialnych e-kursów;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "3",
+            "title": "",
+            "text": "rozbudowywanie i udostępnianie narzędzi informatycznych do prowadzenia kształcenia na odległość;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "4",
+            "title": "",
+            "text": "prowadzenie działań mających na celu zintegrowanie Platformy z systemem USOS;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "5",
+            "title": "",
+            "text": "doradztwo, pomoc w zakresie przygotowania materiałów dydaktycznych oraz pomoc techniczna dla nauczycieli akademickich i studentów (doktorantów, słuchaczy) korzystających z Platformy;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "6",
+            "title": "",
+            "text": "zapewnienie bieżącej kontroli aktywności osób prowadzących zajęcia e-learningowe;",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           },
+           {
+            "kind": "punkt",
+            "number": "7",
+            "title": "",
+            "text": "po zakończeniu semestru przygotowanie raportu dotyczącego aktywności nauczyciela akademickiego na Platformie i przekazanie go nauczycielowi akademickiemu oraz kierownikowi właściwej jednostki organizacyjnej.",
+            "page": 5,
+            "children": [],
+            "status": "",
+            "note": ""
+           }
+          ],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "2",
+          "title": "",
+          "text": "Każdy pracownik i student PRz, posiadający konto e-mail w uczelnianej sieci komputerowej, ma dostęp do Platformy.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "3",
+          "title": "",
+          "text": "Centrum e-Learningu PRz znajduje się w pomieszczeniach Biblioteki Głównej PRz (budynek V), w pokoju V-B103 (czytelnia do pracy grupowej), Politechnika Rzeszowska, al. Powstańców Warszawy 12, 35-959 Rzeszów.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "ustep",
+          "number": "4",
+          "title": "",
+          "text": "Centrum e-Learningu PRz posiada witrynę internetową pod adresem: http://e-learning.prz.edu.pl oraz pocztę e-mail pod adresem: e_learning@prz.edu.pl.",
+          "page": 5,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "paragraf",
+        "number": "11",
+        "title": "",
+        "text": "Za prawidłowe działanie i okresową aktualizację Platformy odpowiada pełnomocnik rektora ds. e-learningu.",
+        "page": 6,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do Regulamin tworzenia i prowadzenia zajęć dydaktycznych",
+   "page": 7,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość\n(zarządzenie nr 37/2014 Rektora PRz z dnia 2 grudnia 2014 r.)\nI. Zgłoszenie zakończenia prac nad implementacją e-kursu na platformie i gotowości\nudostępnienia go studentom\nNauczyciel odpowiedzialny za moduł:\nImię........................................................\nNazwisko ...............................................\nWydział..................................................\nKatedra/Zakład …………………………\nKierunek ................................................\nSpecjalność ............................................\nL.p. Przedmiot/ Nazwa e-kursu\nWymiar\ne-learningu Wykład\n/ćwiczenia/\nseminarium/\nlektorat\nRok\ni semestr\nstudiów procentowy\n(20%,\n40%, 60%)\ngodzinowy\n1.\n2.\n3.\n4.\n……………………………………..\nData i podpis nauczyciela odpowiedzialnego za moduł\nII. Adnotacje Centrum e-Learningu\nData udostępnienia e-kursów studentom …………………………….\n…………………………….\npodpis Administratora platformy\n……………………………….\nPodpis Pełnomocnika Rektora ds. e-learningu",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do Regulamin tworzenia i prowadzenia zajęć dydaktycznych",
+   "page": 8,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość\n(zarządzenie nr 37/2014 Rektora PRz z dnia 2 grudnia 2014 r.)\nI. Zgłoszenie modułu, który ma być prowadzony w formie blended learning (e-kurs)\nNauczyciel odpowiedzialny za moduł:\nImię........................................................\nNazwisko ...............................................\nWydział..................................................\nKatedra/Zakład …………………………\nKierunek ................................................\nSpecjalność ............................................\nL.p. Przedmiot/ Nazwa e-kursu\nWymiar\ne-learningu Wykład\n/ćwiczenia/\nseminarium/\nlektorat\nRok\ni semestr\nstudiów procentowy\n(20%,\n40%, 60%)\ngodzinowy\n5.\n6.\n7.\n8.\n…………………………………..\ndata i podpis kierownika jednostki organizacyjnej\n…………………………………..\ndata i podpis Dziekana\n……………………………………..\nData i podpis nauczyciela odpowiedzialnego za moduł\nIII. Adnotacje Centrum e-Learningu",
+      "page": 8,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Data zgłoszenia e-kursów do realizacji …………………………….",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Data zakończenia zajęć na Platformie …………………………..... ………………………………. Podpis Pełnomocnika Rektora ds. e-learningu",
+        "page": 8,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "czesc/§1",
+   "segment": "czesc",
+   "unit": "czesc § 1",
+   "path": [],
+   "text": "Wprowadza się Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość stanowiący załącznik do niniejszego zarządzenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust1",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 1",
+   "path": [],
+   "text": "1. Zobowiązuje się wszystkich kierowników jednostek organizacyjnych Politechniki Rzeszowskiej do zapoznania podległych nauczycieli akademickich z niniejszym zarządzeniem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "czesc/§2/ust2",
+   "segment": "czesc",
+   "unit": "czesc § 2 ust. 2",
+   "path": [],
+   "text": "2. Wszyscy nauczyciele akademiccy Politechniki Rzeszowskiej zobowiązani są do przestrzegania podanych w nim zasad.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "czesc/§3",
+   "segment": "czesc",
+   "unit": "czesc § 3",
+   "path": [],
+   "text": "Z dniem wejścia w życie niniejszego zarządzenia, traci moc Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość wprowadzony w życie zarządzeniem Rektora PRz nr 6/2014 z dnia 24 marca 2014 r. § 3 Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "wszystkie jednostki organizacyjne Uczelni",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "tekst1",
+   "segment": "",
+   "unit": "tekst 1",
+   "path": [],
+   "text": "Rektora Politechniki Rzeszowskiej z dnia 2 grudnia 2014 r.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "Użyte w niniejszym Regulaminie określenia oznaczają odpowiednio:\n1) PRz − Politechnika Rzeszowska;\n2) e-kurs – forma zajęć dydaktycznych prowadzonych z wykorzystaniem narzędzi, metod i technik kształcenia na odległość, spełniająca wymagania określone w niniejszym Regulaminie;\n3) Platforma – platforma e-learningowa wykorzystywana na PRz jako platforma do tworzenia i prowadzenia e-kursów, zarządzana przez Centrum e-Learningu PRz.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. Zakres przedmiotowy Regulaminu tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość, zwanego dalej „Regulaminem”, obejmuje zasady organizacji e-kursów oraz sposób ich rozliczania.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. E-kursy na Politechnice Rzeszowskiej, mogą być prowadzone na wszystkich rodzajach i kierunkach studiów, przy uwzględnieniu ich specyfiki, na wszystkich poziomach kształcenia studiów stacjonarnych i niestacjonarnych.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "3. Liczba godzin e-kursu na studiach stacjonarnych i niestacjonarnych, nie może być większa niż 60% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów oraz poziomów kształcenia, z wyłączeniem zajęć praktycznych i laboratoryjnych. Metody i techniki kształcenia na odległość, w tym wirtualne laboratoria, mogą mieć w tym zakresie jedynie charakter wspomagający. Zajęcia warsztatowe, zajęcia terenowe i co do zasady laboratoria powinny odbywać się w warunkach rzeczywistych na zajęciach dydaktycznych wymagających osobistej styczności nauczyciela akademickiego i studentów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust4",
+   "segment": "",
+   "unit": "§ 2 ust. 4",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "4. W związku z ust. 3 ustala się, że:\n1) na pierwszym roku studiów pierwszego stopnia liczba godzin e-kursu nie może być większa niż 20% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów;\n2) na drugim roku na studiów pierwszego stopnia liczba godzin e-kursu nie może być większa niż 40% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów;\n3) na trzecim i następnym roku na studiów pierwszego stopnia oraz studiach drugiego i trzeciego stopnia liczba godzin e-kursu nie może być większa niż 60% ogólnej liczby godzin zajęć dydaktycznych określonych w programach kształcenia dla poszczególnych kierunków studiów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust5",
+   "segment": "",
+   "unit": "§ 2 ust. 5",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "5. Studenci (doktoranci, słuchacze) przygotowujący się do udziału w e-kursie zobowiązani są do odbycia szkolenia z zakresu korzystania z Platformy.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§2/ust6",
+   "segment": "",
+   "unit": "§ 2 ust. 6",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "6. Kurs objaśniający sposób korzystania z Platformy będzie dostępny po pierwszym zalogowaniu studenta (doktoranta, słuchacza).",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. E-kursy są przygotowywane przez nauczycieli akademickich Politechniki Rzeszowskiej z wykorzystaniem Platformy.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. W ramach Platformy udostępniany jest dla studentów (doktorantów, słuchaczy studiów podyplomowych lub kursów dokształcających) PRz katalog e-kursów stanowiących aktualną ofertę PRz w zakresie kształcenia na odległość.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "3. Na Platformę można się zalogować ze strony http://e-learning.prz.edu.pl .",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. Nauczyciel akademicki planujący realizację e-kursu zobowiązany jest do odbycia szkolenia z zakresu tworzenia materiałów dydaktycznych w formie elektronicznej oraz obsługi wykorzystywanej Platformy.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. Nauczyciel akademicki odpowiedzialny za e-kurs zobowiązany jest do:\n1) przygotowania scenariusza e-kursu i materiałów źródłowych we współpracy z Centrum e-Learningu PRz i umieszczenia ich na Platformie;\n2) zgłoszenia zakończenia prac nad implementacją e-kursu na platformie i gotowości udostępnienia go studentom poprzez wysłanie wypełnionego formularza pocztą elektroniczną na adres administratora Platformy − formularz ten stanowi załącznik nr 1 do niniejszego Regulaminu;\n3) zgłoszenia modułu (e-kursu, przedmiotu) realizowanego metodą blended learning i wysłania wypełnionego formularza na adres Centrum e-Learningu PRz − formularz ten stanowi załącznik nr 2 do niniejszego Regulaminu;\n4) odwiedzania forum e-kursu prowadzonego częściowo metodą zdalną i regularnego komunikowania się ze studentami drogą elektroniczną;\n5) monitorowania i oceniania aktywności studentów (doktorantów, słuchaczy) na Platformie;\n6) zorganizowania procesu sprawdzania i oceniania wiedzy studentów (doktorantów, słuchaczy).",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "3. Nauczyciel akademicki, odpowiedzialny za przedmiot, powinien w karcie przedmiotu/modułu kształcenia umieścić zapis o prowadzeniu określonej części zajęć poprzez uczelnianą platformę e-learningową.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "4. Nauczyciel akademicki prowadzący e-kurs odpowiada za treści merytoryczne zawarte w materiałach do tego kursu oraz za jego prawidłową realizację.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "5. Nauczyciel akademicki o zasadach szkolenia, o którym mowa w § 4 ust.1, zasadach i terminach realizacji oraz zaliczania e-kursu informuje studentów (doktorantów, słuchaczy) przed rozpoczęciem zajęć.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. E-kursy umieszczane na Platformie powinny być ściśle związane z daną formą zajęć.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. E-kurs powinien być umieszczony na Platformie we właściwej kategorii kursów (np. wydział, jednostka międzywydziałowa, kierunek studiów, studia stacjonarne, niestacjonarne, I, II, III stopnia).",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "3. E-kurs nie może powstać jedynie poprzez umieszczenie materiałów tekstowych na Platformie, lecz ma być interaktywny.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "4. Tworzenie i prowadzenie e-kursów obejmuje:\n1) określenie nazwy e-kursu i formy zajęć;\n2) określenie zasad dostępu do kursu − elementy informacyjne, o charakterze wstępnym „i organizacyjnym, dotyczące danej formy zajęć (tj. warunki przystąpienia do zajęć i ich zaliczenia, informacje wstępne dotyczące samodzielnej pracy studenta w ramach e-kursu i sposobu rozliczania pracy studenta w ramach e-kursu);\n3) opracowanie sylabusu e-kursu;\n4) implementację materiałów elektronicznych − elementy edukacyjne (tj. materiały wykładowe, materiały wykorzystywane na zajęciach i dodatkowe, instrukcje do zajęć laboratoryjnych, przykładowe zadania z rozwiązaniami, przykładowe prace studentów, linki do zasobów w Internecie i inne dokumenty PDF, prezentacje, filmy, pliki DOC, itp.) dostępne na Platformie;\n5) przygotowanie materiałów do sprawdzenia wiedzy nabytej przez studenta − elementy weryfikacji wiedzy – tj. quizy, testy, zestawy zadań do samodzielnego rozwiązania – wykorzystujące mechanizmy losowości zaimplementowane na Platformie;\n6) umieszczanie zadań do samodzielnego rozwiązywania przez studentów i określenie terminów przesyłania rozwiązań do nauczyciela;\n7) osadzenie w kursie forum lub/oraz czatu, prowadzenie ze studentami (doktorantami, słuchaczami) dyskusji poprzez e-mail, forum lub czat;\n8) dzielenie studentów uczestniczących w e-kursie na grupy i przydzielanie im zadań do realizacji;\n9) opracowanie ankiet oraz przeprowadzanie głosowań na tematy związane z kształceniem metodą zdalną;\n10) ustalenie trybu przeprowadzania egzaminu/zaliczenia końcowego. Ogólna liczba punktów zgromadzonych przez studenta w czasie jego aktywności w e-kursie powinna być uwzględniana przy wystawianiu oceny końcowej z modułu kształcenia.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. Dziekan lub kierownik jednostki międzywydziałowej odpowiada za kształcenie z wykorzystaniem metod i technik kształcenia na odległość, a w szczególności:\n1) zatwierdza dopuszczenie e-kursu danego modułu kształcenia do realizacji na Platformie;\n2) nadzoruje zajęcia dydaktyczne prowadzone w formie e-kursu;\n3) zapewnia każdemu studentowi możliwość osobistych konsultacji z osobami prowadzącymi zajęcia dydaktyczne w formie e-kursu w siedzibie PRz;\n4) zapewnia bieżącą kontrolę postępów w nauce studentów, weryfikację wiedzy, umiejętności i kompetencji, w tym również poprzez przeprowadzenie zaliczeń i egzaminów kończących zajęcia z określonego modułu kształcenia w siedzibie PRz.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. Na podstawie raportu aktywności nauczyciela akademickiego, o którym mowa w § 10 ust. 1 pkt 7, dziekan rozlicza zajęcia dydaktyczne prowadzone w ramach e-kursu.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7",
+   "segment": "",
+   "unit": "§ 7",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "Kierowników katedr/zakładów zobowiązuje się do:\n1) sprawowania kontroli nad sposobem prowadzenia zajęć metodą blended learning w swoich jednostkach;\n2) przydzielania pracownikom dydaktycznym tych zajęć, dla których opracowali materiały dydaktyczne do nauczania na odległość. W szczególnych przypadkach i za zgodą nauczyciela, który jest autorem e-kursu, można zajęcia zlecić innym pracownikom katedry/zakładu;\n3) uwzględniania aktywności pracowników w tej dziedzinie przy ocenie ich osiągnięć dydaktycznych (ocena okresowa pracowników, wnioski o nagrody rektora).",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. Nauczyciel akademicki, udostępniając e-kurs na Platformie, ponosi pełną odpowiedzialność za treści w nim umieszczone, a w szczególności ponosi odpowiedzialność wynikającą z ustawy o prawie autorskim i prawach pokrewnych. Wszelkie cytowanie i wykorzystywanie materiałów obcych powinno być dokumentowane.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. Wszystkie materiały udostępniane na Platformie podlegają ochronie zgodnie z ustawą o prawie autorskim i prawach pokrewnych.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "3. Wszelkie zasoby udostępniane w ramach Platformy, o ile nie zostało podane inaczej, można wykorzystywać wyłącznie na użytek własny w celach edukacyjnych.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "4. Wykorzystanie materiałów wchodzących w skład e-kursu do celów innych niż podane w ust. 3 wymaga każdorazowo zgody jego autora.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "Przeliczniki dla godzin zajęć dydaktycznych prowadzonych w formie e-kursu określa Senat PRz w drodze uchwały w sprawie ustalania pensum dydaktycznego dla nauczycieli akademickich.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust1",
+   "segment": "",
+   "unit": "§ 10 ust. 1",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "1. Do podstawowych zadań Centrum e-Learningu PRz należy w szczególności:\n1) administrowanie Platformą;\n2) przygotowanie i prowadzenie szkoleń skierowanych do nauczycieli akademickich i studentów (doktorantów, słuchaczy) z zakresu posługiwania się Platformą oraz wspomaganie opracowywania multimedialnych e-kursów;\n3) rozbudowywanie i udostępnianie narzędzi informatycznych do prowadzenia kształcenia na odległość;\n4) prowadzenie działań mających na celu zintegrowanie Platformy z systemem USOS;\n5) doradztwo, pomoc w zakresie przygotowania materiałów dydaktycznych oraz pomoc techniczna dla nauczycieli akademickich i studentów (doktorantów, słuchaczy) korzystających z Platformy;\n6) zapewnienie bieżącej kontroli aktywności osób prowadzących zajęcia e-learningowe;\n7) po zakończeniu semestru przygotowanie raportu dotyczącego aktywności nauczyciela akademickiego na Platformie i przekazanie go nauczycielowi akademickiemu oraz kierownikowi właściwej jednostki organizacyjnej.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust2",
+   "segment": "",
+   "unit": "§ 10 ust. 2",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "2. Każdy pracownik i student PRz, posiadający konto e-mail w uczelnianej sieci komputerowej, ma dostęp do Platformy.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust3",
+   "segment": "",
+   "unit": "§ 10 ust. 3",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "3. Centrum e-Learningu PRz znajduje się w pomieszczeniach Biblioteki Głównej PRz (budynek V), w pokoju V-B103 (czytelnia do pracy grupowej), Politechnika Rzeszowska, al. Powstańców Warszawy 12, 35-959 Rzeszów.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§10/ust4",
+   "segment": "",
+   "unit": "§ 10 ust. 4",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "4. Centrum e-Learningu PRz posiada witrynę internetową pod adresem: http://e-learning.prz.edu.pl oraz pocztę e-mail pod adresem: e_learning@prz.edu.pl.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "§11",
+   "segment": "",
+   "unit": "§ 11",
+   "path": [
+    "Regulamin tworzenia i prowadzenia zajęć dydaktycznych w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość"
+   ],
+   "text": "Za prawidłowe działanie i okresową aktualizację Platformy odpowiada pełnomocnik rektora ds. e-learningu.",
+   "page": 6,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do Regulamin tworzenia i prowadzenia zajęć dydaktycznych"
+   ],
+   "text": "w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość\n(zarządzenie nr 37/2014 Rektora PRz z dnia 2 grudnia 2014 r.)\nI. Zgłoszenie zakończenia prac nad implementacją e-kursu na platformie i gotowości\nudostępnienia go studentom\nNauczyciel odpowiedzialny za moduł:\nImię........................................................\nNazwisko ...............................................\nWydział..................................................\nKatedra/Zakład …………………………\nKierunek ................................................\nSpecjalność ............................................\nL.p. Przedmiot/ Nazwa e-kursu\nWymiar\ne-learningu Wykład\n/ćwiczenia/\nseminarium/\nlektorat\nRok\ni semestr\nstudiów procentowy\n(20%,\n40%, 60%)\ngodzinowy\n1.\n2.\n3.\n4.\n……………………………………..\nData i podpis nauczyciela odpowiedzialnego za moduł\nII. Adnotacje Centrum e-Learningu\nData udostępnienia e-kursów studentom …………………………….\n…………………………….\npodpis Administratora platformy\n……………………………….\nPodpis Pełnomocnika Rektora ds. e-learningu",
+   "page": 7,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do Regulamin tworzenia i prowadzenia zajęć dydaktycznych"
+   ],
+   "text": "w formie elektronicznej, z wykorzystaniem metod i technik kształcenia na odległość\n(zarządzenie nr 37/2014 Rektora PRz z dnia 2 grudnia 2014 r.)\nI. Zgłoszenie modułu, który ma być prowadzony w formie blended learning (e-kurs)\nNauczyciel odpowiedzialny za moduł:\nImię........................................................\nNazwisko ...............................................\nWydział..................................................\nKatedra/Zakład …………………………\nKierunek ................................................\nSpecjalność ............................................\nL.p. Przedmiot/ Nazwa e-kursu\nWymiar\ne-learningu Wykład\n/ćwiczenia/\nseminarium/\nlektorat\nRok\ni semestr\nstudiów procentowy\n(20%,\n40%, 60%)\ngodzinowy\n5.\n6.\n7.\n8.\n…………………………………..\ndata i podpis kierownika jednostki organizacyjnej\n…………………………………..\ndata i podpis Dziekana\n……………………………………..\nData i podpis nauczyciela odpowiedzialnego za moduł\nIII. Adnotacje Centrum e-Learningu\n1. Data zgłoszenia e-kursów do realizacji …………………………….\n2. Data zakończenia zajęć na Platformie …………………………..... ………………………………. Podpis Pełnomocnika Rektora ds. e-learningu",
+   "page": 8,
+   "note": ""
+  }
+ ]
+}

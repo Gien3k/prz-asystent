@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jak zaliczyć przedmiot Fizyka 1 na kierunku Mechanika i budowa maszyn dla rocznika 2025/2026?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przedmiot\", \"przedmiot\": \"fizykę 1\", \"kierunek\": \"MiBM\", \"rocznik\": \"2025/2026\", \"pytanie\": \"Jak zaliczyć?\"}]}", "prompt_tokens": 6970, "completion_tokens": 132, "finish_reason": "stop"}

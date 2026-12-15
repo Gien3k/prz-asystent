@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmiot Drzewa decyzyjne i kiedy ma konsultacje?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"drzewa decyzyjne\"}, {\"co\": \"konsultacje\", \"przedmiot\": \"drzewa decyzyjne\"}]}", "prompt_tokens": 6521, "completion_tokens": 107, "finish_reason": "stop"}

@@ -1,0 +1,146 @@
+{
+ "document": "dyplom-wmt/projekt-dyplomowy",
+ "work": "dyplom-wmt",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekt inżynierski",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Projekt inżynierski",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Poniższa procedura realizacji projektu inżynierskiego na Wydziale Mechaniczno-Technologicznym PRz obowiązuje studentów przyjętych na studia w latach akademickich 2019/20 oraz 2020/21.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Procedura realizacji projektu inżynierskiego (211.40 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Karta projektu inżynierskiego (123.91 KB, docx)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zagadnienia na egzamin kompetencyjny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W załącznikach znajdują się zagadnienia na egzamin kompetencyjny",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Pliki do pobrania",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mechanika i budowa maszyn (430.82 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zarządzanie i inżynieria produkcji (436.98 KB, pdf)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Projekt inżynierski\nProjekt inżynierski\nPoniższa procedura realizacji projektu inżynierskiego na Wydziale Mechaniczno-Technologicznym PRz obowiązuje studentów przyjętych na studia w latach akademickich 2019/20 oraz 2020/21.\nPliki do pobrania\nProcedura realizacji projektu inżynierskiego (211.40 KB, pdf)\nKarta projektu inżynierskiego (123.91 KB, docx)\nZagadnienia na egzamin kompetencyjny\nW załącznikach znajdują się zagadnienia na egzamin kompetencyjny\nPliki do pobrania\nMechanika i budowa maszyn (430.82 KB, pdf)\nZarządzanie i inżynieria produkcji (436.98 KB, pdf)",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

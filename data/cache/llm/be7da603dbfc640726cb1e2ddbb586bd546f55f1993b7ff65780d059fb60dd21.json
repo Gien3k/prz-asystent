@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile zapłacę, jeśli nie zdam Inżynierii oprogramowania i będę musiał powtarzać ten przedmiot?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kalkulator\", \"to_samo\": true}]}", "prompt_tokens": 7406, "completion_tokens": 76, "finish_reason": "stop"}

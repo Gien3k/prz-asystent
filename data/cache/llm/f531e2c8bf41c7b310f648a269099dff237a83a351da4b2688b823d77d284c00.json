@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia prowadzi dr inż. Andrzej Paszkiewicz w semestrze zimowym?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"zajecia_osoby\", \"osoba\": \"dr inż. Andrzej Paszkiewicz\", \"semestr_zmiana\": -1}]}", "prompt_tokens": 4846, "completion_tokens": 88, "finish_reason": "stop"}

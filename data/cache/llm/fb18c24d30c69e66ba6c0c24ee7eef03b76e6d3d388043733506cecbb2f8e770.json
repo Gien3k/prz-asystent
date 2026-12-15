@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kiedy dr Paszkiewiz ma konsultacje i jakie inne przedmioty prowadzi?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"konsultacje\", \"osoba\": \"dr Paszkiewiz\"}, {\"co\": \"zajecia_osoby\", \"osoba\": \"dr Paszkiewiz\"}]}", "prompt_tokens": 4809, "completion_tokens": 94, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma kolega na 1. semestrze studiów magisterskich na kierunku Clean Energy?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"kolega\", \"kierunek\": \"clean energy\", \"stopien\": \"II\", \"semestr\": 1}]}", "prompt_tokens": 7048, "completion_tokens": 103, "finish_reason": "stop"}

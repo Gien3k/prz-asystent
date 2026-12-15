@@ -1,0 +1,455 @@
+{
+ "document": "wysokosc-oplat/zarz_62_2021_z_28_05_2021_w_spr_wysokosci_oplat_za_uslugi_edukacyjne_2021_22",
+ "work": "wysokosc-oplat",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 62/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 28 maja 2021 r.",
+    "w sprawie wysokości opłat za usługi edukacyjne dla cyklu kształcenia 2021/2022",
+    "Na podstawie art. 23 ust. 1 w związku z art. 79 ust. 1 i art. 80 ust. 2 ustawy z dnia 20 lipca",
+    "2018 r. Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2021 r. poz. 478 z późn. zm.), po",
+    "zasięgnięciu opinii Samorządu Studentów zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Ustala się następujące wysokości opłat za usługi edukacyjne związane z:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "kształceniem na studiach niestacjonarnych, które określa załącznik nr 1;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, które określa załącznik nr 2, tabela nr 1 i 2;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "kształceniem na studiach w języku obcym, które określa załącznik nr 3;",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "powtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników w nauce oraz realizacją zajęć nieobjętych programem studiów, które określa załącznik nr 4.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Zgodnie z zarządzeniem nr 51/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 13 maja 2021 r. w sprawie zasad pobierania opłat za usługi edukacyjne oraz trybu i warunków zwalniania z tych opłat na studiach wyższych, w roku akademickim 2021/2022 obowiązują następujące terminy wnoszenia opłat:",
+      "page": 1,
+      "children": [
+       {
+        "kind": "punkt",
+        "number": "1",
+        "title": "",
+        "text": "za kształcenie na studiach niestacjonarnych:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "do 31 października 2021 r. – za semestr zimowy,",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "do 31 marca 2022 r. – za semestr letni.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "2",
+        "title": "",
+        "text": "za powtarzanie określonych zajęć z powodu niezadowalających wyników w nauce:",
+        "page": 1,
+        "children": [
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "do 15 października 2021 r. – za semestr zimowy,",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "tiret",
+          "number": "",
+          "title": "",
+          "text": "do 15 marca 2022 r. – za semestr letni.",
+          "page": 1,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "3",
+        "title": "",
+        "text": "za realizację zajęć nieobjętych programem studiów oraz różnic programowych opłata jest wnoszona w terminie 14 dni od daty decyzji dziekana.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "punkt",
+        "number": "4",
+        "title": "",
+        "text": "cudzoziemcy wnoszą opłaty za odbywanie studiów nie później niż do dnia rozpoczęcia zajęć.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Za realizację postanowień niniejszego zarządzenia odpowiadają dziekani i kwestor Uczelni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Nadzór nad wykonaniem niniejszego zarządzenia powierzam prorektorowi ds. kształcenia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do zarządzenia nr 62/2021",
+   "page": 3,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych\n(opłata za semestr w zł)\nKierunek Poziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nBudownictwo 3320 2720\nGeodezja i planowanie przestrzenne 3320 2880\nInżynieria środowiska 3340 2860\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 3190 2590\nZarządzanie i inżynieria produkcji 3150 2660\nWydział Chemiczny\nBiotechnologia 3940 -\nTechnologia chemiczna 3900 3210\nWydział Elektrotechniki i Informatyki\nElektrotechnika 3190 3620\nInformatyka 3470 3130\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 3300 3680\nZarządzanie i inżynieria produkcji 3290 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2670 2410\nFinanse i rachunkowość 3000 2420\nLogistyka 2760 2470\nZarządzanie 2990 2720",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal2",
+   "heading": "Załącznik nr 2 do zarządzenia nr 62/2021",
+   "page": 4,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem cudzoziemców na studiach stacjonarnych\nw języku polskim\nTabela nr 1 opłata za semestr w EUR\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 1400€ 1300€\nBudownictwo 1400€ 1300€\nEnergetyka 1400€ 1300€\nInżynieria środowiska 1400€ 1300€\nGeodezja i planowanie przestrzenne 1400€ 1300€\nTransport 1400€ -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 1500€ 1300€\nZarządzanie i inżynieria produkcji 1500€ 1300€\nInżynieria materiałowa 1500€ 1300€\nLotnictwo i kosmonautyka 1500€ 1500€\nMechatronika 1500€ 1300€\nInżynieria środków transportu 1500€ 1300€\nWydział Chemiczny\nBiotechnologia 1600€ 1300€\nInżynieria chemiczna i procesowa 1600€ -\nInżynieria farmaceutyczna 1600€ -\nTechnologia chemiczna 1600€ 1300€\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 1600€ 1400€\nElektromobilność 1600€ -\nElektronika i telekomunikacja 1600€ 1400€\nElektrotechnika 1600€ 1400€\nInformatyka 1600€ 1400€\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 1500€ -\nInżynieria w medycynie 1500€ 1400€\nMatematyka 1500€ 1400€\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 1400€ 1300€\nZarządzanie i inżynieria produkcji 1400€ -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 900€ 700€\nFinanse i rachunkowość 900€ 700€\nLogistyka 1300€ 900€\nZarządzanie 1100€ 1000€\nTabela nr 2 opłata za semestr w USD\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 1700$ 1600$\nBudownictwo 1700$ 1600$\nEnergetyka 1700$ 1600$\nInżynieria środowiska 1700$ 1600$\nGeodezja i planowanie przestrzenne 1700$ 1600$\nTransport 1700$ -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 1800$ 1600$\nZarządzanie i inżynieria produkcji 1800$ 1600$\nInżynieria materiałowa 1800$ 1600$\nLotnictwo i kosmonautyka 1800$ 1800$\nMechatronika 1800$ 1600$\nInżynieria środków transportu 1800$ 1600$\nWydział Chemiczny\nBiotechnologia 1900$ 1600$\nInżynieria chemiczna i procesowa 1900$ -\nInżynieria farmaceutyczna 1900$ -\nTechnologia chemiczna 1900$ 1600$\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 1900$ 1700$\nElektromobilność 1900$ -\nElektronika i telekomunikacja 1900$ 1700$\nElektrotechnika 1900$ 1700$\nInformatyka 1900$ 1700$\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 1800$ -\nInżynieria w medycynie 1800$ 1700$\nMatematyka 1800$ 1700$\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 1700$ 1600$\nZarządzanie i inżynieria produkcji 1700$ -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 1100$ 900$\nFinanse i rachunkowość 1100$ 900$\nLogistyka 1300$ 1100$\nZarządzanie 1100$ 1300$",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal3",
+   "heading": "Załącznik nr 3 do zarządzenia nr 62/2021",
+   "page": 8,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach w języku obcym (angielskim)\nkierunek studiów opłata za semestr w zł\nbudownictwo 9070\nmechatronika 10110\nbiotechnologia 11020\ninżynieria chemiczna i procesowa 10860\nelektrotechnika 11210\nmatematyka\n10190\nzarządzanie 6570\nOpłaty za usługi edukacyjne związane z powtarzaniem określonych zajęć na studiach\nstacjonarnych z powodu niezadowalających wyników w nauce\noraz realizacją zajęć nieobjętych programem studiów\nStawka godzinowa\nSTAWKA GODZINOWA UCZELNIANA 19,00 ZŁ",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal4",
+   "heading": "Załącznik nr 4 do zarządzenia nr 62/2021",
+   "page": 9,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rektora PRz z dnia 28 maja 2021 r.\nWydział Stawka w zł\nWydział Budownictwa, Inżynierii\nŚrodowiska i Architektury\n17,00\nWydział Budowy Maszyn i Lotnictwa 19,00\nWydział Chemiczny 19,00\nWydział Elektrotechniki i Informatyki 19,00\nWydział Matematyki i Fizyki Stosowanej 18,00\nWydział Mechaniczno-Technologiczny\nw Stalowej Woli\n19,00\nWydział Zarządzania 14,00",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Ustala się następujące wysokości opłat za usługi edukacyjne związane z:\n1) kształceniem na studiach niestacjonarnych, które określa załącznik nr 1;\n2) kształceniem cudzoziemców na studiach stacjonarnych w języku polskim, które określa załącznik nr 2, tabela nr 1 i 2;\n3) kształceniem na studiach w języku obcym, które określa załącznik nr 3;\n4) powtarzaniem określonych zajęć na studiach stacjonarnych z powodu niezadowalających wyników w nauce oraz realizacją zajęć nieobjętych programem studiów, które określa załącznik nr 4.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Zgodnie z zarządzeniem nr 51/2021 Rektora Politechniki Rzeszowskiej im. Ignacego Łukasiewicza z dnia 13 maja 2021 r. w sprawie zasad pobierania opłat za usługi edukacyjne oraz trybu i warunków zwalniania z tych opłat na studiach wyższych, w roku akademickim 2021/2022 obowiązują następujące terminy wnoszenia opłat:\n1) za kształcenie na studiach niestacjonarnych:\n– do 31 października 2021 r. – za semestr zimowy,\n– do 31 marca 2022 r. – za semestr letni.\n2) za powtarzanie określonych zajęć z powodu niezadowalających wyników w nauce:\n– do 15 października 2021 r. – za semestr zimowy,\n– do 15 marca 2022 r. – za semestr letni.\n3) za realizację zajęć nieobjętych programem studiów oraz różnic programowych opłata jest wnoszona w terminie 14 dni od daty decyzji dziekana.\n4) cudzoziemcy wnoszą opłaty za odbywanie studiów nie później niż do dnia rozpoczęcia zajęć.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Za realizację postanowień niniejszego zarządzenia odpowiadają dziekani i kwestor Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Nadzór nad wykonaniem niniejszego zarządzenia powierzam prorektorowi ds. kształcenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do zarządzenia nr 62/2021"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach niestacjonarnych\n(opłata za semestr w zł)\nKierunek Poziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nBudownictwo 3320 2720\nGeodezja i planowanie przestrzenne 3320 2880\nInżynieria środowiska 3340 2860\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 3190 2590\nZarządzanie i inżynieria produkcji 3150 2660\nWydział Chemiczny\nBiotechnologia 3940 -\nTechnologia chemiczna 3900 3210\nWydział Elektrotechniki i Informatyki\nElektrotechnika 3190 3620\nInformatyka 3470 3130\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 3300 3680\nZarządzanie i inżynieria produkcji 3290 -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 2670 2410\nFinanse i rachunkowość 3000 2420\nLogistyka 2760 2470\nZarządzanie 2990 2720",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal2/fragment1",
+   "segment": "zal2",
+   "unit": "zal2 fragment 1",
+   "path": [
+    "Załącznik nr 2 do zarządzenia nr 62/2021"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem cudzoziemców na studiach stacjonarnych\nw języku polskim\nTabela nr 1 opłata za semestr w EUR\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 1400€ 1300€\nBudownictwo 1400€ 1300€\nEnergetyka 1400€ 1300€\nInżynieria środowiska 1400€ 1300€\nGeodezja i planowanie przestrzenne 1400€ 1300€\nTransport 1400€ -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 1500€ 1300€\nZarządzanie i inżynieria produkcji 1500€ 1300€\nInżynieria materiałowa 1500€ 1300€\nLotnictwo i kosmonautyka 1500€ 1500€\nMechatronika 1500€ 1300€\nInżynieria środków transportu 1500€ 1300€\nWydział Chemiczny\nBiotechnologia 1600€ 1300€\nInżynieria chemiczna i procesowa 1600€ -\nInżynieria farmaceutyczna 1600€ -\nTechnologia chemiczna 1600€ 1300€\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 1600€ 1400€\nElektromobilność 1600€ -\nElektronika i telekomunikacja 1600€ 1400€\nElektrotechnika 1600€ 1400€\nInformatyka 1600€ 1400€\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 1500€ -\nInżynieria w medycynie 1500€ 1400€\nMatematyka 1500€ 1400€\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 1400€ 1300€\nZarządzanie i inżynieria produkcji 1400€ -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 900€ 700€\nFinanse i rachunkowość 900€ 700€\nLogistyka 1300€ 900€\nZarządzanie 1100€ 1000€\nTabela nr 2 opłata za semestr w USD\nKierunek\nPoziom studiów\nstudia I stopnia studia II stopnia\nWydział Budownictwa, Inżynierii Środowiska i Architektury\nArchitektura 1700$ 1600$\nBudownictwo 1700$ 1600$\nEnergetyka 1700$ 1600$\nInżynieria środowiska 1700$ 1600$\nGeodezja i planowanie przestrzenne 1700$ 1600$\nTransport 1700$ -\nWydział Budowy Maszyn i Lotnictwa\nMechanika i budowa maszyn 1800$ 1600$\nZarządzanie i inżynieria produkcji 1800$ 1600$\nInżynieria materiałowa 1800$ 1600$\nLotnictwo i kosmonautyka 1800$ 1800$\nMechatronika 1800$ 1600$\nInżynieria środków transportu 1800$ 1600$\nWydział Chemiczny\nBiotechnologia 1900$ 1600$\nInżynieria chemiczna i procesowa 1900$ -\nInżynieria farmaceutyczna 1900$ -\nTechnologia chemiczna 1900$ 1600$\nWydział Elektrotechniki i Informatyki\nAutomatyka i robotyka 1900$ 1700$\nElektromobilność 1900$ -\nElektronika i telekomunikacja 1900$ 1700$\nElektrotechnika 1900$ 1700$\nInformatyka 1900$ 1700$\nWydział Matematyki i Fizyki Stosowanej\nInżynieria i analiza danych 1800$ -\nInżynieria w medycynie 1800$ 1700$\nMatematyka 1800$ 1700$\nWydział Mechaniczno-Technologiczny w Stalowej Woli\nMechanika i budowa maszyn 1700$ 1600$\nZarządzanie i inżynieria produkcji 1700$ -\nWydział Zarządzania\nBezpieczeństwo wewnętrzne 1100$ 900$\nFinanse i rachunkowość 1100$ 900$\nLogistyka 1300$ 1100$\nZarządzanie 1100$ 1300$",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "zal3/fragment1",
+   "segment": "zal3",
+   "unit": "zal3 fragment 1",
+   "path": [
+    "Załącznik nr 3 do zarządzenia nr 62/2021"
+   ],
+   "text": "Opłaty za usługi edukacyjne związane z kształceniem na studiach w języku obcym (angielskim)\nkierunek studiów opłata za semestr w zł\nbudownictwo 9070\nmechatronika 10110\nbiotechnologia 11020\ninżynieria chemiczna i procesowa 10860\nelektrotechnika 11210\nmatematyka\n10190\nzarządzanie 6570\nOpłaty za usługi edukacyjne związane z powtarzaniem określonych zajęć na studiach\nstacjonarnych z powodu niezadowalających wyników w nauce\noraz realizacją zajęć nieobjętych programem studiów\nStawka godzinowa\nSTAWKA GODZINOWA UCZELNIANA 19,00 ZŁ",
+   "page": 8,
+   "note": ""
+  },
+  {
+   "id": "zal4/fragment1",
+   "segment": "zal4",
+   "unit": "zal4 fragment 1",
+   "path": [
+    "Załącznik nr 4 do zarządzenia nr 62/2021"
+   ],
+   "text": "Rektora PRz z dnia 28 maja 2021 r.\nWydział Stawka w zł\nWydział Budownictwa, Inżynierii\nŚrodowiska i Architektury\n17,00\nWydział Budowy Maszyn i Lotnictwa 19,00\nWydział Chemiczny 19,00\nWydział Elektrotechniki i Informatyki 19,00\nWydział Matematyki i Fizyki Stosowanej 18,00\nWydział Mechaniczno-Technologiczny\nw Stalowej Woli\n19,00\nWydział Zarządzania 14,00",
+   "page": 9,
+   "note": ""
+  }
+ ]
+}

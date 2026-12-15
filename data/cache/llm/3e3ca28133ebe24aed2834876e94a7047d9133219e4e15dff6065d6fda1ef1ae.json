@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadził Pracownię problemową II rok wcześniej?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"to_samo\": true, \"rok\": -1}]}", "prompt_tokens": 6609, "completion_tokens": 70, "finish_reason": "stop"}

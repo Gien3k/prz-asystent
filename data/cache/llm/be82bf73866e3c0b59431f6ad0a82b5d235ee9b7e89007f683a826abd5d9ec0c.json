@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Kto prowadzi przedmioty Statystyka wielowymiarowa i Analizy statystyczne?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kto_prowadzi\", \"przedmiot\": \"statystykkę wielowymiarową\"}, {\"co\": \"kto_prowadzi\", \"przedmiot\": \"analizy statystycczne\"}]}", "prompt_tokens": 6064, "completion_tokens": 110, "finish_reason": "stop"}

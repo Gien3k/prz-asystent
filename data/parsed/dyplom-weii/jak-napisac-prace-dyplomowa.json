@@ -1,0 +1,305 @@
+{
+ "document": "dyplom-weii/jak-napisac-prace-dyplomowa",
+ "work": "dyplom-weii",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa (wymagania, zalecenia, szablony)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa jest samodzielnym opracowaniem zagadnienia naukowego lub praktycznego albo dokonaniem technicznym, prezentującym ogólną wiedzę i umiejętności studenta związane ze studiami na danym kierunku, poziomie i profilu oraz umiejętności samodzielnego analizowania i wnioskowania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Standardy merytoryczne prac dyplomowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przed przystąpieniem do pisania pracy dyplomowej zapoznaj się ze standardami merytorycznymi prac dyplomowych na Wydziale Elektrotechniki i Informatyki (treść poniżej).",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa inżynierska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cel pracy: zrealizowanie i udokumentowanie działań o charakterze projektowym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Charakter pracy: ma cechy projektu inżynierskiego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakres pracy: wykonanie zadania konstrukcyjnego, projektowego, informatycznego lub pomiarowego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Głębia opisu: opis wykorzystanych metod, technik i narzędzi prowadzących do realizacji celu pracy oraz",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedstawienie osiągniętych rezultatów.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykorzystanie źródeł: odtwórcze wykorzystanie źródeł literaturowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dobór źródeł: literatura dotycząca wiedzy dziedzinowej – kilkanaście pozycji z uwzględnieniem książek,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podręczników i czasopism o charakterze popularno-naukowym oraz kart katalogowych i dokumentacji techniczno-ruchowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Praca dyplomowa magisterska",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Cel pracy: przeprowadzenie i udokumentowanie działań o charakterze badawczym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Charakter pracy: ma znamiona pracy naukowej.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zakres pracy: rozwiązanie zadania badawczego, problemowego lub poznawczego.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Głębia opisu: opis problemu badawczego, sposobu jego rozwiązania oraz metody weryfikacji poprawności",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sposobu rozwiązania.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykorzystanie źródeł: krytyczna analiza źródeł literaturowych.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dobór źródeł: specjalistyczna literatura dotycząca wiedzy dziedzinowej – kilkanaście pozycji (w tym pozycje",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obcojęzyczne) z przewagą książek, podręczników i czasopism o charakterze naukowym.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Szablony i zalecenia redakcyjne",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wykorzystaj szablony i zalecenia redakcyjne prac dyplomowych:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przygotowuję pracę w Wordzie",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przygotowuję pracę w Latexu",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "Praca dyplomowa (wymagania, zalecenia, szablony)\nPraca dyplomowa jest samodzielnym opracowaniem zagadnienia naukowego lub praktycznego albo dokonaniem technicznym, prezentującym ogólną wiedzę i umiejętności studenta związane ze studiami na danym kierunku, poziomie i profilu oraz umiejętności samodzielnego analizowania i wnioskowania.\nStandardy merytoryczne prac dyplomowych\nPrzed przystąpieniem do pisania pracy dyplomowej zapoznaj się ze standardami merytorycznymi prac dyplomowych na Wydziale Elektrotechniki i Informatyki (treść poniżej).\nPraca dyplomowa inżynierska\nCel pracy: zrealizowanie i udokumentowanie działań o charakterze projektowym.\nCharakter pracy: ma cechy projektu inżynierskiego.\nZakres pracy: wykonanie zadania konstrukcyjnego, projektowego, informatycznego lub pomiarowego.\nGłębia opisu: opis wykorzystanych metod, technik i narzędzi prowadzących do realizacji celu pracy oraz\nprzedstawienie osiągniętych rezultatów.\nWykorzystanie źródeł: odtwórcze wykorzystanie źródeł literaturowych.\nDobór źródeł: literatura dotycząca wiedzy dziedzinowej – kilkanaście pozycji z uwzględnieniem książek,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "podręczników i czasopism o charakterze popularno-naukowym oraz kart katalogowych i dokumentacji techniczno-ruchowej.\nPraca dyplomowa magisterska\nCel pracy: przeprowadzenie i udokumentowanie działań o charakterze badawczym.\nCharakter pracy: ma znamiona pracy naukowej.\nZakres pracy: rozwiązanie zadania badawczego, problemowego lub poznawczego.\nGłębia opisu: opis problemu badawczego, sposobu jego rozwiązania oraz metody weryfikacji poprawności\nsposobu rozwiązania.\nWykorzystanie źródeł: krytyczna analiza źródeł literaturowych.\nDobór źródeł: specjalistyczna literatura dotycząca wiedzy dziedzinowej – kilkanaście pozycji (w tym pozycje\nobcojęzyczne) z przewagą książek, podręczników i czasopism o charakterze naukowym.\nSzablony i zalecenia redakcyjne\nWykorzystaj szablony i zalecenia redakcyjne prac dyplomowych:\nPrzygotowuję pracę w Wordzie\nPrzygotowuję pracę w Latexu",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

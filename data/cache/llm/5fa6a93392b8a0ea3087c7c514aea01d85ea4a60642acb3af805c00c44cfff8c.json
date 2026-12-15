@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Wypisz przedmioty z czwartego semestru moich studiów na kierunku Informatyka, I stopnia, stacjonarne, WEiI, rocznik 2024/2025.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"semestr\": 4}]}", "prompt_tokens": 4789, "completion_tokens": 93, "finish_reason": "stop"}

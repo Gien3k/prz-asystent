@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma koleżanka na 3. semestrze studiów na kierunku Inżynieria farmaceutyczna?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"koleżanka\", \"kierunek\": \"inżynierii farmaceutycznej\", \"semestr\": 3}]}", "prompt_tokens": 7035, "completion_tokens": 111, "finish_reason": "stop"}

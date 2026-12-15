@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia są na 4. semestrze Informatyki na studiach stacjonarnych i ile kosztuje powtarzanie przedmiotu Bazy danych?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"forma\": \"stacjonarne\", \"semestr\": 4}, {\"co\": \"oplata\", \"przedmiot\": \"bazy danych\"}]}", "prompt_tokens": 6049, "completion_tokens": 115, "finish_reason": "stop"}

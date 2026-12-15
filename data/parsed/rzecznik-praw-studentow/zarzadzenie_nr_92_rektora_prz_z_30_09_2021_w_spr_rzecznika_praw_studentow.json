@@ -1,0 +1,983 @@
+{
+ "document": "rzecznik-praw-studentow/zarzadzenie_nr_92_rektora_prz_z_30_09_2021_w_spr_rzecznika_praw_studentow",
+ "work": "rzecznik-praw-studentow",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE Nr 92/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 30 września 2021 r.",
+    "w sprawie Rzecznika Praw Studentów na Politechnice Rzeszowskiej im. Ignacego",
+    "Łukasiewicza",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2021 r. poz. 478 z późn. zm.), zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza ustanawia się funkcję Rzecznika Praw Studentów, zwanego dalej Rzecznikiem.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rzecznik Praw Studentów jest Rzecznikiem również dla doktorantów i uczestników studiów podyplomowych. Dla potrzeb niniejszego zarządzenia stosuje się dla nich nazewnictwo – student.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rzecznika powołuje rektor spośród nauczycieli akademickich Uczelni wyróżniających się doświadczeniem dydaktycznym, posiadających co najmniej stopień doktora, mających wysoki autorytet oraz cieszących się zaufaniem i szacunkiem wśród nauczycieli akademickich i studentów.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rzecznik powoływany jest przez rektora w uzgodnieniu z samorządem studenckim i samorządem doktorantów po zaopiniowaniu przez prorektora ds. kształcenia .",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Odwołanie Rzecznika przez rektora powinno nastąpić również w uzgodnieniu z samorządem studenckim oraz po zaopiniowaniu przez prorektora ds. kształcenia.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Kadencja Rzecznika trwa cztery lata i rozpoczyna się w dniu 1 października a kończy w dniu 30 września. Kadencja pierwszego rzecznika rozpoczyna się w dniu jego powołania i kończy 30 września 2024 r.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Osoba powołana na funkcję Rzecznika może ją pełnić nie więcej niż przez dwie kolejne kadencje, nawet jeżeli trwają one krócej niż 4 lata.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Jeżeli po upływie kadencji Rzecznika rektor nie powoła kolejnego Rzecznika, dotychczasowy pełni obowiązki do czasu powołania nowego.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Proces konsultacji § 2 pkt. 2 powinien rozpocząć się nie później niż na 14 dni przed upływem kadencji Rzecznika.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Rzecznik może sam pisemnie zgłosić rektorowi swoją rezygnację ze stanowiska.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rzecznik Praw Studenta powoływany jest w celu ochrony praw studentów, jest osobą stojącą na straży przestrzegania praw studentów, a także na bieżąco współpracuje z władzami Uczelni. Rzecznik interweniuje w przypadku naruszania praw studentów na Uczelni oraz podejmuje działania prewencyjne zmierzające do zwiększenia świadomości w zakresie praw i obowiązków studentów.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Do zadań Rzecznika Praw Studentów należy w szczególności:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "sygnalizowanie problemów władzom Uczelni związanych ze środowiskiem studenckim i przedstawianie propozycji sposobu ich rozwiązania;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "zwracanie się do władz Uczelni oraz organów Uczelni o zajęcie stanowiska lub udzielenie informacji w określonej sprawie dotyczącej praw studentów i osób określonych w § 1 ust. 2;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "udzielanie wsparcia w zakresie uzyskania pomocy prawnej studentom w sprawach związanych z przestrzeganiem praw studentów;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "w sytuacji zwrócenia się przez organy Uczelni z wnioskiem, przedstawianie opinii o aktach wydawanych przez organy Uczelni w zakresie w jakim dotyczą one praw osób wskazanych w § 1 ust. 2;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "promowanie postaw etycznych wśród pracowników Uczelni, studentów, doktorantów i innych zatrudnionych osób;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "pomoc w wyjaśnianiu spraw i uzyskiwaniu informacji od jednostek organizacyjnych Uczelni;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "7",
+          "title": "",
+          "text": "promowanie efektywnych metod rozwiązywania konfliktów i sporów;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "8",
+          "title": "",
+          "text": "pomaganie studentom w rozwiązywaniu sporów i konfliktów zarówno pomiędzy studentami jak i studentami a pracownikami czy władzami Uczelni.",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Rzecznik Praw Studentów ma prawo do:",
+        "page": 2,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zwracania się do organów i jednostek na Uczelni o zajęcie stanowiska lub udzielenie informacji w określonej sprawie dotyczącej praw studentów;",
+          "page": 2,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "występowania w imieniu i za zgodą studentów do organów i jednostek Uczelni i zwracania się o udzielenie pisemnej odpowiedzi;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "uczestniczenia w postępowaniach dyscyplinarnych dotyczących studentów, w szczególności w posiedzeniach komisji dyscyplinarnych dla studentów i przesłuchaniach;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "otrzymywania dostępu za zgodą zainteresowanego lub rektora PRz do dokumentacji związanej z przebiegiem kształcenia danego studenta.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "Organizowania spotkań indywidualnych oraz z zainteresowanymi osobami w celu rozwiązania ewentualnych konfliktów.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Rzecznik Praw Studentów ma obowiązek:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "zachować poufność, bezstronność i neutralność, a także kierować się zasadą ochrony tożsamości zgłaszającego problem, a także zasadą równego traktowania stron konfliktu, w tym równego prawa do bycia wysłuchanym;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "podejmować mediację w sytuacjach kryzysowych lub dotyczących osób wskazanych w § 1 ust. 2;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "przyjąć każdą sprawę o ile nie jest ona zgłoszona w formie anonimowej oraz wysłuchać każdej skargi lub problemu studenta Politechniki Rzeszowskiej;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "na wniosek studenta pełnić funkcję pełnomocnika lub obrońcy w postępowaniu wyjaśniającym lub dyscyplinarnym;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "prowadzić osobiście co najmniej 1-o godzinny dyżur stacjonarny lub on-line w ciągu tygodnia w miejscu i terminie uzgodnionym ze studentami;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "6",
+          "title": "",
+          "text": "prowadzić we współpracy z samorządem studentów i doktorantów stronę internetową prezentująca zakres i profil działalności Rzecznika oraz umożliwiającą kontakt i zgłaszanie wniosków i skarg.",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "W sytuacjach szczególnie uzasadnionych oraz ze względu na ochronę zgłaszającego, Rzecznik Praw Studenta może wykonywać swoje uprawnienia i obowiązki bez ujawniania tożsamości zgłaszającego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rzecznik Praw Studenta podejmuje czynności wskazane w § 4 ust. 2-4:",
+        "page": 3,
+        "children": [
+         {
+          "kind": "punkt",
+          "number": "1",
+          "title": "",
+          "text": "z własnej inicjatywy;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "2",
+          "title": "",
+          "text": "na wniosek studenta lub grupy studentów;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "3",
+          "title": "",
+          "text": "na wniosek samorządu studenckiego;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "4",
+          "title": "",
+          "text": "na wniosek rektora lub prorektora;",
+          "page": 3,
+          "children": [],
+          "status": "",
+          "note": ""
+         },
+         {
+          "kind": "punkt",
+          "number": "5",
+          "title": "",
+          "text": "na wniosek jednostki organizacyjnej Uczelni.",
+          "page": 4,
+          "children": [],
+          "status": "",
+          "note": ""
+         }
+        ],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rzecznik jest odpowiedzialny za nadanie dalszego biegu sprawie wnioskowi, zgłoszonemu przez uprawnione osoby lub podmioty.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Rzecznik podejmuje niezbędne czynności do wyjaśnia sprawy niezwłocznie po otrzymaniu wniosku lub informacji, która wymaga według niego wyjaśnienia. Wnioski i zawiadomienia nie mogą być zgłaszane anonimowo.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Rzecznik przyjmuje wnioski/zawiadomienie ustnie, pisemnie lub elektronicznie.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Rzecznik informuje osobę lub podmiot, który złożył zawiadomienie/wniosek o decyzjach podjętych w sprawie, której dotyczyło zawiadomienie.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Wszyscy członkowie wspólnoty Uczelni zobowiązani są udzielać Rzecznikowi Praw Studenta pomocy i wyjaśnień w niezbędnym zakresie.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Rzecznik może zasięgać opinii zewnętrznych, których koszty pokrywane są z budżetu Uczelni.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rzecznik Praw Studenta pozostaje w stałym kontakcie i na co dzień współpracuje z Samorządem Studenckim Politechniki Rzeszowskiej.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rzecznik może korzystać z pomieszczeń udostępnionych Samorządowi Studenckiemu w celu wykonywania swoich obowiązków.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Uczelnia zapewnia Rzecznikowi niezbędne warunki lokalowe w szczególności umożliwiające pełnienie dyżurów w razie potrzeby czy odbywania spotkań z zainteresowanymi osobami.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Rzecznik korzysta z adresu email udostępnionego przez Uczelnię.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Dokumentacja Rzecznika Praw Studenta przechowywana jest w sekretariacie prorektora ds. kształcenia .",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Rzecznik może powołać Pełnomocnika Rzecznika Praw Studentów z grona studentów, w celu realizacji swoich obowiązków i zadań określonych niniejszym zarządzeniem.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "",
+      "page": 4,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Rzecznik organizuje co najmniej raz w semestrze publiczne spotkanie ze studentami i co najmniej raz do roku (do 15 lipca) przedstawia Samorządowi Studenckiemu i rektorowi problemy środowiska studenckiego i proponuje sposób ich rozwiązania.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Rzecznik do dnia 30 września każdego roku przedkłada rektorowi na piśmie sprawozdanie ze swojej działalności za rok poprzedni.",
+        "page": 4,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem 1 października 2021 r.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 5,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wszystkie jednostki organizacyjne Uczelni",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1/ust1",
+   "segment": "",
+   "unit": "§ 1 ust. 1",
+   "path": [],
+   "text": "1. Na Politechnice Rzeszowskiej im. Ignacego Łukasiewicza ustanawia się funkcję Rzecznika Praw Studentów, zwanego dalej Rzecznikiem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§1/ust2",
+   "segment": "",
+   "unit": "§ 1 ust. 2",
+   "path": [],
+   "text": "2. Rzecznik Praw Studentów jest Rzecznikiem również dla doktorantów i uczestników studiów podyplomowych. Dla potrzeb niniejszego zarządzenia stosuje się dla nich nazewnictwo – student.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Rzecznika powołuje rektor spośród nauczycieli akademickich Uczelni wyróżniających się doświadczeniem dydaktycznym, posiadających co najmniej stopień doktora, mających wysoki autorytet oraz cieszących się zaufaniem i szacunkiem wśród nauczycieli akademickich i studentów.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Rzecznik powoływany jest przez rektora w uzgodnieniu z samorządem studenckim i samorządem doktorantów po zaopiniowaniu przez prorektora ds. kształcenia .",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Odwołanie Rzecznika przez rektora powinno nastąpić również w uzgodnieniu z samorządem studenckim oraz po zaopiniowaniu przez prorektora ds. kształcenia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Kadencja Rzecznika trwa cztery lata i rozpoczyna się w dniu 1 października a kończy w dniu 30 września. Kadencja pierwszego rzecznika rozpoczyna się w dniu jego powołania i kończy 30 września 2024 r.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Osoba powołana na funkcję Rzecznika może ją pełnić nie więcej niż przez dwie kolejne kadencje, nawet jeżeli trwają one krócej niż 4 lata.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Jeżeli po upływie kadencji Rzecznika rektor nie powoła kolejnego Rzecznika, dotychczasowy pełni obowiązki do czasu powołania nowego.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Proces konsultacji § 2 pkt. 2 powinien rozpocząć się nie później niż na 14 dni przed upływem kadencji Rzecznika.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. Rzecznik może sam pisemnie zgłosić rektorowi swoją rezygnację ze stanowiska.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Rzecznik Praw Studenta powoływany jest w celu ochrony praw studentów, jest osobą stojącą na straży przestrzegania praw studentów, a także na bieżąco współpracuje z władzami Uczelni. Rzecznik interweniuje w przypadku naruszania praw studentów na Uczelni oraz podejmuje działania prewencyjne zmierzające do zwiększenia świadomości w zakresie praw i obowiązków studentów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Do zadań Rzecznika Praw Studentów należy w szczególności:\n1) sygnalizowanie problemów władzom Uczelni związanych ze środowiskiem studenckim i przedstawianie propozycji sposobu ich rozwiązania;\n2) zwracanie się do władz Uczelni oraz organów Uczelni o zajęcie stanowiska lub udzielenie informacji w określonej sprawie dotyczącej praw studentów i osób określonych w § 1 ust. 2;\n3) udzielanie wsparcia w zakresie uzyskania pomocy prawnej studentom w sprawach związanych z przestrzeganiem praw studentów;\n4) w sytuacji zwrócenia się przez organy Uczelni z wnioskiem, przedstawianie opinii o aktach wydawanych przez organy Uczelni w zakresie w jakim dotyczą one praw osób wskazanych w § 1 ust. 2;\n5) promowanie postaw etycznych wśród pracowników Uczelni, studentów, doktorantów i innych zatrudnionych osób;\n6) pomoc w wyjaśnianiu spraw i uzyskiwaniu informacji od jednostek organizacyjnych Uczelni;\n7) promowanie efektywnych metod rozwiązywania konfliktów i sporów;\n8) pomaganie studentom w rozwiązywaniu sporów i konfliktów zarówno pomiędzy studentami jak i studentami a pracownikami czy władzami Uczelni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust3",
+   "segment": "",
+   "unit": "§ 4 ust. 3",
+   "path": [],
+   "text": "3. Rzecznik Praw Studentów ma prawo do:\n1) zwracania się do organów i jednostek na Uczelni o zajęcie stanowiska lub udzielenie informacji w określonej sprawie dotyczącej praw studentów;\n2) występowania w imieniu i za zgodą studentów do organów i jednostek Uczelni i zwracania się o udzielenie pisemnej odpowiedzi;\n3) uczestniczenia w postępowaniach dyscyplinarnych dotyczących studentów, w szczególności w posiedzeniach komisji dyscyplinarnych dla studentów i przesłuchaniach;\n4) otrzymywania dostępu za zgodą zainteresowanego lub rektora PRz do dokumentacji związanej z przebiegiem kształcenia danego studenta.\n5) Organizowania spotkań indywidualnych oraz z zainteresowanymi osobami w celu rozwiązania ewentualnych konfliktów.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust4",
+   "segment": "",
+   "unit": "§ 4 ust. 4",
+   "path": [],
+   "text": "4. Rzecznik Praw Studentów ma obowiązek:\n1) zachować poufność, bezstronność i neutralność, a także kierować się zasadą ochrony tożsamości zgłaszającego problem, a także zasadą równego traktowania stron konfliktu, w tym równego prawa do bycia wysłuchanym;\n2) podejmować mediację w sytuacjach kryzysowych lub dotyczących osób wskazanych w § 1 ust. 2;\n3) przyjąć każdą sprawę o ile nie jest ona zgłoszona w formie anonimowej oraz wysłuchać każdej skargi lub problemu studenta Politechniki Rzeszowskiej;\n4) na wniosek studenta pełnić funkcję pełnomocnika lub obrońcy w postępowaniu wyjaśniającym lub dyscyplinarnym;\n5) prowadzić osobiście co najmniej 1-o godzinny dyżur stacjonarny lub on-line w ciągu tygodnia w miejscu i terminie uzgodnionym ze studentami;\n6) prowadzić we współpracy z samorządem studentów i doktorantów stronę internetową prezentująca zakres i profil działalności Rzecznika oraz umożliwiającą kontakt i zgłaszanie wniosków i skarg.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§4/ust5",
+   "segment": "",
+   "unit": "§ 4 ust. 5",
+   "path": [],
+   "text": "5. W sytuacjach szczególnie uzasadnionych oraz ze względu na ochronę zgłaszającego, Rzecznik Praw Studenta może wykonywać swoje uprawnienia i obowiązki bez ujawniania tożsamości zgłaszającego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust1",
+   "segment": "",
+   "unit": "§ 5 ust. 1",
+   "path": [],
+   "text": "1. Rzecznik Praw Studenta podejmuje czynności wskazane w § 4 ust. 2-4:\n1) z własnej inicjatywy;\n2) na wniosek studenta lub grupy studentów;\n3) na wniosek samorządu studenckiego;\n4) na wniosek rektora lub prorektora;\n5) na wniosek jednostki organizacyjnej Uczelni.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§5/ust2",
+   "segment": "",
+   "unit": "§ 5 ust. 2",
+   "path": [],
+   "text": "2. Rzecznik jest odpowiedzialny za nadanie dalszego biegu sprawie wnioskowi, zgłoszonemu przez uprawnione osoby lub podmioty.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust3",
+   "segment": "",
+   "unit": "§ 5 ust. 3",
+   "path": [],
+   "text": "3. Rzecznik podejmuje niezbędne czynności do wyjaśnia sprawy niezwłocznie po otrzymaniu wniosku lub informacji, która wymaga według niego wyjaśnienia. Wnioski i zawiadomienia nie mogą być zgłaszane anonimowo.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust4",
+   "segment": "",
+   "unit": "§ 5 ust. 4",
+   "path": [],
+   "text": "4. Rzecznik przyjmuje wnioski/zawiadomienie ustnie, pisemnie lub elektronicznie.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust5",
+   "segment": "",
+   "unit": "§ 5 ust. 5",
+   "path": [],
+   "text": "5. Rzecznik informuje osobę lub podmiot, który złożył zawiadomienie/wniosek o decyzjach podjętych w sprawie, której dotyczyło zawiadomienie.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust6",
+   "segment": "",
+   "unit": "§ 5 ust. 6",
+   "path": [],
+   "text": "6. Wszyscy członkowie wspólnoty Uczelni zobowiązani są udzielać Rzecznikowi Praw Studenta pomocy i wyjaśnień w niezbędnym zakresie.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§5/ust7",
+   "segment": "",
+   "unit": "§ 5 ust. 7",
+   "path": [],
+   "text": "7. Rzecznik może zasięgać opinii zewnętrznych, których koszty pokrywane są z budżetu Uczelni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust1",
+   "segment": "",
+   "unit": "§ 6 ust. 1",
+   "path": [],
+   "text": "1. Rzecznik Praw Studenta pozostaje w stałym kontakcie i na co dzień współpracuje z Samorządem Studenckim Politechniki Rzeszowskiej.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust2",
+   "segment": "",
+   "unit": "§ 6 ust. 2",
+   "path": [],
+   "text": "2. Rzecznik może korzystać z pomieszczeń udostępnionych Samorządowi Studenckiemu w celu wykonywania swoich obowiązków.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust3",
+   "segment": "",
+   "unit": "§ 6 ust. 3",
+   "path": [],
+   "text": "3. Uczelnia zapewnia Rzecznikowi niezbędne warunki lokalowe w szczególności umożliwiające pełnienie dyżurów w razie potrzeby czy odbywania spotkań z zainteresowanymi osobami.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust4",
+   "segment": "",
+   "unit": "§ 6 ust. 4",
+   "path": [],
+   "text": "4. Rzecznik korzysta z adresu email udostępnionego przez Uczelnię.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust5",
+   "segment": "",
+   "unit": "§ 6 ust. 5",
+   "path": [],
+   "text": "5. Dokumentacja Rzecznika Praw Studenta przechowywana jest w sekretariacie prorektora ds. kształcenia .",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§6/ust6",
+   "segment": "",
+   "unit": "§ 6 ust. 6",
+   "path": [],
+   "text": "6. Rzecznik może powołać Pełnomocnika Rzecznika Praw Studentów z grona studentów, w celu realizacji swoich obowiązków i zadań określonych niniejszym zarządzeniem.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. Rzecznik organizuje co najmniej raz w semestrze publiczne spotkanie ze studentami i co najmniej raz do roku (do 15 lipca) przedstawia Samorządowi Studenckiemu i rektorowi problemy środowiska studenckiego i proponuje sposób ich rozwiązania.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. Rzecznik do dnia 30 września każdego roku przedkłada rektorowi na piśmie sprawozdanie ze swojej działalności za rok poprzedni.",
+   "page": 4,
+   "note": ""
+  },
+  {
+   "id": "§8",
+   "segment": "",
+   "unit": "§ 8",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem 1 października 2021 r.",
+   "page": 5,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "Wszystkie jednostki organizacyjne Uczelni",
+   "page": 5,
+   "note": ""
+  }
+ ]
+}

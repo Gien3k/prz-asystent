@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile będzie kosztować powtarzanie przedmiotu Bazy danych w przyszłym roku akademickim?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"oplata\", \"przedmiot\": \"baz danych\", \"rok\": 1}]}", "prompt_tokens": 6043, "completion_tokens": 83, "finish_reason": "stop"}

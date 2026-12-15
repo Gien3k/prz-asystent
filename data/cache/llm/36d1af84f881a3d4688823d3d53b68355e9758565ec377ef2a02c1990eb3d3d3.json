@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Co się stanie, jeśli nie zaliczę przedmiotu Python, i ile zapłacę za jego powtarzanie?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"kalkulator\", \"przedmiot\": \"python\"}, {\"co\": \"oplata\", \"przedmiot\": \"python\"}]}", "prompt_tokens": 7026, "completion_tokens": 89, "finish_reason": "stop"}

@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba pyta o przedmiot Geologia planet.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"przedmiot\", \"przedmiot\": \"geologię planet\"}]}", "prompt_tokens": 7032, "completion_tokens": 55, "finish_reason": "stop"}

@@ -1,0 +1,608 @@
+{
+ "document": "domy-studenckie/zalacznik_nr_9_do_regulaminu_domow_studenckich_regulamin_korzystania_z_silowni_w_domach_studenckich",
+ "work": "domy-studenckie",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "Załącznik nr 9 do Regulaminu domów studenckich",
+    "(zarządzenie nr 70/2025 Rektora PRz z dnia 15 lipca 2025 r.)",
+    "REGULAMIN KORZYSTANIA Z SIŁOWNI",
+    "W DOMACH STUDENCKCH POLITECHNIKI RZESZOWSKIEJ"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "Siłownia w DS. Alchemik oraz w DS. Ikar czynna jest codziennie w godzinach od 8 00 do 2000 .",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "Korzystanie z siłowni jest możliwe po zapoznaniu się z niniejszym Regulaminem.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Pierwszeństwo do korzystania z siłowni mają mieszkańcy domu studenckiego, w którym znajduje się siłownia. W przypadku wolnych miejsc, z siłowni mogą korzystać mieszkańcy innych domów studenckich Politechniki Rzeszowskiej. W uzasadnionych przypadkach, za zgodą kanclerza w porozumieniu z kierownikiem domów studenckich z siłowni mogą korzystać mieszkańcy Domu Asystenta.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Na siłowni mogą przebywać tylko osoby ćwiczące i wyłącznie osoby w wieku powyżej 18 roku życia.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Z siłowni może korzystać jednocześnie od 2 do 6 osób ćwiczących.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Zabrania się korzystania z siłowni przez 1 osobę.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Siłownia jest przeznaczona dla osób, które nie mają przeciwskazań zdrowotnych do wykonywania ćwiczeń fizycznych.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "W razie wątpliwości przed przystąpieniem do ćwiczeń osoby chcące korzystać z siłowni muszą skonsultować się z lekarzem.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "7",
+        "title": "",
+        "text": "Przed pierwszym skorzystaniem z siłowni w domu studenckim, każdy ćwiczący zobowiązany jest do podpisania Oświadczenia stanowiącego załącznik nr 1 do niniejszego Regulaminu.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wejście na siłownię jest możliwe tylko w odpowiednim i kompletnym stroju sportowym oraz czystym (zmienionym) obuwiu sportowym oraz wpisaniu się do książki korzystania z siłowni i pozostawieniu u portiera karty mieszkańca domu studenckiego. W przypadku chęci skorzystania z siłowni przez mieszkańca Domu Asystenta, należy okazać kartę pracownika Politechniki Rzeszowskiej lub legitymację doktoranta.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Obowiązkowo należy korzystać z ręcznika podczas ćwiczeń. Sprzęt należy zdezynfekować po jego użyciu.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "5",
+      "title": "",
+      "text": "Klucz do siłowni wydaje portier i ma prawo odmówić wstępu na siłownię osobom bez odpowiedniego stroju sportowego do ćwiczeń, a w szczególności obuwia.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "6",
+      "title": "",
+      "text": "Za cenne przedmioty pozostawione w siłowni, DS. Alchemik oraz DS. Ikar nie odpowiada.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "7",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Ćwiczenia na przyrządach należy wykonywać po zapoznaniu się z instrukcją danego urządzenia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wszystkie urządzenia siłowni oraz sprzęt do ćwiczeń mogą być wykorzystane tylko zgodnie z ich przeznaczeniem.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Ćwiczący zobowiązani są wykonywać ćwiczenia bezpiecznie tzn. ćwiczyć z takimi obciążeniami, nad którymi są w stanie zapanować. Ćwiczenia z większym obciążeniem należy wykonywać przy asekuracji drugiej osoby.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Osoby korzystające z siłowni, które w czasie ćwiczeń lub pobytu na siłowni źle się poczują zobowiązane są natychmiast przerwać ćwiczenia i powiadomić pracownika portierni.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Przed rozpoczęciem ćwiczeń, konieczne jest wykonanie rozgrzewki, co może przyczynić się do uniknięcia kontuzji.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "6",
+        "title": "",
+        "text": "Osoby korzystające z siłowni ćwiczą samodzielnie, bez nadzoru oraz na własną odpowiedzialność.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "8",
+      "title": "",
+      "text": "",
+      "page": 3,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Korzystanie ze sprzętu, powinno odbywać się w sposób bezpieczny, w szczególności z zapewnieniem dbałości o bezpieczeństwo ludzi oraz poszanowanie sprzętu i sali.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Przed ćwiczeniem należy sprawdzić stan urządzenia – wszelkie usterki, uszkodzenia sprzętu i przyrządów należy niezwłocznie zgłaszać na portierni domu studenckiego.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Zabrania się wykonywania ćwiczeń na przyrządach uszkodzonych lub niesprawnych.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Niedozwolone jest zajmowanie stanowisk do ćwiczeń podczas odpoczynku.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Po zakończeniu ćwiczeń należy uporządkować sprzęt i stanowisko.",
+        "page": 3,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "9",
+      "title": "",
+      "text": "Portier ma prawo wyprosić z sali ćwiczeń osoby łamiące postanowienia niniejszego Regulaminu oraz co do których poweźmie uzasadnione podejrzenie, że będą naruszać niniejszy Regulamin lub przepisy prawa. Administracja domu studenckiego lub obsługa portierni zastrzega sobie prawo do czasowego ograniczenia liczby osób na siłowni, co nie będzie dotyczyć osób korzystających z siłowni przed ograniczeniem. O ograniczeniu użytkownicy zostaną poinformowani przed skorzystaniem z siłowni.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "10",
+      "title": "",
+      "text": "Osoby ćwiczące będą ponosić odpowiedzialność finansową za wszelkie wyrządzone przez siebie zniszczenia/szkody na terenie siłowni, zgodnie z Regulaminem domów studenckich.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal1",
+   "heading": "Załącznik nr 1 do Regulaminu korzystania z siłowni",
+   "page": 4,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "………………………………………………………………………….\nnazwisko i imię\n………………………………………………………………………….\nnazwa domu studenckiego, w którym zamieszkuje składający oświadczenie\nOŚWIADCZENIE\nJa niżej podpisany/a oświadczam, że zapoznałem/am się z Regulaminem\nkorzystania z siłowni w domu studenckim i zobowiązuję się do jego przestrzegania.\n………………………………………………………………….\ndata, czytelny podpis",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "Siłownia w DS. Alchemik oraz w DS. Ikar czynna jest codziennie w godzinach od 8 00 do 2000 .",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2",
+   "segment": "",
+   "unit": "§ 2",
+   "path": [],
+   "text": "Korzystanie z siłowni jest możliwe po zapoznaniu się z niniejszym Regulaminem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Pierwszeństwo do korzystania z siłowni mają mieszkańcy domu studenckiego, w którym znajduje się siłownia. W przypadku wolnych miejsc, z siłowni mogą korzystać mieszkańcy innych domów studenckich Politechniki Rzeszowskiej. W uzasadnionych przypadkach, za zgodą kanclerza w porozumieniu z kierownikiem domów studenckich z siłowni mogą korzystać mieszkańcy Domu Asystenta.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Na siłowni mogą przebywać tylko osoby ćwiczące i wyłącznie osoby w wieku powyżej 18 roku życia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Z siłowni może korzystać jednocześnie od 2 do 6 osób ćwiczących.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Zabrania się korzystania z siłowni przez 1 osobę.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. Siłownia jest przeznaczona dla osób, które nie mają przeciwskazań zdrowotnych do wykonywania ćwiczeń fizycznych.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust6",
+   "segment": "",
+   "unit": "§ 3 ust. 6",
+   "path": [],
+   "text": "6. W razie wątpliwości przed przystąpieniem do ćwiczeń osoby chcące korzystać z siłowni muszą skonsultować się z lekarzem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§3/ust7",
+   "segment": "",
+   "unit": "§ 3 ust. 7",
+   "path": [],
+   "text": "7. Przed pierwszym skorzystaniem z siłowni w domu studenckim, każdy ćwiczący zobowiązany jest do podpisania Oświadczenia stanowiącego załącznik nr 1 do niniejszego Regulaminu.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§4/ust1",
+   "segment": "",
+   "unit": "§ 4 ust. 1",
+   "path": [],
+   "text": "1. Wejście na siłownię jest możliwe tylko w odpowiednim i kompletnym stroju sportowym oraz czystym (zmienionym) obuwiu sportowym oraz wpisaniu się do książki korzystania z siłowni i pozostawieniu u portiera karty mieszkańca domu studenckiego. W przypadku chęci skorzystania z siłowni przez mieszkańca Domu Asystenta, należy okazać kartę pracownika Politechniki Rzeszowskiej lub legitymację doktoranta.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4/ust2",
+   "segment": "",
+   "unit": "§ 4 ust. 2",
+   "path": [],
+   "text": "2. Obowiązkowo należy korzystać z ręcznika podczas ćwiczeń. Sprzęt należy zdezynfekować po jego użyciu.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§5",
+   "segment": "",
+   "unit": "§ 5",
+   "path": [],
+   "text": "Klucz do siłowni wydaje portier i ma prawo odmówić wstępu na siłownię osobom bez odpowiedniego stroju sportowego do ćwiczeń, a w szczególności obuwia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§6",
+   "segment": "",
+   "unit": "§ 6",
+   "path": [],
+   "text": "Za cenne przedmioty pozostawione w siłowni, DS. Alchemik oraz DS. Ikar nie odpowiada.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust1",
+   "segment": "",
+   "unit": "§ 7 ust. 1",
+   "path": [],
+   "text": "1. Ćwiczenia na przyrządach należy wykonywać po zapoznaniu się z instrukcją danego urządzenia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust2",
+   "segment": "",
+   "unit": "§ 7 ust. 2",
+   "path": [],
+   "text": "2. Wszystkie urządzenia siłowni oraz sprzęt do ćwiczeń mogą być wykorzystane tylko zgodnie z ich przeznaczeniem.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust3",
+   "segment": "",
+   "unit": "§ 7 ust. 3",
+   "path": [],
+   "text": "3. Ćwiczący zobowiązani są wykonywać ćwiczenia bezpiecznie tzn. ćwiczyć z takimi obciążeniami, nad którymi są w stanie zapanować. Ćwiczenia z większym obciążeniem należy wykonywać przy asekuracji drugiej osoby.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust4",
+   "segment": "",
+   "unit": "§ 7 ust. 4",
+   "path": [],
+   "text": "4. Osoby korzystające z siłowni, które w czasie ćwiczeń lub pobytu na siłowni źle się poczują zobowiązane są natychmiast przerwać ćwiczenia i powiadomić pracownika portierni.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust5",
+   "segment": "",
+   "unit": "§ 7 ust. 5",
+   "path": [],
+   "text": "5. Przed rozpoczęciem ćwiczeń, konieczne jest wykonanie rozgrzewki, co może przyczynić się do uniknięcia kontuzji.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§7/ust6",
+   "segment": "",
+   "unit": "§ 7 ust. 6",
+   "path": [],
+   "text": "6. Osoby korzystające z siłowni ćwiczą samodzielnie, bez nadzoru oraz na własną odpowiedzialność.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust1",
+   "segment": "",
+   "unit": "§ 8 ust. 1",
+   "path": [],
+   "text": "1. Korzystanie ze sprzętu, powinno odbywać się w sposób bezpieczny, w szczególności z zapewnieniem dbałości o bezpieczeństwo ludzi oraz poszanowanie sprzętu i sali.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust2",
+   "segment": "",
+   "unit": "§ 8 ust. 2",
+   "path": [],
+   "text": "2. Przed ćwiczeniem należy sprawdzić stan urządzenia – wszelkie usterki, uszkodzenia sprzętu i przyrządów należy niezwłocznie zgłaszać na portierni domu studenckiego.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust3",
+   "segment": "",
+   "unit": "§ 8 ust. 3",
+   "path": [],
+   "text": "3. Zabrania się wykonywania ćwiczeń na przyrządach uszkodzonych lub niesprawnych.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust4",
+   "segment": "",
+   "unit": "§ 8 ust. 4",
+   "path": [],
+   "text": "4. Niedozwolone jest zajmowanie stanowisk do ćwiczeń podczas odpoczynku.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§8/ust5",
+   "segment": "",
+   "unit": "§ 8 ust. 5",
+   "path": [],
+   "text": "5. Po zakończeniu ćwiczeń należy uporządkować sprzęt i stanowisko.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§9",
+   "segment": "",
+   "unit": "§ 9",
+   "path": [],
+   "text": "Portier ma prawo wyprosić z sali ćwiczeń osoby łamiące postanowienia niniejszego Regulaminu oraz co do których poweźmie uzasadnione podejrzenie, że będą naruszać niniejszy Regulamin lub przepisy prawa. Administracja domu studenckiego lub obsługa portierni zastrzega sobie prawo do czasowego ograniczenia liczby osób na siłowni, co nie będzie dotyczyć osób korzystających z siłowni przed ograniczeniem. O ograniczeniu użytkownicy zostaną poinformowani przed skorzystaniem z siłowni.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "§10",
+   "segment": "",
+   "unit": "§ 10",
+   "path": [],
+   "text": "Osoby ćwiczące będą ponosić odpowiedzialność finansową za wszelkie wyrządzone przez siebie zniszczenia/szkody na terenie siłowni, zgodnie z Regulaminem domów studenckich.",
+   "page": 3,
+   "note": ""
+  },
+  {
+   "id": "zal1/fragment1",
+   "segment": "zal1",
+   "unit": "zal1 fragment 1",
+   "path": [
+    "Załącznik nr 1 do Regulaminu korzystania z siłowni"
+   ],
+   "text": "………………………………………………………………………….\nnazwisko i imię\n………………………………………………………………………….\nnazwa domu studenckiego, w którym zamieszkuje składający oświadczenie\nOŚWIADCZENIE\nJa niżej podpisany/a oświadczam, że zapoznałem/am się z Regulaminem\nkorzystania z siłowni w domu studenckim i zobowiązuję się do jego przestrzegania.\n………………………………………………………………….\ndata, czytelny podpis",
+   "page": 4,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "document": "oplaty-powtarzanie/zarz_81_2021_z_13_09_2021_w_spr_zasad_ustal_oplat_za_powt_zajec",
+ "work": "oplaty-powtarzanie",
+ "role": "akt_bazowy",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [
+    "ZARZĄDZENIE NR 81/2021",
+    "REKTORA POLITECHNIKI RZESZOWSKIEJ im. IGNACEGO ŁUKASIEWICZA",
+    "z dnia 13 września 2021 r.",
+    "w sprawie zasad ustalania opłat za powtarzanie określonych zajęć z powodu",
+    "niezadowalających wyników w nauce, prowadzenie zajęć nieobjętych programem",
+    "studiów na studiach stacjonarnych i niestacjonarnych oraz realizację różnic",
+    "programowych na studiach niestacjonarnych dla studentów przyjętych na studia w roku",
+    "akademickim 2019/2020 i 2020/2021",
+    "Na podstawie art. 23 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym",
+    "i nauce (Dz. U. z 2021 r. poz. 478 z późn. zm.) zarządza się, co następuje:"
+   ],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "paragraf",
+      "number": "1",
+      "title": "",
+      "text": "W przypadku osób przyjętych na studia w roku akademickim 2019/2020 i 2020/2021 i kontynuujących kształcenie opłaty za powtarzanie określonych zajęć z powodu niezadowalających wyników w nauce, prowadzenie zajęć nieobjętych programem studiów na studiach stacjonarnych i niestacjonarnych oraz realizację różnic programowych na studiach niestacjonarnych są ustalane na zasadach określonych w § 2 i 3.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "2",
+      "title": "",
+      "text": "",
+      "page": 1,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wysokość opłaty za powtarzanie zajęć z powodu niezadowalających wyników w nauce jest ustalana według zasady proporcjonalności łącznej liczby godzin powtarzanych zajęć do ogólnej liczby godzin zajęć obowiązujących studenta w danym semestrze na określonym kierunku (specjalności), poziomie i profilu. Opłatę ustala się według wzoru: ozs ngs ngp ozp = • gdzie znaczenie poszczególnych symboli jest następujące: ozp – wysokość opłaty za powtarzanie, ngp – łączna liczba godzin zajęć przewidzianych do realizacji w ramach powtarzania zgodnie z programem studiów, ngs – łączna liczba godzin obowiązująca studenta w danym semestrze zgodnie z programem studiów, ozs – obowiązująca studenta wysokość opłaty za semestr.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Podstawę do określenia wysokości opłaty za powtarzane zajęcia stanowi ustalona przez rektora wysokość opłaty za semestr w cyklu kształcenia, w którym osoba została przyjęta na studia.",
+        "page": 1,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Wysokość opłaty ustalonej na zasadach określonych w ust. 1 zaokrągla się do pełnych złotych.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "3",
+      "title": "",
+      "text": "",
+      "page": 2,
+      "children": [
+       {
+        "kind": "ustep",
+        "number": "1",
+        "title": "",
+        "text": "Wysokość opłaty za zajęcia nieobjęte programem studiów (zajęcia wykraczające poza zajęcia obowiązkowe określone w programie studiów, które student realizuje z własnej inicjatywy, po uzyskaniu zgody dziekana), jest ustalana według zasady proporcjonalności łącznej liczby godzin zajęć dodatkowych do ogólnej liczby godzin zajęć obowiązującej w semestrze, w którym są realizowane dodatkowe zajęcia.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "2",
+        "title": "",
+        "text": "Wysokość opłaty w przypadku konieczności realizacji różnic programowych związanych z uzupełnieniem efektów uczenia się niezbędnych do podjęcia studiów drugiego stopnia lub wyznaczanych w związku ze wznowieniem studiów, zmianą kierunku studiów lub przeniesieniem, w tym przeniesieniem z innej Uczelni, powtarzaniem określonych zajęć z powodu niezadowalających wyników w nauce, powrotem z urlopu, jest ustalana według zasady proporcjonalności łącznej liczby godzin zajęć przewidzianych do realizacji do ogólnej liczby godzin zajęć obowiązujących w semestrze, z którego są realizowane różnice programowe.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "3",
+        "title": "",
+        "text": "Wysokość opłat, o których mowa w ust. 1 i 2 ustalana jest przed rozpoczęciem realizacji zajęć.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "4",
+        "title": "",
+        "text": "Podstawę do określenia wysokości opłat, o których mowa w ust. 1 i 2 stanowi ustalona przez rektora wysokość opłaty za semestr w cyklu kształcenia, w którym osoba została przyjęta na studia. Wzór określony w § 2 ust. 1 stosuje się odpowiednio.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       },
+       {
+        "kind": "ustep",
+        "number": "5",
+        "title": "",
+        "text": "Do opłat, o których mowa w ust. 1 i 2 przepis § 2 ust. 3 stosuje się odpowiednio.",
+        "page": 2,
+        "children": [],
+        "status": "",
+        "note": ""
+       }
+      ],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "paragraf",
+      "number": "4",
+      "title": "",
+      "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  },
+  {
+   "id": "zal",
+   "heading": "Załączniki",
+   "page": 2,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "- wszystkie jednostki organizacyjne Uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "§1",
+   "segment": "",
+   "unit": "§ 1",
+   "path": [],
+   "text": "W przypadku osób przyjętych na studia w roku akademickim 2019/2020 i 2020/2021 i kontynuujących kształcenie opłaty za powtarzanie określonych zajęć z powodu niezadowalających wyników w nauce, prowadzenie zajęć nieobjętych programem studiów na studiach stacjonarnych i niestacjonarnych oraz realizację różnic programowych na studiach niestacjonarnych są ustalane na zasadach określonych w § 2 i 3.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust1",
+   "segment": "",
+   "unit": "§ 2 ust. 1",
+   "path": [],
+   "text": "1. Wysokość opłaty za powtarzanie zajęć z powodu niezadowalających wyników w nauce jest ustalana według zasady proporcjonalności łącznej liczby godzin powtarzanych zajęć do ogólnej liczby godzin zajęć obowiązujących studenta w danym semestrze na określonym kierunku (specjalności), poziomie i profilu. Opłatę ustala się według wzoru: ozs ngs ngp ozp = • gdzie znaczenie poszczególnych symboli jest następujące: ozp – wysokość opłaty za powtarzanie, ngp – łączna liczba godzin zajęć przewidzianych do realizacji w ramach powtarzania zgodnie z programem studiów, ngs – łączna liczba godzin obowiązująca studenta w danym semestrze zgodnie z programem studiów, ozs – obowiązująca studenta wysokość opłaty za semestr.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust2",
+   "segment": "",
+   "unit": "§ 2 ust. 2",
+   "path": [],
+   "text": "2. Podstawę do określenia wysokości opłaty za powtarzane zajęcia stanowi ustalona przez rektora wysokość opłaty za semestr w cyklu kształcenia, w którym osoba została przyjęta na studia.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "§2/ust3",
+   "segment": "",
+   "unit": "§ 2 ust. 3",
+   "path": [],
+   "text": "3. Wysokość opłaty ustalonej na zasadach określonych w ust. 1 zaokrągla się do pełnych złotych.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust1",
+   "segment": "",
+   "unit": "§ 3 ust. 1",
+   "path": [],
+   "text": "1. Wysokość opłaty za zajęcia nieobjęte programem studiów (zajęcia wykraczające poza zajęcia obowiązkowe określone w programie studiów, które student realizuje z własnej inicjatywy, po uzyskaniu zgody dziekana), jest ustalana według zasady proporcjonalności łącznej liczby godzin zajęć dodatkowych do ogólnej liczby godzin zajęć obowiązującej w semestrze, w którym są realizowane dodatkowe zajęcia.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust2",
+   "segment": "",
+   "unit": "§ 3 ust. 2",
+   "path": [],
+   "text": "2. Wysokość opłaty w przypadku konieczności realizacji różnic programowych związanych z uzupełnieniem efektów uczenia się niezbędnych do podjęcia studiów drugiego stopnia lub wyznaczanych w związku ze wznowieniem studiów, zmianą kierunku studiów lub przeniesieniem, w tym przeniesieniem z innej Uczelni, powtarzaniem określonych zajęć z powodu niezadowalających wyników w nauce, powrotem z urlopu, jest ustalana według zasady proporcjonalności łącznej liczby godzin zajęć przewidzianych do realizacji do ogólnej liczby godzin zajęć obowiązujących w semestrze, z którego są realizowane różnice programowe.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust3",
+   "segment": "",
+   "unit": "§ 3 ust. 3",
+   "path": [],
+   "text": "3. Wysokość opłat, o których mowa w ust. 1 i 2 ustalana jest przed rozpoczęciem realizacji zajęć.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust4",
+   "segment": "",
+   "unit": "§ 3 ust. 4",
+   "path": [],
+   "text": "4. Podstawę do określenia wysokości opłat, o których mowa w ust. 1 i 2 stanowi ustalona przez rektora wysokość opłaty za semestr w cyklu kształcenia, w którym osoba została przyjęta na studia. Wzór określony w § 2 ust. 1 stosuje się odpowiednio.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§3/ust5",
+   "segment": "",
+   "unit": "§ 3 ust. 5",
+   "path": [],
+   "text": "5. Do opłat, o których mowa w ust. 1 i 2 przepis § 2 ust. 3 stosuje się odpowiednio.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "§4",
+   "segment": "",
+   "unit": "§ 4",
+   "path": [],
+   "text": "Zarządzenie wchodzi w życie z dniem podpisania.",
+   "page": 2,
+   "note": ""
+  },
+  {
+   "id": "zal/fragment1",
+   "segment": "zal",
+   "unit": "zal fragment 1",
+   "path": [
+    "Załączniki"
+   ],
+   "text": "- wszystkie jednostki organizacyjne Uczelni.",
+   "page": 2,
+   "note": ""
+  }
+ ]
+}

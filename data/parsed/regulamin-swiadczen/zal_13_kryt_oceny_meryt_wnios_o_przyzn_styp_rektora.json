@@ -1,0 +1,7454 @@
+{
+ "document": "regulamin-swiadczen/zal_13_kryt_oceny_meryt_wnios_o_przyzn_styp_rektora",
+ "work": "regulamin-swiadczen",
+ "role": "zalacznik",
+ "warnings": [],
+ "segments": [
+  {
+   "id": "",
+   "heading": "",
+   "page": 1,
+   "preamble": [],
+   "tree": {
+    "kind": "korzen",
+    "number": "",
+    "title": "",
+    "text": "",
+    "page": 0,
+    "children": [
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KRYTERIA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OCENY MERYTORYCZNEJ WNIOSKÓW O PRZYZNANIE",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STYPENDIUM REKTORA",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załącznik nr 13 do Regulaminu świadczeń dla studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Politechniki Rzeszowskiej z dnia 17 lipca 2019 r.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zarządzenie nr 36/2019 Rektora PRz z dnia 17 lipca 2019 r.)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYRÓŻNIAJĄCE WYNIKI W NAUCE",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(max 100 punktów)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CHARAKTERYSTYKA ŚREDNIA OCEN PUNKTY",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Średnią ważoną i średnią",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "arytmetyczną ustala się do trzech",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miejsc po przecinku z zaokrągleniem",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w górę, przy czym średnia arytmetyczna",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jest ustalana wyłącznie dla studentów",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. roku studiów drugiego stopnia.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Średnia co najmniej 4,001 lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyższa",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Liczbę punktów z tytułu średniej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocen równej 4,001 lub wyższej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ustala się na podstawie wzoru:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PWN = (SO - 4) x 100",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "gdzie:",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PWN - oznacza punkty uzyskane",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "za wyróżniające wyniki w nauce,",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "SO - oznacza średnią ocen",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenta.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Średnia niższa niż 4,001 Liczba punktów z tytułu średniej",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niższej niż 4,001 wynosi 0.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OSIĄGNIĘCIA NAUKOWE",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• związane z odbywanymi studiami lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• realizowane na zlecenie władz PRz, lub",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• związane z reprezentacją PRz.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W opisie osiągnięcia w danej kategorii należy wykazać związek",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z odbywanymi studiami.",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kategorie osiągnięć",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowych",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Punkty",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(max 100",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punktów)",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i sposób potwierdzenia",
+      "page": 1,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wystąpienia na konferencjach naukowych*)",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "*) wystąpienia na sympozjach, seminariach, sesjach o charakterze naukowym są traktowane równorzędnie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z wystąpieniem na konferencji naukowej.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przez konferencje naukowe o zasięgu:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• międzynarodowym rozumie się konferencje, w których co najmniej 1/3 czynnych uczestników",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "reprezentowała zagraniczne ośrodki naukowe,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• ogólnopolskim rozumie się konferencje, w których czynny udział wzięli przedstawiciele co najmniej 5",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ośrodków naukowych,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• środowiskowym/uczelnianym rozumie się konferencje, w których czynny udział wzięli przedstawiciele co",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "najmniej 3 uczelni.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu międzynarodowym:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• data i miejsce konferencji,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa konferencji,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa organizatora konferencji,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zasięg konferencji (międzynarodowa,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ogólnopolska,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "środowiskowa/uczelniana),",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• rodzaj wystąpienia (z własnym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatem/prezentacją/posterem,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "współautor",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatu/prezentacji/posteru),",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• tytuł referatu/prezentacji/posteru,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• liczba ośrodków akademickich",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "reprezentowanych na konferencji.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia - należy",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedstawić wszystkie wymienione",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poniżej dokumenty:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie organizatora konferencji",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierające informacje określone",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w opisie osiągnięcia,",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• kopię materiału pokonferencyjnego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierającego nazwisko osoby",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "występującej",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z referatem/prezentacją/posterem.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku wygłoszenia tego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "samego referatu na kilku",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konferencjach należy podać tę, która",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jest wyżej punktowana.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie uwzględnia się",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatów/prezentacji/posterów",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o charakterze nienaukowym.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Punktowany jest wyłącznie czynny",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udział w konferencji przez",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wygłoszenie",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatu/prezentacji/posteru.",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z własnym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatem/prezentacją 24",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z referatem/prezentacją",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jako współautor 18",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z prezentacją własnego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "posteru 12",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z prezentacją posteru jako",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "współautor 6",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu ogólnopolskim:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z własnym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatem/prezentacją 16",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z referatem/prezentacją",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jako współautor 12",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z prezentacją własnego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "posteru 8",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z prezentacją posteru jako",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "współautor 4",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu środowiskowym/uczelnianym:",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z własnym",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "referatem/prezentacją",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z referatem/prezentacją",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jako współautor",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z prezentacją własnego",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "posteru",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystąpienie z prezentacją posteru jako",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "współautor",
+      "page": 2,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Publikacje naukowe w czasopismach naukowych lub publikacje naukowe w formie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "książki/rozdziału/monografii",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "autorstwo współautorstwo Opis osiągnięć:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• tytuł publikacji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(artykułu/książki/rozdziału książki",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "/monografii/ rozdziału w monografii),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• autor/współautor,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• miejsce wydania (nazwa",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czasopisma/tytuł książki),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• miejsce publikacji,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• rodzaj publikacji (artykuł",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w czasopiśmie/publikacja",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "książkowa/monografia/publikacja",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pokonferencyjna, etc.),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wydawnictwo,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• data wydania publikacji (miesiąc",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i rok),",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• numer ISBN lub ISSN, jeżeli został",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nadany,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• w przypadku internetowych wersji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czasopism naukowych należy podać",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "adres strony www, na której jest",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostępna publikacja.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie wydawcy o ukazaniu się",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "drukiem publikacji (książki/rozdziału",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "książki lub monografii/rozdziału w",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "monografii/publikacji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pokonferencyjnej/artykułu/referatu,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "etc.), zawierające określone w opisie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia informacje lub",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• kserokopia stron zawierających",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwisko autora/autorów, tytuł",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacji/nazwę czasopisma, książki",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub monografii, miejsce i datę wydania,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nr ISBN lub ISSN,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• w przypadku elektronicznej publikacji,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "należy przedstawić zaświadczenie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydawcy internetowego",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzającego publikację",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektroniczną na stronie www lub",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie wydawcy o ukazaniu się",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydawnictwa elektronicznego na",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nośnikach fizycznych (np. CD-ROM,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DVD-ROM), zawierające informacje",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określone w opisie osiągnięcia.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Punktowane są wyłącznie wydane",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacje.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku studentów ostatniego",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "roku studiów drugiego stopnia",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dopuszcza się przedstawienie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenia wydawcy o przyjęciu",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Publikacja książkowa o charakterze",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowym, publikacja w czasopiśmie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o zasięgu międzynarodowym.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "30 20",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wydanie monografii/rozdziału",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w monografii przez wydawnictwo ujęte",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w wykazie wydawnictw sporządzonym",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zgodnie z przepisami wydanymi na",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podstawie art. 267 ust. 2 pkt 2 ustawy",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z dnia 20 lipca 2018 r. – Prawo",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o szkolnictwie wyższym i nauce, zwanej",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dalej „ustawą”.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opublikowanie artykułu w czasopiśmie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowym lub recenzowanych",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "materiałach z konferencji",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "międzynarodowych, ujętych w wykazie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tych czasopism i materiałów",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sporządzonym zgodnie z przepisami",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydanymi na podstawie art. 267 ust. 2",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pkt 2 ustawy lub w innym czasopiśmie",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o zasięgu krajowym.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opublikowanie książki/rozdziału",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "książki.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "20 10",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Publikacja artykułu/referatu",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w czasopiśmie uczelnianym",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studenckiego ruchu naukowego,",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w zeszycie naukowym/specjalistycznym/",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "fachowym lub w formie elektronicznej",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na stronie internetowej ośrodka",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczego, jednostki organizacyjnej",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uczelni, wydawnictwa specjalistycznego",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub fachowego, recenzowana publikacja",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pokonferencyjna.",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10 5",
+      "page": 3,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do druku publikacji (książki/",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozdziału książki/publikacji",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pokonferencyjnej/ artykułu/ referatu,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "etc.) zawierające informacje",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określone w opisie osiągnięcia.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie punktuje się podwójnie tej samej",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacji, np. w papierowym",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i internetowym wydaniu czasopisma.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku publikacji tego samego",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artykułu/referatu w kilku",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czasopismach publikacja może być",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punktowana tylko raz i należy podać",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "tę, która jest wyżej punktowana.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie uwzględnia się publikacji",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nierecenzowanych i publikacji",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o charakterze nienaukowym, np.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "relacji z konferencji.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nagrody i udział w konkursach naukowych*)",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "*) nagrody na olimpiadach i festiwalach naukowych są traktowane równorzędnie z nagrodami w konkursach",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowych",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasięg konkursu/zajęte miejsce nagroda",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indywidualna",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nagroda",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "grupowa",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• data i miejsce uzyskania",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nagrody/udziału w konkursie,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa konkursu,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa organizatora konkursu,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• uzyskane miejsce,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• rodzaj nagrody",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(indywidualna/grupowa),",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zakres tematyczny konkursu.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie organizatora konkursu",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierające informacje określone",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w opisie osiągnięcia lub",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• dyplom (certyfikat) zawierający",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacje określone w opisie",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uwzględniane są konkursy",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o charakterze merytorycznym,",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "związane z odbywanymi studiami.",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie punktuje się podwójnie nagrody",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskanej w tym samym konkursie",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indywidualnie i grupowo, należy",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podać tę, która jest wyżej",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu międzynarodowym:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w konkursie 30 20",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 4. do 6. miejsca w konkursie 24 16",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udział w konkursie 18 12",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu ogólnopolskim:",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w konkursie 24 16",
+      "page": 4,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 4. do 6. miejsca w konkursie 18 12 punktowana.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie uwzględnia się konkursów",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o charakterze nienaukowym.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku wystąpień grupowych",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "należy dodatkowo dołączyć",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzenie od opiekuna zespołu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o przynależności wnioskodawcy do",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zespołu i jego uczestnictwie w danym",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konkursie.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Krajowe i międzynarodowe staże naukowe",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Odbyte krajowe i międzynarodowe staże",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowe, trwające co najmniej 14 dni",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10 Do wniosku należy dołączyć:",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzenie odbycia stażu oraz czasu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jego trwania przez organizatora (umowa o",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odbycie stażu lub umowa cywilnoprawna",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wraz z zaświadczeniem potwierdzającym",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "odbycie stażu).",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Udział w projektach badawczych lub badaniach naukowych",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Udział w projekcie badawczym",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prowadzonym przez Politechnikę",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowską, w tym również przy",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "współpracy z innymi ośrodkami",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akademickimi lub naukowymi.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "16 Opis osiągnięć:",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• okres uczestnictwa w projekcie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczym/badaniach naukowych,",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa ośrodka akademickiego lub",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jednostki organizacyjnej Politechniki",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej,",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• pełniona funkcja w projekcie",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczym/badaniach naukowych,",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• opis zadań wykonywanych w ramach",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projektu badawczego/badań",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowych.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie instytucji prowadzącej",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "projekt badawczy/badania naukowe",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub kierownika projektu",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczego/badań naukowych",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierające informacje określone",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w opisie osiągnięcia.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Dotyczy wyłącznie projektów",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczych i badań naukowych,",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "które nie są objęte programem",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kształcenia (stanowią czynność",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nadprogramową). Nie uwzględnia się",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Udział w badaniach naukowych",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prowadzonych przez jednostki",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "organizacyjne Politechniki",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rzeszowskiej.",
+      "page": 5,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracy badawczej wykonywanej",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w związku z przygotowywaną pracą",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomową.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie uwzględnia się projektów",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "badawczych i badań o charakterze",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nienaukowym.",
+      "page": 6,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OSIĄGNIĘCIA ARTYSTYCZNE",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zgodne z kierunkiem studiów lub",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• realizowane na zlecenie władz PRz, lub",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• związane z reprezentacją PRz.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kategorie osiągnięć",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznych",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Punkty",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(max 100",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punktów)",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i sposób potwierdzenia",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Wybitne dzieła artystyczne, w tym plastyczne, muzyczne, teatralne, fotograficzne",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu międzynarodowym:",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć:",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• tytuł dzieła artystycznego (pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "plastycznej/utworu muzycznego/sztuki",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "teatralnej, etc.),",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• miejsce publikacji lub prezentacji",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(nazwa",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wystawy/galerii/teatru/koncertu, etc.),",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• dokładna data prezentacji dzieła lub",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacji dzieła,",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• numer ISAN (jeżeli został nadany).",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie wydawcy zawierające",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacje określone w opisie",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia wraz z kserokopią",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zdjęciem/nagraniem, etc.) dzieła",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznego lub",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie organizatora",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierające informacje określone",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w opisie osiągnięcia wraz z kserokopią",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(zdjęciem/nagraniem, etc.) dzieła",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznego.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydanie dzieła plastycznego,",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "muzycznego, teatralnego,",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "fotograficznego, etc.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prezentacja dzieła na wystawie",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indywidualnej",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prezentacja dzieła na wystawie",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zbiorowej, współautorstwo dzieła",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznego",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu ogólnopolskim:",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydanie dzieła plastycznego,",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "muzycznego, teatralnego,",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "fotograficznego, etc.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prezentacja dzieła na wystawie",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indywidualnej",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "prezentacja dzieła na wystawie",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zbiorowej, współautorstwo dzieła",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznego",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Publikacje dzieła artystycznego",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "autorstwo współautorstwo",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Publikacja książki artystycznej (album",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z reprodukcjami, album fotograficzny).",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "30 20 Opis osiągnięć:",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• tytuł publikacji (książki",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznej/albumu/czasopisma",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "specjalistycznego),",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• miejsce publikacji (nazwa",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czasopisma/tytuł książki/albumu),",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• rodzaj publikacji (publikacja",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "książki/albumu/zamieszczenie w pracy",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zamieszczenie dzieła artystycznego",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w pracy zbiorowej.",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "20 10",
+      "page": 7,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zbiorowej lub czasopiśmie - nazwa",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czasopisma, etc.),",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• wydawnictwo,",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• data publikacji (miesiąc i rok),",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• numer ISBN lub ISSN (jeżeli został",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nadany),",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• w przypadku internetowych wersji",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "czasopism/prac zbiorowych, etc., należy",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podać adres strony www, na której jest",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dostępna publikacja.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie wydawcy o ukazaniu się",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "drukiem książki artystycznej/pracy",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zbiorowej/albumu lub",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• kserokopia stron zawierających",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwisko autora, tytuł publikacji/",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwę książki",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznej/albumu/czasopisma,",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "miejsce i datę wydania, nr ISBN lub",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ISSN,",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie wydawcy internetowego",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzającego publikację",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "elektroniczną na stronie www lub",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie wydawcy o ukazaniu się",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wydawnictwa elektronicznego na",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nośnikach fizycznych (np. CD-ROM,",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "DVD-ROM), zawierające informacje",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "określone w opisie osiągnięcia.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Punktowane są wyłącznie wydane",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacje.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku studentów ostatniego",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "roku studiów drugiego stopnia",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dopuszcza się przedstawienie",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenia wydawcy o przyjęciu",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do druku dzieła, zawierające",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacje określone w opisie",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie punktuje się podwójnie tej samej",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "publikacji, np. w papierowym",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i internetowym wydaniu czasopisma.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku publikacji tego samego",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dzieła w kilku miejscach, publikacja",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "może być punktowana tylko raz",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i należy podać tę, która jest wyżej",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punktowana.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie uwzględnia się publikacji",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niemającej charakteru",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznego.",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nagrody i udział w konkursach artystycznych*)",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "*) nagrody w festiwalach i przeglądach artystycznych są traktowane równorzędnie z nagrodami w konkursach",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznych",
+      "page": 8,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zasięg konkursu/zajęte miejsce nagroda",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indywidualna",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nagroda",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "grupowa",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć:",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• data i miejsce uzyskania",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nagrody/udziału w konkursie,",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa konkursu,",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa organizatora konkursu,",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• uzyskane miejsce,",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• rodzaj nagrody",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(indywidualna/grupowa),",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zakres tematyczny konkursu.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• zaświadczenie organizatora konkursu,",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawierające informacje określone",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w opisie osiągnięcia, lub",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• dyplom (certyfikat) zawierający",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacje określone w opisie",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie punktuje się podwójnie nagrody",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uzyskanej w tym samym konkursie",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indywidualnie i grupowo, należy",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podać tę, która jest wyżej",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punktowana.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Nie uwzględnia się konkursów",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "niemających charakteru",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznego.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W przypadku wystąpień grupowych",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "należy dodatkowo dołączyć",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzenie od opiekuna zespołu",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "o przynależności wnioskodawcy do",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zespołu i jego uczestnictwie w danym",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "konkursie.",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu międzynarodowym:",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w konkursie 30 20",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 4. do 6. miejsca w konkursie 24 16",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udział w konkursie 18 12",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "O zasięgu ogólnopolskim:",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w konkursie 24 16",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 4. do 6. miejsca w konkursie 18 12",
+      "page": 9,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "OSIĄGNIĘCIA SPORTOWE",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WE WSPÓŁZAWODNICTWIE",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "CO NAJMNIEJ NA POZIOMIE KRAJOWYM",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Kategorie osiągnięć",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sportowych",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Punkty",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(max 100",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punktów)",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i sposób potwierdzenia",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Udział w Igrzyskach Olimpijskich,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Igrzyskach Paraolimpijskich,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Igrzyskach Głuchych,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mistrzostwach Świata,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Młodzieżowych Mistrzostwach",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Świata, Mistrzostwach Europy,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Młodzieżowych Mistrzostwach",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Europy, Uniwersjadzie,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akademickich Mistrzostwach",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Świata, Akademickich",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mistrzostwach Europy,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Europejskich Igrzyskach",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Studentów*",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym dla osób niepełnosprawnych)",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "100",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Opis osiągnięć:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• data i miejsce zawodów,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa zawodów,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• dyscyplina sportowa,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• uzyskane miejsce w zawodach,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• nazwa organizatora zawodów.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Sposób potwierdzenia:",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Osiągnięcia sportowe muszą być",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "potwierdzone komunikatem",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "opublikowanym przez organizatora",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zawodów lub dyplomem, zawierającym",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "nazwisko i imię uczestnika oraz",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "informacje określone w opisie osiągnięcia",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "lub zaświadczenie właściwego związku",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sportowego (dotyczy rozgrywek lig",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "państwowych szczebla centralnego).",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "NIE SUMUJE SIĘ PUNKTÓW",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "W POSZCZEGÓLNYCH",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "KATEGORIACH WYSOKICH",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "WYNIKÓW SPORTOWYCH.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Liczy się najwyżej punktowany",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wynik sportowy.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Załączniki są potwierdzane przez Klub",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Uczelniany AZS PRz.",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "* Punktowane są wyłącznie wysokie",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyniki sportowe związane z reprezentacją",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz lub realizowane na zlecenie władz",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz lub Klubu Uczelnianego AZS PRz .",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Zajęte miejsce",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mistrzostwa Polski, Akademickie Mistrzostwa Polski*",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym dla osób niepełnosprawnych)",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w zawodach 70",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 4. do 6. miejsca w zawodach 50",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udział w zawodach 30",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akademickie Mistrzostwa Politechnik, Puchar Polski,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akademicki Puchar Polski*",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym dla osób niepełnosprawnych)",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w zawodach 50",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 4. do 6. miejsca w zawodach 30",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udział w zawodach 15",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Inne zawody rangi międzynarodowej lub krajowej (turnieje,",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "puchary, mistrzostwa) (w tym dla osób niepełnosprawnych)",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęcie od 1. do 3. miejsca w zawodach 20",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "udział 10",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Rozgrywki lig państwowych szczebla centralnego",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym dla osób niepełnosprawnych)",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ekstraklasa, I liga 20",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "II liga 10",
+      "page": 10,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ZASADY OCENY MERYTORYCZNEJ WNIOSKÓW O PRZYZNANIE",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STYPENDIUM REKTORA",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. WYRÓŻNIAJĄCE WYNIKI W NAUCE",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Średnią ocen do celów stypendialnych ustala się jako średnią ważoną na podstawie",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocen końcowych ze wszystkich zajęć (przedmiotów) przewidzianych w programie",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "studiów danego okresu rozliczeniowego z uwzględnieniem pkt 2. Średnia ocen jest",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "automatycznie generowana z sytemu USOSweb na podstawie odpowiedniego",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rankingu sporządzonego przez dziekanat właściwego wydziału.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. W przypadku studenta pierwszego roku studiów drugiego stopnia średnią ocen do",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "celów stypendialnych ustala się jako średnią arytmetyczną na podstawie ocen",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "końcowych ze wszystkich zajęć (przedmiotów) uzyskanych na ostatnim roku studiów",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pierwszego stopnia. Gdy dane zajęcia (przedmiot) kończą się zaliczeniem",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "i egzaminem, do wyliczenia średniej ocen jest brana pod uwagę tylko ocena",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z egzaminu. Jeżeli praca dyplomowa, seminarium dyplomowe, praktyka zawodowa",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "jest modułem zajęć (przedmiotem) i ma przyporządkowane punkty ECTS, ocena",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z seminarium dyplomowego, z pracy dyplomowej i praktyki zawodowej jest brana pod",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "uwagę przy ustalaniu średniej ocen, z uwzględnieniem pkt 4-8.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Student, o którym mowa w pkt 2, jest obowiązany do złożenia oświadczenia o średniej",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "arytmetycznej ocen uzyskanej na ostatnim roku studiów pierwszego stopnia, którego",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wzór określa załącznik nr 14 do Regulaminu oraz dokumentów dotyczących średniej",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocen, z uwzględnieniem pkt 4-8. Oświadczenie jest dostępne w systemie USOSweb",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w trakcie wypełniania wniosku o przyznanie stypendium rektora.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. W przypadku studenta pierwszego roku studiów drugiego stopnia, będącego",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "absolwentem PRz w roku akademickim, w którym podjął studia drugiego stopnia w",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz na tym samym kierunku studiów, średnia arytmetyczna ocen jest generowana",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "automatycznie z systemu USOSweb na podstawie odpowiedniego rankingu",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sporządzonego przez dziekanat właściwego wydziału. Student nie ma obowiązku",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "składania oświadczenia, o którym mowa w pkt 3 i dokumentów dotyczących średniej",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocen (suplementu do dyplomu lub indeksu).",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Student pierwszego roku studiów drugiego stopnia, będący absolwentem PRz",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w poprzednich latach akademickich na kierunku, na którym podjął studia drugiego",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stopnia oraz student będący absolwentem PRz w bieżącym roku akademickim lub",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "poprzednich latach akademickich, który podjął studia drugiego stopnia na innym",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kierunku niż ukończony na studiach pierwszego stopnia lub na innym wydziale",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "składa oświadczenie o średniej arytmetycznej ocen, o którym mowa w pkt 3, wraz",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z kopią indeksu lub suplementu do dyplomu. Oryginał indeksu lub suplementu do",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dyplomu należy przedstawić do wglądu celem stwierdzenia zgodności kopii",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z oryginałem.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Student pierwszego roku studiów drugiego stopnia niebędący absolwentem PRz",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "składa oświadczenie o średniej arytmetycznej ocen, o którym mowa w pkt 3, wraz",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z kopią indeksu lub suplementu do dyplomu oraz dołącza do oświadczenia",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaświadczenie z ukończonej szkoły wyższej o obowiązującej skali ocen. Oryginał",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "indeksu lub suplementu do dyplomu należy przedstawić do wglądu celem",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stwierdzenia zgodności kopii z oryginałem.",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. W przypadku gdy student w roku studiów, na podstawie którego jest ustalane prawo",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "do stypendium rektora, powtarzał zajęcia (przedmiot) z poprzedniego roku studiów,",
+      "page": 11,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ocena końcowa z tych zajęć (przedmiotu) nie jest brana pod uwagę do ustalenia",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "średniej ocen.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. W przypadku przeniesienia z innej uczelni na PRz w trakcie roku akademickiego, na",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "podstawie którego jest ustalana średnia ocen, do średniej ocen wlicza się oceny",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "końcowe ze wszystkich zajęć (przedmiotów) z semestru zrealizowanego na uczelni,",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z której nastąpiło przeniesienie i z semestru zrealizowanego na PRz. Gdy dany",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przedmiot kończy się zaliczeniem i egzaminem, do wyliczenia średniej ocen jest brana",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pod uwagę tylko ocena z egzaminu.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. OGÓLNE ZASADY OCENY MERYTORYCZNEJ WNIOSKÓW O PRZYZNANIE",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "STYPENDIUM REKTORA",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Przy ocenie wniosków są brane pod uwagę odpowiednio wyróżniające wyniki",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w nauce, osiągnięcia naukowe lub artystyczne lub osiągnięcia sportowe uzyskane",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "w poprzednim roku studiów:",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) w semestrze zimowym i letnim – dla studentów rozpoczynających studia od",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "semestru zimowego w miesiącu październiku rok studiów trwa od rozpoczęcia",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "semestru zimowego do zakończenia semestru letniego danego roku",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "akademickiego. Okres ten dotyczy również osiągnięć naukowych lub",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznych lub osiągnięć sportowych;",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) w semestrze letnim i zimowym – dla studentów rozpoczynających studia od",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "semestru letniego w miesiącu lutym. Dotyczy studentów, którzy na studia",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "drugiego stopnia zostali przyjęci w miesiącu lutym, rok studiów trwa od",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "rozpoczęcia semestru letniego w roku rozpoczęcia studiów drugiego stopnia do",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakończenia semestru zimowego następnego roku akademickiego. Okres ten",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "dotyczy również osiągnięć naukowych lub artystycznych lub osiągnięć sportowych;",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) w semestrze – w przypadku gdy ostatni rok studiów zgodnie z planem studiów",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "trwał jeden semestr. Dotyczy studentów pierwszego roku studiów drugiego",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stopnia, którzy ukończyli studia pierwszego stopnia, trwające 7 semestrów. Okres",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ten dotyczy również osiągnięć naukowych lub artystycznych lub osiągnięć",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sportowych.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Osiągnięcia naukowe powinny być:",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) związane z odbywanymi studiami, na kierunku studiów, na którym student",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "ubiega się o przyznanie stypendium rektora lub",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) realizowane na zlecenie władz PRz, lub",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) związane z reprezentacją PRz.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. W ramach danej kategorii osiągnięć naukowych, student może wykazać wiele",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięć. Punkty uzyskane w poszczególnych kategoriach osiągnięć",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowych są sumowane.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Osiągnięcia artystyczne powinny być:",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) związane z kierunkiem studiów, na którym student ubiega się o przyznanie",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "stypendium rektora lub",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) realizowane na zlecenie władz PRz, lub",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) związane z reprezentacją PRz.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. W ramach danej kategorii osiągnięć artystycznych student może wykazać",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wiele osiągnięć. Punkty uzyskane w poszczególnych kategoriach osiągnięć",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznych są sumowane.",
+      "page": 12,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Wymienione poniżej kategorie osiągnięć sportowych, tj.:",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1) udział w Igrzyskach Olimpijskich, Igrzyskach Paraolimpijskich, Igrzyskach",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Głuchych, Mistrzostwach Świata, Młodzieżowych Mistrzostwach Świata,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mistrzostwach Europy, Młodzieżowych Mistrzostwach Europy, Uniwersjadzie,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akademickich Mistrzostwach Świata, Akademickich Mistrzostwach Europy,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Europejskich Igrzyskach Studentów (w tym dla osób niepełnosprawnych);",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2) zajęcie przez studenta od 1. do 6. miejsca lub udział w Mistrzostwach Polski,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Akademickich Mistrzostwach Polski (w tym dla osób niepełnosprawnych);",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3) zajęcie przez studenta od 1. do 6. miejsca lub udział w Akademickich",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Mistrzostwach Politechnik, Pucharze Polski, Akademickim Pucharze Polski",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "(w tym dla osób niepełnosprawnych)",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "– powinny być realizowane na zlecenie władz PRz lub Klubu Uczelnianego AZS",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PRz lub związane z reprezentacją PRz.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. W ramach osiągnięć sportowych student może wykazać tylko jedną kategorię",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięć sportowych. Punkty uzyskane w poszczególnych kategoriach",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięć sportowych nie są sumowane, liczy się najwyżej punktowane",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia sportowe.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Student do wniosku o przyznanie stypendium rektora, o którym mowa w § 31 ust. 1",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Regulaminu dołącza dokumenty potwierdzające wykazane osiągnięcia naukowe lub",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystyczne lub osiągnięcia sportowe.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Dokumenty potwierdzające wykazane we wniosku dodatkowe osiągnięcia student jest",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "obowiązany dostarczyć w oryginałach lub kopiach. W przypadku przedłożenia kopii",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "należy przedstawić oryginały dokumentów do wglądu celem stwierdzenia zgodności",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "kopii z oryginałem. Uwierzytelnienia kopii dokumentów dokonuje odpowiednio",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "pracownik jednostki organizacyjnej PRz mającej w zakresie obowiązków prowadzenie",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "spraw dotyczących świadczeń dla studentów lub KU AZS PRz.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Ogólna liczba punktów za:",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• osiągnięcia naukowe nie może przekroczyć maksymalnej liczby 100 punktów,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• osiągnięcia artystyczne nie może przekroczyć maksymalnej liczby 100 punktów,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• osiągnięcia sportowe nie może przekroczyć maksymalnej liczby 100 punktów.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "11. W przypadku wykazania osiągnięcia, które spowoduje przekroczenie ustalonej",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "maksymalnej liczby punktów w danej kategorii, za osiągnięcie to mogą być przyznane",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "punkty wyłącznie w liczbie, która nie spowoduje przekroczenia ustalonej maksymalnej",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "liczby 100 punktów.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "12. Osiągnięcia podlegają ocenie tylko raz, nawet w przypadku gdy można je",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zakwalifikować do więcej niż jednej kategorii, rektor (komisja stypendialna) bierze",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wówczas pod uwagę osiągnięcie najwyżej punktowane.",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "13. Przy ocenie wniosku nie są brane pod uwagę osiągnięcia uzyskane w trakcie urlopu od",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zajęć długoterminowego (semestralnego lub rocznego).",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "14. Nie uwzględnia się osiągnięcia naukowego lub artystycznego lub osiągnięcia",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sportowego i nie przyznaje za nie punktów w przypadku:",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• braku potwierdzenia danego osiągnięcia właściwym dokumentem,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• gdy z przedstawionych przez studenta dokumentów nie wynika jasno data",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "zaistnienia danego wydarzenia lub nie zawierają one innych istotnych dla oceny",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wniosku informacji,",
+      "page": 13,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• gdy nie są związane z odbywanymi studiami – dotyczy osiągnięć",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "naukowych,",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• gdy nie są zgodne z kierunkiem studiów – dotyczy osiągnięć artystycznych,",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "• gdy nie są związane z reprezentacją PRz lub realizowane na zlecenie",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "władz PRz – dotyczy osiągnięć naukowych lub artystycznych lub osiągnięć",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sportowych (z wyjątkiem innych zawodów rangi międzynarodowej lub krajowej",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "oraz rozgrywek lig państwowych szczebla centralnego).",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "15. Dokumenty w języku obcym, potwierdzające przedstawione przez studenta",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "osiągnięcia, mogą być wzięte pod uwagę, pod warunkiem dołączenia ich tłumaczenia",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "przez polskiego tłumacza przysięgłego wpisanego na listę tłumaczy przysięgłych",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Ministerstwa Sprawiedliwości. W przypadku braku tłumaczenia dokumentów",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "sporządzonych w języku obcym student jest obowiązany przedstawić inny dokument",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "na potwierdzenie osiągnięć objętych dokumentem w języku obcym (np. zaświadczenie",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "z wydawnictwa, dziekana wydziału, opiekuna koła naukowego).",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "16. Łączna liczba punktów kwalifikacyjnych jest sumą punktów uzyskanych z tytułu",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "wyróżniających wyników w nauce lub osiągnięć naukowych lub osiągnięć",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "artystycznych, lub osiągnięć sportowych, ustaloną według wzoru:",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "LPK = PWN + PON + POA + POS",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "gdzie znaczenie poszczególnych symboli jest następujące:",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "LPK – łączna liczba punktów kwalifikacyjnych;",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PWN – punkty uzyskane za wyróżniające wyniki w nauce;",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "PON – punkty uzyskane za osiągnięcia naukowe;",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POA – punkty uzyskane za osiągnięcia artystyczne;",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "POS – punkty uzyskane za osiągnięcia sportowe.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "Przykładowe osiągnięcia, które nie będą brane pod uwagę:",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "1. Średnia poniżej 4,001.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "2. Średnia uzyskana na innym kierunku studiów.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "3. Publikacje o charakterze nienaukowym (np. sprawozdanie z konferencji).",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "4. Redakcja publikacji.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "5. Bierny udział w konferencji, sympozjach, seminariach lub sesjach naukowych.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "6. Sesje akademickich kół naukowych.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "7. Organizacja konferencji lub spotkań.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "8. Udział w szkoleniach, wykładach otwartych, warsztatach, spotkaniach panelowych.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "9. Certyfikaty językowe i inne certyfikaty uzyskane np. podczas szkoleń, kursów,",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "warsztatów.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     },
+     {
+      "kind": "tekst",
+      "number": "",
+      "title": "",
+      "text": "10. Nagrody lub wyróżnienia za wygłoszone referaty.",
+      "page": 14,
+      "children": [],
+      "status": "",
+      "note": ""
+     }
+    ],
+    "status": "",
+    "note": ""
+   }
+  }
+ ],
+ "chunks": [
+  {
+   "id": "fragment1",
+   "segment": "",
+   "unit": "fragment 1",
+   "path": [],
+   "text": "KRYTERIA\nOCENY MERYTORYCZNEJ WNIOSKÓW O PRZYZNANIE\nSTYPENDIUM REKTORA\nZałącznik nr 13 do Regulaminu świadczeń dla studentów\nPolitechniki Rzeszowskiej z dnia 17 lipca 2019 r.\n(zarządzenie nr 36/2019 Rektora PRz z dnia 17 lipca 2019 r.)\nWYRÓŻNIAJĄCE WYNIKI W NAUCE\n(max 100 punktów)\nCHARAKTERYSTYKA ŚREDNIA OCEN PUNKTY\nŚrednią ważoną i średnią\narytmetyczną ustala się do trzech\nmiejsc po przecinku z zaokrągleniem\nw górę, przy czym średnia arytmetyczna\njest ustalana wyłącznie dla studentów\n1. roku studiów drugiego stopnia.\nŚrednia co najmniej 4,001 lub\nwyższa\nLiczbę punktów z tytułu średniej\nocen równej 4,001 lub wyższej\nustala się na podstawie wzoru:\nPWN = (SO - 4) x 100\ngdzie:\nPWN - oznacza punkty uzyskane\nza wyróżniające wyniki w nauce,\nSO - oznacza średnią ocen\nstudenta.\nŚrednia niższa niż 4,001 Liczba punktów z tytułu średniej\nniższej niż 4,001 wynosi 0.\nOSIĄGNIĘCIA NAUKOWE\n• związane z odbywanymi studiami lub\n• realizowane na zlecenie władz PRz, lub\n• związane z reprezentacją PRz.\nW opisie osiągnięcia w danej kategorii należy wykazać związek\nz odbywanymi studiami.\nKategorie osiągnięć\nnaukowych\nPunkty\n(max 100\npunktów)\nOpis osiągnięć\ni sposób potwierdzenia",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment2",
+   "segment": "",
+   "unit": "fragment 2",
+   "path": [],
+   "text": "Wystąpienia na konferencjach naukowych*)\n*) wystąpienia na sympozjach, seminariach, sesjach o charakterze naukowym są traktowane równorzędnie\nz wystąpieniem na konferencji naukowej.\nPrzez konferencje naukowe o zasięgu:\n• międzynarodowym rozumie się konferencje, w których co najmniej 1/3 czynnych uczestników\nreprezentowała zagraniczne ośrodki naukowe,\n• ogólnopolskim rozumie się konferencje, w których czynny udział wzięli przedstawiciele co najmniej 5\nośrodków naukowych,\n• środowiskowym/uczelnianym rozumie się konferencje, w których czynny udział wzięli przedstawiciele co\nnajmniej 3 uczelni.\nO zasięgu międzynarodowym:\nOpis osiągnięć:\n• data i miejsce konferencji,\n• nazwa konferencji,\n• nazwa organizatora konferencji,\n• zasięg konferencji (międzynarodowa,\nogólnopolska,\nśrodowiskowa/uczelniana),\n• rodzaj wystąpienia (z własnym\nreferatem/prezentacją/posterem,\nwspółautor\nreferatu/prezentacji/posteru),\n• tytuł referatu/prezentacji/posteru,\n• liczba ośrodków akademickich\nreprezentowanych na konferencji.\nSposób potwierdzenia - należy\nprzedstawić wszystkie wymienione\nponiżej dokumenty:\n• zaświadczenie organizatora konferencji\nzawierające informacje określone\nw opisie osiągnięcia,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment3",
+   "segment": "",
+   "unit": "fragment 3",
+   "path": [],
+   "text": "• kopię materiału pokonferencyjnego\nzawierającego nazwisko osoby\nwystępującej\nz referatem/prezentacją/posterem.\nW przypadku wygłoszenia tego\nsamego referatu na kilku\nkonferencjach należy podać tę, która\njest wyżej punktowana.\nNie uwzględnia się\nreferatów/prezentacji/posterów\no charakterze nienaukowym.\nPunktowany jest wyłącznie czynny\nudział w konferencji przez\nwygłoszenie\nreferatu/prezentacji/posteru.\nwystąpienie z własnym\nreferatem/prezentacją 24\nwystąpienie z referatem/prezentacją\njako współautor 18\nwystąpienie z prezentacją własnego\nposteru 12\nwystąpienie z prezentacją posteru jako\nwspółautor 6\nO zasięgu ogólnopolskim:\nwystąpienie z własnym\nreferatem/prezentacją 16\nwystąpienie z referatem/prezentacją\njako współautor 12\nwystąpienie z prezentacją własnego\nposteru 8\nwystąpienie z prezentacją posteru jako\nwspółautor 4\nO zasięgu środowiskowym/uczelnianym:\nwystąpienie z własnym\nreferatem/prezentacją\n8\nwystąpienie z referatem/prezentacją\njako współautor\n6\nwystąpienie z prezentacją własnego\nposteru\n4\nwystąpienie z prezentacją posteru jako\nwspółautor\nPublikacje naukowe w czasopismach naukowych lub publikacje naukowe w formie\nksiążki/rozdziału/monografii",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment4",
+   "segment": "",
+   "unit": "fragment 4",
+   "path": [],
+   "text": "autorstwo współautorstwo Opis osiągnięć:\n• tytuł publikacji\n(artykułu/książki/rozdziału książki\n/monografii/ rozdziału w monografii),\n• autor/współautor,\n• miejsce wydania (nazwa\nczasopisma/tytuł książki),\n• miejsce publikacji,\n• rodzaj publikacji (artykuł\nw czasopiśmie/publikacja\nksiążkowa/monografia/publikacja\npokonferencyjna, etc.),\n• wydawnictwo,\n• data wydania publikacji (miesiąc\ni rok),\n• numer ISBN lub ISSN, jeżeli został\nnadany,\n• w przypadku internetowych wersji\nczasopism naukowych należy podać\nadres strony www, na której jest\ndostępna publikacja.\nSposób potwierdzenia:\n• zaświadczenie wydawcy o ukazaniu się\ndrukiem publikacji (książki/rozdziału\nksiążki lub monografii/rozdziału w\nmonografii/publikacji\npokonferencyjnej/artykułu/referatu,\netc.), zawierające określone w opisie\nosiągnięcia informacje lub\n• kserokopia stron zawierających\nnazwisko autora/autorów, tytuł\npublikacji/nazwę czasopisma, książki\nlub monografii, miejsce i datę wydania,\nnr ISBN lub ISSN,\n• w przypadku elektronicznej publikacji,\nnależy przedstawić zaświadczenie\nwydawcy internetowego\npotwierdzającego publikację\nelektroniczną na stronie www lub\nzaświadczenie wydawcy o ukazaniu się",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment5",
+   "segment": "",
+   "unit": "fragment 5",
+   "path": [],
+   "text": "wydawnictwa elektronicznego na\nnośnikach fizycznych (np. CD-ROM,\nDVD-ROM), zawierające informacje\nokreślone w opisie osiągnięcia.\nPunktowane są wyłącznie wydane\npublikacje.\nW przypadku studentów ostatniego\nroku studiów drugiego stopnia\ndopuszcza się przedstawienie\nzaświadczenia wydawcy o przyjęciu\nPublikacja książkowa o charakterze\nnaukowym, publikacja w czasopiśmie\no zasięgu międzynarodowym.\n30 20\nWydanie monografii/rozdziału\nw monografii przez wydawnictwo ujęte\nw wykazie wydawnictw sporządzonym\nzgodnie z przepisami wydanymi na\npodstawie art. 267 ust. 2 pkt 2 ustawy\nz dnia 20 lipca 2018 r. – Prawo\no szkolnictwie wyższym i nauce, zwanej\ndalej „ustawą”.\nOpublikowanie artykułu w czasopiśmie\nnaukowym lub recenzowanych\nmateriałach z konferencji\nmiędzynarodowych, ujętych w wykazie\ntych czasopism i materiałów\nsporządzonym zgodnie z przepisami\nwydanymi na podstawie art. 267 ust. 2\npkt 2 ustawy lub w innym czasopiśmie\no zasięgu krajowym.\nOpublikowanie książki/rozdziału\nksiążki.\n20 10\nPublikacja artykułu/referatu\nw czasopiśmie uczelnianym\nstudenckiego ruchu naukowego,\nw zeszycie naukowym/specjalistycznym/\nfachowym lub w formie elektronicznej\nna stronie internetowej ośrodka",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment6",
+   "segment": "",
+   "unit": "fragment 6",
+   "path": [],
+   "text": "badawczego, jednostki organizacyjnej\nuczelni, wydawnictwa specjalistycznego\nlub fachowego, recenzowana publikacja\npokonferencyjna.\n10 5\ndo druku publikacji (książki/\nrozdziału książki/publikacji\npokonferencyjnej/ artykułu/ referatu,\netc.) zawierające informacje\nokreślone w opisie osiągnięcia.\nNie punktuje się podwójnie tej samej\npublikacji, np. w papierowym\ni internetowym wydaniu czasopisma.\nW przypadku publikacji tego samego\nartykułu/referatu w kilku\nczasopismach publikacja może być\npunktowana tylko raz i należy podać\ntę, która jest wyżej punktowana.\nNie uwzględnia się publikacji\nnierecenzowanych i publikacji\no charakterze nienaukowym, np.\nrelacji z konferencji.\nNagrody i udział w konkursach naukowych*)\n*) nagrody na olimpiadach i festiwalach naukowych są traktowane równorzędnie z nagrodami w konkursach\nnaukowych\nZasięg konkursu/zajęte miejsce nagroda\nindywidualna\nnagroda\ngrupowa\nOpis osiągnięć:\n• data i miejsce uzyskania\nnagrody/udziału w konkursie,\n• nazwa konkursu,\n• nazwa organizatora konkursu,\n• uzyskane miejsce,\n• rodzaj nagrody\n(indywidualna/grupowa),\n• zakres tematyczny konkursu.\nSposób potwierdzenia:\n• zaświadczenie organizatora konkursu\nzawierające informacje określone",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment7",
+   "segment": "",
+   "unit": "fragment 7",
+   "path": [],
+   "text": "w opisie osiągnięcia lub\n• dyplom (certyfikat) zawierający\ninformacje określone w opisie\nosiągnięcia.\nUwzględniane są konkursy\no charakterze merytorycznym,\nzwiązane z odbywanymi studiami.\nNie punktuje się podwójnie nagrody\nuzyskanej w tym samym konkursie\nindywidualnie i grupowo, należy\npodać tę, która jest wyżej\nO zasięgu międzynarodowym:\nzajęcie od 1. do 3. miejsca w konkursie 30 20\nzajęcie od 4. do 6. miejsca w konkursie 24 16\nudział w konkursie 18 12\nO zasięgu ogólnopolskim:\nzajęcie od 1. do 3. miejsca w konkursie 24 16\nzajęcie od 4. do 6. miejsca w konkursie 18 12 punktowana.\nNie uwzględnia się konkursów\no charakterze nienaukowym.\nW przypadku wystąpień grupowych\nnależy dodatkowo dołączyć\npotwierdzenie od opiekuna zespołu\no przynależności wnioskodawcy do\nzespołu i jego uczestnictwie w danym\nkonkursie.\nKrajowe i międzynarodowe staże naukowe\nOdbyte krajowe i międzynarodowe staże\nnaukowe, trwające co najmniej 14 dni\n10 Do wniosku należy dołączyć:\npotwierdzenie odbycia stażu oraz czasu\njego trwania przez organizatora (umowa o\nodbycie stażu lub umowa cywilnoprawna\nwraz z zaświadczeniem potwierdzającym\nodbycie stażu).\nUdział w projektach badawczych lub badaniach naukowych",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment8",
+   "segment": "",
+   "unit": "fragment 8",
+   "path": [],
+   "text": "Udział w projekcie badawczym\nprowadzonym przez Politechnikę\nRzeszowską, w tym również przy\nwspółpracy z innymi ośrodkami\nakademickimi lub naukowymi.\n16 Opis osiągnięć:\n• okres uczestnictwa w projekcie\nbadawczym/badaniach naukowych,\n• nazwa ośrodka akademickiego lub\njednostki organizacyjnej Politechniki\nRzeszowskiej,\n• pełniona funkcja w projekcie\nbadawczym/badaniach naukowych,\n• opis zadań wykonywanych w ramach\nprojektu badawczego/badań\nnaukowych.\nSposób potwierdzenia:\n• zaświadczenie instytucji prowadzącej\nprojekt badawczy/badania naukowe\nlub kierownika projektu\nbadawczego/badań naukowych\nzawierające informacje określone\nw opisie osiągnięcia.\nDotyczy wyłącznie projektów\nbadawczych i badań naukowych,\nktóre nie są objęte programem\nkształcenia (stanowią czynność\nnadprogramową). Nie uwzględnia się\nUdział w badaniach naukowych\nprowadzonych przez jednostki\norganizacyjne Politechniki\nRzeszowskiej.\npracy badawczej wykonywanej\nw związku z przygotowywaną pracą\ndyplomową.\nNie uwzględnia się projektów\nbadawczych i badań o charakterze\nnienaukowym.\nOSIĄGNIĘCIA ARTYSTYCZNE\n• zgodne z kierunkiem studiów lub\n• realizowane na zlecenie władz PRz, lub\n• związane z reprezentacją PRz.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment9",
+   "segment": "",
+   "unit": "fragment 9",
+   "path": [],
+   "text": "Kategorie osiągnięć\nartystycznych\nPunkty\n(max 100\npunktów)\nOpis osiągnięć\ni sposób potwierdzenia\nWybitne dzieła artystyczne, w tym plastyczne, muzyczne, teatralne, fotograficzne\nO zasięgu międzynarodowym:\nOpis osiągnięć:\n• tytuł dzieła artystycznego (pracy\nplastycznej/utworu muzycznego/sztuki\nteatralnej, etc.),\n• miejsce publikacji lub prezentacji\n(nazwa\nwystawy/galerii/teatru/koncertu, etc.),\n• dokładna data prezentacji dzieła lub\npublikacji dzieła,\n• numer ISAN (jeżeli został nadany).\nSposób potwierdzenia:\n• zaświadczenie wydawcy zawierające\ninformacje określone w opisie\nosiągnięcia wraz z kserokopią\n(zdjęciem/nagraniem, etc.) dzieła\nartystycznego lub\n• zaświadczenie organizatora\nzawierające informacje określone\nw opisie osiągnięcia wraz z kserokopią\n(zdjęciem/nagraniem, etc.) dzieła\nartystycznego.\nwydanie dzieła plastycznego,\nmuzycznego, teatralnego,\nfotograficznego, etc.\n10\nprezentacja dzieła na wystawie\nindywidualnej\n8\nprezentacja dzieła na wystawie\nzbiorowej, współautorstwo dzieła\nartystycznego\n6\nO zasięgu ogólnopolskim:\nwydanie dzieła plastycznego,\nmuzycznego, teatralnego,\nfotograficznego, etc.\n8\nprezentacja dzieła na wystawie\nindywidualnej\n6\nprezentacja dzieła na wystawie",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment10",
+   "segment": "",
+   "unit": "fragment 10",
+   "path": [],
+   "text": "zbiorowej, współautorstwo dzieła\nartystycznego\n4\nPublikacje dzieła artystycznego\nautorstwo współautorstwo\nPublikacja książki artystycznej (album\nz reprodukcjami, album fotograficzny).\n30 20 Opis osiągnięć:\n• tytuł publikacji (książki\nartystycznej/albumu/czasopisma\nspecjalistycznego),\n• miejsce publikacji (nazwa\nczasopisma/tytuł książki/albumu),\n• rodzaj publikacji (publikacja\nksiążki/albumu/zamieszczenie w pracy\nZamieszczenie dzieła artystycznego\nw pracy zbiorowej.\n20 10\nzbiorowej lub czasopiśmie - nazwa\nczasopisma, etc.),\n• wydawnictwo,\n• data publikacji (miesiąc i rok),\n• numer ISBN lub ISSN (jeżeli został\nnadany),\n• w przypadku internetowych wersji\nczasopism/prac zbiorowych, etc., należy\npodać adres strony www, na której jest\ndostępna publikacja.\nSposób potwierdzenia:\n• zaświadczenie wydawcy o ukazaniu się\ndrukiem książki artystycznej/pracy\nzbiorowej/albumu lub\n• kserokopia stron zawierających\nnazwisko autora, tytuł publikacji/\nnazwę książki\nartystycznej/albumu/czasopisma,\nmiejsce i datę wydania, nr ISBN lub\nISSN,\n• zaświadczenie wydawcy internetowego\npotwierdzającego publikację\nelektroniczną na stronie www lub\nzaświadczenie wydawcy o ukazaniu się\nwydawnictwa elektronicznego na",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment11",
+   "segment": "",
+   "unit": "fragment 11",
+   "path": [],
+   "text": "nośnikach fizycznych (np. CD-ROM,\nDVD-ROM), zawierające informacje\nokreślone w opisie osiągnięcia.\nPunktowane są wyłącznie wydane\npublikacje.\nW przypadku studentów ostatniego\nroku studiów drugiego stopnia\ndopuszcza się przedstawienie\nzaświadczenia wydawcy o przyjęciu\ndo druku dzieła, zawierające\ninformacje określone w opisie\nosiągnięcia.\nNie punktuje się podwójnie tej samej\npublikacji, np. w papierowym\ni internetowym wydaniu czasopisma.\nW przypadku publikacji tego samego\ndzieła w kilku miejscach, publikacja\nmoże być punktowana tylko raz\ni należy podać tę, która jest wyżej\npunktowana.\nNie uwzględnia się publikacji\nniemającej charakteru\nartystycznego.\nNagrody i udział w konkursach artystycznych*)\n*) nagrody w festiwalach i przeglądach artystycznych są traktowane równorzędnie z nagrodami w konkursach\nartystycznych\nZasięg konkursu/zajęte miejsce nagroda\nindywidualna\nnagroda\ngrupowa\nOpis osiągnięć:\n• data i miejsce uzyskania\nnagrody/udziału w konkursie,\n• nazwa konkursu,\n• nazwa organizatora konkursu,\n• uzyskane miejsce,\n• rodzaj nagrody\n(indywidualna/grupowa),\n• zakres tematyczny konkursu.\nSposób potwierdzenia:\n• zaświadczenie organizatora konkursu,\nzawierające informacje określone",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment12",
+   "segment": "",
+   "unit": "fragment 12",
+   "path": [],
+   "text": "w opisie osiągnięcia, lub\n• dyplom (certyfikat) zawierający\ninformacje określone w opisie\nosiągnięcia.\nNie punktuje się podwójnie nagrody\nuzyskanej w tym samym konkursie\nindywidualnie i grupowo, należy\npodać tę, która jest wyżej\npunktowana.\nNie uwzględnia się konkursów\nniemających charakteru\nartystycznego.\nW przypadku wystąpień grupowych\nnależy dodatkowo dołączyć\npotwierdzenie od opiekuna zespołu\no przynależności wnioskodawcy do\nzespołu i jego uczestnictwie w danym\nkonkursie.\nO zasięgu międzynarodowym:\nzajęcie od 1. do 3. miejsca w konkursie 30 20\nzajęcie od 4. do 6. miejsca w konkursie 24 16\nudział w konkursie 18 12\nO zasięgu ogólnopolskim:\nzajęcie od 1. do 3. miejsca w konkursie 24 16\nzajęcie od 4. do 6. miejsca w konkursie 18 12\nOSIĄGNIĘCIA SPORTOWE\nWE WSPÓŁZAWODNICTWIE\nCO NAJMNIEJ NA POZIOMIE KRAJOWYM\nKategorie osiągnięć\nsportowych\nPunkty\n(max 100\npunktów)\nOpis osiągnięć\ni sposób potwierdzenia\nUdział w Igrzyskach Olimpijskich,\nIgrzyskach Paraolimpijskich,\nIgrzyskach Głuchych,\nMistrzostwach Świata,\nMłodzieżowych Mistrzostwach\nŚwiata, Mistrzostwach Europy,\nMłodzieżowych Mistrzostwach\nEuropy, Uniwersjadzie,\nAkademickich Mistrzostwach\nŚwiata, Akademickich\nMistrzostwach Europy,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment13",
+   "segment": "",
+   "unit": "fragment 13",
+   "path": [],
+   "text": "Europejskich Igrzyskach\nStudentów*\n(w tym dla osób niepełnosprawnych)\n100\nOpis osiągnięć:\n• data i miejsce zawodów,\n• nazwa zawodów,\n• dyscyplina sportowa,\n• uzyskane miejsce w zawodach,\n• nazwa organizatora zawodów.\nSposób potwierdzenia:\nOsiągnięcia sportowe muszą być\npotwierdzone komunikatem\nopublikowanym przez organizatora\nzawodów lub dyplomem, zawierającym\nnazwisko i imię uczestnika oraz\ninformacje określone w opisie osiągnięcia\nlub zaświadczenie właściwego związku\nsportowego (dotyczy rozgrywek lig\npaństwowych szczebla centralnego).\nNIE SUMUJE SIĘ PUNKTÓW\nW POSZCZEGÓLNYCH\nKATEGORIACH WYSOKICH\nWYNIKÓW SPORTOWYCH.\nLiczy się najwyżej punktowany\nwynik sportowy.\nZałączniki są potwierdzane przez Klub\nUczelniany AZS PRz.\n* Punktowane są wyłącznie wysokie\nwyniki sportowe związane z reprezentacją\nPRz lub realizowane na zlecenie władz\nPRz lub Klubu Uczelnianego AZS PRz .\nZajęte miejsce\nMistrzostwa Polski, Akademickie Mistrzostwa Polski*\n(w tym dla osób niepełnosprawnych)\nzajęcie od 1. do 3. miejsca w zawodach 70\nzajęcie od 4. do 6. miejsca w zawodach 50\nudział w zawodach 30\nAkademickie Mistrzostwa Politechnik, Puchar Polski,\nAkademicki Puchar Polski*\n(w tym dla osób niepełnosprawnych)",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment14",
+   "segment": "",
+   "unit": "fragment 14",
+   "path": [],
+   "text": "zajęcie od 1. do 3. miejsca w zawodach 50\nzajęcie od 4. do 6. miejsca w zawodach 30\nudział w zawodach 15\nInne zawody rangi międzynarodowej lub krajowej (turnieje,\npuchary, mistrzostwa) (w tym dla osób niepełnosprawnych)\nzajęcie od 1. do 3. miejsca w zawodach 20\nudział 10\nRozgrywki lig państwowych szczebla centralnego\n(w tym dla osób niepełnosprawnych)\nekstraklasa, I liga 20\nII liga 10\nZASADY OCENY MERYTORYCZNEJ WNIOSKÓW O PRZYZNANIE\nSTYPENDIUM REKTORA\n1. WYRÓŻNIAJĄCE WYNIKI W NAUCE\n1. Średnią ocen do celów stypendialnych ustala się jako średnią ważoną na podstawie\nocen końcowych ze wszystkich zajęć (przedmiotów) przewidzianych w programie\nstudiów danego okresu rozliczeniowego z uwzględnieniem pkt 2. Średnia ocen jest\nautomatycznie generowana z sytemu USOSweb na podstawie odpowiedniego\nrankingu sporządzonego przez dziekanat właściwego wydziału.\n2. W przypadku studenta pierwszego roku studiów drugiego stopnia średnią ocen do\ncelów stypendialnych ustala się jako średnią arytmetyczną na podstawie ocen\nkońcowych ze wszystkich zajęć (przedmiotów) uzyskanych na ostatnim roku studiów\npierwszego stopnia. Gdy dane zajęcia (przedmiot) kończą się zaliczeniem",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment15",
+   "segment": "",
+   "unit": "fragment 15",
+   "path": [],
+   "text": "i egzaminem, do wyliczenia średniej ocen jest brana pod uwagę tylko ocena\nz egzaminu. Jeżeli praca dyplomowa, seminarium dyplomowe, praktyka zawodowa\njest modułem zajęć (przedmiotem) i ma przyporządkowane punkty ECTS, ocena\nz seminarium dyplomowego, z pracy dyplomowej i praktyki zawodowej jest brana pod\nuwagę przy ustalaniu średniej ocen, z uwzględnieniem pkt 4-8.\n3. Student, o którym mowa w pkt 2, jest obowiązany do złożenia oświadczenia o średniej\narytmetycznej ocen uzyskanej na ostatnim roku studiów pierwszego stopnia, którego\nwzór określa załącznik nr 14 do Regulaminu oraz dokumentów dotyczących średniej\nocen, z uwzględnieniem pkt 4-8. Oświadczenie jest dostępne w systemie USOSweb\nw trakcie wypełniania wniosku o przyznanie stypendium rektora.\n4. W przypadku studenta pierwszego roku studiów drugiego stopnia, będącego\nabsolwentem PRz w roku akademickim, w którym podjął studia drugiego stopnia w\nPRz na tym samym kierunku studiów, średnia arytmetyczna ocen jest generowana\nautomatycznie z systemu USOSweb na podstawie odpowiedniego rankingu\nsporządzonego przez dziekanat właściwego wydziału. Student nie ma obowiązku",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment16",
+   "segment": "",
+   "unit": "fragment 16",
+   "path": [],
+   "text": "składania oświadczenia, o którym mowa w pkt 3 i dokumentów dotyczących średniej\nocen (suplementu do dyplomu lub indeksu).\n5. Student pierwszego roku studiów drugiego stopnia, będący absolwentem PRz\nw poprzednich latach akademickich na kierunku, na którym podjął studia drugiego\nstopnia oraz student będący absolwentem PRz w bieżącym roku akademickim lub\npoprzednich latach akademickich, który podjął studia drugiego stopnia na innym\nkierunku niż ukończony na studiach pierwszego stopnia lub na innym wydziale\nskłada oświadczenie o średniej arytmetycznej ocen, o którym mowa w pkt 3, wraz\nz kopią indeksu lub suplementu do dyplomu. Oryginał indeksu lub suplementu do\ndyplomu należy przedstawić do wglądu celem stwierdzenia zgodności kopii\nz oryginałem.\n6. Student pierwszego roku studiów drugiego stopnia niebędący absolwentem PRz\nskłada oświadczenie o średniej arytmetycznej ocen, o którym mowa w pkt 3, wraz\nz kopią indeksu lub suplementu do dyplomu oraz dołącza do oświadczenia\nzaświadczenie z ukończonej szkoły wyższej o obowiązującej skali ocen. Oryginał\nindeksu lub suplementu do dyplomu należy przedstawić do wglądu celem\nstwierdzenia zgodności kopii z oryginałem.",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment17",
+   "segment": "",
+   "unit": "fragment 17",
+   "path": [],
+   "text": "7. W przypadku gdy student w roku studiów, na podstawie którego jest ustalane prawo\ndo stypendium rektora, powtarzał zajęcia (przedmiot) z poprzedniego roku studiów,\nocena końcowa z tych zajęć (przedmiotu) nie jest brana pod uwagę do ustalenia\nśredniej ocen.\n8. W przypadku przeniesienia z innej uczelni na PRz w trakcie roku akademickiego, na\npodstawie którego jest ustalana średnia ocen, do średniej ocen wlicza się oceny\nkońcowe ze wszystkich zajęć (przedmiotów) z semestru zrealizowanego na uczelni,\nz której nastąpiło przeniesienie i z semestru zrealizowanego na PRz. Gdy dany\nprzedmiot kończy się zaliczeniem i egzaminem, do wyliczenia średniej ocen jest brana\npod uwagę tylko ocena z egzaminu.\n2. OGÓLNE ZASADY OCENY MERYTORYCZNEJ WNIOSKÓW O PRZYZNANIE\nSTYPENDIUM REKTORA\n1. Przy ocenie wniosków są brane pod uwagę odpowiednio wyróżniające wyniki\nw nauce, osiągnięcia naukowe lub artystyczne lub osiągnięcia sportowe uzyskane\nw poprzednim roku studiów:\n1) w semestrze zimowym i letnim – dla studentów rozpoczynających studia od\nsemestru zimowego w miesiącu październiku rok studiów trwa od rozpoczęcia\nsemestru zimowego do zakończenia semestru letniego danego roku",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment18",
+   "segment": "",
+   "unit": "fragment 18",
+   "path": [],
+   "text": "akademickiego. Okres ten dotyczy również osiągnięć naukowych lub\nartystycznych lub osiągnięć sportowych;\n2) w semestrze letnim i zimowym – dla studentów rozpoczynających studia od\nsemestru letniego w miesiącu lutym. Dotyczy studentów, którzy na studia\ndrugiego stopnia zostali przyjęci w miesiącu lutym, rok studiów trwa od\nrozpoczęcia semestru letniego w roku rozpoczęcia studiów drugiego stopnia do\nzakończenia semestru zimowego następnego roku akademickiego. Okres ten\ndotyczy również osiągnięć naukowych lub artystycznych lub osiągnięć sportowych;\n3) w semestrze – w przypadku gdy ostatni rok studiów zgodnie z planem studiów\ntrwał jeden semestr. Dotyczy studentów pierwszego roku studiów drugiego\nstopnia, którzy ukończyli studia pierwszego stopnia, trwające 7 semestrów. Okres\nten dotyczy również osiągnięć naukowych lub artystycznych lub osiągnięć\nsportowych.\n2. Osiągnięcia naukowe powinny być:\n1) związane z odbywanymi studiami, na kierunku studiów, na którym student\nubiega się o przyznanie stypendium rektora lub\n2) realizowane na zlecenie władz PRz, lub\n3) związane z reprezentacją PRz.\n3. W ramach danej kategorii osiągnięć naukowych, student może wykazać wiele",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment19",
+   "segment": "",
+   "unit": "fragment 19",
+   "path": [],
+   "text": "osiągnięć. Punkty uzyskane w poszczególnych kategoriach osiągnięć\nnaukowych są sumowane.\n4. Osiągnięcia artystyczne powinny być:\n1) związane z kierunkiem studiów, na którym student ubiega się o przyznanie\nstypendium rektora lub\n2) realizowane na zlecenie władz PRz, lub\n3) związane z reprezentacją PRz.\n5. W ramach danej kategorii osiągnięć artystycznych student może wykazać\nwiele osiągnięć. Punkty uzyskane w poszczególnych kategoriach osiągnięć\nartystycznych są sumowane.\n6. Wymienione poniżej kategorie osiągnięć sportowych, tj.:\n1) udział w Igrzyskach Olimpijskich, Igrzyskach Paraolimpijskich, Igrzyskach\nGłuchych, Mistrzostwach Świata, Młodzieżowych Mistrzostwach Świata,\nMistrzostwach Europy, Młodzieżowych Mistrzostwach Europy, Uniwersjadzie,\nAkademickich Mistrzostwach Świata, Akademickich Mistrzostwach Europy,\nEuropejskich Igrzyskach Studentów (w tym dla osób niepełnosprawnych);\n2) zajęcie przez studenta od 1. do 6. miejsca lub udział w Mistrzostwach Polski,\nAkademickich Mistrzostwach Polski (w tym dla osób niepełnosprawnych);\n3) zajęcie przez studenta od 1. do 6. miejsca lub udział w Akademickich\nMistrzostwach Politechnik, Pucharze Polski, Akademickim Pucharze Polski",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment20",
+   "segment": "",
+   "unit": "fragment 20",
+   "path": [],
+   "text": "(w tym dla osób niepełnosprawnych)\n– powinny być realizowane na zlecenie władz PRz lub Klubu Uczelnianego AZS\nPRz lub związane z reprezentacją PRz.\n7. W ramach osiągnięć sportowych student może wykazać tylko jedną kategorię\nosiągnięć sportowych. Punkty uzyskane w poszczególnych kategoriach\nosiągnięć sportowych nie są sumowane, liczy się najwyżej punktowane\nosiągnięcia sportowe.\n8. Student do wniosku o przyznanie stypendium rektora, o którym mowa w § 31 ust. 1\nRegulaminu dołącza dokumenty potwierdzające wykazane osiągnięcia naukowe lub\nartystyczne lub osiągnięcia sportowe.\n9. Dokumenty potwierdzające wykazane we wniosku dodatkowe osiągnięcia student jest\nobowiązany dostarczyć w oryginałach lub kopiach. W przypadku przedłożenia kopii\nnależy przedstawić oryginały dokumentów do wglądu celem stwierdzenia zgodności\nkopii z oryginałem. Uwierzytelnienia kopii dokumentów dokonuje odpowiednio\npracownik jednostki organizacyjnej PRz mającej w zakresie obowiązków prowadzenie\nspraw dotyczących świadczeń dla studentów lub KU AZS PRz.\n10. Ogólna liczba punktów za:\n• osiągnięcia naukowe nie może przekroczyć maksymalnej liczby 100 punktów,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment21",
+   "segment": "",
+   "unit": "fragment 21",
+   "path": [],
+   "text": "• osiągnięcia artystyczne nie może przekroczyć maksymalnej liczby 100 punktów,\n• osiągnięcia sportowe nie może przekroczyć maksymalnej liczby 100 punktów.\n11. W przypadku wykazania osiągnięcia, które spowoduje przekroczenie ustalonej\nmaksymalnej liczby punktów w danej kategorii, za osiągnięcie to mogą być przyznane\npunkty wyłącznie w liczbie, która nie spowoduje przekroczenia ustalonej maksymalnej\nliczby 100 punktów.\n12. Osiągnięcia podlegają ocenie tylko raz, nawet w przypadku gdy można je\nzakwalifikować do więcej niż jednej kategorii, rektor (komisja stypendialna) bierze\nwówczas pod uwagę osiągnięcie najwyżej punktowane.\n13. Przy ocenie wniosku nie są brane pod uwagę osiągnięcia uzyskane w trakcie urlopu od\nzajęć długoterminowego (semestralnego lub rocznego).\n14. Nie uwzględnia się osiągnięcia naukowego lub artystycznego lub osiągnięcia\nsportowego i nie przyznaje za nie punktów w przypadku:\n• braku potwierdzenia danego osiągnięcia właściwym dokumentem,\n• gdy z przedstawionych przez studenta dokumentów nie wynika jasno data\nzaistnienia danego wydarzenia lub nie zawierają one innych istotnych dla oceny\nwniosku informacji,",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment22",
+   "segment": "",
+   "unit": "fragment 22",
+   "path": [],
+   "text": "• gdy nie są związane z odbywanymi studiami – dotyczy osiągnięć\nnaukowych,\n• gdy nie są zgodne z kierunkiem studiów – dotyczy osiągnięć artystycznych,\n• gdy nie są związane z reprezentacją PRz lub realizowane na zlecenie\nwładz PRz – dotyczy osiągnięć naukowych lub artystycznych lub osiągnięć\nsportowych (z wyjątkiem innych zawodów rangi międzynarodowej lub krajowej\noraz rozgrywek lig państwowych szczebla centralnego).\n15. Dokumenty w języku obcym, potwierdzające przedstawione przez studenta\nosiągnięcia, mogą być wzięte pod uwagę, pod warunkiem dołączenia ich tłumaczenia\nprzez polskiego tłumacza przysięgłego wpisanego na listę tłumaczy przysięgłych\nMinisterstwa Sprawiedliwości. W przypadku braku tłumaczenia dokumentów\nsporządzonych w języku obcym student jest obowiązany przedstawić inny dokument\nna potwierdzenie osiągnięć objętych dokumentem w języku obcym (np. zaświadczenie\nz wydawnictwa, dziekana wydziału, opiekuna koła naukowego).\n16. Łączna liczba punktów kwalifikacyjnych jest sumą punktów uzyskanych z tytułu\nwyróżniających wyników w nauce lub osiągnięć naukowych lub osiągnięć\nartystycznych, lub osiągnięć sportowych, ustaloną według wzoru:\nLPK = PWN + PON + POA + POS",
+   "page": 1,
+   "note": ""
+  },
+  {
+   "id": "fragment23",
+   "segment": "",
+   "unit": "fragment 23",
+   "path": [],
+   "text": "gdzie znaczenie poszczególnych symboli jest następujące:\nLPK – łączna liczba punktów kwalifikacyjnych;\nPWN – punkty uzyskane za wyróżniające wyniki w nauce;\nPON – punkty uzyskane za osiągnięcia naukowe;\nPOA – punkty uzyskane za osiągnięcia artystyczne;\nPOS – punkty uzyskane za osiągnięcia sportowe.\nPrzykładowe osiągnięcia, które nie będą brane pod uwagę:\n1. Średnia poniżej 4,001.\n2. Średnia uzyskana na innym kierunku studiów.\n3. Publikacje o charakterze nienaukowym (np. sprawozdanie z konferencji).\n4. Redakcja publikacji.\n5. Bierny udział w konferencji, sympozjach, seminariach lub sesjach naukowych.\n6. Sesje akademickich kół naukowych.\n7. Organizacja konferencji lub spotkań.\n8. Udział w szkoleniach, wykładach otwartych, warsztatach, spotkaniach panelowych.\n9. Certyfikaty językowe i inne certyfikaty uzyskane np. podczas szkoleń, kursów,\nwarsztatów.\n10. Nagrody lub wyróżnienia za wygłoszone referaty.",
+   "page": 1,
+   "note": ""
+  }
+ ]
+}

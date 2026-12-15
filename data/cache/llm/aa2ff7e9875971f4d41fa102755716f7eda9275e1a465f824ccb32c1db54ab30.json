@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Ile wynosi opłata za powtarzanie przedmiotu Fizyka 1 na kierunku Lotnictwo I stopnia dla rocznika 2025/2026?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"oplata\", \"przedmiot\": \"fizyki 1\", \"kierunek\": \"lotnictwie\", \"stopien\": \"I\", \"rocznik\": \"2025/2026\"}]}", "prompt_tokens": 7014, "completion_tokens": 128, "finish_reason": "stop"}

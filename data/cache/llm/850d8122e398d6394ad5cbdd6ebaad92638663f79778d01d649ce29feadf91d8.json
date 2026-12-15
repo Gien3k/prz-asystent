@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Jakie zajęcia ma dziewczyna na 3. semestrze kierunku Budownictwo?\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"plan\", \"czyje\": \"inna_osoba\", \"kto\": \"dziewczyna\", \"kierunek\": \"budownictwie\", \"semestr\": 3}]}", "prompt_tokens": 7191, "completion_tokens": 96, "finish_reason": "stop"}

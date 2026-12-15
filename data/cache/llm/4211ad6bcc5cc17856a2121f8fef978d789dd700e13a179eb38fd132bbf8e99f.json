@@ -1,0 +1,1 @@
+{"text": "{\"rozumiem\": \"Osoba nie wie, którą specjalność wybrać i pyta o różnice między nimi.\", \"akt\": \"prosba\", \"zadania\": [{\"co\": \"specjalnosci\"}]}", "prompt_tokens": 6895, "completion_tokens": 60, "finish_reason": "stop"}
